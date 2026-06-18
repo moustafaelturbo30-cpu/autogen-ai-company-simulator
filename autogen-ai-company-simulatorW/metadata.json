@@ -1,0 +1,5 @@
+{
+  "name": "AutoGen AI Company Simulator",
+  "description": "A sophisticated web application that simulates a 12-agent AI company using the Gemini API to autonomously handle project requests from planning to packaging for download, all running locally with Ollama-like interaction.",
+  "requestFramePermissions": []
+}

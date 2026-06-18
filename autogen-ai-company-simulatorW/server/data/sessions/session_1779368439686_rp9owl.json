@@ -1,0 +1,29 @@
+{
+  "id": "session_1779368439686_rp9owl",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779368452339_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779368452339
+      },
+      {
+        "id": "msg_1779368452339_a",
+        "role": "assistant",
+        "content": "<thinking>\nThe user sent a greeting in Arabic. As per the instructions, I should respond in the same language and without using any tools for simple greetings.\n</thinking>\nأهلاً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1779368452339
+      }
+    ]
+  },
+  "createdAt": 1779368452339,
+  "updatedAt": 1779368452339,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

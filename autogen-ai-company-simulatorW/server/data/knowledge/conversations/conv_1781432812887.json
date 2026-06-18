@@ -1,0 +1,23 @@
+{
+  "id": "conv_1781432812887",
+  "sessionId": "session_1781430896827_4s2t8k",
+  "title": "طيب يلا صلح",
+  "summary": "محادثة عامة",
+  "keywords": [
+    "api",
+    "database",
+    "frontend",
+    "backend"
+  ],
+  "agents": [],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [
+    "الصحيح:\n1",
+    "فعلياً أم افترضت إنه شغال؟\n**لم أختبر أي حل فعلياً"
+  ],
+  "createdAt": "2026-06-14T10:26:52.888Z",
+  "metadata": {
+    "agentId": "genius"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "session_1779275016019_2q10fe",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779275019149_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779275019149
+      },
+      {
+        "id": "msg_1779275019149_a",
+        "role": "assistant",
+        "content": "<thinking>\n### 🎯 Prioritizing Specific Tools\nThe user has sent a greeting in Arabic. As per my instructions, I need to respond in the same language and without using any tools, as this is a conversational interaction, not a coding task.\n\n### 🚀 Streamlining Execution\nI will respond directly in Arabic.\n</thinking>\nأهلاً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1779275019149
+      }
+    ]
+  },
+  "createdAt": 1779275019149,
+  "updatedAt": 1779275019149,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

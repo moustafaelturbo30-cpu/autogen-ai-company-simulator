@@ -1,0 +1,71 @@
+
+[2026-05-19T18:48:10.892Z] 🚨 BACKEND ERROR (uncaughtException)
+--------------------------------------------------
+TypeError: Cannot read properties of undefined (reading 'get')
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/webidl-conversions/lib/index.js:325:94)
+    at Module._compile (node:internal/modules/cjs/loader:1256:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1310:10)
+    at Module.load (node:internal/modules/cjs/loader:1119:32)
+    at Module._load (node:internal/modules/cjs/loader:960:12)
+    at Module.require (node:internal/modules/cjs/loader:1143:19)
+    at require (node:internal/modules/cjs/helpers:121:18)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/whatwg-url/lib/URL.js:3:21)
+    at Module._compile (node:internal/modules/cjs/loader:1256:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1310:10)
+==================================================
+
+[2026-05-19T18:48:10.912Z] 🚨 BACKEND ERROR (unhandledRejection)
+--------------------------------------------------
+TypeError: Cannot read properties of undefined (reading 'get')
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/webidl-conversions/lib/index.js:325:94)
+    at Module._compile (node:internal/modules/cjs/loader:1256:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1310:10)
+    at Module.load (node:internal/modules/cjs/loader:1119:32)
+    at Module._load (node:internal/modules/cjs/loader:960:12)
+    at Module.require (node:internal/modules/cjs/loader:1143:19)
+    at require (node:internal/modules/cjs/helpers:121:18)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/whatwg-url/lib/URL.js:3:21)
+    at Module._compile (node:internal/modules/cjs/loader:1256:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1310:10)
+==================================================
+
+[2026-05-19T18:49:57.248Z] 🚨 BACKEND ERROR (uncaughtException)
+--------------------------------------------------
+Error [ERR_REQUIRE_ESM]: require() of ES Module /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/parse5/dist/index.js from /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/html.js not supported.
+Instead change the require of index.js in /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/html.js to a dynamic import() which is available in all CommonJS modules.
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/html.js:3:16)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/index.js:4:20)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/living/nodes/Element-impl.js:10:27)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/living/generated/Element.js:3718:14)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/living/interfaces.js:21:12)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/Window.js:7:31)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/api.js:13:26)
+    at /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/isomorphic-dompurify/index.js:1:195
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/isomorphic-dompurify/index.js:1:261)
+==================================================
+
+[2026-05-19T18:49:57.272Z] 🚨 BACKEND ERROR (unhandledRejection)
+--------------------------------------------------
+Error [ERR_REQUIRE_ESM]: require() of ES Module /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/parse5/dist/index.js from /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/html.js not supported.
+Instead change the require of index.js in /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/html.js to a dynamic import() which is available in all CommonJS modules.
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/html.js:3:16)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/parser/index.js:4:20)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/living/nodes/Element-impl.js:10:27)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/living/generated/Element.js:3718:14)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/living/interfaces.js:21:12)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/jsdom/browser/Window.js:7:31)
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/jsdom/lib/api.js:13:26)
+    at /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/isomorphic-dompurify/index.js:1:195
+    at Object.<anonymous> (/home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/node_modules/isomorphic-dompurify/index.js:1:261)
+==================================================
+
+[2026-05-19T18:51:16.272Z] 🚨 BACKEND ERROR (console.error)
+--------------------------------------------------
+❌ [PluginService] Failed to load /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/plugins/hello-world.js: Error [ERR_REQUIRE_ESM]: require() of ES Module /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/plugins/hello-world.js from /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/services/pluginService.js not supported.
+Instead change the require of hello-world.js in /home/mustafahagag/Desktop/Quantum IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/services/pluginService.js to a dynamic import() which is available in all CommonJS modules.
+    at PluginService.loadPlugin (file:///home/mustafahagag/Desktop/Quantum%20IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/services/pluginService.js:80:28)
+    at PluginService.loadPlugins (file:///home/mustafahagag/Desktop/Quantum%20IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/services/pluginService.js:69:18)
+    at PluginService.init (file:///home/mustafahagag/Desktop/Quantum%20IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/services/pluginService.js:25:20)
+    at file:///home/mustafahagag/Desktop/Quantum%20IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/server.js:867:22
+    at file:///home/mustafahagag/Desktop/Quantum%20IDE/autogen-ai-company-simulator-master/autogen-ai-company-simulator-master/autogen-ai-company-simulatorW/server/server.js:870:3
+==================================================

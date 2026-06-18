@@ -1,0 +1,102 @@
+{
+  "id": "session_1772021447015_378vll",
+  "title": "اهلا يسطا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1772021476943_user",
+        "role": "user",
+        "content": "اهلا يسطا",
+        "timestamp": 1772021476943
+      },
+      {
+        "id": "msg_1772021476943_assistant",
+        "role": "assistant",
+        "content": "أهلاً بيك يا يسطا! إزيك؟ عامل إيه النهاردة؟\n\nأو عايز حاجة معينة، ولا جاي تسلم بس؟ 😄",
+        "timestamp": 1772021476943
+      },
+      {
+        "id": "msg_1772022291358_user",
+        "role": "user",
+        "content": "اهلا يا برو",
+        "timestamp": 1772022291358
+      },
+      {
+        "id": "msg_1772022291358_assistant",
+        "role": "assistant",
+        "content": "أهلاً يا برو! إزيك؟ عامل إيه؟ \n\nكل حاجة تمام؟ ولا عايز حاجة معينة؟ 😎",
+        "timestamp": 1772022291358
+      },
+      {
+        "id": "msg_1772022323515_user",
+        "role": "user",
+        "content": "استخدم اكثر من ايموجي كدا",
+        "timestamp": 1772022323515
+      },
+      {
+        "id": "msg_1772022323515_assistant",
+        "role": "assistant",
+        "content": "ياااه أخيراً! 🎉🥳😍🙌 جبت أخويا! 💪🔥👊 \n\nإزيك يا معلم؟ 🤩✨🌟 عامل إيه الدنيا معاك؟ 🌍☀️😎 كل حاجة تمام؟ 🎯💯✌️ ولا محتاج حاجة؟ 🤔💡🚀\n\nتعالى اتفضل قعد! ☕🛋️😄",
+        "timestamp": 1772022323515
+      },
+      {
+        "role": "user",
+        "content": "طيب ابني لي ملف html لساعه رقميه ",
+        "timestamp": 1772022382545
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1772022382545
+      },
+      {
+        "id": "msg_1772022471771_user",
+        "role": "user",
+        "content": "بقولك",
+        "timestamp": 1772022471771
+      },
+      {
+        "id": "msg_1772022471771_assistant",
+        "role": "assistant",
+        "content": "هاهو الكود يا معلم! ⌚✨👨‍💻\n\n```html\n<!DOCTYPE html>\n<html lang=\"ar\" dir=\"rtl\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>الساعة الرقمية 🕐</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            height: 100vh;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            overflow: hidden;\n        }\n\n        .clock-container {\n            background: rgba(255, 255, 255, 0.1);\n            backdrop-filter: blur(10px);\n            border-radius: 30px;\n            padding: 50px;\n            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);\n            border: 1px solid rgba(255, 255, 255, 0.2);\n            text-align: center;\n            min-width: 400px;\n        }\n\n        .clock {\n            font-size: 80px;\n            color: #fff;\n            font-weight: bold;\n            text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);\n            letter-spacing: 5px;\n            margin-bottom: 20px;\n            font-family: 'Courier New', monospace;\n        }\n\n        .date {\n            font-size: 24px;\n            color: #a8d8ff;\n            margin-bottom: 30px;\n            text-shadow: 0 0 10px rgba(168, 216, 255, 0.3);\n        }\n\n        .seconds-bar {\n            width: 100%;\n            height: 4px;\n            background: rgba(255, 255, 255, 0.2);\n            border-radius: 2px;\n            overflow: hidden;\n            margin-top: 20px;\n        }\n\n        .seconds-progress {\n            height: 100%;\n            background: linear-gradient(90deg, #00ff88, #00ccff);\n            transition: width 1s linear;\n            box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);\n        }\n\n        .ampm {\n            font-size: 30px;\n            color: #ffd700;\n            margin-right: 10px;\n            vertical-align: super;\n        }\n\n        .day-name {\n            font-size: 28px;\n            color: #ff6b6b;\n            margin-bottom: 10px;\n            font-weight: bold;\n            text-transform: uppercase;\n            letter-spacing: 3px;\n        }\n\n        @media (max-width: 600px) {\n            .clock-container {\n                min-width: 90%;\n                padding: 30px;\n            }\n            .clock {\n                font-size: 50px;\n            }\n            .date {\n                font-size: 18px;\n            }\n        }\n\n        /* تأثير الوميض للنقطتين */\n        .blink {\n            animation: blinker 1s linear infinite;\n        }\n\n        @keyframes blinker {\n            50% {\n                opacity: 0;\n            }\n        }\n\n        .glow {\n            animation: glow 2s ease-in-out infinite alternate;\n        }\n\n        @keyframes glow {\n            from {\n                text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073;\n            }\n            to {\n                text-shadow: 0 0 20px #fff, 0 0 30px #ff4da6, 0 0 40px #ff4da6;\n            }\n        }\n    </style>\n</head>\n<body>\n\n    <div class=\"clock-container\">\n        <div class=\"day-name\" id=\"dayName\">---</div>\n        <div class=\"clock\">\n            <span id=\"hours\">00</span><span class=\"blink\">:</span><span id=\"minutes\">00</span>\n            <span class=\"ampm\" id=\"ampm\">ص</span>\n        </div>\n        <div class=\"date\" id=\"date\">---</div>\n        <div class=\"seconds-bar\">\n            <div class=\"seconds-progress\" id=\"secondsBar\"></div>\n        </div>\n    </div>\n\n    <script>\n        function updateClock() {\n            const now = new Date();\n            \n            // الحصول على الوقت\n            let hours = now.getHours();\n            const minutes = now.getMinutes();\n            const seconds = now.getSeconds();\n            \n            // تحديد AM/PM\n            const ampm = hours >= 12 ? 'م' : 'ص';\n            \n            // تحويل لنظام 12 ساعة\n            hours = hours % 12;\n            hours = hours ? hours : 12; // الساعة 0 تصبح 12\n            \n            // إضافة صفر للأرقام الأقل من 10\n            const hoursStr = hours < 10 ? '0' + hours : hours;\n            const minutesStr = minutes < 10 ? '0' + minutes : minutes;\n            \n            // تحديث العرض\n            document.getElementById('hours').textContent = hoursStr;\n            document.getElementById('minutes').textContent = minutesStr;\n            document.getElementById('ampm').textContent = ampm;\n            \n            // تحديث شريط الثواني\n            const secondsPercent = (seconds / 60) * 100;\n            document.getElementById('secondsBar').style.width = secondsPercent + '%';\n            \n            // أسماء الأيام بالعربي\n            const days = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];\n            const dayName = days[now.getDay()];\n            document.getElementById('dayName').textContent = dayName;\n            \n            // التاريخ\n            const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };\n            const dateStr = now.toLocaleDateString('ar-SA', dateOptions);\n            document.getElementById('date').textContent = dateStr;\n        }\n\n        // تحديث كل ثانية\n        setInterval(updateClock, 1000);\n        updateClock(); // تشغيل فوري\n        \n        // إضافة تأثير عند تحريك الماوس\n        document.addEventListener('mousemove', (e) => {\n            const x = e.clientX / window.innerWidth;\n            const y = e.clientY / window.innerHeight;\n            \n            document.body.style.background = `\n                linear-gradient(\n                    ${135 + (x * 20)}deg, \n                    rgb(30, 60, 114) 0%, \n                    rgb(${42 + (y * 20)}, 82, ${152 + (x * 10)}) 100%\n                )\n            `;\n        });\n    </script>\n\n</body>\n</html>\n```\n\nالساعة دي فيها: 🎯✨\n- **تصميم زجاجي** حديث (Glassmorphism) 🥃\n- **عرض الوقت** مع AM/PM (ص/م) ⏰\n- **التاريخ** بالعربي واليوم 📅\n- **شريط تقدم** للثواني بيتحرك كل ثانية 📊\n- **تأثيرات حركة** للنقطتين اللي بين الأرقام ✨\n- **تغيير لون الخلفية** لما تحرك الماوس 🌈\n- **تصميم متجاوب** يشتغل على الموبايل 📱\n\nاحفظ الملف بامتداد `.html` وافتحه في أي متصفح! 🚀🔥",
+        "timestamp": 1772022471771
+      },
+      {
+        "id": "msg_1772022498696_user",
+        "role": "user",
+        "content": "اقرا لي كدا الملف الي موجود في المحرر",
+        "timestamp": 1772022498696
+      },
+      {
+        "id": "msg_1772022498696_assistant",
+        "role": "assistant",
+        "content": "مش شايف ملف مرفق مع الرسالة 🤔📎\n\nتقصد الكود اللي عملته فوق للساعة الرقمية؟ ⏰👆\n\nولا عندك ملف HTML تاني عايزني أقرأه؟ لو كدا، اعمل copy paste للكود هنا في الشات 💻📋\n\nأو لو عايزني أشرحلك الكود اللي كتبته بالتفصيل، أنا جاهز! 🚀✨",
+        "timestamp": 1772022498696
+      },
+      {
+        "id": "msg_1772023272146_user",
+        "role": "user",
+        "content": "اقرا لي كدا الملف الي موجود في المحرر\n\n",
+        "timestamp": 1772023272146
+      },
+      {
+        "id": "msg_1772023272146_assistant",
+        "role": "assistant",
+        "content": "هاهو محتوى الملف notify.tsx 📄✨ مع الإشارة للأخطاء اللي فيه:\n\n```typescript\n// utils/markdown.tsx\n// Markdown rendering utilities (standalone for the extension)\n\nimport React from 'react';\n\ninterface ThemColors  // ❌ خطأ إملائي: ThemeColors\n\tprimary: string\n\tsecondary:string;\n\tbackground: tring;  // ❌ \"tring\" بدل \"string\"\n\tsurface: string;\n\ttext: string;\n\ttextSeondary: sting;  // ❌ \"textSecondary\" و \"sting\" بدل \"string\"\n\tborder: string  // ❌ ناقص ;\n\tsuccess: string  // ❌ ناقص ;\n\twarning: string;\n\terror: string;\n}  // ❌ ناقص { في بداية الـ interface\n\nconst CodeBlock: React.FC<{ code: string; language?: string }> = ({ code, language }) =>  // ❌ ناقص {\n\treturn ( 'rgba(0,0,0,0.3)',  // ❌ غلط في الـ JSX\n\t\t\tpadding: '12px',\n\t\t\tborderRadius: '8px'  // ❌ ناقص ,\n\t\t\toverflow: 'auto'  // ❌ ناقص ,\n\t\t\tfontSize: '13px',  // ❌ زيادة ,\n\t\t\tfontFamily: \"'Fira Code', monospace\"\n\t\t}}>  // ❌ زيادة }\n\t\t\t<code>{code}</code>\n\t\t</pre>  // ❌ ناقص <pre style={{...\n};\n\nexport const renderMarkdwn = (text: string, colors: ThemeColors): React.ReactNode =>  // ❌ \"Markdwn\" و \"ThemeColors\"\n\tif (!text) return null;\n\n\tconst parts = text.split(/(```[\\s\\S]*?```)/g)\n\n\treturn parts.map((part, index) => {\n\t\tif (part.startsWith('```') && part.endsWith('```'))  // ❌ ناقص {\n\t\t\tconst mat) {  // ❌ \"const match = part.match(...\"\n\t\t\t\tconst [, language, code] = match\n\t\t\t\treturn <CodeBlock key={index} code={code.tri()} language={language} />;  // ❌ \"trim()\"\n\t\t\t\n\t\t\n\n\t\tlet html = part.replace(/`([^`]+)`/g,\n\t\t\t`<code style=\"background:rgba(0,0,0,0.2);padding:2px 6px;border-radius:4px;font-family:'Fira Code',monospace;font-size:0.9em;\">$1</code>`\n\t\t);\n\n\t\thtml = html.replace(/^### (.+)$/gm, `<h3 style=\"color:${colors.text};margin:12px 0 8px 0;font-size:1.1em;\">$1</h3>`);\n\t\thtml = html.replace(/^## (.+)$/gm, `<h2 style=\"color:${colors.text};margin:16px 0 10px 0;font-size:1.3em;\">$1</h2>`);\n\t\thtml = html.replace(/^# (.+)$/gm, `<h1 style=\"color:${colors.text};margin:20px 0 12px 0;font-size:1.5em;\">$1</h1>`);\n\n\t\thtml = html.replace(/^- (.+)$/gm,\n\t\t\t`<li style=\"margin-left:20px;list-style-type:disc;color:${colors.text};\">$1</li>`\n\t\t);\n\t\thtml = html.replace(/^\\d+\\. (.+)$/gm,\n\t\t\t`<li style=\"margin-left:20px;list-style-type:decimal;color:${colors.text};\">$1</li>`\n\t\t);\n\n\t\thtml = html.replace(/\\*\\*([^*]+)\\*\\*/g, '<strong>$1</strong>');\n\t\thtml = html.replace(/\\*([^*]+)\\*/g, '<em>$1</em>');\n\n\t\thtml = html.replace(\n\t\t\t/\\[([^\\]]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g,\n\t\t\t`<a href=\"$2\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:{colors.primary};text-decoration:none;\">$1</a>`  // ❌ ناقص $ قبل {colors...\n\t\t);\n\t\thtml = html.replace(/\\n/g, '<br/>');\n\n\t\treturn (\n\t\t\t<span\n\t\t\t\tkey={index}\n\t\t\t\tdangerouslySeInnerHTML={{ __html: html }}  // ❌ \"Set\" مش \"Se\"\n\t\t\t\tstyle={{ lineeight:'1.7' }}  // ❌ \"lineHeight\"\n\t\t\t/>\n\t\t);\n\t});\n};\n```\n\n**الملخص:** 📋🔍\nالملف فيه **أخطاء syntax كثيرة** منها:\n- أخطاء إملائية في أسماء الأنواع (`ThemColors`, `tring`, `sting`) 📝\n- ناقص أقواس معقوفة `{}` في الـ interface والـ if statements 🚫\n- خطأ في تعريف `CodeBlock` (الـ return مش مظبوط) 🐛\n- `dangerouslySeInnerHTML` بدل `SetInnerHTML` ⚠️\n- `lineeight` بدل `lineHeight` 📏\n\nعايزني أصلحهولك كمان؟ 🔧✨",
+        "timestamp": 1772023272146
+      }
+    ]
+  },
+  "createdAt": 1772021476943,
+  "updatedAt": 1772023272146,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

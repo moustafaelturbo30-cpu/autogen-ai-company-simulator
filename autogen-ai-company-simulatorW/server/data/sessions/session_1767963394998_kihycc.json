@@ -1,0 +1,29 @@
+{
+  "id": "session_1767963394998_kihycc",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1767963419448_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1767963419448
+      },
+      {
+        "id": "msg_1767963419448_assistant",
+        "role": "assistant",
+        "content": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1767963419448
+      }
+    ]
+  },
+  "createdAt": 1767963419448,
+  "updatedAt": 1767963419448,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

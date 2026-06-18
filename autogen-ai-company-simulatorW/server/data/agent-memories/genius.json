@@ -1,0 +1,1034 @@
+[
+  {
+    "key": "internet_search_tool_issue",
+    "value": "هناك مشكلة تقنية تمنع المساعد من استخدام أداة البحث عبر الإنترنت المتاحة له في بيئة العمل، ويطلب المستخدم فحص ملفات المشروع لإصلاحها وتفعيل الأداة.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781355241686,
+    "accessCount": 69
+  },
+  {
+    "key": "improve_via_claude_code_architecture",
+    "value": "يفضل المستخدم دراسة معمارية وأساليب أداة Claude Code في حل المشاكل المعقدة وتطبيق هذه الأفكار والخبرات لتطوير وتحسين قدرات المساعد الحالي.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781355241686,
+    "accessCount": 7
+  },
+  {
+    "key": "decision_1781355241690_0",
+    "value": "the `search_web` tool",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781355241690,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1781355241690_1",
+    "value": "with your internet search tool",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781355241690,
+    "accessCount": 42
+  },
+  {
+    "key": "bug_1781355241690_2",
+    "value": "\"تشتت الذاكرة\" (Context Exhaustion) في المهام الطويلة؛ Claude Code بيحلها بتقسيم",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781355241690,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781355241690_3",
+    "value": "بتتصلح قبل ما تلمحها بعينك، والشات بيفضل نظيف وسريع",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781355241690,
+    "accessCount": 0
+  },
+  {
+    "key": "files_session_1779646440106_w3bn0s",
+    "value": "Files discussed: multi-agent-orchestrator.js, server/systems/multi-agent-orchestrator.js, llm.js, plan.md, task.md, history-compactor.js",
+    "importance": "low",
+    "category": "context",
+    "timestamp": 1781355241690,
+    "accessCount": 44
+  },
+  {
+    "key": "conv_session_1779646440106_w3bn0s",
+    "value": "Conversation: هقولك بما انك قدامك مشروعك فاحنا ممكن نسرق خبرات غ... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1781355241690,
+    "accessCount": 0
+  },
+  {
+    "key": "conv_session_1781355374105_eh91j8",
+    "value": "Conversation: انت صلحت ولا لسه.؟ (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1781355878053,
+    "accessCount": 11
+  },
+  {
+    "key": "project_context_tools_and_thinking_cards",
+    "value": "المشروع البرمجي يحتوي على أدوات (مثل البحث على الإنترنت) ويعتمد على عرض التفكير أو المعالجة داخل بطاقات (Cards)، وهناك مشكلة تتعلق بتنفيذ الأدوات بالكامل داخل هذه البطاقات.",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1781355782034,
+    "accessCount": 95
+  },
+  {
+    "key": "decision_1781427735231_0",
+    "value": "any tools",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781427735231,
+    "accessCount": 9
+  },
+  {
+    "key": "conv_session_1781427728206_h9h0em",
+    "value": "Conversation: طيب يلا اقرا وصلح (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1781430107600,
+    "accessCount": 1
+  },
+  {
+    "key": "عدم عرض التفكير الداخلي",
+    "value": "في رد سابق ظهرت صياغة داخلية غير مناسبة؛ يجب في المستقبل الرد مباشرة دون عرض تفاصيل التفكير الداخلي.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781427762761,
+    "accessCount": 0
+  },
+  {
+    "key": "فحص ذاتي قبل إكمال المهمة",
+    "value": "المستخدم يطلب تنفيذ فحص متشكك قبل اعتبار المهمة مكتملة: التأكد من الاختبار الفعلي وعدم الاعتماد على الافتراضات، قراءة الملفات الفعلية وعدم الاعتماد على ذاكرة قديمة، ومراجعة حالات الحواف.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781427762763,
+    "accessCount": 11
+  },
+  {
+    "key": "لغة التواصل",
+    "value": "المستخدم يكتب بالعربية ويفضل الرد بالعربية.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781508213617,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781427762768_0",
+    "value": "عايزني أصلحها، ابعتها وهنفذها وأعمل الـ verification قبل ما أقول خلصت",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781427762768,
+    "accessCount": 0
+  },
+  {
+    "key": "project_name",
+    "value": "autogen-ai-company-ollama - مشروع Electron يستخدم Ollama مع نظام وكلاء متعددين",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781429831718,
+    "accessCount": 0
+  },
+  {
+    "key": "main_entry",
+    "value": "electron/main.cjs كنقطة دخول رئيسية، نوع المشروع module (ESM)",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781429831719,
+    "accessCount": 9
+  },
+  {
+    "key": "user_issue",
+    "value": "المستخدم يشتكي من تسرب السياق (context bleeding) بين المحادثات - عند بدء محادثة جديدة، الـ AI يشير إلى محتوى المحادثة السابقة",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781429831720,
+    "accessCount": 8
+  },
+  {
+    "key": "tool_error",
+    "value": "أداة list_dir ترجع خطأ 'ctx is not defined' - يجب استخدام run_command بدلاً منها كأداة بديلة",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781429831721,
+    "accessCount": 60
+  },
+  {
+    "key": "server_structure",
+    "value": "يحتوي مجلد server/ على: agents, core, data, browser-agent, codebase-indexer, collaboration_engine.js, advanced_systems.js وأنظمة أخرى متعددة",
+    "importance": "medium",
+    "category": "architecture",
+    "timestamp": 1781429831722,
+    "accessCount": 2
+  },
+  {
+    "key": "decision_1781429831723_0",
+    "value": "tools",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781429831723,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1781429831723_1",
+    "value": "where conversations are connected to each other - when they start a new conversa",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429831723,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1781429831723_2",
+    "value": "now using tools",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429831723,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429831723_3",
+    "value": "فعلياً",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429831723,
+    "accessCount": 0
+  },
+  {
+    "key": "تسرب سياق المحادثات",
+    "value": "المستخدم أبلغ أن المحادثات في المشروع/التطبيق متصلة ببعضها: عند فتح محادثة جديدة، الـAI يرد وكأنه يعرف محادثة سابقة. هذه مشكلة يجب فحصها وإصلاحها.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781429887356,
+    "accessCount": 1
+  },
+  {
+    "key": "توقع إصلاح مباشر للمشروع",
+    "value": "المستخدم يريد عند وجود خطأ أن يتم فحص المشروع مباشرة ومحاولة الإصلاح، وليس الاكتفاء بسؤاله عن التفاصيل فقط.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781429887357,
+    "accessCount": 0
+  },
+  {
+    "key": "اللغة المفضلة",
+    "value": "المستخدم يكتب بالعربية الدارجة، ويفضل الرد بنفس الأسلوب العربي الواضح والمباشر.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781429887358,
+    "accessCount": 0
+  },
+  {
+    "key": "التحقق قبل إغلاق المهمة",
+    "value": "هناك تذكير ضمني بأنه قبل اعتبار أي مهمة مكتملة يجب عمل self-check: التأكد من الاختبار الفعلي، وقراءة الملفات الحالية، ومراجعة الحالات الحدية.",
+    "importance": "medium",
+    "category": "pattern",
+    "timestamp": 1781429887359,
+    "accessCount": 1
+  },
+  {
+    "key": "سياق المشروع",
+    "value": "المشروع يتعلق بنظام محادثات/Chat AI، والمشكلة المرصودة مرتبطة بعزل سياق المحادثات ومنع اختلاطها بين المحادثات المختلفة.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781429887359,
+    "accessCount": 9
+  },
+  {
+    "key": "bug_1781429887360_0",
+    "value": "أو سطر الكود اللي بيبعت فيه الـ history للـ LLM",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429887360,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429887360_1",
+    "value": "**المحادثات الجديدة بتفتح وهي شايلة سياق المحادثة القديمة**، وده غالباً بيحصل لأ",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429887360,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429887360_2",
+    "value": "في Chat Extension**:",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429887360,
+    "accessCount": 0
+  },
+  {
+    "key": "files_session_1781427728206_h9h0em",
+    "value": "Files discussed: server/core/collaboration-system.js, server/data/chat_history.json, server/server.js, messages.json, chat_history.json",
+    "importance": "low",
+    "category": "context",
+    "timestamp": 1781430107600,
+    "accessCount": 1
+  },
+  {
+    "key": "مشكلة تسرب سياق المحادثات",
+    "value": "المستخدم أبلغ أن المحادثات الجديدة لا تكون معزولة: عند إنشاء محادثة جديدة، الـ AI يستمر في الحديث عن محتوى المحادثة السابقة. المطلوب قراءة الكود وإصلاح عزل السياق حسب conversationId.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781430107592,
+    "accessCount": 7
+  },
+  {
+    "key": "طلب تحقق ذاتي صارم قبل إكمال المهام",
+    "value": "المستخدم طلب إجراء skeptical self-check قبل اعتبار أي مهمة مكتملة: التأكد من اختبار الحل فعليًا، قراءة الملفات الفعلية بدل الاعتماد على ذاكرة قديمة، ومراجعة الحالات الحدية.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781429937015,
+    "accessCount": 3
+  },
+  {
+    "key": "رفض الاعتماد على التحية كمهمة تنفيذية",
+    "value": "المستخدم أوضح أن التحية مثل 'اهلا' ليست طلبًا قابلًا للتنفيذ أو إصلاحًا في المشروع، ولا يجب اعتبارها مهمة مكتملة أو تطبيق أي تغيير بناءً عليها.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781429937016,
+    "accessCount": 12
+  },
+  {
+    "key": "ضرورة عدم إكمال المهمة بدون تغيير أو تحقق فعلي",
+    "value": "وردت ملاحظات تحقق تفيد أن المحادثة لم تتضمن تنفيذ تغيير فعلي أو فحص build/test أو قراءة ملفات، لذلك لا يمكن اعتبار المهمة مكتملة.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781429937017,
+    "accessCount": 5
+  },
+  {
+    "key": "تفضيل استخدام الأدوات على الملفات الفعلية",
+    "value": "ضمن سياق التحقق الذاتي، يجب قراءة الملفات الفعلية في المشروع واستخدام أدوات الفحص بدل الاعتماد على الذاكرة أو افتراض أن الحل يعمل.",
+    "importance": "medium",
+    "category": "pattern",
+    "timestamp": 1781429937018,
+    "accessCount": 23
+  },
+  {
+    "key": "bug_1781429937021_0",
+    "value": "من وصفك:",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429937022,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429937022_1",
+    "value": "واضحة غالباً من **تسريب سياق المحادثة**: التطبيق بيبعت تاريخ المحادثات القديمة م",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429937022,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429937022_2",
+    "value": "واضحة: **سياق المحادثات بيتسرب** من المحادثة القديمة للمحادثة الجديدة",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429937022,
+    "accessCount": 0
+  },
+  {
+    "key": "مشكلة تسريب سياق المحادثات",
+    "value": "المستخدم أبلغ أن المحادثات الجديدة تتأثر بمحادثات سابقة، حيث يبدأ الـAI بالحديث عن محتوى المحادثة السابقة. هذه مشكلة context bleeding / leaked memory بين الجلسات.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781430004692,
+    "accessCount": 5
+  },
+  {
+    "key": "تفضيل التواصل بالعربية المصرية",
+    "value": "المستخدم يكتب بالعربية المصرية ويستخدم أسلوب غير رسمي مثل: بص، الوو، رد عليا. من الأفضل الرد بنفس الأسلوب البسيط والمباشر.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781430004692,
+    "accessCount": 0
+  },
+  {
+    "key": "توقع المستخدم شرحًا واضحًا أثناء التنفيذ",
+    "value": "المستخدم سأل: رد عليا انت بتعمل ايه؟ مما يشير إلى أنه يفضل أن يتم إعلامه بما يجري أثناء فحص أو إصلاح المشكلة، بدل انتظار طويل بدون تحديث.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781430004693,
+    "accessCount": 0
+  },
+  {
+    "key": "أدوات المشروع متاحة على Windows",
+    "value": "من ناتج list_dir ظهرت مجلدات node-v18.17.1-win-x64 و node-v22.11.0-win-x64 و node-v22.12.0 داخل .local-tools، مما يشير إلى بيئة تطوير Windows وربما أدوات Node محلية.",
+    "importance": "low",
+    "category": "general",
+    "timestamp": 1781430004694,
+    "accessCount": 0
+  },
+  {
+    "key": "تعليمات فحص ذاتي قبل إكمال المهمة",
+    "value": "آخر رسالة من المستخدم تطلب إجراء skeptical self-check قبل اعتبار المهمة مكتملة: التأكد من الاختبار الفعلي، وعدم الاعتماد على ذاكرة قديمة، ومراجعة الحالات الطرفية.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781430004694,
+    "accessCount": 2
+  },
+  {
+    "key": "bug_1781430004696_0",
+    "value": "as conversation context bleeding",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781430004696,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781430004696_1",
+    "value": "الأصلية عندك — إن المحادثات الجديدة بتكمل من المحادثة القديمة — دي مشكلة في إدار",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781430004696,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781430004696_2",
+    "value": "منين بالظبط:",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781430004696,
+    "accessCount": 0
+  },
+  {
+    "key": "نقطة التحقيق في الكود",
+    "value": "تم العثور على 9 تطابقات لـ conversationId داخل 1049 ملفًا، وأبرز ملف مذكور هو server/core/collaboration-system.js. هذه نقطة بداية لفحص كيفية ربط أو عزل المحادثات.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781430107593,
+    "accessCount": 6
+  },
+  {
+    "key": "قيود الأدوات/قانون التعديل",
+    "value": "ظهرت رسالة خطأ: تنفيذ 3 أدوات تشخيصية متتالية مثل search أو grep أو list_dir أو read_file بدون تعديل ملف يخرق قاعدة DECISIVE MUTATION LAW. في المستقبل، بعد التشخيص يجب إجراء edit قبل تشغيل أدوات تشخيصية إضافية.",
+    "importance": "high",
+    "category": "pattern",
+    "timestamp": 1781430107595,
+    "accessCount": 25
+  },
+  {
+    "key": "تسريب tool calls في الشات",
+    "value": "أحيانًا VS Code Extension تسرب tool calls داخل الشات كأنها رسائل، وهذا قد يبدو كأنه خلل، لكن يمكن استعادتها آليًا واستخدامها كـ context. الأدوات نفسها ليست معطلة.",
+    "importance": "medium",
+    "category": "bug",
+    "timestamp": 1781430107596,
+    "accessCount": 2
+  },
+  {
+    "key": "أسلوب المستخدم",
+    "value": "المستخدم يكتب بالعربية المصرية المباشرة ويطلب شرحًا وتنفيذًا مباشرًا. من الأفضل الرد بلغة واضحة وبسيطة بالعربية.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781430107596,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781430107600_0",
+    "value": "واضحة من وصفك: **المحادثة الجديدة بتأخذ نفس الـ context / history بتاع المحادثة",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781430107600,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781430107600_1",
+    "value": "غالباً في تسريب الـ history، لكن لم يتم إصلاحها فعلياً بعد",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781430107600,
+    "accessCount": 0
+  },
+  {
+    "key": "conv_session_1781430896827_4s2t8k",
+    "value": "Conversation: خلصت؟ (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1781432928864,
+    "accessCount": 0
+  },
+  {
+    "key": "decision_1781431797216_0",
+    "value": "tools unless there's an error that needs fixing",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781431797216,
+    "accessCount": 21
+  },
+  {
+    "key": "decision_1781431797217_1",
+    "value": "tools unless there is an error that needs fixing\"",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781431797217,
+    "accessCount": 21
+  },
+  {
+    "key": "decision_1781431797217_2",
+    "value": "tools unless there is an error that needs fixing",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781431797217,
+    "accessCount": 14
+  },
+  {
+    "key": "bug_1781431797217_3",
+    "value": "where conversations are connected to each other",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781431797217,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781431797217_4",
+    "value": "where conversations are connected to each other",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781431797217,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781431797217_5",
+    "value": "that needs fixing",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781431797217,
+    "accessCount": 0
+  },
+  {
+    "key": "files_session_1781430896827_4s2t8k",
+    "value": "Files discussed: server/routes/stream.routes.js, message.routes.js, chat.routes.js, extension.js, server/routes/message.routes.js, extensions/quantum-ai-chat/extension.js",
+    "importance": "low",
+    "category": "context",
+    "timestamp": 1781432928864,
+    "accessCount": 1
+  },
+  {
+    "key": "decision_1781432725216_0",
+    "value": "tools unless there's an error that needs fixing",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781432725216,
+    "accessCount": 3
+  },
+  {
+    "key": "decision_1781432725216_1",
+    "value": "tools (per the system reminder)",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781432725216,
+    "accessCount": 0
+  },
+  {
+    "key": "decision_1781432725216_2",
+    "value": "tools unless there's an error that needs fixing\"",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781432725216,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1781432725216_3",
+    "value": "where conversations are connected to each other",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781432725216,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781432725216_4",
+    "value": "that needs fixing",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781432725216,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781432725216_5",
+    "value": "is likely in `smart-context-injector",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781432725216,
+    "accessCount": 0
+  },
+  {
+    "key": "مشروع autogen-ai-company-simulator",
+    "value": "المستخدم يعمل على مشروع autogen-ai-company-simulator، والمسار الحالي يشمل server/core/agent-memory.js و server/routes/stream.routes.js و extension/quantum-ai-chat.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781432812879,
+    "accessCount": 9
+  },
+  {
+    "key": "عطل تداخل المحادثات",
+    "value": "هناك عطل يجب إصلاحه حيث تبدو المحادثات متصلة ببعضها أو يحدث تسرب للسياق بين المحادثات، ويرتبط غالبًا بإدارة sessionId في stream.routes.js أو agent-memory.js.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781432812882,
+    "accessCount": 0
+  },
+  {
+    "key": "ملف agent-memory.js مفتوح",
+    "value": "الملف المفتوح في سياق العمل هو /home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW/server/core/agent-memory.js.",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1781432812884,
+    "accessCount": 2
+  },
+  {
+    "key": "تفضيل المستخدم بالمتابعة والإصلاح",
+    "value": "المستخدم يريد الاستمرار مباشرة في إصلاح المشكلة وليس فقط التحقيق النظري.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781432812885,
+    "accessCount": 0
+  },
+  {
+    "key": "مراجعة ذاتية قبل الإكمال",
+    "value": "قبل اعتبار المهمة مكتملة، يجب إجراء تحقق نقدي: هل تم الاختبار فعليًا أم افتراض العمل؟ هل تم قراءة الملفات الفعلية أم الاعتماد على ذاكرة قديمة؟ وهل توجد حالات طرفية؟",
+    "importance": "high",
+    "category": "pattern",
+    "timestamp": 1781432812886,
+    "accessCount": 0
+  },
+  {
+    "key": "decision_1781432812890_0",
+    "value": "history مشترك",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781432812890,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781432812890_1",
+    "value": "can be in backend session lookup",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781432812890,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781432812890_2",
+    "value": "واضح بدل ما نستخدم history مشترك",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781432812890,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781432812890_3",
+    "value": "يستدعي الإصلاح",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781432812890,
+    "accessCount": 0
+  },
+  {
+    "key": "decision_1781432928864_0",
+    "value": "all conversations to share the same history",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1781432928864,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781432928864_1",
+    "value": "موجودة فعلاً في الكود، وسببها واضح:",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781432928864,
+    "accessCount": 0
+  },
+  {
+    "key": "conv_session_1781434650113_x3y33u",
+    "value": "Conversation: تمام (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1781434782585,
+    "accessCount": 0
+  },
+  {
+    "key": "اسم المشروع",
+    "value": "Autogen AI Company Simulator (Ollama Local Interface) - محاكي شركة ذكاء اصطناعي يعمل محلياً مع Ollama",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781508420153,
+    "accessCount": 1
+  },
+  {
+    "key": "بنية المشروع",
+    "value": "يحتوي على مجلدات: agents, constants, docs, electron, extensions, home, public, server, .local-tools, .quantum - بنية متكاملة لتطبيق سطح مكتب",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781441555144,
+    "accessCount": 5
+  },
+  {
+    "key": "ملفات الذاكرة",
+    "value": "يوجد PROJECT_MEMORY.md (892 سطر) كذاكرة دائمة للمشروع، و AGENTS.md لتوثيق الوكلاء",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781441555145,
+    "accessCount": 0
+  },
+  {
+    "key": "مجلد الوكلاء",
+    "value": "مجلد agents يحتوي فقط على index.ts (8.2KB) - نقطة الدخول الرئيسية للوكلاء",
+    "importance": "medium",
+    "category": "architecture",
+    "timestamp": 1781441555146,
+    "accessCount": 0
+  },
+  {
+    "key": "تقنيات المشروع",
+    "value": "Electron + Ollama + TypeScript - تطبيق سطح مكتب يستخدم نماذج محلية",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781441555146,
+    "accessCount": 0
+  },
+  {
+    "key": "لغة المستخدم",
+    "value": "المستخدم يتكلم بالعربية (لهجة عراقية/شامية) ويريد الرد بنفس اللهجة",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781441669926,
+    "accessCount": 0
+  },
+  {
+    "key": "طبيعة المشروع",
+    "value": "مشروع كبير ومعقد يبدو أنه نظام multi-agent مع Electron frontend و Node.js backend، يحتوي على agents و extensions و quantum و local-tools",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781441669926,
+    "accessCount": 5
+  },
+  {
+    "key": "هيكل المشروع",
+    "value": "المشروع يحتوي على 12 مجلد و31 ملف، بما في ذلك: agents/, constants/, docs/, electron/, extensions/, home/, public/، وملفات جذرية مثل README.md و AGENTS.md و PROJECT_MEMORY.md",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781508420157,
+    "accessCount": 6
+  },
+  {
+    "key": "ملفات احتياطية",
+    "value": "يوجد ملفات .bak.phase38b مما يشير إلى أن المشروع يمر بمراحل تطوير متسلسلة (phase-based development)",
+    "importance": "medium",
+    "category": "pattern",
+    "timestamp": 1781441669927,
+    "accessCount": 0
+  },
+  {
+    "key": "طلب المستخدم الحالي",
+    "value": "المستخدم يريد تقييماً صريحاً لقوة المشروع وليس مجرد وصف - يفضل الإجابة المباشرة",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781441669928,
+    "accessCount": 5
+  },
+  {
+    "key": "project_context",
+    "value": "المستخدم يعمل على ملف HTML موجود في المسار /home/moustafa/تجارب/New folder (7)/index.html ويحتاج إلى مراجعته وتطويره.",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1781547390961,
+    "accessCount": 1
+  },
+  {
+    "key": "user_goal",
+    "value": "يرغب المستخدم في الحصول على تلخيص شامل لبنية المشروع وتقييم لمدى قوته وجودته التقنية.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781442195865,
+    "accessCount": 0
+  },
+  {
+    "key": "project_structure",
+    "value": "المشروع يحتوي على مجلدات: .local-tools/, .quantum/, agents/, constants/, docs/, electron/, extensions/, home/, public/ — وملفات مهمة مثل AGENTS.md و PROJECT_MEMORY.md",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781448309660,
+    "accessCount": 6
+  },
+  {
+    "key": "AGENTS.md",
+    "value": "ملف هوية المشروع وقواعد العمل (65 سطر) - يُقرأ تلقائياً من الذاكرة الدلالية ويحدد قواعد التعامل مع المشروع",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781508420159,
+    "accessCount": 2
+  },
+  {
+    "key": "PROJECT_MEMORY.md",
+    "value": "ملف ذاكرة المشروع الرئيسي يحتوي على 892 سطر، يُعتبر 'DNA' المشروع ويُقرأ من قبل أي وكيل AI لفهم السياق والقرارات السابقة",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781508420158,
+    "accessCount": 0
+  },
+  {
+    "key": ".quantum_rules",
+    "value": "يوجد مجلد .quantum/ يحتوي على rules.md (1.3KB) يحدد قواعد المشروع المخصصة للوكلاء",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781448309665,
+    "accessCount": 0
+  },
+  {
+    "key": "user_communication_style",
+    "value": "المستخدم يفضل الأسلوب التلميحي ويطلب من المساعد 'ربط الكلام ببعض' لاكتشاف المعنى الضمني",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781448309665,
+    "accessCount": 0
+  },
+  {
+    "key": "no_verification_for_greetings",
+    "value": "When the user only sends a greeting (e.g., 'hi', 'اهلا', 'مرحبا'), do not treat it as an implementation task and do not provide a task-completion verification checklist. A simple greeting response is sufficient.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781450387517,
+    "accessCount": 4
+  },
+  {
+    "key": "avoid_false_task_claims",
+    "value": "Do not imply that files were read, commands were run, tests were performed, or a task was completed unless an actual substantive task was requested and those actions really occurred.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781450387520,
+    "accessCount": 5
+  },
+  {
+    "key": "skeptical_self_check_scope",
+    "value": "The skeptical self-check should only be applied before marking a real task as complete, not after casual greetings or messages with no implementation/verification requirement.",
+    "importance": "medium",
+    "category": "pattern",
+    "timestamp": 1781450387521,
+    "accessCount": 0
+  },
+  {
+    "key": "التواصل بالعربية",
+    "value": "المستخدم يتواصل بالعربية ويفضل على الأرجح الردود العربية المختصرة والمباشرة.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781453848800,
+    "accessCount": 0
+  },
+  {
+    "key": "طلب قراءة المشروع",
+    "value": "المستخدم طلب قراءة/فحص المشروع الحالي قبل تحديد المطلوب، لكن لم يتم توفير تفاصيل أو نتائج فعلية عن المشروع في المحادثة.",
+    "importance": "low",
+    "category": "general",
+    "timestamp": 1781453848800,
+    "accessCount": 0
+  },
+  {
+    "key": "ملفات الذاكرة الدلالية",
+    "value": "يحتوي على PROJECT_MEMORY.md (892 سطر) و AGENTS.md (65 سطر) كملفات هوية وداكرة للمشروع، تُقرأ تلقائياً من قبل الوكلاء الذكيين",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1781454513351,
+    "accessCount": 1
+  },
+  {
+    "key": "تفضيل اللغة",
+    "value": "المستخدم يفضل التواصل باللغة العربية، والردود يجب أن تكون بالعربية",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781508420160,
+    "accessCount": 0
+  },
+  {
+    "key": "تفضيل قراءة المشروع",
+    "value": "المستخدم يطلب من المساعد قراءة وفهم المشروع بالكامل قبل البدء بالعمل، باستخدام أدوات list_dir و view_file",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781454513353,
+    "accessCount": 2
+  },
+  {
+    "key": "طلب فهم المشروع",
+    "value": "المستخدم طلب فحص المشروع بالكامل وفهمه ثم شرحه له.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781508213620,
+    "accessCount": 1
+  },
+  {
+    "key": "project_context_quantum_ide",
+    "value": "المشروع أو البيئة التي يستخدمها المستخدم مرتبطة بـ Quantum IDE.",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1781532280983,
+    "accessCount": 0
+  },
+  {
+    "key": "user_language_preference",
+    "value": "المستخدم يكتب بالعربية عامية، ويفضل الردود بالعربية.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781532280985,
+    "accessCount": 0
+  },
+  {
+    "key": "cloudflare_free_models_task",
+    "value": "المستخدم طلب استخدام ميزة المتصفح لفتح موقع Cloudflare وجلب أسماء كل النماذج المجانية المتاحة.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781532280986,
+    "accessCount": 0
+  },
+  {
+    "key": "cloudflare_models_config_file",
+    "value": "الكودبيس يحتوي على ملف server/config/models.config.js يبدو أنه يتضمن إعدادات متعلقة بـ Cloudflare، وتم العثور على 3 نتائج بحث مرتبطة.",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1781532280986,
+    "accessCount": 2
+  },
+  {
+    "key": "user_request_browser_testing",
+    "value": "المستخدم يطلب من المساعد فتح المتصفح لتجربة الملفات ومعاينتها قبل اقتراح الإصلاحات.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781547390964,
+    "accessCount": 0
+  },
+  {
+    "key": "project_main_file",
+    "value": "الملف النشط الذي يتم العمل عليه وتجربته وإصلاحه هو /home/moustafa/تجارب/New folder (7)/index.html",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781547666745,
+    "accessCount": 3
+  },
+  {
+    "key": "project_language_rtl",
+    "value": "المشروع مصمم باللغة العربية وباتجاه من اليمين إلى اليسار (lang=\"ar\" dir=\"rtl\")",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1781547666747,
+    "accessCount": 0
+  },
+  {
+    "key": "ملف المشروع الرئيسي",
+    "value": "المشروع عبارة عن ملف `index.html` موجود في المسار `/home/moustafa/تجارب/New folder (7)/index.html`",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781548191625,
+    "accessCount": 0
+  },
+  {
+    "key": "نوع الصفحة",
+    "value": "الصفحة هي Landing Page عربية تحتوي على: هيدر بتنقل وقائمة منسدلة، قسم Hero رئيسي، قسم Tabs، قسم Features، قسم FAQ (Accordion)، وزر قائمة موبايل",
+    "importance": "high",
+    "category": "project context",
+    "timestamp": 1781548191626,
+    "accessCount": 0
+  },
+  {
+    "key": "طريقة العمل المطلوبة",
+    "value": "المستخدم يريد فتح المتصفح وتجربة الملف مباشرة، ثم تحليله لاقتراح التحسينات والإضافات اللازمة للإصلاح والتطوير",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781548191627,
+    "accessCount": 0
+  },
+  {
+    "key": "لغة الواجهة",
+    "value": "الصفحة باللغة العربية (`lang=\"ar\"`) وتحتاج مراعاة الاتجاه RTL في أي تعديلات مستقبلية",
+    "importance": "medium",
+    "category": "project context",
+    "timestamp": 1781548191627,
+    "accessCount": 0
+  },
+  {
+    "key": "مشكلة تنفيذ الأدوات",
+    "value": "حدثت مشكلة 'Auto-recovered leaked tool calls' أثناء محاولة قراءة الملف وتشغيله، مما يعني قد تحتاج المحادثة المستقبلية لتأكيد تنفيذ الأوامر بشكل صريح",
+    "importance": "medium",
+    "category": "bug",
+    "timestamp": 1781548191628,
+    "accessCount": 3
+  },
+  {
+    "key": "مسار ملف المشروع",
+    "value": "الملف قيد العمل هو `/home/moustafa/تجارب/New folder (7)/index.html`، ويحتوي على 572 سطر.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781548260942,
+    "accessCount": 0
+  },
+  {
+    "key": "نوع الصفحة واللغة",
+    "value": "الصفحة هي Landing Page عربية بتصميم بسيط ونظيف، وتستخدم اللغة العربية (RTL).",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781548260943,
+    "accessCount": 0
+  },
+  {
+    "key": "مكونات الصفحة الرئيسية",
+    "value": "تتضمن الصفحة: هيدر ثابت مع شعار وقائمة تنقل وقائمة منسدلة (Dropdown) وزر CTA، قسم Hero رئيسي، قسم Tabs، قسم Features، قسم FAQ (Accordion)، وزر قائمة موبايل.",
+    "importance": "medium",
+    "category": "architecture",
+    "timestamp": 1781548260944,
+    "accessCount": 0
+  },
+  {
+    "key": "هدف المستخدم",
+    "value": "المستخدم يريد فتح/تحليل ملف index.html الحالي واقتراح التحسينات أو الإضافات اللازمة لإصلاحه وتطويره.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781548271070,
+    "accessCount": 0
+  },
+  {
+    "key": "مشكلة استدعاءات الأدوات",
+    "value": "حدثت استدعاءات أدوات مسربة (leaked tool calls) تم استعادتها تلقائياً، مما يشير إلى ضرورة التأكد من تنفيذ الأدوات بشكل صحيح دون تسريبها في ردود النص.",
+    "importance": "medium",
+    "category": "bug",
+    "timestamp": 1781548260945,
+    "accessCount": 1
+  },
+  {
+    "key": "مسار ملف index.html",
+    "value": "الملف المطلوب تحليله موجود في المسار: /home/moustafa/تجارب/New folder (7)/index.html",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781548271068,
+    "accessCount": 0
+  },
+  {
+    "key": "نوع المشروع",
+    "value": "الملف عبارة عن Landing Page عربية بتصميم بسيط ونظيف.",
+    "importance": "high",
+    "category": "project context",
+    "timestamp": 1781548271069,
+    "accessCount": 0
+  },
+  {
+    "key": "أقسام الصفحة",
+    "value": "تحتوي الصفحة على: هيدر ثابت مع شعار وقائمة تنقل وقائمة منسدلة وزر CTA، قسم Hero رئيسي، قسم Tabs، قسم Features، قسم FAQ (Accordion)، وزر قائمة موبايل.",
+    "importance": "medium",
+    "category": "architecture",
+    "timestamp": 1781548271069,
+    "accessCount": 0
+  },
+  {
+    "key": "لغة الصفحة",
+    "value": "الصفحة باللغة العربية (lang='ar') وتحتاج مراعاة الاتجاه من اليمين لليسار.",
+    "importance": "medium",
+    "category": "project context",
+    "timestamp": 1781548271071,
+    "accessCount": 0
+  }
+]

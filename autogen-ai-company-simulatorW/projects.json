@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "AI E-Commerce Platform",
+        "status": "active",
+        "progress": 75,
+        "tasks": 24,
+        "completed": 18,
+        "lastUpdated": "2h ago",
+        "color": "#6366f1"
+    },
+    {
+        "id": 2,
+        "name": "Crypto Trading Bot",
+        "status": "review",
+        "progress": 90,
+        "tasks": 15,
+        "completed": 13,
+        "lastUpdated": "5h ago",
+        "color": "#10b981"
+    }
+]

@@ -1,0 +1,41 @@
+{
+  "id": "session_1773840366523_l1u6z0",
+  "title": "يسطا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773840374320_user",
+        "role": "user",
+        "content": "يسطا",
+        "timestamp": 1773840374320
+      },
+      {
+        "id": "msg_1773840374320_assistant",
+        "role": "assistant",
+        "content": "أهلاً يسطا! 😎\n\nإزيك؟ عايزني أساعدك في إيه النهاردة؟\n\n- تعديل كود؟ 🛠️\n- تشرحلك حاجة؟ 📚\n- تبني feature جديدة؟ 🚀\n- تحل مشكلة؟ 🐛\n\nقولي عايز إيه وأنا جاهز 💪",
+        "timestamp": 1773840374320
+      },
+      {
+        "id": "msg_1773840414676_user",
+        "role": "user",
+        "content": "ابحث في المشروع عن اكبر ملف موجود",
+        "timestamp": 1773840414676
+      },
+      {
+        "id": "msg_1773840414676_assistant",
+        "role": "assistant",
+        "content": "سأبحث عن أكبر الملفات في المشروع حسب الحجم الفعلي:\n\n<cmd>find . -type f -not -path \"./node_modules/*\" -not -path \"./.git/*\" -not -path \"./release/*\" -exec du -h {} + | sort -rh | head -20</cmd>",
+        "timestamp": 1773840414676
+      }
+    ]
+  },
+  "createdAt": 1773840374320,
+  "updatedAt": 1773840414676,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

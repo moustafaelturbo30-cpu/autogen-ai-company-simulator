@@ -1,0 +1,29 @@
+{
+  "id": "session_1778954328637_evdyl9",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1778954331866_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1778954331866
+      },
+      {
+        "id": "msg_1778954331866_assistant",
+        "role": "assistant",
+        "content": "أهلاً بك! كيف يمكنني مساعدتك في برمجة مشروعك اليوم؟ أنا جاهز للعمل على أي ملفات أو ميزات جديدة تطلبها.",
+        "timestamp": 1778954331866
+      }
+    ]
+  },
+  "createdAt": 1778954331866,
+  "updatedAt": 1778954331866,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

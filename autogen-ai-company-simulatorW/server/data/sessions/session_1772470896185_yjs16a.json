@@ -1,0 +1,41 @@
+{
+  "id": "session_1772470896185_yjs16a",
+  "title": "شغل امر cmd يعرفني النماذج الي...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1772470924157_user",
+        "role": "user",
+        "content": "شغل امر cmd يعرفني النماذج الي موجوده عندي من ollama ",
+        "timestamp": 1772470924157
+      },
+      {
+        "id": "msg_1772470924157_assistant",
+        "role": "assistant",
+        "content": "<cmd>ollama list</cmd>",
+        "timestamp": 1772470924157
+      },
+      {
+        "id": "msg_1772471038945_user",
+        "role": "user",
+        "content": "[TERMINAL_RESULT command=\"ollama list\" exitCode=\"0\" success=\"true\"]\nNAME                    ID              SIZE    MODIFIED    \nqwen3.5:cloud           a7bf6f7891c3    -       7 days ago     \nglm-5:cloud             c313cd065935    -       7 days ago     \nglm-4.7:cloud           023608864819    -       3 weeks ago    \ngpt-3.5-turbo:latest    6d1c3246c608    -       3 weeks ago    \nkimi-k2.5:cloud         6d1c3246c608    -       3 weeks ago\n[/TERMINAL_RESULT]\nاستمر في العمل بناءً على نتيجة الأمر أعلاه.",
+        "timestamp": 1772471038945
+      },
+      {
+        "id": "msg_1772471038947_assistant",
+        "role": "assistant",
+        "content": "عندك **5 نماذج** في Ollama:\n\n| النموذج | ID | آخر تعديل |\n|---------|-----|-----------|\n| `qwen3.5:cloud` | a7bf6f7891c3 | 7 أيام |\n| `glm-5:cloud` | c313cd065935 | 7 أيام |\n| `glm-4.7:cloud` | 023608864819 | 3 أسابيع |\n| `gpt-3.5-turbo:latest` | 6d1c3246c608 | - |\n| `kimi-k2.5:cloud` | 6d1c3246c608 | - |\n\n💡 **ملاحظة**: كل النماذج عندها `SIZE = -`، يعني إما:\n- نماذج سحابية (cloud) بتتصل بـ API خارجي\n- أو محتاجة تتحمل/تُسحب محلياً\n\nلو عايز تُحمّل نموذج محلي (زي `llama3` مثلاً):\n```bash\nollama pull llama3\n```\n\nأو لو عايز تشوف تفاصيل نموذج معين:\n```bash\nollama show qwen3.5:cloud\n```",
+        "timestamp": 1772471038947
+      }
+    ]
+  },
+  "createdAt": 1772470924157,
+  "updatedAt": 1772471038947,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "session_1771510937601_d7r0br",
+  "title": "يسطا ايه هو ANTIGRAVITY IDE وش...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1771511014564_user",
+        "role": "user",
+        "content": "يسطا ايه هو ANTIGRAVITY IDE وشغال ازاي؟؟ وايه هي الشركه الي صممته",
+        "timestamp": 1771511014564
+      },
+      {
+        "id": "msg_1771511014564_assistant",
+        "role": "assistant",
+        "content": "# 🚀 Antigravity IDE - بيئة التطوير الثورية من Google\n\n---\n\n## 🏢 الشركة المصممة\n\n**Google** هي من طورت وأطلقت Antigravity IDE، بالتزامن مع إصدار نموذج الذكاء الاصطناعي **Gemini 3 Pro**.\n\n---\n\n## 🤔 ما هو Antigravity IDE؟\n\nهو **بيئة تطوير متكاملة (IDE) من الجيل الجديد** مبني على أساس **Visual Studio Code** من Microsoft، لكن مع دمج عميق للذكاء الاصطناعي.\n\n### الفكرة الأساسية:\n> **\"من كاتب كود إلى موجه لوكلاء الذكاء الاصطناعي\"**\n> \n> بدلاً من أن تكتب الكود سطرًا بسطر، أنت الآن تُوجه وكلاء AI يقومون بالبرمجة نيابةً عنك.\n\n---\n\n## ⚙️ كيف يعمل؟\n\n```\n┌─────────────────────────────────────────────────────────┐\n│                  Antigravity IDE                        │\n├─────────────────────────────────────────────────────────┤\n│                                                         │\n│   ┌─────────────┐    ┌─────────────┐    ┌───────────┐  │\n│   │  المطور     │───▶│  Gemini 3   │───▶│   الكود   │  │\n│   │ (الموجه)    │    │  Pro Agent  │    │  المُنتج  │  │\n│   └─────────────┘    └─────────────┘    └───────────┘  │\n│         │                   │                          │\n│         ▼                   ▼                          │\n│   أوامر باللغة        تحليل + كتابة                    │\n│   الطبيعية            + اختبار + تحسين                 │\n│                                                         │\n└─────────────────────────────────────────────────────────┘\n```\n\n### الميزات الرئيسية:\n\n| الميزة | الوصف |\n|--------|-------|\n| 🤖 **AI Agents** | وكلاء ذكيين يكتبون الكود تلقائياً |\n| 💬 **Natural Language Programming** | اكتب ما تريد باللغة الطبيعية |\n| 🔄 **Auto-Refactoring** | إعادة هيكلة تلقائية للكود |\n| 🧪 **Auto-Testing** | إنشاء اختبارات تلقائية |\n| 🎯 **Context-Aware** | فهم سياق المشروع كاملاً |\n\n---\n\n## 📥 التثبيت والتشغيل\n\n```bash\n# تحميل من الموقع الرسمي\n# https://antigravityide.org/\n\n# أو عبر terminal (إذا كان متاحاً)\nnpm install -g antigravity-ide\n\n# تشغيل\nantigravity\n```\n\n---\n\n## 🔗 المصادر\n\n- [الموقع الرسمي](https://antigravityide.org/)\n- [Google Codelabs - دليل البدء](https://codelabs.developers.google.com/getting-started-google-antigravity?hl=ar)\n- [مقال YallaStart-Up](https://yallastart-up.com/google-antigravity-منصة-جوجل-الثورية-التي-تُعيد-تع/)\n- [مقال Medium](https://arpitkulsh.medium.com/antigravity-ide-and-the-future-of-development-from-coding-to-orchestrating-ai-agents-46771d06dc68)\n\n---\n\n## 💡 الخلاصة\n\n> **Antigravity IDE** هو محاولة من Google لإعادة تعريف البرمجة نفسها - من \"كتابة كود\" إلى \"توجيه ذكاء اصطناعي\". مبني على VS Code لكن مع قوة Gemini 3 Pro المدمجة.\n\nهل تريد مني أعمل لك demo بسيط لكيفية تفاعل المطور مع هذا النوع من IDEs؟ 🚀",
+        "timestamp": 1771511014564
+      }
+    ]
+  },
+  "createdAt": 1771511014564,
+  "updatedAt": 1771511014564,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

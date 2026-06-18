@@ -1,0 +1,93 @@
+{
+  "nodes": {},
+  "edges": {},
+  "patterns": {},
+  "successes": [],
+  "failures": [
+    {
+      "id": "failure_1764789611212_2699d7fe",
+      "timestamp": 1764789611212,
+      "error": "Missing parameter name at index 40: /api/project/:sessionId/file/:filepath(*); visit https://git.new/pathToRegexpError for info",
+      "context": {
+        "type": "uncaughtException",
+        "critical": true
+      },
+      "stack": "TypeError: Missing parameter name at index 40: /api/project/:sessionId/file/:filepath(*); visit https://git.new/pathToRegexpError for info\n    at name (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:96:19)\n    at parse (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:113:68)\n    at pathToRegexp (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:267:58)\n    at Object.match (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:237:30)\n    at matcher (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\router\\lib\\layer.js:86:23)\n    at new Layer (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\router\\lib\\layer.js:93:62)\n    at Function.route (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\router\\index.js:428:17)\n    at Function.route (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\express\\lib\\application.js:257:22)\n    at app.<computed> [as get] (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\express\\lib\\application.js:478:22)\n    at file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:23219:5",
+      "prevention": "تحقق من أنواع البيانات قبل العمليات"
+    },
+    {
+      "id": "failure_1764789753449_413e0382",
+      "timestamp": 1764789753449,
+      "error": "Missing parameter name at index 30: /api/project/:sessionId/file/*; visit https://git.new/pathToRegexpError for info",
+      "context": {
+        "type": "uncaughtException",
+        "critical": true
+      },
+      "stack": "TypeError: Missing parameter name at index 30: /api/project/:sessionId/file/*; visit https://git.new/pathToRegexpError for info\n    at name (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:96:19)\n    at parse (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:113:68)\n    at pathToRegexp (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:267:58)\n    at Object.match (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\path-to-regexp\\dist\\index.js:237:30)\n    at matcher (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\router\\lib\\layer.js:86:23)\n    at new Layer (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\router\\lib\\layer.js:93:62)\n    at Function.route (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\router\\index.js:428:17)\n    at Function.route (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\express\\lib\\application.js:257:22)\n    at app.<computed> [as get] (C:\\Users\\11\\OneDrive\\Desktop\\autogen-ai-company-simulatorW\\node_modules\\express\\lib\\application.js:478:22)\n    at file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:23219:5",
+      "prevention": "تحقق من أنواع البيانات قبل العمليات"
+    },
+    {
+      "id": "failure_1765190052100_babec8df",
+      "timestamp": 1765190052100,
+      "error": "Ollama API error (404): {\"error\":\"model 'llama3.2' not found\"}",
+      "context": {
+        "request": "قم بإنشاء لعبة 2D كاملة باسم Nightfall: Tiny Survivor وفق المواصفات التالية:\n\nCore Gameplay\n\nلعبة بقاء 2D Top-Down.\n\nاللاعب يحاول النجاة من هجمات الوحوش الليلية.\n\nالنهار مخصص لجمع الموارد والبناء.\n\nال",
+        "sessionId": "session_1765190025590_8rg4t8tht"
+      },
+      "stack": "Error: Ollama API error (404): {\"error\":\"model 'llama3.2' not found\"}\n    at chatWithModel (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:272:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async SmartBuilderV2.buildSimpleHtmlProject (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:10706:21)\n    at async SmartBuilderV2.buildSingleAgent (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:10666:14)\n    at async UltimateBuildPipeline.executeDirectBuild (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:13756:22)\n    at async UltimateBuildPipeline.execute (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:13511:25)",
+      "prevention": "أضف معالجة أخطاء شاملة"
+    },
+    {
+      "id": "failure_1765569500708_d518c948",
+      "timestamp": 1765569500708,
+      "error": "upload is not defined",
+      "context": {
+        "type": "uncaughtException",
+        "critical": true
+      },
+      "stack": "ReferenceError: upload is not defined\n    at file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:23586:44",
+      "prevention": "تأكد من تعريف جميع المتغيرات قبل استخدامها"
+    },
+    {
+      "id": "failure_1766131505173_e29ea6cf",
+      "timestamp": 1766131505174,
+      "error": "fetch failed",
+      "context": {
+        "request": "ابني مشروع آلة حاسبة",
+        "sessionId": "general"
+      },
+      "stack": "TypeError: fetch failed\n    at node:internal/deps/undici/undici:13510:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async chatWithModel (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:270:24)\n    at async SmartBuilderV2.buildSimpleHtmlProject (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:10822:21)\n    at async SmartBuilderV2.buildSingleAgent (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:10789:14)\n    at async UltimateBuildPipeline.executeDirectBuild (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:13896:22)\n    at async UltimateBuildPipeline.execute (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:13651:25)",
+      "prevention": "تحقق من أنواع البيانات قبل العمليات"
+    }
+  ],
+  "predictions": {},
+  "wisdom": {
+    "uncaughtException": {
+      "successes": 0,
+      "failures": 3,
+      "bestPractices": [],
+      "avoidPatterns": [
+        "Missing parameter name at index 40: /api/project/:sessionId/file/:filepath(*); visit https://git.new/pathToRegexpError for info",
+        "Missing parameter name at index 30: /api/project/:sessionId/file/*; visit https://git.new/pathToRegexpError for info",
+        "upload is not defined"
+      ],
+      "recommendations": [
+        "⚠️ تجنب: Missing parameter name at index 40: /api/project/:sessionId/file/:filepath(*); visit https://git.new/pathToRegexpError for info"
+      ]
+    },
+    "general": {
+      "successes": 0,
+      "failures": 2,
+      "bestPractices": [],
+      "avoidPatterns": [
+        "Ollama API error (404): {\"error\":\"model 'llama3.2' not found\"}",
+        "fetch failed"
+      ],
+      "recommendations": [
+        "⚠️ تجنب: Ollama API error (404): {\"error\":\"model 'llama3.2' not found\"}"
+      ]
+    }
+  },
+  "created": 1764706588366,
+  "version": "5.0.0-ultimate-legendary"
+}

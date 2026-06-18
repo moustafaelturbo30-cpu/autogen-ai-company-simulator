@@ -1,0 +1,53 @@
+{
+  "id": "session_1773852338027_ppfh8y",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773852342386_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1773852342386
+      },
+      {
+        "id": "msg_1773852342386_assistant",
+        "role": "assistant",
+        "content": "أهلاً! كيف أقدر أساعدك؟",
+        "timestamp": 1773852342386
+      },
+      {
+        "id": "msg_1773852396659_user",
+        "role": "user",
+        "content": "المشروع الي قدامك كبيير؟",
+        "timestamp": 1773852396659
+      },
+      {
+        "id": "msg_1773852396659_assistant",
+        "role": "assistant",
+        "content": "أيوه، المشروع كبير جداً.\n\n**حجمه تقريباً:**\n- فيه **VS Code كامل** (مجلد `code-server/` — ده مشروع ضخم بحد ذاته)\n- **سيرفر Node.js** كامل (مجلد `server/`)\n- **واجهة React + Vite** (مجلدات `src/` و `components/`)\n- **تطبيق Electron** (مجلد `electron/`)\n- **Extension خاص** (مجلد `extensions/quantum-ai-chat/`)\n\nيبدو أن ده مشروع **Quantum AI** — عبارة عن بيئة تطوير متكاملة (IDE) مبنية على VS Code مع إضافات ذكاء اصطناعي مدمجة.\n\nتحتاج تشتغل على جزء معين؟ ولا عايز تعرف حاجة عامة عن المشروع؟",
+        "timestamp": 1773852396659
+      },
+      {
+        "id": "msg_1773852430654_user",
+        "role": "user",
+        "content": "طيب بقولك ابحث عن اكبر ملف فيه",
+        "timestamp": 1773852430654
+      },
+      {
+        "id": "msg_1773852430654_assistant",
+        "role": "assistant",
+        "content": "<cmd>find . -type f -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" | xargs wc -l 2>/dev/null | sort -rn | head -20</cmd>",
+        "timestamp": 1773852430654
+      }
+    ]
+  },
+  "createdAt": 1773852342386,
+  "updatedAt": 1773852430654,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

@@ -1,0 +1,236 @@
+// server/tools/implementations/FindByNameTool.js
+// ═══════════════════════════════════════════════════════════════════
+// 📂 FIND BY NAME TOOL — Find files/directories by name or glob
+// Pure Node.js implementation — no shell, no platform dependency
+// ═══════════════════════════════════════════════════════════════════
+
+import path from 'path';
+import { readdir, stat } from 'fs/promises';
+import { BaseTool } from '../BaseTool.js';
+
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Directories that are never worth searching inside. */
+const SKIP_DIRS = new Set([
+	'node_modules', '.git', 'dist', 'build',
+	'.next', '.nuxt', 'coverage', '.cache',
+]);
+
+/** Maximum number of results returned to keep output manageable. */
+const MAX_RESULTS = 30;
+
+/** Allowed values for the `type` parameter. */
+const VALID_TYPES = new Set(['f', 'd', '']);
+
+// ─────────────────────────────────────────────────────────────────────────────
+
+export class FindByNameTool extends BaseTool {
+
+	constructor() {
+		super({
+			name: 'find_by_name',
+			description:
+				'Find files and directories by name or glob pattern. ' +
+				'⚠️ Use this INSTEAD of bash `find`. ' +
+				'Use when looking for a specific file without knowing its exact path. ' +
+				'For understanding structure, use `list_dir`. ' +
+				'For searching file CONTENTS, use `grep_search`.',
+			category: 'search',
+			capability: 'Fast file/directory discovery by name or glob.',
+			whenToUse:
+				'Use when the user names a file/component/config but the exact path is unknown.',
+			whenNotToUse:
+				'Do not use for reading contents or understanding nearby structure.',
+			parameters: {
+				type: 'object',
+				required: ['name'],
+				properties: {
+					name: {
+						type: 'string',
+						description: 'File name or glob pattern to search for (e.g., "App.tsx", "*.config.js").',
+					},
+					path: {
+						type: 'string',
+						description: 'Directory to search in (default: project root ".").',
+					},
+					type: {
+						type: 'string',
+						description: '"f" for files only, "d" for directories only. Omit for both.',
+					},
+				},
+			},
+			examples: [
+				'<tool_call name="find_by_name"> { "name": "App.tsx" } </tool_call>',
+				'<tool_call name="find_by_name"> { "name": "*.config.js" } </tool_call>',
+				'<tool_call name="find_by_name"> { "name": "components", "type": "d" } </tool_call>',
+			],
+		});
+	}
+
+	// ─────────────────────────────────────────────────────────────────────────
+	// 🔧 Private Helpers
+	// ─────────────────────────────────────────────────────────────────────────
+
+	/**
+	 * Convert a glob pattern into a RegExp.
+	 * Supports `*` (any chars except `/`) and `?` (single char except `/`).
+	 *
+	 * @param {string} pattern
+	 * @returns {RegExp}
+	 */
+	_globToRegex(pattern) {
+		const escaped = pattern
+			.replace(/[.+^${}()|[\]\\]/g, '\\$&') // escape regex specials
+			.replace(/\*/g, '[^/\\\\]*')            // * → any non-separator chars
+			.replace(/\?/g, '[^/\\\\]');             // ? → single non-separator char
+		return new RegExp(`^${escaped}$`, 'i');
+	}
+
+	/**
+	 * Recursively walk `dir` and collect entries that match `nameRegex`.
+	 * Stops collecting once `MAX_RESULTS` is reached.
+	 *
+	 * @param {string}  dir
+	 * @param {RegExp}  nameRegex  - Compiled pattern from `_globToRegex`
+	 * @param {'f'|'d'|''} typeFilter
+	 * @param {string[]} results   - Accumulator (mutated in place)
+	 * @returns {Promise<void>}
+	 */
+	async _walk(dir, nameRegex, typeFilter, results) {
+		if (results.length >= MAX_RESULTS) return;
+
+		let entries;
+		try {
+			entries = await readdir(dir, { withFileTypes: true });
+		} catch {
+			// Permission denied or unreadable directory — skip silently
+			return;
+		}
+
+		for (const entry of entries) {
+			if (results.length >= MAX_RESULTS) break;
+
+			// Skip noisy/irrelevant directories
+			if (entry.isDirectory() && SKIP_DIRS.has(entry.name)) continue;
+
+			const fullPath = path.join(dir, entry.name);
+			const isDir = entry.isDirectory();
+			const isFile = entry.isFile();
+
+			// Apply type filter
+			const matchesType =
+				typeFilter === 'f' ? isFile :
+					typeFilter === 'd' ? isDir :
+                /* both */          (isFile || isDir);
+
+			if (matchesType && nameRegex.test(entry.name)) {
+				results.push(fullPath);
+			}
+
+			// Recurse into subdirectories regardless of whether the dir itself matched
+			if (isDir) {
+				await this._walk(fullPath, nameRegex, typeFilter, results);
+			}
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────────────────────
+	// ⚙️ Core Execute
+	// ─────────────────────────────────────────────────────────────────────────
+
+	async execute(params, context) {
+		// ── Resolve search name (normalize common LLM param variants) ──
+		const searchName = (
+			params.name ||
+			params.query ||
+			params.file ||
+			params.fileName ||
+			params.search ||
+			''
+		).trim();
+
+		if (!searchName) {
+			return {
+				success: false,
+				output: 'Missing "name" parameter. Provide a file name or glob pattern to search for.',
+			};
+		}
+
+		// ── Validate type filter ──
+		const typeFilter = (params.type || '').trim().toLowerCase();
+		if (!VALID_TYPES.has(typeFilter)) {
+			return {
+				success: false,
+				output: `Invalid "type" value "${params.type}". Use "f" (files), "d" (directories), or omit.`,
+			};
+		}
+
+		// ── Resolve search root ──
+		const workspaceDir = context.workspacePath || process.cwd();
+		const searchRoot = path.resolve(
+			workspaceDir,
+			params.path ? params.path : '.'
+		);
+
+		// Guard against searching outside the workspace
+		if (!searchRoot.startsWith(workspaceDir)) {
+			return {
+				success: false,
+				output: `Search path "${params.path}" resolves outside the workspace. Use a relative path.`,
+			};
+		}
+
+		// ── Verify the search root exists ──
+		try {
+			const rootStat = await stat(searchRoot);
+			if (!rootStat.isDirectory()) {
+				return {
+					success: false,
+					output: `"${params.path}" is not a directory.`,
+				};
+			}
+		} catch {
+			return {
+				success: false,
+				output: `Search directory not found: "${params.path}".`,
+			};
+		}
+
+		// ── Walk and collect matches ──
+		const nameRegex = this._globToRegex(searchName);
+		const results = [];
+		await this._walk(searchRoot, nameRegex, typeFilter, results);
+
+		// Make paths relative to workspace for cleaner output
+		const relativePaths = results.map(p => path.relative(workspaceDir, p));
+
+		// ── Emit UI activity event ──
+		if (context.sendSSE) {
+			context.sendSSE({
+				type: 'agent_searched',
+				agentId: context.agentId,
+				agentName: context.agentName,
+				query: searchName,
+				resultsCount: relativePaths.length,
+				label: `Found ${searchName}`,
+			});
+		}
+
+		if (relativePaths.length === 0) {
+			return {
+				success: true,
+				output: `No files found matching "${searchName}".`,
+			};
+		}
+
+		const typeLabel = typeFilter === 'f' ? 'file' : typeFilter === 'd' ? 'director' : 'entr';
+		const pluralSuffix = relativePaths.length === 1 ? 'y' : 'ies';
+		const header = `📂 Found ${relativePaths.length} ${typeLabel}${pluralSuffix === 'ies' && typeLabel.endsWith('entr') ? 'entries' : pluralSuffix} matching "${searchName}"` +
+			(relativePaths.length === MAX_RESULTS ? ` (capped at ${MAX_RESULTS})` : '') +
+			':\n';
+
+		const body = relativePaths.map(r => `  📄 ${r}`).join('\n');
+
+		return { success: true, output: header + '\n' + body };
+	}
+}

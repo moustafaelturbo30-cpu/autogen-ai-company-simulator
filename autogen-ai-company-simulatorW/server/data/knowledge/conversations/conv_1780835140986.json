@@ -1,0 +1,23 @@
+{
+  "id": "conv_1780835140986",
+  "sessionId": "session_1780834823042_onpilc",
+  "title": "can you use your Browser and open it?",
+  "summary": "تم التحقق من عملها بنجاح عبر المتصفح",
+  "keywords": [
+    "html",
+    "css",
+    "لوحة",
+    "dashboard",
+    "api",
+    "تصميم",
+    "واجهة"
+  ],
+  "agents": [],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [],
+  "createdAt": "2026-06-07T12:25:40.987Z",
+  "metadata": {
+    "agentId": "genius"
+  }
+}

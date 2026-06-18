@@ -1,0 +1,114 @@
+[
+  {
+    "key": "conv_session_1778919953477_3xxkgv",
+    "value": "Conversation: هذا الملف ايه؟ (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1778920012254,
+    "accessCount": 7
+  },
+  {
+    "key": "conv_session_1778952748089_xn67if",
+    "value": "Conversation: https://docs.ollama.com/integrations/claude-code\nف... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779010372691,
+    "accessCount": 4
+  },
+  {
+    "key": "bug_1779010372691_0",
+    "value": "اللي في صفحة الـ Login\"، وهو ينفذها على جهازك في البيت",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779010372691,
+    "accessCount": 3
+  },
+  {
+    "key": "conv_session_1779020722680_0ufjxv",
+    "value": "Conversation: انا عايزك تعمل خطة الاول تشرح هتعمل ايه (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779021013968,
+    "accessCount": 1
+  },
+  {
+    "key": "decision_1779270921596_0",
+    "value": "`run_command`",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1779270921596,
+    "accessCount": 3
+  },
+  {
+    "key": "decision_1779270921596_1",
+    "value": "12 specialized agents",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1779270921596,
+    "accessCount": 3
+  },
+  {
+    "key": "conv_session_1779270848105_d5yx9c",
+    "value": "Conversation: طيب في ملف انا شرحت فيه مين انا واسمي والتعب الي و... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779270921596,
+    "accessCount": 4
+  },
+  {
+    "key": "project_memory_impact",
+    "value": "يحتوي المشروع على ملف `PROJECT_MEMORY.md` كجزء من البناء الأساسي. يشدد المستخدم على أن أي تعديل في ملفات المشروع أو الذاكرة يؤثر بشكل مباشر على توجيهات المساعد، تفكيره، وصلاحياته داخل بيئة العمل.",
+    "importance": "high",
+    "category": "project_context",
+    "timestamp": 1779648815334,
+    "accessCount": 6
+  },
+  {
+    "key": "conv_session_1779646440106_w3bn0s",
+    "value": "Conversation: يسطا هو انت غبي؟؟ امال الملفات والبناء الي قدامك د... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779648815343,
+    "accessCount": 4
+  },
+  {
+    "key": "bug_1781355465784_0",
+    "value": "with your internet search tool",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781355465784,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781355465784_1",
+    "value": "\"تشتت الذاكرة\" (Context Exhaustion) في المهام الطويلة؛ Claude Code بيحلها بتقسيم",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781355465784,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781355465784_2",
+    "value": "بتتصلح قبل ما تلمحها بعينك، والشات بيفضل نظيف وسريع",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781355465784,
+    "accessCount": 0
+  },
+  {
+    "key": "files_session_1781355374105_eh91j8",
+    "value": "Files discussed: multi-agent-orchestrator.js, server/systems/multi-agent-orchestrator.js, llm.js, plan.md, task.md, history-compactor.js, app.js",
+    "importance": "low",
+    "category": "context",
+    "timestamp": 1781355465784,
+    "accessCount": 0
+  },
+  {
+    "key": "conv_session_1781355374105_eh91j8",
+    "value": "Conversation: امامك مشروع برمجي ضخم وفيه مشكله وهي في الادوات بت... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1781355465784,
+    "accessCount": 0
+  }
+]

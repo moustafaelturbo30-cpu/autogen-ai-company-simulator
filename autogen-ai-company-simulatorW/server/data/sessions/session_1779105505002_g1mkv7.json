@@ -1,0 +1,23 @@
+{
+  "id": "session_1779105505002_g1mkv7",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779105510478_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779105510478
+      }
+    ]
+  },
+  "createdAt": 1779105510478,
+  "updatedAt": 1779105510478,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

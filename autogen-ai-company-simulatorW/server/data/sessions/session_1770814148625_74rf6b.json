@@ -1,0 +1,55 @@
+{
+  "id": "session_1770814148625_74rf6b",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1770814153985_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1770814153985
+      },
+      {
+        "id": "msg_1770814153985_assistant",
+        "role": "assistant",
+        "content": " أهلاً وسهلاً! 👋\n\nأنا جاهز لمساعدتك في بناء **تطبيقات Full Stack** احترافية (React/Node/TypeScript).\n\n**ماذا تحتاج؟**\n- 🚀 مشروع React + Node.js جديد؟\n- 🛠️ تصحيح خطأ برمجي (Bug Fixing)؟\n- 📦 إضافة ميزة جديدة (Feature)؟\n- 🎨 تحسين UI/UX؟\n\n**فقط أخبرني:**\n1. ما التقنية المستخدمة؟ (React, Next.js, Node, Express...)\n2. ما المشكلة أو الفكرة؟\n\nوأنا سأبني لك كودًا **جاهزًا للإنتاج** مباشرةً! 💻✨",
+        "timestamp": 1770814153985
+      },
+      {
+        "role": "user",
+        "content": "صمم منصه لبيع الاسمنت الحي باسم شركة vortexa صمم الواجهه كامله ومعلومات عن الاسمنت الحي والسعر للطن 9000 جنيه",
+        "timestamp": 1770816417754
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1770816417754
+      },
+      {
+        "role": "user",
+        "content": "هذا رقمي علي واتساب 01090694141 لما حد يطلب يجيلي طلبه والي دخله علي رقمي علي واتساب مباشرة تمام؟؟ وحط معلومات عن هذا الاسمنت وكيف يتكون والبكتيريا الخ",
+        "timestamp": 1770818703011
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1770818703011
+      }
+    ]
+  },
+  "createdAt": 1770814153985,
+  "updatedAt": 1770818703011,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "session_1774037828412_1oj0z9",
+  "title": "هاي...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1774037835774_user",
+        "role": "user",
+        "content": "هاي",
+        "timestamp": 1774037835774
+      },
+      {
+        "id": "msg_1774037835774_assistant",
+        "role": "assistant",
+        "content": "أهلاً! 👋\n\nكيف أقدر أساعدك النهاردة؟",
+        "timestamp": 1774037835774
+      }
+    ]
+  },
+  "createdAt": 1774037835774,
+  "updatedAt": 1774037835774,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

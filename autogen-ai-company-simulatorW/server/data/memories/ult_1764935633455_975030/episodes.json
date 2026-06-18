@@ -1,0 +1,92 @@
+[
+  {
+    "id": "9c16b5db22faaa54",
+    "type": "message",
+    "content": {
+      "content": "اهلا",
+      "role": "user"
+    },
+    "timestamp": 1764935633457,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "629b9352890e8264",
+    "type": "interaction",
+    "content": {
+      "agent": "karim",
+      "user": "اهلا",
+      "response": "<thinking>\nالمستخدم بدأ التحية ببساطة \"اهلا\". لا توجد معلومات إضافية. يجب الرد بتحية ودية، إظهار الترحيب، وربما سؤال كيف يمكنني المساعدة. أستخدم إيموجي خفيف. لا حاجة لحفظ معلومات. ألتزم بأسلوب مختصر.\n</thinking> أهلاً وسهلاً! 😊 كيف أقدر أساعدك اليوم؟"
+    },
+    "timestamp": 1764935642645,
+    "importance": 0.6,
+    "context": null
+  },
+  {
+    "id": "81a8563ac2067396",
+    "type": "pattern_success",
+    "content": {
+      "pattern": "اهلا",
+      "action": "Response generated successfully"
+    },
+    "timestamp": 1764935642646,
+    "importance": 0.4,
+    "context": null
+  },
+  {
+    "id": "9e823f29f6d5a108",
+    "type": "message",
+    "content": {
+      "content": "<thinking>\nالمستخدم بدأ التحية ببساطة \"اهلا\". لا توجد معلومات إضافية. يجب الرد بتحية ودية، إظهار الترحيب، وربما سؤال كيف يمكنني المساعدة. أستخدم إيموجي خفيف. لا حاجة لحفظ معلومات. ألتزم بأسلوب مختصر.\n</thinking> أهلاً وسهلاً! 😊 كيف أقدر أساعدك اليوم؟",
+      "role": "assistant"
+    },
+    "timestamp": 1764935642648,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "4fe51ff27b1bf877",
+    "type": "message",
+    "content": {
+      "content": "قم ببناء موقع لمطعم يعرض فيه الاكلات بسعر شبه حقيقي يعني لا تحط اسعار غريبه وغير واقعيه وكمان المطعم مصري ولكن يقدم اكلات من جميع الدول العربيه يعني اشهر الاكلات فانت ستضع لكل دوله جزء خاص بها مع اسامي اكلها وهكذا اجعل الموقع محاكاة فقط الان وقم انت بتحسين الباقي يعني اضف مميزات من عندك وتفاصيل اكثر",
+      "role": "user"
+    },
+    "timestamp": 1764935657947,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "fce4f05bfb24ab43",
+    "type": "interaction",
+    "content": {
+      "agent": "karim",
+      "user": "اهلا",
+      "response": "<thinking>\nالمستخدم طلب مني بناء نموذج (محاكاة) لموقع مطعم مصري يقدم أكلات من جميع الدول العربية، مع أسعار واقعية، ويريد مني إضافة مميزات وتحسينات.  \nأحتاج أن:\n1. أضع بنية الموقع (الصفحات الأساسية، أقسام القوائم حسب الدول، تفاصيل الأطباق).\n2. أذكر مثال على أسعار معقولة (بدون أرقام غريبة).\n3. أقترح مميزات إضافية تجعل التجربة أفضل (بحث، تصنيف، حجز طاولة، تقييمات، معرض صور، تصميم متجاوب، إلخ).\n4. أرفق كود أساسي (HTML + CSS بسيط) لتوضيح الفكرة، مع ملاحظات يمكن تعديلها لاحقاً.\n5. أستفسر إذا كان لديه تفضيل لتقنية معينة (مثلاً WordPress، React، أو مجرد ملفات ثابتة) حتى أستطيع توجيهه بدقة.\nأحافظ على أسلوب ودّي، مختصر لكن شامل، وأضيف إيموجي خفيف.\n</thinking>\n\nمرحباً! 😊 إليك نموذج مبسّط لموقع مطعم مصري يقدم أكلات من جميع دول العالم العربي، مع أسعار واقعية وبعض المميزات الإضافية التي تجعل التجربة أكثر جاذبية.\n\n---\n\n## 1️⃣ بنية الموقع (Pages & Sections)\n\n| الصفحة | المحتوى |\n|--------|----------|\n| **الرئيسية** | شريط ترحيب، صورة بانورامية للمطعم، نبذة مختصرة، أزرار سريعة للـ “قائمة الطعام” و “حجز طاولة”. |\n| **قائمة الطعام** | أقسام حسب الدول العربية (مصر، لبنان، السعودية، المغرب، تونس، الإمارات، …). كل قسم يحتوي على بطاقات للأطباق مع اسم الطبق، صورة، وصف مختصر، وسعر. |\n| **حجز طاولة** | نموذج بسيط يطلب الاسم، رقم الهاتف، التاريخ، الوقت، وعدد الأشخاص. |\n| **معرض الصور** | صور للأطباق، ديكور المطعم، وفريق العمل. |\n| **آراء العملاء** | تقييمات وتعليقات (★ من 5). |\n| **اتصل بنا** | خريطة Google، عنوان، رقم هاتف، بريد إلكتروني، وساعات العمل. |\n\n---\n\n## 2️⃣ مثال على أقسام القائمة وأسعار واقعية\n\n```html\n<section id=\"menu\">\n  <h2>قائمة الطعام</h2>\n\n  <!-- مصر -->\n  <div class=\"country-section\" data-country=\"مصر\">\n    <h3>مصر 🇪🇬</h3>\n    <div class=\"dish\">\n      <img src=\"koshary.jpg\" alt=\"كشري\">\n      <h4>كشري</h4>\n      <p>أرز، عدس، مكرونة، بصل مقلي، صلصة طماطم.</p>\n      <span class=\"price\">35 ج.م.</span>\n    </div>\n    <div class=\"dish\">\n      <img src=\"molokhia.jpg\" alt=\"ملوخية\">\n      <h4>ملوخية بالدجاج</h4>\n      <p>ملوخية طازجة مع قطع دجاج مشوية.</p>\n      <span class=\"price\">45 ج.م.</span>\n    </div>\n  </div>\n\n  <!-- لبنان -->\n  <div class=\"country-section\" data-country=\"لبنان\">\n    <h3>لبنان 🇱🇧</h3>\n    <div class=\"dish\">\n      <img src=\"tabbouleh.jpg\" alt=\"تبولة\">\n      <h4>تبولة</h4>\n      <p>برغل، بقدونس، طماطم، نعناع، زيت زيتون.</p>\n      <span class=\"price\">30 ج.م.</span>\n    </div>\n    <div class=\"dish\">\n      <img src=\"kibbeh.jpg\" alt=\"كبة\">\n      <h4>كبة نية</h4>\n      <p>لحم مفروم، برغل، بصل، صنوبر.</p>\n      <span class=\"price\">40 ج.م.</span>\n    </div>\n  </div>\n\n  <!-- المغرب -->\n  <div class=\"country-section\" data-country=\"المغرب\">\n    <h3>المغرب 🇲🇦</h3>\n    <div class=\"dish\">\n      <img src=\"couscous.jpg\" alt=\"كسكس\">\n      <h4>كسكس بالخضار</h4>\n      <p>كسكس مطهو على البخار مع خضار موسمية.</p>\n      <span class=\"price\">38 ج.م.</span>\n    </div>\n    <div class=\"dish\">\n      <img src=\"tagine.jpg\" alt=\"طاجين\">\n      <h4>طاجين لحم بالبرقوق</h4>\n      <p>لحم طري مع برقوق وزيتون.</p>\n      <span class=\"price\">55 ج.م.</span>\n    </div>\n  </div>\n\n  <!-- … أضف باقي الدول بنفس النمط … -->\n</section>\n```\n\n> **ملاحظة:** الأسعار تقريبية وتعتمد على تكلفة المكونات في مصر (من 30 إلى 60 جنيهًا). يمكنك تعديلها بحسب موقعك الفعلي.\n\n---\n\n## 3️⃣ مميزات إضافية (تحسينات)\n\n| الميزة | الفائدة |\n|--------|----------|\n| **بحث فوري** | حقل بحث يفلتر الأطباق حسب الاسم أو المكوّن. |\n| **تصنيف حسب السعر** | أزرار “من 30‑40 ج.م.”، “من 41‑50 ج.م.” … لتسهيل اختيار الزبائن. |\n| **قائمة “المفضلة”** | زر ♥️ يضيف الطبق إلى قائمة مفضلات الزبون (محفوظة في LocalStorage). |\n| **حجز طاولة بوقت حقيقي** | ربط النموذج بـ Google Calendar أو خدمة إيميل لإرسال تأكيد الحجز. |\n| **تقييمات وتقييم نجوم** | السماح للزبائن بتقييم كل طبق، وعرض متوسط التقييم. |\n| **دعم اللغات** | زر لتبديل اللغة بين العربية والإنجليزية (i18n بسيط). |\n| **تصميم متجاوب** | CSS Grid / Flexbox لضمان ظهور الموقع بشكل جميل على الموبايل والتابلت. |\n| **تأثيرات بصرية** | Hover على بطاقات الأطباق لإظهار تفاصيل إضافية، وانتقالات ناعمة. |\n| **SEO أساسي** | إضافة `meta` tags، `alt` للصور، وعناوين H1‑H3 منظمة لتحسين ظهور الموقع في محركات البحث. |\n\n---\n\n## 4️⃣ قالب أساسي (HTML + CSS + JS)\n\n```html\n<!DOCTYPE html>\n<html lang=\"ar\" dir=\"rtl\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>مطعم العرب المتنوع</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <style>\n    body {font-family: 'Segoe UI', Tahoma, sans-serif; margin:0; padding:0;}\n    header {background:#c0392b; color:#fff; padding:1rem; text-align:center;}\n    nav {display:flex; justify-content:center; gap:1rem; background:#e74c3c; padding:.5rem;}\n    nav a {color:#fff; text-decoration:none; font-weight:bold;}\n    .country-section {margin:2rem;}\n    .dish {display:flex; gap:.5rem; margin:1rem 0; border:1px solid #ddd; padding:.5rem; border-radius:5px;}\n    .dish img {width:80px; height:80px; object-fit:cover; border-radius:5px;}\n    .price {font-weight:bold; color:#27ae60; margin-left:auto;}\n    /* Responsive */\n    @media (max-width:600px) {\n      .dish {flex-direction:column; align-items:center;}\n      .price {margin-left:0;}\n    }\n  </style>\n</head>\n<body>\n\n<header>\n  <h1>مطعم العرب المتنوع</h1>\n  <p>أشهى أطباق العالم العربي تحت سقف واحد 🇪🇬🇱🇧🇲🇦…</p>\n</header>\n\n<nav>\n  <a href=\"#home\">الرئيسية</a>\n  <a href=\"#menu\">القائمة</a>\n  <a href=\"#reserve\">حجز طاولة</a>\n  <a href=\"#gallery\">معرض الصور</a>\n  <a href=\"#contact\">اتصل بنا</a>\n</nav>\n\n<main id=\"home\">\n  <!-- محتوى الترحيب -->\n</main>\n\n<!-- القائمة (انسخ الكود من القسم 2) -->\n<div id=\"menu\"></div>\n\n<!-- نموذج الحجز -->\n<section id=\"reserve\">\n  <h2>حجز طاولة</h2>\n  <form>\n    <input type=\"text\" placeholder=\"الاسم\" required>\n    <input type=\"tel\" placeholder=\"رقم الهاتف\" required>\n    <input type=\"date\" required>\n    <input type=\"time\" required>\n    <input type=\"number\" placeholder=\"عدد الأشخاص\" min=\"1\" required>\n    <button type=\"submit\">إرسال الحجز</button>\n  </form>\n</section>\n\n<!-- باقي الأقسام (معرض، آراء، إلخ) -->\n\n<script>\n  // مثال بسيط للبحث الفوري\n  const searchInput = document.createElement('input');\n  searchInput.placeholder = 'ابحث عن طبق...';\n  document.querySelector('nav').appendChild(searchInput);\n\n  searchInput.addEventListener('input', e => {\n    const term = e.target.value.toLowerCase();\n    document.querySelectorAll('.dish').forEach(dish => {\n      const name = dish.querySelector('h4').textContent.toLowerCase();\n      dish.style.display = name.includes(term) ? '' : 'none';\n    });\n  });\n</script>\n\n</body>\n</html>\n```\n\n> **كيف تستعمل القالب؟**  \n> 1. احفظ الكود في ملف `index.html`.  \n> 2. استبدل صور الأطباق بالصور الفعلية (ضعها في نفس المجلد أو استخدم روابط URL).  \n> 3. أضف باقي أقسام الدول بنفس النمط.  \n> 4. إذا أردت نظام حجز متكامل، يمكنك ربط النموذج بـ **Google Forms** أو **Zapier** لتلقي الطلبات عبر الإيميل.\n\n---\n\n## 5️⃣ ما هو اختيارك للتقنية؟\n\n- **موقع ثابت (HTML/CSS/JS)** – سريع وسهل للنشر على أي استضافة.  \n- **WordPress** مع إضافة WooCommerce أو “Restaurant Menu” – إدارة محتوى أسهل إذا كان لديك محتوى يتغير كثيراً.  \n- **React / Vue** – إذا كنت تخطط لتطبيق أكثر تفاعلية (فلتر، سلة طلبات، حساب إجمالي الفاتورة).  \n\n🤔 أخبرني ما التقنية التي تفضّلها أو إذا لديك أي تفاصيل إضافية (ألوان الهوية، اسم المطعم، إلخ) وسأساعدك في تخصيص النموذج أكثر!"
+    },
+    "timestamp": 1764935716071,
+    "importance": 0.6,
+    "context": null
+  },
+  {
+    "id": "5ac67c6a56e7558b",
+    "type": "pattern_success",
+    "content": {
+      "pattern": "اهلا",
+      "action": "Response generated successfully"
+    },
+    "timestamp": 1764935716072,
+    "importance": 0.4,
+    "context": null
+  },
+  {
+    "id": "d288692572dfee9d",
+    "type": "message",
+    "content": {
+      "content": "<thinking>\nالمستخدم طلب مني بناء نموذج (محاكاة) لموقع مطعم مصري يقدم أكلات من جميع الدول العربية، مع أسعار واقعية، ويريد مني إضافة مميزات وتحسينات.  \nأحتاج أن:\n1. أضع بنية الموقع (الصفحات الأساسية، أقسام القوائم حسب الدول، تفاصيل الأطباق).\n2. أذكر مثال على أسعار معقولة (بدون أرقام غريبة).\n3. أقترح مميزات إضافية تجعل التجربة أفضل (بحث، تصنيف، حجز طاولة، تقييمات، معرض صور، تصميم متجاوب، إلخ).\n4. أرفق كود أساسي (HTML + CSS بسيط) لتوضيح الفكرة، مع ملاحظات يمكن تعديلها لاحقاً.\n5. أستفسر إذا كان لديه تفضيل لتقنية معينة (مثلاً WordPress، React، أو مجرد ملفات ثابتة) حتى أستطيع توجيهه بدقة.\nأحافظ على أسلوب ودّي، مختصر لكن شامل، وأضيف إيموجي خفيف.\n</thinking>\n\nمرحباً! 😊 إليك نموذج مبسّط لموقع مطعم مصري يقدم أكلات من جميع دول العالم العربي، مع أسعار واقعية وبعض المميزات الإضافية التي تجعل التجربة أكثر جاذبية.\n\n---\n\n## 1️⃣ بنية الموقع (Pages & Sections)\n\n| الصفحة | المحتوى |\n|--------|----------|\n| **الرئيسية** | شريط ترحيب، صورة بانورامية للمطعم، نبذة مختصرة، أزرار سريعة للـ “قائمة الطعام” و “حجز طاولة”. |\n| **قائمة الطعام** | أقسام حسب الدول العربية (مصر، لبنان، السعودية، المغرب، تونس، الإمارات، …). كل قسم يحتوي على بطاقات للأطباق مع اسم الطبق، صورة، وصف مختصر، وسعر. |\n| **حجز طاولة** | نموذج بسيط يطلب الاسم، رقم الهاتف، التاريخ، الوقت، وعدد الأشخاص. |\n| **معرض الصور** | صور للأطباق، ديكور المطعم، وفريق العمل. |\n| **آراء العملاء** | تقييمات وتعليقات (★ من 5). |\n| **اتصل بنا** | خريطة Google، عنوان، رقم هاتف، بريد إلكتروني، وساعات العمل. |\n\n---\n\n## 2️⃣ مثال على أقسام القائمة وأسعار واقعية\n\n```html\n<section id=\"menu\">\n  <h2>قائمة الطعام</h2>\n\n  <!-- مصر -->\n  <div class=\"country-section\" data-country=\"مصر\">\n    <h3>مصر 🇪🇬</h3>\n    <div class=\"dish\">\n      <img src=\"koshary.jpg\" alt=\"كشري\">\n      <h4>كشري</h4>\n      <p>أرز، عدس، مكرونة، بصل مقلي، صلصة طماطم.</p>\n      <span class=\"price\">35 ج.م.</span>\n    </div>\n    <div class=\"dish\">\n      <img src=\"molokhia.jpg\" alt=\"ملوخية\">\n      <h4>ملوخية بالدجاج</h4>\n      <p>ملوخية طازجة مع قطع دجاج مشوية.</p>\n      <span class=\"price\">45 ج.م.</span>\n    </div>\n  </div>\n\n  <!-- لبنان -->\n  <div class=\"country-section\" data-country=\"لبنان\">\n    <h3>لبنان 🇱🇧</h3>\n    <div class=\"dish\">\n      <img src=\"tabbouleh.jpg\" alt=\"تبولة\">\n      <h4>تبولة</h4>\n      <p>برغل، بقدونس، طماطم، نعناع، زيت زيتون.</p>\n      <span class=\"price\">30 ج.م.</span>\n    </div>\n    <div class=\"dish\">\n      <img src=\"kibbeh.jpg\" alt=\"كبة\">\n      <h4>كبة نية</h4>\n      <p>لحم مفروم، برغل، بصل، صنوبر.</p>\n      <span class=\"price\">40 ج.م.</span>\n    </div>\n  </div>\n\n  <!-- المغرب -->\n  <div class=\"country-section\" data-country=\"المغرب\">\n    <h3>المغرب 🇲🇦</h3>\n    <div class=\"dish\">\n      <img src=\"couscous.jpg\" alt=\"كسكس\">\n      <h4>كسكس بالخضار</h4>\n      <p>كسكس مطهو على البخار مع خضار موسمية.</p>\n      <span class=\"price\">38 ج.م.</span>\n    </div>\n    <div class=\"dish\">\n      <img src=\"tagine.jpg\" alt=\"طاجين\">\n      <h4>طاجين لحم بالبرقوق</h4>\n      <p>لحم طري مع برقوق وزيتون.</p>\n      <span class=\"price\">55 ج.م.</span>\n    </div>\n  </div>\n\n  <!-- … أضف باقي الدول بنفس النمط … -->\n</section>\n```\n\n> **ملاحظة:** الأسعار تقريبية وتعتمد على تكلفة المكونات في مصر (من 30 إلى 60 جنيهًا). يمكنك تعديلها بحسب موقعك الفعلي.\n\n---\n\n## 3️⃣ مميزات إضافية (تحسينات)\n\n| الميزة | الفائدة |\n|--------|----------|\n| **بحث فوري** | حقل بحث يفلتر الأطباق حسب الاسم أو المكوّن. |\n| **تصنيف حسب السعر** | أزرار “من 30‑40 ج.م.”، “من 41‑50 ج.م.” … لتسهيل اختيار الزبائن. |\n| **قائمة “المفضلة”** | زر ♥️ يضيف الطبق إلى قائمة مفضلات الزبون (محفوظة في LocalStorage). |\n| **حجز طاولة بوقت حقيقي** | ربط النموذج بـ Google Calendar أو خدمة إيميل لإرسال تأكيد الحجز. |\n| **تقييمات وتقييم نجوم** | السماح للزبائن بتقييم كل طبق، وعرض متوسط التقييم. |\n| **دعم اللغات** | زر لتبديل اللغة بين العربية والإنجليزية (i18n بسيط). |\n| **تصميم متجاوب** | CSS Grid / Flexbox لضمان ظهور الموقع بشكل جميل على الموبايل والتابلت. |\n| **تأثيرات بصرية** | Hover على بطاقات الأطباق لإظهار تفاصيل إضافية، وانتقالات ناعمة. |\n| **SEO أساسي** | إضافة `meta` tags، `alt` للصور، وعناوين H1‑H3 منظمة لتحسين ظهور الموقع في محركات البحث. |\n\n---\n\n## 4️⃣ قالب أساسي (HTML + CSS + JS)\n\n```html\n<!DOCTYPE html>\n<html lang=\"ar\" dir=\"rtl\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>مطعم العرب المتنوع</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <style>\n    body {font-family: 'Segoe UI', Tahoma, sans-serif; margin:0; padding:0;}\n    header {background:#c0392b; color:#fff; padding:1rem; text-align:center;}\n    nav {display:flex; justify-content:center; gap:1rem; background:#e74c3c; padding:.5rem;}\n    nav a {color:#fff; text-decoration:none; font-weight:bold;}\n    .country-section {margin:2rem;}\n    .dish {display:flex; gap:.5rem; margin:1rem 0; border:1px solid #ddd; padding:.5rem; border-radius:5px;}\n    .dish img {width:80px; height:80px; object-fit:cover; border-radius:5px;}\n    .price {font-weight:bold; color:#27ae60; margin-left:auto;}\n    /* Responsive */\n    @media (max-width:600px) {\n      .dish {flex-direction:column; align-items:center;}\n      .price {margin-left:0;}\n    }\n  </style>\n</head>\n<body>\n\n<header>\n  <h1>مطعم العرب المتنوع</h1>\n  <p>أشهى أطباق العالم العربي تحت سقف واحد 🇪🇬🇱🇧🇲🇦…</p>\n</header>\n\n<nav>\n  <a href=\"#home\">الرئيسية</a>\n  <a href=\"#menu\">القائمة</a>\n  <a href=\"#reserve\">حجز طاولة</a>\n  <a href=\"#gallery\">معرض الصور</a>\n  <a href=\"#contact\">اتصل بنا</a>\n</nav>\n\n<main id=\"home\">\n  <!-- محتوى الترحيب -->\n</main>\n\n<!-- القائمة (انسخ الكود من القسم 2) -->\n<div id=\"menu\"></div>\n\n<!-- نموذج الحجز -->\n<section id=\"reserve\">\n  <h2>حجز طاولة</h2>\n  <form>\n    <input type=\"text\" placeholder=\"الاسم\" required>\n    <input type=\"tel\" placeholder=\"رقم الهاتف\" required>\n    <input type=\"date\" required>\n    <input type=\"time\" required>\n    <input type=\"number\" placeholder=\"عدد الأشخاص\" min=\"1\" required>\n    <button type=\"submit\">إرسال الحجز</button>\n  </form>\n</section>\n\n<!-- باقي الأقسام (معرض، آراء، إلخ) -->\n\n<script>\n  // مثال بسيط للبحث الفوري\n  const searchInput = document.createElement('input');\n  searchInput.placeholder = 'ابحث عن طبق...';\n  document.querySelector('nav').appendChild(searchInput);\n\n  searchInput.addEventListener('input', e => {\n    const term = e.target.value.toLowerCase();\n    document.querySelectorAll('.dish').forEach(dish => {\n      const name = dish.querySelector('h4').textContent.toLowerCase();\n      dish.style.display = name.includes(term) ? '' : 'none';\n    });\n  });\n</script>\n\n</body>\n</html>\n```\n\n> **كيف تستعمل القالب؟**  \n> 1. احفظ الكود في ملف `index.html`.  \n> 2. استبدل صور الأطباق بالصور الفعلية (ضعها في نفس المجلد أو استخدم روابط URL).  \n> 3. أضف باقي أقسام الدول بنفس النمط.  \n> 4. إذا أردت نظام حجز متكامل، يمكنك ربط النموذج بـ **Google Forms** أو **Zapier** لتلقي الطلبات عبر الإيميل.\n\n---\n\n## 5️⃣ ما هو اختيارك للتقنية؟\n\n- **موقع ثابت (HTML/CSS/JS)** – سريع وسهل للنشر على أي استضافة.  \n- **WordPress** مع إضافة WooCommerce أو “Restaurant Menu” – إدارة محتوى أسهل إذا كان لديك محتوى يتغير كثيراً.  \n- **React / Vue** – إذا كنت تخطط لتطبيق أكثر تفاعلية (فلتر، سلة طلبات، حساب إجمالي الفاتورة).  \n\n🤔 أخبرني ما التقنية التي تفضّلها أو إذا لديك أي تفاصيل إضافية (ألوان الهوية، اسم المطعم، إلخ) وسأساعدك في تخصيص النموذج أكثر!",
+      "role": "assistant"
+    },
+    "timestamp": 1764935716074,
+    "importance": 0.5,
+    "context": null
+  }
+]

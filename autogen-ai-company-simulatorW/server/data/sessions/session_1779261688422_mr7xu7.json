@@ -1,0 +1,29 @@
+{
+  "id": "session_1779261688422_mr7xu7",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779261691184_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779261691184
+      },
+      {
+        "id": "msg_1779261691184_a",
+        "role": "assistant",
+        "content": "<thinking>\n### 🎯 Prioritizing Specific Tools\nThe user said \"اهلا\" which means \"hello\" in Arabic. This is a simple greeting. I should respond in Arabic and acknowledge the greeting. No specific tools are needed for this.\n\n### 🚀 Streamlining Execution\nI will respond with a friendly greeting in Arabic.\n</thinking>\nأهلاً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1779261691184
+      }
+    ]
+  },
+  "createdAt": 1779261691184,
+  "updatedAt": 1779261691184,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

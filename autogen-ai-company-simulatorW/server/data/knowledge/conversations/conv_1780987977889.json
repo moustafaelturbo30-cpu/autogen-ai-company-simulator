@@ -1,0 +1,24 @@
+{
+  "id": "conv_1780987977889",
+  "sessionId": "session_1780987856118_6b75iq",
+  "title": "اعمل 3 ملفات: index.html و styles.css و app.js لـ ...",
+  "summary": "تم تصميم لوحة التحكم باللغة العربية مع دعم كامل للاتجاه من اليمين إلى اليسار (`RTL`) وخط `Cairo` الأنيق من Google Fonts",
+  "keywords": [
+    "html",
+    "css",
+    "dashboard",
+    "javascript",
+    "لوحة",
+    "api",
+    "تصميم",
+    "design"
+  ],
+  "agents": [],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [],
+  "createdAt": "2026-06-09T06:52:57.890Z",
+  "metadata": {
+    "agentId": "genius"
+  }
+}

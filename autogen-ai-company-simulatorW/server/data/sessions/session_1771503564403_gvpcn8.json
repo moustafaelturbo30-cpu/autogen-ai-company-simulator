@@ -1,0 +1,29 @@
+{
+  "id": "session_1771503564403_gvpcn8",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1771503568261_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1771503568261
+      },
+      {
+        "id": "msg_1771503568261_assistant",
+        "role": "assistant",
+        "content": "مرحباً! 👋\n\nجاهز لمساعدتك في:\n- **Frontend:** React, Next.js, TypeScript, Tailwind CSS\n- **Backend:** Node.js, Express, NestJS\n- **Database:** PostgreSQL, MongoDB, Redis\n- **DevOps:** Docker, AWS, CI/CD\n\n**كيف يمكنني مساعدتك اليوم؟** \n- بناء مشروع كامل من الصفر؟\n- حل مشكلة في الكود؟\n- تحسين أداء/هيكلة تطبيق موجود؟\n\nفقط اشرح ما تحتاجه وسأقدم لك كود احترافي وجاهز للإنتاج فوراً. 🚀",
+        "timestamp": 1771503568261
+      }
+    ]
+  },
+  "createdAt": 1771503568261,
+  "updatedAt": 1771503568261,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

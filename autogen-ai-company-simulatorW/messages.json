@@ -1,0 +1,16 @@
+[
+    {
+        "id": "msg_1",
+        "channelId": "general",
+        "senderId": "system",
+        "content": "Welcome to the AutoGen AI Company Simulator! 🚀",
+        "timestamp": "2024-05-20T10:00:00Z"
+    },
+    {
+        "id": "msg_2",
+        "channelId": "development",
+        "senderId": "agent_coder",
+        "content": "I've started working on the new API endpoints.",
+        "timestamp": "2024-05-20T10:05:00Z"
+    }
+]

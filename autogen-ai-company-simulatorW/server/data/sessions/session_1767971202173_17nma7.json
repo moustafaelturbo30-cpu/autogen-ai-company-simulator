@@ -1,0 +1,29 @@
+{
+  "id": "session_1767971202173_17nma7",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1767971218231_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1767971218231
+      },
+      {
+        "id": "msg_1767971218231_assistant",
+        "role": "assistant",
+        "content": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1767971218231
+      }
+    ]
+  },
+  "createdAt": 1767971218231,
+  "updatedAt": 1767971218231,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

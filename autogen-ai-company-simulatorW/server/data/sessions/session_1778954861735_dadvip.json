@@ -1,0 +1,29 @@
+{
+  "id": "session_1778954861735_dadvip",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1778954864754_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1778954864754
+      },
+      {
+        "id": "msg_1778954864754_assistant",
+        "role": "assistant",
+        "content": "أهلاً بك! كيف يمكنني مساعدتك في برمجة مشروعك اليوم؟ أنا جاهز للعمل على أي تعديلات أو ميزات جديدة تحتاجها.",
+        "timestamp": 1778954864754
+      }
+    ]
+  },
+  "createdAt": 1778954864754,
+  "updatedAt": 1778954864754,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

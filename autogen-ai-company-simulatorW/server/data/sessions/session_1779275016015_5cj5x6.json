@@ -1,0 +1,29 @@
+{
+  "id": "session_1779275016015_5cj5x6",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779275019901_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779275019901
+      },
+      {
+        "id": "msg_1779275019901_a",
+        "role": "assistant",
+        "content": "<thinking>\n### 🎯 Prioritizing Specific Tools\nThe user has sent a greeting in Arabic. As per my instructions, I should respond in the same language and without using any tools for conversational greetings.\n\n### 🚀 Streamlining Execution\nI will respond directly in Arabic.\n</thinking>\nأهلاً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1779275019901
+      }
+    ]
+  },
+  "createdAt": 1779275019901,
+  "updatedAt": 1779275019901,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

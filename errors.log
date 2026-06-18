@@ -1,0 +1,22 @@
+
+[2026-06-12T05:34:32.514Z] 🚨 console.error
+--------------------------------------------------
+❌ Tests failed: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    '@scope/package',
++   'crypto',
+    'express',
++   'fs',
+    'lodash',
++   'path'
+  ]
+
+    at testExtractImportedModules (file:///home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW/server/test-gates.js:27:12)
+    at run (file:///home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW/server/test-gates.js:88:15)
+    at file:///home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW/server/test-gates.js:99:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+==================================================

@@ -1,0 +1,30 @@
+{
+  "id": "session_1770925939674_5kwq9e",
+  "title": "اريد بناء موقع تعليمي للصف الث...",
+  "chat": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "اريد بناء موقع تعليمي للصف الثاني الثانوي اريده كمنصه ساضع بها دروس لكل المواد فيزياء كيمياء رياضيات عربي تاريخ انجليزي\n\n",
+        "timestamp": 1770928263056
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1770928263056
+      }
+    ]
+  },
+  "createdAt": 1770928263056,
+  "updatedAt": 1770928263056,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

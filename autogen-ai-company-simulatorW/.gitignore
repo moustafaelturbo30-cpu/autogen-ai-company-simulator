@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Generated apps
+release/
+code-server/
+
+# Build artifacts
+*.vsix
+dist/
+
+# OCR data (large binaries)
+*.traineddata
+
+# Debug artifacts
+server/debug-ocr/
+
+# Backup files
+*.backup*
+*.pre-refactor*
+*.bak
+*.old
+_legacy_ui_backup*

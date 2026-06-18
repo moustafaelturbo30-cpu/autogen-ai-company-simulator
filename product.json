@@ -1,0 +1,92 @@
+{
+	"nameShort": "Quantum",
+	"nameLong": "Quantum",
+	"applicationName": "quantum-ide",
+	"dataFolderName": ".quantum-ide",
+	"win32MutexName": "quantumide",
+	"licenseName": "MIT",
+	"licenseUrl": "https://github.com/user/quantum-ide/blob/main/LICENSE.txt",
+	"serverLicenseUrl": "https://github.com/user/quantum-ide/blob/main/LICENSE.txt",
+	"serverGreeting": [],
+	"serverLicense": [],
+	"serverLicensePrompt": "",
+	"serverApplicationName": "quantum-ide-server",
+	"serverDataFolderName": ".quantum-ide-server",
+	"tunnelApplicationName": "quantum-ide-tunnel",
+	"win32DirName": "Quantum IDE",
+	"win32NameVersion": "Quantum IDE",
+	"win32RegValueName": "QuantumIDE",
+	"win32x64AppId": "{{A1B2C3D4-E5F6-7890-ABCD-QUANTUM1DE01}",
+	"win32arm64AppId": "{{A1B2C3D4-E5F6-7890-ABCD-QUANTUM1DE02}",
+	"win32x64UserAppId": "{{A1B2C3D4-E5F6-7890-ABCD-QUANTUM1DE03}",
+	"win32arm64UserAppId": "{{A1B2C3D4-E5F6-7890-ABCD-QUANTUM1DE04}",
+	"win32AppUserModelId": "QuantumWorkspace.QuantumIDE",
+	"win32ShellNameShort": "Q&uantum IDE",
+	"win32TunnelServiceMutex": "quantumide-tunnelservice",
+	"win32TunnelMutex": "quantumide-tunnel",
+	"darwinBundleIdentifier": "com.quantum.ide",
+	"linuxIconName": "quantum-ide",
+	"licenseFileName": "LICENSE.txt",
+	"reportIssueUrl": "https://github.com/user/quantum-ide/issues/new",
+	"nodejsRepository": "https://nodejs.org",
+	"urlProtocol": "quantum-ide",
+	"webviewContentExternalBaseUrlTemplate": "https://{{uuid}}.vscode-cdn.net/insider/ef65ac1ba57f57f2a3961bfe94aa20481caca4c6/out/vs/workbench/contrib/webview/browser/pre/",
+	"extensionsGallery": {
+		"serviceUrl": "https://marketplace.visualstudio.com/_apis/public/gallery",
+		"itemUrl": "https://marketplace.visualstudio.com/items",
+		"resourceUrlTemplate": "https://{publisher}.vscode-unpkg.net/{publisher}/{name}/{version}/{path}",
+		"controlUrl": "",
+		"nlsBaseUrl": "",
+		"publisherUrl": ""
+	},
+	"builtInExtensions": [
+		{
+			"name": "ms-vscode.js-debug-companion",
+			"version": "1.1.2",
+			"sha256": "e034b8b41beb4e97e02c70f7175bd88abe66048374c2bd629f54bb33354bc2aa",
+			"repo": "https://github.com/microsoft/vscode-js-debug-companion",
+			"metadata": {
+				"id": "99cb0b7f-7354-4278-b8da-6cc79972169d",
+				"publisherId": {
+					"publisherId": "5f5636e7-69ed-4afe-b5d6-8d231fb3d3ee",
+					"publisherName": "ms-vscode",
+					"displayName": "Microsoft",
+					"flags": "verified"
+				},
+				"publisherDisplayName": "Microsoft"
+			}
+		},
+		{
+			"name": "ms-vscode.js-debug",
+			"version": "1.85.0",
+			"sha256": "85a97d373a6f92359f5db7bfc5a2fa6c5763b22c6ad07c962dfe32c84a079f3b",
+			"repo": "https://github.com/microsoft/vscode-js-debug",
+			"metadata": {
+				"id": "25629058-ddac-4e17-abba-74678e126c5d",
+				"publisherId": {
+					"publisherId": "5f5636e7-69ed-4afe-b5d6-8d231fb3d3ee",
+					"publisherName": "ms-vscode",
+					"displayName": "Microsoft",
+					"flags": "verified"
+				},
+				"publisherDisplayName": "Microsoft"
+			}
+		},
+		{
+			"name": "ms-vscode.vscode-js-profile-table",
+			"version": "1.0.8",
+			"sha256": "ca30069e21fbf576b49638ff8ff7c316b028c2faca924c23526737c65b8762bf",
+			"repo": "https://github.com/microsoft/vscode-js-profile-visualizer",
+			"metadata": {
+				"id": "7e52b41b-71ad-457b-ab7e-0620f1fc4feb",
+				"publisherId": {
+					"publisherId": "5f5636e7-69ed-4afe-b5d6-8d231fb3d3ee",
+					"publisherName": "ms-vscode",
+					"displayName": "Microsoft",
+					"flags": "verified"
+				},
+				"publisherDisplayName": "Microsoft"
+			}
+		}
+	]
+}

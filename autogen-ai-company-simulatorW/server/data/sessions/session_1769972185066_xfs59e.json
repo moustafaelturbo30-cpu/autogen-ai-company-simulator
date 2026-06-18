@@ -1,0 +1,29 @@
+{
+  "id": "session_1769972185066_xfs59e",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1769972186129_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1769972186129
+      },
+      {
+        "id": "msg_1769972186129_assistant",
+        "role": "assistant",
+        "content": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1769972186129
+      }
+    ]
+  },
+  "createdAt": 1769972186129,
+  "updatedAt": 1769972186129,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}
