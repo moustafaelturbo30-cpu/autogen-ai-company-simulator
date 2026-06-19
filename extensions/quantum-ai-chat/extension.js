@@ -38,6 +38,7 @@ async function startBackendServer() {
 	const cp = require('child_process');
 	const path = require('path');
 	const http = require('http');
+	const fs = require('fs');
 
 	const port = 5000;
 	
@@ -63,23 +64,46 @@ async function startBackendServer() {
 		serverDir = path.resolve(__dirname, '../../../autogen-ai-company-simulator-main/autogen-ai-company-simulatorW');
 	}
 	
-	const serverEntry = path.join(serverDir, 'server', 'server.js');
-	console.log(`[Quantum AI Chat] Server directory resolved to: ${serverDir}`);
-	console.log(`[Quantum AI Chat] Server entry point: ${serverEntry}`);
+	let useWsl = false;
+	const wslServerDir = '/home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW';
+
+	if (process.platform === 'win32') {
+		// If running on Windows, check if the resolved serverDir exists natively.
+		// If not, we run it in WSL where the files exist.
+		if (!fs.existsSync(serverDir)) {
+			console.log(`[Quantum AI Chat] Local path ${serverDir} not found. Defaulting to WSL server at ${wslServerDir}`);
+			useWsl = true;
+		}
+	}
 
 	try {
-		serverProcess = cp.spawn('node', [serverEntry], {
-			cwd: serverDir,
-			env: {
-				...process.env,
-				PORT: String(port),
-				HOST: '127.0.0.1',
-				NODE_ENV: 'production',
-				DATA_DIR: './data',
-				QUANTUM_EMBEDDED: '1',
-			},
-			stdio: ['ignore', 'pipe', 'pipe']
-		});
+		if (useWsl) {
+			console.log(`[Quantum AI Chat] Spawning backend server inside WSL...`);
+			serverProcess = cp.spawn('wsl', [
+				'bash',
+				'-c',
+				`cd ${wslServerDir} && PORT=${port} HOST=127.0.0.1 NODE_ENV=production DATA_DIR=./data QUANTUM_EMBEDDED=1 node server/server.js`
+			], {
+				stdio: ['ignore', 'pipe', 'pipe']
+			});
+		} else {
+			const serverEntry = path.join(serverDir, 'server', 'server.js');
+			console.log(`[Quantum AI Chat] Server directory resolved to: ${serverDir}`);
+			console.log(`[Quantum AI Chat] Server entry point: ${serverEntry}`);
+			
+			serverProcess = cp.spawn('node', [serverEntry], {
+				cwd: serverDir,
+				env: {
+					...process.env,
+					PORT: String(port),
+					HOST: '127.0.0.1',
+					NODE_ENV: 'production',
+					DATA_DIR: './data',
+					QUANTUM_EMBEDDED: '1',
+				},
+				stdio: ['ignore', 'pipe', 'pipe']
+			});
+		}
 
 		serverProcess.stdout.on('data', (data) => {
 			console.log('[Quantum Server STDOUT]', data.toString().trim());
