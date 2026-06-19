@@ -1045,6 +1045,52 @@ class ChatViewProvider {
 		this._fallbackWorkspacePath = null;
 	}
 
+	_getLoadingHtml() {
+		return `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quantum AI</title>
+    <style>
+        body {
+            background-color: #0e0e12;
+            color: #f1f5f9;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid rgba(99, 102, 241, 0.1);
+            border-top-color: #6366f1;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 16px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .text {
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <div class="spinner"></div>
+    <div class="text">Connecting to Quantum AI Server...</div>
+</body>
+</html>`;
+	}
+
 	resolveWebviewView(webviewView) {
 		this._view = webviewView;
 
@@ -1073,7 +1119,40 @@ class ChatViewProvider {
 			localResourceRoots: resourceRoots
 		};
 
-		webviewView.webview.html = this._getHtmlForWebview(webviewView.webview);
+		// Show loading screen first
+		webviewView.webview.html = this._getLoadingHtml();
+
+		// Wait for server to be ready, then load the real UI
+		const http = require('http');
+		const port = 5000;
+		const maxAttempts = 10;
+		let attempt = 0;
+
+		const checkServerReady = () => {
+			const req = http.get(`http://127.0.0.1:${port}/api/health`, (res) => {
+				if (res.statusCode === 200) {
+					// Server is ready, load the real UI
+					webviewView.webview.html = this._getHtmlForWebview(webviewView.webview);
+				} else {
+					retry();
+				}
+			});
+			req.on('error', () => retry());
+			req.setTimeout(500, () => { req.destroy(); retry(); });
+		};
+
+		const retry = () => {
+			attempt++;
+			if (attempt < maxAttempts) {
+				setTimeout(checkServerReady, 500);
+			} else {
+				// Fallback to loading it anyway so it doesn't stay stuck forever
+				webviewView.webview.html = this._getHtmlForWebview(webviewView.webview);
+			}
+		};
+
+		// Start checking
+		checkServerReady();
 
 		// ─── AUTO-PUSH: Send editor state to webview on changes ───
 
