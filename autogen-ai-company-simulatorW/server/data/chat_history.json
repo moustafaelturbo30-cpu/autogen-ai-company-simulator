@@ -1,6 +1,33 @@
 {
   "version": "2.0",
-  "sessions": {},
+  "sessions": {
+    "session_1781879330438_hpuhoe": {
+      "id": "session_1781879330438_hpuhoe",
+      "title": "ترحيب في Quantum IDE",
+      "messages": [
+        {
+          "id": "msg_1781879330468_lhkk",
+          "role": "user",
+          "content": "اهلا",
+          "timestamp": 1781879330468
+        },
+        {
+          "id": "msg_1781879337591_6wj6",
+          "role": "assistant",
+          "content": "<thinking>\n### 🎯 Prioritizing Specific Tools\nNo tools are needed for a simple greeting. This is a conversational interaction.\n\n### 🔍 Inspecting Specific Files\nNone.\n\n### ⚙️ Verifying Dispatch & Logic\nThe user greeted in Arabic (\"اهلا\"). I will respond in professional Arabic, adhering to the language directive and strict professional rules.\n\n### 🚀 Streamlining Execution\nI will provide a direct, concise, and helpful response.\n</thinking>مرحباً بك في Quantum IDE. كيف يمكنني مساعدتك في تطوير وبرمجة مشروعك اليوم؟",
+          "timestamp": 1781879337591
+        },
+        {
+          "id": "msg_1781879348622_df3k",
+          "role": "user",
+          "content": "اقرا المشروع الي قدامك",
+          "timestamp": 1781879348622
+        }
+      ],
+      "createdAt": 1781879330438,
+      "updatedAt": 1781879348622
+    }
+  },
   "created": 1766255177823,
-  "lastSaved": 1781611555799
+  "lastSaved": 1781879348622
 }
