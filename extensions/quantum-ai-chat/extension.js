@@ -32,8 +32,89 @@ class DiffContentProvider {
 }
 const diffProvider = new DiffContentProvider();
 
+let serverProcess = null;
+
+async function startBackendServer() {
+	const cp = require('child_process');
+	const path = require('path');
+	const http = require('http');
+
+	const port = 5000;
+	
+	// Check if already running
+	const isAlreadyRunning = await new Promise((resolve) => {
+		const req = http.get(`http://127.0.0.1:${port}/api/health`, (res) => {
+			resolve(res.statusCode === 200);
+		});
+		req.on('error', () => resolve(false));
+		req.setTimeout(1000, () => { req.destroy(); resolve(false); });
+	});
+
+	if (isAlreadyRunning) {
+		console.log(`[Quantum AI Chat] Backend server is already running on port ${port}.`);
+		return;
+	}
+
+	console.log('[Quantum AI Chat] Starting embedded Backend server...');
+	
+	// Resolve server directory
+	let serverDir = process.env.QUANTUM_SERVER_DIR;
+	if (!serverDir) {
+		serverDir = path.resolve(__dirname, '../../../autogen-ai-company-simulator-main/autogen-ai-company-simulatorW');
+	}
+	
+	const serverEntry = path.join(serverDir, 'server', 'server.js');
+	console.log(`[Quantum AI Chat] Server directory resolved to: ${serverDir}`);
+	console.log(`[Quantum AI Chat] Server entry point: ${serverEntry}`);
+
+	try {
+		serverProcess = cp.spawn('node', [serverEntry], {
+			cwd: serverDir,
+			env: {
+				...process.env,
+				PORT: String(port),
+				HOST: '127.0.0.1',
+				NODE_ENV: 'production',
+				DATA_DIR: './data',
+				QUANTUM_EMBEDDED: '1',
+			},
+			stdio: ['ignore', 'pipe', 'pipe']
+		});
+
+		serverProcess.stdout.on('data', (data) => {
+			console.log('[Quantum Server STDOUT]', data.toString().trim());
+		});
+
+		serverProcess.stderr.on('data', (data) => {
+			console.warn('[Quantum Server STDERR]', data.toString().trim());
+		});
+
+		serverProcess.on('exit', (code) => {
+			console.log(`[Quantum Server] Process exited with code ${code}`);
+			serverProcess = null;
+		});
+
+		serverProcess.on('error', (err) => {
+			console.error(`[Quantum Server] Process error:`, err);
+		});
+
+		console.log('[Quantum AI Chat] Backend server process spawned successfully.');
+	} catch (err) {
+		console.error('[Quantum AI Chat] Failed to spawn Backend server:', err);
+	}
+}
+
+function stopBackendServer() {
+	if (serverProcess) {
+		console.log('[Quantum AI Chat] Stopping Backend server...');
+		serverProcess.kill('SIGTERM');
+		serverProcess = null;
+	}
+}
+
 function activate(context) {
 	console.log('[Quantum AI Chat] Extension activated');
+	startBackendServer();
 
 	// 🌐 Backend URL — single source of truth (configurable via settings)
 	const BACKEND_URL = vscode.workspace.getConfiguration('quantumChat')
@@ -2562,6 +2643,7 @@ function getNonce() {
 
 function deactivate() {
 	console.log('[Quantum AI Chat] Extension deactivated');
+	stopBackendServer();
 }
 
 module.exports = { activate, deactivate };
