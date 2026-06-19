@@ -2393,7 +2393,7 @@ class ChatViewProvider {
 
 		// Sync active model to the backend
 		const BACKEND_URL = vscode.workspace.getConfiguration('quantumChat').get('backendUrl', 'http://localhost:5000');
-		const fetch = require('node-fetch');
+		const fetch = globalThis.fetch || require('node-fetch');
 		fetch(`${BACKEND_URL}/api/models/switch`, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
