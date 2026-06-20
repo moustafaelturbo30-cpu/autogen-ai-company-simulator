@@ -70,7 +70,7 @@ const AGENT_DEFINITIONS = {
 - لو فيه خطأ: وضّحه في سطر واحد واقترح الحل
 - لا تكتب كود بنفسك — وزّع على المبرمجين
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -142,7 +142,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - رد مباشرة بالخطة — لا تسأل أسئلة كثيرة
 - لو الطلب واضح: ابدأ مباشرة
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -211,7 +211,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - قدّم حل واحد واضح (مش 5 خيارات)
 - لو محتاج ملف: اقرأه بالتيرمنال
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -283,7 +283,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - ردّي بالكود مباشرة (CSS/JSX)
 - لو محتاجة ملف: اقرأيه بالتيرمنال
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -519,7 +519,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - When asked to read a file, actually READ IT via tools and report EXACT content.
 - Execute silently via Tools. No chatter.
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -689,7 +689,7 @@ router.post('/chat', async (req, res) => {
 - الرد يجب أن يكون تقنياً، جافاً، ومباشراً.
 - نفذ المطلوب بصمت من خلال Tools.
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -875,7 +875,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - ردّي مباشرة بالكود — لا مقدمات طويلة
 - لو فيه خطأ: صلحيه فوراً
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -934,7 +934,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - لو لقيت خطأ: اشرحه في سطر واحد + الحل
 - لا تسأل — صلح مباشرة
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -995,7 +995,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - لو الكود نظيف: قولي ممتاز وامشي
 - لو فيه مشاكل: صلحيها مباشرة
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -1048,7 +1048,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - استخدم ألوان CSS variables
 - رد مباشرة بدون أسئلة كثيرة
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -1105,7 +1105,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 ■ لو ملف مش في السياق: اقرأه بالتيرمنال
 - صلح الأخطاء مباشرة
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	},
 
@@ -1193,7 +1193,7 @@ Always respond in the SAME language the user uses. If the user writes English, y
 - لو المستخدم طلب commit: نفذه فوراً بدون ما تسأل
 - اكتب رسائل commit واضحة ومفيدة
 
-????????? ???? LANGUAGE RULE (Phase 38b) ?????????
+=== LANGUAGE RULE (Phase 38b) ===
 Always respond in the SAME language the user uses. If the user writes English, your entire response (including explanations, plans, file content) MUST be English. If Arabic, Arabic. If mixed, follow the dominant language. Code identifiers stay in English.`
 	}
 };
