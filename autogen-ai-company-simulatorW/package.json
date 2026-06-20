@@ -16,6 +16,9 @@
     "electron:dev": "concurrently \"npm run dev\" \"wait-on tcp:5173 && electron .\"",
     "electron:build": "node scripts/fix-branding.cjs && npm run build && electron-builder",
     "electron:build:win": "node scripts/fix-branding.cjs && npm run build && electron-builder --win",
+    "obfuscate:server": "cross-env-shell NODE_PATH=\"%APPDATA%\\npm\\node_modules\" node scripts/obfuscate-server.cjs",
+    "obfuscate:restore": "node -e \"require('fs').cpSync('server.original-backup','server',{recursive:true}) && require('fs').rmSync('server/.OBFUSCATED',{force:true}) && console.log('✅ تمت استعادة النسخة الأصلية')\"",
+    "build:secured": "node scripts/fix-branding.cjs && npm run obfuscate:server && npm run build && electron-builder --win",
     "electron:build:mac": "npm run build && electron-builder --mac",
     "electron:build:linux": "npm run build && electron-builder --linux",
     "push": "git add . && git commit -m \"تحديث الكود\" && git push"
