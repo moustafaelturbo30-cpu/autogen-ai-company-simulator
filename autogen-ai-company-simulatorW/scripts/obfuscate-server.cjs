@@ -64,7 +64,8 @@ const OBFUSCATOR_OPTIONS = {
     target: 'node',                         // بيشتغل على Node.js (السيرفر)
     // الحفاظ على source maps معطّل (مش عايزين نكشف الكود الأصلي)
     sourceMap: false,
-    sourceMapMode: undefined,
+    // ملاحظة: لا نمرّر sourceMapMode إطلاقاً — قيمته الافتراضية تُدار
+    // داخلياً بواسطة المكتبة، وتمرير undefined يُفشل الـ validation.
 };
 
 // ─── المسارات ──────────────────────────────────────────────────────
