@@ -1015,7 +1015,11 @@ export function mapMessagesToGeminiNative(messages) {
 		}
 	}
 
-	for (const msg of messages) {
+	let pendingFunctionParts = [];
+
+	for (let i = 0; i < messages.length; i++) {
+		const msg = messages[i];
+
 		if (msg.role === 'system') {
 			systemInstruction = {
 				parts: [{ text: typeof msg.content === 'string' ? msg.content : String(msg.content ?? '') }]
@@ -1023,8 +1027,7 @@ export function mapMessagesToGeminiNative(messages) {
 			continue;
 		}
 
-		const parts = [];
-
+		// Group consecutive function responses into a single message
 		if (msg.role === 'tool') {
 			let responseData = {};
 			try {
@@ -1038,21 +1041,38 @@ export function mapMessagesToGeminiNative(messages) {
 
 			const resolvedToolName = toolCallIdMap.get(msg.tool_call_id) || msg.name || 'unknown_tool';
 
-			parts.push({
+			pendingFunctionParts.push({
 				functionResponse: {
 					name: resolvedToolName,
 					response: responseData
 				}
 			});
-			contents.push({
-				role: 'function',
-				parts
-			});
+
+			const nextMsg = messages[i + 1];
+			if (!nextMsg || nextMsg.role !== 'tool') {
+				contents.push({
+					role: 'function',
+					parts: pendingFunctionParts
+				});
+				pendingFunctionParts = [];
+			}
 			continue;
 		}
 
+		const parts = [];
+		const sig = msg.thoughtSignature || msg.thought_signature;
+
 		if (msg.tool_calls?.length) {
-			const sig = msg.thoughtSignature || msg.thought_signature;
+			// Preserve assistant reasoning/thought content if present
+			if (msg.content) {
+				const textPart = { text: msg.content };
+				if (sig) {
+					textPart.thought_signature = sig;
+					textPart.thoughtSignature = sig;
+				}
+				parts.push(textPart);
+			}
+
 			for (let idx = 0; idx < msg.tool_calls.length; idx++) {
 				const tc = msg.tool_calls[idx];
 				let args = {};
@@ -1069,7 +1089,7 @@ export function mapMessagesToGeminiNative(messages) {
 						args
 					}
 				};
-				if (sig && idx === 0) {
+				if (sig && !msg.content && idx === 0) {
 					part.thought_signature = sig;
 					part.thoughtSignature = sig;
 				}
@@ -1086,7 +1106,6 @@ export function mapMessagesToGeminiNative(messages) {
 		const part = {
 			text: typeof msg.content === 'string' ? msg.content : String(msg.content ?? '')
 		};
-		const sig = msg.thoughtSignature || msg.thought_signature;
 		if (role === 'model' && sig) {
 			part.thought_signature = sig;
 			part.thoughtSignature = sig;

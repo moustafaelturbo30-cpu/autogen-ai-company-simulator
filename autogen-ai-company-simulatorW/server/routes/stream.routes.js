@@ -1694,11 +1694,7 @@ export function setupStreamRoutes(app, {
 					usedNative = true;
 					log(`[Stream] ✅ Gemini native done | fileOps=${streamFileOps} | iter=${r.iterations}`);
 				} catch (err) {
-					if (/MALFORMED_FUNCTION_CALL/i.test(err.message)) {
-						log('[Stream] ↩️ Gemini MALFORMED_FUNCTION_CALL — falling back to XML');
-					} else {
-						throw err;
-					}
+					log(`[Stream] ⚠️ Gemini native failed (${err.message}) — falling back to XML ReAct`);
 				}
 			} else if (supportsNativeFunctionCalling(resolvedModel)) {
 				// ── Path B: Universal OpenAI-format native (GPT-5, Claude, Kimi…) ──
