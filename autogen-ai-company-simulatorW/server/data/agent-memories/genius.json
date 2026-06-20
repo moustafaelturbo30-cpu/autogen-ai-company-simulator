@@ -5,7 +5,7 @@
     "importance": "high",
     "category": "bug",
     "timestamp": 1781355241686,
-    "accessCount": 69
+    "accessCount": 71
   },
   {
     "key": "improve_via_claude_code_architecture",
@@ -29,7 +29,7 @@
     "importance": "medium",
     "category": "bugs",
     "timestamp": 1781355241690,
-    "accessCount": 42
+    "accessCount": 43
   },
   {
     "key": "bug_1781355241690_2",
@@ -53,7 +53,7 @@
     "importance": "low",
     "category": "context",
     "timestamp": 1781355241690,
-    "accessCount": 44
+    "accessCount": 45
   },
   {
     "key": "conv_session_1779646440106_w3bn0s",
@@ -77,7 +77,7 @@
     "importance": "medium",
     "category": "general",
     "timestamp": 1781355782034,
-    "accessCount": 95
+    "accessCount": 97
   },
   {
     "key": "decision_1781427735231_0",
@@ -157,7 +157,7 @@
     "importance": "high",
     "category": "bug",
     "timestamp": 1781429831721,
-    "accessCount": 60
+    "accessCount": 61
   },
   {
     "key": "server_structure",
@@ -237,7 +237,7 @@
     "importance": "high",
     "category": "general",
     "timestamp": 1781429887359,
-    "accessCount": 9
+    "accessCount": 10
   },
   {
     "key": "bug_1781429887360_0",
@@ -853,7 +853,7 @@
     "importance": "high",
     "category": "preference",
     "timestamp": 1781454513353,
-    "accessCount": 2
+    "accessCount": 3
   },
   {
     "key": "طلب فهم المشروع",
@@ -861,7 +861,7 @@
     "importance": "high",
     "category": "general",
     "timestamp": 1781508213620,
-    "accessCount": 1
+    "accessCount": 2
   },
   {
     "key": "project_context_quantum_ide",
@@ -1029,6 +1029,22 @@
     "importance": "medium",
     "category": "project context",
     "timestamp": 1781548271071,
+    "accessCount": 0
+  },
+  {
+    "key": "quantum_ide_context",
+    "value": "المساعد يعمل كمبرمج رئيسي (Full Stack) في فريق Quantum IDE.",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1781944303544,
+    "accessCount": 0
+  },
+  {
+    "key": "read_project_request",
+    "value": "طلب المستخدم مراجعة وقراءة ملفات المشروع بالكامل.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781944303546,
     "accessCount": 0
   }
 ]
