@@ -1,0 +1,98 @@
+[
+  {
+    "key": "conv_session_1778952748089_xn67if",
+    "value": "Conversation: لا اعمل خطة فعلا حقيقيه مش دي (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779018803605,
+    "accessCount": 4
+  },
+  {
+    "key": "decision_1779018803605_0",
+    "value": "the `plan_document` tool",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1779018803605,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779018803605_1",
+    "value": "string;\\n  solution: string;\\n  context: string[];\\n  successRate: number;\\n  ti",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779018803605,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779018803605_2",
+    "value": "resolution\\n```typescript\\nclass AutoFixer {\\n  async detectAndFix(): Promise<Fi",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779018803605,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779018803605_3",
+    "value": "handling\\n- [ ] Add user notification for auto-fixes\\n\\n---\\n\\n## Phase 4: Omni-",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779018803605,
+    "accessCount": 0
+  },
+  {
+    "key": "quantum_ai_chat_project_context",
+    "value": "المشروع عبارة عن امتداد (Extension) باسم `quantum-ai-chat` ويستخدم React في الـ Webview لعرض واجهة المحادثة، وتحديداً في ملف `MessageItem.tsx`.",
+    "importance": "high",
+    "category": "architecture",
+    "timestamp": 1779452028960,
+    "accessCount": 2
+  },
+  {
+    "key": "file_links_hover_preference",
+    "value": "تفضيل المستخدم بإلغاء تأثير التمرير (hover effect) الذي يظهر خطاً وتحته لون أزرق عند وضع الماوس فوق أسماء الملفات المرسلة في الشات داخل ملف `MessageItem.tsx`، مع الإبقاء على قابلية التحديد والنقر فقط دون تغيير التنسيق البصري عند الحوم.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1779452028962,
+    "accessCount": 1
+  },
+  {
+    "key": "worked_for_grouping_bug",
+    "value": "وجود مشكلة سابقة في تجميع الـ 'Worked for' في واجهة الـ Webview الخاصة بامتداد `quantum-ai-chat` تحتاج إلى إصلاح.",
+    "importance": "medium",
+    "category": "bug",
+    "timestamp": 1779452028964,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779452028978_0",
+    "value": "بدقة وتحديد جميع الأماكن التي تتسبب في ظهور أسماء الملفات باللون الأزرق وتحتها خ",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779452028978,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1779452028978_1",
+    "value": "** كان اسم الملف يظهر باللون الأزرق وتحته خط عند التمرير بسبب استخدام كلاسات `te",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779452028978,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779452028979_2",
+    "value": "** كان مسار الملف يظهر بستايل الرابط التقليدي (أزرق وتحته خط)",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779452028979,
+    "accessCount": 0
+  },
+  {
+    "key": "conv_session_1779436200413_vf5m7o",
+    "value": "Conversation: طيب اعمل خطة بقا تجمع فيها دا كله (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779452028979,
+    "accessCount": 2
+  }
+]

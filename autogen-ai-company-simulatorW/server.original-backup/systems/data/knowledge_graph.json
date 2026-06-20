@@ -1,0 +1,81 @@
+{
+  "nodes": {},
+  "edges": {},
+  "patterns": {},
+  "successes": [],
+  "failures": [
+    {
+      "id": "failure_1766247624969_44e2e8b5",
+      "timestamp": 1766247624970,
+      "error": "ReferenceError: ExperienceBank is not defined",
+      "context": {
+        "type": "unhandledRejection",
+        "promise": "[object Promise]"
+      },
+      "stack": "Error: ReferenceError: ExperienceBank is not defined\n    at process.<anonymous> (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:15264:37)\n    at process.emit (node:events:519:28)\n    at emitUnhandledRejection (node:internal/process/promises:252:13)\n    at throwUnhandledRejectionsMode (node:internal/process/promises:388:19)\n    at processPromiseRejections (node:internal/process/promises:475:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:106:32)",
+      "prevention": "أضف معالجة أخطاء شاملة"
+    },
+    {
+      "id": "failure_1766247883052_dd809cc9",
+      "timestamp": 1766247883052,
+      "error": "ReferenceError: complexityDetector is not defined",
+      "context": {
+        "type": "unhandledRejection",
+        "promise": "[object Promise]"
+      },
+      "stack": "Error: ReferenceError: complexityDetector is not defined\n    at process.<anonymous> (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:15337:37)\n    at process.emit (node:events:519:28)\n    at emitUnhandledRejection (node:internal/process/promises:252:13)\n    at throwUnhandledRejectionsMode (node:internal/process/promises:388:19)\n    at processPromiseRejections (node:internal/process/promises:475:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:106:32)",
+      "prevention": "أضف معالجة أخطاء شاملة"
+    },
+    {
+      "id": "failure_1766247972906_c1cbedda",
+      "timestamp": 1766247972906,
+      "error": "ReferenceError: qualityAnalyzer is not defined",
+      "context": {
+        "type": "unhandledRejection",
+        "promise": "[object Promise]"
+      },
+      "stack": "Error: ReferenceError: qualityAnalyzer is not defined\n    at process.<anonymous> (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:15337:37)\n    at process.emit (node:events:519:28)\n    at emitUnhandledRejection (node:internal/process/promises:252:13)\n    at throwUnhandledRejectionsMode (node:internal/process/promises:388:19)\n    at processPromiseRejections (node:internal/process/promises:475:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:106:32)",
+      "prevention": "أضف معالجة أخطاء شاملة"
+    },
+    {
+      "id": "failure_1766252408093_713fce70",
+      "timestamp": 1766252408093,
+      "error": "randomSession.deepDream is not a function",
+      "context": {
+        "type": "uncaughtException",
+        "critical": true
+      },
+      "stack": "TypeError: randomSession.deepDream is not a function\n    at Timeout._onTimeout (file:///C:/Users/11/OneDrive/Desktop/autogen-ai-company-simulatorW/server/server.js:15212:19)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)",
+      "prevention": "تحقق من أنواع البيانات قبل العمليات"
+    }
+  ],
+  "predictions": {},
+  "wisdom": {
+    "unhandledRejection": {
+      "successes": 0,
+      "failures": 3,
+      "bestPractices": [],
+      "avoidPatterns": [
+        "ReferenceError: ExperienceBank is not defined",
+        "ReferenceError: complexityDetector is not defined",
+        "ReferenceError: qualityAnalyzer is not defined"
+      ],
+      "recommendations": [
+        "⚠️ تجنب: ReferenceError: ExperienceBank is not defined"
+      ]
+    },
+    "uncaughtException": {
+      "successes": 0,
+      "failures": 1,
+      "bestPractices": [],
+      "avoidPatterns": [
+        "randomSession.deepDream is not a function"
+      ],
+      "recommendations": [
+        "⚠️ تجنب: randomSession.deepDream is not a function"
+      ]
+    }
+  },
+  "created": 1766247624926,
+  "version": "1.0.0"
+}

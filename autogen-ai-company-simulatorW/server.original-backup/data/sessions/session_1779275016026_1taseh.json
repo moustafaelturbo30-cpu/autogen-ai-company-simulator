@@ -1,0 +1,29 @@
+{
+  "id": "session_1779275016026_1taseh",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779275024378_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779275024378
+      },
+      {
+        "id": "msg_1779275024378_a",
+        "role": "assistant",
+        "content": "<thinking>\n### 🎯 Prioritizing Specific Tools\nThe user greeted me in Arabic. I need to respond in Arabic. No tools are required for a simple greeting.\n\n### 🚀 Streamlining Execution\nI will respond directly in Arabic.\n</thinking>\nأهلاً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1779275024378
+      }
+    ]
+  },
+  "createdAt": 1779275024378,
+  "updatedAt": 1779275024378,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

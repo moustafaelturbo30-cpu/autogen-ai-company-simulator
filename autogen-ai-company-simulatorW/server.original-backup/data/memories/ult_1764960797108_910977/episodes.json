@@ -1,0 +1,36 @@
+[
+  {
+    "id": "d926ef69dafb2d35",
+    "type": "message",
+    "content": {
+      "content": "اهلا",
+      "role": "user"
+    },
+    "timestamp": 1764960797110,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "a8d01db54a921282",
+    "type": "interaction",
+    "content": {
+      "agent": "karim",
+      "user": "اهلا",
+      "response": "Ollama API error (404): {\"error\":\"model 'mistral' not found\"}"
+    },
+    "timestamp": 1764960797157,
+    "importance": 0.6,
+    "context": null
+  },
+  {
+    "id": "993744ef9b36d656",
+    "type": "pattern_failure",
+    "content": {
+      "pattern": "اهلا",
+      "action": "Error occurred"
+    },
+    "timestamp": 1764960797158,
+    "importance": 0.8,
+    "context": null
+  }
+]

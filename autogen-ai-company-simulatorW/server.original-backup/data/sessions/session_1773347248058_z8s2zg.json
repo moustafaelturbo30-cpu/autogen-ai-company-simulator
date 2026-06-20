@@ -1,0 +1,53 @@
+{
+  "id": "session_1773347248058_z8s2zg",
+  "title": "اهلا بك صديقي\n...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773347260519_user",
+        "role": "user",
+        "content": "اهلا بك صديقي\n",
+        "timestamp": 1773347260519
+      },
+      {
+        "id": "msg_1773347260519_assistant",
+        "role": "assistant",
+        "content": "أهلاً وسهلاً! 👋\n\nأنا جاهز أساعدك في أي حاجة — كتابة كود، تصليح bugs، شرح مفاهيم، أو حتى مناقشة أفكار.\n\nشايف المشروع كبير ومتعدد المكونات:\n- **Server** (Node.js) — الباكند\n- **Extension** (VS Code) — إضافة Quantum AI Chat\n- **Frontend** (Vite + React) — واجهة الويب\n- **Electron** — تطبيق سطح المكتب\n\nإيش تبغى نبدأ فيه؟ \n<confidence level=\"95\" reason=\"تحية بسيطة وعرض مساعدة - لا حاجة لتحليل معقد\">",
+        "timestamp": 1773347260519
+      },
+      {
+        "id": "msg_1773347282748_user",
+        "role": "user",
+        "content": "ممكن تحلل الملفات الي قدامك وتقولي اهمهم؟؟ وايه اكبر ملف؟؟\n",
+        "timestamp": 1773347282748
+      },
+      {
+        "id": "msg_1773347282748_assistant",
+        "role": "assistant",
+        "content": "## 📊 تحليل المشروع\n\n### 🏆 أكبر 10 ملفات\n\n| # | الملف | الحجم | الوصف |\n|---|-------|-------|-------|\n| 1 | `server/server.js` | **626.8 KB** | 🔴 السيرفر الرئيسي - كل المنطق |\n| 2 | `App.tsx` | **145.2 KB** | المكون الرئيسي للواجهة |\n| 3 | `server/systems/orchestrator.system.js` | **86.5 KB** | نظام تنسيق الوكلاء |\n| 4 | `server/systems/intelligence.system.js` | **69.4 KB** | نظام الذكاء الاصطناعي |\n| 5 | `extensions/quantum-ai-chat/extension.js` | **68.1 KB** | إضافة VS Code |\n| 6 | `server/agents/AgentRegistry.js` | **62.8 KB** | تسجيل الوكلاء الـ 12 |\n| 7 | `server/data/codebase-index.json` | **10.6 MB** | فهرس الكودبيس |\n| 8 | `server/core/llm.js` | **38.5 KB** | الاتصال بالنماذج |\n| 9 | `server/core/legendary-thinking.js` | **35.3 KB** | نظام التفكير المتقدم |\n| 10 | `code-server/lib/vscode/` | مجلد كبير | VS Code مُعدّل |\n\n---\n\n### 🔑 أهم الملفات حسب الدور\n\n#### 1️⃣ **نقاط الدخول**\n```\nelectron/main.cjs     → تشغيل التطبيق كـ desktop app\nserver/server.js      → السيرفر الأساسي (port 5000)\nindex.html            → نقطة دخول الويب\n```\n\n#### 2️⃣ **الواجهة الأمامية (Frontend)**\n```\nApp.tsx               → المكون الرئيسي (145KB!)\ncomponents/           → مكونات React متعددة\nsrc/store.ts          → Zustand state management\n```\n\n#### 3️⃣ **الوكلاء الذكيين**\n```\nserver/agents/AgentRegistry.js      → تعريف الـ 12 وكيل\nserver/systems/orchestrator.system.js → تنسيق العمل بينهم\nserver/core/llm.js                  → الاتصال بـ Ollama/API\n```\n\n#### 4️⃣ **نظام الذاكرة والتعلم**\n```\nserver/core/agent-memory.js         → ذاكرة الوكلاء\nserver/data/consciousness/          → ملفات تفكير الوكلاء\nserver/data/learning/               → بنك الخبرات\n```\n\n---\n\n### ⚠️ ملاحظات مهمة\n\n**أكبر ملف هو `server/server.js` (626.8 KB)** - هذا حجم ضخم جداً لملف واحد! يحتوي على:\n- الـ API routes\n- WebSocket handling\n- أنظمة متعددة مدمجة\n\n**ملفات الوعي (Consciousness)**:\n```\nserver/data/consciousness/\n├── العبقري.journal    (108.1 KB) - أكبر ملف تفكير\n├── كريم.journal       (173.8 KB) - ثاني أكبر\n└── ... باقي الوكلاء\n```\n\n**قاعدة بيانات ضخمة**:\n```\nserver/data/codebase-index.json → 10.6 MB (فهرس الملفات)\n```\n\n---\n\n### 💡 توصيات سريعة\n\n1. **`server/server.js`** يحتاج refactoring - 626KB في ملف واحد غير صحي\n2. **`App.tsx`** (145KB) أيضاً كبير - يفضل تقسيمه لمكونات أصغر\n3. الملفات في `server/systems/` منظمة بشكل جيد\n\nإيش تبغى نعمل؟ نحلل ملف معين بالتفصيل؟ ولا نبدأ بـ refactoring؟\n\n<confidence level=\"90\" reason=\"تحليل مبني على أحجام الملفات من السياق - واضح ومباشر\">",
+        "timestamp": 1773347282748
+      },
+      {
+        "id": "msg_1773347392421_user",
+        "role": "user",
+        "content": "ممكن تكتب كود كدا هجربك بيه في المحرر تكتب ملف html لما اشغله يقولي اهلا",
+        "timestamp": 1773347392421
+      },
+      {
+        "id": "msg_1773347392421_assistant",
+        "role": "assistant",
+        "content": "<file path=\"test-welcome.html\">\n<!DOCTYPE html>\n<html lang=\"ar\" dir=\"rtl\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>مرحباً</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        \n        body {\n            min-height: 100vh;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            font-family: 'Segoe UI', Tahoma, sans-serif;\n        }\n        \n        .welcome-card {\n            background: white;\n            padding: 40px 60px;\n            border-radius: 16px;\n            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);\n            text-align: center;\n            animation: fadeIn 0.6s ease-out;\n        }\n        \n        h1 {\n            color: #333;\n            font-size: 3rem;\n            margin-bottom: 10px;\n        }\n        \n        .subtitle {\n            color: #666;\n            font-size: 1.1rem;\n        }\n        \n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n                transform: translateY(-20px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n    </style>\n</head>\n<body>\n    <div class=\"welcome-card\">\n        <h1>أهلاً بك! 👋</h1>\n        <p class=\"subtitle\">تم تشغيل الصفحة بنجاح</p>\n    </div>\n</body>\n</html>\n</file>\n\nتم إنشاء الملف `test-welcome.html` في جذر المشروع.\n\n**للتشغيل:**\n```bash\n# افتح الملف مباشرة في المتصفح\nstart test-welcome.html      # Windows\n# أو\nopen test-welcome.html       # Mac\n# أو\nxdg-open test-welcome.html   # Linux\n```\n\nأو ببساطة اضغط `Ctrl+O` في المتصفح واختر الملف.\n\n<confidence level=\"100\" reason=\"ملف HTML بسيط وواضح - لا مجال للخطأ\">",
+        "timestamp": 1773347392421
+      }
+    ]
+  },
+  "createdAt": 1773347260519,
+  "updatedAt": 1773347392421,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

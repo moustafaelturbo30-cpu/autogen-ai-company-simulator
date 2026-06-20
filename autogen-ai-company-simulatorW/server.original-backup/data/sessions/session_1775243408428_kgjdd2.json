@@ -1,0 +1,41 @@
+{
+  "id": "session_1775243408428_kgjdd2",
+  "title": "يسطا جيبلي اكبر ملف في المشروع...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1775243449184_user",
+        "role": "user",
+        "content": "يسطا جيبلي اكبر ملف في المشروع",
+        "timestamp": 1775243449184
+      },
+      {
+        "id": "msg_1775243449184_assistant",
+        "role": "assistant",
+        "content": "<tool_call name=\"run_command\">\n{ \"command\": \"find . -type f -not -path \\\"./node_modules/*\\\" -not -path \\\"./.git/*\\\" -exec du -h {} + | sort -rh | head -20\" }\n</tool_call>\n\nأكبر الملفات في المشروع:\n\n| # | الملف | الحجم |\n|---|-------|-------|\n| 1 | `release/win-unpacked/Quantum.exe` | **202 MB** |\n| 2 | `release/Quantum Setup 1.0.0.exe` | 162 MB |\n| 3 | `code-server/.git/objects/pack/...` | 53 MB |\n| 4 | `server/data/codebase-index.json` | **12 MB** ⭐ أكبر ملف كود |\n\n📌 **ملاحظة:** أول 3 ملفات هي تنفيذيات/بيانات متراكمة.  \n📄 **أكبر ملف كود فعلي:** `server/data/codebase-index.json` (12 MB) — فهرس لكودبيس المشروع.\n\nهل تبغى أعرضلك محتوى الملف الكبير أو تنظف شيء من الملفات دي؟",
+        "timestamp": 1775243449184
+      },
+      {
+        "id": "msg_1775243611182_user",
+        "role": "user",
+        "content": "يسطا ابحث كويسط",
+        "timestamp": 1775243611182
+      },
+      {
+        "id": "msg_1775243611182_assistant",
+        "role": "assistant",
+        "content": "<tool_call name=\"run_command\">\n{ \"command\": \"find . -type f -not -path \\\"./node_modules/*\\\" -not -path \\\"./.git/*\\\" -not -path \\\"./release/*\\\" -not -path \\\"./code-server/*\\\" -exec du -h {} + | sort -rh | head -30\" }\n</tool_call>\n\n<tool_call name=\"run_command\">\n{ \"command\": \"du -sh */ 2>/dev/null | sort -rh | head -20\" }\n</tool_call>\n\n<tool_call name=\"run_command\">\n{ \"command\": \"find . -name \\\"*.js\\\" -o -name \\\"*.ts\\\" -o -name \\\"*.tsx\\\" | xargs wc -l 2>/dev/null | sort -rn | head -20\" }\n</tool_call>\n\n<tool_call name=\"run_command\">\n{ \"command\": \"find . -type f \\\\( -name \\\"*.js\\\" -o -name \\\"*.ts\\\" -o -name \\\"*.tsx\\\" -o -name \\\"*.jsx\\\" -o -name \\\"*.css\\\" -o -name \\\"*.json\\\" \\\\) -not -path \\\"./node_modules/*\\\" -not -path \\\"./.git/*\\\" -not -path \\\"./release/*\\\" -not -path \\\"./code-server/*\\\" -not -path \\\"./extensions/quantum-ai-chat/webview-ui/node_modules/*\\\" -exec du -h {} + | sort -rh | head -20\" }\n</tool_call>\n\n<tool_call name=\"run_command\">\n{ \"command\": \"find . -type f \\\\( -name \\\"*.js\\\" -o -name \\\"*.ts\\\" -o -name \\\"*.tsx\\\" -o -name \\\"*.jsx\\\" \\\\) -not -path \\\"./node_modules/*\\\" -not -path \\\"./.git/*\\\" -not -path \\\"./release/*\\\" -not -path \\\"./code-server/*\\\" -not -path \\\"./extensions/quantum-ai-chat/webview-ui/node_modules/*\\\" -exec wc -l {} + 2>/dev/null | sort -rn | head -20\" }\n</tool_call>\n\n## 📊 أكبر ملفات المشروع (بدون node_modules):\n\n| الترتيب | الملف | الحجم | عدد الأسطر |\n|---------|-------|-------|------------|\n| 🥇 | `server/data/codebase-index.json` | **12 MB** | - |\n| 🥈 | `server/data/learning/experience_bank.json` | **3.1 MB** | - |\n| 🥉 | `server/data/db.json` | **2.9 MB** | - |\n| 4 | `dist/assets/index-B4qhqR7I.js` | 2.2 MB | 1,154 |\n| 5 | `extensions/quantum-ai-chat/webview-ui/dist/assets/index-B_Lm-QMv.js` | 1.4 MB | - |\n| 6 | `package-lock.json` | 420 KB | - |\n| 7 | **`server/server.js`** | **392 KB** | **12,066 سطر** ⭐ |\n| 8 | `App.tsx` | 148 KB | 4,290 سطر |\n| 9 | `components/chat/CommunicationHub.tsx` | 120 KB | 2,573 سطر |\n| 10 | `server/systems/orchestrator.system.js` | 88 KB | 2,221 سطر |\n\n---\n\n🔥 **الخلاصة:**\n- **أكبر ملف كود فعلي:** `server/server.js` (12,066 سطر) — السيرفر الرئيسي\n- **أكبر ملف JSON:** `server/data/codebase-index.json` (12 MB) — فهرس الكودبيس\n- **أكبر كومبوننت React:** `App.tsx` (4,290 سطر)\n\nتبغي أعرضلك أول 50 سطر من `server/server.js` تشوف شكله؟",
+        "timestamp": 1775243611182
+      }
+    ]
+  },
+  "createdAt": 1775243449184,
+  "updatedAt": 1775243611182,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

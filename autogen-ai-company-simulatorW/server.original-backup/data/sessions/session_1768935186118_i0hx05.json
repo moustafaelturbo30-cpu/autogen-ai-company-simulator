@@ -1,0 +1,30 @@
+{
+  "id": "session_1768935186118_i0hx05",
+  "title": "[صورة مرفقة]\nاستخرج النص من ال...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1768935253716_user",
+        "role": "user",
+        "content": "[صورة مرفقة]\nاستخرج النص من الصورة",
+        "timestamp": 1768935253716,
+        "image": "/uploads/img_1768935186140.png"
+      },
+      {
+        "id": "msg_1768935253716_assistant",
+        "role": "assistant",
+        "content": "<thinking>\n🔍 المستخدم يريد استخراج النص من الصورة بناءً على تحليل OCR المقدم.\n🧩 التحديات: النص المُستخرج يحتوي على رموز غير قابلة للقراءة (مثل ‏) وأجزاء مُشوشة بين العربية والإنجليزية.\n💡 الخيارات: \n1. تنظيف النص من الرموز غير الضرورية (مثل Unicode RLM).\n2. فصل الأجزاء العربية والإنجليزية.\n3. إبراز العناصر الواضحة مثل \"CE BOUNTY\" و\"EF 00\".\n🎯 القرار: تقديم النص المُنظف مع تحديد الأجزاء المُحتملة مع ملاحظة عدم دقة OCR.\n</thinking>\n\nالنص المستخرج بعد التنظيف (مع إزالة الرموز غير القابلة للقراءة مثل ‏):\n\n```\n3 وس وس الا ل نا ل ا\nا ا دنا\nوب EF 0 0 ا ١ F of Cig | د ah\n\"CE BOUNTY es\n- y 1 ; 2 - 4 / y/ JA \" 8 » 0\nلحك 18 ؤ 17\n; 4 0 Ri lees\nor SAE 1\" لحر 0\n1 در ا نب RB:\ngos X : i ميج 1 - ee\nBN Er 0 4 Tok: ee.\nTas Tg eR \\ gh ب\nTe ب Tae &\nx Be oe 5 pay oo\noy 8 Th - \" 3\n5 (IR Fa 4 8\nاا I +4 ف هرب\nان ل 4 &\nل fs ال ٍ\nNr VATA \\ — : 1\nTL صر 4 ا ب ونا ٍ 1\nان y » 6 0 0 1 a\n5 8 5 1 0 /\nالي * 2 1 إن ني ا 00\" حلا J\n\\ - oF bi See : 2 3 » 4\\ f — /;\nَل\" 1 ONE: 1 \"م /\n. ا ل سوا 66 >\nا 4 4 ER = 9 : 7\nاا 4 كح Tigh با ) vd ag ذطك 3 ee\na BERRI بي = Rr 25s\n0 N Cw eon £ aA Ct Eh اح fe A ES J ال\n3 8 i O~ 5 wa RS و << A A : >\nAl Cora Sy 4 - 0 - 5 حم\n\"= Nan 8 1 a 0\nلك NA م ا a را — Cd\nhE هه Pics Ss اا : :\nاي Rp oN ل AY\n: 4 ١ أ يش دي #7 1 ال . 8 9\n4 0 \\ |: LAT Sot ا | Loa <\n\"4 vg 7و dwatam d | ا = ;\n. ل 7 / i ا اي . [| 1 Rey 7\nCty - نذا > 4 a) ا gy ٠6 ٠\npe pp | ل ام © - A 0 7 Le\nال لي الت ا ف ا ا ا RE 4\nا ا ا ا REN ا او VT rel 8\n7 6 ا Sa اذا ل لد ل ا اريزا ا جا SL رقا ولي ا ول\" ae \"a\nCd IOS SB rks we اس إن الله امد LSE Rt. 4 1 ARS EN nat\n```\n\nملاحظة: النص يحتوي على أجزاء غير واضحة بسبب تشويش الصورة (مثل \"F of Cig\" التي قد تكون \"F of Cigar\"، و\"CE BOUNTY\" كعنوان رئيسي). يُنصح باستخدام أدوات OCR متقدمة مثل Tesseract مع معالجة مسبقة للصورة لتحسين النتائج.",
+        "timestamp": 1768935253716
+      }
+    ]
+  },
+  "createdAt": 1768935253716,
+  "updatedAt": 1768935253716,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "session_1773837771911_w13ceu",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773837775308_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1773837775308
+      },
+      {
+        "id": "msg_1773837775308_assistant",
+        "role": "assistant",
+        "content": "أهلاً! 👋\n\nكيف أقدر أساعدك اليوم؟",
+        "timestamp": 1773837775308
+      },
+      {
+        "id": "msg_1773837789392_user",
+        "role": "user",
+        "content": "كيف الحال",
+        "timestamp": 1773837789392
+      },
+      {
+        "id": "msg_1773837789392_assistant",
+        "role": "assistant",
+        "content": "الحمد لله، تمام! 🚀\n\nشغال على مشروع Quantum AI Chat وجاهز أساعدك في أي شيء تحتاجه — سواء تعديل كود، إضافة feature، شرح مفهوم، أو حتى مجرد نقاش تقني.\n\nعندك شيء محدد تبغى نشتغل عليه؟",
+        "timestamp": 1773837789392
+      }
+    ]
+  },
+  "createdAt": 1773837775308,
+  "updatedAt": 1773837789392,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

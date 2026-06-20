@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم النيل - المحاكاة</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>مرحبًا بك في مطعم النيل</h1>
+      <p class="subtitle">استكشف الأطباق العربية من عدة دول في تجربة وهمية حقيقية</p>
+      <nav>
+        <a href="/" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="/countries" class="nav-link"><i class="fas fa-globe-asia"></i> الدول</a>
+        <a href="#featured" class="nav-link"><i class="fas fa-star"></i> الأطباق المميزة</a>
+        <a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> عن المشروع</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay">
+        <h2>أطباق من القلب العربي</h2>
+        <p>اكتشف النكهات الأصيلة من خمس دول عربية مختلفة</p>
+        <a href="/countries" class="btn btn-hero">ابدأ الرحلة</a>
+      </div>
+    </section>
+
+    <section class="featured-countries" id="featured">
+      <h2 class="section-title">الدول المشاركة</h2>
+      <p class="section-subtitle">اختر دولة لاستكشاف أطباقها التقليدية</p>
+      <div class="countries-grid">
+        <% countries.forEach(country => { %>
+          <div class="country-card">
+            <div class="flag-container">
+              <img src="<%= country.flag_url || '/images/flags/default.png' %>" alt="علم <%= country.name %>">
+            </div>
+            <h3><%= country.name %></h3>
+            <p class="country-description"><%= country.description %></p>
+            <div class="country-stats">
+              <span><i class="fas fa-utensils"></i> <%= Math.floor(Math.random() * 10) + 5 %> أطباق</span>
+            </div>
+            <a href="/country/<%= country.id %>" class="btn btn-country">تصفح الأطباق</a>
+          </div>
+        <% }) %>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2 class="section-title">مميزات الموقع</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <i class="fas fa-search feature-icon"></i>
+          <h3>بحث متقدم</h3>
+          <p>ابحث عن الأطباق حسب الدولة أو المكونات أو النوع</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-chart-line feature-icon"></i>
+          <h3>تقييمات ذكية</h3>
+          <p>نظام تقييم وهمي يحاكي تجربة المستخدم الحقيقية</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-shopping-cart feature-icon"></i>
+          <h3>عربة تسوق</h3>
+          <p>أضف الأطباق إلى العربة لمحاكاة عملية الشراء</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-clock feature-icon"></i>
+          <h3>وقت التحضير</h3>
+          <p>معلومات عن وقت تحضير كل طبق ومكوناته</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">عن المشروع</h2>
+      <div class="about-content">
+        <p>هذا المشروع هو موقع محاكاة لمطعم عربي يعرض أطباقًا من 5 دول عربية مختلفة. الهدف هو تقديم تجربة واقعية للمستخدم مع محاكاة أنظمة الأسعار والتقييمات والحجوزات.</p>
+        <p>المشروع تم تطويره لأغراض تعليمية ويستخدم تقنيات مختلفة مثل Node.js وExpress وSQLite.</p>
+        <div class="tech-stack">
+          <span class="tech-tag">Node.js</span>
+          <span class="tech-tag">Express</span>
+          <span class="tech-tag">SQLite</span>
+          <span class="tech-tag">EJS</span>
+          <span class="tech-tag">HTML/CSS</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>مطعم النيل المحاكي</h3>
+        <p>مشروع تعليمي لتطوير مواقع الويب التفاعلية</p>
+      </div>
+      <div class="footer-section">
+        <h3>روابط سريعة</h3>
+        <a href="/">الرئيسية</a>
+        <a href="/countries">الدول</a>
+        <a href="#about">عن المشروع</a>
+      </div>
+      <div class="footer-section">
+        <h3>الاتصال</h3>
+        <p>البريد: info@nile-restaurant.com</p>
+        <p>الهاتف: 0123456789</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 مطعم النيل المحاكي. مشروع تعليمي.</p>
+      <p>جميع البيانات وهمية ولأغراض تعليمية فقط</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "id": "session_1774162352200_yixsvh",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1774162356735_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1774162356735
+      },
+      {
+        "id": "msg_1774162356735_assistant",
+        "role": "assistant",
+        "content": "أهلاً وسهلاً! 👋\n\nكيف أقدر أساعدك اليوم؟",
+        "timestamp": 1774162356735
+      },
+      {
+        "id": "msg_1774162375885_user",
+        "role": "user",
+        "content": "كيف الحال",
+        "timestamp": 1774162375885
+      },
+      {
+        "id": "msg_1774162375885_assistant",
+        "role": "assistant",
+        "content": "الحمد لله، تمام! 🚀\n\nشغال على مشروع Quantum AI Simulator، جاهز أساعدك في أي شيء تحتاجه:\n\n- 💻 كتابة أو تعديل كود\n- 🔍 البحث في المشروع\n- 🐛 إصلاح أخطاء\n- 🏗️ بناء features جديدة\n- 📚 شرح أي جزء في الكود\n\nعندك شيء محدد عايز تشتغل عليه؟",
+        "timestamp": 1774162375885
+      }
+    ]
+  },
+  "createdAt": 1774162356735,
+  "updatedAt": 1774162375885,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

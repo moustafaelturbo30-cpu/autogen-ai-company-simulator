@@ -1,0 +1,29 @@
+{
+  "id": "session_1767944379986_d3bmpi",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1767944400319_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1767944400319
+      },
+      {
+        "id": "msg_1767944400319_assistant",
+        "role": "assistant",
+        "content": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1767944400319
+      }
+    ]
+  },
+  "createdAt": 1767944400319,
+  "updatedAt": 1767944400319,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

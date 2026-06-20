@@ -1,0 +1,30 @@
+{
+  "id": "session_1769259152102_j9ikqo",
+  "title": "اكتب لي ملف HTML لساعه مؤقت ...",
+  "chat": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "اكتب لي ملف HTML لساعه مؤقت ",
+        "timestamp": 1769259700694
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1769259700694
+      }
+    ]
+  },
+  "createdAt": 1769259700694,
+  "updatedAt": 1769259700694,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

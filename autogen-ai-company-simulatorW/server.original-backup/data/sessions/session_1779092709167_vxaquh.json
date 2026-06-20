@@ -1,0 +1,29 @@
+{
+  "id": "session_1779092709167_vxaquh",
+  "title": "ابحث عالانترنت عن Antigravity ...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779092710899_user",
+        "role": "user",
+        "content": "ابحث عالانترنت عن Antigravity IDE",
+        "timestamp": 1779092710899
+      },
+      {
+        "id": "msg_1779092710899_assistant",
+        "role": "assistant",
+        "content": "<tool_call name=\"web_search\">\n{ \"query\": \"Antigravity IDE\" }\n</tool_call>",
+        "timestamp": 1779092710899
+      }
+    ]
+  },
+  "createdAt": 1779092710899,
+  "updatedAt": 1779092710899,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

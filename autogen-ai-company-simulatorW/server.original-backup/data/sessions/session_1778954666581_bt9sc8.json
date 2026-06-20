@@ -1,0 +1,29 @@
+{
+  "id": "session_1778954666581_bt9sc8",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1778954670700_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1778954670700
+      },
+      {
+        "id": "msg_1778954670700_assistant",
+        "role": "assistant",
+        "content": "أهلاً بك! أنا العبقري، مهندس البرمجيات الخاص بك هنا في Quantum AI Chat. 🚀\n\nأنا جاهز لمساعدتك في أي شيء يخص البرمجة، سواء كنت تريد بناء ميزة جديدة، إصلاح أخطاء (Bugs)، أو تحليل الكود في مشروعك.\n\nكيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1778954670700
+      }
+    ]
+  },
+  "createdAt": 1778954670700,
+  "updatedAt": 1778954670700,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

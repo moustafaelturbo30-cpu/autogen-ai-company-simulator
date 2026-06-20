@@ -1,0 +1,41 @@
+{
+  "id": "session_1772297514440_fqjhyg",
+  "title": "لا انت شغله حاليا قدامي بالتير...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1772297559474_user",
+        "role": "user",
+        "content": "لا انت شغله حاليا قدامي بالتيرمنال امر ollama list",
+        "timestamp": 1772297559474
+      },
+      {
+        "id": "msg_1772297559474_assistant",
+        "role": "assistant",
+        "content": "<cmd>ollama list</cmd>",
+        "timestamp": 1772297559474
+      },
+      {
+        "id": "msg_1772297647154_user",
+        "role": "user",
+        "content": "[TERMINAL_RESULT command=\"ollama list\" exitCode=\"-1\" success=\"false\"]\nCommand 'ollama' is not allowed\n[/TERMINAL_RESULT]\nاستمر في العمل بناءً على نتيجة الأمر أعلاه.",
+        "timestamp": 1772297647154
+      },
+      {
+        "id": "msg_1772297647154_assistant",
+        "role": "assistant",
+        "content": "يبدو أن أمر `ollama` **غير مسموح به** في بيئتك الحالية. هذا يحدث عادةً في الحالات التالية:\n\n## 🔍 أسباب المشكلة:\n1. **Ollama غير مثبت** على النظام\n2. **مشكلة صلاحيات** (Permissions) - تحتاج sudo\n3. **الخدمة (Service) متوقفة** أو لم يتم تشغيلها\n4. **بيئة مقيدة** (مثل بعض بيئات التطوير السحابية التي تحظر تنفيذ ثنائيات معينة)\n\n## ✅ خطوات الحل:\n\n**أولاً: تحقق من التثبيت**\n```bash\nwhich ollama\n```\n\n**ثانياً: جرب مع sudo**\n```bash\nsudo ollama list\n```\n\n**ثالثاً: تحقق من حالة الخدمة**\n```bash\nsudo systemctl status ollama\n# أو لتشغيلها:\nsudo systemctl start ollama\n```\n\n**رابعاً: إذا لم يكن مثبتاً**\n```bash\ncurl -fsSL https://ollama.com/install.sh | sh\n```\n\n**خامساً: كبديل - استخدم Docker**\n```bash\ndocker run -d -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama\ndocker exec -it ollama ollama list\n```\n\nهل تريد مني مساعدتك في تنفيذ أحد هذه الحلول؟ أخبرني بنوع نظام التشغيل (Ubuntu/CentOS/macOS) لأعطيك الأوامر الدقيقة.",
+        "timestamp": 1772297647154
+      }
+    ]
+  },
+  "createdAt": 1772297559474,
+  "updatedAt": 1772297647154,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

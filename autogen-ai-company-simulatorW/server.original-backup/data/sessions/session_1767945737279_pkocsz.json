@@ -1,0 +1,29 @@
+{
+  "id": "session_1767945737279_pkocsz",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1767945738332_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1767945738332
+      },
+      {
+        "id": "msg_1767945738332_assistant",
+        "role": "assistant",
+        "content": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1767945738332
+      }
+    ]
+  },
+  "createdAt": 1767945738332,
+  "updatedAt": 1767945738332,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

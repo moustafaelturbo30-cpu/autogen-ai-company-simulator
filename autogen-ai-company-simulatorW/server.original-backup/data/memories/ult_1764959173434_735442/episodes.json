@@ -1,0 +1,36 @@
+[
+  {
+    "id": "2c6c16ab47e1624d",
+    "type": "message",
+    "content": {
+      "content": "أريد بناء صفحة هبوط شخصية (Landing Page) لمصور فوتوغرافي، تكون بأسلوب modern gallery داكن.نعم، ابدأ فوراً",
+      "role": "user"
+    },
+    "timestamp": 1764959173435,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "26e185075b904348",
+    "type": "interaction",
+    "content": {
+      "agent": "karim",
+      "user": "أريد بناء صفحة هبوط شخصية (Landing Page) لمصور فوتوغرافي، تكون بأسلوب modern gallery داكن.نعم، ابدأ فوراً",
+      "response": "Model timeout after 60000ms"
+    },
+    "timestamp": 1764959233462,
+    "importance": 0.6,
+    "context": null
+  },
+  {
+    "id": "decbc7cc0467a632",
+    "type": "pattern_failure",
+    "content": {
+      "pattern": "أريد بناء صفحة هبوط شخصية (Landing Page) لمصور فوت",
+      "action": "Error occurred"
+    },
+    "timestamp": 1764959233464,
+    "importance": 0.8,
+    "context": null
+  }
+]

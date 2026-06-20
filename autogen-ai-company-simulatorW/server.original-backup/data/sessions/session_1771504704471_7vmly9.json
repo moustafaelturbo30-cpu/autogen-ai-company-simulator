@@ -1,0 +1,53 @@
+{
+  "id": "session_1771504704471_7vmly9",
+  "title": "يسطا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1771504718475_user",
+        "role": "user",
+        "content": "يسطا",
+        "timestamp": 1771504718475
+      },
+      {
+        "id": "msg_1771504718475_assistant",
+        "role": "assistant",
+        "content": "أهلاً بيك يا صاحبي! 🚀\n\nأنا جاهز أساعدك في أي حاجة تحتاجها:\n\n**Frontend:** React, Next.js, TypeScript, Tailwind CSS, State Management (Redux/Zustand)\n**Backend:** Node.js, Express, NestJS, APIs (REST/GraphQL)\n**Database:** PostgreSQL, MongoDB, Prisma, Firebase\n**DevOps:** Docker, CI/CD, Deployment (Vercel/Netlify/Railway)\n\n**إيه اللي محتاجه دلوقتي؟**\n- بناء مشروع من الصفر؟\n- Debug لمشكلة في الكود؟\n- Refactor لكود قديم؟\n- Optimization للأداء؟\n- تعلم concept معين؟\n\nقللي بالتفصيل وهبدأ فيها على طول! 💪",
+        "timestamp": 1771504718475
+      },
+      {
+        "id": "msg_1771504748903_user",
+        "role": "user",
+        "content": "هو احنا في سنه كام",
+        "timestamp": 1771504748903
+      },
+      {
+        "id": "msg_1771504748903_assistant",
+        "role": "assistant",
+        "content": "احنا في **2025** يا سيدي (1446 هجري) 🗓️\n\nلكن لو تقصد حاجة تانية:\n- **سنة دراسية؟** (أولى، تانية، تالتة...)\n- **سنة خبرة في شغل معين؟**\n- **سنة في تعلم البرمجة؟**\n\nوضحلي السياق عشان أساعدك صح! 💡",
+        "timestamp": 1771504748903
+      },
+      {
+        "id": "msg_1771504777479_user",
+        "role": "user",
+        "content": "ابحث عالانترنت وقولي احنا في سنه كام",
+        "timestamp": 1771504777479
+      },
+      {
+        "id": "msg_1771504777479_assistant",
+        "role": "assistant",
+        "content": "أنا للأسف **مش قادر أبحث على الإنترنت** في الوقت الفعلي (Real-time) 🌐❌\n\nلكن بناءً على آخر معلومات عندي:\n\n📅 **التاريخ الحالي:**\n- **ميلادي:** 2024 م (ديسمبر)\n- **هجري:** 1446 هـ (جمادى الأولى/الثانية تقريباً)\n\n⚠️ **ملحوظة:** لو تاريخي مش متزامن مع الواقع (ممكن يكون عندك 2025 مثلاً)، يبقى أنا محدث لغاية أبريل 2024 تقريباً.\n\n**للتأكد الفوري:**\n- شوف تاريخ النهاردة على موبايلك/كمبيوترك\n- أو ادخل على `time.is` من أي متصفح\n\nإيه السنة اللي ظاهرة عندك دلوقتي؟ 🤔",
+        "timestamp": 1771504777479
+      }
+    ]
+  },
+  "createdAt": 1771504718475,
+  "updatedAt": 1771504777479,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

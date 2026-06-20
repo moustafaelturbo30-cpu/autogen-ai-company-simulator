@@ -1,0 +1,125 @@
+{
+  "id": "session_1773746747365_abpspo",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773746753304_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1773746753304
+      },
+      {
+        "id": "msg_1773746753304_assistant",
+        "role": "assistant",
+        "content": "أهلاً! 👋\n\nأنا العبقري — المبرمج الرئيسي في فريق Quantum AI. جاهز أساعدك في:\n\n• كتابة وتعديل الكود (JavaScript/TypeScript, React, Node.js)\n• صلاحة الأخطاء والـ debugging\n• مراجعة الكود وتحسين الأداء\n• بناء features جديدة\n\nوش عندك؟ 🚀\n\n<confidence level=\"100\" reason=\"رد تحية بسيط وواضح\">",
+        "timestamp": 1773746753304
+      },
+      {
+        "id": "msg_1773747054100_user",
+        "role": "user",
+        "content": "هلانت شايف الملفات والمشروع الضخم قدامك؟",
+        "timestamp": 1773747054100
+      },
+      {
+        "id": "msg_1773747054100_assistant",
+        "role": "assistant",
+        "content": "أيوه، شايف المشروع كامل قدامي! 👀\n\n**اللي شايفه حالياً:**\n\n📁 **شجرة الملفات كاملة** — حوالي 100+ ملف ومجلد:\n- `server/` — السيرفر Node.js (ESM)\n- `extensions/quantum-ai-chat/` — الـ VS Code Extension\n- `components/` — مكونات React\n- `electron/` — ملفات Electron للـ Desktop App\n- `code-server/` — كود VS Code نفسه (الجزء الكبير)\n\n🔍 **نتائج البحث المرفقة** — فيه 3 matches ظاهرين:\n- `llm.js` سطر 377 — دالة `getProjectFilesContext` (فارغة حالياً مع TODO)\n- `vscodeSocket.test.ts` — اختبارات لـ EditorSessionManager\n\n📂 **المسار الحالي:** `/home/user/vscode/autogen-ai-company-simulatorW`\n\n**Branch:** `my-ide` (1373 تغيير غير مُرسل!)\n\n---\n\nإذا عايز أقرأ أي ملف بالتفصيل أو أعدل على حاجة، عندي كل الأدوات:\n- `<cmd>cat -n` لقراءة أي ملف\n- `<edit>` لتعديل أسطر محددة\n- `<file>` لإنشاء ملفات جديدة\n\nوش تحب نشتغل في المشروع الضخم ده؟ 🚀\n\n<confidence level=\"100\" reason=\"تأكيد واضح على رؤية المشروع كامل\">",
+        "timestamp": 1773747054100
+      },
+      {
+        "id": "msg_1773747079186_user",
+        "role": "user",
+        "content": "اقرا لي اكبر ملف فيهم كلهم",
+        "timestamp": 1773747079186
+      },
+      {
+        "id": "msg_1773747079186_assistant",
+        "role": "assistant",
+        "content": "<cmd>find . -type f -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" -exec wc -l {} + | sort -rn | head -20</cmd>",
+        "timestamp": 1773747079186
+      },
+      {
+        "id": "msg_1773747117792_user",
+        "role": "user",
+        "content": "اقرا لي اكبر ملف فيهم كلهم\n",
+        "timestamp": 1773747117792
+      },
+      {
+        "id": "msg_1773747117792_assistant",
+        "role": "assistant",
+        "content": "<cmd>find . -type f -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" -exec wc -l {} + | sort -rn | head -5</cmd>",
+        "timestamp": 1773747117792
+      },
+      {
+        "id": "msg_1773747927570_user",
+        "role": "user",
+        "content": "اكتب لي ملف كود يعرض hello world\n",
+        "timestamp": 1773747927570
+      },
+      {
+        "id": "msg_1773747927570_assistant",
+        "role": "assistant",
+        "content": "<file path=\"hello-world.js\">\n// 👋 برنامج بسيط يطبع Hello World\n\n/**\n * دالة تعرض رسالة الترحيب\n */\nfunction sayHello() {\n  const message = \"Hello World! 🌍\";\n  console.log(message);\n  return message;\n}\n\n// تنفيذ البرنامج\nif (require.main === module) {\n  sayHello();\n}\n\nmodule.exports = { sayHello };\n</file>",
+        "timestamp": 1773747927570
+      },
+      {
+        "id": "msg_1773748980484_user",
+        "role": "user",
+        "content": "[📄 الملف المفتوح حالياً: hello-world.js | المسار: /home/user/vscode/autogen-ai-company-simulatorW/hello-world.js | اللغة: javascript]\n[عدد الأسطر: 17]\n```javascript\n1: // 👋 برنامج بسيط يطبع Hello World\n2: \n3: /**\n4:  * دالة تعرض رسالة الترحيب\n5:  */\n6: function sayHello() {\n7:   const message = \"Hello World! 🌍\";\n8:   console.log(message);\n9:   return message;\n10: }\n11: \n12: // تنفيذ البرنامج\n13: if (require.main === module) {\n14:   sayHello();\n15: }\n16: \n17: module.exports = { sayHello };\n```\n[نهاية الملف]\n\n⚠️ مهم: لو طلبت تعديل، استخدم <edit path=\"/home/user/vscode/autogen-ai-company-simulatorW/hello-world.js\" startLine=\"X\" endLine=\"Y\"> للتعديل الجزئي.\n\nرسالة المستخدم: اهلا صديقي",
+        "timestamp": 1773748980484
+      },
+      {
+        "id": "msg_1773748980484_assistant",
+        "role": "assistant",
+        "content": "أيوه، شايف المشروع كامل قدامي! 👀\n\n**اللي شايفه حالياً:**\n\n📁 **شجرة الملفات كاملة** — حوالي 100+ ملف ومجلد:\n- `server/` — السيرفر Node.js (ESM)\n- `extensions/quantum-ai-chat/` — الـ VS Code Extension\n- `components/` — مكونات React\n- `electron/` — ملفات Electron للـ Desktop App\n- `code-server/` — كود VS Code نفسه (الجزء الكبير)\n\n🔍 **نتائج البحث المرفقة** — فيه 3 matches ظاهرين:\n- `llm.js` سطر 377 — دالة `getProjectFilesContext` (فارغة حالياً مع TODO)\n- `vscodeSocket.test.ts` — اختبارات لـ EditorSessionManager\n\n📂 **المسار الحالي:** `/home/user/vscode/autogen-ai-company-simulatorW`\n\n**Branch:** `my-ide` (1373 تغيير غير مُرسل!)\n\n---\n\nإذا عايز أقرأ أي ملف بالتفصيل أو أعدل على حاجة، عندي كل الأدوات:\n- `<cmd>cat -n` لقراءة أي ملف\n- `<edit>` لتعديل أسطر محددة\n- `<file>` لإنشاء ملفات جديدة\n\nوش تحب نشتغل في المشروع الضخم ده؟ 🚀\n\n<confidence level=\"100\" reason=\"تأكيد واضح على رؤية المشروع كامل\">",
+        "timestamp": 1773748980484
+      },
+      {
+        "id": "msg_1773749004606_user",
+        "role": "user",
+        "content": "[📄 الملف المفتوح حالياً: hello-world.js | المسار: /home/user/vscode/autogen-ai-company-simulatorW/hello-world.js | اللغة: javascript]\n[عدد الأسطر: 17]\n```javascript\n1: // 👋 برنامج بسيط يطبع Hello World\n2: \n3: /**\n4:  * دالة تعرض رسالة الترحيب\n5:  */\n6: function sayHello() {\n7:   const message = \"Hello World! 🌍\";\n8:   console.log(message);\n9:   return message;\n10: }\n11: \n12: // تنفيذ البرنامج\n13: if (require.main === module) {\n14:   sayHello();\n15: }\n16: \n17: module.exports = { sayHello };\n```\n[نهاية الملف]\n\n⚠️ مهم: لو طلبت تعديل، استخدم <edit path=\"/home/user/vscode/autogen-ai-company-simulatorW/hello-world.js\" startLine=\"X\" endLine=\"Y\"> للتعديل الجزئي.\n\nرسالة المستخدم: انا بقولك اهلا :]",
+        "timestamp": 1773749004606
+      },
+      {
+        "id": "msg_1773749004606_assistant",
+        "role": "assistant",
+        "content": "أهلاً يا صديقي! 😊\n\nشايفك عامل الـ `hello-world.js` وشغال — كل حاجة تمام؟\n\nوش نشتغل بعد كده؟ عايز تعدل على الملف ده، ولا تبني feature جديدة في المشروع الكبير، ولا عندك سؤال في الكود؟\n\n<confidence level=\"100\" reason=\"رد تحية بسيط وطبيعي\">",
+        "timestamp": 1773749004606
+      },
+      {
+        "id": "msg_1773749054426_user",
+        "role": "user",
+        "content": "[📄 الملف المفتوح حالياً: hello-world.js | المسار: /home/user/vscode/autogen-ai-company-simulatorW/hello-world.js | اللغة: javascript]\n[عدد الأسطر: 17]\n```javascript\n1: // 👋 برنامج بسيط يطبع Hello World\n2: \n3: /**\n4:  * دالة تعرض رسالة الترحيب\n5:  */\n6: function sayHello() {\n7:   const message = \"Hello World! 🌍\";\n8:   console.log(message);\n9:   return message;\n10: }\n11: \n12: // تنفيذ البرنامج\n13: if (require.main === module) {\n14:   sayHello();\n15: }\n16: \n17: module.exports = { sayHello };\n```\n[نهاية الملف]\n\n⚠️ مهم: لو طلبت تعديل، استخدم <edit path=\"/home/user/vscode/autogen-ai-company-simulatorW/hello-world.js\" startLine=\"X\" endLine=\"Y\"> للتعديل الجزئي.\n\nرسالة المستخدم: ضيف عليه تفاصيل اكثر ",
+        "timestamp": 1773749054426
+      },
+      {
+        "id": "msg_1773749054426_assistant",
+        "role": "assistant",
+        "content": "<edit path=\"/home/user/vscode/autogen-ai-company-simulatorW/hello-world.js\" startLine=\"1\" endLine=\"17\">\n// 👋 برنامج متقدم يعرض Hello World مع مزايا إضافية\n\nconst os = require('os');\n\n// 🎨 ألوان ANSI للـ Terminal\nconst Colors = {\n  RESET: '\\x1b[0m',\n  BRIGHT: '\\x1b[1m',\n  RED: '\\x1b[31m',\n  GREEN: '\\x1b[32m',\n  YELLOW: '\\x1b[33m',\n  BLUE: '\\x1b[34m',\n  MAGENTA: '\\x1b[35m',\n  CYAN: '\\x1b[36m',\n  WHITE: '\\x1b[37m'\n};\n\n/**\n * 🎯 كلاس Greeter للترحيب المتقدم\n */\nclass Greeter {\n  constructor(name = 'World') {\n    this.name = name;\n    this.timestamp = new Date();\n    this.systemInfo = {\n      platform: os.platform(),\n      arch: os.arch(),\n      cpus: os.cpus().length,\n      memory: Math.round(os.totalmem() / 1024 / 1024 / 1024 * 100) / 100\n    };\n  }\n\n  /**\n   * 🎨 رسم ASCII Art للترحيب\n   */\n  getAsciiArt() {\n    return `\n    ${Colors.CYAN}██╗  ██╗███████╗██╗     ██╗      ██████╗     ██╗    ██╗ ██████╗ ██████╗ ██╗     ██████╗ ${Colors.RESET}\n    ${Colors.CYAN}██║  ██║██╔════╝██║     ██║     ██╔═══██╗    ██║    ██║██╔═══██╗██╔══██╗██║     ██╔══██╗${Colors.RESET}\n    ${Colors.CYAN}███████║█████╗  ██║     ██║     ██║   ██║    ██║ █╗ ██║██║   ██║██████╔╝██║     ██║  ██║${Colors.RESET}\n    ${Colors.CYAN}██╔══██║██╔══╝  ██║     ██║     ██║   ██║    ██║███╗██║██║   ██║██╔══██╗██║     ██║  ██║${Colors.RESET}\n    ${Colors.CYAN}██║  ██║███████╗███████╗███████╗╚██████╔╝    ╚███╔███╔╝╚██████╔╝██║  ██║███████╗██████╔╝${Colors.RESET}\n    ${Colors.CYAN}╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝      ╚══╝╚══╝  ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═════╝ ${Colors.RESET}\n    `;\n  }\n\n  /**\n   * 📊 عرض معلومات النظام\n   */\n  getSystemInfo() {\n    return `\n${Colors.YELLOW}╔══════════════════════════════════════╗${Colors.RESET}\n${Colors.YELLOW}║       📊 معلومات النظام              ║${Colors.RESET}\n${Colors.YELLOW}╠══════════════════════════════════════╣${Colors.RESET}\n${Colors.YELLOW}║${Colors.RESET} 🖥️  النظام: ${Colors.GREEN}${this.systemInfo.platform.padEnd(20)}${Colors.YELLOW}║${Colors.RESET}\n${Colors.YELLOW}║${Colors.RESET} ⚙️  المعمارية: ${Colors.GREEN}${this.systemInfo.arch.padEnd(17)}${Colors.YELLOW}║${Colors.RESET}\n${Colors.YELLOW}║${Colors.RESET} 🧠 المعالجات: ${Colors.GREEN}${String(this.systemInfo.cpus).padEnd(17)}${Colors.YELLOW}║${Colors.RESET}\n${Colors.YELLOW}║${Colors.RESET} 💾 الذاكرة: ${Colors.GREEN}${this.systemInfo.memory} GB${' '.repeat(14)}${Colors.YELLOW}║${Colors.RESET}\n${Colors.YELLOW}╚══════════════════════════════════════╝${Colors.RESET}`;\n  }\n\n  /**\n   * 💬 توليد رسالة الترحيب\n   */\n  generateMessage() {\n    const hour = this.timestamp.getHours();\n    let greeting = 'Hello';\n    \n    if (hour >= 5 && hour < 12) greeting = 'Good Morning';\n    else if (hour >= 12 && hour < 17) greeting = 'Good Afternoon';\n    else if (hour >= 17 && hour < 21) greeting = 'Good Evening';\n    else greeting = 'Good Night';\n\n    return `${greeting}, ${this.name}! 👋`;\n  }\n\n  /**\n   * 🚀 عرض الترحيب الكامل\n   */\n  sayHello() {\n    console.log(this.getAsciiArt());\n    console.log(`${Colors.GREEN}${Colors.BRIGHT}${this.generateMessage()}${Colors.RESET}`);\n    console.log(`${Colors.CYAN}🕐 الوقت: ${this.timestamp.toLocaleString('ar-SA')}${Colors.RESET}`);\n    console.log(this.getSystemInfo());\n    \n    return {\n      message: this.generateMessage(),\n      timestamp: this.timestamp,\n      system: this.systemInfo\n    };\n  }\n}\n\n/**\n * 🎯 دالة رئيسية للتنفيذ\n */\nfunction main() {\n  // قراءة الاسم من معاملات سطر الأوامر\n  const args = process.argv.slice(2);\n  const name = args[0] || 'World';\n  \n  try {\n    const greeter = new Greeter(name);\n    const result = greeter.sayHello();\n    \n    // معلومات إضافية في وضع التصحيح\n    if (process.env.DEBUG) {\n      console.log(`${Colors.MAGENTA}🔍 Debug Info:${Colors.RESET}`, result);\n    }\n    \n    return result;\n  } catch (error) {\n    console.error(`${Colors.RED}❌ خطأ: ${error.message}${Colors.RESET}`);\n    process.exit(1);\n  }\n}\n\n// 🏃 تنفيذ البرنامج\nif (require.main === module) {\n  main();\n}\n\n// 📦 تصدير للاستخدام كموديول\nmodule.exports = { Greeter, main, Colors };\n</edit>",
+        "timestamp": 1773749054426
+      },
+      {
+        "id": "msg_1773749305556_user",
+        "role": "user",
+        "content": "[📄 الملف المفتوح حالياً: hello-world.js | المسار: /home/user/vscode/autogen-ai-company-simulatorW/hello-world.js | اللغة: javascript]\n[عدد الأسطر: 124]\n```javascript\n1: // 👋 برنامج متقدم يعرض Hello World مع مزايا إضافية\n2: \n3: const os = require('os');\n4: \n5: // 🎨 ألوان ANSI للـ Terminal\n6: const Colors = {\n7:   RESET: '\\x1b[0m',\n8:   BRIGHT: '\\x1b[1m',\n9:   RED: '\\x1b[31m',\n10:   GREEN: '\\x1b[32m',\n11:   YELLOW: '\\x1b[33m',\n12:   BLUE: '\\x1b[34m',\n13:   MAGENTA: '\\x1b[35m',\n14:   CYAN: '\\x1b[36m',\n15:   WHITE: '\\x1b[37m'\n16: };\n17: \n18: /**\n19:  * 🎯 كلاس Greeter للترحيب المتقدم\n20:  */\n21: class Greeter {\n22:   constructor(name = 'World') {\n23:     this.name = name;\n24:     this.timestamp = new Date();\n25:     this.systemInfo = {\n26:       platform: os.platform(),\n27:       arch: os.arch(),\n28:       cpus: os.cpus().length,\n29:       memory: Math.round(os.totalmem() / 1024 / 1024 / 1024 * 100) / 100\n30:     };\n31:   }\n32: \n33:   /**\n34:    * 🎨 رسم ASCII Art للترحيب\n35:    */\n36:   getAsciiArt() {\n37:     return `\n38:     ${Colors.CYAN}██╗  ██╗███████╗██╗     ██╗      ██████╗     ██╗    ██╗ ██████╗ ██████╗ ██╗     ██████╗ ${Colors.RESET}\n39:     ${Colors.CYAN}██║  ██║██╔════╝██║     ██║     ██╔═══██╗    ██║    ██║██╔═══██╗██╔══██╗██║     ██╔══██╗${Colors.RESET}\n40:     ${Colors.CYAN}███████║█████╗  ██║     ██║     ██║   ██║    ██║ █╗ ██║██║   ██║██████╔╝██║     ██║  ██║${Colors.RESET}\n41:     ${Colors.CYAN}██╔══██║██╔══╝  ██║     ██║     ██║   ██║    ██║███╗██║██║   ██║██╔══██╗██║     ██║  ██║${Colors.RESET}\n42:     ${Colors.CYAN}██║  ██║███████╗███████╗███████╗╚██████╔╝    ╚███╔███╔╝╚██████╔╝██║  ██║███████╗██████╔╝${Colors.RESET}\n43:     ${Colors.CYAN}╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝      ╚══╝╚══╝  ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═════╝ ${Colors.RESET}\n44:     `;\n45:   }\n46: \n47:   /**\n48:    * 📊 عرض معلومات النظام\n49:    */\n50:   getSystemInfo() {\n51:     return `\n52: ${Colors.YELLOW}╔══════════════════════════════════════╗${Colors.RESET}\n53: ${Colors.YELLOW}║       📊 معلومات النظام              ║${Colors.RESET}\n54: ${Colors.YELLOW}╠══════════════════════════════════════╣${Colors.RESET}\n55: ${Colors.YELLOW}║${Colors.RESET} 🖥️  النظام: ${Colors.GREEN}${this.systemInfo.platform.padEnd(20)}${Colors.YELLOW}║${Colors.RESET}\n56: ${Colors.YELLOW}║${Colors.RESET} ⚙️  المعمارية: ${Colors.GREEN}${this.systemInfo.arch.padEnd(17)}${Colors.YELLOW}║${Colors.RESET}\n57: ${Colors.YELLOW}║${Colors.RESET} 🧠 المعالجات: ${Colors.GREEN}${String(this.systemInfo.cpus).padEnd(17)}${Colors.YELLOW}║${Colors.RESET}\n58: ${Colors.YELLOW}║${Colors.RESET} 💾 الذاكرة: ${Colors.GREEN}${this.systemInfo.memory} GB${' '.repeat(14)}${Colors.YELLOW}║${Colors.RESET}\n59: ${Colors.YELLOW}╚══════════════════════════════════════╝${Colors.RESET}`;\n60:   }\n61: \n62:   /**\n63:    * 💬 توليد رسالة الترحيب\n64:    */\n65:   generateMessage() {\n66:     const hour = this.timestamp.getHours();\n67:     let greeting = 'Hello';\n68:     \n69:     if (hour >= 5 && hour < 12) greeting = 'Good Morning';\n70:     else if (hour >= 12 && hour < 17) greeting = 'Good Afternoon';\n71:     else if (hour >= 17 && hour < 21) greeting = 'Good Evening';\n72:     else greeting = 'Good Night';\n73: \n74:     return `${greeting}, ${this.name}! 👋`;\n75:   }\n76: \n77:   /**\n78:    * 🚀 عرض الترحيب الكامل\n79:    */\n80:   sayHello() {\n81:     console.log(this.getAsciiArt());\n82:     console.log(`${Colors.GREEN}${Colors.BRIGHT}${this.generateMessage()}${Colors.RESET}`);\n83:     console.log(`${Colors.CYAN}🕐 الوقت: ${this.timestamp.toLocaleString('ar-SA')}${Colors.RESET}`);\n84:     console.log(this.getSystemInfo());\n85:     \n86:     return {\n87:       message: this.generateMessage(),\n88:       timestamp: this.timestamp,\n89:       system: this.systemInfo\n90:     };\n91:   }\n92: }\n93: \n94: /**\n95:  * 🎯 دالة رئيسية للتنفيذ\n96:  */\n97: function main() {\n98:   // قراءة الاسم من معاملات سطر الأوامر\n99:   const args = process.argv.slice(2);\n100:   const name = args[0] || 'World';\n101:   \n102:   try {\n103:     const greeter = new Greeter(name);\n104:     const result = greeter.sayHello();\n105:     \n106:     // معلومات إضافية في وضع التصحيح\n107:     if (process.env.DEBUG) {\n108:       console.log(`${Colors.MAGENTA}🔍 Debug Info:${Colors.RESET}`, result);\n109:     }\n110:     \n111:     return result;\n112:   } catch (error) {\n113:     console.error(`${Colors.RED}❌ خطأ: ${error.message}${Colors.RESET}`);\n114:     process.exit(1);\n115:   }\n116: }\n117: \n118: // 🏃 تنفيذ البرنامج\n119: if (require.main === module) {\n120:   main();\n121: }\n122: \n123: // 📦 تصدير للاستخدام كموديول\n124: module.exports = { Greeter, main, Colors };\n```\n[نهاية الملف]\n\n⚠️ مهم: لو طلبت تعديل، استخدم <edit path=\"/home/user/vscode/autogen-ai-company-simulatorW/hello-world.js\" startLine=\"X\" endLine=\"Y\"> للتعديل الجزئي.\n\nرسالة المستخدم: يسطا ابحث عن اكبر ملف موجود داخل المشروع الضخم هذا",
+        "timestamp": 1773749305556
+      },
+      {
+        "id": "msg_1773749305556_assistant",
+        "role": "assistant",
+        "content": "<cmd>find . -type f -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" -not -path \"*/release/*\" -not -path \"*/dist/*\" -not -path \"*/build/*\" -exec wc -l {} + 2>/dev/null | sort -rn | head -20</cmd>",
+        "timestamp": 1773749305556
+      }
+    ]
+  },
+  "createdAt": 1773746753304,
+  "updatedAt": 1773749305556,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

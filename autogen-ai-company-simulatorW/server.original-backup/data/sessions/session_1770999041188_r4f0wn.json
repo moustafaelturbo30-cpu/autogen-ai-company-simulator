@@ -1,0 +1,30 @@
+{
+  "id": "session_1770999041188_r4f0wn",
+  "title": "صمم منصه لبيع الاسمنت الحي باس...",
+  "chat": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "صمم منصه لبيع الاسمنت الحي باسم شركة vortexa صمم الواجهه كامله ومعلومات عن الاسمنت الحي والسعر للطن 9000 جنيه\n\n",
+        "timestamp": 1770999137730
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1770999137730
+      }
+    ]
+  },
+  "createdAt": 1770999137730,
+  "updatedAt": 1770999137730,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

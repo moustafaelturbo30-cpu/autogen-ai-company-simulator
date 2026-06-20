@@ -1,0 +1,35 @@
+{
+  "id": "default-session",
+  "title": "hi...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1778760428198_user",
+        "role": "user",
+        "content": "hi",
+        "timestamp": 1778760428198
+      },
+      {
+        "id": "msg_1778761268360_user",
+        "role": "user",
+        "content": "hi",
+        "timestamp": 1778761268360
+      },
+      {
+        "id": "msg_1778761268360_assistant",
+        "role": "assistant",
+        "content": "\n\nمرحبا! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1778761268360
+      }
+    ]
+  },
+  "createdAt": 1778760428198,
+  "updatedAt": 1778761268360,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

@@ -1,0 +1,1308 @@
+// server/systems/multi-agent-orchestrator.js
+// ═══════════════════════════════════════════════════════════════════
+// 🎭 MULTI-AGENT ORCHESTRATOR v5.0
+// Plan + Task → Editor (md files)
+// Code → Editor (code files)
+// Chat → Short comments only
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+import { chatWithModelStream } from '../core/llm.js';
+import { MODELS } from '../config/models.config.js';
+import { agentRegistry, AGENT_DEFINITIONS } from '../agents/AgentRegistry.js';
+import fs from 'fs/promises';
+import path from 'path';
+
+export const AgentEventTypes = {
+    AGENT_START: 'agent_start',
+    AGENT_DONE: 'agent_done',
+    THINKING_START: 'thinking_start',
+    THINKING_CHUNK: 'thinking_chunk',
+    THINKING_END: 'thinking_end',
+    PROGRESS_STEP: 'progress_step',
+    FILE_STREAM_START: 'file_stream_start',
+    FILE_STREAM_CONTENT: 'file_stream_content',
+    FILE_STREAM_COMPLETE: 'file_stream_complete',
+    BUILD_COMPLETE: 'build_complete',
+    BUILD_ERROR: 'build_error',
+    PLAN_READY: 'plan_ready',
+    // 🆕 Activity Events
+    AGENT_ANALYZED: 'agent_analyzed',
+    AGENT_SEARCHED: 'agent_searched',
+    AGENT_EDITED: 'agent_edited',
+    AGENT_CREATED: 'agent_created',
+    AGENT_ACTIVITY: 'agent_activity',
+    // 🆕 VS Code-Style Diagnostics
+    AGENT_DIAGNOSTICS: 'agent_diagnostics',
+    // 🌐 Web Search
+    AGENT_WEB_SEARCH: 'agent_web_search'
+};
+
+export const BuildPhases = {
+    PLANNING: 'planning',
+    ARCHITECTURE: 'architecture',
+    DESIGN: 'design',
+    CODING: 'coding',
+    INTEGRATION: 'integration',
+    REVIEW: 'review',
+    TESTING: 'testing',
+    APPROVAL: 'approval'
+};
+
+function createProjectContext(request) {
+    return {
+        request,
+        masterPlan: null,
+        architecture: null,
+        designSpecs: null,
+        fileAssignments: {},
+        completedFiles: [],
+        reviewNotes: null,
+        testReport: null,
+        existingFiles: [], // 🆕 ملفات المستخدم الموجودة
+    };
+}
+
+// 🆕 تنسيق الملفات بأرقام السطور
+function formatFilesWithLineNumbers(files) {
+    if (!files || files.length === 0) return '';
+    return '\n\n📁 ملفات المشروع الحالية:\n' + files.map(f => {
+        const lines = (f.content || '').split('\n');
+        const numbered = lines.map((line, i) => `${i + 1}: ${line}`).join('\n');
+        return `--- ${f.file} (${f.language || 'unknown'}) ---\n${numbered}`;
+    }).join('\n\n');
+}
+
+class MultiAgentOrchestrator {
+    constructor() {
+        this.activeBuilds = new Map();
+        this.ALLOWED_EXTENSIONS = ['.html', '.css', '.js', '.jsx', '.ts', '.tsx', '.json', '.md', '.txt', '.svg', '.xml'];
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📢 Helper: تعليق مختصر في الشات
+    // ═══════════════════════════════════════════════════════════════
+    chatMsg(sendSSE, text) {
+        sendSSE({ type: 'response_chunk', content: text });
+    }
+
+    // 📤 Helper: ملف للمحرر
+    toEditor(sendSSE, file, content) {
+        sendSSE({ type: 'code_ready', files: [{ file, path: file, content }] });
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔬 ACTIVITY TRACKING
+    // ═══════════════════════════════════════════════════════════════
+
+    // 📄 Analyzed file with line range
+    emitAnalyzed(sendSSE, agentId, file, startLine, endLine) {
+        const ext = file.split('.').pop() || '';
+        const langMap = { js: 'JS', ts: 'TS', tsx: 'TSX', jsx: 'JSX', css: 'CSS', html: 'HTML', json: 'JSON', md: 'MD' };
+        sendSSE({
+            type: AgentEventTypes.AGENT_ANALYZED,
+            agentId,
+            file,
+            language: langMap[ext] || ext.toUpperCase(),
+            startLine,
+            endLine,
+            label: `${langMap[ext] || ext.toUpperCase()} ${file}#L${startLine}-${endLine}`
+        });
+    }
+
+    // 🔍 Search operation with results
+    emitSearched(sendSSE, agentId, query, resultsCount) {
+        sendSSE({
+            type: AgentEventTypes.AGENT_SEARCHED,
+            agentId,
+            query,
+            resultsCount,
+            label: `Searched ${query}`
+        });
+    }
+
+    // ✏️ File edited with diff stats
+    emitEdited(sendSSE, agentId, file, linesAdded, linesRemoved, warnings = 0) {
+        const ext = file.split('.').pop() || '';
+        const langMap = { js: 'JS', ts: 'TS', tsx: 'TSX', jsx: 'JSX', css: 'CSS', html: 'HTML', json: 'JSON', md: 'MD' };
+        sendSSE({
+            type: AgentEventTypes.AGENT_EDITED,
+            agentId,
+            file,
+            language: langMap[ext] || ext.toUpperCase(),
+            linesAdded,
+            linesRemoved,
+            warnings,
+            label: `${langMap[ext] || ext.toUpperCase()} ${file} +${linesAdded} -${linesRemoved}${warnings ? ` ⚠${warnings}` : ''}`
+        });
+    }
+
+    // 📁 New file created
+    emitCreated(sendSSE, agentId, file, linesAdded) {
+        const ext = file.split('.').pop() || '';
+        const langMap = { js: 'JS', ts: 'TS', tsx: 'TSX', jsx: 'JSX', css: 'CSS', html: 'HTML', json: 'JSON', md: 'MD' };
+        sendSSE({
+            type: AgentEventTypes.AGENT_CREATED,
+            agentId,
+            file,
+            language: langMap[ext] || ext.toUpperCase(),
+            linesAdded,
+            linesRemoved: 0,
+            label: `${langMap[ext] || ext.toUpperCase()} ${file} +${linesAdded}`
+        });
+    }
+
+    // 💬 Generic activity message
+    emitActivity(sendSSE, agentId, icon, text) {
+        sendSSE({
+            type: AgentEventTypes.AGENT_ACTIVITY,
+            agentId,
+            icon,
+            text,
+            label: `${icon} ${text}`
+        });
+    }
+
+    // 🆕 VS Code-Style Diagnostics - أخطاء بالسطر في المحرر
+    emitDiagnostics(sendSSE, agentId, diagnostics) {
+        if (!diagnostics || diagnostics.length === 0) return;
+        sendSSE({
+            type: AgentEventTypes.AGENT_DIAGNOSTICS,
+            agentId,
+            diagnostics,
+            label: `🏥 ${diagnostics.length} diagnostic(s)`
+        });
+    }
+
+    // 🌐 Web Search - بحث ذكي على الإنترنت
+    emitWebSearch(sendSSE, agentId, query, resultsCount, sources = []) {
+        sendSSE({
+            type: AgentEventTypes.AGENT_WEB_SEARCH,
+            agentId,
+            query,
+            resultsCount,
+            sources,
+            label: `🌐 بحث: "${query?.substring(0, 40)}" → ${resultsCount} نتيجة`
+        });
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 💾 CHECKPOINT SYSTEM (Auto-Resume)
+    // ═══════════════════════════════════════════════════════════════
+
+    async saveCheckpoint(buildId, ctx, stage) {
+        try {
+            const checkpointDir = path.join(process.cwd(), 'server', 'data', 'checkpoints');
+            await fs.mkdir(checkpointDir, { recursive: true });
+
+            const data = {
+                buildId,
+                timestamp: Date.now(),
+                stage,
+                ctx
+            };
+
+            await fs.writeFile(
+                path.join(checkpointDir, `${buildId}.json`),
+                JSON.stringify(data, null, 2)
+            );
+            log(`[💾 Checkpoint] Saved stage '${stage}' for ${buildId}`);
+        } catch (error) {
+            log(`[⚠️ Checkpoint Error] Failed to save: ${error.message}`);
+        }
+    }
+
+    async loadCheckpoint(buildId) {
+        try {
+            const filePath = path.join(process.cwd(), 'server', 'data', 'checkpoints', `${buildId}.json`);
+            const data = await fs.readFile(filePath, 'utf8');
+            return JSON.parse(data);
+        } catch (error) {
+            log(`[⚠️ Checkpoint Error] Failed to load ${buildId}: ${error.message}`);
+            return null;
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🚀 MAIN PIPELINE
+    // ═══════════════════════════════════════════════════════════════
+
+    async executeProject(request, sendSSE, projectPath, projectFiles = [], resumeBuildId = null) {
+        const buildId = resumeBuildId || `build-${Date.now()}`;
+        const startTime = Date.now();
+
+        let ctx;
+        let startPhase = BuildPhases.PLANNING;
+
+        if (resumeBuildId) {
+            const saved = await this.loadCheckpoint(resumeBuildId);
+            if (saved) {
+                ctx = saved.ctx;
+                startPhase = saved.stage;
+                this.chatMsg(sendSSE, `\n---\n\n♻️ **استعدت التقدم!**\n\n> بكمل من مرحلة: **${startPhase}**\n\n---\n`);
+            }
+        }
+
+        if (!ctx) {
+            ctx = createProjectContext(request);
+            ctx.existingFiles = projectFiles;
+            if (projectFiles.length > 0) {
+                this.chatMsg(sendSSE, `\n📁 شايف **${projectFiles.length} ملفات** في المشروع ← هشتغل عليهم\n`);
+                // 🆕 Emit analyzed events for existing files
+                for (const f of projectFiles) {
+                    const lineCount = (f.content || '').split('\n').length;
+                    this.emitAnalyzed(sendSSE, 'ahmed', f.file, 1, lineCount);
+                }
+            }
+        }
+
+        this.activeBuilds.set(buildId, { request, projectPath, startTime });
+
+        try {
+            // ═══════ Phase 1: PLAN (أحمد) ═══════
+            if (startPhase === BuildPhases.PLANNING) {
+                const planResult = await this.runAgent('ahmed', BuildPhases.PLANNING,
+                    this.promptMasterPlan(request, ctx.existingFiles), sendSSE, 'يكتب الخطة');
+
+                ctx.masterPlan = planResult;
+                // استخراج JSON من الخطة
+                const jsonMatch = planResult.match(/```json\s*([\s\S]*?)\s*```/);
+                if (jsonMatch) {
+                    try {
+                        const parsed = JSON.parse(jsonMatch[1]);
+                        ctx.fileAssignments = parsed.files || {};
+                    } catch (e) {
+                        log(`[Plan Error] Failed to parse JSON assignments: ${e.message}`);
+                        ctx.fileAssignments = this.parseFileAssignments(planResult);
+                    }
+                } else {
+                    ctx.fileAssignments = this.parseFileAssignments(planResult);
+                }
+
+                // 📋 الخطة → المحرر كملف md منسق
+                sendSSE({ type: 'plan_document', docType: 'plan', title: 'Implementation Plan', content: this.buildPlanDocument(planResult, ctx) });
+                this.chatMsg(sendSSE, `\n✅ **الخطة جاهزة!** ${Object.keys(ctx.fileAssignments).length} ملفات محددة\n\n> 📋 شوفها في المحرر ← \`plan.md\`\n`);
+
+                // 📋 Task → المحرر كملف md ديناميكي
+                sendSSE({ type: 'plan_document', docType: 'task', title: 'Task List', content: this.buildTaskDocument(ctx) });
+                this.chatMsg(sendSSE, `📝 المهام اتوزعت على الوكلاء ← \`task.md\`\n`);
+
+                // 🆕 طلب موافقة المستخدم على الخطة
+                this.chatMsg(sendSSE, `\n---\n\n📋 **هل الخطة عجبتك؟** راجعها في \`plan.md\` و \`task.md\`\n\n> ✅ اكتب **"ابدأ"** أو **"نعم"** للمتابعة\n> ❌ اكتب **"لا"** أو **"عدّل"** مع ملاحظاتك\n\n---\n`);
+                sendSSE({ type: 'plan_approval_required', buildId, planPath: 'plan.md', taskPath: 'task.md' });
+
+                // 💾 حفظ بعد التخطيط (المستخدم يقدر يكمل لاحقاً)
+                await this.saveCheckpoint(buildId, ctx, BuildPhases.ARCHITECTURE);
+
+                // ⏸️ توقف هنا – الـ Frontend هيبعت approval event
+                return { success: true, awaitingApproval: true, buildId, projectPath };
+            }
+
+            // ═══════ Phase 2: ARCHITECTURE + DESIGN ═══════
+            if (startPhase === BuildPhases.ARCHITECTURE || startPhase === BuildPhases.DESIGN) {
+                const archResult = await this.runAgent('khalid', BuildPhases.ARCHITECTURE,
+                    this.promptArchitecture(ctx), sendSSE, 'يصمم البنية');
+                ctx.architecture = archResult;
+
+                const [uiDesign, visualDesign] = await Promise.all([
+                    this.runAgent('layla', BuildPhases.DESIGN,
+                        this.promptUIDesign(ctx), sendSSE, 'تصمم الواجهة'),
+                    this.runAgent('sami', BuildPhases.DESIGN,
+                        this.promptVisualDesign(ctx), sendSSE, 'يختار الألوان')
+                ]);
+                ctx.designSpecs = `${uiDesign}\n\n${visualDesign}`;
+
+                // تحديث Task → الوكلاء في مرحلة التصميم خلصوا
+                sendSSE({ type: 'plan_document', docType: 'task', title: 'Task List', content: this.buildTaskDocument(ctx, ['planning', 'architecture', 'design']) });
+
+                // 💾 حفظ بعد التصميم
+                await this.saveCheckpoint(buildId, ctx, BuildPhases.CODING);
+                startPhase = BuildPhases.CODING;
+            }
+
+            // ═══════ Phase 3: CODE ═══════
+            if (startPhase === BuildPhases.CODING) {
+                this.chatMsg(sendSSE, `\n---\n\n### 💻 مرحلة كتابة الكود\n`);
+
+                const geniusResult = await this.runAgent('genius', BuildPhases.CODING,
+                    this.promptCoding(ctx, 'genius'), sendSSE, 'يكتب الكود الرئيسي');
+                this.collectFiles(ctx, geniusResult, 'genius', sendSSE);
+
+                const [omarResult, zainabResult] = await Promise.all([
+                    this.runAgent('omar', BuildPhases.CODING,
+                        this.promptCoding(ctx, 'omar'), sendSSE, 'يكتب Backend'),
+                    this.runAgent('zainab', BuildPhases.CODING,
+                        this.promptCoding(ctx, 'zainab'), sendSSE, 'تكتب CSS')
+                ]);
+                this.collectFiles(ctx, omarResult, 'omar', sendSSE);
+                this.collectFiles(ctx, zainabResult, 'zainab', sendSSE);
+
+                // تحديث Task
+                sendSSE({ type: 'plan_document', docType: 'task', title: 'Task List', content: this.buildTaskDocument(ctx, ['planning', 'architecture', 'design', 'coding']) });
+
+                // 💾 حفظ بعد الكود
+                await this.saveCheckpoint(buildId, ctx, BuildPhases.INTEGRATION);
+                startPhase = BuildPhases.INTEGRATION;
+            }
+
+            // ═══════ Phase 4: INTEGRATION ═══════
+            if (startPhase === BuildPhases.INTEGRATION) {
+                const integrationResult = await this.runAgent('ammar', BuildPhases.INTEGRATION,
+                    this.promptIntegration(ctx), sendSSE, 'يدمج الملفات');
+                this.collectFiles(ctx, integrationResult, 'ammar', sendSSE);
+
+                // 💾 حفظ بعد الدمج
+                await this.saveCheckpoint(buildId, ctx, BuildPhases.REVIEW);
+                startPhase = BuildPhases.REVIEW;
+            }
+
+            // ═══════ Phase 5-7: AUTONOMOUS REVIEW-FIX-ENHANCE LOOP ═══════
+            if (startPhase === BuildPhases.REVIEW) {
+                await this.reviewFixLoop(ctx, sendSSE, request);
+            }
+
+            // ═══════ النتيجة النهائية ═══════
+            const duration = (Date.now() - startTime) / 1000;
+            const files = ctx.completedFiles.map(f => ({
+                file: this.validateFileName(f.file) || f.file,
+                content: this.cleanGeneratedCode(f.content)
+            }));
+
+            // Task النهائي
+            sendSSE({ type: 'plan_document', docType: 'task', title: 'Task List', content: this.buildTaskDocument(ctx, ['planning', 'architecture', 'design', 'coding', 'integration', 'review', 'testing', 'approval']) });
+
+            // ✅ ملفات الكود أُرسلت فعلاً أثناء التنفيذ عبر collectFiles() → toEditor()
+            // لا نرسلها مرة ثانية لتجنب تكرار التابات وإعادة تشغيل الـ diff view
+
+            // تعليق نهائي في الشات
+            this.chatMsg(sendSSE, `\n---\n\n### ✅ المشروع جاهز!\n\n| | |\n|---|---|\n| 📁 الملفات | **${files.length}** |\n| ⏱️ المدة | **${(duration / 60).toFixed(1)} دقائق** |\n\n---\n`);
+
+            sendSSE({ type: AgentEventTypes.BUILD_COMPLETE, projectPath, files, duration });
+            return { success: true, projectPath, files, duration };
+
+        } catch (error) {
+            log(`[Orchestrator] ❌ Build failed: ${error.message}`);
+            this.chatMsg(sendSSE, `\n❌ فشل: ${error.message}\n`);
+            sendSSE({ type: AgentEventTypes.BUILD_ERROR, error: error.message });
+            return { success: false, error: error.message };
+        } finally {
+            this.activeBuilds.delete(buildId);
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📋 بناء ملف Plan.md منسق (للمحرر) - عنوان ديناميكي حسب المشروع
+    // ═══════════════════════════════════════════════════════════════
+
+    // 🧠 استخراج عنوان ذكي من طلب المستخدم
+    _smartTitle(text) {
+        if (!text) return '';
+        // شيل كلمات الحشو
+        const fillers = /^(قم\s*ب?|عايز|من فضلك|ممكن|لو سمحت|please|can you|i want|build me)\s*/gi;
+        let clean = text.replace(fillers, '').trim();
+        // خد أول 8 كلمات مفيدة
+        const words = clean.split(/\s+/).slice(0, 8);
+        let title = words.join(' ');
+        // لو أطول من 50 حرف، اقطع عند آخر كلمة كاملة
+        if (title.length > 50) {
+            title = title.substring(0, 50).replace(/\s+\S*$/, '');
+        }
+        return title || text.substring(0, 40).trim();
+    }
+
+    buildPlanDocument(planText, ctx) {
+        if (!planText) return '# Implementation Plan\n\nلم يتم إنشاء خطة بعد.';
+
+        // استخراج عنوان ديناميكي ذكي من الطلب
+        const projectName = this._smartTitle(ctx?.request || '');
+        const title = projectName
+            ? `# Implementation Plan — ${projectName}`
+            : '# Implementation Plan';
+
+        // شيل code blocks من النص (JSON الملفات)
+        const cleanText = planText
+            .replace(/```json[\s\S]*?```/g, '') // شيل JSON blocks
+            .trim();
+
+        // لو النص فيه headers خلاص هو منسق — بس نضيف العنوان
+        if (cleanText.startsWith('# ')) {
+            // بدل العنوان الأصلي بالعنوان الديناميكي
+            return cleanText.replace(/^#\s+.+/, title);
+        }
+
+        return title + '\n\n' + cleanText;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📝 بناء ملف Task.md (للمحرر) — ديناميكي 100% حسب المشروع
+    // ═══════════════════════════════════════════════════════════════
+
+    buildTaskDocument(ctx, completedPhases = []) {
+        const projectName = this._smartTitle(ctx?.request || '');
+        const title = projectName
+            ? `# 📋 ${projectName}`
+            : '# 📋 مهام المشروع';
+
+        // ═══ المراحل — checkboxes ديناميكية ═══
+        const phases = [
+            { id: 'planning', label: 'التخطيط', agent: 'أحمد 📋' },
+            { id: 'architecture', label: 'البنية المعمارية', agent: 'خالد 🏗️' },
+            { id: 'design', label: 'التصميم', agent: 'ليلى 🎨 + سامي 🎭' },
+            { id: 'coding', label: 'كتابة الكود', agent: 'العبقري 💻 + عمر ⚙️ + زينب 🌐' },
+            { id: 'integration', label: 'الدمج', agent: 'عمار 🔗' },
+            { id: 'review', label: 'المراجعة', agent: 'هدى 🔍' },
+            { id: 'testing', label: 'الاختبار', agent: 'ياسر 🧪' },
+            { id: 'approval', label: 'الموافقة النهائية', agent: 'نور 🧠' },
+        ];
+
+        // تحديد المرحلة الحالية (أول مرحلة مش خلصت)
+        const currentPhaseIdx = phases.findIndex(p => !completedPhases.includes(p.id));
+
+        const phaseLines = phases.map((p, i) => {
+            if (completedPhases.includes(p.id)) {
+                return `- [x] **${p.label}** — ${p.agent}`;
+            } else if (i === currentPhaseIdx) {
+                return `- [/] **${p.label}** — ${p.agent}`;
+            } else {
+                return `- [ ] **${p.label}** — ${p.agent}`;
+            }
+        }).join('\n');
+
+        // ═══ الملفات — checkboxes ديناميكية ═══
+        const fileEntries = Object.entries(ctx.fileAssignments || {});
+        const completedFileNames = (ctx.completedFiles || []).map(f => f.file);
+
+        const fileLines = fileEntries.length > 0
+            ? fileEntries.map(([f, agent]) => {
+                const done = completedFileNames.includes(f);
+                const cf = done ? (ctx.completedFiles || []).find(cf => cf.file === f) : null;
+                const lines = cf ? (cf.content || '').split('\n').length : 0;
+                if (done) {
+                    return `- [x] \`${f}\` ← ${agent} *(${lines} سطر)*`;
+                } else {
+                    return `- [ ] \`${f}\` ← ${agent}`;
+                }
+            }).join('\n')
+            : '> لم يتم تحديد الملفات بعد';
+
+        // ═══ إحصائيات ═══
+        const totalFiles = fileEntries.length;
+        const doneFiles = completedFileNames.filter(f => fileEntries.some(([k]) => k === f)).length;
+        const totalLines = (ctx.completedFiles || []).reduce((sum, f) => sum + (f.content || '').split('\n').length, 0);
+
+        return `${title}\n\n` +
+            `## المراحل\n\n${phaseLines}\n\n` +
+            `## الملفات\n\n${fileLines}\n\n` +
+            `---\n` +
+            `**${doneFiles}/${totalFiles}** ملفات مكتملة · **${totalLines}** سطر كود\n`;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🎯 RUN AGENT - صامت + تعليق مختصر في الشات
+    // ═══════════════════════════════════════════════════════════════
+
+    async runAgent(agentId, phase, prompt, sendSSE, taskDesc) {
+        const agent = AGENT_DEFINITIONS[agentId];
+        if (!agent) throw Object.assign(new Error(`Agent ${agentId} not found`), { phase });
+
+        const startTime = Date.now();
+        let result = '';
+
+        // وصف المهمة (لو مفيش وصف، نستخدم "يعمل...")
+        const actionDesc = taskDesc || 'يعمل على المهمة';
+
+        // تعليق بسيط: بدأ
+        this.chatMsg(sendSSE, `⏳ ${agent.name} ${actionDesc}...\n`);
+
+        sendSSE({
+            type: AgentEventTypes.AGENT_START,
+            agentId, agentName: agent.name,
+            agentRole: agent.role, agentColor: agent.color,
+            phase, description: actionDesc
+        });
+
+        try {
+            let isThinking = false;
+            let isWritingFile = false;
+            let currentFilePath = null;
+            let buffer = '';
+
+            await chatWithModelStream(
+                agent.model,
+                [
+                    { role: 'system', content: agent.systemPrompt },
+                    { role: 'user', content: prompt }
+                ],
+                (chunk) => {
+                    result += chunk;
+                    buffer += chunk;
+
+                    // 🔁 LOOP to process all tags in buffer
+                    let processed = true;
+                    while (processed) {
+                        processed = false;
+
+                        // 🧠 1. START THINKING
+                        if (!isThinking && !isWritingFile) {
+                            const thinkStartIdx = buffer.indexOf('<thinking>');
+                            if (thinkStartIdx !== -1) {
+                                sendSSE({ type: AgentEventTypes.THINKING_START, agentId, agentName: agent.name });
+                                isThinking = true;
+                                buffer = buffer.substring(thinkStartIdx + 10); // Remove <thinking>
+                                processed = true;
+                            }
+                        }
+
+                        // 📁 2. START FILE
+                        if (!isThinking && !isWritingFile) {
+                            const fileMatch = /<file\s+path="([^"]+)">/.exec(buffer);
+                            if (fileMatch) {
+                                currentFilePath = fileMatch[1];
+                                isWritingFile = true;
+                                sendSSE({
+                                    type: AgentEventTypes.FILE_STREAM_START,
+                                    agentId,
+                                    agentName: agent.name,
+                                    path: currentFilePath
+                                });
+                                // 🆕 Organic: emit analyzed when agent starts writing a file
+                                this.emitAnalyzed(sendSSE, agentId, currentFilePath, 1, 1);
+                                // Remove tag from buffer
+                                const tagLen = fileMatch[0].length;
+                                const tagIdx = buffer.indexOf(fileMatch[0]);
+                                buffer = buffer.substring(tagIdx + tagLen);
+                                processed = true;
+                            }
+                        }
+
+                        // 🧠 3. PROCESS THINKING CONTENT
+                        if (isThinking) {
+                            const thinkEndIdx = buffer.indexOf('</thinking>');
+                            if (thinkEndIdx !== -1) {
+                                // Found end
+                                const content = buffer.substring(0, thinkEndIdx);
+                                if (content) sendSSE({ type: AgentEventTypes.THINKING_CHUNK, agentId, agentName: agent.name, content });
+                                sendSSE({ type: AgentEventTypes.THINKING_END, agentId, agentName: agent.name });
+
+                                isThinking = false;
+                                buffer = buffer.substring(thinkEndIdx + 11); // Remove </thinking>
+                                processed = true;
+                            } else {
+                                // Send all buffer except potential partial closing tag
+                                if (buffer.length > 0) {
+                                    sendSSE({ type: AgentEventTypes.THINKING_CHUNK, agentId, agentName: agent.name, content: buffer });
+                                    buffer = '';
+                                }
+                            }
+                        }
+
+                        // 📁 4. PROCESS FILE CONTENT (LIVE CODING!)
+                        if (isWritingFile && currentFilePath) {
+                            const fileEndIdx = buffer.indexOf('</file>');
+                            if (fileEndIdx !== -1) {
+                                // Found end
+                                const content = buffer.substring(0, fileEndIdx);
+                                const lineCount = content ? content.split('\n').length : 0;
+                                if (content) {
+                                    sendSSE({
+                                        type: AgentEventTypes.FILE_STREAM_CONTENT,
+                                        agentId,
+                                        agentName: agent.name,
+                                        path: currentFilePath,
+                                        content,
+                                        linesCount: lineCount
+                                    });
+                                }
+                                sendSSE({
+                                    type: AgentEventTypes.FILE_STREAM_COMPLETE,
+                                    agentId,
+                                    agentName: agent.name,
+                                    path: currentFilePath,
+                                    content: content // Send final chunk to ensure completion
+                                });
+
+                                // 🆕 Organic: update analyzed with real line count after file is complete
+                                this.emitAnalyzed(sendSSE, agentId, currentFilePath, 1, lineCount);
+
+                                isWritingFile = false;
+                                currentFilePath = null;
+                                buffer = buffer.substring(fileEndIdx + 7); // Remove </file>
+                                processed = true;
+                            } else {
+                                // Send content if buffer is getting large or just trickle it
+                                if (buffer.length > 10) {
+                                    const safeContent = buffer.substring(0, buffer.length - 10);
+                                    sendSSE({
+                                        type: AgentEventTypes.FILE_STREAM_CONTENT,
+                                        agentId,
+                                        agentName: agent.name,
+                                        path: currentFilePath,
+                                        content: safeContent,
+                                        linesCount: safeContent.split('\n').length
+                                    });
+                                    buffer = buffer.substring(buffer.length - 10);
+                                }
+                            }
+                        }
+                    } // End While
+
+                    // Silent mode: Keep buffer small if not in special state
+                    if (!isThinking && !isWritingFile && buffer.length > 200) {
+                        // Keep last 100 chars just in case of partial tag match
+                        buffer = buffer.slice(-100);
+                    }
+                }
+            );
+
+            const duration = (Date.now() - startTime) / 1000;
+
+            // تعليق بسيط: خلص
+            this.chatMsg(sendSSE, `\n✅ **${agent.name}** خلص *(${duration.toFixed(0)}ث)*\n`);
+            sendSSE({ type: AgentEventTypes.AGENT_DONE, agentId, agentName: agent.name, duration });
+            agentRegistry.completeTask(agentId);
+            return result;
+
+        } catch (error) {
+            this.chatMsg(sendSSE, `\n❌ **${agent.name}** فشل\n\n> \`${error.message}\`\n`);
+            agentRegistry.failTask(agentId, error.message);
+            throw Object.assign(error, { phase });
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📝 PROMPTS
+    // ═══════════════════════════════════════════════════════════════
+
+    promptMasterPlan(request, existingFiles = []) {
+        const filesCtx = formatFilesWithLineNumbers(existingFiles);
+        return `حلل هذا الطلب واكتب خطة عمل شاملة:
+"${request}"
+${filesCtx ? `
+⚠️ الملفات التالية موجودة فعلاً في المشروع. عدّل عليهم بدل ما تكتبهم من الصفر:
+${filesCtx}` : ''}
+
+أنت "أحمد" (مدير المشروع). بصفتك موديلاً ذكياً، قم ببناء خطة كاملة ومبهرة حسب رؤيتك.
+- لا تلتزم بقالب ثابت ممل، بل ابتكر الهيكلية الأنسب للمشروع.
+- **استخدم Mermaid Diagrams** لتوضيح التدفق (Flowcharts) أو الجداول الزمنية (Gantt Charts) أو هيكل الكلاسات (Class Diagrams).
+- استخدم الجداول (Tables) لتنظيم البيانات.
+- استخدم الايموجي والتنسيق الجذاب (Headers, Lists, Bold).
+- حدد الملفات المطلوبة بدقة (يمكنك إنشاء أي عدد تراه مناسباً).
+- وزع المهام على الوكلاء (genius, zainab, omar, layla, sami, ammar, yasser, huda) حسب تخصصاتهم.
+- اشرح الاستراتيجية والخطوات التقنية بأسلوب احترافي.
+
+المخرجات المطلوبة منك:
+1. نص الخطة (Markdown) يشرح تفاصيل التنفيذ مع رسومات Mermaid.
+2. في نهاية الخطة، ضع بلوك (Block) خاص بتوزيع الملفات لكي يفهمه النظام، بهذا الشكل حصراً:
+\`\`\`json
+{
+  "files": {
+    "filename.ext": "agent_id",
+    "another.file": "agent_id"
+  }
+}
+\`\`\`
+`;
+    }
+
+    promptArchitecture(ctx) {
+        return `الخطة: ${ctx.masterPlan?.substring(0, 500) || 'N/A'}
+اكتب باختصار: CSS classes, JS functions, علاقات الملفات. 10 أسطر كحد أقصى. بدون كود.`;
+    }
+
+    promptUIDesign(ctx) {
+        return `الطلب: ${ctx.request?.substring(0, 150)}
+مواصفات UI مختصرة: Layout, Responsive, تفاعلات. 5 نقاط. بدون كود.`;
+    }
+
+    promptVisualDesign(ctx) {
+        return `الطلب: ${ctx.request?.substring(0, 150)}
+ألوان hex، خطوط، تأثيرات. 5 نقاط. بدون كود.`;
+    }
+
+    promptCoding(ctx, agentId) {
+        const myFiles = Object.entries(ctx.fileAssignments)
+            .filter(([_, a]) => a === agentId).map(([f]) => f);
+        const otherFiles = ctx.completedFiles
+            .filter(f => f.by !== agentId)
+            .map(f => `--- ${f.file} ---\n${f.content?.substring(0, 800) || ''}`)
+            .join('\n\n');
+        const roles = { genius: 'HTML + JavaScript', omar: 'Backend/API', zainab: 'CSS فقط' };
+
+        // 🆕 الملفات الموجودة بالسطر (حتى يعدل عليها بدقة)
+        const existingCtx = formatFilesWithLineNumbers(ctx.existingFiles);
+
+        return `أنت مبرمج ${roles[agentId] || ''}.
+الخطة: ${ctx.masterPlan?.substring(0, 500) || 'N/A'}
+البنية: ${ctx.architecture?.substring(0, 300) || 'N/A'}
+التصميم: ${ctx.designSpecs?.substring(0, 300) || 'N/A'}
+
+📋 **ملفاتك المطلوبة حسب الخطة (يجب كتابة كل واحد منهم):**
+${myFiles.length > 0 ? myFiles.map((f, i) => `${i + 1}. ${f}`).join('\n') : '(اكتب الملفات المناسبة حسب الخطة)'}
+
+${otherFiles ? `ملفات الزملاء (للرجوع إليها فقط):\n${otherFiles}` : ''}
+${existingCtx ? `
+⚠️ الملفات التالية موجودة فعلاً بالمشروع (بأرقام السطور). عدّل عليهم بدقة ولا تمسح كود شغال:
+${existingCtx}` : ''}
+
+📌 **تعليمات التنفيذ:**
+- امشي على الخطة خطوة بخطوة. الخطة حددت لك ملفات معينة — اكتبهم كلهم.
+- كل ملف في <FILE path="..."> tag منفصل.
+- لو الخطة حددت لك ${myFiles.length} ملفات، يجب تسلم ${myFiles.length} ملفات.
+- كل ملف يكون **كامل وشغال** — بدون TODO أو placeholders.
+- لو ملف واحد بس، اكتبه كامل في <FILE> واحد.
+
+اكتب كل ملف بهذا الشكل:
+<FILE path="filename.ext">
+الكود الكامل
+</FILE>
+
+ملفاتك فقط. كود كامل. لا TODO.`;
+    }
+
+    promptIntegration(ctx) {
+        const allFiles = ctx.completedFiles
+            .map(f => `<FILE path="${f.file}">\n${f.content}\n</FILE>`).join('\n\n');
+        return `ادمج الملفات:
+${allFiles || 'لا ملفات'}
+تحقق: CSS↔HTML, JS↔DOM.
+<FILE path="filename.ext">
+الكود المدمج
+</FILE>`;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔄 AUTONOMOUS REVIEW-FIX-ENHANCE LOOP
+    // ═══════════════════════════════════════════════════════════════
+
+    async reviewFixLoop(ctx, sendSSE, originalRequest) {
+        const MAX_ROUNDS = 2; // 🆕 تقليل من 3 إلى 2 جولات كحد أقصى
+        let round = 0;
+
+        while (round < MAX_ROUNDS) {
+            round++;
+            this.chatMsg(sendSSE, `\n---\n\n### 🔄 جولة المراجعة ${round}/${MAX_ROUNDS}\n`);
+
+            // 🆕 تشغيل هدى وياسر بالتوازي (أسرع)
+            const [reviewResult, testResult] = await Promise.all([
+                this.runAgent('huda', BuildPhases.REVIEW,
+                    this.promptReview(ctx, originalRequest), sendSSE, 'تراجع الكود'),
+                this.runAgent('yasser', BuildPhases.TESTING,
+                    this.promptTesting(ctx, originalRequest), sendSSE, 'يختبر الكود')
+            ]);
+            ctx.reviewNotes = reviewResult;
+            ctx.testReport = testResult;
+
+            // ── تحليل النتائج ──
+            const issues = this.parseReviewIssues(reviewResult, testResult);
+
+            // 🆕 VS Code-Style: بث diagnostics للمحرر
+            if (issues.diagnostics && issues.diagnostics.length > 0) {
+                this.emitDiagnostics(sendSSE, 'huda', issues.diagnostics);
+            }
+
+            // 🆕 خروج فوري لو مفيش مشاكل
+            if (issues.bugs.length === 0 && issues.enhancements.length === 0) {
+                this.chatMsg(sendSSE, `\n✅ **هدى + ياسر:** الكود نظيف ✨ لا مشاكل ولا تحسينات مطلوبة\n`);
+                break;
+            }
+
+            // 🆕 عرض ملخص المشاكل بشكل مختصر
+            if (issues.bugs.length > 0) {
+                const bugList = issues.bugs.slice(0, 4).map(b => `  - ${b}`).join('\n');
+                this.chatMsg(sendSSE, `\n🔍 **هدى:** لقيت **${issues.bugs.length} مشكلة**\n${bugList}\n`);
+
+                // 🆕 توجيه ذكي: CSS → زينب، JS → العبقري
+                const cssbugs = issues.bugs.filter(b => /css|style|color|font|margin|padding|hover|animation|transition|display|flex|grid|border|shadow|background|gradient|opacity|z-index|position|width|height/i.test(b));
+                const jsBugs = issues.bugs.filter(b => !cssbugs.includes(b));
+
+                // 🧠 Organic: emit searched with REAL bug queries
+                if (cssbugs.length > 0) {
+                    const cssKeywords = cssbugs.slice(0, 3).map(b => b.substring(0, 50)).join(', ');
+                    this.emitSearched(sendSSE, 'huda', `CSS: ${cssKeywords}`, cssbugs.length);
+                }
+                if (jsBugs.length > 0) {
+                    const jsKeywords = jsBugs.slice(0, 3).map(b => b.substring(0, 50)).join(', ');
+                    this.emitSearched(sendSSE, 'huda', `JS: ${jsKeywords}`, jsBugs.length);
+                }
+
+                // 🆕 إصلاح مستهدف بالملف والسطر (مش إعادة كتابة كاملة)
+                if (jsBugs.length > 0) {
+                    const fixResult = await this.runAgent('genius', BuildPhases.CODING,
+                        this.promptTargetedFix(ctx, jsBugs), sendSSE, `يصلح ${jsBugs.length} مشكلة JS`);
+                    this.applyAgentOutput(ctx, fixResult, 'genius', sendSSE);
+                }
+                if (cssbugs.length > 0) {
+                    const fixResult = await this.runAgent('zainab', BuildPhases.CODING,
+                        this.promptTargetedFix(ctx, cssbugs), sendSSE, `تصلح ${cssbugs.length} مشكلة CSS`);
+                    this.applyAgentOutput(ctx, fixResult, 'zainab', sendSSE);
+                }
+            }
+
+            // 🆕 التحسينات فقط في الجولة الأولى وبشكل مستهدف
+            if (issues.enhancements.length > 0 && round === 1) {
+                const topEnhancements = issues.enhancements.slice(0, 2); // أهم 2 فقط
+                const enhList = topEnhancements.map(e => `  - ${e}`).join('\n');
+                this.chatMsg(sendSSE, `\n💡 **تحسينات:** ${topEnhancements.length} تحسين\n${enhList}\n`);
+
+                const enhAgent = topEnhancements.some(e => /css|style|visual|hover|animation|transition|color/i.test(e)) ? 'zainab' : 'genius';
+                const enhResult = await this.runAgent(enhAgent, BuildPhases.CODING,
+                    this.promptTargetedFix(ctx, topEnhancements), sendSSE, 'ينفذ التحسينات');
+                this.applyAgentOutput(ctx, enhResult, enhAgent, sendSSE);
+            }
+        }
+
+        // تحديث Task
+        sendSSE({ type: 'plan_document', docType: 'task', title: 'Task List', content: this.buildTaskDocument(ctx, ['planning', 'architecture', 'design', 'coding', 'integration', 'review', 'testing']) });
+
+        // ── نور: الموافقة النهائية ──
+        await this.runAgent('nour', BuildPhases.APPROVAL,
+            this.promptApproval(ctx, originalRequest), sendSSE, 'يراجع ويوافق');
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📝 REVIEW & TEST PROMPTS (Deep)
+    // ═══════════════════════════════════════════════════════════════
+
+    promptReview(ctx, originalRequest) {
+        const allCode = ctx.completedFiles
+            .map(f => `--- ${f.file} ---\n${f.content?.substring(0, 3000) || ''}`)
+            .join('\n\n');
+
+        // 🆕 الملفات الأصلية بالسطر
+        const existingCtx = formatFilesWithLineNumbers(ctx.existingFiles);
+
+        return `أنتِ مراجعة كود صارمة وعملية. راجعي الملفات التالية بدقة.
+
+الطلب الأصلي: "${originalRequest?.substring(0, 300) || 'غير محدد'}"
+${existingCtx ? `
+📁 الملفات الأصلية للمستخدم (قبل التعديل):
+${existingCtx}` : ''}
+
+الملفات المعدلة:
+${allCode}
+
+افحصي بالتحديد:
+1. أزرار بدون onclick/event handler
+2. روابط فاضية (href="#" بدون handler)
+3. عناصر HTML بدون CSS (مفيش styling)
+4. CSS selectors مش متطابقة مع HTML
+5. Functions متعرفة بس مش مستدعاة
+6. متغيرات مستخدمة قبل تعريفها
+7. صور أو أيقونات ناقصة
+8. Responsive design ناقص
+9. تحسينات في سياق الطلب الأصلي فقط (مثل: hover effects ناقصة، loading states، animations مناسبة)
+
+⚠️ ممنوع اقتراح features جديدة خارج سياق الطلب الأصلي.
+
+الرد يجب يكون بالشكل:
+BUGS:
+- [اسم الملف : رقم السطر] وصف المشكلة بالتحديد
+ENHANCEMENTS:
+- [اسم الملف : رقم السطر] وصف التحسين في سياق الطلب
+SCORE: X/10
+
+لو مفيش مشاكل اكتبي: NO_ISSUES`;
+    }
+
+    promptTesting(ctx, originalRequest) {
+        const allCode = ctx.completedFiles
+            .map(f => `--- ${f.file} ---\n${f.content?.substring(0, 2000) || ''}`)
+            .join('\n\n');
+
+        return `أنت مهندس اختبار شديد الدقة. افحص الملفات التالية وظيفياً وبصرياً.
+
+الطلب الأصلي: "${originalRequest?.substring(0, 300) || 'غير محدد'}"
+
+الملفات:
+${allCode}
+
+الفحص الوظيفي:
+1. كل button/a فيه event handler يشتغل؟
+2. كل form عندها submit handler؟
+3. كل input عنده validation؟
+4. JavaScript errors محتملة؟
+5. DOM elements مرجعية موجودة؟
+
+الفحص البصري:
+1. الألوان متناسقة؟
+2. الـ typography واضح ومقري؟
+3. Responsive يشتغل؟
+4. Hover/Active states موجودة؟
+5. التباعد (spacing) منتظم؟
+
+الرد بالشكل:
+ISSUES:
+- [اسم الملف : رقم السطر] المشكلة
+SUGGESTIONS:
+- [اسم الملف : رقم السطر] الاقتراح في سياق الطلب فقط
+
+لو كل شيء تمام: ALL_CLEAR`;
+    }
+
+    promptApproval(ctx, originalRequest) {
+        return `${ctx.completedFiles.length} ملفات تم بناؤها للطلب: "${originalRequest?.substring(0, 200) || ''}".
+ملاحظات المراجعة: ${ctx.reviewNotes?.substring(0, 300) || 'لا ملاحظات'}
+نتيجة الاختبار: ${ctx.testReport?.substring(0, 300) || 'لا تقرير'}
+
+قرارك: موافقة أم رفض؟ مع سبب مختصر.`;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🛠️ FIX & ENHANCE PROMPTS
+    // ═══════════════════════════════════════════════════════════════
+
+    // 🆕 Prompt مستهدف: يطلب تعديلات بالسطر مش إعادة كتابة
+    promptTargetedFix(ctx, issues) {
+        const issueList = issues.map((b, i) => `${i + 1}. ${b}`).join('\n');
+
+        // 🆕 إرسال المناطق المعنية فقط (مش الكود كله)
+        const relevantCode = ctx.completedFiles
+            .map(f => {
+                const lines = (f.content || '').split('\n');
+                const totalLines = lines.length;
+                // أرسل أول 200 سطر + آخر 50 سطر لو الملف كبير
+                if (totalLines > 300) {
+                    const head = lines.slice(0, 200).map((l, i) => `${i + 1}: ${l}`).join('\n');
+                    const tail = lines.slice(-50).map((l, i) => `${totalLines - 50 + i + 1}: ${l}`).join('\n');
+                    return `--- ${f.file} (${totalLines} سطر) ---\n${head}\n... (${totalLines - 250} سطر مخفي) ...\n${tail}`;
+                }
+                return `--- ${f.file} (${totalLines} سطر) ---\n` + lines.map((l, i) => `${i + 1}: ${l}`).join('\n');
+            }).join('\n\n');
+
+        return `أنت مبرمج خبير ودقيق. عدّل الأجزاء المطلوبة فقط بدون إعادة كتابة الملف كله.
+
+المشاكل/التحسينات المطلوبة:
+${issueList}
+
+الكود الحالي (بأرقام السطور):
+${relevantCode}
+
+⚠️ **قواعد صارمة:**
+- استخدم \`<EDIT>\` لتعديل أجزاء محددة (الأفضل والأسرع)
+- استخدم \`<FILE>\` فقط إذا كان الملف جديد تماماً أو يحتاج إعادة كتابة كاملة
+- لا تمسح كود شغال
+- لا تخترع features جديدة
+
+تنسيقات الإخراج:
+
+**للتعديل الجزئي (مفضل):**
+<EDIT file="app.js" startLine="45" endLine="52">
+الكود الجديد للأسطر 45-52
+</EDIT>
+
+**لملف جديد بالكامل:**
+<FILE path="newfile.js">
+الكود الكامل
+</FILE>`;
+    }
+    // ═══════════════════════════════════════════════════════════════
+    // 🔍 PARSE REVIEW RESULTS
+    // ═══════════════════════════════════════════════════════════════
+
+    parseReviewIssues(reviewResult, testResult) {
+        const combined = `${reviewResult || ''}\n${testResult || ''}`;
+        const bugs = [];
+        const enhancements = [];
+
+        // لو مفيش مشاكل
+        if (/NO_ISSUES|ALL_CLEAR/i.test(combined) && !/BUGS:|ISSUES:/i.test(combined)) {
+            return { bugs, enhancements, diagnostics: [] };
+        }
+
+        // 🆕 VS Code Diagnostics - استخراج file:line من كل مشكلة
+        const diagnostics = [];
+        const fileLineRegex = /\[([^\]]+?)\s*:\s*(\d+)\]/;
+
+        // استخراج الأخطاء
+        const bugSection = combined.match(/BUGS:\s*\n([\s\S]*?)(?=ENHANCEMENTS:|SCORE:|ISSUES:|SUGGESTIONS:|$)/i);
+        if (bugSection) {
+            const lines = bugSection[1].split('\n').filter(l => l.trim().startsWith('-'));
+            lines.forEach(l => {
+                const text = l.replace(/^-\s*/, '').trim();
+                bugs.push(text);
+                // 🆕 Extract [filename : line] for VS Code markers
+                const match = fileLineRegex.exec(text);
+                if (match) {
+                    diagnostics.push({
+                        file: match[1].trim(),
+                        line: parseInt(match[2]),
+                        col: 1,
+                        message: text.replace(fileLineRegex, '').trim(),
+                        severity: 'error'
+                    });
+                }
+            });
+        }
+
+        // استخراج Issues من ياسر
+        const issueSection = combined.match(/ISSUES:\s*\n([\s\S]*?)(?=SUGGESTIONS:|$)/i);
+        if (issueSection) {
+            const lines = issueSection[1].split('\n').filter(l => l.trim().startsWith('-'));
+            lines.forEach(l => {
+                const issue = l.replace(/^-\s*/, '').trim();
+                if (issue && !bugs.includes(issue)) {
+                    bugs.push(issue);
+                    const match = fileLineRegex.exec(issue);
+                    if (match) {
+                        diagnostics.push({
+                            file: match[1].trim(),
+                            line: parseInt(match[2]),
+                            col: 1,
+                            message: issue.replace(fileLineRegex, '').trim(),
+                            severity: 'error'
+                        });
+                    }
+                }
+            });
+        }
+
+        // استخراج التحسينات
+        const enhSection = combined.match(/ENHANCEMENTS:\s*\n([\s\S]*?)(?=SCORE:|$)/i);
+        if (enhSection) {
+            const lines = enhSection[1].split('\n').filter(l => l.trim().startsWith('-'));
+            lines.forEach(l => {
+                const text = l.replace(/^-\s*/, '').trim();
+                enhancements.push(text);
+                const match = fileLineRegex.exec(text);
+                if (match) {
+                    diagnostics.push({
+                        file: match[1].trim(),
+                        line: parseInt(match[2]),
+                        col: 1,
+                        message: text.replace(fileLineRegex, '').trim(),
+                        severity: 'warning'
+                    });
+                }
+            });
+        }
+
+        // استخراج Suggestions من ياسر
+        const sugSection = combined.match(/SUGGESTIONS:\s*\n([\s\S]*?)$/i);
+        if (sugSection) {
+            const lines = sugSection[1].split('\n').filter(l => l.trim().startsWith('-'));
+            lines.forEach(l => {
+                const sug = l.replace(/^-\s*/, '').trim();
+                if (sug && !enhancements.includes(sug)) {
+                    enhancements.push(sug);
+                    const match = fileLineRegex.exec(sug);
+                    if (match) {
+                        diagnostics.push({
+                            file: match[1].trim(),
+                            line: parseInt(match[2]),
+                            col: 1,
+                            message: sug.replace(fileLineRegex, '').trim(),
+                            severity: 'info'
+                        });
+                    }
+                }
+            });
+        }
+
+        log(`[ReviewLoop] 🔍 Parsed: ${bugs.length} bugs, ${enhancements.length} enhancements, ${diagnostics.length} diagnostics`);
+        return { bugs: bugs.slice(0, 8), enhancements: enhancements.slice(0, 5), diagnostics };
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🛠️ UTILITY
+    // ═══════════════════════════════════════════════════════════════
+
+    parseFileAssignments(planText) {
+        const assignments = {};
+        if (!planText) return assignments;
+        const regex = /[-•]\s*([^\s→]+\.\w+)\s*→\s*(\w+)/gi;
+        let match;
+        while ((match = regex.exec(planText)) !== null) {
+            assignments[match[1].trim()] = match[2].trim().toLowerCase();
+        }
+        log(`[Orchestrator] 📋 Assignments: ${JSON.stringify(assignments)}`);
+        return assignments;
+    }
+
+    // 🆕 معالجة مخرجات الوكيل: يدعم EDIT (تعديل جزئي) + FILE (ملف كامل)
+    applyAgentOutput(ctx, result, agentId, sendSSE) {
+        if (!result) return;
+
+        // 1️⃣ أولاً: معالجة التعديلات الجزئية (EDIT tags)
+        const editRegex = /<EDIT\s+file="([^"]+)"\s+startLine="(\d+)"\s+endLine="(\d+)"\s*>([\s\S]*?)<\/EDIT>/gi;
+        let editMatch;
+        let editCount = 0;
+
+        while ((editMatch = editRegex.exec(result)) !== null) {
+            const [, fileName, startStr, endStr, newCode] = editMatch;
+            const startLine = parseInt(startStr);
+            const endLine = parseInt(endStr);
+            const cleanFile = this.validateFileName(fileName) || fileName;
+
+            // 🧠 Organic: emit analyzed for the specific line range being examined
+            this.emitAnalyzed(sendSSE, agentId, cleanFile, startLine, endLine);
+
+            const fileIdx = ctx.completedFiles.findIndex(f => f.file === cleanFile);
+            if (fileIdx < 0) {
+                log(`[EDIT] ⚠️ File not found: ${cleanFile}`);
+                continue;
+            }
+
+            const lines = ctx.completedFiles[fileIdx].content.split('\n');
+            const oldLineCount = endLine - startLine + 1;
+            const newLines = newCode.trim().split('\n');
+
+            // تطبيق التعديل الجزئي
+            lines.splice(startLine - 1, oldLineCount, ...newLines);
+            ctx.completedFiles[fileIdx].content = lines.join('\n');
+            ctx.completedFiles[fileIdx].by = agentId;
+
+            // 🆕 تقرير مختصر وذكي
+            const linesAdded = newLines.length;
+            const linesRemoved = oldLineCount;
+            const diff = linesAdded - linesRemoved;
+            const diffText = diff > 0 ? `+${diff}` : diff < 0 ? `${diff}` : '±0';
+            this.chatMsg(sendSSE, `📝 \`${cleanFile}\` سطر **${startLine}-${endLine}** → ${newLines.length} سطر (${diffText})\n`);
+
+            // 🧠 Organic: emit edited with REAL diff stats
+            this.emitEdited(sendSSE, agentId, cleanFile, linesAdded, linesRemoved);
+
+            // إرسال الملف المعدل للمحرر
+            this.toEditor(sendSSE, cleanFile, ctx.completedFiles[fileIdx].content);
+            editCount++;
+        }
+
+        // 2️⃣ ثانياً: معالجة الملفات الكاملة (FILE tags) - للملفات الجديدة فقط
+        if (editCount === 0) {
+            // لو ما لقينا EDIT tags، يعني الوكيل أرسل ملفات كاملة (fallback)
+            this.collectFiles(ctx, result, agentId, sendSSE);
+        }
+
+        log(`[ApplyOutput] ${agentId}: ${editCount} targeted edits applied`);
+    }
+
+    collectFiles(ctx, result, agentId, sendSSE) {
+        const files = this.extractFiles(result);
+        for (const f of files) {
+            const existingFile = (ctx.existingFiles || []).find(ef => ef.file === f.file)
+                || ctx.completedFiles.find(cf => cf.file === f.file);
+            const oldContent = existingFile?.content || null;
+
+            const idx = ctx.completedFiles.findIndex(cf => cf.file === f.file);
+            if (idx >= 0) ctx.completedFiles[idx] = { ...f, by: agentId };
+            else ctx.completedFiles.push({ ...f, by: agentId });
+
+            // ملف الكود → المحرر
+            this.toEditor(sendSSE, f.file, f.content);
+
+            const newLineCount = (f.content || '').split('\n').length;
+
+            if (oldContent && oldContent !== f.content) {
+                const oldLineCount = oldContent.split('\n').length;
+                const report = this.generateDiffReport(oldContent, f.content, f.file);
+                this.chatMsg(sendSSE, report);
+
+                // 🧠 Organic: emit edited with REAL diff stats from actual content comparison
+                const linesAdded = Math.max(0, newLineCount - oldLineCount);
+                const linesRemoved = Math.max(0, oldLineCount - newLineCount);
+                this.emitEdited(sendSSE, agentId, f.file, newLineCount, oldLineCount);
+            } else if (!oldContent) {
+                this.chatMsg(sendSSE, `\n📄 **ملف جديد:** \`${f.file}\` *(${newLineCount} سطر)*\n`);
+
+                // 📁 New file → emitCreated (not emitEdited)
+                this.emitCreated(sendSSE, agentId, f.file, newLineCount);
+            }
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📊 DIFF REPORT - تقرير الفروقات بالسطر
+    // ═══════════════════════════════════════════════════════════════
+
+    generateDiffReport(oldContent, newContent, fileName) {
+        const oldLines = (oldContent || '').split('\n');
+        const newLines = (newContent || '').split('\n');
+
+        let added = 0;
+        let removed = 0;
+        const changes = [];
+
+        const maxLen = Math.max(oldLines.length, newLines.length);
+        let changeStart = null;
+
+        for (let i = 0; i < maxLen; i++) {
+            const oldLine = i < oldLines.length ? oldLines[i] : undefined;
+            const newLine = i < newLines.length ? newLines[i] : undefined;
+
+            if (oldLine !== newLine) {
+                if (changeStart === null) changeStart = i + 1;
+                if (oldLine === undefined) added++;
+                else if (newLine === undefined) removed++;
+                else { added++; removed++; }
+            } else {
+                if (changeStart !== null) {
+                    const type = added > removed ? 'added' : removed > added ? 'removed' : 'modified';
+                    changes.push({ from: changeStart, to: i, type });
+                    changeStart = null;
+                }
+            }
+        }
+        if (changeStart !== null) {
+            changes.push({ from: changeStart, to: maxLen, type: 'modified' });
+        }
+
+        // بناء التقرير بالـ Markdown
+        let report = `\n---\n\n📝 **تعديل:** \`${fileName}\`\n\n`;
+        report += `| | |\n|---|---|\n`;
+        report += `| 🟢 سطر مضاف | **+${added}** |\n`;
+        report += `| 🔴 سطر محذوف | **-${removed}** |\n\n`;
+
+        const showChanges = changes.slice(0, 5);
+        if (showChanges.length > 0) {
+            report += `**المناطق المعدلة:**\n\n`;
+            for (const ch of showChanges) {
+                const icon = ch.type === 'added' ? '🟢' : ch.type === 'removed' ? '🔴' : '🟡';
+                report += `- ${icon} سطر **${ch.from}**→**${ch.to}**\n`;
+            }
+        }
+        if (changes.length > 5) {
+            report += `\n> ... و **${changes.length - 5}** مناطق أخرى\n`;
+        }
+
+        return report;
+    }
+
+    extractFiles(result) {
+        if (!result) return [];
+        const files = [];
+        const xmlRegex = /<FILE\s+path="([^"]+)">([\s\S]*?)<\/FILE>/g;
+        let match;
+        while ((match = xmlRegex.exec(result)) !== null) {
+            const file = this.validateFileName(match[1]) || match[1];
+            const content = this.cleanGeneratedCode(match[2].trim());
+            if (content.length > 10) files.push({ file, content });
+        }
+        if (files.length === 0) {
+            const mdRegex = /```\w*\s*\/\/\s*(\S+\.\w+)\n([\s\S]*?)```/g;
+            while ((match = mdRegex.exec(result)) !== null) {
+                files.push({ file: match[1], content: match[2].trim() });
+            }
+        }
+        return files;
+    }
+
+    cleanGeneratedCode(code) {
+        if (!code || typeof code !== 'string') return code;
+        return code.replace(/<\/>/g, '').replace(/<\/\w+\/>/g, '').replace(/^\n+/, '').trimEnd();
+    }
+
+    validateFileName(filename) {
+        if (!filename || typeof filename !== 'string') return null;
+        let cleanName = filename.trim().replace(/[<>:"|?*]/g, '');
+        const lastDot = cleanName.lastIndexOf('.');
+        if (lastDot === -1 || lastDot === cleanName.length - 1) cleanName += '.html';
+        const ext = cleanName.substring(cleanName.lastIndexOf('.')).toLowerCase();
+        if (!this.ALLOWED_EXTENSIONS.includes(ext)) {
+            cleanName = ext.includes('js') ? cleanName.replace(/\.\w+$/, '.js') : cleanName.replace(/\.\w+$/, '.html');
+        }
+        return cleanName;
+    }
+}
+
+const orchestrator = new MultiAgentOrchestrator();
+export { orchestrator, MultiAgentOrchestrator };
+export default orchestrator;

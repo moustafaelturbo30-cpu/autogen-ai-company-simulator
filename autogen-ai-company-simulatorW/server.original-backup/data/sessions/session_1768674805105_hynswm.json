@@ -1,0 +1,29 @@
+{
+  "id": "session_1768674805105_hynswm",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1768674808426_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1768674808426
+      },
+      {
+        "id": "msg_1768674808426_assistant",
+        "role": "assistant",
+        "content": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1768674808426
+      }
+    ]
+  },
+  "createdAt": 1768674808426,
+  "updatedAt": 1768674808426,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

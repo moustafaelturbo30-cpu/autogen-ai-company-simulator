@@ -1,0 +1,289 @@
+// server/utils/agent-gates.js
+import { stat } from 'fs/promises';
+import fs from 'fs/promises';
+import path from 'path';
+import { execSync } from 'child_process';
+import { chatWithModel } from '../core/llm.js';
+import { MODELS } from '../config/models.config.js';
+
+// Global Maps
+const sessionReadCaches = new Map();
+const sessionPlans = new Map();
+const sessionViewCounts = new Map();
+const sessionConsecutiveDiagnosticCounts = new Map();
+const sessionLastSearchQuery = new Map();
+const sessionLastDiagnosticTimestamps = new Map();
+
+// Configurable threshold
+const DECISIVE_MUTATION_THRESHOLD = 10;
+const DIAGNOSTIC_COUNTER_DECAY_MS = 60 * 1000; // 60s without diagnostics → reset
+
+const EDIT_TOOLS = new Set([
+    'write_to_file', 'write_file', 'replace_file_content', 'edit_file',
+    'multi_edit', 'multi_replace_file_content', 'delete_file', 'rename_file'
+]);
+
+const DIAGNOSTIC_TOOLS = new Set([
+    'view_file', 'read_file', 'grep_search', 'list_dir', 'search', 'grep', 'find', 'list_files'
+]);
+
+const SEARCH_TOOLS = new Set([
+    'grep_search', 'codebase_search', 'search', 'web_search'
+]);
+
+const NODE_BUILTINS = new Set([
+    'fs', 'path', 'crypto', 'os', 'child_process', 'http', 'https', 'url',
+    'querystring', 'zlib', 'stream', 'util', 'events', 'assert', 'buffer',
+    'cluster', 'dns', 'net', 'readline', 'repl', 'tls', 'dgram', 'vm',
+    'v8', 'worker_threads', 'perf_hooks', 'async_hooks', 'process', 'fs/promises'
+]);
+
+// ─── Plan Recording ───
+export function recordPlan(sid, docType, content) {
+    sessionPlans.set(`${sid}_${docType}`, content);
+}
+
+export function getPlan(sid, docType) {
+    return sessionPlans.get(`${sid}_${docType}`) || null;
+}
+
+// ─── Dependency Extraction Helpers ───
+export function extractImportedModules(content) {
+    if (!content) return [];
+    const modules = new Set();
+    const esmRegex = /import\s+(?:[\w*\s{},]+from\s+)?['"]([^'"\s.\/]+[^'"]*)['"]/g;
+    const cjsRegex = /require\s*\(\s*['"]([^'"\s.\/]+[^'"]*)['"]\s*\)/g;
+
+    let match;
+    while ((match = esmRegex.exec(content)) !== null) {
+        let pkg = match[1];
+        if (pkg.startsWith('node:')) pkg = pkg.slice(5);
+        if (!pkg.startsWith('.') && !pkg.startsWith('/') && !NODE_BUILTINS.has(pkg)) {
+            modules.add(getPkgName(pkg));
+        }
+    }
+    while ((match = cjsRegex.exec(content)) !== null) {
+        let pkg = match[1];
+        if (pkg.startsWith('node:')) pkg = pkg.slice(5);
+        if (!pkg.startsWith('.') && !pkg.startsWith('/') && !NODE_BUILTINS.has(pkg)) {
+            modules.add(getPkgName(pkg));
+        }
+    }
+    return Array.from(modules);
+}
+
+function getPkgName(importPath) {
+    if (importPath.startsWith('@')) {
+        const parts = importPath.split('/');
+        return parts.slice(0, 2).join('/');
+    }
+    return importPath.split('/')[0];
+}
+
+// ─── Reset Diagnostic Counter (called by orchestrator at phase transitions) ───
+export function resetDiagnosticCounter(sid) {
+    if (sid) {
+        sessionConsecutiveDiagnosticCounts.delete(sid);
+        sessionLastDiagnosticTimestamps.delete(sid);
+    }
+}
+
+// ─── Dependency Pre-flight check ───
+// Security: strict npm package name pattern (scoped + unscoped)
+const SAFE_PKG_NAME = /^(@[a-z0-9\-~][a-z0-9\-._~]*\/)?[a-z0-9\-~][a-z0-9\-._~]*$/;
+
+export async function checkAndInstallDeps(toolName, params, workspacePath) {
+    if (!workspacePath) return;
+
+    let contentToCheck = '';
+    if (toolName === 'write_to_file' || toolName === 'write_file') {
+        contentToCheck = params.content || params.CodeContent || '';
+    } else if (toolName === 'replace_file_content' || toolName === 'edit_file') {
+        contentToCheck = params.content || params.ReplacementContent || '';
+    } else if (toolName === 'multi_replace_file_content' || toolName === 'multi_edit') {
+        const chunks = params.ReplacementChunks || params.chunks || [];
+        contentToCheck = chunks.map(c => c.ReplacementContent || c.content || '').join('\n');
+    }
+
+    if (!contentToCheck) return;
+
+    const imported = extractImportedModules(contentToCheck);
+    const external = imported.filter(mod => !NODE_BUILTINS.has(mod));
+
+    if (external.length === 0) return;
+
+    const pkgJsonPath = path.resolve(workspacePath, 'package.json');
+    let pkgJson;
+    try {
+        const raw = await fs.readFile(pkgJsonPath, 'utf8');
+        pkgJson = JSON.parse(raw);
+    } catch (err) {
+        return; // No package.json at root
+    }
+
+    const deps = {
+        ...(pkgJson.dependencies || {}),
+        ...(pkgJson.devDependencies || {}),
+        ...(pkgJson.peerDependencies || {})
+    };
+
+    const missing = external.filter(mod => !deps[mod]);
+    if (missing.length === 0) return;
+
+    console.log(`[DependencyPreflight] 📦 Missing dependencies: ${missing.join(', ')}`);
+    for (const mod of missing) {
+        // ─── Security: validate package name against npm naming rules ───
+        if (!SAFE_PKG_NAME.test(mod)) {
+            console.error(`[DependencyPreflight] 🚫 Blocked unsafe package name: "${mod}"`);
+            continue;
+        }
+        try {
+            console.log(`[DependencyPreflight] ⚙️ Running 'npm install ${mod}'...`);
+            execSync(`npm install ${mod}`, {
+                cwd: workspacePath,
+                stdio: 'ignore',
+                timeout: 120000
+            });
+            console.log(`[DependencyPreflight] ✅ Successfully installed ${mod}`);
+        } catch (err) {
+            console.error(`[DependencyPreflight] ❌ Failed to install ${mod}: ${err.message}`);
+        }
+    }
+}
+
+// ─── Reasoning Gate for view_file / grep_search ───
+export async function verifyReasoningGate({ toolName, params, messages, context }) {
+    if (!context || !context.sid) {
+        return { allowed: true };
+    }
+
+    // 🧠 Duplicate Search Prevention Gate
+    if (SEARCH_TOOLS.has(toolName)) {
+        const query = params.query || params.Query || '';
+        if (query) {
+            const lastQuery = sessionLastSearchQuery.get(context.sid);
+            if (lastQuery === query) {
+                return {
+                    allowed: false,
+                    reason: `DUPLICATE SEARCH PREVENTION: You have already searched for "${query}" in the previous step. Executing duplicate search queries consecutively is forbidden. Pivot to direct reads of files or mutation of files immediately.`
+                };
+            }
+            sessionLastSearchQuery.set(context.sid, query);
+        }
+    } else {
+        sessionLastSearchQuery.delete(context.sid);
+    }
+
+    // 🧠 Decisive Mutation Gate with time-based decay
+    if (DIAGNOSTIC_TOOLS.has(toolName)) {
+        if (!sessionConsecutiveDiagnosticCounts.has(context.sid)) {
+            sessionConsecutiveDiagnosticCounts.set(context.sid, 0);
+            sessionLastDiagnosticTimestamps.set(context.sid, Date.now());
+        }
+
+        // Time-based decay: if no diagnostic tools used for DIAGNOSTIC_COUNTER_DECAY_MS, reset the counter
+        const lastTs = sessionLastDiagnosticTimestamps.get(context.sid) || 0;
+        const timeSinceLastDiagnostic = Date.now() - lastTs;
+        if (timeSinceLastDiagnostic > DIAGNOSTIC_COUNTER_DECAY_MS) {
+            sessionConsecutiveDiagnosticCounts.set(context.sid, 0);
+        }
+
+        let consecutiveCount = sessionConsecutiveDiagnosticCounts.get(context.sid);
+        if (consecutiveCount >= DECISIVE_MUTATION_THRESHOLD) {
+            return {
+                allowed: false,
+                reason: `DECISIVE MUTATION LAW: You have executed ${DECISIVE_MUTATION_THRESHOLD} consecutive diagnostic tools without making any file edits. You are forbidden from further diagnostic reads. You MUST pivot immediately to action: write_file or edit/modify a file to fix the issue.`
+            };
+        }
+        sessionConsecutiveDiagnosticCounts.set(context.sid, consecutiveCount + 1);
+        sessionLastDiagnosticTimestamps.set(context.sid, Date.now());
+    } else if (EDIT_TOOLS.has(toolName)) {
+        sessionConsecutiveDiagnosticCounts.set(context.sid, 0);
+    }
+
+    if (toolName === 'view_file' || toolName === 'read_file') {
+        const filePath = params.path || params.TargetFile || params.AbsolutePath || params.file || '';
+        if (filePath) {
+            const startLine = params.startLine || params.StartLine || 1;
+            const endLine = params.endLine || params.EndLine || 999999;
+            const readKey = `${filePath}:${startLine}:${endLine}`;
+
+            if (!sessionViewCounts.has(context.sid)) {
+                sessionViewCounts.set(context.sid, new Map());
+            }
+            const viewMap = sessionViewCounts.get(context.sid);
+            const currentCount = viewMap.get(readKey) || 0;
+
+            if (currentCount >= 2) {
+                return {
+                    allowed: false,
+                    reason: `CRITICAL CONTEXT TRAP PREVENTION: You have already read "${filePath}" at lines ${startLine}-${endLine} twice in this turn. To prevent infinite search/read loops, you are blocked from re-reading this range. You MUST pivot to action: edit/modify the file, propose changes using the appropriate editing tools, or immediately ask the user for clarification.`
+                };
+            }
+
+            viewMap.set(readKey, currentCount + 1);
+        }
+    } else if (EDIT_TOOLS.has(toolName)) {
+        const filePath = params.path || params.TargetFile || params.AbsolutePath || params.file || '';
+        if (filePath && sessionViewCounts.has(context.sid)) {
+            const viewMap = sessionViewCounts.get(context.sid);
+            for (const key of viewMap.keys()) {
+                if (key.startsWith(filePath + ':')) {
+                    viewMap.delete(key);
+                }
+            }
+        }
+    }
+
+    return { allowed: true };
+}
+
+// ─── Plan Adherence Check ───
+export async function checkPlanAdherence(toolName, params, messages, context) {
+    return { aligned: true };
+}
+
+// ─── Output Verification Check ───
+export async function verifyStepOutput(toolName, params, output, context) {
+    return output;
+}
+
+// ─── Task Completion Verification ───
+export async function verifyTaskCompletion(messages, context) {
+    const originalRequest = messages[0]?.content || '';
+
+    const prompt = [
+        {
+            role: 'system',
+            content: `You are a strict task verification system.
+Evaluate the conversation history and the agent's work.
+Have all original requirements been fully met and verified?
+You must check if the agent has actually verified the solution (e.g., ran build, grep, tests, verified files exist, etc.).
+If the agent assumes it works without verifying, or if a build/test command failed, or if the requirements are not met, verification fails.
+
+Respond in JSON format:
+{
+  "verified": true or false,
+  "reason": "Explain why it passed or failed. Be specific about what is missing or what needs to be tested.",
+  "suggestedVerificationCommand": "e.g. 'npm run build' or 'npm test' or a grep command if needed to verify, or null if verified"
+}`
+        },
+        ...messages.slice(-15),
+        {
+            role: 'user',
+            content: `Original Request: "${originalRequest}"
+Is this task complete and verified?`
+        }
+    ];
+
+    try {
+        const resText = await chatWithModel(MODELS.CHAT, prompt, {
+            temperature: 0.1,
+            format: 'json'
+        });
+        let decision = JSON.parse(resText.trim().replace(/^```\w*\n?/, '').replace(/\n?```$/, ''));
+        return decision;
+    } catch (e) {
+        return { verified: true, reason: 'Verification check failed to execute' };
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "session_1767906125172_ozj64h",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1767906131841_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1767906131841
+      },
+      {
+        "id": "msg_1767906131841_assistant",
+        "role": "assistant",
+        "content": "<thinking>\n🔍 المستخدم قال \"اهلا\"، وهذا تحية بسيطة.\n🧩 التحديات: لا توجد تحديات، مجرد ترحيب.\n💡 الخيارات: الرد بتحية مماثلة أو جملة قصيرة.\n🎯 القرار: الرد بتحية موجزة ومهنية.\n</thinking>\n\nمرحباً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1767906131841
+      }
+    ]
+  },
+  "createdAt": 1767906131841,
+  "updatedAt": 1767906131841,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

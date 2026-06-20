@@ -1,0 +1,33 @@
+{
+  "semantic": {
+    "userProfile": {
+      "id": "unknown",
+      "name": "User",
+      "preferences": {
+        "theme": "dark",
+        "codingStyle": "clean",
+        "language": "ar",
+        "frameworks": []
+      },
+      "expertise": "intermediate",
+      "traits": []
+    },
+    "projectKnowledge": {
+      "techStack": [],
+      "architecture": null,
+      "designSystem": null,
+      "constraints": []
+    }
+  },
+  "procedural": {
+    "successfulPatterns": [],
+    "failedAttempts": [],
+    "shortcuts": {}
+  },
+  "emotional": {
+    "satisfactionLevel": 50,
+    "frustrationPoints": [],
+    "delightPoints": []
+  },
+  "lastUpdated": 1764706922349
+}

@@ -1,0 +1,53 @@
+{
+  "id": "session_1773681753224_ztsy4n",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773681779340_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1773681779340
+      },
+      {
+        "id": "msg_1773681779340_assistant",
+        "role": "assistant",
+        "content": "أهلاً! 👋\n\nأنا العبقري — مبرمجك الرئيسي. جاهز أساعدك في أي حاجة تتعلق بالكود، المشروع، أو البرمجة عموماً.\n\nشو عندك اليوم؟ 💻",
+        "timestamp": 1773681779340
+      },
+      {
+        "id": "msg_1773681818911_user",
+        "role": "user",
+        "content": "كيف الحال",
+        "timestamp": 1773681818911
+      },
+      {
+        "id": "msg_1773681818911_assistant",
+        "role": "assistant",
+        "content": "تمام الحمد لله! 😊\n\nجاهز للشغل والكود. قولي شو عندك — سواء:\n- فكرة مشروع جديد\n- bug محتاج إصلاح\n- كود محتاج مراجعة\n- أو حتى سؤال تقني\n\nأنا هنا أساعدك! 🚀",
+        "timestamp": 1773681818911
+      },
+      {
+        "id": "msg_1773681874683_user",
+        "role": "user",
+        "content": "ممكن تكتب كود يعمل hello world بسيط صغير جدا في المحرر؟",
+        "timestamp": 1773681874683
+      },
+      {
+        "id": "msg_1773681874683_assistant",
+        "role": "assistant",
+        "content": "<file path=\"hello.js\">\n// Hello World بسيط\nconsole.log(\"Hello, World! 👋\");\n</file>\n\nخلصت! 🎉\n\nالملف جاهز في `hello.js`. ممكن تشغله بـ:\n```bash\nnode hello.js\n```\n\nأو لو عايز بلغة تانية (Python, HTML, إلخ) — قولي!",
+        "timestamp": 1773681874683
+      }
+    ]
+  },
+  "createdAt": 1773681779340,
+  "updatedAt": 1773681874683,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

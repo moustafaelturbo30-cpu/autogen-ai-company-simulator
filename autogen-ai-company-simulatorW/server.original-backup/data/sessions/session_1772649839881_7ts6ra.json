@@ -1,0 +1,43 @@
+{
+  "id": "session_1772649839881_7ts6ra",
+  "title": "قم ببناء موقع لمطعم يعرض فيه ا...",
+  "chat": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "قم ببناء موقع لمطعم يعرض فيه الاكلات بسعر شبه حقيقي يعني لا تحط اسعار غريبه وغير واقعيه وكمان المطعم مصري ولكن يقدم اكلات من جميع الدول العربيه يعني اشهر الاكلات فانت ستضع لكل دوله جزء خاص بها مع اسامي اكلها وهكذا اجعل الموقع محاكاة فقط الان وقم انت بتحسين الباقي يعني اضف مميزات من عندك وتفاصيل اكثر",
+        "timestamp": 1772649886580
+      },
+      {
+        "role": "assistant",
+        "content": "تم بناء المشروع (0 ملف)",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1772649886580
+      },
+      {
+        "role": "user",
+        "content": "[📄 الملف المفتوح حالياً: Task List.md | المسار: /tmp/quantum-ai-docs/Task List.md | اللغة: markdown]\n[عدد الأسطر: 45]\n```markdown\n1: # 📋 قم ببناء موقع لمطعم يعرض فيه الاكلات بسعر شبه حقيقي يعني لا\n2: \n3: ## المراحل\n4: \n5: - [/] **التخطيط** — أحمد 📋\n6: - [ ] **البنية المعمارية** — خالد 🏗️\n7: - [ ] **التصميم** — ليلى 🎨 + سامي 🎭\n8: - [ ] **كتابة الكود** — العبقري 💻 + عمر ⚙️ + زينب 🌐\n9: - [ ] **الدمج** — عمار 🔗\n10: - [ ] **المراجعة** — هدى 🔍\n11: - [ ] **الاختبار** — ياسر 🧪\n12: - [ ] **الموافقة النهائية** — نور 🧠\n13: \n14: ## الملفات\n15: \n16: - [ ] `src/App.jsx` ← genius\n17: - [ ] `src/main.jsx` ← genius\n18: - [ ] `src/pages/Home.jsx` ← genius\n19: - [ ] `src/pages/Menu.jsx` ← genius\n20: - [ ] `src/pages/CountryMenu.jsx` ← genius\n21: - [ ] `src/components/Header.jsx` ← zainab\n22: - [ ] `src/components/Footer.jsx` ← zainab\n23: - [ ] `src/components/FoodCard.jsx` ← zainab\n24: - [ ] `src/components/CountrySection.jsx` ← zainab\n25: - [ ] `src/components/CartWidget.jsx` ← zainab\n26: - [ ] `src/components/SearchFilter.jsx` ← zainab\n27: - [ ] `src/components/RatingStars.jsx` ← zainab\n28: - [ ] `src/components/SpecialOffers.jsx` ← zainab\n29: - [ ] `src/pages/About.jsx` ← zainab\n30: - [ ] `src/pages/Contact.jsx` ← zainab\n31: - [ ] `src/context/CartContext.jsx` ← zainab\n32: - [ ] `src/data/foods.js` ← omar\n33: - [ ] `src/data/countries.js` ← omar\n34: - [ ] `src/styles/main.css` ← layla\n35: - [ ] `design/ui-mockup.fig` ← layla\n36: - [ ] `design/color-palette.css` ← layla\n37: - [ ] `tests/cart.test.js` ← yasser\n38: - [ ] `tests/filter.test.js` ← yasser\n39: - [ ] `package.json` ← genius\n40: - [ ] `vite.config.js` ← genius\n41: - [ ] `public/index.html` ← genius\n42: \n43: ---\n44: **0/26** ملفات مكتملة · **0** سطر كود\n45: \n```\n[نهاية الملف]\n\n⚠️ مهم: لو طلبت تعديل، استخدم <edit path=\"/tmp/quantum-ai-docs/Task List.md\" startLine=\"X\" endLine=\"Y\"> للتعديل الجزئي.\n\nرسالة المستخدم: طيب نفذهاmd\nplan.md",
+        "timestamp": 1772650036125
+      },
+      {
+        "role": "assistant",
+        "content": "تم بناء المشروع (0 ملف)",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1772650036125
+      }
+    ]
+  },
+  "createdAt": 1772649886580,
+  "updatedAt": 1772650036125,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

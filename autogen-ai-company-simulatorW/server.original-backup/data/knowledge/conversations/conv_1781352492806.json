@@ -1,0 +1,36 @@
+{
+  "id": "conv_1781352492806",
+  "sessionId": "session_1781352298795_vvzdz8",
+  "title": "اريد منك التاكد ان كل شيء في هذه الخطه تم تنفيذه ب...",
+  "summary": "طلب بناء: اريد منك التاكد ان كل شيء في ه... | تم تمرير `originalMessage` وحساب النسبة بدقة؛ نجاح جميع اختبارات اللغة",
+  "keywords": [
+    "javascript",
+    "react",
+    "api",
+    "تصميم",
+    "design",
+    "frontend",
+    "backend",
+    "تطبيق",
+    "واجهة"
+  ],
+  "agents": [
+    "genius",
+    "layla",
+    "omar"
+  ],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [
+    "(مستوحى من Claude Code's Conversation Compaction)\n",
+    "إضافة طبقة validation صامتة قبل الـ dispatch:\n\n###",
+    "في `server/prompts/core/agent-intelligence",
+    "(CLAUDE",
+    "#### [MODIFY] `server/routes/stream",
+    "المنفذ بنجاح:** الآن يتم تمرير `originalMessage` ("
+  ],
+  "createdAt": "2026-06-13T12:08:12.806Z",
+  "metadata": {
+    "agentId": "khalid"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "conv_1781346889269",
+  "sessionId": "session_1781346854322_pobvpw",
+  "title": "بص يا فنان.. أنا رامي لك مشروع برمتّه في الـ Works...",
+  "summary": "تم التنسيق بينهم عبر نظام توزيع مهام ذكي (`task-router",
+  "keywords": [
+    "react",
+    "node",
+    "تصميم",
+    "واجهة",
+    "frontend",
+    "backend",
+    "auth"
+  ],
+  "agents": [
+    "العبقري",
+    "genius",
+    "layla",
+    "omar"
+  ],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [],
+  "createdAt": "2026-06-13T10:34:49.271Z",
+  "metadata": {
+    "agentId": "genius"
+  }
+}

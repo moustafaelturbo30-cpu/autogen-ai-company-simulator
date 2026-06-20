@@ -1,0 +1,29 @@
+{
+  "id": "session_1778905942369_r1krno",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1778905945524_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1778905945524
+      },
+      {
+        "id": "msg_1778905945524_assistant",
+        "role": "assistant",
+        "content": "أهلاً بك! أنا العبقري، مهندس البرمجيات الخاص بك داخل VS Code. 🚀\n\nأنا هنا لمساعدتك في كتابة الكود، حل المشكلات التقنية، وبناء الميزات في مشروعك (Javascript, Typescript, React, Node.js).\n\nكيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1778905945524
+      }
+    ]
+  },
+  "createdAt": 1778905945524,
+  "updatedAt": 1778905945524,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

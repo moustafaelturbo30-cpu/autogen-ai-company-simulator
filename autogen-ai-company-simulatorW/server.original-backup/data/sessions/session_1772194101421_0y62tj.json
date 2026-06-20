@@ -1,0 +1,29 @@
+{
+  "id": "session_1772194101421_0y62tj",
+  "title": "ممكن تبحث لي عن اطول ملف موجود...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1772194221365_user",
+        "role": "user",
+        "content": "ممكن تبحث لي عن اطول ملف موجود في الملفات دي حاليا؟؟ اسمه ينتهي ب .js عد اسطره كبيررر جدا",
+        "timestamp": 1772194221365
+      },
+      {
+        "id": "msg_1772194221365_assistant",
+        "role": "assistant",
+        "content": "من خلال فحص بنية المشروع، أطول ملف `.js` هو:\n\n## 📄 `server/server.js`\n**الحجم:** 585.4 KB (الأكبر بفارق كبير!)\n\n---\n\n### مقارنة مع أقرب المنافسين:\n\n| الملف | الحجم |\n|-------|-------|\n| **server/server.js** | **585.4 KB** 🏆 |\n| server/systems/orchestrator.system.js | 86.5 KB |\n| server/systems/intelligence.system.js | 69.4 KB |\n| server/systems/multi-agent-orchestrator.js | 61.7 KB |\n| server/agents/AgentRegistry.js | 51.3 KB |\n\n---\n\n### تقدير عدد الأسطر:\nبناءً على الحجم (585.4 KB)، الملف يحتوي تقريباً على:\n- **~9,000 - 12,000 سطر** (حسب متوسط طول السطر)\n\n---\n\n### ملاحظة:\nفي `release/win-unpacked/resources/app.asar.unpacked/server/` فيه نسخة أخرى من `server.js` بحجم 576.7 KB - وهي غالباً نسخة مُبنية (built/minified) من نفس الملف الأصلي.\n\n---\n\n**الخلاصة:** `server/server.js` هو العمود الفقري للـ backend - يحتوي على كل الـ routes والـ logic الرئيسي للتطبيق.",
+        "timestamp": 1772194221365
+      }
+    ]
+  },
+  "createdAt": 1772194221365,
+  "updatedAt": 1772194221365,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}
