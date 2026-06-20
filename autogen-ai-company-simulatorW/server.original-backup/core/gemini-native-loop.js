@@ -19,6 +19,11 @@ import {
 const MAX_ITERATIONS = 12;
 const OUTPUT_MAX_CHARS = 12_000;
 
+// PHASE FIX — Stall Guard: حد زمني إجمالي على حلقة ReAct لمنع التجمد.
+// 4 دقائق كحد أقصى للمهمة الواحدة (يتجاوز الوقت → break بأمان ويرجع ما تم).
+// الحد ده أعلى من الوقت اللازم للمهام الطبيعية، وأقل من حد التجمد الملحوظ.
+const MAX_LOOP_DURATION_MS = 4 * 60 * 1000;
+
 const FILE_TOOLS = new Set([
 	'write_to_file', 'write_file', 'replace_file_content', 'edit_file',
 	'multi_edit', 'multi_replace_file_content'
@@ -72,7 +77,29 @@ export async function runGeminiNativeToolLoop({
 
 	log(`[GeminiNative] 🔧 Starting | model=${model} | tools=${tools.length} | nativeApply=${!!nativeApply}`);
 
+	// PHASE FIX — Stall Guard: نتبع وقت البداية عشان نكسر الحلقة لو طالت فوق الحد.
+	const loopStartTime = Date.now();
+
 	for (let i = 0; i < MAX_ITERATIONS; i++) {
+		// ── Stall guard: لو الـ loop استغرق أكتر من الحد، نوقف بأمان ──
+		if (Date.now() - loopStartTime > MAX_LOOP_DURATION_MS) {
+			log(`[GeminiNative] ⏱️ Stall guard: exceeded ${MAX_LOOP_DURATION_MS / 1000}s — breaking safely with partial result`);
+			sendSSE({
+				type: 'task_complete',
+				agentId: agentId || agentKey,
+				agentName: agentName || agentKey,
+				status: 'timeout',
+				reason: 'stall_guard'
+			});
+			return {
+				text: fullText || '(تم إيقاف المهمة تلقائياً بعد تجاوز الحد الزمني)',
+				fileOpsEmitted,
+				iterations: i,
+				maxedOut: true,
+				timedOut: true
+			};
+		}
+
 		let data;
 		try {
 			data = await chatCompletionWithGeminiNative(model, workingMessages, tools, {
