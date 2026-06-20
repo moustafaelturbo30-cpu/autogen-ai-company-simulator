@@ -3,20 +3,86 @@
 // 🧠 Phase D: Per-Agent Long-Term Memory System
 // Each agent maintains its own memory store of learned preferences,
 // architectural decisions, bugs encountered, and code patterns.
+//
+// 🔒 PHASE FIX — Project Isolation:
+//   الذاكرة دلوقتي معزولة لكل مشروع (projectId) + وكيل (agentId).
+//   الهدف: منع تسرّب سياق المشاريع القديمة للمشاريع الجديدة.
+//   الـ key الداخلي بقا: `${projectId}__${agentId}` بدل `agentId` بس.
+//   الـ fallback الكامل: لو projectId مش متمرّر → نفس السلوك القديم تماماً.
 // ═══════════════════════════════════════════════════════════════════
 
 import fs from 'fs/promises';
 import path from 'path';
+import crypto from 'crypto';
 import { chatWithModel } from './llm.js';
 import { MODELS } from '../config/models.config.js';
 
 const MEMORY_DIR = path.join(process.cwd(), 'server', 'data', 'agent-memories');
 const MAX_MEMORIES_PER_AGENT = 200;
 
+// 📦 مجلد أرشيف بعيد — للنسخ القديمة من الـ 12 وكيل (مش لهم علاقة بالمشروع النشط)
+const LEGACY_ARCHIVE_DIR = path.join(process.cwd(), 'server', 'data', 'agent-memories-legacy-archive');
+
 class AgentMemorySystem {
 	constructor() {
-		this.memories = new Map(); // agentId → Memory[]
+		this.memories = new Map(); // memoryKey (projectId__agentId) → Memory[]
 		this._loaded = false;
+		this._archiveDone = false;
+	}
+
+	/**
+	 * 🔧 بناء الـ memoryKey الداخلي المعزول لكل مشروع.
+	 * @param {string} agentId - معرّف الوكيل
+	 * @param {string} [projectId] - مسار المشروع أو sessionId
+	 * @returns {string} - المفتاح الداخلي
+	 */
+	_makeKey(agentId, projectId) {
+		if (!projectId) return agentId; // fallback آمن للسلوك القديم
+		// hash الـ projectId عشان نتجنّب أحرف مسار في اسم الملف
+		const safeProjectId = crypto
+			.createHash('md5')
+			.update(String(projectId))
+			.digest('hex')
+			.slice(0, 16);
+		return `${safeProjectId}__${agentId}`;
+	}
+
+	/**
+	 * 📦 أرشفة الذاكرة القديمة (المشتركة عالمياً) بعيداً عن المسار النشط.
+	 * بتتنفّذ مرة واحدة عند أول boot بعد التحديث.
+	 * الهدف: نقل ملفات `genius.json`, `omar.json` ... للـ archive من غير حذف.
+	 */
+	async _archiveLegacyIfNeeded() {
+		if (this._archiveDone) return;
+		this._archiveDone = true;
+		try {
+			await fs.mkdir(LEGACY_ARCHIVE_DIR, { recursive: true });
+			const files = await fs.readdir(MEMORY_DIR).catch(() => []);
+			const LEGACY_AGENT_FILES = new Set([
+				'genius.json', 'omar.json', 'zainab.json', 'layla.json', 'sami.json',
+				'ammar.json', 'yasser.json', 'huda.json', 'khalid.json', 'ahmed.json',
+				'nour.json', 'karim.json'
+			]);
+			let archived = 0;
+			for (const file of files) {
+				// الملفات المشتركة القديمة = أسماء الوكلاء مباشرة (من غير hash__)
+				if (LEGACY_AGENT_FILES.has(file) || /^([a-z]+)\.json$/i.test(file)) {
+					const src = path.join(MEMORY_DIR, file);
+					const dst = path.join(LEGACY_ARCHIVE_DIR, file);
+					const stat = await fs.stat(src).catch(() => null);
+					if (stat && stat.isFile()) {
+						// انقل (مش نسخ) عشان متبقاش في المسار النشط
+						await fs.rename(src, dst).catch(() => fs.copyFile(src, dst));
+						archived++;
+					}
+				}
+			}
+			if (archived > 0) {
+				console.log(`[AgentMemory] 📦 Archived ${archived} legacy memory file(s) → ${LEGACY_ARCHIVE_DIR}`);
+			}
+		} catch (e) {
+			console.warn(`[AgentMemory] ⚠️ Legacy archive failed: ${e.message}`);
+		}
 	}
 
 	/**
@@ -24,19 +90,20 @@ class AgentMemorySystem {
 	 */
 	async loadAll() {
 		if (this._loaded) return;
+		await this._archiveLegacyIfNeeded();
 		try {
 			await fs.mkdir(MEMORY_DIR, { recursive: true });
 			const files = await fs.readdir(MEMORY_DIR);
 			for (const file of files) {
 				if (!file.endsWith('.json')) continue;
-				const agentId = file.replace('.json', '');
+				const memoryKey = file.replace('.json', '');
 				const data = await fs.readFile(path.join(MEMORY_DIR, file), 'utf8');
-				this.memories.set(agentId, JSON.parse(data));
-				this.pruneMemories(agentId);
+				this.memories.set(memoryKey, JSON.parse(data));
+				this.pruneMemories(memoryKey);
 			}
 			this._loaded = true;
 			const total = [...this.memories.values()].reduce((s, m) => s + m.length, 0);
-			console.log(`[AgentMemory] 📂 Loaded ${total} memories for ${this.memories.size} agents`);
+			console.log(`[AgentMemory] 📂 Loaded ${total} memories across ${this.memories.size} project/agent keys`);
 		} catch (e) {
 			console.warn(`[AgentMemory] ⚠️ Failed to load memories: ${e.message}`);
 		}
@@ -45,9 +112,9 @@ class AgentMemorySystem {
 	/**
 	 * 🧹 Prune old/stale memories based on age and importance
 	 */
-	pruneMemories(agentId) {
-		if (!this.memories.has(agentId)) return;
-		const memList = this.memories.get(agentId);
+	pruneMemories(memoryKey) {
+		if (!this.memories.has(memoryKey)) return;
+		const memList = this.memories.get(memoryKey);
 		const now = Date.now();
 		const MS_IN_DAY = 24 * 60 * 60 * 1000;
 
@@ -59,30 +126,38 @@ class AgentMemorySystem {
 		});
 
 		if (pruned.length !== memList.length) {
-			this.memories.set(agentId, pruned);
-			console.log(`[AgentMemory] 🧹 Pruned ${memList.length - pruned.length} stale memories for ${agentId}`);
+			this.memories.set(memoryKey, pruned);
+			console.log(`[AgentMemory] 🧹 Pruned ${memList.length - pruned.length} stale memories for ${memoryKey}`);
 		}
 	}
 
 	/**
 	 * 💾 حفظ ذكريات وكيل محدد
 	 */
-	async saveAgent(agentId) {
+	async saveAgent(memoryKey) {
 		try {
 			await fs.mkdir(MEMORY_DIR, { recursive: true });
-			const data = JSON.stringify(this.memories.get(agentId) || [], null, 2);
-			await fs.writeFile(path.join(MEMORY_DIR, `${agentId}.json`), data, 'utf8');
+			const data = JSON.stringify(this.memories.get(memoryKey) || [], null, 2);
+			// اسم الملف = memoryKey نفسه (projectId__agentId أو agentId لو fallback)
+			await fs.writeFile(path.join(MEMORY_DIR, `${memoryKey}.json`), data, 'utf8');
 		} catch (e) {
-			console.warn(`[AgentMemory] ⚠️ Failed to save ${agentId} memories: ${e.message}`);
+			console.warn(`[AgentMemory] ⚠️ Failed to save ${memoryKey} memories: ${e.message}`);
 		}
 	}
 
 	/**
 	 * 📝 تذكُّر شيء جديد
+	 * @param {string} agentId
+	 * @param {string} key
+	 * @param {string} value
+	 * @param {string} importance
+	 * @param {string} category
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
 	 */
-	async remember(agentId, key, value, importance = 'medium', category = 'general') {
-		if (!this.memories.has(agentId)) this.memories.set(agentId, []);
-		const memList = this.memories.get(agentId);
+	async remember(agentId, key, value, importance = 'medium', category = 'general', projectId = null) {
+		const memoryKey = this._makeKey(agentId, projectId);
+		if (!this.memories.has(memoryKey)) this.memories.set(memoryKey, []);
+		const memList = this.memories.get(memoryKey);
 
 		// تحقق من التكرار (لو نفس الـ key موجود → حدّثه)
 		const existing = memList.findIndex(m => m.key === key);
