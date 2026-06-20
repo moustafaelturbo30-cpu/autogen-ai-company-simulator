@@ -8,7 +8,7 @@ export class PlanDocumentTool extends BaseTool {
     constructor() {
         super({
             name: 'plan_document',
-            description: 'Create or update a high-quality professional markdown artifact (plan.md, task.md, walkthrough.md). ALWAYS use this tool instead of write_to_file for these system artifacts.',
+            description: 'Create or update a high-quality professional markdown artifact (plan.md, task.md, walkthrough.md, report.md). ALWAYS use this tool instead of write_to_file for these system artifacts and reports.',
             parameters: {
                 type: 'object',
                 required: ['title', 'content'],
@@ -23,8 +23,8 @@ export class PlanDocumentTool extends BaseTool {
                     },
                     docType: {
                         type: 'string',
-                        enum: ['implementation_plan', 'task', 'walkthrough'],
-                        description: 'The type of artifact to generate or update.',
+                        enum: ['implementation_plan', 'task', 'walkthrough', 'report'],
+                        description: 'The type of artifact to generate or update (implementation_plan, task, walkthrough, report).',
                         default: 'implementation_plan'
                     }
                 }
@@ -54,6 +54,8 @@ export class PlanDocumentTool extends BaseTool {
             fileName = 'task.md';
         } else if (docType === 'walkthrough') {
             fileName = 'walkthrough.md';
+        } else if (docType === 'report') {
+            fileName = 'report.md';
         }
 
         // 💾 Physical file write REMOVED. 

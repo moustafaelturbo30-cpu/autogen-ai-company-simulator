@@ -32,8 +32,113 @@ class DiffContentProvider {
 }
 const diffProvider = new DiffContentProvider();
 
+let serverProcess = null;
+
+async function startBackendServer() {
+	const cp = require('child_process');
+	const path = require('path');
+	const http = require('http');
+	const fs = require('fs');
+
+	const port = 5000;
+	
+	// Check if already running
+	const isAlreadyRunning = await new Promise((resolve) => {
+		const req = http.get(`http://127.0.0.1:${port}/api/health`, (res) => {
+			resolve(res.statusCode === 200);
+		});
+		req.on('error', () => resolve(false));
+		req.setTimeout(1000, () => { req.destroy(); resolve(false); });
+	});
+
+	if (isAlreadyRunning) {
+		console.log(`[Quantum AI Chat] Backend server is already running on port ${port}.`);
+		return;
+	}
+
+	console.log('[Quantum AI Chat] Starting embedded Backend server...');
+	
+	// Resolve server directory
+	let serverDir = process.env.QUANTUM_SERVER_DIR;
+	if (!serverDir) {
+		serverDir = path.resolve(__dirname, '../../../autogen-ai-company-simulator-main/autogen-ai-company-simulatorW');
+	}
+	
+	let useWsl = false;
+	const wslServerDir = '/home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW';
+
+	if (process.platform === 'win32') {
+		// If running on Windows, check if the resolved serverDir exists natively.
+		// If not, we run it in WSL where the files exist.
+		if (!fs.existsSync(serverDir)) {
+			console.log(`[Quantum AI Chat] Local path ${serverDir} not found. Defaulting to WSL server at ${wslServerDir}`);
+			useWsl = true;
+		}
+	}
+
+	try {
+		if (useWsl) {
+			console.log(`[Quantum AI Chat] Spawning backend server inside WSL...`);
+			serverProcess = cp.spawn('wsl', [
+				'bash',
+				'-c',
+				`cd ${wslServerDir} && PORT=${port} HOST=127.0.0.1 NODE_ENV=production DATA_DIR=./data QUANTUM_EMBEDDED=1 node server/server.js`
+			], {
+				stdio: ['ignore', 'pipe', 'pipe']
+			});
+		} else {
+			const serverEntry = path.join(serverDir, 'server', 'server.js');
+			console.log(`[Quantum AI Chat] Server directory resolved to: ${serverDir}`);
+			console.log(`[Quantum AI Chat] Server entry point: ${serverEntry}`);
+			
+			serverProcess = cp.spawn('node', [serverEntry], {
+				cwd: serverDir,
+				env: {
+					...process.env,
+					PORT: String(port),
+					HOST: '127.0.0.1',
+					NODE_ENV: 'production',
+					DATA_DIR: './data',
+					QUANTUM_EMBEDDED: '1',
+				},
+				stdio: ['ignore', 'pipe', 'pipe']
+			});
+		}
+
+		serverProcess.stdout.on('data', (data) => {
+			console.log('[Quantum Server STDOUT]', data.toString().trim());
+		});
+
+		serverProcess.stderr.on('data', (data) => {
+			console.warn('[Quantum Server STDERR]', data.toString().trim());
+		});
+
+		serverProcess.on('exit', (code) => {
+			console.log(`[Quantum Server] Process exited with code ${code}`);
+			serverProcess = null;
+		});
+
+		serverProcess.on('error', (err) => {
+			console.error(`[Quantum Server] Process error:`, err);
+		});
+
+		console.log('[Quantum AI Chat] Backend server process spawned successfully.');
+	} catch (err) {
+		console.error('[Quantum AI Chat] Failed to spawn Backend server:', err);
+	}
+}
+
+function stopBackendServer() {
+	if (serverProcess) {
+		console.log('[Quantum AI Chat] Stopping Backend server...');
+		serverProcess.kill('SIGTERM');
+		serverProcess = null;
+	}
+}
+
 function activate(context) {
 	console.log('[Quantum AI Chat] Extension activated');
+	startBackendServer();
 
 	// 🌐 Backend URL — single source of truth (configurable via settings)
 	const BACKEND_URL = vscode.workspace.getConfiguration('quantumChat')
@@ -964,6 +1069,52 @@ class ChatViewProvider {
 		this._fallbackWorkspacePath = null;
 	}
 
+	_getLoadingHtml() {
+		return `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quantum AI</title>
+    <style>
+        body {
+            background-color: #0e0e12;
+            color: #f1f5f9;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid rgba(99, 102, 241, 0.1);
+            border-top-color: #6366f1;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 16px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .text {
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <div class="spinner"></div>
+    <div class="text">Connecting to Quantum AI Server...</div>
+</body>
+</html>`;
+	}
+
 	resolveWebviewView(webviewView) {
 		this._view = webviewView;
 
@@ -992,7 +1143,40 @@ class ChatViewProvider {
 			localResourceRoots: resourceRoots
 		};
 
-		webviewView.webview.html = this._getHtmlForWebview(webviewView.webview);
+		// Show loading screen first
+		webviewView.webview.html = this._getLoadingHtml();
+
+		// Wait for server to be ready, then load the real UI
+		const http = require('http');
+		const port = 5000;
+		const maxAttempts = 10;
+		let attempt = 0;
+
+		const checkServerReady = () => {
+			const req = http.get(`http://127.0.0.1:${port}/api/health`, (res) => {
+				if (res.statusCode === 200) {
+					// Server is ready, load the real UI
+					webviewView.webview.html = this._getHtmlForWebview(webviewView.webview);
+				} else {
+					retry();
+				}
+			});
+			req.on('error', () => retry());
+			req.setTimeout(500, () => { req.destroy(); retry(); });
+		};
+
+		const retry = () => {
+			attempt++;
+			if (attempt < maxAttempts) {
+				setTimeout(checkServerReady, 500);
+			} else {
+				// Fallback to loading it anyway so it doesn't stay stuck forever
+				webviewView.webview.html = this._getHtmlForWebview(webviewView.webview);
+			}
+		};
+
+		// Start checking
+		checkServerReady();
 
 		// ─── AUTO-PUSH: Send editor state to webview on changes ───
 
@@ -1245,9 +1429,13 @@ class ChatViewProvider {
 									if (files.length > 0) {
 										const doc = await vscode.workspace.openTextDocument(files[0]);
 										await vscode.window.showTextDocument(doc);
-									} else if (this._planDocs && (message.path === 'plan.md' || message.path === 'task.md')) {
+									} else if (this._planDocs && (message.path === 'plan.md' || message.path === 'task.md' || message.path === 'walkthrough.md' || message.path === 'report.md')) {
 										// 📋 Plan/Task cached — re-open from temp file as Markdown Preview
-										const docType = message.path === 'plan.md' ? 'plan' : 'task';
+										let docType = 'plan';
+										if (message.path === 'task.md') docType = 'task';
+										else if (message.path === 'walkthrough.md') docType = 'walkthrough';
+										else if (message.path === 'report.md') docType = 'report';
+										
 										const cached = this._planDocs[docType];
 										if (cached && cached.uri) {
 											const cachedUri = vscode.Uri.file(cached.uri);
@@ -1411,10 +1599,10 @@ class ChatViewProvider {
 							try {
 								if (file.content) {
 									const filePath = file.path || file.file;
-									const isPlanOrTask = filePath === 'plan.md' || filePath === 'task.md';
+									const isPlanOrTask = filePath === 'plan.md' || filePath === 'task.md' || filePath === 'walkthrough.md' || filePath === 'report.md';
 
 									if (isPlanOrTask) {
-										// plan.md / task.md → open as virtual doc (no disk write)
+										// plan.md / task.md / walkthrough.md / report.md → open as virtual doc (no disk write)
 										const doc = await vscode.workspace.openTextDocument({
 											content: file.content,
 											language: 'markdown'
@@ -1554,12 +1742,23 @@ class ChatViewProvider {
 							const os = require('os');
 							const path = require('path');
 							const docType = message.docType || 'plan';
-							const title = message.title || (docType === 'plan' ? 'Implementation Plan' : 'Task List');
+							let defaultTitle = 'Preview';
+							if (docType === 'plan') defaultTitle = 'Implementation Plan';
+							else if (docType === 'task') defaultTitle = 'Task List';
+							else if (docType === 'walkthrough') defaultTitle = 'Walkthrough';
+							else if (docType === 'report') defaultTitle = 'Report';
+
+							const title = message.title || defaultTitle;
 
 							// Write to a temp file so it has a proper name in the tab
 							const tmpDir = path.join(os.tmpdir(), 'quantum-ai-docs');
 							await vscode.workspace.fs.createDirectory(vscode.Uri.file(tmpDir));
-							const fileName = docType === 'plan' ? 'Implementation Plan.md' : docType === 'task' ? 'Task List.md' : `${title}.md`;
+							
+							let fileName = `${title}.md`;
+							if (docType === 'plan') fileName = 'Implementation Plan.md';
+							else if (docType === 'task') fileName = 'Task List.md';
+							else if (docType === 'walkthrough') fileName = 'Walkthrough.md';
+							
 							const filePath = path.join(tmpDir, fileName);
 							const uri = vscode.Uri.file(filePath);
 							const encoder = new (require('util').TextEncoder)();
@@ -1592,6 +1791,21 @@ class ChatViewProvider {
 							language: d.languageId,
 							content: d.getText()
 						}));
+					
+					// Append open plan documents
+					if (this._planDocs && this._mdPanels) {
+						for (const [docType, docInfo] of Object.entries(this._planDocs)) {
+							const panel = this._mdPanels[docInfo.title];
+							if (panel) {
+								if (openFiles.some(f => f.path === docInfo.uri)) continue;
+								openFiles.push({
+									path: docInfo.uri,
+									language: 'markdown',
+									content: docInfo.content
+								});
+							}
+						}
+					}
 					this.postMessage({ type: 'open-files', files: openFiles });
 					break;
 				}
@@ -1601,7 +1815,18 @@ class ChatViewProvider {
 					if (editor) {
 						this._sendActiveFile(editor);
 					} else {
-						this.postMessage({ type: 'active-file', path: null });
+						const activePlanDoc = this._getActivePlanDoc();
+						if (activePlanDoc) {
+							this.postMessage({
+								type: 'active-file',
+								path: activePlanDoc.uri,
+								language: 'markdown',
+								content: activePlanDoc.content,
+								selection: ''
+							});
+						} else {
+							this.postMessage({ type: 'active-file', path: null });
+						}
 					}
 					break;
 				}
@@ -1998,6 +2223,19 @@ class ChatViewProvider {
 
 		panel.webview.html = this._buildMarkdownHtml(markdownContent, panelId);
 
+		// Handle active state changes to notify webview when focused
+		panel.onDidChangeViewState(e => {
+			if (e.webviewPanel.active && this._view) {
+				this.postMessage({
+					type: 'active-file',
+					path: uri.fsPath,
+					language: 'markdown',
+					content: markdownContent,
+					selection: ''
+				});
+			}
+		});
+
 		// Cache the panel
 		if (!this._mdPanels) { this._mdPanels = {}; }
 		this._mdPanels[panelId] = panel;
@@ -2276,6 +2514,22 @@ class ChatViewProvider {
 		});
 	}
 
+	_getActivePlanDoc() {
+		if (!this._planDocs || !this._mdPanels) return null;
+		for (const [docType, docInfo] of Object.entries(this._planDocs)) {
+			const panel = this._mdPanels[docInfo.title];
+			if (panel && panel.active) {
+				return {
+					uri: docInfo.uri,
+					content: docInfo.content,
+					title: docInfo.title,
+					docType
+				};
+			}
+		}
+		return null;
+	}
+
 	// ─── Helper: Send initial state (active file + workspace info + restored preferences) ───
 	_sendInitialState() {
 		// Send workspace folder info
@@ -2312,7 +2566,7 @@ class ChatViewProvider {
 
 		// Sync active model to the backend
 		const BACKEND_URL = vscode.workspace.getConfiguration('quantumChat').get('backendUrl', 'http://localhost:5000');
-		const fetch = require('node-fetch');
+		const fetch = globalThis.fetch || require('node-fetch');
 		fetch(`${BACKEND_URL}/api/models/switch`, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
@@ -2393,6 +2647,31 @@ class ChatViewProvider {
 				if (totalSize + content.length > MAX_TOTAL) continue;
 				totalSize += content.length;
 				files.push({ file: doc.fileName, language: doc.languageId, content });
+			}
+		}
+
+		// Append open plan documents to the list of workspace files
+		if (this._planDocs && this._mdPanels) {
+			for (const [docType, docInfo] of Object.entries(this._planDocs)) {
+				const panel = this._mdPanels[docInfo.title];
+				if (panel) {
+					if (seen.has(docInfo.uri)) continue;
+					seen.add(docInfo.uri);
+					const content = docInfo.content.substring(0, MAX_PER_FILE);
+					if (totalSize + content.length > MAX_TOTAL) continue;
+					totalSize += content.length;
+					
+					const totalLines = content.split('\n').length;
+					files.push({
+						file: docInfo.uri,
+						language: 'markdown',
+						content,
+						totalLines,
+						fileSize: docInfo.content.length,
+						truncated: docInfo.content.length > MAX_PER_FILE,
+						linesIncluded: totalLines
+					});
+				}
 			}
 		}
 
@@ -2562,6 +2841,7 @@ function getNonce() {
 
 function deactivate() {
 	console.log('[Quantum AI Chat] Extension deactivated');
+	stopBackendServer();
 }
 
 module.exports = { activate, deactivate };

@@ -1429,9 +1429,13 @@ class ChatViewProvider {
 									if (files.length > 0) {
 										const doc = await vscode.workspace.openTextDocument(files[0]);
 										await vscode.window.showTextDocument(doc);
-									} else if (this._planDocs && (message.path === 'plan.md' || message.path === 'task.md')) {
+									} else if (this._planDocs && (message.path === 'plan.md' || message.path === 'task.md' || message.path === 'walkthrough.md' || message.path === 'report.md')) {
 										// 📋 Plan/Task cached — re-open from temp file as Markdown Preview
-										const docType = message.path === 'plan.md' ? 'plan' : 'task';
+										let docType = 'plan';
+										if (message.path === 'task.md') docType = 'task';
+										else if (message.path === 'walkthrough.md') docType = 'walkthrough';
+										else if (message.path === 'report.md') docType = 'report';
+										
 										const cached = this._planDocs[docType];
 										if (cached && cached.uri) {
 											const cachedUri = vscode.Uri.file(cached.uri);
@@ -1595,10 +1599,10 @@ class ChatViewProvider {
 							try {
 								if (file.content) {
 									const filePath = file.path || file.file;
-									const isPlanOrTask = filePath === 'plan.md' || filePath === 'task.md';
+									const isPlanOrTask = filePath === 'plan.md' || filePath === 'task.md' || filePath === 'walkthrough.md' || filePath === 'report.md';
 
 									if (isPlanOrTask) {
-										// plan.md / task.md → open as virtual doc (no disk write)
+										// plan.md / task.md / walkthrough.md / report.md → open as virtual doc (no disk write)
 										const doc = await vscode.workspace.openTextDocument({
 											content: file.content,
 											language: 'markdown'
@@ -1738,12 +1742,23 @@ class ChatViewProvider {
 							const os = require('os');
 							const path = require('path');
 							const docType = message.docType || 'plan';
-							const title = message.title || (docType === 'plan' ? 'Implementation Plan' : 'Task List');
+							let defaultTitle = 'Preview';
+							if (docType === 'plan') defaultTitle = 'Implementation Plan';
+							else if (docType === 'task') defaultTitle = 'Task List';
+							else if (docType === 'walkthrough') defaultTitle = 'Walkthrough';
+							else if (docType === 'report') defaultTitle = 'Report';
+
+							const title = message.title || defaultTitle;
 
 							// Write to a temp file so it has a proper name in the tab
 							const tmpDir = path.join(os.tmpdir(), 'quantum-ai-docs');
 							await vscode.workspace.fs.createDirectory(vscode.Uri.file(tmpDir));
-							const fileName = docType === 'plan' ? 'Implementation Plan.md' : docType === 'task' ? 'Task List.md' : `${title}.md`;
+							
+							let fileName = `${title}.md`;
+							if (docType === 'plan') fileName = 'Implementation Plan.md';
+							else if (docType === 'task') fileName = 'Task List.md';
+							else if (docType === 'walkthrough') fileName = 'Walkthrough.md';
+							
 							const filePath = path.join(tmpDir, fileName);
 							const uri = vscode.Uri.file(filePath);
 							const encoder = new (require('util').TextEncoder)();
@@ -1776,6 +1791,21 @@ class ChatViewProvider {
 							language: d.languageId,
 							content: d.getText()
 						}));
+					
+					// Append open plan documents
+					if (this._planDocs && this._mdPanels) {
+						for (const [docType, docInfo] of Object.entries(this._planDocs)) {
+							const panel = this._mdPanels[docInfo.title];
+							if (panel) {
+								if (openFiles.some(f => f.path === docInfo.uri)) continue;
+								openFiles.push({
+									path: docInfo.uri,
+									language: 'markdown',
+									content: docInfo.content
+								});
+							}
+						}
+					}
 					this.postMessage({ type: 'open-files', files: openFiles });
 					break;
 				}
@@ -1785,7 +1815,18 @@ class ChatViewProvider {
 					if (editor) {
 						this._sendActiveFile(editor);
 					} else {
-						this.postMessage({ type: 'active-file', path: null });
+						const activePlanDoc = this._getActivePlanDoc();
+						if (activePlanDoc) {
+							this.postMessage({
+								type: 'active-file',
+								path: activePlanDoc.uri,
+								language: 'markdown',
+								content: activePlanDoc.content,
+								selection: ''
+							});
+						} else {
+							this.postMessage({ type: 'active-file', path: null });
+						}
 					}
 					break;
 				}
@@ -2182,6 +2223,19 @@ class ChatViewProvider {
 
 		panel.webview.html = this._buildMarkdownHtml(markdownContent, panelId);
 
+		// Handle active state changes to notify webview when focused
+		panel.onDidChangeViewState(e => {
+			if (e.webviewPanel.active && this._view) {
+				this.postMessage({
+					type: 'active-file',
+					path: uri.fsPath,
+					language: 'markdown',
+					content: markdownContent,
+					selection: ''
+				});
+			}
+		});
+
 		// Cache the panel
 		if (!this._mdPanels) { this._mdPanels = {}; }
 		this._mdPanels[panelId] = panel;
@@ -2460,6 +2514,22 @@ class ChatViewProvider {
 		});
 	}
 
+	_getActivePlanDoc() {
+		if (!this._planDocs || !this._mdPanels) return null;
+		for (const [docType, docInfo] of Object.entries(this._planDocs)) {
+			const panel = this._mdPanels[docInfo.title];
+			if (panel && panel.active) {
+				return {
+					uri: docInfo.uri,
+					content: docInfo.content,
+					title: docInfo.title,
+					docType
+				};
+			}
+		}
+		return null;
+	}
+
 	// ─── Helper: Send initial state (active file + workspace info + restored preferences) ───
 	_sendInitialState() {
 		// Send workspace folder info
@@ -2577,6 +2647,31 @@ class ChatViewProvider {
 				if (totalSize + content.length > MAX_TOTAL) continue;
 				totalSize += content.length;
 				files.push({ file: doc.fileName, language: doc.languageId, content });
+			}
+		}
+
+		// Append open plan documents to the list of workspace files
+		if (this._planDocs && this._mdPanels) {
+			for (const [docType, docInfo] of Object.entries(this._planDocs)) {
+				const panel = this._mdPanels[docInfo.title];
+				if (panel) {
+					if (seen.has(docInfo.uri)) continue;
+					seen.add(docInfo.uri);
+					const content = docInfo.content.substring(0, MAX_PER_FILE);
+					if (totalSize + content.length > MAX_TOTAL) continue;
+					totalSize += content.length;
+					
+					const totalLines = content.split('\n').length;
+					files.push({
+						file: docInfo.uri,
+						language: 'markdown',
+						content,
+						totalLines,
+						fileSize: docInfo.content.length,
+						truncated: docInfo.content.length > MAX_PER_FILE,
+						linesIncluded: totalLines
+					});
+				}
 			}
 		}
 
