@@ -222,27 +222,125 @@ export async function handleFileEdit(editPath, editContent, startLine, endLine, 
 // 📄 Markdown code-block fallback — when the model dumps ```html in chat
 // instead of using <file> tags or write_to_file tools
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// PHASE FIX: توسيع القائمة لتشمل كل اللغات الشائعة + كشف اسم الملف
+// من السياق (مثلاً سطر "// file: App.tsx" أو comment قبل الكود).
+// الهدف: أي كود في الشات يتحوّل لملف في المحرر بدل ما يظهر كنص.
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 const MARKDOWN_LANG_FILES = {
+	// Web frontend
 	html: 'index.html',
 	htm: 'index.html',
 	css: 'styles.css',
 	scss: 'styles.scss',
 	sass: 'styles.scss',
+	less: 'styles.less',
+	// JavaScript family
 	javascript: 'app.js',
 	js: 'app.js',
+	mjs: 'module.js',
+	cjs: 'config.cjs',
 	typescript: 'app.ts',
 	ts: 'app.ts',
 	tsx: 'App.tsx',
 	jsx: 'App.jsx',
+	vue: 'App.vue',
+	svelte: 'App.svelte',
+	// Data / config
 	json: 'data.json',
+	yaml: 'config.yaml',
+	yml: 'config.yml',
+	xml: 'data.xml',
+	toml: 'config.toml',
+	env: '.env',
+	// Backend / systems
 	python: 'main.py',
 	py: 'main.py',
+	go: 'main.go',
+	rs: 'main.rs',
+	rust: 'main.rs',
+	java: 'Main.java',
+	kt: 'Main.kt',
+	kotlin: 'Main.kt',
+	php: 'index.php',
+	rb: 'main.rb',
+	ruby: 'main.rb',
+	csharp: 'Program.cs',
+	cs: 'Program.cs',
+	cpp: 'main.cpp',
+	cc: 'main.cpp',
+	cxx: 'main.cpp',
+	c: 'main.c',
+	h: 'header.h',
+	hpp: 'header.hpp',
+	// Shell / scripting
+	sh: 'script.sh',
+	bash: 'script.sh',
+	zsh: 'script.sh',
+	powershell: 'script.ps1',
+	ps1: 'script.ps1',
+	bat: 'script.bat',
+	cmd: 'script.bat',
+	// Database
+	sql: 'schema.sql',
+	// Docs / misc
+	md: 'README.md',
+	markdown: 'README.md',
+	text: 'notes.txt',
+	plain: 'notes.txt',
+	dockerfile: 'Dockerfile',
+	makefile: 'Makefile',
+	// Graphics
 	svg: 'icon.svg',
+	glsl: 'shader.glsl',
 };
 
 /**
+ * محاولة استخراج اسم الملف من سياق كود الـ LLM.
+ * يدعم الأنماط الشائعة:
+ *   // file: src/App.tsx
+ *   // path: components/Button.tsx
+ *   # filename: main.py
+ *   <!-- file: index.html -->
+ *   <!-- filename: style.css -->
+ * @param {string} codeContent - محتوى الكود
+ * @param {string} fallbackLang - اللغة لو مفيش اسم صريح
+ * @returns {string|null} اسم الملف النسبي أو null
+ */
+function _extractFileNameFromContext(codeContent, fallbackLang) {
+	if (!codeContent) return null;
+	// نفحص أول 5 أسطر فقط (التعليقات التوضيحية عادة في المقدمة)
+	const head = codeContent.split('\n').slice(0, 5).join('\n');
+
+	// الأنماط المدعومة (مع/بدون مسافات، علامات اقتباس اختيارية)
+	const patterns = [
+		/(?:\/\/|#|<!--|\/\*)\s*(?:file|filename|path|filepath|ملف|مسار)\s*[:=]\s*["']?([^\s"'<>*|]+)["']?/i,
+		/(?:\/\/|#|<!--|\/\*)\s*(?:save|create|write|اكتب|أنشئ|احفظ|انشاء)\s+(?:as|to|in|في|باسم)?\s*["']?([^\s"'<>*|]+\.[a-zA-Z0-9]+)["']?/i,
+	];
+
+	for (const pattern of patterns) {
+		const match = head.match(pattern);
+		if (match && match[1]) {
+			const name = match[1].trim();
+			// تنظيف بسيط: نمنع المسارات المطلقة / traversal
+			if (/[<>:"|?*]/.test(name)) return null;
+			return name.replace(/^[/\\]+/, '').replace(/\.\.[/\\]/g, '');
+		}
+	}
+
+	return null;
+}
+
+/**
  * Extract fenced code blocks from assistant text and emit file intents.
+ *
+ * PHASE FIX — قواعد الكشف الذكية:
+ *   1. لو الكود فيه تعليق "file: X.tsx" → نستخدم اسم الملف ده
+ *   2. لو مفيش → نستخدم الخريطة MARKDOWN_LANG_FILES
+ *   3. الـ blocks القصيرة جداً (< 50 حرف) بن تجاهلها (غالباً أمثلةinline)
+ *   4. الـ blocks اللي لغتها مش معروفة + قصيرة → بن تجاهلها (مش كود حقيقي)
+ *   5. الـ blocks اللي لغتها معروفة + محتوى كبير → ملف في المحرر
+ *
  * @returns {{ created: number }}
  */
 export async function tryMarkdownFileFallback(fullResponse, ctx) {
@@ -253,19 +351,38 @@ export async function tryMarkdownFileFallback(fullResponse, ctx) {
 	const filesToCreate = [];
 	let match;
 
+	// عتبة الحد الأدنى لاعتبار الكود "ملف حقيقي" مش مجرد مثال inline
+	const MIN_FILE_CONTENT_LENGTH = 50;
+
 	while ((match = blockRe.exec(fullResponse)) !== null) {
 		const lang = (match[1] || '').toLowerCase().trim();
 		const content = match[2].trim();
+
+		// تجاهل الـ blocks الفارغة أو القصيرة جداً
 		if (content.length < 30) continue;
 
-		const baseName = MARKDOWN_LANG_FILES[lang];
-		if (!baseName) continue;
+		// ── 1) محاولة استخراج اسم الملف من سياق الكود ──
+		let filePath = _extractFileNameFromContext(content, lang);
 
-		const count = langCounts.get(baseName) || 0;
-		langCounts.set(baseName, count + 1);
-		const filePath = count === 0
-			? baseName
-			: baseName.replace(/(\.[^.]+)$/, `-${count + 1}$1`);
+		// ── 2) لو مفيش اسم صريح، نستخدم الخريطة ──
+		if (!filePath) {
+			const baseName = MARKDOWN_LANG_FILES[lang];
+			if (!baseName) {
+				// لغة غير معروفة + كود قصير = غالباً مثال inline، تجاهل
+				if (content.length < MIN_FILE_CONTENT_LENGTH) continue;
+				// لغة غير معروفة + كود طويل = نحفظه بامتداد .txt احتياطي
+				filePath = 'snippet.txt';
+			} else {
+				filePath = baseName;
+			}
+		}
+
+		// ── 3) إدارة التكرار: لو نفس اسم الملف ظهر أكتر من مرة ──
+		const count = langCounts.get(filePath) || 0;
+		langCounts.set(filePath, count + 1);
+		if (count > 0) {
+			filePath = filePath.replace(/(\.[^.]+)$/, `-${count + 1}$1`);
+		}
 
 		filesToCreate.push({ filePath, content });
 	}
