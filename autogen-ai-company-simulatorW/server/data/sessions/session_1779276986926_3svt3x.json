@@ -1,0 +1,29 @@
+{
+  "id": "session_1779276986926_3svt3x",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779276991296_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779276991296
+      },
+      {
+        "id": "msg_1779276991296_a",
+        "role": "assistant",
+        "content": "<thinking>\nThe user said \"اهلا\" which means \"Hello\" in Arabic. I should respond in Arabic and greet them back.\n</thinking>\nأهلاً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1779276991296
+      }
+    ]
+  },
+  "createdAt": 1779276991296,
+  "updatedAt": 1779276991296,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

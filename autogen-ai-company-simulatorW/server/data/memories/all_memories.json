@@ -1,0 +1,36 @@
+{
+  "session_1766491304532_jiicb1": {
+    "sessionId": "session_1766491304532_jiicb1",
+    "context": {
+      "recent": [],
+      "userProfile": {
+        "id": "unknown",
+        "name": "User",
+        "preferences": {
+          "theme": "dark",
+          "codingStyle": "clean",
+          "language": "ar",
+          "frameworks": []
+        },
+        "expertise": "intermediate",
+        "traits": []
+      },
+      "projectKnowledge": {
+        "techStack": [],
+        "architecture": null,
+        "designSystem": null,
+        "constraints": []
+      },
+      "emotional": {
+        "satisfactionLevel": 50,
+        "frustrationPoints": [],
+        "delightPoints": []
+      },
+      "stats": {
+        "episodicCount": 0,
+        "satisfaction": 50
+      }
+    },
+    "savedAt": 1766491336445
+  }
+}

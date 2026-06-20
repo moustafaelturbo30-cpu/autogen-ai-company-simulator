@@ -1,0 +1,21 @@
+{
+  "id": "conv_1781258760257",
+  "sessionId": "session_1781258206806_avvee7",
+  "title": "start",
+  "summary": "محادثة عامة",
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "api",
+    "design"
+  ],
+  "agents": [],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [],
+  "createdAt": "2026-06-12T10:06:00.258Z",
+  "metadata": {
+    "agentId": "genius"
+  }
+}

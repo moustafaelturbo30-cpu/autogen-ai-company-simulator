@@ -1,0 +1,29 @@
+{
+  "id": "session_1770751073847_w5nu18",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1770751100360_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1770751100360
+      },
+      {
+        "id": "msg_1770751100360_assistant",
+        "role": "assistant",
+        "content": " أهلاً بك! 👋\n\nأنا جاهز لبناء أي مشروع **Full Stack** بمعايير الإنتاج (Production-Ready).\n\n**التخصصات:** React • TypeScript • Node.js • Next.js • Tailwind • Database (PostgreSQL/MongoDB/Prisma)\n\n🚀 **صِفْ لي ما تريد بناءه:**\n- تطبيق ويب متكامل؟\n- API REST/GraphQL؟\n- نظام مصادقة (Auth) متكامل؟\n- تكامل مع خدمات خارجية؟\n\n**ملاحظة:** سأسلم لك كوداً **جاهزاً للتشغيل فوراً** (Zero Placeholders) مع UI احترافي ومعالجة كاملة للأخطاء.\n\nما هو المشروع؟ 💡",
+        "timestamp": 1770751100360
+      }
+    ]
+  },
+  "createdAt": 1770751100360,
+  "updatedAt": 1770751100360,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

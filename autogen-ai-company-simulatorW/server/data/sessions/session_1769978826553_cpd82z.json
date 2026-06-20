@@ -1,0 +1,29 @@
+{
+  "id": "session_1769978826553_cpd82z",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1769978829755_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1769978829755
+      },
+      {
+        "id": "msg_1769978829755_assistant",
+        "role": "assistant",
+        "content": " أ",
+        "timestamp": 1769978829755
+      }
+    ]
+  },
+  "createdAt": 1769978829755,
+  "updatedAt": 1769978829755,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

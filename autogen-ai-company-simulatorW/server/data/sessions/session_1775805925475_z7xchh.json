@@ -1,0 +1,35 @@
+{
+  "id": "session_1775805925475_z7xchh",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1775805928460_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1775805928460
+      },
+      {
+        "id": "msg_1775805928460_assistant",
+        "role": "assistant",
+        "content": "أهلاً بك! 👋\n\nأنا العبقري، المبرمج الرئيسي في فريق Quantum AI. كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1775805928460
+      },
+      {
+        "id": "msg_1775805960242_user",
+        "role": "user",
+        "content": "كيف الحال",
+        "timestamp": 1775805960242
+      }
+    ]
+  },
+  "createdAt": 1775805928460,
+  "updatedAt": 1775805960242,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "session_1771787715006_kmx4jh",
+  "title": "اهلا\\...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1771787730942_user",
+        "role": "user",
+        "content": "اهلا\\",
+        "timestamp": 1771787730942
+      },
+      {
+        "id": "msg_1771787730942_assistant",
+        "role": "assistant",
+        "content": "أهلاً! 😊\n\nكيف أقدر أساعدك اليوم؟ عندك مشروع معين، سؤال تقني، ولا حاجة تانية؟",
+        "timestamp": 1771787730942
+      }
+    ]
+  },
+  "createdAt": 1771787730942,
+  "updatedAt": 1771787730942,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

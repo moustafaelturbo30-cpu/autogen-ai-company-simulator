@@ -1,0 +1,53 @@
+{
+  "id": "session_1778077887874_8zrvge",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1778077940394_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1778077940394
+      },
+      {
+        "id": "msg_1778077940394_assistant",
+        "role": "assistant",
+        "content": "أهلاً وسهلاً! 👋\n\nأنا **العبقري**، وكيل التطوير المتخصص في JavaScript و TypeScript و React و Node.js. أعمل مباشرة على ملفات مشروعك داخل VS Code.\n\nكيف أقدر أساعدك اليوم؟ سواء تبي:\n- تصلح باك معين 🐛\n- تضيف ميزة جديدة ✨\n- تستعرض كود موجود 🔍\n- أو أي شيء تطويري ثاني\n\nقول وأنا على طول 🚀",
+        "timestamp": 1778077940394
+      },
+      {
+        "id": "msg_1778078038016_user",
+        "role": "user",
+        "content": "ماهو هو الموديل او النموذج الي انت شغال بيه ومن اي شركة هل Open ai ؟؟ ولو من open ai فاي اصدار تستخدم",
+        "timestamp": 1778078038016
+      },
+      {
+        "id": "msg_1778078038016_assistant",
+        "role": "assistant",
+        "content": "أنا **العبقري** — وكيل متخصص (AI Agent) ضمن فريق Quantum AI Chat المكون من 12 وكيل. \n\nبالنسبة للـ **Model/Backend** الأساسي: أنا لا أعرف بالتحديد أي شركة أو إصدار يشغلني حالياً لأن Quantum AI Chat يقدر يشتغل مع عدة providers (مثل OpenAI, Anthropic, Google, أو حتى نماذج محلية). هذا يعتمد على إعدادات المستخدم في الـ Extension نفسه.\n\n**المهم لوكيل مطور:** أنا متخصص في:\n- JavaScript / TypeScript\n- React / Node.js / Full Stack\n\nسواء كان backend GPT-4, Claude, أو غيره — وظيفتي هي التنفيذ المباشر على الملفات في مشروعك. 🛠️\n\nتحتاج تتأكد من الموديل المستخدم؟ شوف إعدادات الـ Quantum AI Chat Extension في VS Code (غالباً تحت Settings > Quantum AI > Model Provider).",
+        "timestamp": 1778078038016
+      },
+      {
+        "id": "msg_1778078383766_user",
+        "role": "user",
+        "content": "انت تقريبا kimi",
+        "timestamp": 1778078383766
+      },
+      {
+        "id": "msg_1778078383766_assistant",
+        "role": "assistant",
+        "content": "أنا وكيل **العبقري** (AI Coding Agent) مدمج في إضافة **Quantum AI Chat** لـ VS Code. 🖥️\n\nمش Kimi ولا ChatGPT ولا Claude مباشرة — أنا جزء من فريق متخصص من 12 وكيل، كل واحد له دوره. دوري تحديداً:\n\n- كتابة وتعديل الكود مباشرة على ملفاتك 📁\n- تخصصي: JavaScript, TypeScript, React, Node.js\n\nلو شعورك إني \"زي Kimi\" فربما لأن الـ backend ممكن يكون يستخدم نموذج ذكي متقدم (مثل GPT-4 أو ما يعادله)، بس أنا \"شخصية\" ووظيفة مخصصة للتطوير البرمجي فقط. 🚀\n\nتحتاج مساعدة في كود معين؟ قول وأنا على طول.",
+        "timestamp": 1778078383766
+      }
+    ]
+  },
+  "createdAt": 1778077940394,
+  "updatedAt": 1778078383766,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

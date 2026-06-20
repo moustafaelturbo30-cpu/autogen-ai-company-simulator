@@ -1,0 +1,45 @@
+{
+  "semantic": {
+    "userProfile": {
+      "id": "unknown",
+      "name": "User",
+      "preferences": {
+        "theme": "dark",
+        "codingStyle": "clean",
+        "language": "ar",
+        "frameworks": [],
+        "communication": {
+          "tone": "professional"
+        }
+      },
+      "expertise": "intermediate",
+      "traits": []
+    },
+    "projectKnowledge": {
+      "techStack": [],
+      "architecture": null,
+      "designSystem": null,
+      "constraints": []
+    }
+  },
+  "procedural": {
+    "successfulPatterns": [
+      {
+        "action": "Response generated successfully",
+        "timestamp": 1764862897850
+      },
+      {
+        "action": "Response generated successfully",
+        "timestamp": 1764866742185
+      }
+    ],
+    "failedAttempts": [],
+    "shortcuts": {}
+  },
+  "emotional": {
+    "satisfactionLevel": 60,
+    "frustrationPoints": [],
+    "delightPoints": []
+  },
+  "lastUpdated": 1764866774835
+}

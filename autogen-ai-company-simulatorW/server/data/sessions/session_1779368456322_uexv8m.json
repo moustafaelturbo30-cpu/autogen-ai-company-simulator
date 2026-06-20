@@ -1,0 +1,29 @@
+{
+  "id": "session_1779368456322_uexv8m",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779368461429_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779368461429
+      },
+      {
+        "id": "msg_1779368461429_a",
+        "role": "assistant",
+        "content": "<thinking>\nThe user said \"اهلا\" which means \"Hello\" in Arabic. This",
+        "timestamp": 1779368461429
+      }
+    ]
+  },
+  "createdAt": 1779368461429,
+  "updatedAt": 1779368461429,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

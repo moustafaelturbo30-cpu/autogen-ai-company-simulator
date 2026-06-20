@@ -1,0 +1,92 @@
+[
+  {
+    "id": "d1e5ddddd700c904",
+    "type": "message",
+    "content": {
+      "content": "السلام عليكم",
+      "role": "user"
+    },
+    "timestamp": 1764682111615,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "e7ff56fb602fa4da",
+    "type": "interaction",
+    "content": {
+      "agent": "nour",
+      "user": "السلام عليكم",
+      "response": "وعليكم السلام ورحمة الله وبركاته! كيف يمكنني مساعدتك اليوم؟"
+    },
+    "timestamp": 1764682112969,
+    "importance": 0.6,
+    "context": null
+  },
+  {
+    "id": "cb46495116b13bed",
+    "type": "pattern_success",
+    "content": {
+      "pattern": "السلام عليكم",
+      "action": "Response generated successfully"
+    },
+    "timestamp": 1764682112970,
+    "importance": 0.4,
+    "context": null
+  },
+  {
+    "id": "937395362f715899",
+    "type": "message",
+    "content": {
+      "content": "وعليكم السلام ورحمة الله وبركاته! كيف يمكنني مساعدتك اليوم؟",
+      "role": "assistant"
+    },
+    "timestamp": 1764682112973,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "e4c83a85687ada39",
+    "type": "message",
+    "content": {
+      "content": "من انت",
+      "role": "user"
+    },
+    "timestamp": 1764682118262,
+    "importance": 0.5,
+    "context": null
+  },
+  {
+    "id": "4edc8111b3c70b28",
+    "type": "interaction",
+    "content": {
+      "agent": "nour",
+      "user": "السلام عليكم",
+      "response": "أنا مساعدك الافتراضي \"Cogito\" الذي يعمل بالذكاء الاصطناعي، أنشأته شركة Deep Cogito. مهمتي هي مساعدتك في الإجابة على أسئلتك وتقديم المعلومات التي تحتاجها. هل لديك أي استفسار معين يمكنني مساعدتك فيه؟"
+    },
+    "timestamp": 1764682120463,
+    "importance": 0.6,
+    "context": null
+  },
+  {
+    "id": "92fb428d5c12eb08",
+    "type": "pattern_success",
+    "content": {
+      "pattern": "السلام عليكم",
+      "action": "Response generated successfully"
+    },
+    "timestamp": 1764682120465,
+    "importance": 0.4,
+    "context": null
+  },
+  {
+    "id": "9c7100cb644a7e7e",
+    "type": "message",
+    "content": {
+      "content": "أنا مساعدك الافتراضي \"Cogito\" الذي يعمل بالذكاء الاصطناعي، أنشأته شركة Deep Cogito. مهمتي هي مساعدتك في الإجابة على أسئلتك وتقديم المعلومات التي تحتاجها. هل لديك أي استفسار معين يمكنني مساعدتك فيه؟",
+      "role": "assistant"
+    },
+    "timestamp": 1764682120469,
+    "importance": 0.5,
+    "context": null
+  }
+]

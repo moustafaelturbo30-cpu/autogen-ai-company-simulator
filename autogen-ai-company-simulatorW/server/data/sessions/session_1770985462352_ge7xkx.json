@@ -1,0 +1,42 @@
+{
+  "id": "session_1770985462352_ge7xkx",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1770985473564_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1770985473564
+      },
+      {
+        "id": "msg_1770985473564_assistant",
+        "role": "assistant",
+        "content": "أهلاً بك! 👋\n\nأنا **المبرمج الرئيسي (Full Stack)**، جاهز لأساعدك في:\n- **Frontend:** React, TypeScript, Next.js, Tailwind CSS\n- **Backend:** Node.js, Express, NestJS\n- **Database:** PostgreSQL, MongoDB, Redis\n- **DevOps:** Docker, CI/CD\n\n⚡ **مميزات العمل معي:**\n- كود احترافي جاهز للإنتاج (Production-Ready) من أول مرة\n- Zero Placeholders - كل شيء يعمل فوراً\n- UI/UX عصري ومتجاوب (Responsive)\n- معالجة أخطاء شاملة (Error Handling)\n\n**كيف يمكنني مساعدتك اليوم؟**\n- هل تريد بناء مشروع من الصفر؟\n- إصلاح مشكلة في كود موجود؟\n- مراجعة كود (Code Review)؟\n- شرح مفهوم برمجي؟\n\nفقط صف ما تحتاجه وسنبدأ على الفور! 🚀",
+        "timestamp": 1770985473564
+      },
+      {
+        "role": "user",
+        "content": "اريد بتاء شيء صغير وهو ملف html لساعه يظهر بها الساعه رقميه ساعات ودقائق وثواني والتاريخ الهجري والميلادي واعدادات بسيطه للتحكم في الشكل واضافات الخ",
+        "timestamp": 1770987523314
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1770987523314
+      }
+    ]
+  },
+  "createdAt": 1770985473564,
+  "updatedAt": 1770987523314,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

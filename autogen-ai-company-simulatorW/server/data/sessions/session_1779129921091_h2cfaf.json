@@ -1,0 +1,23 @@
+{
+  "id": "session_1779129921091_h2cfaf",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779130018608_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779130018608
+      }
+    ]
+  },
+  "createdAt": 1779130018608,
+  "updatedAt": 1779130018608,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

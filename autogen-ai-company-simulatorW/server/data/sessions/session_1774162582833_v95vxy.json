@@ -1,0 +1,41 @@
+{
+  "id": "session_1774162582833_v95vxy",
+  "title": "يشسي...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1774162589820_user",
+        "role": "user",
+        "content": "يشسي",
+        "timestamp": 1774162589820
+      },
+      {
+        "id": "msg_1774162589820_assistant",
+        "role": "assistant",
+        "content": "أهلاً! يبدو أنك كتبت \"يشسي\" — هل تقصد شيء معين؟ \n\nكيف أقدر أساعدك؟",
+        "timestamp": 1774162589820
+      },
+      {
+        "id": "msg_1774162595618_user",
+        "role": "user",
+        "content": "ضصيسشي ",
+        "timestamp": 1774162595618
+      },
+      {
+        "id": "msg_1774162595618_assistant",
+        "role": "assistant",
+        "content": "أهلاً! يبدو أن هذا ليس واضحاً — هل تقصد شيء محدد؟\n\nكيف أقدر أساعدك اليوم؟",
+        "timestamp": 1774162595618
+      }
+    ]
+  },
+  "createdAt": 1774162589820,
+  "updatedAt": 1774162595618,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

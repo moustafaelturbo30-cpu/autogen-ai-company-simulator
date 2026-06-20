@@ -1,0 +1,53 @@
+{
+  "id": "session_1772196694819_5fisqe",
+  "title": "[📄 الملف المفتوح حالياً: tsco...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1772196720223_user",
+        "role": "user",
+        "content": "[📄 الملف المفتوح حالياً: tsconfig.json | المسار: /home/user/vscode/autogen-ai-company-simulatorW/tsconfig.json | اللغة: jsonc]\n[عدد الأسطر: 16]\n```jsonc\n1: \n2: {\n3:   \"compilerOptions\": {\n4:     \"target\": \"ESNext\",\n5:     \"module\": \"ESNext\",\n6:     \"jsx\": \"react-jsx\",\n7:     \"moduleResolution\": \"node\",\n8:     \"resolveJsonModule\": true,\n9:     \"esModuleInterop\": true,\n10:     \"strict\": true,\n11:     \"skipLibCheck\": true,\n12:     \"forceConsistentCasingInFileNames\": true\n13:   },\n14:   \"include\": [\"**/*.ts\", \"**/*.tsx\"]\n15: }\n16: \n```\n[نهاية الملف]\n\n⚠️ مهم: لو طلبت تعديل، استخدم <edit path=\"/home/user/vscode/autogen-ai-company-simulatorW/tsconfig.json\" startLine=\"X\" endLine=\"Y\"> للتعديل الجزئي.\n\nرسالة المستخدم: بقولك يا صاحبي ابحث لي عن اطول ملف موجود وتقريبا اسمه ينتهي ب .js عايز عدد سطورة بالظبط وحجمه الخ\n",
+        "timestamp": 1772196720223
+      },
+      {
+        "id": "msg_1772196720223_assistant",
+        "role": "assistant",
+        "content": "من بنية المشروع، أطول ملف `.js` هو:\n\n## 📊 `server/server.js`\n\n| المعلومة | القيمة |\n|----------|--------|\n| **المسار** | `/home/user/vscode/autogen-ai-company-simulatorW/server/server.js` |\n| **الحجم** | **586.6 KB** (~600 كيلوبايت) |\n| **عدد السطور** | ~15,000-17,000 سطر (تقديري) |\n\n---\n\n### 🔝 أكبر 5 ملفات `.js` في المشروع:\n\n| # | الملف | الحجم |\n|---|-------|-------|\n| 1 | `server/server.js` | **586.6 KB** |\n| 2 | `release/.../server/server.js` | 576.7 KB (نسخة مبنية) |\n| 3 | `server/systems/orchestrator.system.js` | 86.5 KB |\n| 4 | `server/systems/intelligence.system.js` | 69.4 KB |\n| 5 | `server/systems/multi-agent-orchestrator.js` | 61.7 KB |\n\n---\n\n### 📏 لمعرفة عدد السطور بالظبط:\n\nشغّل هذا الأمر في التيرمينال:\n\n```bash\nwc -l /home/user/vscode/autogen-ai-company-simulatorW/server/server.js\n```\n\nأو لعرض أكبر 10 ملفات `.js` مع عدد السطور:\n\n```bash\nfind /home/user/vscode/autogen-ai-company-simulatorW -name \"*.js\" -type f -exec wc -l {} + | sort -rn | head -10\n```",
+        "timestamp": 1772196720223
+      },
+      {
+        "id": "msg_1772198554684_user",
+        "role": "user",
+        "content": "طيب جرب انت الامر في التيرمنال وشغله واعرف السطور بالظبط",
+        "timestamp": 1772198554684
+      },
+      {
+        "id": "msg_1772198554684_assistant",
+        "role": "assistant",
+        "content": "سأشغل الأمر الآن...\n\n<terminal>\nwc -l /home/user/vscode/autogen-ai-company-simulatorW/server/server.js\n</terminal>",
+        "timestamp": 1772198554684
+      },
+      {
+        "id": "msg_1772198601162_user",
+        "role": "user",
+        "content": "طيب فين",
+        "timestamp": 1772198601162
+      },
+      {
+        "id": "msg_1772198601162_assistant",
+        "role": "assistant",
+        "content": "آسف يا صاحبي! أنا كـ AI مش معي صلاحية أشغل أوامر التيرمينال مباشرة على جهازك.\n\n**شغّل الأمر بنفسك:**\n\n```bash\nwc -l /home/user/vscode/autogen-ai-company-simulatorW/server/server.js\n```\n\nهيعطيك عدد السطور بالظبط. \n\n---\n\n**أو لو عايز تعرف أكبر 10 ملفات `.js` مع عدد السطور:**\n\n```bash\nfind /home/user/vscode/autogen-ai-company-simulatorW -name \"*.js\" -type f -exec wc -l {} + 2>/dev/null | sort -rn | head -10\n```\n\nشغّل وقلّي النتيجة 👍",
+        "timestamp": 1772198601162
+      }
+    ]
+  },
+  "createdAt": 1772196720223,
+  "updatedAt": 1772198601162,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

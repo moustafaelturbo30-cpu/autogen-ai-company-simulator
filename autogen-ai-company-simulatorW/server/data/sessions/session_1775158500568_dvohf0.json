@@ -1,0 +1,29 @@
+{
+  "id": "session_1775158500568_dvohf0",
+  "title": "انا عيازك تبحث عن extract.cjs ...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1775158502999_user",
+        "role": "user",
+        "content": "انا عيازك تبحث عن extract.cjs وتقراه",
+        "timestamp": 1775158502999
+      },
+      {
+        "id": "msg_1775158502999_assistant",
+        "role": "assistant",
+        "content": "<tool_call name=\"read_file\">\n{\n  \"path\": \"extract.cjs\"\n}\n</tool_call>",
+        "timestamp": 1775158502999
+      }
+    ]
+  },
+  "createdAt": 1775158502999,
+  "updatedAt": 1775158502999,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

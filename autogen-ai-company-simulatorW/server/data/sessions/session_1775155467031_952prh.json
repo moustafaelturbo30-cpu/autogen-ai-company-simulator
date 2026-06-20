@@ -1,0 +1,41 @@
+{
+  "id": "session_1775155467031_952prh",
+  "title": "ابحث لي عن ملف stream-tools.js...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1775155469930_user",
+        "role": "user",
+        "content": "ابحث لي عن ملف stream-tools.js واقرأه",
+        "timestamp": 1775155469930
+      },
+      {
+        "id": "msg_1775155469930_assistant",
+        "role": "assistant",
+        "content": "<tool_call name=\"run_command\">\n{\n  \"command\": \"cat -n server/routes/stream-tools.js\"\n}\n</tool_call>",
+        "timestamp": 1775155469930
+      },
+      {
+        "id": "msg_1775155850006_user",
+        "role": "user",
+        "content": "ايه",
+        "timestamp": 1775155850006
+      },
+      {
+        "id": "msg_1775155850006_assistant",
+        "role": "assistant",
+        "content": "<tool_call name=\"run_command\">\n{\n  \"command\": \"cat -n server/routes/stream-tools.js\"\n}\n</tool_call>",
+        "timestamp": 1775155850006
+      }
+    ]
+  },
+  "createdAt": 1775155469930,
+  "updatedAt": 1775155850006,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "conv_1781429887360",
+  "sessionId": "session_1781427728206_h9h0em",
+  "title": "رد عليا انت بتعمل ايه؟",
+  "summary": "تم إصلاح المشكلة بعد، ولم يتم تشغيل اختبار أو build للتأكد",
+  "keywords": [
+    "frontend",
+    "backend"
+  ],
+  "agents": [],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [],
+  "createdAt": "2026-06-14T09:38:07.360Z",
+  "metadata": {
+    "agentId": "genius"
+  }
+}

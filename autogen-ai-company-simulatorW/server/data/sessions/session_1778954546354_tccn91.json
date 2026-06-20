@@ -1,0 +1,29 @@
+{
+  "id": "session_1778954546354_tccn91",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1778954551226_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1778954551226
+      },
+      {
+        "id": "msg_1778954551226_assistant",
+        "role": "assistant",
+        "content": "أهلاً بك! كيف يمكنني مساعدتك في مشروعك اليوم؟ أنا العبقري، مهندس البرمجيات الخاص بك، وجاهز للعمل على أي كود أو ميزة جديدة تحتاجها. 🚀",
+        "timestamp": 1778954551226
+      }
+    ]
+  },
+  "createdAt": 1778954551226,
+  "updatedAt": 1778954551226,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

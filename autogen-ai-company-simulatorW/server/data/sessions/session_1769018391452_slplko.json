@@ -1,0 +1,29 @@
+{
+  "id": "session_1769018391452_slplko",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1769018392403_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1769018392403
+      },
+      {
+        "id": "msg_1769018392403_assistant",
+        "role": "assistant",
+        "content": "مرحباً! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1769018392403
+      }
+    ]
+  },
+  "createdAt": 1769018392403,
+  "updatedAt": 1769018392403,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

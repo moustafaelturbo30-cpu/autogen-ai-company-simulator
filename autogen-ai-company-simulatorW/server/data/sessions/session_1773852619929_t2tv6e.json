@@ -1,0 +1,29 @@
+{
+  "id": "session_1773852619929_t2tv6e",
+  "title": "ابحث عن اكبر ملف...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773852626128_user",
+        "role": "user",
+        "content": "ابحث عن اكبر ملف",
+        "timestamp": 1773852626128
+      },
+      {
+        "id": "msg_1773852626128_assistant",
+        "role": "assistant",
+        "content": "سأبحث عن أكبر ملف في المشروع حسب عدد الأسطر:\n\n<cmd>find . -type f -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" | xargs wc -l 2>/dev/null | sort -rn | head -20</cmd>",
+        "timestamp": 1773852626128
+      }
+    ]
+  },
+  "createdAt": 1773852626128,
+  "updatedAt": 1773852626128,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

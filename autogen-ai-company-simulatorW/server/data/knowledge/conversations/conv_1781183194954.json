@@ -1,0 +1,24 @@
+{
+  "id": "conv_1781183194954",
+  "sessionId": "session_1781183122653_tjdarh",
+  "title": "هل يمكنك قراءه جميع الملفات اماك؟ او عالاقل تفهم ا...",
+  "summary": "تم إنشاء ملف الخطة بنجاح في المسار الرئيسي: `plan",
+  "keywords": [
+    "react",
+    "واجهة",
+    "backend"
+  ],
+  "agents": [
+    "العبقري",
+    "ليلى",
+    "زينب",
+    "أحمد"
+  ],
+  "messageCount": 2,
+  "artifacts": [],
+  "keyDecisions": [],
+  "createdAt": "2026-06-11T13:06:34.956Z",
+  "metadata": {
+    "agentId": "ahmed"
+  }
+}

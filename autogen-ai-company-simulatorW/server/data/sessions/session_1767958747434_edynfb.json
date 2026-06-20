@@ -1,0 +1,30 @@
+{
+  "id": "session_1767958747434_edynfb",
+  "title": "ابني لي صفحة هبوط فخمة لمنتج ق...",
+  "chat": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "ابني لي صفحة هبوط فخمة لمنتج قهوة",
+        "timestamp": 1767958920614
+      },
+      {
+        "role": "assistant",
+        "content": "تم البناء",
+        "metadata": {
+          "type": "build"
+        },
+        "timestamp": 1767958920614
+      }
+    ]
+  },
+  "createdAt": 1767958920614,
+  "updatedAt": 1767958920614,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

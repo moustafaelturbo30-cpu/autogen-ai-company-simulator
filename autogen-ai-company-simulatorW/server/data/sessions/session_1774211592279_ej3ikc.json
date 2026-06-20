@@ -1,0 +1,29 @@
+{
+  "id": "session_1774211592279_ej3ikc",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1774211600207_user",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1774211600207
+      },
+      {
+        "id": "msg_1774211600207_assistant",
+        "role": "assistant",
+        "content": "أهلاً! 👋\n\nكيف أقدر أساعدك اليوم؟",
+        "timestamp": 1774211600207
+      }
+    ]
+  },
+  "createdAt": 1774211600207,
+  "updatedAt": 1774211600207,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

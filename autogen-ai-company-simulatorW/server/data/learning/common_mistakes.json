@@ -1,0 +1,291 @@
+{
+  "patterns": [
+    {
+      "key": "ollama api error",
+      "samples": [
+        {
+          "agentKey": "sami",
+          "message": "ollama api error (500): {\"statuscode\":500,\"status\":\"500 internal server error\",\"error\":\"internal server error\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"اكتب كود JavaScript كامل للعبة \\\"مشروع ويب احترافي\\\". ابدأ الكود مباشرة بدون شرح.\",\"duration\":300191}",
+          "timestamp": 1764963889115
+        },
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (500): {\"error\":\"post \\\"https://ollama.com:443/api/chat?ts=1765186483\\\": dial tcp: lookup ollama.com: no such host\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"Build NOW. JSON only. No talk.\",\"duration\":234575}",
+          "timestamp": 1765186483919
+        },
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (400): {\"statuscode\":400,\"status\":\"400 bad request\",\"error\":\"max_tokens must be positive, got: -1\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"Build NOW. JSON only. No talk.\",\"duration\":6813}",
+          "timestamp": 1765190032438
+        },
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (400): {\"statuscode\":400,\"status\":\"400 bad request\",\"error\":\"max_tokens must be positive, got: -1\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"Build NOW. JSON only. No talk.\",\"duration\":6845}",
+          "timestamp": 1765190039285
+        },
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (400): {\"statuscode\":400,\"status\":\"400 bad request\",\"error\":\"max_tokens must be positive, got: -1\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"Build NOW. JSON only. No talk.\",\"duration\":6773}",
+          "timestamp": 1765190046060
+        }
+      ],
+      "count": 34,
+      "agents": {
+        "sami": 3,
+        "genius": 9,
+        "zainab": 3,
+        "layla": 2,
+        "omar": 1,
+        "yasser": 3,
+        "ahmed": 2,
+        "huda": 7,
+        "ammar": 2,
+        "khalid": 2
+      },
+      "lastOccurred": 1767906402686,
+      "prevention": "أضف معالجة أخطاء شاملة",
+      "severity": "low"
+    },
+    {
+      "key": "fetch failed",
+      "samples": [
+        {
+          "agentKey": "karim",
+          "message": "fetch failed",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"اكتب كود HTML كامل للعبة \\\"مشروع ويب\\\". ابدأ الكود مباشرة بدون شرح.\",\"duration\":302526}",
+          "timestamp": 1764960372657
+        },
+        {
+          "agentKey": "genius",
+          "message": "fetch failed",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"Build NOW. JSON only. No talk.\",\"duration\":304789}",
+          "timestamp": 1765183750640
+        },
+        {
+          "agentKey": "ahmed",
+          "message": "fetch failed",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"general\",\"userMessage\":\"أنت أحمد، مدير المشروع الأسطوري. مهمتك تحليل الطلب وإنشاء خطة بناء \\\"عالمية المستوى\\\" (World-Class).\\n\\n🎯 الطلب: \\\"ابني مشروع آلة حاسبة\\\"\\n\\n📋 قواعد التخطيط الذكي (Smart Planning Rules):\\n1. حلل مدى تعقيد المشروع (بسيط/متوسط/معقد/ضخم جداً)…",
+          "timestamp": 1766131385021
+        },
+        {
+          "agentKey": "zainab",
+          "message": "fetch failed",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"Implement section: HTML Structure. JSON only. Scope: STRICT.\",\"duration\":15014}",
+          "timestamp": 1766131400037
+        },
+        {
+          "agentKey": "layla",
+          "message": "fetch failed",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"Implement section: Layout & Grid. JSON only. Scope: STRICT.\",\"duration\":15030}",
+          "timestamp": 1766131415069
+        }
+      ],
+      "count": 18,
+      "agents": {
+        "karim": 1,
+        "genius": 10,
+        "ahmed": 2,
+        "zainab": 1,
+        "layla": 2,
+        "sami": 1,
+        "ammar": 1
+      },
+      "lastOccurred": 1766689210115,
+      "prevention": "تحقق من أنواع البيانات قبل العمليات",
+      "severity": "low"
+    },
+    {
+      "key": "not_found",
+      "samples": [
+        {
+          "agentKey": "karim",
+          "message": "ollama api error (404): {\"error\":\"model 'mistral' not found\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"ult_1764960797108_910977\",\"userMessage\":\"اهلا\",\"duration\":43}",
+          "timestamp": 1764960797160
+        },
+        {
+          "agentKey": "karim",
+          "message": "ollama api error (404): {\"error\":\"model 'mistral' not found\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"ult_1764960798167_526480\",\"userMessage\":\"اهلا\",\"duration\":4}",
+          "timestamp": 1764960798176
+        },
+        {
+          "agentKey": "karim",
+          "message": "ollama api error (404): {\"error\":\"model 'mistral' not found\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"ult_1764960800184_121892\",\"userMessage\":\"اهلا\",\"duration\":4}",
+          "timestamp": 1764960800193
+        },
+        {
+          "agentKey": "karim",
+          "message": "ollama api error (404): {\"error\":\"model 'mistral-large' not found\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"ult_1764965209138_716617\",\"userMessage\":\"اهلا\",\"duration\":24}",
+          "timestamp": 1764965209166
+        },
+        {
+          "agentKey": "karim",
+          "message": "ollama api error (404): {\"error\":\"model 'mistral-large' not found\"}",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"ult_1764965210174_182555\",\"userMessage\":\"اهلا\",\"duration\":6}",
+          "timestamp": 1764965210183
+        }
+      ],
+      "count": 6,
+      "agents": {
+        "karim": 6
+      },
+      "lastOccurred": 1764965212199,
+      "prevention": "أضف معالجة أخطاء شاملة",
+      "severity": "medium"
+    },
+    {
+      "key": "timeout_error",
+      "samples": [
+        {
+          "agentKey": "karim",
+          "message": "model timeout after 60000ms",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"ult_1764934171143_738662\",\"userMessage\":\"مرحباً\",\"duration\":60006}",
+          "timestamp": 1764934231157
+        },
+        {
+          "agentKey": "karim",
+          "message": "model timeout after 60000ms",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"ult_1764959173434_735442\",\"userMessage\":\"أريد بناء صفحة هبوط شخصية (Landing Page) لمصور فوتوغرافي، تكون بأسلوب modern gallery داكن.نعم، ابدأ فوراً\",\"duration\":60024}",
+          "timestamp": 1764959233465
+        },
+        {
+          "agentKey": "karim",
+          "message": "model timeout after 60000ms",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"session-1766091341699\",\"userMessage\":\"السلام عليكم يا محمد؟\",\"duration\":186036}",
+          "timestamp": 1766092021478
+        },
+        {
+          "agentKey": "ahmed",
+          "message": "model timeout after 60000ms",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"قم ببناء موقع لمطعم يعرض فيه الاكلات بسعر شبه حقيقي يعني لا تحط اسعار غريبه وغير واقعيه وكمان المطعم مصري ولكن يقدم اكلات من جميع الدول العربيه يعني اشهر الاكلات فانت ستضع لكل دوله جزء خاص بها مع اسامي اكلها وهكذا اجعل الموقع محاكاة فقط الان وقم …",
+          "timestamp": 1766689386613
+        },
+        {
+          "agentKey": "ahmed",
+          "message": "model timeout after 60000ms",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"قم ببناء موقع لمطعم يعرض فيه الاكلات بسعر شبه حقيقي يعني لا تحط اسعار غريبه وغير واقعيه وكمان المطعم مصري ولكن يقدم اكلات من جميع الدول العربيه يعني اشهر الاكلات فانت ستضع لكل دوله جزء خاص بها مع اسامي اكلها وهكذا اجعل الموقع محاكاة فقط الان وقم …",
+          "timestamp": 1766689547468
+        }
+      ],
+      "count": 5,
+      "agents": {
+        "karim": 3,
+        "ahmed": 2
+      },
+      "lastOccurred": 1766689547468,
+      "prevention": "أضف معالجة أخطاء شاملة",
+      "severity": "high"
+    },
+    {
+      "key": "rate_limit",
+      "samples": [
+        {
+          "agentKey": "genius",
+          "message": "rate limit exceeded (429). circuit breaker activated.",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"اكتب كود JavaScript كامل لـ \\\"🔍 التحليل والفهم\\\"\",\"duration\":305}",
+          "timestamp": 1766654322137
+        },
+        {
+          "agentKey": "genius",
+          "message": "rate limit exceeded (429). circuit breaker activated.",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"اكتب كود JavaScript كامل لـ \\\"📄 بناء HTML الأساسي\\\"\",\"duration\":260}",
+          "timestamp": 1766659229488
+        },
+        {
+          "agentKey": "genius",
+          "message": "rate limit exceeded (429). cooling down...",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"اكتب كود JavaScript كامل لـ \\\"🏗️ الهيكلة\\\"\",\"duration\":307}",
+          "timestamp": 1766692689386
+        },
+        {
+          "agentKey": "genius",
+          "message": "rate limit exceeded (429). cooling down...",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":null,\"userMessage\":\"اكتب كود JavaScript كامل لـ \\\"⚡ التحسين\\\"\",\"duration\":265}",
+          "timestamp": 1766692713481
+        }
+      ],
+      "count": 4,
+      "agents": {
+        "genius": 4
+      },
+      "lastOccurred": 1766692713481,
+      "prevention": "أضف معالجة أخطاء شاملة",
+      "severity": "low"
+    },
+    {
+      "key": "auth_error",
+      "samples": [
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (401): {\"error\":\"unauthorized\",\"signin_url\":\"https://ollama.com/connect?name=desktop-ga117cj\\u0026key=c3nolwvkmju1mtkgqufbqumztnphqzfswkrjmu5urtvbqufbsug5cgtfczliafuvdjbjs0e5nnddwxl2u",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"kgddc2dr\",\"userMessage\":\"اهلا\",\"duration\":6961}",
+          "timestamp": 1771713404974
+        },
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (401): {\"error\":\"unauthorized\",\"signin_url\":\"https://ollama.com/connect?name=desktop-ga117cj\\u0026key=c3nolwvkmju1mtkgqufbqumztnphqzfswkrjmu5urtvbqufbsug5cgtfczliafuvdjbjs0e5nnddwxl2u",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"h4milbbg\",\"userMessage\":\"اهلا\",\"duration\":7042}",
+          "timestamp": 1771785464790
+        },
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (401): {\"error\":\"unauthorized\",\"signin_url\":\"https://ollama.com/connect?name=desktop-ga117cj\\u0026key=c3nolwvkmju1mtkgqufbqumztnphqzfswkrjmu5urtvbqufbsug5cgtfczliafuvdjbjs0e5nnddwxl2u",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"h4milbbg\",\"userMessage\":\"لماذا\",\"duration\":6730}",
+          "timestamp": 1771785482989
+        },
+        {
+          "agentKey": "genius",
+          "message": "ollama api error (401): {\"error\":\"unauthorized\",\"signin_url\":\"https://ollama.com/connect?name=desktop-ga117cj\\u0026key=c3nolwvkmju1mtkgqufbqumztnphqzfswkrjmu5urtvbqufbsug5cgtfczliafuvdjbjs0e5nnddwxl2u",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"h4milbbg\",\"userMessage\":\"اهلا\",\"duration\":6972}",
+          "timestamp": 1771785844364
+        }
+      ],
+      "count": 4,
+      "agents": {
+        "genius": 4
+      },
+      "lastOccurred": 1771785844363,
+      "prevention": "أضف معالجة أخطاء شاملة",
+      "severity": "low"
+    },
+    {
+      "key": "invalid response from",
+      "samples": [
+        {
+          "agentKey": "ahmed",
+          "message": "invalid response from ollama: no content",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"session_1766404925300_d1ymud\",\"userMessage\":\"أنت أحمد، مدير المشروع الأسطوري. مهمتك تحليل الطلب وإنشاء خطة بناء \\\"عالمية المستوى\\\" (World-Class).\\n\\n🎯 الطلب: \\\"ابنِ لي تطبيق إدارة مصاريف شخصية\\\"\\n\\n📋 قواعد التخطيط الذكي (Smart Planning Rules):\\n1. حلل مدى تعقيد ا…",
+          "timestamp": 1766405035218
+        },
+        {
+          "agentKey": "ahmed",
+          "message": "invalid response from ollama: no content",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"session_1766406116371_n0ddr5\",\"userMessage\":\"أنت أحمد، مدير المشروع الأسطوري. مهمتك تحليل الطلب وإنشاء خطة بناء \\\"عالمية المستوى\\\" (World-Class).\\n\\n🎯 الطلب: \\\"قم ببناء موقع لمطعم يعرض فيه الاكلات بسعر شبه حقيقي يعني لا تحط اسعار غريبه وغير واقعيه وكمان المطعم مصر…",
+          "timestamp": 1766406236830
+        },
+        {
+          "agentKey": "ahmed",
+          "message": "invalid response from ollama: no content",
+          "context": "{\"source\":\"chatAgent\",\"sessionId\":\"session_1766410115345_utx0r1\",\"userMessage\":\"أنت أحمد، مدير المشروع الأسطوري. مهمتك تحليل الطلب وإنشاء خطة بناء \\\"عالمية المستوى\\\" (World-Class).\\n\\n🎯 الطلب: \\\"قم ببناء موقع لمطعم يعرض فيه الاكلات بسعر شبه حقيقي يعني لا تحط اسعار غريبه وغير واقعيه وكمان المطعم مصر…",
+          "timestamp": 1766410187431
+        }
+      ],
+      "count": 3,
+      "agents": {
+        "ahmed": 3
+      },
+      "lastOccurred": 1766410187431,
+      "prevention": "أضف معالجة أخطاء شاملة",
+      "severity": "low"
+    }
+  ],
+  "lastUpdated": 1771785844364
+}

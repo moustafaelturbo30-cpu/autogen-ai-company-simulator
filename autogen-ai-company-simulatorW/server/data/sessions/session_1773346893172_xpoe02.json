@@ -1,0 +1,41 @@
+{
+  "id": "session_1773346893172_xpoe02",
+  "title": "اهلا بك صديقي...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1773346909332_user",
+        "role": "user",
+        "content": "اهلا بك صديقي",
+        "timestamp": 1773346909332
+      },
+      {
+        "id": "msg_1773346909332_assistant",
+        "role": "assistant",
+        "content": "أهلاً وسهلاً! 👋\n\nأنا العبقري، جاهز أساعدك في البرمجة والتطوير.\n\nشايف المشروع عندك كبير ومتنوع — Quantum AI Chat مع VS Code Extension و Electron app. فين أقدر أساعدك النهاردة؟\n\n<confidence level=\"95\" reason=\"ترحيب بسيط ومباشر - لا يحتاج تحليل عميق\">",
+        "timestamp": 1773346909332
+      },
+      {
+        "id": "msg_1773347003276_user",
+        "role": "user",
+        "content": "ممكن تحلل الملفات الي قدامك وتقولي اهمهم؟؟ وايه اكبر ملف؟؟",
+        "timestamp": 1773347003276
+      },
+      {
+        "id": "msg_1773347003276_assistant",
+        "role": "assistant",
+        "content": "## 📊 تحليل الملفات\n\n### 🏆 أكبر الملفات في المشروع\n\n| الملف | الحجم | النوع |\n|-------|-------|-------|\n| `server/server.js` | **626.8 KB** | الخادم الرئيسي |\n| `server/data/codebase-index.json` | **10.6 MB** | فهرس الكودبيس |\n| `App.tsx` | **145.2 KB** | المكون الرئيسي للواجهة |\n| `eng.traineddata` | **5 MB** | بيانات OCR الإنجليزية |\n| `ara.traineddata` | **2.4 MB** | بيانات OCR العربية |\n\n---\n\n### ⭐ أهم الملفات (حسب الوظيفة)\n\n**1. الخادم الأساسي:**\n- `server/server.js` — **626.8 KB** — قلب التطبيق، كل المنطق\n\n**2. الواجهة الأمامية:**\n- `App.tsx` — **145.2 KB** — المكون الجذري لـ React\n- `index.css` — **42.7 KB** — التنسيقات الرئيسية\n\n**3. الإعدادات:**\n- `package.json` — **3.5 KB** — تبعيات وسكريبتات المشروع\n- `tsconfig.json` — **0.3 KB** — إعدادات TypeScript\n\n**4. الـ Extension:**\n- `extensions/quantum-ai-chat/extension.js` — **68.1 KB** — كود VS Code Extension\n\n**5. الأنظمة الفرعية:**\n- `server/systems/intelligence.system.js` — **69.4 KB** — نظام الذكاء\n- `server/core/llm.js` — **38.5 KB** — التعامل مع النماذج اللغوية\n\n---\n\n### 📁 بنية المشروع المختصرة\n\n```\n├── server/           ← الخادم (Node.js)\n├── extensions/       ← VS Code Extension\n├── components/       ← مكونات React\n├── electron/         ← تطبيق سطح المكتب\n├── code-server/      ← نسخة معدلة من VS Code\n└── release/          ← ملفات الإنتاج\n```\n\n**الملف الأهم فعلياً:** `server/server.js` لأنه يحتوي على كل منطق الخادم (626KB!).\n\n<confidence level=\"92\" reason=\"تحليل مباشر من البيانات المعطاة - لا يحتاج تخمين\">",
+        "timestamp": 1773347003276
+      }
+    ]
+  },
+  "createdAt": 1773346909332,
+  "updatedAt": 1773347003276,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}

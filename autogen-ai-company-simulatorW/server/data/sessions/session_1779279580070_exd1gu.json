@@ -1,0 +1,29 @@
+{
+  "id": "session_1779279580070_exd1gu",
+  "title": "اهلا...",
+  "chat": {
+    "messages": [
+      {
+        "id": "msg_1779279585164_u",
+        "role": "user",
+        "content": "اهلا",
+        "timestamp": 1779279585164
+      },
+      {
+        "id": "msg_1779279585164_a",
+        "role": "assistant",
+        "content": "<thinking>\nThe user said \"اهلا\" which means \"Hello\" in Arabic. I should respond in Arabic and greet them back. No tools are needed for a simple greeting.\n</thinking>\nأهلاً بك! كيف يمكنني مساعدتك اليوم؟",
+        "timestamp": 1779279585164
+      }
+    ]
+  },
+  "createdAt": 1779279585164,
+  "updatedAt": 1779279585164,
+  "dna": null,
+  "memory": {},
+  "quality": {},
+  "metadata": {},
+  "project": {
+    "versions": []
+  }
+}
