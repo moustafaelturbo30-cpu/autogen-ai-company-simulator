@@ -216,7 +216,7 @@ export const TerminalCard: React.FC<TerminalCardProps> = ({ content, onApprove, 
 						)}
 
 						{/* Progress Bar when Running */}
-						{status === 'running' && isStreaming && data.timeoutMs && (
+						{status === 'running' && isStreaming && data.timeoutMs > 0 && (
 							<div style={{ marginTop: '14px', paddingTop: '10px', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
 								<div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10px', color: '#858585', marginBottom: '4px' }}>
 									<span>Executing command...</span>

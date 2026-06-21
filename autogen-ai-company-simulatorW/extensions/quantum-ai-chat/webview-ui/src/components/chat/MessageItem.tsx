@@ -182,9 +182,10 @@ const regex = /__(ACTIVITY|TERMINAL_REQUEST|TERMINAL_RUNNING|TERMINAL_RESULT|TER
                             }
 
                             const textParts = parts.filter(p => p.type === 'text' && p.content.trim().length > 0);
-                            const nonTextParts = parts.filter(p => p.type !== 'text');
+                            const nonTextParts = parts.filter(p => p.type !== 'text' && p.type !== 'terminal');
+                            const terminalParts = parts.filter(p => p.type === 'terminal');
 
-                            if (parts.length === 0 && textParts.length === 0 && !(thinkingContent || msg.thinking)) return null;
+                            if (parts.length === 0 && textParts.length === 0 && terminalParts.length === 0 && !(thinkingContent || msg.thinking)) return null;
 
                             return (
                                 <>
@@ -202,10 +203,24 @@ const regex = /__(ACTIVITY|TERMINAL_REQUEST|TERMINAL_RUNNING|TERMINAL_RESULT|TER
                                             terminalStatuses={terminalStatuses}
                                         />
                                     )}
+                                    {terminalParts.map((part, idx) => {
+                                        const cmdId = part.data?.cmdId || `term-${idx}`;
+                                        return (
+                                            <div key={`term-${cmdId}`} style={{ marginBottom: '12px', marginTop: '12px' }}>
+                                                <TerminalCard
+                                                    content={part.original?.trim() || ''}
+                                                    onApprove={onApproveTerminal || (() => {})}
+                                                    onReject={onRejectTerminal || (() => {})}
+                                                    isStreaming={msg.isStreaming}
+                                                    externalStatus={terminalStatuses?.get(cmdId)}
+                                                />
+                                            </div>
+                                        );
+                                    })}
                                     {textParts.map((block, idx) => {
                                         const isLastText = idx === textParts.length - 1;
                                         return (
-                                            <div key={`txt-${idx}`} style={{ marginTop: (idx > 0 || nonTextParts.length > 0) ? '12px' : '0' }}>
+                                            <div key={`txt-${idx}`} style={{ marginTop: (idx > 0 || nonTextParts.length > 0 || terminalParts.length > 0) ? '12px' : '0' }}>
                                                 <SafeMessage 
                                                     content={block.content} 
                                                     isStreaming={msg.isStreaming && isLastText && !isThinking} 
