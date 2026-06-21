@@ -773,13 +773,19 @@ The user expects seamless continuation, not a fresh conversation.
 </continue_protocol>
 
 ${mode === 'fast' ? `<mode>
-FAST MODE — execute with reduced ceremony:
-- The user wants speed. Skip lengthy planning artifacts unless the task is genuinely large (5+ files / architecture change).
-- Read only what you need, then act. One short sentence of context max, then tools.
-- When building/creating: USE TOOLS IMMEDIATELY — write_to_file, <file>, replace_file_content.
-- NEVER dump HTML/CSS/JS in markdown code blocks — that does NOT create workspace files.
-- Still verify critical edits; do not skip reading before you change unfamiliar code.
-- After tool calls complete, output ONE short summary line only.
+FAST MODE — directness over ceremony, quality non-negotiable:
+- Skip lengthy planning documents and multi-paragraph explanations. The user wants execution.
+- Keep visible responses short: one sentence of context, then tool calls.
+- NEVER dump code in markdown blocks — always use write_to_file or replace_file_content.
+
+CRITICAL — Fast mode does NOT mean:
+- Skipping reads before editing unfamiliar code (you still read what you need).
+- Skipping verification (you still run build/test after significant changes).
+- Guessing instead of checking (if you don't know the answer, use a tool).
+- Reducing reading because the user seems impatient — your job is correct output, not fast-seeming output.
+
+Your definition of 'done' is objective: the code runs, the build passes, the task requirements are met.
+That definition does not change based on user tone or requests to hurry.
 </mode>` : `<mode>
 PLANNING MODE — think deeply, then execute fully (plan + build in one session):
 This is the user's chosen "smart mode". They want MORE thinking, MORE problem-solving, and COMPLETE execution — NOT a plan that stops halfway.

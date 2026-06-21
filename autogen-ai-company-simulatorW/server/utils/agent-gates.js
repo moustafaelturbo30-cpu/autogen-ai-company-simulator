@@ -15,8 +15,10 @@ const sessionLastSearchQuery = new Map();
 const sessionLastDiagnosticTimestamps = new Map();
 
 // Configurable threshold
-const DECISIVE_MUTATION_THRESHOLD = 6;
-const DECISIVE_MUTATION_SOFT_LIMIT = 4;
+// Soft limit: how many consecutive reads before injecting a self-assessment nudge.
+// No hard block — the agent decides when it has enough context.
+const DECISIVE_MUTATION_THRESHOLD = 999; // effectively disabled (no hard block)
+const DECISIVE_MUTATION_SOFT_LIMIT = 5;  // inject reflection nudge after 5 reads
 const DIAGNOSTIC_COUNTER_DECAY_MS = 60 * 1000; // 60s without diagnostics → reset
 
 const EDIT_TOOLS = new Set([
@@ -190,18 +192,28 @@ export async function verifyReasoningGate({ toolName, params, messages, context 
         }
 
         let consecutiveCount = sessionConsecutiveDiagnosticCounts.get(context.sid);
-        if (consecutiveCount >= DECISIVE_MUTATION_THRESHOLD) {
-            return {
-                allowed: false,
-                reason: `DECISIVE MUTATION LAW: You have executed ${DECISIVE_MUTATION_THRESHOLD} consecutive diagnostic tools without making any file edits. You are forbidden from further diagnostic reads. You MUST pivot immediately to action: write_file or edit/modify a file to fix the issue.`
-            };
-        }
         sessionConsecutiveDiagnosticCounts.set(context.sid, consecutiveCount + 1);
         sessionLastDiagnosticTimestamps.set(context.sid, Date.now());
+
+        // ── Self-Assessment Nudge (no hard block) ──────────────────────────
+        // Instead of forbidding reads, we inject a reflection question so the
+        // agent self-determines whether it has enough context to act.
+        // The agent decides — not an arbitrary counter.
         if (consecutiveCount + 1 >= DECISIVE_MUTATION_SOFT_LIMIT) {
+            const readCount = consecutiveCount + 1;
             return {
                 allowed: true,
-                warning: `⚠️ Warning: Consecutive diagnostics count is high (${consecutiveCount + 1}/${DECISIVE_MUTATION_THRESHOLD}). Optimize your remaining steps and pivot to file edits.`
+                // This warning is forwarded to the agent as a tool message
+                // so it appears in the conversation and triggers self-reflection.
+                selfAssessment: (
+                    `🧠 SELF-ASSESSMENT CHECK (after ${readCount} consecutive reads):\n` +
+                    `Before calling another diagnostic tool, answer these questions internally:\n` +
+                    `1. Do I have enough context to make the required change? (yes/no)\n` +
+                    `2. What specific information am I still missing — and why do I need it?\n` +
+                    `3. Is there a faster way to get that information (grep vs. reading whole files)?\n` +
+                    `If the answer to #1 is yes, STOP reading and START editing now.\n` +
+                    `If the answer is no, continue — but be precise about what you still need.`
+                )
             };
         }
     } else if (EDIT_TOOLS.has(toolName)) {

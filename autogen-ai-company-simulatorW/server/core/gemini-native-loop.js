@@ -26,7 +26,10 @@ const OUTPUT_MAX_CHARS  = OUTPUT_HEAD_CHARS + OUTPUT_TAIL_CHARS; // effective 10
 // PHASE FIX — Stall Guard: حد زمني إجمالي على حلقة ReAct لمنع التجمد.
 // 4 دقائق كحد أقصى للمهمة الواحدة (يتجاوز الوقت → break بأمان ويرجع ما تم).
 // الحد ده أعلى من الوقت اللازم للمهام الطبيعية، وأقل من حد التجمد الملحوظ.
-const MAX_LOOP_DURATION_MS = 4 * 60 * 1000;
+// Stall guard: maximum wall-clock time per loop.
+// Set high enough for large multi-file tasks (15 min).
+// On timeout, we pause gracefully (recoverable) — NOT kill the task.
+const MAX_LOOP_DURATION_MS = 15 * 60 * 1000;
 
 const FILE_TOOLS = new Set([
 	'write_to_file', 'write_file', 'replace_file_content', 'edit_file',
@@ -101,27 +104,34 @@ export async function runGeminiNativeToolLoop({
 	for (let i = 0; i < MAX_ITERATIONS; i++) {
 		// ── Stall guard: لو الـ loop استغرق أكتر من الحد، نوقف بأمان ──
 		if (Date.now() - loopStartTime > MAX_LOOP_DURATION_MS) {
-			log(`[GeminiNative] ⏱️ Stall guard: exceeded ${MAX_LOOP_DURATION_MS / 1000}s — breaking safely with partial result`);
+			log(`[GeminiNative] ⏱️ Stall guard: exceeded ${MAX_LOOP_DURATION_MS / 1000}s — pausing gracefully (recoverable)`);
+			// IMPORTANT: Do NOT send task_complete here — the task may be legitimately large.
+			// Instead, surface a recoverable pause so the user can say 'continue'.
 			sendSSE({
-				type: 'task_complete',
+				type: 'agent_message',
 				agentId: agentId || agentKey,
 				agentName: agentName || agentKey,
-				status: 'timeout',
-				reason: 'stall_guard'
+				content: '⏸️ المهمة شغلت وقتًا أكثر من المتوقع. التقدم اللي تم اتحفظ. قولي "كمّل" عشان أكمل من حيث وقفت دون بدء من الأول.',
+				recoverable: true,
+				reason: 'time_limit_pause'
 			});
 			return {
-				text: fullText || '(تم إيقاف المهمة تلقائياً بعد تجاوز الحد الزمني)',
+				text: fullText,
 				fileOpsEmitted,
 				iterations: i,
-				maxedOut: true,
-				timedOut: true
+				maxedOut: false,
+				timedOut: true,
+				recoverable: true
 			};
 		}
 
 		let data;
 		try {
 			data = await chatCompletionWithGeminiNative(model, workingMessages, tools, {
-				temperature: chatMode === 'fast' ? 0.7 : 0.3,
+				// Quality temperature: always 0.3 regardless of mode.
+			// Fast mode means 'less ceremony', NOT 'less accuracy'.
+			// Raising temperature in fast mode causes random/incorrect edits.
+			temperature: 0.3,
 				skipCompress: i > 0
 			});
 		} catch (err) {
@@ -255,6 +265,10 @@ Answer these questions honestly and run any necessary tools to verify your assum
 					content: gateResult.reason
 				});
 				continue;
+			}
+			// Forward self-assessment nudge into conversation (tool still runs).
+			if (gateResult.selfAssessment) {
+				workingMessages.push({ role: 'user', content: gateResult.selfAssessment });
 			}
 
 			// ─── Gate 3: Dependency Pre-flight (auto install) ───

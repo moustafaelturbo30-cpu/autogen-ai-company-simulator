@@ -319,7 +319,8 @@ async function _chatWithTools(model, messages, tools, opts = {}) {
 	};
 
 	const controller = new AbortController();
-	const timeoutId = setTimeout(() => controller.abort(), 10 * 60 * 1000);
+	// 20min HTTP timeout: large codegen tasks can take longer than 10min.
+	const timeoutId = setTimeout(() => controller.abort(), 20 * 60 * 1000);
 
 	try {
 		const response = await fetch(chatUrl, { method: 'POST', headers, body: payload, signal: controller.signal });
