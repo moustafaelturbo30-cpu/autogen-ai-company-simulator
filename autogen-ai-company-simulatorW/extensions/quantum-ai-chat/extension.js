@@ -1816,6 +1816,11 @@ class ChatViewProvider {
 					break;
 				}
 
+				case 'get-workspace-info': {
+					this._sendInitialState();
+					break;
+				}
+
 				case 'get-active-file': {
 					const editor = vscode.window.activeTextEditor;
 					if (editor) {

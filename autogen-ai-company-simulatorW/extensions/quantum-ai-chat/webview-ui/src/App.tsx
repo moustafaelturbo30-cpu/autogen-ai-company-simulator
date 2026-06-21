@@ -157,6 +157,7 @@ function App() {
         });
 
         // 📤 Request initial state
+        api.postMessage({ type: 'get-workspace-info' });
         api.postMessage({ type: 'get-active-file' });
         api.postMessage({ type: 'get-workspace-files' });
       }

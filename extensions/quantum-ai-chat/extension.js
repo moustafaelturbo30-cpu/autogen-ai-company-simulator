@@ -1202,6 +1202,11 @@ class ChatViewProvider {
 			tabChangeTimer = setTimeout(() => this._sendWorkspaceFiles(), 500); // debounce
 		});
 
+		// 2c. When workspace folders change → send update
+		const workspaceFoldersDisposable = vscode.workspace.onDidChangeWorkspaceFolders(() => {
+			this._sendInitialState();
+		});
+
 		// 3. When webview becomes visible → send initial state
 		webviewView.onDidChangeVisibility(() => {
 			if (webviewView.visible) {
@@ -1214,6 +1219,7 @@ class ChatViewProvider {
 			editorChangeDisposable.dispose();
 			docChangeDisposable.dispose();
 			if (tabChangeDisposable) tabChangeDisposable.dispose();
+			workspaceFoldersDisposable.dispose();
 		});
 
 		// Send initial state after a short delay (webview needs to load first)
@@ -1807,6 +1813,11 @@ class ChatViewProvider {
 						}
 					}
 					this.postMessage({ type: 'open-files', files: openFiles });
+					break;
+				}
+
+				case 'get-workspace-info': {
+					this._sendInitialState();
 					break;
 				}
 
