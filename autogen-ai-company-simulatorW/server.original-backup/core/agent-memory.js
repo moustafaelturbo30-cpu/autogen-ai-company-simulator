@@ -187,16 +187,21 @@ class AgentMemorySystem {
 			memList.length = MAX_MEMORIES_PER_AGENT;
 		}
 
-		this.pruneMemories(agentId);
-		await this.saveAgent(agentId);
-		console.log(`[AgentMemory] 💾 ${agentId} remembered: "${key}" [${importance}/${category}]`);
+		this.pruneMemories(memoryKey);
+		await this.saveAgent(memoryKey);
+		console.log(`[AgentMemory] 💾 ${memoryKey} remembered: "${key}" [${importance}/${category}]`);
 	}
 
 	/**
 	 * 🔍 استرجاع ذكريات ذات صلة بسؤال/مهمة
+	 * @param {string} agentId
+	 * @param {string} query
+	 * @param {number} [topK]
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
 	 */
-	recall(agentId, query, topK = 5) {
-		const memList = this.memories.get(agentId) || [];
+	recall(agentId, query, topK = 5, projectId = null) {
+		const memoryKey = this._makeKey(agentId, projectId);
+		const memList = this.memories.get(memoryKey) || [];
 		if (memList.length === 0) return [];
 
 		const queryLower = query.toLowerCase();
@@ -242,8 +247,11 @@ class AgentMemorySystem {
 
 	/**
 	 * 🤖 Auto-summarize: بعد كل محادثة، LLM يحلل ويقرر ما يستحق التذكر
+	 * @param {string} agentId
+	 * @param {object[]} conversationMessages
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
 	 */
-	async autoSummarize(agentId, conversationMessages) {
+	async autoSummarize(agentId, conversationMessages, projectId = null) {
 		if (!conversationMessages || conversationMessages.length < 3) return;
 
 		try {
@@ -285,7 +293,7 @@ class AgentMemorySystem {
 			// Store each memory
 			for (const mem of newMemories.slice(0, 5)) { // Max 5 memories per conversation
 				if (mem.key && mem.value) {
-					await this.remember(agentId, mem.key, mem.value, mem.importance || 'medium', mem.category || 'general');
+					await this.remember(agentId, mem.key, mem.value, mem.importance || 'medium', mem.category || 'general', projectId);
 				}
 			}
 
@@ -298,9 +306,12 @@ class AgentMemorySystem {
 
 	/**
 	 * 📋 Build context string to inject into agent prompt
+	 * @param {string} agentId
+	 * @param {string} query
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
 	 */
-	buildMemoryContext(agentId, query) {
-		const memories = this.recall(agentId, query, 5);
+	buildMemoryContext(agentId, query, projectId = null) {
+		const memories = this.recall(agentId, query, 5, projectId);
 		if (memories.length === 0) return '';
 
 		let context = '\n\n🧠 ═══ ذاكرة الوكيل (Agent Memory) ═══\n';
@@ -341,24 +352,26 @@ class AgentMemorySystem {
 	 * @param {string} errorMessage - The error that was encountered
 	 * @param {string} fix - How it was fixed (null if not fixed yet)
 	 * @param {string} file - Which file had the error
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
 	 */
-	async rememberError(agentId, errorMessage, fix = null, file = '') {
+	async rememberError(agentId, errorMessage, fix = null, file = '', projectId = null) {
 		const key = `error:${errorMessage.substring(0, 80)}`;
 		const value = fix 
 			? `Error in ${file}: "${errorMessage.substring(0, 100)}"\nFix: ${fix.substring(0, 200)}`
 			: `Error in ${file}: "${errorMessage.substring(0, 100)}"\nStatus: UNSOLVED`;
 		
-		await this.remember(agentId, key, value, fix ? 'high' : 'medium', 'bug');
+		await this.remember(agentId, key, value, fix ? 'high' : 'medium', 'bug', projectId);
 	}
 
 	/**
 	 * Check if we've seen a similar error before and know the fix
 	 * @param {string} agentId
 	 * @param {string} errorMessage
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
 	 * @returns {Object|null} { error, fix } or null
 	 */
-	recallErrorFix(agentId, errorMessage) {
-		const memories = this.recall(agentId, `error ${errorMessage}`, 3);
+	recallErrorFix(agentId, errorMessage, projectId = null) {
+		const memories = this.recall(agentId, `error ${errorMessage}`, 3, projectId);
 		const errorMems = memories.filter(m => m.category === 'bug' && m.value.includes('Fix:'));
 		
 		if (errorMems.length > 0) {
@@ -375,13 +388,16 @@ class AgentMemorySystem {
 
 	/**
 	 * Build error history prompt for the agent
+	 * @param {string} agentId
+	 * @param {Array} [currentErrors]
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
 	 */
-	buildErrorHistoryPrompt(agentId, currentErrors = []) {
+	buildErrorHistoryPrompt(agentId, currentErrors = [], projectId = null) {
 		if (currentErrors.length === 0) return '';
 
 		const knownFixes = [];
 		for (const err of currentErrors.slice(0, 5)) {
-			const known = this.recallErrorFix(agentId, err.message || err);
+			const known = this.recallErrorFix(agentId, err.message || err, projectId);
 			if (known && known.fix) {
 				knownFixes.push(`• "${(err.message || err).substring(0, 60)}" → Known fix: ${known.fix}`);
 			}

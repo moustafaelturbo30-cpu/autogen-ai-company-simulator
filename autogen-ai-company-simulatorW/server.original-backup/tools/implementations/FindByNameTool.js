@@ -166,17 +166,30 @@ export class FindByNameTool extends BaseTool {
 		}
 
 		// ── Resolve search root ──
-		const workspaceDir = context.workspacePath || process.cwd();
-		const searchRoot = path.resolve(
-			workspaceDir,
-			params.path ? params.path : '.'
-		);
-
-		// Guard against searching outside the workspace
-		if (!searchRoot.startsWith(workspaceDir)) {
+		// 🔒 PHASE FIX — منع الخطأ "Search path resolves outside the workspace"
+		// السبب الجذري: لما workspacePath يكون فاضي (ملفش من الـ extension)،
+		// الـ fallback لـ process.cwd() بيبقى مجلد السيرفر نفسه، وده غير صالح للبحث.
+		// الحل: نتأكد إن workspacePath موجود فعلاً قبل البحث.
+		const workspaceDir = context.workspacePath || '';
+		if (!workspaceDir || workspaceDir.trim() === '') {
 			return {
 				success: false,
-				output: `Search path "${params.path}" resolves outside the workspace. Use a relative path.`,
+				output: 'No workspace folder is open. Please open a project folder in the editor first, then retry.',
+			};
+		}
+
+		// تنظيف الـ path اللي بيبعته الوكيل: لو فاضي أو "." فقط → استخدم جذر المشروع
+		let rawPath = (params.path || '').trim();
+		if (rawPath === '' || rawPath === '.') rawPath = '.';
+
+		const searchRoot = path.resolve(workspaceDir, rawPath);
+
+		// Guard against searching outside the workspace (مع separator صحيح لمنع الـ prefix bypass)
+		const wsWithSep = workspaceDir.endsWith(path.sep) ? workspaceDir : workspaceDir + path.sep;
+		if (searchRoot !== workspaceDir && !searchRoot.startsWith(wsWithSep)) {
+			return {
+				success: false,
+				output: `Search path "${params.path}" resolves outside the workspace. Use a relative path within the project.`,
 			};
 		}
 
