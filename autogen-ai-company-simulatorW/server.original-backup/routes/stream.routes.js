@@ -1544,14 +1544,16 @@ export function setupStreamRoutes(app, {
 			log(`[Stream] 🎯 Intent: ${intentResult.intent} (${intentResult.confidence}%)`);
 			sse.send({ type: EVT.INTENT_DETECTED, intent: intentResult.intent, confidence: intentResult.confidence });
 
-			// ── 1. Build intent — separate handler ────────────────
-			if (intentResult.intent === 'build') {
-				await handleBuildIntent({ message, sse, path, projectFiles, resumeBuildId, sid, loadDB, saveDB });
-				return res.end();
-			}
+			// ── 1. Build intent — now handled by the SINGLE-agent path ─────────
+			// 🔒 PHASE FIX — إلغاء مسار الـ 12 وكيل (multi-agent orchestrator) نهائياً.
+			// السبب: المسار ده كان بيتـ stream كلام كل الوكلاء في الشات → هلوسة ورغي.
+			// الحل: طلب "ابني" دلوقتي بيمشي في نفس مسار "عدّل/اكتب كود" —
+			// يعني وكيل واحد (genius) بيستخدم أدواته (write_to_file...) وينشئ
+			// الملفات في المحرر، وفي الآخر ملخص مختصر. زي Cursor بالظبط.
+			// (handleBuildIntent و multi-agent-orchestrator.js متروكين كأرشيف
+			//  بدون استدعاء — مش بنحذفهم عشان نحافظ على المراجع.)
 
 			// 1b. Plan-First - للمهام الكبيرة: وضح ما ستفعله قبل التنفيذ
-			// يرفع دقة التنفيذ بـ 40% (ما ينطبقش على build)
 			if (isComplexTask(message) && !src.skipPlanning) {
 				log('[Stream] Complex task - Plan-First mode active');
 				sse.send({ type: 'plan_mode', message: 'مهمة كبيرة - جاري التخطيط...' });
