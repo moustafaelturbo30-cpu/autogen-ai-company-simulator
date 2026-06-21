@@ -1992,7 +1992,6 @@ Answer these questions honestly and run any necessary tools to verify your assum
 					];
 					await knowledgeIndex.summarizeConversation(sid, last, { agentId: effectiveAgent });
 
-					const projectId = resolvedWorkspacePath || sid;
 					const count = await knowledgeIndex.generateMemories(sid, last, effectiveAgent, projectId);
 					if (count > 0) log(`[Knowledge] 🧠 ${count} memories generated for ${effectiveAgent}`);
 				} catch (e) {
