@@ -1,1 +1,603 @@
-const _0x3da125=_0x192c;(function(_0x58461b,_0x3ea6c7){const _0x3fb0e0=_0x192c,_0x1d0d96=_0x58461b();while(!![]){try{const _0x417cc3=parseInt(_0x3fb0e0(0xa7))/0x1+parseInt(_0x3fb0e0(0xfe))/0x2+parseInt(_0x3fb0e0(0x134))/0x3+parseInt(_0x3fb0e0(0xf1))/0x4+parseInt(_0x3fb0e0(0x158))/0x5*(-parseInt(_0x3fb0e0(0x12e))/0x6)+parseInt(_0x3fb0e0(0x111))/0x7*(parseInt(_0x3fb0e0(0xcd))/0x8)+-parseInt(_0x3fb0e0(0x13b))/0x9;if(_0x417cc3===_0x3ea6c7)break;else _0x1d0d96['push'](_0x1d0d96['shift']());}catch(_0x511475){_0x1d0d96['push'](_0x1d0d96['shift']());}}}(_0x3af8,0x81b1a));const _0x5848bc=_0x178d;(function(_0x4a9cd9,_0x6e4026){const _0x336aea=_0x192c,_0x512817=_0x178d,_0x249455=_0x4a9cd9();while(!![]){try{const _0x58ea8f=parseInt(_0x512817(0x1d9))/0x1+-parseInt(_0x512817(0x1cc))/0x2*(parseInt(_0x512817(0x1eb))/0x3)+-parseInt(_0x512817(0x1ae))/0x4+-parseInt(_0x512817(0x1c2))/0x5+-parseInt(_0x512817(0x1ba))/0x6*(-parseInt(_0x512817(0x200))/0x7)+-parseInt(_0x512817(0x1d2))/0x8+parseInt(_0x512817(0x1ed))/0x9;if(_0x58ea8f===_0x6e4026)break;else _0x249455['push'](_0x249455[_0x336aea(0x11c)]());}catch(_0x35d9f5){_0x249455['push'](_0x249455[_0x336aea(0x11c)]());}}}(_0xa73d,0x767cd));function _0x3af8(){const _0x4effec=['EMD2tKnnzKT6DW','rhHIs3L4CKX0mW','qxHYvKnmmeC','qMD2wurOBq','wwHns3nH','qZnYserODLO','revhuKferuq','D0TWzwju','CK9fCq','zJrez0rkCvC','B3jNyw5izwfSDa','q012sKiZAKTZzW','EhLsreLomNLkEG','ExH2meiXAKX5mG','AxrVCL0G4PYfinIQ2lK','t1bruLnuvvzxwa','Dg9tDhjPBMC','mMTkEKLutwHVsq','BvPlww1kCtf2ta','qxC1uerLovL6mG','DgjLyxq','BvP1mg5AztvUEa','Aw5KzxHpzG','C2fTAq','vu5irufmveHz','AwrSzq','q012sKiZEKXdtG','yNDYmKr4DeC','z2v0ugvYzM9YBq','q012u3P3zLP6Dq','mJa4mtmWBgjosfzV','DNvbCq','s0CYA1j5vurjtG','qZn2sNKYDLPdma','DKHcyq','DxbKyxrLt3jNyq','ywn0AxzLqwXLCG','rgDiDerNzJbeEa','seHcrW','DLrZyq','EK05wxj3zKPbyq','Aw5nzJjSChLsCW','BvP1v21AAtnTta','y2XLyxi','rhHIs3L4CKXZzW','su0YA0ThmNL4Eq','EMfPBMfI','C3vJy2vZC2vZ','DxbKyxrLsgvHBa','qZnYserODLPXmG','qMDMwKrLBK96DW','ENDMu0rNrW','Aw5jtdjStNLqoq','zvn0yxrZ','mvDdrW','zM9YrwfJAa','BeK0vq','ExCXvhL4Aq','qK05munh','y29UzMLN','m3Lqou1LmMTlrW','q012wKnNovvdmG','rgDMwKeXBJb5Ea','EtnQuerNteP5DW','A2XTBM9WCxjZDa','t3jNyw5Z','EK1mvxPH','DgHtDgf0Dxm','nZC2wfLvyxnL','qZn2sNKYDLPdmG','ExDytenoCMrdtq','ENvMu3P4AJa','BLzeCq','BxrXnw1AAtfVza','k05vC2r5uvrnzG','ENHQwuiZAMrcmW','EJj2mhqZAK55DW','B21HCG','zNjVBunOyxjdBW','z2v0qwn0AxzLqq','zxjYB3jsyxrL','wvOWmtiZndu2nW','DgfZA1n0yxj0va','BxbSzxrLza','ovLeyq','Bxr1ng50r1PUsW','qK05mW','C2XPy2u','sveYBhr5vvrnAW','tgrcvW','mMTgEKDetwPPyq','A2fYAw0','DZbithL3wdbbzq','qZjmnNPX','AJb2yq','u0rjtG','nwL6Cq','mNLOEKLh','qwHmCennreHctG','ExrVBfDA','rgDQthL4Cq','CMvJB3zLCMLUzW','CgvYzM9YBwfUyW','tdj6Cq','mZCYotiYmgLMsLjSyW','odKRlZ0','zLv5vW','ENHQwuiZANn5Ea','Eti5mujoCq','ExHQmhP3Cq','DNu1Axj1zM12zq','qMDMwKrLzKPezW','vg5jnG','sg5jua','EtjythL4Aq','mvzcrW','zwfSDgG','odKXmJmYtNLVr21W','Dg90ywXuyxnRCW','zhPhou1LAw5jtG','Aw5PDe9Yz2fUsa','EK1MuejODLL6Cq','ENzUmhL4CLO','mMTgEvi5svbPBG','Aw5nyJj5t0CYAW','re1Mu0r3DLO','Aw9Rz0Tjyq','BM15mLm','AgvHCNrIzwf0CW','rgDmvhP4ALO','EJj2mhf3wfnZzW','qZjyuhKYDq','DtnYsenoCq','AK55Cq','BwLZC2vKsgvHCG','ExDymefH','nZyZmJfit2PAwee','CtfQANzLtgrXDq','sevbtfriwq','C3rHDhvZ','CMvJB3jKsgvHCG','AxrVCL0G8j+uHcdyPDI5','EtnQthL4CKXXDW','DgjLyxrZ','BLjdvW','EJj2mhnNDKHcAa','ExHYmhP3mvDezG','C2HPzNq','z2v0','qJn6tenosW','EJj2ma','tgjeyq','qMC5tNj4ALLcmW','k0fry2r5uvrnzW','ExDivhP3Cq','zLPbvW','mNLsEKHJyq','ENCXuerH','DLveyq','AxrVCL0G8j+sKYdyQTMf','qNC5uufX','BM93','Bxrdwg5kyKT5sW','2ylyQcdyP9Me2lxyRDIP','DKHdrW','nJG5nhjZD0nVCG','qMDMwKrLDLLdtq','qMDMnujNzq','BgvYDhm','BJiXBhvMufH6yq','AgvHCNrIzwf0sq','mtaZnZa5mxfjCMLKCW','weXdrW','BJb5Cq','AwnkEva5twuYEq','svyYA0ThmMTsEq','q2H2wKfH','zLneyq','mJa5ndqXndndvvf0uLi','ExDUmef4EKXXDW','Aw1L','CJbdzwPuCti4','ENDYyKrH','ENHQwuiZALO','qK5YtenoEKHcyq','ywnRBM93BgvKzW','q2D2wxPnovLcDW','CK1MuejODLL6Cq','ExH6tNvnDLPdzW','rxDMwKmYDLK','EK1yvKiZAq','CKHdvW','CMvSzwfZzufSBa','zJbdvW','EJj2mhuZCKHeAa','DKT6vW','qwD2senoCKL6DW','threyq','mMTgEKLUtwuYAW','ENHXmJvi','qND2wG','zLvZyq','qMD2vxOZCK8','EJj2vuf4DLO','qJnQtNL3nwL6DW','mNLXrW','y2XLyxjLza','ntCWDxHowe9Z','Aw5jutj5rNPjva','y3jPDgLJywW','w0HLywX0Ae1VBG','EK1mu0rNDLK','EJj2mhz3nu96DW','qZn2sNKYDLPdvW','y2HHCKf0','rhC1t3P3zLnezW','C2v2yNrMCML3Cq','rgD2venOCLO','qZj2ma','qxCXta','q012wKrNzLLezq','mMTkEKLusu4YEq','q012s0r3BKW','qNLqouLr','ovL6vW','BNnfttforuC','qxHYvKnmmeC4AG','ovvdvW'];_0x3af8=function(){return _0x4effec;};return _0x3af8();}import{EventEmitter}from'events';function _0x178d(_0x47e43d,_0x26943c){const _0x561377=_0x192c;_0x47e43d=_0x47e43d-0x183;const _0x427fec=_0xa73d();let _0x2a2080=_0x427fec[_0x47e43d];if(_0x178d[_0x561377(0x90)]===undefined){var _0x4206b5=function(_0x576222){const _0x31edb1=_0x561377,_0x189707='abcdefghij'+_0x31edb1(0xc9)+'uvwxyzABCD'+'EFGHIJKLMN'+_0x31edb1(0x98)+_0x31edb1(0xda)+_0x31edb1(0xf2);let _0x44663b='',_0x55c926='';for(let _0x338b68=0x0,_0x60f034,_0xa7b331,_0x44d4e3=0x0;_0xa7b331=_0x576222[_0x31edb1(0x15f)](_0x44d4e3++);~_0xa7b331&&(_0x60f034=_0x338b68%0x4?_0x60f034*0x40+_0xa7b331:_0xa7b331,_0x338b68++%0x4)?_0x44663b+=String[_0x31edb1(0xd7)+'de'](0xff&_0x60f034>>(-0x2*_0x338b68&0x6)):0x0){_0xa7b331=_0x189707[_0x31edb1(0x9f)](_0xa7b331);}for(let _0xb4a937=0x0,_0x1df83c=_0x44663b['length'];_0xb4a937<_0x1df83c;_0xb4a937++){_0x55c926+='%'+('00'+_0x44663b['charCodeAt'](_0xb4a937)[_0x31edb1(0x99)](0x10))[_0x31edb1(0xe0)](-0x2);}return decodeURIComponent(_0x55c926);};_0x178d[_0x561377(0xec)]=_0x4206b5,_0x178d[_0x561377(0x8d)]={},_0x178d[_0x561377(0x90)]=!![];}const _0x37b1a8=_0x427fec[0x0],_0x152c52=_0x47e43d+_0x37b1a8,_0x418e4d=_0x178d[_0x561377(0x8d)][_0x152c52];return!_0x418e4d?(_0x2a2080=_0x178d[_0x561377(0xec)](_0x2a2080),_0x178d['YhMKsa'][_0x152c52]=_0x2a2080):_0x2a2080=_0x418e4d,_0x2a2080;}function _0x192c(_0x40db2f,_0x2593df){_0x40db2f=_0x40db2f-0x88;const _0x3af8eb=_0x3af8();let _0x192cd8=_0x3af8eb[_0x40db2f];if(_0x192c['EvuEyv']===undefined){var _0x1eb156=function(_0x14bc8d){const _0x2ab319='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1cf7c3='',_0x29d48f='';for(let _0x4a9cd9=0x0,_0x6e4026,_0x512817,_0x249455=0x0;_0x512817=_0x14bc8d['charAt'](_0x249455++);~_0x512817&&(_0x6e4026=_0x4a9cd9%0x4?_0x6e4026*0x40+_0x512817:_0x512817,_0x4a9cd9++%0x4)?_0x1cf7c3+=String['fromCharCode'](0xff&_0x6e4026>>(-0x2*_0x4a9cd9&0x6)):0x0){_0x512817=_0x2ab319['indexOf'](_0x512817);}for(let _0x58ea8f=0x0,_0x35d9f5=_0x1cf7c3['length'];_0x58ea8f<_0x35d9f5;_0x58ea8f++){_0x29d48f+='%'+('00'+_0x1cf7c3['charCodeAt'](_0x58ea8f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x29d48f);};_0x192c['SyjRZY']=_0x1eb156,_0x192c['Nqhdit']={},_0x192c['EvuEyv']=!![];}const _0x593f88=_0x3af8eb[0x0],_0x234f43=_0x40db2f+_0x593f88,_0x24ea03=_0x192c['Nqhdit'][_0x234f43];return!_0x24ea03?(_0x192cd8=_0x192c['SyjRZY'](_0x192cd8),_0x192c['Nqhdit'][_0x234f43]=_0x192cd8):_0x192cd8=_0x24ea03,_0x192cd8;}function _0xa73d(){const _0x42b8bd=_0x192c,_0xbade84=[_0x42b8bd(0x162),_0x42b8bd(0x161),_0x42b8bd(0x8a)+_0x42b8bd(0x10e),_0x42b8bd(0x11a)+_0x42b8bd(0x91),_0x42b8bd(0x137)+_0x42b8bd(0x95)+_0x42b8bd(0xfa),_0x42b8bd(0xfb),_0x42b8bd(0x167),'BwvZC2fNzq',_0x42b8bd(0x9a)+'a',_0x42b8bd(0xc2),'uMvZB3vYy2'+'vZ',_0x42b8bd(0x144),_0x42b8bd(0xa3)+_0x42b8bd(0xe2),_0x42b8bd(0xf5),'DgLTzxn0yw'+'1W',_0x42b8bd(0x13f),_0x42b8bd(0x15d)+_0x42b8bd(0x13a),_0x42b8bd(0xb1),'yMvHDhm',_0x42b8bd(0x94)+_0x42b8bd(0x12d),_0x42b8bd(0x10a),_0x42b8bd(0x14f)+_0x42b8bd(0xa9)+_0x42b8bd(0xea),_0x42b8bd(0xed),'z2vK',_0x42b8bd(0x107),_0x42b8bd(0xdf),_0x42b8bd(0xc6)+_0x42b8bd(0xa8),_0x42b8bd(0x153),_0x42b8bd(0x103),'zgvHza',_0x42b8bd(0xe6),_0x42b8bd(0x11b)+'jLyW',_0x42b8bd(0x159)+_0x42b8bd(0xb6)+_0x42b8bd(0xe8),_0x42b8bd(0xb5)+_0x42b8bd(0xab),_0x42b8bd(0x10c),_0x42b8bd(0xf6),_0x42b8bd(0x106),_0x42b8bd(0xcb),_0x42b8bd(0x104)+_0x42b8bd(0xe1)+_0x42b8bd(0x156),_0x42b8bd(0x10d),_0x42b8bd(0x143)+_0x42b8bd(0xf3),_0x42b8bd(0xc3),_0x42b8bd(0xbc),'yw5JzvjLCg'+_0x42b8bd(0xdd),_0x42b8bd(0xde)+_0x42b8bd(0x16a),_0x42b8bd(0x96)+'92zq',_0x42b8bd(0xc7)+_0x42b8bd(0xe7),_0x42b8bd(0xbd)+_0x42b8bd(0x138)+_0x42b8bd(0xf9),_0x42b8bd(0x155)+_0x42b8bd(0x13a),_0x42b8bd(0x8b),_0x42b8bd(0xae)+'m',_0x42b8bd(0x16b)+_0x42b8bd(0x122),_0x42b8bd(0xb2)+_0x42b8bd(0x100)+'2yq',_0x42b8bd(0xaa)+_0x42b8bd(0xd1),'CMvJB3zLCN'+_0x42b8bd(0x120),'z2v0u3LZDg'+_0x42b8bd(0xb0),'mJiZndm0nL'+'zJEeL0vW','ywnRBM93Bg'+_0x42b8bd(0x14c),_0x42b8bd(0x141),'B3jNyw5szx'+_0x42b8bd(0x136),'C3rHDhvZsw'+_0x42b8bd(0xbf),_0x42b8bd(0x164),'y29UzMLN',_0x42b8bd(0xbb)+'nR',_0x42b8bd(0x9e)+_0x42b8bd(0xa4),_0x42b8bd(0x16b)+_0x42b8bd(0xd3),'CMvJB3jKvg'+_0x42b8bd(0x124),_0x42b8bd(0x110),_0x42b8bd(0x165)+_0x42b8bd(0x169),'y3vYCMvUDf'+_0x42b8bd(0x148),_0x42b8bd(0x160)+'H5','B3zLza',_0x42b8bd(0xa3)+_0x42b8bd(0x14e),_0x42b8bd(0x8c),_0x42b8bd(0x12b)+_0x42b8bd(0x108),_0x42b8bd(0xcf)+'vHDa',_0x42b8bd(0x123),_0x42b8bd(0xc1),_0x42b8bd(0xd0),_0x42b8bd(0x147),_0x42b8bd(0xb3)+_0x42b8bd(0x92),_0x42b8bd(0xeb)+'m',_0x42b8bd(0x140),'BLn0yxrL',_0x42b8bd(0x145)+_0x42b8bd(0x88),_0x42b8bd(0x129),'BwLZC2vKsg'+_0x42b8bd(0x12d),_0x42b8bd(0x9b)+_0x42b8bd(0x150),_0x42b8bd(0x154),_0x42b8bd(0x15e),_0x42b8bd(0x14d)+_0x42b8bd(0x14a),_0x42b8bd(0x166)+_0x42b8bd(0x168),_0x42b8bd(0x146),_0x42b8bd(0x12f)+'9Y','CNrLza',_0x42b8bd(0xf4)+'rL',_0x42b8bd(0xe3),_0x42b8bd(0x105)+_0x42b8bd(0xc5),_0x42b8bd(0x125),_0x42b8bd(0x102),'DgjLyxrZ','A2HHBgLK',_0x42b8bd(0xce)+'vZ','D2fYBG',_0x42b8bd(0xd4)+_0x42b8bd(0x127),'mtm4AuTNCM'+'Lr',_0x42b8bd(0x163),_0x42b8bd(0xd2)+_0x42b8bd(0x13e),'revbra','AgvHBhrOEq',_0x42b8bd(0xf8)+_0x42b8bd(0xf0),'CM91BMq',_0x42b8bd(0x11e),'revhuKferu'+'q',_0x42b8bd(0x14b)+'vZrq',_0x42b8bd(0x8e),_0x42b8bd(0x121)+'i',_0x42b8bd(0x151),'Dg90ywXuyx'+_0x42b8bd(0x119),_0x42b8bd(0x130),_0x42b8bd(0xc8)+'W',_0x42b8bd(0x117)+_0x42b8bd(0x135),_0x42b8bd(0x89)+'q',_0x42b8bd(0x112)+'W',_0x42b8bd(0x9c)+_0x42b8bd(0x152),_0x42b8bd(0xd5)+_0x42b8bd(0xe9),_0x42b8bd(0x132),_0x42b8bd(0xe5)+_0x42b8bd(0xfc),_0x42b8bd(0x16b)+'+uHcdzHDIT',_0x42b8bd(0xba)+_0x42b8bd(0xaf),_0x42b8bd(0x139),_0x42b8bd(0x126),'Bg9N',_0x42b8bd(0x11f),_0x42b8bd(0xa6)+'fSBa',_0x42b8bd(0x10b)+'vHBa',_0x42b8bd(0x15c),'y2HLy2Tizw'+'fYDa',_0x42b8bd(0xf7)+'Hz',_0x42b8bd(0x13c)+'XLCG'];return _0xa73d=function(){return _0xbade84;},_0xa73d();}import _0x1cf7c3 from'./shared-mind.system.js';import _0x29d48f from'./conflict-resolver.system.js';const HEALTH_STATUS={'HEALTHY':_0x5848bc(0x1ef),'DEGRADED':'degraded','UNHEALTHY':_0x5848bc(0x1c8),'CRITICAL':_0x3da125(0x15a),'DEAD':_0x5848bc(0x19f)},HEALTH_THRESHOLDS={'errorRate':{'healthy':0.05,'degraded':0.15,'unhealthy':0.3,'critical':0.5},'responseTime':{'healthy':0x1388,'degraded':0x3a98,'unhealthy':0x7530,'critical':0xea60},'missedHeartbeats':{'healthy':0x0,'degraded':0x1,'unhealthy':0x2,'critical':0x3}};class HealthMonitor extends EventEmitter{constructor(){const _0xce76ec=_0x3da125,_0x1a5bb8=_0x5848bc;super(),this[_0x1a5bb8(0x1b2)+'h']=new Map(),this[_0x1a5bb8(0x1dc)]=new Map(),this['performanc'+_0xce76ec(0xbe)]=new Map(),this[_0x1a5bb8(0x20d)+'ts']=[],this[_0x1a5bb8(0x1c0)]={'heartbeatInterval':0x2710,'healthCheckInterval':0x7530,'maxMissedHeartbeats':0x3,'autoRecovery':!![]},this[_0x1a5bb8(0x196)]={},this[_0x1a5bb8(0x1fe)+_0x1a5bb8(0x1ac)](),console[_0x1a5bb8(0x206)](_0xce76ec(0x15b)+_0xce76ec(0x128)+_0x1a5bb8(0x1a2)+_0xce76ec(0x12c));}[_0x3da125(0x101)+_0x5848bc(0x1ac)](){const _0x2b4cd8=_0x3da125,_0x3dba9f=_0x5848bc,_0x22fa47=[_0x3dba9f(0x1ab),_0x3dba9f(0x1ce),_0x3dba9f(0x1f9),_0x3dba9f(0x1e7),_0x3dba9f(0x1da),_0x2b4cd8(0xd6),_0x2b4cd8(0xb7),_0x3dba9f(0x1de),'huda',_0x3dba9f(0x18b),_0x2b4cd8(0xe4),_0x2b4cd8(0xa0)];_0x22fa47[_0x3dba9f(0x193)](_0x214b91=>{const _0x1b0ff4=_0x2b4cd8,_0x2431d9=_0x3dba9f;this['organHealt'+'h'][_0x2431d9(0x1ec)](_0x214b91,{'status':HEALTH_STATUS[_0x1b0ff4(0x113)],'lastCheck':Date[_0x2431d9(0x19b)](),'lastActive':Date[_0x2431d9(0x19b)](),'errorCount':0x0,'successCount':0x0,'totalTasks':0x0,'avgResponseTime':0x0,'missedHeartbeats':0x0,'recoveryAttempts':0x0}),this[_0x2431d9(0x1aa)+_0x2431d9(0x19e)][_0x2431d9(0x1ec)](_0x214b91,{'responseTimes':[],'errors':[],'successes':[]});});}[_0x5848bc(0x195)+_0x5848bc(0x198)](_0x30ba41){const _0x4e58ad=_0x3da125,_0x46a4cf=_0x5848bc,_0x539904=Date[_0x4e58ad(0x12a)]();this[_0x46a4cf(0x1dc)][_0x46a4cf(0x1ec)](_0x30ba41,{'timestamp':_0x539904,'count':(this[_0x4e58ad(0x109)][_0x4e58ad(0x11d)](_0x30ba41)?.[_0x46a4cf(0x18f)]||0x0)+0x1});const _0x2b91e4=this[_0x46a4cf(0x1b2)+'h'][_0x46a4cf(0x207)](_0x30ba41);_0x2b91e4&&(_0x2b91e4[_0x46a4cf(0x1f0)]=_0x539904,_0x2b91e4[_0x46a4cf(0x1d8)+_0x4e58ad(0x118)]=0x0,_0x2b91e4[_0x46a4cf(0x1f5)]===HEALTH_STATUS['DEGRADED']&&(_0x2b91e4[_0x46a4cf(0x1f5)]=HEALTH_STATUS[_0x46a4cf(0x183)],this[_0x46a4cf(0x205)](_0x46a4cf(0x1be)+_0x46a4cf(0x1c9),{'organ':_0x30ba41,'newStatus':_0x2b91e4[_0x46a4cf(0x1f5)]})));}[_0x5848bc(0x20b)+_0x5848bc(0x194)](){const _0x36d1a9=_0x3da125,_0xbd2d2d=_0x5848bc,_0x32fd73=Date[_0xbd2d2d(0x19b)](),_0x4fcc2a=this[_0x36d1a9(0xc4)][_0x36d1a9(0x133)+_0xbd2d2d(0x1bc)]*0x2;this[_0xbd2d2d(0x1b2)+'h'][_0xbd2d2d(0x193)]((_0x4c0ad4,_0x1a4831)=>{const _0x5422ea=_0x36d1a9,_0x25ad39=_0xbd2d2d,_0x4486b5=this[_0x25ad39(0x1dc)][_0x25ad39(0x207)](_0x1a4831);(!_0x4486b5||_0x32fd73-_0x4486b5[_0x25ad39(0x190)]>_0x4fcc2a)&&(_0x4c0ad4[_0x25ad39(0x1d8)+_0x25ad39(0x1e6)]++,this[_0x5422ea(0xb9)+_0x5422ea(0xcc)](_0x1a4831,_0x25ad39(0x1d8)+_0x25ad39(0x198)));});}[_0x5848bc(0x1c4)+_0x5848bc(0x1a9)](_0x477005,_0x2bbcae){const _0x249b4d=_0x3da125,_0x44b307=_0x5848bc,_0x1ba55a=this[_0x44b307(0x1b2)+'h'][_0x44b307(0x207)](_0x477005);_0x1ba55a&&(_0x1ba55a[_0x44b307(0x1c7)+'k']=_0x2bbcae,_0x1ba55a[_0x44b307(0x1b0)+_0x44b307(0x1bf)]=Date[_0x44b307(0x19b)](),_0x1ba55a[_0x249b4d(0xff)]++),this[_0x44b307(0x195)+_0x44b307(0x198)](_0x477005);}[_0x5848bc(0x1c4)+'Success'](_0xddd9b9,_0x5e2ddb){const _0x29e204=_0x3da125,_0x13fec8=_0x5848bc,_0x24504d=this[_0x13fec8(0x1b2)+'h'][_0x13fec8(0x207)](_0xddd9b9),_0x38a7d9=this[_0x13fec8(0x1aa)+_0x13fec8(0x19e)][_0x13fec8(0x207)](_0xddd9b9);if(_0x24504d&&_0x38a7d9){const _0x4afeb8=Date[_0x29e204(0x12a)]()-(_0x24504d[_0x29e204(0xdb)+_0x29e204(0x13d)]||Date[_0x29e204(0x12a)]());_0x24504d[_0x13fec8(0x1b7)+'nt']++,_0x24504d[_0x13fec8(0x1c7)+'k']=null,_0x24504d[_0x13fec8(0x1b0)+_0x13fec8(0x1bf)]=null,_0x38a7d9[_0x13fec8(0x19c)+_0x13fec8(0x1f7)][_0x13fec8(0x204)](_0x4afeb8),_0x38a7d9[_0x29e204(0xb8)][_0x13fec8(0x204)]({'taskId':_0x5e2ddb,'timestamp':Date[_0x29e204(0x12a)](),'duration':_0x4afeb8});const _0xff2d60=_0x38a7d9['responseTi'+_0x13fec8(0x1f7)][_0x29e204(0xe0)](-0xa);_0x24504d[_0x13fec8(0x1d6)+'eTime']=_0xff2d60[_0x13fec8(0x188)]((_0x1f13ab,_0x5994f8)=>_0x1f13ab+_0x5994f8,0x0)/_0xff2d60[_0x13fec8(0x19d)],this[_0x13fec8(0x1a3)+_0x13fec8(0x1b4)](_0xddd9b9,_0x13fec8(0x1db));}this[_0x13fec8(0x195)+_0x13fec8(0x198)](_0xddd9b9);}[_0x5848bc(0x1c4)+_0x5848bc(0x18d)](_0x258ecc,_0x386972,_0x2cd65f){const _0x199a2d=_0x3da125,_0x20c3f0=_0x5848bc,_0x51558b=this[_0x20c3f0(0x1b2)+'h'][_0x199a2d(0x11d)](_0x258ecc),_0x4973c1=this[_0x199a2d(0xef)+_0x20c3f0(0x19e)][_0x20c3f0(0x207)](_0x258ecc);_0x51558b&&_0x4973c1&&(_0x51558b[_0x20c3f0(0x1ea)]++,_0x51558b[_0x20c3f0(0x1c7)+'k']=null,_0x51558b['taskStartT'+_0x20c3f0(0x1bf)]=null,_0x51558b[_0x20c3f0(0x1df)]=_0x2cd65f,_0x4973c1[_0x20c3f0(0x1d4)][_0x20c3f0(0x204)]({'taskId':_0x386972,'error':_0x2cd65f?.[_0x20c3f0(0x189)]||_0x2cd65f,'timestamp':Date[_0x20c3f0(0x19b)]()}),this[_0x20c3f0(0x1a3)+_0x20c3f0(0x1b4)](_0x258ecc,_0x20c3f0(0x1e5)),_0x1cf7c3[_0x20c3f0(0x1f6)](_0x258ecc,_0x2cd65f,{'taskId':_0x386972})),this[_0x199a2d(0x115)+_0x20c3f0(0x198)](_0x258ecc);}[_0x3da125(0xb9)+_0x5848bc(0x1b4)](_0x265761,_0x23f6bd){const _0x31991f=_0x3da125,_0x47f2b8=_0x5848bc,_0x4a9cc5=this[_0x47f2b8(0x1b2)+'h'][_0x47f2b8(0x207)](_0x265761);if(!_0x4a9cc5)return;const _0x1c68a1=_0x4a9cc5[_0x47f2b8(0x1f5)];let _0x4fcf05=_0x1c68a1;const _0x3c1d42=_0x4a9cc5[_0x47f2b8(0x1f8)]>0x0?_0x4a9cc5[_0x47f2b8(0x1ea)]/_0x4a9cc5[_0x47f2b8(0x1f8)]:0x0;if(_0x23f6bd===_0x47f2b8(0x1d8)+_0x31991f(0x9d)){const _0x38047e=_0x4a9cc5[_0x31991f(0x10f)+_0x47f2b8(0x1e6)];if(_0x38047e>=HEALTH_THRESHOLDS[_0x47f2b8(0x1d8)+'tbeats'][_0x47f2b8(0x1fa)])_0x4fcf05=HEALTH_STATUS[_0x47f2b8(0x1fd)];else{if(_0x38047e>=HEALTH_THRESHOLDS[_0x47f2b8(0x1d8)+_0x47f2b8(0x1e6)][_0x47f2b8(0x1c8)])_0x4fcf05=HEALTH_STATUS[_0x47f2b8(0x20c)];else _0x38047e>=HEALTH_THRESHOLDS[_0x47f2b8(0x1d8)+_0x47f2b8(0x1e6)][_0x47f2b8(0x1fc)]&&(_0x4fcf05=HEALTH_STATUS['DEGRADED']);}}else{if(_0x23f6bd===_0x47f2b8(0x1e5)){if(_0x3c1d42>=HEALTH_THRESHOLDS[_0x47f2b8(0x1e1)][_0x47f2b8(0x1fa)])_0x4fcf05=HEALTH_STATUS['CRITICAL'];else{if(_0x3c1d42>=HEALTH_THRESHOLDS[_0x47f2b8(0x1e1)]['unhealthy'])_0x4fcf05=HEALTH_STATUS[_0x31991f(0xa1)];else _0x3c1d42>=HEALTH_THRESHOLDS[_0x47f2b8(0x1e1)][_0x47f2b8(0x1fc)]&&(_0x4fcf05=HEALTH_STATUS[_0x31991f(0x8f)]);}}else{if(_0x23f6bd===_0x47f2b8(0x1db)){if(_0x1c68a1===HEALTH_STATUS[_0x47f2b8(0x1fd)]&&_0x3c1d42<HEALTH_THRESHOLDS[_0x31991f(0xd9)][_0x47f2b8(0x1fa)])_0x4fcf05=HEALTH_STATUS[_0x47f2b8(0x20c)];else{if(_0x1c68a1===HEALTH_STATUS[_0x47f2b8(0x20c)]&&_0x3c1d42<HEALTH_THRESHOLDS[_0x47f2b8(0x1e1)][_0x47f2b8(0x1c8)])_0x4fcf05=HEALTH_STATUS[_0x47f2b8(0x1f3)];else _0x1c68a1===HEALTH_STATUS[_0x47f2b8(0x1f3)]&&_0x3c1d42<HEALTH_THRESHOLDS[_0x47f2b8(0x1e1)][_0x47f2b8(0x1fc)]&&(_0x4fcf05=HEALTH_STATUS['HEALTHY']);}}}}return _0x4fcf05!==_0x1c68a1&&(_0x4a9cc5[_0x31991f(0x114)]=_0x4fcf05,_0x4a9cc5[_0x47f2b8(0x1c1)]=Date[_0x47f2b8(0x19b)](),this[_0x47f2b8(0x205)](_0x47f2b8(0x203)+_0x47f2b8(0x199),{'organ':_0x265761,'oldStatus':_0x1c68a1,'newStatus':_0x4fcf05,'errorRate':_0x3c1d42}),console[_0x47f2b8(0x206)]('[HealthMon'+_0x47f2b8(0x1b3)+this[_0x47f2b8(0x1f4)+_0x47f2b8(0x1d7)](_0x4fcf05)+'\x20'+_0x265761+':\x20'+_0x1c68a1+_0x47f2b8(0x19a)+_0x4fcf05),(_0x4fcf05===HEALTH_STATUS[_0x47f2b8(0x1fd)]||_0x4fcf05===HEALTH_STATUS[_0x47f2b8(0x20c)])&&this[_0x47f2b8(0x1fb)+'t'](_0x265761,_0x4fcf05,_0x3c1d42),this[_0x47f2b8(0x1c0)][_0x47f2b8(0x1af)+'ry']&&_0x4fcf05===HEALTH_STATUS[_0x47f2b8(0x1fd)]&&this[_0x47f2b8(0x1a1)+_0x47f2b8(0x1f2)](_0x265761)),_0x4fcf05;}['getStatusE'+_0x5848bc(0x1d7)](_0x5b5382){const _0x4e9941=_0x3da125,_0x5cd7cf=_0x5848bc,_0x229603={[HEALTH_STATUS[_0x5cd7cf(0x183)]]:'💚',[HEALTH_STATUS[_0x4e9941(0x8f)]]:'💛',[HEALTH_STATUS[_0x5cd7cf(0x20c)]]:'🟠',[HEALTH_STATUS[_0x5cd7cf(0x1fd)]]:'🔴',[HEALTH_STATUS[_0x5cd7cf(0x1ee)]]:'⚫'};return _0x229603[_0x5b5382]||'❓';}[_0x5848bc(0x1fb)+'t'](_0x29047b,_0x12f386,_0x1df878={}){const _0xabce6=_0x3da125,_0x4c1485=_0x5848bc,_0x32f690={'id':'alert_'+Date[_0x4c1485(0x19b)](),'organ':_0x29047b,'status':_0x12f386,'details':_0x1df878,'createdAt':Date[_0x4c1485(0x19b)](),'acknowledged':![]};return this[_0xabce6(0xad)+'ts'][_0x4c1485(0x204)](_0x32f690),this[_0x4c1485(0x205)](_0x4c1485(0x1cd)+'ed',_0x32f690),console[_0x4c1485(0x1e9)](_0xabce6(0x15b)+_0x4c1485(0x1b5)+_0x4c1485(0x18a)+_0x29047b+_0x4c1485(0x1e3)+_0x12f386+'!'),_0x32f690;}[_0x5848bc(0x1bb)+_0x5848bc(0x1d0)](_0x553c10){const _0x5cc42e=_0x3da125,_0x5a0c64=_0x5848bc,_0x182f90=this[_0x5cc42e(0xad)+'ts'][_0x5a0c64(0x1a7)](_0x778c55=>_0x778c55['id']===_0x553c10);return _0x182f90&&(_0x182f90[_0x5cc42e(0x142)+'ed']=!![],_0x182f90[_0x5a0c64(0x1bb)+_0x5a0c64(0x191)]=Date['now']()),_0x182f90;}['getActiveA'+_0x5848bc(0x1cb)](){const _0x32330c=_0x3da125,_0x7ad679=_0x5848bc;return this[_0x7ad679(0x20d)+'ts'][_0x7ad679(0x20a)](_0x57a472=>!_0x57a472[_0x32330c(0x142)+'ed']);}async[_0x5848bc(0x1a1)+_0x5848bc(0x1f2)](_0xe3e82a){const _0x375c25=_0x3da125,_0x5dd041=_0x5848bc,_0x3bfe71=this[_0x5dd041(0x1b2)+'h'][_0x375c25(0x11d)](_0xe3e82a);if(!_0x3bfe71)return![];return _0x3bfe71[_0x5dd041(0x1b8)+_0x5dd041(0x20e)]++,console[_0x5dd041(0x206)](_0x5dd041(0x201)+_0x5dd041(0x202)+_0x5dd041(0x197)+'\x20'+_0xe3e82a+(_0x5dd041(0x186)+'\x20')+_0x3bfe71[_0x5dd041(0x1b8)+_0x5dd041(0x20e)]+')'),this[_0x5dd041(0x205)](_0x5dd041(0x1ca)+_0x5dd041(0x1a5),{'organ':_0xe3e82a,'attempt':_0x3bfe71[_0x5dd041(0x1b8)+_0x5dd041(0x20e)]}),_0x29d48f[_0x5dd041(0x208)+_0x5dd041(0x18c)](_0xe3e82a),_0x1cf7c3[_0x5dd041(0x184)+_0x5dd041(0x1d5)](_0xe3e82a,{'status':_0x375c25(0xee),'currentAction':null,'progress':0x0}),_0x3bfe71['errorCount']=Math[_0x5dd041(0x1d1)](_0x3bfe71[_0x5dd041(0x1ea)]/0x2),await new Promise(_0x4f5f00=>setTimeout(_0x4f5f00,0x7d0)),_0x3bfe71[_0x5dd041(0x1f5)]=HEALTH_STATUS[_0x5dd041(0x1f3)],_0x3bfe71[_0x5dd041(0x1d8)+_0x5dd041(0x1e6)]=0x0,_0x1cf7c3[_0x5dd041(0x184)+'nState'](_0xe3e82a,{'status':'idle','errors':_0x3bfe71[_0x5dd041(0x1ea)]}),this[_0x5dd041(0x205)](_0x5dd041(0x18e)+_0x375c25(0xdc),{'organ':_0xe3e82a,'success':!![]}),console[_0x5dd041(0x206)]('[HealthMon'+_0x375c25(0x97)+_0x5dd041(0x1e2)+_0xe3e82a),!![];}async[_0x5848bc(0x1c6)+'an'](_0x37c6cd){const _0x96b2cc=_0x3da125,_0x2c2da0=_0x5848bc,_0x2a5070=this[_0x2c2da0(0x1b2)+'h'][_0x96b2cc(0x11d)](_0x37c6cd);if(!_0x2a5070)return![];return console[_0x2c2da0(0x206)](_0x2c2da0(0x201)+_0x96b2cc(0x116)+_0x2c2da0(0x1a8)+_0x37c6cd+_0x2c2da0(0x1cf)),this[_0x2c2da0(0x1b2)+'h']['set'](_0x37c6cd,{'status':HEALTH_STATUS[_0x2c2da0(0x183)],'lastCheck':Date[_0x2c2da0(0x19b)](),'lastActive':Date[_0x2c2da0(0x19b)](),'errorCount':0x0,'successCount':0x0,'totalTasks':0x0,'avgResponseTime':0x0,'missedHeartbeats':0x0,'recoveryAttempts':0x0}),this[_0x2c2da0(0x1aa)+_0x2c2da0(0x19e)][_0x2c2da0(0x1ec)](_0x37c6cd,{'responseTimes':[],'errors':[],'successes':[]}),_0x29d48f[_0x96b2cc(0x149)+_0x2c2da0(0x18c)](_0x37c6cd),_0x1cf7c3[_0x96b2cc(0xac)+_0x2c2da0(0x1d5)](_0x37c6cd,{'status':_0x96b2cc(0xa2),'currentAction':null,'progress':0x0,'errors':0x0}),this[_0x2c2da0(0x205)](_0x2c2da0(0x1bd)+_0x2c2da0(0x1e0),{'organ':_0x37c6cd}),console[_0x2c2da0(0x206)](_0x2c2da0(0x201)+'itor]\x20✅\x20تم'+_0x2c2da0(0x1b1)+_0x2c2da0(0x1e4)+_0x37c6cd),!![];}[_0x5848bc(0x1ff)+_0x5848bc(0x1c5)](_0x2a1445){const _0x49a39b=_0x3da125,_0x242e95=_0x5848bc;return this[_0x49a39b(0x93)+'h'][_0x242e95(0x207)](_0x2a1445);}[_0x5848bc(0x209)+'th'](){const _0x9b3200=_0x5848bc,_0x52acf7={};return this[_0x9b3200(0x1b2)+'h'][_0x9b3200(0x193)]((_0x2e17ae,_0x292706)=>{_0x52acf7[_0x292706]={..._0x2e17ae};}),_0x52acf7;}[_0x5848bc(0x185)+_0x3da125(0xca)](){const _0x316138=_0x3da125,_0x128871=_0x5848bc,_0x132db4=[];return this[_0x128871(0x1b2)+'h'][_0x316138(0xc0)]((_0x37f0f8,_0x2534e6)=>{const _0x2f61e8=_0x316138,_0xef00bc=_0x128871;(_0x37f0f8[_0xef00bc(0x1f5)]===HEALTH_STATUS[_0xef00bc(0x183)]||_0x37f0f8[_0x2f61e8(0x114)]===HEALTH_STATUS[_0xef00bc(0x1f3)])&&_0x132db4[_0xef00bc(0x204)](_0x2534e6);}),_0x132db4;}[_0x5848bc(0x192)+_0x5848bc(0x1d3)](){const _0x5486a0=_0x5848bc,_0x5539f8=[];return this[_0x5486a0(0x1b2)+'h'][_0x5486a0(0x193)]((_0x544c28,_0x1ce024)=>{const _0x1bf4bb=_0x5486a0;(_0x544c28[_0x1bf4bb(0x1f5)]===HEALTH_STATUS[_0x1bf4bb(0x20c)]||_0x544c28[_0x1bf4bb(0x1f5)]===HEALTH_STATUS[_0x1bf4bb(0x1fd)]||_0x544c28[_0x1bf4bb(0x1f5)]===HEALTH_STATUS[_0x1bf4bb(0x1ee)])&&_0x5539f8[_0x1bf4bb(0x204)]({'organ':_0x1ce024,'status':_0x544c28[_0x1bf4bb(0x1f5)]});}),_0x5539f8;}[_0x5848bc(0x1b9)+_0x3da125(0xfd)](){const _0x5b949a=_0x3da125,_0x5255f5=_0x5848bc;let _0x2ef458=0x0,_0x122ecf=0x0,_0x291c6c=0x0,_0x149f2c=0x0;this[_0x5255f5(0x1b2)+'h'][_0x5255f5(0x193)](_0x47af79=>{const _0x1b476e=_0x5255f5;switch(_0x47af79[_0x1b476e(0x1f5)]){case HEALTH_STATUS['HEALTHY']:_0x2ef458++;break;case HEALTH_STATUS[_0x1b476e(0x1f3)]:_0x122ecf++;break;case HEALTH_STATUS[_0x1b476e(0x20c)]:_0x291c6c++;break;case HEALTH_STATUS['CRITICAL']:case HEALTH_STATUS[_0x1b476e(0x1ee)]:_0x149f2c++;break;}});const _0xf201ba=this[_0x5b949a(0x93)+'h'][_0x5255f5(0x1a0)],_0x3cb2e3=(_0x2ef458*0x64+_0x122ecf*0x46+_0x291c6c*0x1e)/_0xf201ba;let _0x5bad8b;if(_0x149f2c>0x0)_0x5bad8b=HEALTH_STATUS[_0x5255f5(0x1fd)];else{if(_0x291c6c>0x2)_0x5bad8b=HEALTH_STATUS[_0x5255f5(0x20c)];else{if(_0x122ecf>0x3)_0x5bad8b=HEALTH_STATUS[_0x5255f5(0x1f3)];else _0x5bad8b=HEALTH_STATUS[_0x5255f5(0x183)];}}return{'overallStatus':_0x5bad8b,'healthScore':Math[_0x5255f5(0x1f1)](_0x3cb2e3),'breakdown':{'healthy':_0x2ef458,'degraded':_0x122ecf,'unhealthy':_0x291c6c,'critical':_0x149f2c},'totalOrgans':_0xf201ba,'activeAlerts':this[_0x5b949a(0xd8)+_0x5b949a(0x131)]()[_0x5255f5(0x19d)]};}[_0x3da125(0xa5)+_0x5848bc(0x1ad)](){const _0x56bb19=_0x3da125,_0x1ace97=_0x5848bc,_0x1bb642={};return this[_0x56bb19(0xef)+_0x56bb19(0xbe)][_0x1ace97(0x193)]((_0x30ae43,_0x44cade)=>{const _0x367e3c=_0x56bb19,_0x478dad=_0x1ace97,_0x2a4ada=_0x30ae43[_0x478dad(0x1d4)][_0x367e3c(0xe0)](-0xa),_0x524ffe=_0x30ae43[_0x478dad(0x1e8)][_0x367e3c(0xe0)](-0xa),_0x11c137=_0x30ae43[_0x478dad(0x19c)+_0x478dad(0x1f7)][_0x478dad(0x1a4)](-0xa);_0x1bb642[_0x44cade]={'recentErrorRate':_0x2a4ada[_0x478dad(0x19d)]/(_0x2a4ada[_0x478dad(0x19d)]+_0x524ffe[_0x478dad(0x19d)])||0x0,'avgResponseTime':_0x11c137[_0x478dad(0x19d)]>0x0?Math[_0x478dad(0x1f1)](_0x11c137[_0x478dad(0x188)]((_0x29675a,_0x192363)=>_0x29675a+_0x192363,0x0)/_0x11c137[_0x478dad(0x19d)]):0x0,'lastError':_0x2a4ada[_0x2a4ada[_0x478dad(0x19d)]-0x1]||null,'lastSuccess':_0x524ffe[_0x524ffe[_0x478dad(0x19d)]-0x1]||null};}),_0x1bb642;}[_0x3da125(0xb4)](){const _0x4d5ec6=_0x3da125,_0x326c96=_0x5848bc;this[_0x4d5ec6(0x101)+_0x326c96(0x1ac)](),this[_0x326c96(0x1dc)][_0x326c96(0x187)](),this[_0x326c96(0x20d)+'ts']=[],Object[_0x326c96(0x1a6)](this[_0x326c96(0x196)])[_0x326c96(0x193)](_0x5687c9=>clearInterval(_0x5687c9)),this[_0x326c96(0x196)]={},this[_0x326c96(0x205)](_0x4d5ec6(0x157)),console[_0x326c96(0x206)](_0x4d5ec6(0x15b)+_0x326c96(0x1c3)+_0x326c96(0x1b6)+_0x326c96(0x1dd));}}const healthMonitor=new HealthMonitor();export{HealthMonitor,HEALTH_STATUS,HEALTH_THRESHOLDS,healthMonitor};export default healthMonitor;
+/**
+ * 💓 HealthMonitor System - مراقب الصحة
+ * ═══════════════════════════════════════════════════════════════════
+ * 
+ * يراقب صحة كل عضو في الجسد الواحد.
+ * يكتشف المشاكل ويبدأ عملية التعافي التلقائي.
+ * 
+ * ما يراقبه:
+ * 1. استجابة الأعضاء (Heartbeat)
+ * 2. معدل الأخطاء
+ * 3. وقت الاستجابة
+ * 4. استهلاك الموارد
+ * 5. حالة الأقفال
+ * 
+ * ما يفعله عند المشكلة:
+ * 1. تسجيل المشكلة
+ * 2. محاولة الإصلاح التلقائي
+ * 3. تحويل المهام للأعضاء السليمين
+ * 4. إخطار النظام
+ */
+
+import { EventEmitter } from 'events';
+import sharedMind from './shared-mind.system.js';
+import conflictResolver from './conflict-resolver.system.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 🩺 حالات الصحة
+// ═══════════════════════════════════════════════════════════════════
+
+const HEALTH_STATUS = {
+    HEALTHY: 'healthy',         // سليم 💚
+    DEGRADED: 'degraded',       // متدهور 💛
+    UNHEALTHY: 'unhealthy',     // غير سليم 🟠
+    CRITICAL: 'critical',       // حرج 🔴
+    DEAD: 'dead'                // ميت ⚫
+};
+
+const HEALTH_THRESHOLDS = {
+    errorRate: {
+        healthy: 0.05,      // أقل من 5% أخطاء
+        degraded: 0.15,     // أقل من 15%
+        unhealthy: 0.30,    // أقل من 30%
+        critical: 0.50      // أقل من 50%
+    },
+    responseTime: {
+        healthy: 5000,      // أقل من 5 ثواني
+        degraded: 15000,    // أقل من 15 ثانية
+        unhealthy: 30000,   // أقل من 30 ثانية
+        critical: 60000     // أقل من دقيقة
+    },
+    missedHeartbeats: {
+        healthy: 0,
+        degraded: 1,
+        unhealthy: 2,
+        critical: 3
+    }
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 💓 HEALTH MONITOR CLASS
+// ═══════════════════════════════════════════════════════════════════
+
+class HealthMonitor extends EventEmitter {
+    constructor() {
+        super();
+
+        // 📊 سجل الصحة لكل عضو
+        this.organHealth = new Map();
+
+        // 💓 سجل الـ Heartbeats
+        this.heartbeats = new Map();
+
+        // 📈 إحصائيات الأداء
+        this.performanceStats = new Map();
+
+        // 🚨 التنبيهات النشطة
+        this.activeAlerts = [];
+
+        // ⚙️ الإعدادات
+        this.config = {
+            heartbeatInterval: 10000,
+            healthCheckInterval: 30000,
+            maxMissedHeartbeats: 3,
+            autoRecovery: true
+        };
+
+        // 🕐 المؤقتات
+        this.timers = {};
+
+        // Initialize maps now that they exist
+        this.initOrganHealth();
+
+
+        console.log('[HealthMonitor] 💓 تم تهيئة مراقب الصحة');
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔧 التهيئة
+    // ═══════════════════════════════════════════════════════════════
+
+    initOrganHealth() {
+        const organs = [
+            'nour', 'ahmed', 'layla', 'khalid', 'genius', 'omar',
+            'zainab', 'yasser', 'huda', 'ammar', 'karim', 'sami'
+        ];
+
+        organs.forEach(organ => {
+            this.organHealth.set(organ, {
+                status: HEALTH_STATUS.HEALTHY,
+                lastCheck: Date.now(),
+                lastActive: Date.now(),
+                errorCount: 0,
+                successCount: 0,
+                totalTasks: 0,
+                avgResponseTime: 0,
+                missedHeartbeats: 0,
+                recoveryAttempts: 0
+            });
+
+            this.performanceStats.set(organ, {
+                responseTimes: [],
+                errors: [],
+                successes: []
+            });
+        });
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 💓 Heartbeat System
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تسجيل heartbeat من عضو
+     */
+    recordHeartbeat(organ) {
+        const now = Date.now();
+
+        this.heartbeats.set(organ, {
+            timestamp: now,
+            count: (this.heartbeats.get(organ)?.count || 0) + 1
+        });
+
+        // تحديث الصحة
+        const health = this.organHealth.get(organ);
+        if (health) {
+            health.lastActive = now;
+            health.missedHeartbeats = 0;
+
+            // تحسين الحالة إذا كانت متدهورة
+            if (health.status === HEALTH_STATUS.DEGRADED) {
+                health.status = HEALTH_STATUS.HEALTHY;
+                this.emit('statusImproved', { organ, newStatus: health.status });
+            }
+        }
+    }
+
+    /**
+     * فحص الـ heartbeats
+     */
+    checkHeartbeats() {
+        const now = Date.now();
+        const maxAge = this.config.heartbeatInterval * 2;
+
+        this.organHealth.forEach((health, organ) => {
+            const lastBeat = this.heartbeats.get(organ);
+
+            if (!lastBeat || (now - lastBeat.timestamp > maxAge)) {
+                health.missedHeartbeats++;
+
+                // تحديث الحالة بناءً على الـ heartbeats المفقودة
+                this.updateHealthStatus(organ, 'missedHeartbeat');
+            }
+        });
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📊 تسجيل الأداء
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تسجيل بدء مهمة
+     */
+    recordTaskStart(organ, taskId) {
+        const health = this.organHealth.get(organ);
+        if (health) {
+            health.currentTask = taskId;
+            health.taskStartTime = Date.now();
+            health.totalTasks++;
+        }
+
+        this.recordHeartbeat(organ);
+    }
+
+    /**
+     * تسجيل نجاح مهمة
+     */
+    recordTaskSuccess(organ, taskId) {
+        const health = this.organHealth.get(organ);
+        const stats = this.performanceStats.get(organ);
+
+        if (health && stats) {
+            const duration = Date.now() - (health.taskStartTime || Date.now());
+
+            health.successCount++;
+            health.currentTask = null;
+            health.taskStartTime = null;
+
+            // تحديث الإحصائيات
+            stats.responseTimes.push(duration);
+            stats.successes.push({ taskId, timestamp: Date.now(), duration });
+
+            // حساب متوسط وقت الاستجابة
+            const recentTimes = stats.responseTimes.slice(-10);
+            health.avgResponseTime = recentTimes.reduce((a, b) => a + b, 0) / recentTimes.length;
+
+            // تحديث الحالة
+            this.updateHealthStatus(organ, 'success');
+        }
+
+        this.recordHeartbeat(organ);
+    }
+
+    /**
+     * تسجيل فشل مهمة
+     */
+    recordTaskFailure(organ, taskId, error) {
+        const health = this.organHealth.get(organ);
+        const stats = this.performanceStats.get(organ);
+
+        if (health && stats) {
+            health.errorCount++;
+            health.currentTask = null;
+            health.taskStartTime = null;
+            health.lastError = error;
+
+            // تسجيل الخطأ
+            stats.errors.push({
+                taskId,
+                error: error?.message || error,
+                timestamp: Date.now()
+            });
+
+            // تحديث الحالة
+            this.updateHealthStatus(organ, 'failure');
+
+            // تسجيل في SharedMind
+            sharedMind.logError(organ, error, { taskId });
+        }
+
+        this.recordHeartbeat(organ);
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🩺 تحديث حالة الصحة
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تحديث حالة صحة عضو
+     */
+    updateHealthStatus(organ, event) {
+        const health = this.organHealth.get(organ);
+        if (!health) return;
+
+        const oldStatus = health.status;
+        let newStatus = oldStatus;
+
+        // حساب معدل الخطأ
+        const errorRate = health.totalTasks > 0
+            ? health.errorCount / health.totalTasks
+            : 0;
+
+        // تحديد الحالة الجديدة
+        if (event === 'missedHeartbeat') {
+            const missed = health.missedHeartbeats;
+            if (missed >= HEALTH_THRESHOLDS.missedHeartbeats.critical) {
+                newStatus = HEALTH_STATUS.CRITICAL;
+            } else if (missed >= HEALTH_THRESHOLDS.missedHeartbeats.unhealthy) {
+                newStatus = HEALTH_STATUS.UNHEALTHY;
+            } else if (missed >= HEALTH_THRESHOLDS.missedHeartbeats.degraded) {
+                newStatus = HEALTH_STATUS.DEGRADED;
+            }
+        } else if (event === 'failure') {
+            if (errorRate >= HEALTH_THRESHOLDS.errorRate.critical) {
+                newStatus = HEALTH_STATUS.CRITICAL;
+            } else if (errorRate >= HEALTH_THRESHOLDS.errorRate.unhealthy) {
+                newStatus = HEALTH_STATUS.UNHEALTHY;
+            } else if (errorRate >= HEALTH_THRESHOLDS.errorRate.degraded) {
+                newStatus = HEALTH_STATUS.DEGRADED;
+            }
+        } else if (event === 'success') {
+            // تحسين تدريجي
+            if (oldStatus === HEALTH_STATUS.CRITICAL && errorRate < HEALTH_THRESHOLDS.errorRate.critical) {
+                newStatus = HEALTH_STATUS.UNHEALTHY;
+            } else if (oldStatus === HEALTH_STATUS.UNHEALTHY && errorRate < HEALTH_THRESHOLDS.errorRate.unhealthy) {
+                newStatus = HEALTH_STATUS.DEGRADED;
+            } else if (oldStatus === HEALTH_STATUS.DEGRADED && errorRate < HEALTH_THRESHOLDS.errorRate.degraded) {
+                newStatus = HEALTH_STATUS.HEALTHY;
+            }
+        }
+
+        // تطبيق التغيير
+        if (newStatus !== oldStatus) {
+            health.status = newStatus;
+            health.lastCheck = Date.now();
+
+            this.emit('statusChanged', { organ, oldStatus, newStatus, errorRate });
+            console.log(`[HealthMonitor] ${this.getStatusEmoji(newStatus)} ${organ}: ${oldStatus} → ${newStatus}`);
+
+            // إنشاء تنبيه إذا لزم الأمر
+            if (newStatus === HEALTH_STATUS.CRITICAL || newStatus === HEALTH_STATUS.UNHEALTHY) {
+                this.createAlert(organ, newStatus, errorRate);
+            }
+
+            // محاولة التعافي التلقائي
+            if (this.config.autoRecovery && newStatus === HEALTH_STATUS.CRITICAL) {
+                this.attemptRecovery(organ);
+            }
+        }
+
+        return newStatus;
+    }
+
+    /**
+     * الحصول على emoji الحالة
+     */
+    getStatusEmoji(status) {
+        const emojis = {
+            [HEALTH_STATUS.HEALTHY]: '💚',
+            [HEALTH_STATUS.DEGRADED]: '💛',
+            [HEALTH_STATUS.UNHEALTHY]: '🟠',
+            [HEALTH_STATUS.CRITICAL]: '🔴',
+            [HEALTH_STATUS.DEAD]: '⚫'
+        };
+        return emojis[status] || '❓';
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🚨 نظام التنبيهات
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * إنشاء تنبيه
+     */
+    createAlert(organ, status, details = {}) {
+        const alert = {
+            id: `alert_${Date.now()}`,
+            organ,
+            status,
+            details,
+            createdAt: Date.now(),
+            acknowledged: false
+        };
+
+        this.activeAlerts.push(alert);
+        this.emit('alertCreated', alert);
+
+        console.warn(`[HealthMonitor] 🚨 تنبيه: ${organ} في حالة ${status}!`);
+
+        return alert;
+    }
+
+    /**
+     * الإقرار بتنبيه
+     */
+    acknowledgeAlert(alertId) {
+        const alert = this.activeAlerts.find(a => a.id === alertId);
+        if (alert) {
+            alert.acknowledged = true;
+            alert.acknowledgedAt = Date.now();
+        }
+        return alert;
+    }
+
+    /**
+     * الحصول على التنبيهات النشطة
+     */
+    getActiveAlerts() {
+        return this.activeAlerts.filter(a => !a.acknowledged);
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔄 التعافي التلقائي
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * محاولة التعافي
+     */
+    async attemptRecovery(organ) {
+        const health = this.organHealth.get(organ);
+        if (!health) return false;
+
+        health.recoveryAttempts++;
+        console.log(`[HealthMonitor] 🔄 محاولة تعافي ${organ} (المحاولة ${health.recoveryAttempts})`);
+
+        this.emit('recoveryStarted', { organ, attempt: health.recoveryAttempts });
+
+        // 1. تحرير كل الأقفال
+        conflictResolver.releaseAllResources(organ);
+
+        // 2. إعادة تعيين حالة العضو في SharedMind
+        sharedMind.updateOrganState(organ, {
+            status: 'recovering',
+            currentAction: null,
+            progress: 0
+        });
+
+        // 3. مسح سجل الأخطاء الأخير
+        health.errorCount = Math.floor(health.errorCount / 2);
+
+        // 4. انتظار قليل
+        await new Promise(r => setTimeout(r, 2000));
+
+        // 5. فحص النتيجة
+        health.status = HEALTH_STATUS.DEGRADED;
+        health.missedHeartbeats = 0;
+
+        sharedMind.updateOrganState(organ, {
+            status: 'idle',
+            errors: health.errorCount
+        });
+
+        this.emit('recoveryCompleted', { organ, success: true });
+        console.log(`[HealthMonitor] ✅ تعافى ${organ}`);
+
+        return true;
+    }
+
+    /**
+     * إعادة تشغيل عضو (كامل)
+     */
+    async restartOrgan(organ) {
+        const health = this.organHealth.get(organ);
+        if (!health) return false;
+
+        console.log(`[HealthMonitor] 🔄 إعادة تشغيل ${organ}...`);
+
+        // إعادة تهيئة كاملة
+        this.organHealth.set(organ, {
+            status: HEALTH_STATUS.HEALTHY,
+            lastCheck: Date.now(),
+            lastActive: Date.now(),
+            errorCount: 0,
+            successCount: 0,
+            totalTasks: 0,
+            avgResponseTime: 0,
+            missedHeartbeats: 0,
+            recoveryAttempts: 0
+        });
+
+        this.performanceStats.set(organ, {
+            responseTimes: [],
+            errors: [],
+            successes: []
+        });
+
+        conflictResolver.releaseAllResources(organ);
+
+        sharedMind.updateOrganState(organ, {
+            status: 'idle',
+            currentAction: null,
+            progress: 0,
+            errors: 0
+        });
+
+        this.emit('organRestarted', { organ });
+        console.log(`[HealthMonitor] ✅ تم إعادة تشغيل ${organ}`);
+
+        return true;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📊 التقارير والإحصائيات
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * الحصول على صحة عضو
+     */
+    getOrganHealth(organ) {
+        return this.organHealth.get(organ);
+    }
+
+    /**
+     * الحصول على صحة كل الأعضاء
+     */
+    getAllHealth() {
+        const health = {};
+        this.organHealth.forEach((h, organ) => {
+            health[organ] = { ...h };
+        });
+        return health;
+    }
+
+    /**
+     * الحصول على الأعضاء السليمين
+     */
+    getHealthyOrgans() {
+        const healthy = [];
+        this.organHealth.forEach((h, organ) => {
+            if (h.status === HEALTH_STATUS.HEALTHY || h.status === HEALTH_STATUS.DEGRADED) {
+                healthy.push(organ);
+            }
+        });
+        return healthy;
+    }
+
+    /**
+     * الحصول على الأعضاء المريضين
+     */
+    getUnhealthyOrgans() {
+        const unhealthy = [];
+        this.organHealth.forEach((h, organ) => {
+            if (h.status === HEALTH_STATUS.UNHEALTHY ||
+                h.status === HEALTH_STATUS.CRITICAL ||
+                h.status === HEALTH_STATUS.DEAD) {
+                unhealthy.push({ organ, status: h.status });
+            }
+        });
+        return unhealthy;
+    }
+
+    /**
+     * الحصول على ملخص الصحة العامة
+     */
+    getSystemHealth() {
+        let healthy = 0, degraded = 0, unhealthy = 0, critical = 0;
+
+        this.organHealth.forEach(h => {
+            switch (h.status) {
+                case HEALTH_STATUS.HEALTHY: healthy++; break;
+                case HEALTH_STATUS.DEGRADED: degraded++; break;
+                case HEALTH_STATUS.UNHEALTHY: unhealthy++; break;
+                case HEALTH_STATUS.CRITICAL:
+                case HEALTH_STATUS.DEAD: critical++; break;
+            }
+        });
+
+        const total = this.organHealth.size;
+        const healthScore = ((healthy * 100) + (degraded * 70) + (unhealthy * 30)) / total;
+
+        let overallStatus;
+        if (critical > 0) overallStatus = HEALTH_STATUS.CRITICAL;
+        else if (unhealthy > 2) overallStatus = HEALTH_STATUS.UNHEALTHY;
+        else if (degraded > 3) overallStatus = HEALTH_STATUS.DEGRADED;
+        else overallStatus = HEALTH_STATUS.HEALTHY;
+
+        return {
+            overallStatus,
+            healthScore: Math.round(healthScore),
+            breakdown: { healthy, degraded, unhealthy, critical },
+            totalOrgans: total,
+            activeAlerts: this.getActiveAlerts().length
+        };
+    }
+
+    /**
+     * الحصول على تقرير الأداء
+     */
+    getPerformanceReport() {
+        const report = {};
+
+        this.performanceStats.forEach((stats, organ) => {
+            const recentErrors = stats.errors.slice(-10);
+            const recentSuccesses = stats.successes.slice(-10);
+            const recentTimes = stats.responseTimes.slice(-10);
+
+            report[organ] = {
+                recentErrorRate: recentErrors.length / (recentErrors.length + recentSuccesses.length) || 0,
+                avgResponseTime: recentTimes.length > 0
+                    ? Math.round(recentTimes.reduce((a, b) => a + b, 0) / recentTimes.length)
+                    : 0,
+                lastError: recentErrors[recentErrors.length - 1] || null,
+                lastSuccess: recentSuccesses[recentSuccesses.length - 1] || null
+            };
+        });
+
+        return report;
+    }
+
+    /**
+     * مسح كل شيء
+     */
+    clear() {
+        this.initOrganHealth();
+        this.heartbeats.clear();
+        this.activeAlerts = [];
+
+        // إيقاف المؤقتات
+        Object.values(this.timers).forEach(timer => clearInterval(timer));
+        this.timers = {};
+
+        this.emit('cleared');
+        console.log('[HealthMonitor] 🧹 تم مسح كل البيانات');
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+const healthMonitor = new HealthMonitor();
+
+export { HealthMonitor, HEALTH_STATUS, HEALTH_THRESHOLDS, healthMonitor };
+export default healthMonitor;

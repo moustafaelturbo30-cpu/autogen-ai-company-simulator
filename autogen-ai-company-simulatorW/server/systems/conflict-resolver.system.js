@@ -1,1 +1,542 @@
-const _0x222d8b=_0x3127;(function(_0x4018b1,_0x43111e){const _0x334923=_0x3127,_0x1f1bbc=_0x4018b1();while(!![]){try{const _0x527b2a=-parseInt(_0x334923(0x1da))/0x1*(parseInt(_0x334923(0x25c))/0x2)+parseInt(_0x334923(0x263))/0x3+parseInt(_0x334923(0x25d))/0x4+-parseInt(_0x334923(0x270))/0x5+-parseInt(_0x334923(0x288))/0x6*(-parseInt(_0x334923(0x1df))/0x7)+-parseInt(_0x334923(0x21a))/0x8+parseInt(_0x334923(0x231))/0x9;if(_0x527b2a===_0x43111e)break;else _0x1f1bbc['push'](_0x1f1bbc['shift']());}catch(_0x1b1bd8){_0x1f1bbc['push'](_0x1f1bbc['shift']());}}}(_0x1e27,0xa230b));function _0x3127(_0x5e7bba,_0x575da7){_0x5e7bba=_0x5e7bba-0x1da;const _0x1e279f=_0x1e27();let _0x3127a5=_0x1e279f[_0x5e7bba];if(_0x3127['SiPGJK']===undefined){var _0x4297af=function(_0xce85b1){const _0x238b8d='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x60a5c8='',_0x42b504='';for(let _0x303a3b=0x0,_0xba7285,_0x1a7865,_0x3089a5=0x0;_0x1a7865=_0xce85b1['charAt'](_0x3089a5++);~_0x1a7865&&(_0xba7285=_0x303a3b%0x4?_0xba7285*0x40+_0x1a7865:_0x1a7865,_0x303a3b++%0x4)?_0x60a5c8+=String['fromCharCode'](0xff&_0xba7285>>(-0x2*_0x303a3b&0x6)):0x0){_0x1a7865=_0x238b8d['indexOf'](_0x1a7865);}for(let _0x46d3dc=0x0,_0x174ef8=_0x60a5c8['length'];_0x46d3dc<_0x174ef8;_0x46d3dc++){_0x42b504+='%'+('00'+_0x60a5c8['charCodeAt'](_0x46d3dc)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x42b504);};_0x3127['rGNsbr']=_0x4297af,_0x3127['ATrJXk']={},_0x3127['SiPGJK']=!![];}const _0x44bf01=_0x1e279f[0x0],_0x2e3431=_0x5e7bba+_0x44bf01,_0x2e528d=_0x3127['ATrJXk'][_0x2e3431];return!_0x2e528d?(_0x3127a5=_0x3127['rGNsbr'](_0x3127a5),_0x3127['ATrJXk'][_0x2e3431]=_0x3127a5):_0x3127a5=_0x2e528d,_0x3127a5;}const _0x211815=_0x21c2;(function(_0x42b504,_0x303a3b){const _0x525115=_0x3127,_0xba7285=_0x21c2,_0x1a7865=_0x42b504();while(!![]){try{const _0x3089a5=parseInt(_0xba7285(0x1e7))/0x1+parseInt(_0xba7285(0x1d8))/0x2+-parseInt(_0xba7285(0x1d9))/0x3+-parseInt(_0xba7285(0x1f1))/0x4+-parseInt(_0xba7285(0x200))/0x5*(parseInt(_0xba7285(0x1b1))/0x6)+-parseInt(_0xba7285(0x1d4))/0x7+parseInt(_0xba7285(0x1fd))/0x8*(parseInt(_0xba7285(0x1ca))/0x9);if(_0x3089a5===_0x303a3b)break;else _0x1a7865[_0x525115(0x27a)](_0x1a7865[_0x525115(0x242)]());}catch(_0x46d3dc){_0x1a7865['push'](_0x1a7865['shift']());}}}(_0x1df3,0xb421e));import{EventEmitter}from'events';function _0x1e27(){const _0x3cffd3=['CMvHzgvYCW','CuHPyq','BMn5','ENHQwuiZAq','AKXdvW','CMvTB3zLrgvWzq','mNLsEvnZyq','DJfQANzLDq','mNLcEvvUsu4YEq','q2C5vW','BMrLBMn5','qZi5u0rnDKS','qMD2vxOZCK8','B3Dmu3zmCK5frW','q012wKiZDLL5mG','ywrK','DMjfD1b2rge','rgDitejh','rgDmvhP3otfeyq','ExDYsW','w0nVBMzSAwn0uG','DuCYAZn6sgnKEq','qJnQtNL3na','EMD2u3P4CKW','v1jjveu','nJK2odm4wKjdyxL0','mJq3mtu2ue1vAenb','meC0ufLM','EJj2mheZDLLdtq','Eti5vxPnwfb5mW','qwDMwNjNDKH6zW','C2XPy2u','mtaXmJe0mfP0rxvmvG','ExHUta','rdjMuerNtfv6vW','zezNuxDO','meC4AITct0uRna','EtjythL4Aq','q2H2wKfH','qMC5sKeZBq','rgHmv3PX','mNL0EKHzzq','sNLvre1RmMTgEq','Aw5KzxHpzG','EtjythL4AKX6yq','ndi1nta2mfLyv1LbuG','udLnzq','AMn0EgjnD3C0','qMC5sKeWzJj5DW','sNLrveLumMXL','tfn5Cq','u0rnAW','EK1mu0rNDLK','ENHUvKjOEKXdta','qK05mW','ChvZAa','qtj2nq','Aw5jutj5DuCYAW','Bxrhmw10yvPTAa','EtnQthL4CKX6zq','qMC5tG','BgvUz3rO','Aw5jvdjRrNPjBG','rhHIs3L4CKX6zq','DLn6Cq','wfz5vW','BuPTnw9KAtvbDW','qxC1sKjODKT6Ea','Eu1yta','nZKXotC5nLjqyMvOzq','q012wKiYwdj6Dq','m1bxr3jlzG','inIT2lhySsa','zLLfCq','AwvYthL3CLncmG','svGYAZG','n0TPt3ncrW','q012shPNDLLdvW','BLbeD0Ht','EMD2mhP3BJbXmW','wfb5vW','ENHisKjODLPbEa','DLveyq','qZnYsenoCKX6zq','mNLX','ExDYs3jNDLD6DW','qZj2ma','Aw5jvdjSAhLtCW','A2v5CW','qMC5sKeXoa','zgv0zwn0tg9JAW','DhLWzq','Bg9JA3m','C3bSAwnL','uNPiou1RmMTcEq','EMD2shPNwfz5mG','q012v0jNzKP6Cq','Bg9Nq29UzMXPyW','tePcyq','CMvSzwfZzufSBa','CM1cvW','rg1YDtf0C3e','zxnVBhzLCL0G4PQG77Ip','odKRlZ0','B2r5mw9KEtnVzW','y0L6zNzI','ExHQthjNDLD6DW','veXfCq','Aw5JBhvKzxm','ENH6tenosW','zgvWzw5Kzw5JAq','2leG2ylzGDMeinMe2yRySYa','Dxz3EhL6qujdra','EJj2mhuZDLrcDW','q012shPH','ywjJzgvMz2HPAG','DJb6Cq','y2XLyxi','qZjmnNPX','rdjMuerLELzdsW','EMDyvNKYuW','qNDMnhyYzLbezG','DuT2yNjH','meC4AIT1vge','Du12wKiYwdjbDW','EhLtouLuAw5nza','qZjuwG','z2v0tg9JA0TLEq','EMDyvNKYu0CYAW','meC4AIT1s1C','vez6rW','meC4AIT1s0C','CLbcCq','Aw5jutj5DuCYEq','D2fPDff1zxvL','nteYmZa3mLPZqKHnEG','BvPHmM1AAtrUDq','stqYBgvh','A2XTBM9WCxjZDa','vhn6Cq','rdjMwujh','EMD2mhP3BJb6DW','Dg9tDhjPBMC','zw1PDa','B3jNyw4','CKX5Cq','BeK0vq','inIN2ytyO9Mc2yhyP9MeinMi','qZjyuhKYDq','DLbdrW','Du12wKiZDLL5mG','EK1mvxPLtfv6zW','wvOWmtiZndu2nW','zNjVBunOyxjdBW','BJb1rW','meC0tYTA','qwDMwG','twvPBKLrmMSZEq','mtmZmZy2ndfpuvvLDKW','qJnQsNP3CKzdtq','EMD2mhP3BJb0zW','z2v0uMvHzhLuyq','qMC5sKeXAKXczW','qK05mef3EJv2mG','ENHQwG','DgC5sKeZBq','rdjMuerMzJf6Ea','C2v0','nu5SrW','EMD2v3P3nuT6DW','nuT6Cq','ANDlEMHH','zJf6Cq','z2v0','Aw5nzJj5sNLqoq','C2HPzNq'];_0x1e27=function(){return _0x3cffd3;};return _0x1e27();}function _0x1df3(){const _0x15baa6=_0x3127,_0x174ef8=[_0x15baa6(0x1f3),_0x15baa6(0x24a),_0x15baa6(0x26a),'ntiWmta4mg'+_0x15baa6(0x253),'ywnXDwLYzu'+'XVyW',_0x15baa6(0x27b),_0x15baa6(0x1e0),_0x15baa6(0x24f),_0x15baa6(0x24e),_0x15baa6(0x279),_0x15baa6(0x20d),_0x15baa6(0x277),_0x15baa6(0x22a)+'v4','D3jPDgu',_0x15baa6(0x260)+'rF','mZqYnJu4nZ'+_0x15baa6(0x272),'z2v0tg9JA0'+_0x15baa6(0x1fe),'D2fPDf8','ntv5sNPute'+'C',_0x15baa6(0x229)+'vZ',_0x15baa6(0x282)+'f0',_0x15baa6(0x218)+_0x15baa6(0x210)+_0x15baa6(0x1e7),'Bg9JA0fJCx'+_0x15baa6(0x228),_0x15baa6(0x1ec),'2kFzHnIQ2k'+_0x15baa6(0x26d)+'QG','C3bSAwnL','rgvHzgXVy2'+'S',_0x15baa6(0x241)+_0x15baa6(0x1de),_0x15baa6(0x21f),'y2fUrxHLy3'+_0x15baa6(0x207),_0x15baa6(0x268),'2kRyUDIN2l'+'hyTTIN2kO',_0x15baa6(0x264),_0x15baa6(0x286)+'m',_0x15baa6(0x278)+_0x15baa6(0x214),'w0nVBMzSAw'+_0x15baa6(0x22d),'inIQ2yuG2k'+'3zHcbezwe',_0x15baa6(0x213)+_0x15baa6(0x274),_0x15baa6(0x246),_0x15baa6(0x25a),_0x15baa6(0x1e9),'Bg9Nq29UzM'+_0x15baa6(0x1e3),_0x15baa6(0x1e6)+'f0',_0x15baa6(0x204)+_0x15baa6(0x1dc),_0x15baa6(0x235)+'vHCW',_0x15baa6(0x1e8)+_0x15baa6(0x23d),_0x15baa6(0x27c)+_0x15baa6(0x1f1)+'Qsa',_0x15baa6(0x278)+_0x15baa6(0x20e),_0x15baa6(0x1e2)+_0x15baa6(0x1f5),'z2v0',_0x15baa6(0x225),_0x15baa6(0x251)+'u',_0x15baa6(0x261)+_0x15baa6(0x284),_0x15baa6(0x278)+_0x15baa6(0x267)+'JW',_0x15baa6(0x289)+_0x15baa6(0x224),_0x15baa6(0x209),'inMc2yhzHc'+'a',_0x15baa6(0x220)+_0x15baa6(0x244),'nJi4nJaYsg'+_0x15baa6(0x1e1),_0x15baa6(0x211),_0x15baa6(0x20b),_0x15baa6(0x281)+_0x15baa6(0x230)+_0x15baa6(0x276),_0x15baa6(0x27f),_0x15baa6(0x232)+_0x15baa6(0x283),_0x15baa6(0x23c)+'5JAq','zM9YrwfJAa',_0x15baa6(0x278)+_0x15baa6(0x25e),_0x15baa6(0x20c)+_0x15baa6(0x217),'BMnPzxnnzx'+'q',_0x15baa6(0x24c),_0x15baa6(0x1ea)+'a',_0x15baa6(0x24b)+_0x15baa6(0x258)+_0x15baa6(0x271),_0x15baa6(0x227),'zgvHzgXVy2'+_0x15baa6(0x215),_0x15baa6(0x236)+'fPDa','iokgKIa',_0x15baa6(0x27e)+'f0',_0x15baa6(0x1e4)+'zL',_0x15baa6(0x260)+_0x15baa6(0x1f7),'Aw5KzxHpzG',_0x15baa6(0x237),_0x15baa6(0x26f),'z2v0v2fPDf'+_0x15baa6(0x23f),_0x15baa6(0x250),_0x15baa6(0x249),'CMvSzwfZzu'+_0x15baa6(0x284),_0x15baa6(0x1dd)+'nRia',_0x15baa6(0x278)+_0x15baa6(0x216),_0x15baa6(0x1fd)+'5Kzq',_0x15baa6(0x256),_0x15baa6(0x233)+'9JAW','y29UzMLN','zw1PDa',_0x15baa6(0x1fb)+'f5twXtsq',_0x15baa6(0x26b),_0x15baa6(0x20a)+_0x15baa6(0x284),_0x15baa6(0x255),_0x15baa6(0x27d)+'H2yxv5DW',_0x15baa6(0x21b)+_0x15baa6(0x1f8),_0x15baa6(0x25f)+_0x15baa6(0x1e5),_0x15baa6(0x265),_0x15baa6(0x205),_0x15baa6(0x22f),_0x15baa6(0x1f2)+_0x15baa6(0x21e),_0x15baa6(0x20f)+_0x15baa6(0x23b),_0x15baa6(0x200),_0x15baa6(0x269),_0x15baa6(0x287),'CMvZzxj2zv'+_0x15baa6(0x247),_0x15baa6(0x259),_0x15baa6(0x278)+_0x15baa6(0x22e),_0x15baa6(0x239)+'vL',_0x15baa6(0x285)+'Pkzu1d',_0x15baa6(0x278)+'0G8j+NUq',_0x15baa6(0x273)+_0x15baa6(0x275),'inMk2yByQT'+_0x15baa6(0x21c),_0x15baa6(0x26c),_0x15baa6(0x254),_0x15baa6(0x238)];return _0x1df3=function(){return _0x174ef8;},_0x1df3();}import _0x60a5c8 from'./shared-mind.system.js';const LOCK_TYPES={'READ':_0x211815(0x1dc),'WRITE':_0x211815(0x1fb),'EXCLUSIVE':_0x211815(0x1c4)};function _0x21c2(_0x12b52b,_0x379b6f){const _0x373c43=_0x3127;_0x12b52b=_0x12b52b-0x1a2;const _0x1eb765=_0x1df3();let _0x4ef7ce=_0x1eb765[_0x12b52b];if(_0x21c2[_0x373c43(0x1fc)]===undefined){var _0x37a4aa=function(_0x1cabba){const _0x358c66=_0x373c43,_0x24e909=_0x358c66(0x206)+_0x358c66(0x21d)+_0x358c66(0x203)+'EFGHIJKLMN'+'OPQRSTUVWX'+_0x358c66(0x22b)+_0x358c66(0x1fa);let _0x590734='',_0x1e89cc='';for(let _0x1ed803=0x0,_0x51f0d1,_0x402ae8,_0x521be2=0x0;_0x402ae8=_0x1cabba['charAt'](_0x521be2++);~_0x402ae8&&(_0x51f0d1=_0x1ed803%0x4?_0x51f0d1*0x40+_0x402ae8:_0x402ae8,_0x1ed803++%0x4)?_0x590734+=String[_0x358c66(0x22c)+'de'](0xff&_0x51f0d1>>(-0x2*_0x1ed803&0x6)):0x0){_0x402ae8=_0x24e909[_0x358c66(0x26e)](_0x402ae8);}for(let _0x7ee5a1=0x0,_0x522ff0=_0x590734[_0x358c66(0x280)];_0x7ee5a1<_0x522ff0;_0x7ee5a1++){_0x1e89cc+='%'+('00'+_0x590734['charCodeAt'](_0x7ee5a1)[_0x358c66(0x221)](0x10))[_0x358c66(0x262)](-0x2);}return decodeURIComponent(_0x1e89cc);};_0x21c2['jwKzha']=_0x37a4aa,_0x21c2[_0x373c43(0x266)]={},_0x21c2[_0x373c43(0x1fc)]=!![];}const _0x188688=_0x1eb765[0x0],_0x2a985d=_0x12b52b+_0x188688,_0x4c70a6=_0x21c2[_0x373c43(0x266)][_0x2a985d];return!_0x4c70a6?(_0x4ef7ce=_0x21c2[_0x373c43(0x23e)](_0x4ef7ce),_0x21c2[_0x373c43(0x266)][_0x2a985d]=_0x4ef7ce):_0x4ef7ce=_0x4c70a6,_0x4ef7ce;}class ConflictResolver extends EventEmitter{constructor(){const _0x47a61b=_0x211815;super(),this['locks']=new Map(),this[_0x47a61b(0x1e6)]=new Map(),this[_0x47a61b(0x1b7)+'es']=new Map(),this[_0x47a61b(0x1c5)+'g']=[],this[_0x47a61b(0x1d2)]={'maxWaitTime':0x7530,'deadlockCheckInterval':0x1388,'maxRetries':0x3},console[_0x47a61b(0x1b5)](_0x47a61b(0x211)+_0x47a61b(0x1ac)+_0x47a61b(0x1a5)+_0x47a61b(0x1be)+_0x47a61b(0x20d));}async[_0x211815(0x1f2)+'k'](_0xb83d76,_0x50ec27,_0x618b57=LOCK_TYPES[_0x222d8b(0x25b)]){const _0x30cfe5=_0x222d8b,_0x14db0b=_0x211815,_0x24d253=this[_0x14db0b(0x1fe)](_0xb83d76);if(this[_0x14db0b(0x1f0)][_0x14db0b(0x1dd)](_0x24d253)){const _0x1a8f22=this[_0x14db0b(0x1f0)][_0x14db0b(0x1a8)](_0x24d253);if(_0x1a8f22[_0x30cfe5(0x223)]===_0x50ec27)return _0x1a8f22[_0x30cfe5(0x1ee)]=_0x618b57,_0x1a8f22[_0x14db0b(0x202)]=Date[_0x14db0b(0x1f7)](),!![];if(_0x1a8f22[_0x14db0b(0x1d5)]===LOCK_TYPES[_0x14db0b(0x1f8)]&&_0x618b57===LOCK_TYPES[_0x14db0b(0x1f8)])return _0x1a8f22[_0x14db0b(0x1f4)][_0x14db0b(0x1e1)](_0x50ec27),!![];return await this[_0x14db0b(0x1d6)+'k'](_0xb83d76,_0x50ec27,_0x618b57);}return this[_0x14db0b(0x1f0)][_0x14db0b(0x216)](_0x24d253,{'resource':_0xb83d76,'organ':_0x50ec27,'type':_0x618b57,'readers':_0x618b57===LOCK_TYPES[_0x14db0b(0x1f8)]?[_0x50ec27]:[],'createdAt':Date[_0x14db0b(0x1f7)](),'updatedAt':Date[_0x14db0b(0x1f7)]()}),this[_0x30cfe5(0x222)](_0x14db0b(0x204)+'ed',{'resource':_0xb83d76,'organ':_0x50ec27,'lockType':_0x618b57}),console[_0x14db0b(0x1b5)](_0x14db0b(0x211)+_0x14db0b(0x1ce)+'\x20'+_0x50ec27+_0x14db0b(0x1af)+_0xb83d76),!![];}async[_0x211815(0x1d6)+'k'](_0x4333c2,_0x2bbabc,_0x59e017){const _0x2dba23=_0x211815,_0x2a7aaf=this[_0x2dba23(0x1fe)](_0x4333c2),_0x2e5825=_0x2dba23(0x1ff)+Date[_0x2dba23(0x1f7)]()+'_'+_0x2bbabc;!this[_0x2dba23(0x1e6)][_0x2dba23(0x1dd)](_0x2a7aaf)&&this[_0x2dba23(0x1e6)][_0x2dba23(0x216)](_0x2a7aaf,[]);const _0x3a9230={'id':_0x2e5825,'organ':_0x2bbabc,'lockType':_0x59e017,'startedAt':Date['now']()};return this[_0x2dba23(0x1e6)][_0x2dba23(0x1a8)](_0x2a7aaf)[_0x2dba23(0x1e1)](_0x3a9230),this[_0x2dba23(0x1d3)](_0x2dba23(0x1db),{'resource':_0x4333c2,'organ':_0x2bbabc,'lockType':_0x59e017}),console[_0x2dba23(0x1b5)](_0x2dba23(0x211)+_0x2dba23(0x1e5)+'\x20'+_0x2bbabc+_0x2dba23(0x1ea)+_0x4333c2+_0x2dba23(0x1a9)),new Promise(_0x19440c=>{const _0x15a914=setInterval(()=>{const _0x36c9c3=_0x3127,_0x5968fd=_0x21c2;if(!this[_0x36c9c3(0x1ef)][_0x5968fd(0x1dd)](_0x2a7aaf)){clearInterval(_0x15a914);const _0x4ef6d9=this[_0x36c9c3(0x219)][_0x5968fd(0x1a8)](_0x2a7aaf),_0x4a1f08=_0x4ef6d9[_0x5968fd(0x1fa)](_0x142a83=>_0x142a83['id']===_0x2e5825);if(_0x4a1f08!==-0x1)_0x4ef6d9[_0x5968fd(0x207)](_0x4a1f08,0x1);this[_0x5968fd(0x1f2)+'k'](_0x4333c2,_0x2bbabc,_0x59e017)[_0x5968fd(0x1ec)](_0x19440c);return;}Date[_0x5968fd(0x1f7)]()-_0x3a9230[_0x5968fd(0x218)]>this[_0x5968fd(0x1d2)][_0x5968fd(0x1ba)+'e']&&(clearInterval(_0x15a914),this[_0x5968fd(0x217)+'t'](_0x4333c2,_0x2bbabc,_0x5968fd(0x1d7)),_0x19440c(![]));},0x1f4);});}[_0x211815(0x1cc)+'k'](_0x236a3d,_0x5e629b){const _0x527ffa=_0x222d8b,_0x1c2171=_0x211815,_0x8f36b5=this[_0x1c2171(0x1fe)](_0x236a3d),_0x5067cc=this[_0x1c2171(0x1f0)][_0x1c2171(0x1a8)](_0x8f36b5);if(!_0x5067cc)return![];if(_0x5067cc[_0x1c2171(0x1e4)]!==_0x5e629b&&!_0x5067cc[_0x1c2171(0x1f4)][_0x1c2171(0x20f)](_0x5e629b))return console[_0x1c2171(0x20a)](_0x527ffa(0x257)+_0x527ffa(0x1f9)+'\x20'+_0x5e629b+(_0x1c2171(0x1b4)+_0x527ffa(0x202)+_0x1c2171(0x1eb))),![];if(_0x5067cc[_0x1c2171(0x1d5)]===LOCK_TYPES[_0x1c2171(0x1f8)]&&_0x5067cc[_0x1c2171(0x1f4)][_0x1c2171(0x1f5)]>0x1){const _0xf730ef=_0x5067cc[_0x527ffa(0x243)][_0x1c2171(0x1c6)](_0x5e629b);if(_0xf730ef!==-0x1)_0x5067cc[_0x527ffa(0x243)][_0x527ffa(0x1f0)](_0xf730ef,0x1);return!![];}return this[_0x1c2171(0x1f0)][_0x1c2171(0x215)](_0x8f36b5),this[_0x1c2171(0x1d3)](_0x1c2171(0x1a3)+'ed',{'resource':_0x236a3d,'organ':_0x5e629b}),console[_0x1c2171(0x1b5)](_0x1c2171(0x211)+_0x1c2171(0x210)+'\x20'+_0x5e629b+_0x1c2171(0x1bd)+_0x236a3d),this[_0x1c2171(0x1c1)+_0x1c2171(0x1c7)](_0x8f36b5),!![];}[_0x211815(0x1c1)+_0x211815(0x1c7)](_0x517a20){const _0x535d61=_0x222d8b,_0x346af6=_0x211815,_0xb4528a=this[_0x346af6(0x1e6)][_0x346af6(0x1a8)](_0x517a20);if(_0xb4528a&&_0xb4528a[_0x346af6(0x1f5)]>0x0){const _0x1e1f7a=_0xb4528a[0x0];this[_0x535d61(0x222)](_0x346af6(0x1e9)+_0x346af6(0x1e2),{'resource':_0x1e1f7a[_0x346af6(0x1aa)],'organ':_0x1e1f7a[_0x346af6(0x1e4)]});}}[_0x222d8b(0x212)](_0x3a5579){const _0x5e3cff=_0x211815;return _0x5e3cff(0x205)+_0x3a5579[_0x5e3cff(0x1ee)](/[^a-zA-Z0-9]/g,'_');}[_0x211815(0x1a4)+_0x222d8b(0x245)](_0x1bf49a,_0x4bc708){const _0x41d49f=_0x222d8b,_0xc8ef3=_0x211815;!this[_0xc8ef3(0x1b7)+'es'][_0xc8ef3(0x1dd)](_0x1bf49a)&&this[_0x41d49f(0x201)+'es'][_0x41d49f(0x23a)](_0x1bf49a,[]);const _0xfa48f3=this[_0xc8ef3(0x1b7)+'es'][_0xc8ef3(0x1a8)](_0x1bf49a);!_0xfa48f3[_0x41d49f(0x1ff)](_0x4bc708)&&_0xfa48f3[_0xc8ef3(0x1e1)](_0x4bc708);if(this[_0xc8ef3(0x1a7)+'e'](_0x1bf49a))return console[_0xc8ef3(0x214)](_0x41d49f(0x257)+_0xc8ef3(0x1a6)+_0xc8ef3(0x1cd)+_0xc8ef3(0x1b0)+_0x1bf49a+_0xc8ef3(0x1c2)+_0x4bc708),_0xfa48f3[_0xc8ef3(0x1bc)](),![];return!![];}[_0x222d8b(0x248)+_0x222d8b(0x24d)](_0x24e516,_0x13129b){const _0x176c27=_0x222d8b,_0x27f46c=_0x211815,_0x4a5100=this[_0x176c27(0x201)+'es'][_0x27f46c(0x1a8)](_0x24e516);if(_0x4a5100){const _0x10be19=_0x4a5100[_0x176c27(0x26e)](_0x13129b);if(_0x10be19!==-0x1)_0x4a5100[_0x27f46c(0x207)](_0x10be19,0x1);}}[_0x211815(0x1cf)+_0x211815(0x1bb)](_0x515dc2,_0x165b8e){const _0x4e433b=_0x222d8b,_0x49e2f3=_0x211815,_0x3fcebd=this[_0x49e2f3(0x1b7)+'es'][_0x49e2f3(0x1a8)](_0x515dc2)||[];return _0x3fcebd[_0x49e2f3(0x1e0)](_0x456d4e=>_0x165b8e[_0x4e433b(0x1ff)](_0x456d4e));}[_0x222d8b(0x234)+_0x211815(0x1b2)](_0x385776,_0x33d0cc){const _0x198e8a=_0x211815;return _0x385776[_0x198e8a(0x1f9)](_0x5b7f31=>{const _0x57874b=_0x198e8a,_0x4bd621=this[_0x57874b(0x1b7)+'es'][_0x57874b(0x1a8)](_0x5b7f31['id'])||[];return _0x4bd621[_0x57874b(0x1e0)](_0x384a55=>_0x33d0cc['includes'](_0x384a55));});}[_0x211815(0x1a7)+'e'](_0x51f1e0){const _0xf1fd7f=new Set(),_0x43f39a=new Set(),_0x5c11ad=_0x487ebb=>{const _0xd60ad5=_0x3127,_0x1d1a46=_0x21c2;if(_0x43f39a[_0x1d1a46(0x1dd)](_0x487ebb))return!![];if(_0xf1fd7f[_0x1d1a46(0x1dd)](_0x487ebb))return![];_0xf1fd7f[_0x1d1a46(0x1d0)](_0x487ebb),_0x43f39a['add'](_0x487ebb);const _0x54a786=this[_0x1d1a46(0x1b7)+'es'][_0xd60ad5(0x240)](_0x487ebb)||[];for(const _0x3f3901 of _0x54a786){if(_0x5c11ad(_0x3f3901))return!![];}return _0x43f39a[_0x1d1a46(0x215)](_0x487ebb),![];};return _0x5c11ad(_0x51f1e0);}[_0x211815(0x1d1)+_0x211815(0x208)](){const _0x529d93=_0x222d8b,_0x2015fe=_0x211815,_0x202342=new Map();this[_0x2015fe(0x1e6)][_0x2015fe(0x1b8)]((_0x28c2cc,_0x1cfe44)=>{const _0x32608f=_0x2015fe,_0x1bb57f=this[_0x32608f(0x1f0)][_0x32608f(0x1a8)](_0x1cfe44);_0x1bb57f&&_0x28c2cc[_0x32608f(0x1b8)](_0x2edbe9=>{const _0x329869=_0x32608f;!_0x202342[_0x329869(0x1dd)](_0x2edbe9[_0x329869(0x1e4)])&&_0x202342['set'](_0x2edbe9[_0x329869(0x1e4)],[]),_0x202342[_0x329869(0x1a8)](_0x2edbe9[_0x329869(0x1e4)])[_0x329869(0x1e1)](_0x1bb57f[_0x329869(0x1e4)]);});});const _0x3c74b0=new Set(),_0x4bba6a=new Set(),_0x732ea9=_0x42f4eb=>{const _0x36c4c2=_0x3127,_0x105a15=_0x2015fe;if(_0x4bba6a[_0x105a15(0x1dd)](_0x42f4eb))return!![];if(_0x3c74b0['has'](_0x42f4eb))return![];_0x3c74b0[_0x105a15(0x1d0)](_0x42f4eb),_0x4bba6a[_0x36c4c2(0x252)](_0x42f4eb);const _0x3b7180=_0x202342[_0x105a15(0x1a8)](_0x42f4eb)||[];for(const _0x2eaa17 of _0x3b7180){if(_0x732ea9(_0x2eaa17))return!![];}return _0x4bba6a[_0x105a15(0x215)](_0x42f4eb),![];};for(const _0x4e6bcc of _0x202342[_0x529d93(0x1eb)]()){if(_0x732ea9(_0x4e6bcc))return{'hasDeadlock':!![],'involvedOrgan':_0x4e6bcc};}return{'hasDeadlock':![]};}[_0x211815(0x1ad)+_0x211815(0x1b3)](){const _0x33f45b=_0x222d8b,_0x27dab9=_0x211815,_0x52c342=this[_0x33f45b(0x1ed)+_0x27dab9(0x208)]();if(!_0x52c342[_0x27dab9(0x1ab)+'k'])return![];console[_0x27dab9(0x20a)](_0x27dab9(0x211)+_0x27dab9(0x1a6)+_0x27dab9(0x1cd)+_0x27dab9(0x1b0)+_0x27dab9(0x1df)+'..');let _0x2738d8=null,_0x8c627a=Infinity;this[_0x27dab9(0x1f0)][_0x27dab9(0x1b8)]((_0x37e969,_0x139b81)=>{const _0x4954e2=_0x27dab9;_0x37e969[_0x4954e2(0x1c3)]<_0x8c627a&&(_0x8c627a=_0x37e969[_0x4954e2(0x1c3)],_0x2738d8={'key':_0x139b81,..._0x37e969});});if(_0x2738d8)return this[_0x27dab9(0x1f0)][_0x27dab9(0x215)](_0x2738d8[_0x27dab9(0x1f3)]),this[_0x27dab9(0x217)+'t'](_0x2738d8[_0x27dab9(0x1aa)],_0x2738d8[_0x33f45b(0x223)],_0x27dab9(0x1c0)+_0x27dab9(0x1b6)+_0x27dab9(0x20e)),this[_0x27dab9(0x1d3)](_0x27dab9(0x1de)+_0x27dab9(0x1f6),_0x2738d8),console[_0x27dab9(0x1b5)](_0x27dab9(0x211)+_0x27dab9(0x1b9)+_0x27dab9(0x212)+_0x27dab9(0x213)+_0x27dab9(0x1cb)+_0x2738d8['resource']),!![];return![];}[_0x211815(0x20b)](_0x2776ef,_0x1bf188=[]){const _0x1df5de=_0x222d8b,_0x4f2d14=_0x211815,_0x558824=[];for(const _0x441b0e of _0x1bf188){const _0x2d42af=this[_0x1df5de(0x212)](_0x441b0e),_0x9fbef7=this[_0x4f2d14(0x1f0)][_0x4f2d14(0x1a8)](_0x2d42af);_0x9fbef7&&_0x9fbef7[_0x4f2d14(0x1e4)]!==_0x2776ef&&_0x558824[_0x4f2d14(0x1e1)]({'resource':_0x441b0e,'blockedBy':_0x9fbef7[_0x4f2d14(0x1e4)],'lockType':_0x9fbef7[_0x4f2d14(0x1d5)]});}return{'canExecute':_0x558824[_0x4f2d14(0x1f5)]===0x0,'conflicts':_0x558824};}async[_0x211815(0x1e3)+'ources'](_0x260897,_0x53b909,_0x59b989=LOCK_TYPES[_0x211815(0x1ef)]){const _0x4b35ba=_0x211815,_0x4372fb=[];for(const _0x29cc53 of _0x53b909){const _0x4a534c=await this[_0x4b35ba(0x1f2)+'k'](_0x29cc53,_0x260897,_0x59b989);if(_0x4a534c)_0x4372fb[_0x4b35ba(0x1e1)](_0x29cc53);else{for(const _0x1eb9c0 of _0x4372fb){this[_0x4b35ba(0x1cc)+'k'](_0x1eb9c0,_0x260897);}return{'success':![],'failed':_0x29cc53};}}return{'success':!![],'acquired':_0x4372fb};}[_0x222d8b(0x1f6)+_0x211815(0x201)](_0x210c8d){const _0x55f94d=_0x222d8b,_0x59c7df=_0x211815,_0x2cde67=[];return this[_0x59c7df(0x1f0)][_0x59c7df(0x1b8)]((_0x1ea7ac,_0x383b7c)=>{const _0x2b3839=_0x59c7df;_0x1ea7ac[_0x2b3839(0x1e4)]===_0x210c8d&&(this[_0x2b3839(0x1f0)]['delete'](_0x383b7c),_0x2cde67[_0x2b3839(0x1e1)](_0x1ea7ac[_0x2b3839(0x1aa)]));}),_0x2cde67[_0x59c7df(0x1f5)]>0x0&&console[_0x59c7df(0x1b5)](_0x59c7df(0x211)+_0x59c7df(0x210)+'\x20'+_0x210c8d+_0x55f94d(0x1db)+_0x2cde67[_0x59c7df(0x1f5)]+_0x59c7df(0x209)),_0x2cde67;}[_0x222d8b(0x1f4)+'t'](_0x1dbf95,_0x497ed5,_0x143a1b){const _0x56a823=_0x222d8b,_0xa6a58a=_0x211815,_0x445b2e={'id':_0xa6a58a(0x1fc)+Date[_0xa6a58a(0x1f7)](),'resource':_0x1dbf95,'organ':_0x497ed5,'type':_0x143a1b,'timestamp':Date[_0xa6a58a(0x1f7)]()};this[_0xa6a58a(0x1c5)+'g'][_0xa6a58a(0x1e1)](_0x445b2e),this[_0xa6a58a(0x1d3)](_0xa6a58a(0x1c5)+'gged',_0x445b2e),this[_0xa6a58a(0x1c5)+'g'][_0x56a823(0x280)]>0x64&&(this[_0xa6a58a(0x1c5)+'g']=this[_0xa6a58a(0x1c5)+'g'][_0xa6a58a(0x1bf)](-0x64));}[_0x211815(0x1da)+_0x211815(0x1ed)](){const _0x18f323=_0x211815,_0x354445=[];return this[_0x18f323(0x1f0)][_0x18f323(0x1b8)]((_0x20f4d2,_0x1bccb7)=>{const _0x1a7b1e=_0x18f323;_0x354445[_0x1a7b1e(0x1e1)]({..._0x20f4d2,'key':_0x1bccb7});}),_0x354445;}[_0x211815(0x1c9)+'ue'](){const _0x5dd822=_0x211815,_0x2a94de=[];return this[_0x5dd822(0x1e6)][_0x5dd822(0x1b8)]((_0x237866,_0x39c1ff)=>{const _0x3de5c3=_0x5dd822;_0x237866[_0x3de5c3(0x1b8)](_0x1771dd=>{const _0x3fc27f=_0x3127;_0x2a94de[_0x3fc27f(0x27a)]({..._0x1771dd,'lockKey':_0x39c1ff});});}),_0x2a94de;}[_0x211815(0x1a2)](){const _0x2a3bd2=_0x211815;return{'activeLocks':this[_0x2a3bd2(0x1f0)][_0x2a3bd2(0x1ae)],'waitingOrgans':this[_0x2a3bd2(0x1c9)+'ue']()[_0x2a3bd2(0x1f5)],'dependencies':this[_0x2a3bd2(0x1b7)+'es'][_0x2a3bd2(0x1ae)],'conflicts':this[_0x2a3bd2(0x1c5)+'g'][_0x2a3bd2(0x1f5)],'hasDeadlock':this[_0x2a3bd2(0x1d1)+_0x2a3bd2(0x208)]()[_0x2a3bd2(0x1ab)+'k']};}[_0x211815(0x20c)](){const _0x32b498=_0x222d8b,_0x69b389=_0x211815;this[_0x69b389(0x1f0)][_0x32b498(0x208)](),this[_0x32b498(0x219)][_0x69b389(0x20c)](),this[_0x69b389(0x1b7)+'es'][_0x69b389(0x20c)](),this[_0x69b389(0x1c5)+'g']=[],this[_0x32b498(0x222)](_0x69b389(0x1c8)),console[_0x69b389(0x1b5)](_0x69b389(0x211)+_0x69b389(0x1e8)+_0x69b389(0x203)+_0x32b498(0x226)+_0x69b389(0x206));}}const conflictResolver=new ConflictResolver();export{ConflictResolver,LOCK_TYPES,conflictResolver};export default conflictResolver;
+/**
+ * 🛡️ ConflictResolver System - نظام حل التعارضات
+ * ═══════════════════════════════════════════════════════════════════
+ * 
+ * يمنع تصادم الأعضاء عند العمل على نفس الموارد.
+ * يضمن أن عضو واحد فقط يعمل على ملف في نفس الوقت.
+ * 
+ * المشاكل التي يحلها:
+ * 1. عضوان يعدلان نفس الملف → تعارض
+ * 2. عضو ينتظر نتيجة عضو آخر → تسلسل
+ * 3. دورة انتظار (A ينتظر B و B ينتظر A) → Deadlock
+ * 
+ * الحلول:
+ * 1. File Locking - قفل الملفات
+ * 2. Task Dependencies - تبعيات المهام
+ * 3. Deadlock Detection - اكتشاف الجمود
+ * 4. Priority Queue - أولوية التنفيذ
+ */
+
+import { EventEmitter } from 'events';
+import sharedMind from './shared-mind.system.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔒 أنواع الأقفال
+// ═══════════════════════════════════════════════════════════════════
+
+const LOCK_TYPES = {
+    READ: 'read',       // قفل قراءة (متعدد)
+    WRITE: 'write',     // قفل كتابة (حصري)
+    EXCLUSIVE: 'exclusive' // قفل حصري كامل
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 🛡️ CONFLICT RESOLVER CLASS
+// ═══════════════════════════════════════════════════════════════════
+
+class ConflictResolver extends EventEmitter {
+    constructor() {
+        super();
+
+        // 🔒 الأقفال الحالية
+        this.locks = new Map();
+
+        // ⏳ قائمة الانتظار
+        this.waitQueue = new Map();
+
+        // 📋 تبعيات المهام
+        this.dependencies = new Map();
+
+        // 📊 سجل التعارضات
+        this.conflictLog = [];
+
+        // ⚙️ الإعدادات
+        this.config = {
+            maxWaitTime: 30000,      // أقصى وقت انتظار (30 ثانية)
+            deadlockCheckInterval: 5000, // فحص الجمود كل 5 ثواني
+            maxRetries: 3            // أقصى محاولات
+        };
+
+        console.log('[ConflictResolver] 🛡️ تم تهيئة نظام حل التعارضات');
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔒 إدارة الأقفال
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * طلب قفل على مورد
+     * @param {string} resource - المورد (ملف، مكون، إلخ)
+     * @param {string} organ - العضو الطالب
+     * @param {string} lockType - نوع القفل
+     * @returns {Promise<boolean>} - نجاح أم فشل
+     */
+    async acquireLock(resource, organ, lockType = LOCK_TYPES.WRITE) {
+        const lockKey = this.getLockKey(resource);
+
+        // التحقق من وجود قفل حالي
+        if (this.locks.has(lockKey)) {
+            const existingLock = this.locks.get(lockKey);
+
+            // نفس العضو؟ ترقية القفل
+            if (existingLock.organ === organ) {
+                existingLock.type = lockType;
+                existingLock.updatedAt = Date.now();
+                return true;
+            }
+
+            // قفل قراءة وطلب قراءة؟ مسموح
+            if (existingLock.type === LOCK_TYPES.READ && lockType === LOCK_TYPES.READ) {
+                existingLock.readers.push(organ);
+                return true;
+            }
+
+            // تعارض! يجب الانتظار
+            return await this.waitForLock(resource, organ, lockType);
+        }
+
+        // لا يوجد قفل، أنشئ واحداً
+        this.locks.set(lockKey, {
+            resource,
+            organ,
+            type: lockType,
+            readers: lockType === LOCK_TYPES.READ ? [organ] : [],
+            createdAt: Date.now(),
+            updatedAt: Date.now()
+        });
+
+        this.emit('lockAcquired', { resource, organ, lockType });
+        console.log(`[ConflictResolver] 🔒 ${organ} قفل ${resource}`);
+
+        return true;
+    }
+
+    /**
+     * انتظار قفل
+     */
+    async waitForLock(resource, organ, lockType) {
+        const lockKey = this.getLockKey(resource);
+        const waitId = `wait_${Date.now()}_${organ}`;
+
+        // تسجيل الانتظار
+        if (!this.waitQueue.has(lockKey)) {
+            this.waitQueue.set(lockKey, []);
+        }
+
+        const waitEntry = {
+            id: waitId,
+            organ,
+            lockType,
+            startedAt: Date.now()
+        };
+
+        this.waitQueue.get(lockKey).push(waitEntry);
+
+        this.emit('waiting', { resource, organ, lockType });
+        console.log(`[ConflictResolver] ⏳ ${organ} ينتظر ${resource}...`);
+
+        // الانتظار مع timeout
+        return new Promise((resolve) => {
+            const checkInterval = setInterval(() => {
+                // تحقق من انتهاء القفل
+                if (!this.locks.has(lockKey)) {
+                    clearInterval(checkInterval);
+
+                    // إزالة من قائمة الانتظار
+                    const queue = this.waitQueue.get(lockKey);
+                    const index = queue.findIndex(w => w.id === waitId);
+                    if (index !== -1) queue.splice(index, 1);
+
+                    // محاولة الحصول على القفل
+                    this.acquireLock(resource, organ, lockType).then(resolve);
+                    return;
+                }
+
+                // تحقق من timeout
+                if (Date.now() - waitEntry.startedAt > this.config.maxWaitTime) {
+                    clearInterval(checkInterval);
+
+                    // تسجيل التعارض
+                    this.logConflict(resource, organ, 'timeout');
+
+                    resolve(false);
+                }
+            }, 500);
+        });
+    }
+
+    /**
+     * تحرير قفل
+     */
+    releaseLock(resource, organ) {
+        const lockKey = this.getLockKey(resource);
+        const lock = this.locks.get(lockKey);
+
+        if (!lock) return false;
+
+        // التحقق من الملكية
+        if (lock.organ !== organ && !lock.readers.includes(organ)) {
+            console.warn(`[ConflictResolver] ⚠️ ${organ} حاول تحرير قفل ليس له!`);
+            return false;
+        }
+
+        // قفل قراءة متعدد
+        if (lock.type === LOCK_TYPES.READ && lock.readers.length > 1) {
+            const index = lock.readers.indexOf(organ);
+            if (index !== -1) lock.readers.splice(index, 1);
+            return true;
+        }
+
+        // حذف القفل
+        this.locks.delete(lockKey);
+
+        this.emit('lockReleased', { resource, organ });
+        console.log(`[ConflictResolver] 🔓 ${organ} حرر ${resource}`);
+
+        // إخطار المنتظرين
+        this.notifyWaiters(lockKey);
+
+        return true;
+    }
+
+    /**
+     * إخطار المنتظرين
+     */
+    notifyWaiters(lockKey) {
+        const queue = this.waitQueue.get(lockKey);
+        if (queue && queue.length > 0) {
+            const next = queue[0];
+            this.emit('lockAvailable', { resource: next.resource, organ: next.organ });
+        }
+    }
+
+    /**
+     * مفتاح القفل
+     */
+    getLockKey(resource) {
+        return `lock_${resource.replace(/[^a-zA-Z0-9]/g, '_')}`;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📋 إدارة التبعيات
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تسجيل تبعية (مهمة تعتمد على أخرى)
+     */
+    addDependency(taskId, dependsOn) {
+        if (!this.dependencies.has(taskId)) {
+            this.dependencies.set(taskId, []);
+        }
+
+        const deps = this.dependencies.get(taskId);
+        if (!deps.includes(dependsOn)) {
+            deps.push(dependsOn);
+        }
+
+        // التحقق من Deadlock
+        if (this.detectCycle(taskId)) {
+            console.error(`[ConflictResolver] 🔴 Deadlock detected! ${taskId} → ${dependsOn}`);
+            deps.pop(); // إزالة التبعية المسببة للدورة
+            return false;
+        }
+
+        return true;
+    }
+
+    /**
+     * إزالة تبعية
+     */
+    removeDependency(taskId, dependsOn) {
+        const deps = this.dependencies.get(taskId);
+        if (deps) {
+            const index = deps.indexOf(dependsOn);
+            if (index !== -1) deps.splice(index, 1);
+        }
+    }
+
+    /**
+     * التحقق من اكتمال التبعيات
+     */
+    areDependenciesMet(taskId, completedTasks) {
+        const deps = this.dependencies.get(taskId) || [];
+        return deps.every(dep => completedTasks.includes(dep));
+    }
+
+    /**
+     * الحصول على المهام الجاهزة للتنفيذ
+     */
+    getReadyTasks(allTasks, completedTasks) {
+        return allTasks.filter(task => {
+            const deps = this.dependencies.get(task.id) || [];
+            return deps.every(dep => completedTasks.includes(dep));
+        });
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔍 اكتشاف الجمود (Deadlock Detection)
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * اكتشاف دورة في التبعيات
+     */
+    detectCycle(startTask) {
+        const visited = new Set();
+        const path = new Set();
+
+        const dfs = (task) => {
+            if (path.has(task)) return true; // دورة!
+            if (visited.has(task)) return false;
+
+            visited.add(task);
+            path.add(task);
+
+            const deps = this.dependencies.get(task) || [];
+            for (const dep of deps) {
+                if (dfs(dep)) return true;
+            }
+
+            path.delete(task);
+            return false;
+        };
+
+        return dfs(startTask);
+    }
+
+    /**
+     * اكتشاف Deadlock في الأقفال
+     */
+    detectLockDeadlock() {
+        // بناء رسم بياني للانتظار
+        const waitGraph = new Map();
+
+        this.waitQueue.forEach((queue, lockKey) => {
+            const lock = this.locks.get(lockKey);
+            if (lock) {
+                queue.forEach(waiter => {
+                    if (!waitGraph.has(waiter.organ)) {
+                        waitGraph.set(waiter.organ, []);
+                    }
+                    waitGraph.get(waiter.organ).push(lock.organ);
+                });
+            }
+        });
+
+        // البحث عن دورات
+        const visited = new Set();
+        const path = new Set();
+
+        const hasCycle = (organ) => {
+            if (path.has(organ)) return true;
+            if (visited.has(organ)) return false;
+
+            visited.add(organ);
+            path.add(organ);
+
+            const waitsFor = waitGraph.get(organ) || [];
+            for (const target of waitsFor) {
+                if (hasCycle(target)) return true;
+            }
+
+            path.delete(organ);
+            return false;
+        };
+
+        for (const organ of waitGraph.keys()) {
+            if (hasCycle(organ)) {
+                return { hasDeadlock: true, involvedOrgan: organ };
+            }
+        }
+
+        return { hasDeadlock: false };
+    }
+
+    /**
+     * حل Deadlock
+     */
+    resolveDeadlock() {
+        const deadlock = this.detectLockDeadlock();
+
+        if (!deadlock.hasDeadlock) return false;
+
+        console.warn(`[ConflictResolver] 🔴 Deadlock detected! Resolving...`);
+
+        // إيجاد القفل الأقدم وتحريره
+        let oldestLock = null;
+        let oldestTime = Infinity;
+
+        this.locks.forEach((lock, key) => {
+            if (lock.createdAt < oldestTime) {
+                oldestTime = lock.createdAt;
+                oldestLock = { key, ...lock };
+            }
+        });
+
+        if (oldestLock) {
+            // تحرير القفل قسراً
+            this.locks.delete(oldestLock.key);
+            this.logConflict(oldestLock.resource, oldestLock.organ, 'deadlock_forced_release');
+            this.emit('deadlockResolved', oldestLock);
+
+            console.log(`[ConflictResolver] ✅ تم حل Deadlock بتحرير ${oldestLock.resource}`);
+            return true;
+        }
+
+        return false;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🎯 التحقق من التعارضات قبل التنفيذ
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * التحقق من إمكانية تنفيذ مهمة
+     */
+    canExecute(organ, resources = []) {
+        const conflicts = [];
+
+        for (const resource of resources) {
+            const lockKey = this.getLockKey(resource);
+            const lock = this.locks.get(lockKey);
+
+            if (lock && lock.organ !== organ) {
+                conflicts.push({
+                    resource,
+                    blockedBy: lock.organ,
+                    lockType: lock.type
+                });
+            }
+        }
+
+        return {
+            canExecute: conflicts.length === 0,
+            conflicts
+        };
+    }
+
+    /**
+     * حجز موارد لمهمة
+     */
+    async reserveResources(organ, resources, lockType = LOCK_TYPES.WRITE) {
+        const acquired = [];
+
+        for (const resource of resources) {
+            const success = await this.acquireLock(resource, organ, lockType);
+            if (success) {
+                acquired.push(resource);
+            } else {
+                // فشل - تحرير ما تم حجزه
+                for (const res of acquired) {
+                    this.releaseLock(res, organ);
+                }
+                return { success: false, failed: resource };
+            }
+        }
+
+        return { success: true, acquired };
+    }
+
+    /**
+     * تحرير كل موارد عضو
+     */
+    releaseAllResources(organ) {
+        const released = [];
+
+        this.locks.forEach((lock, key) => {
+            if (lock.organ === organ) {
+                this.locks.delete(key);
+                released.push(lock.resource);
+            }
+        });
+
+        if (released.length > 0) {
+            console.log(`[ConflictResolver] 🔓 ${organ} حرر ${released.length} موارد`);
+        }
+
+        return released;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📊 التسجيل والإحصائيات
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تسجيل تعارض
+     */
+    logConflict(resource, organ, type) {
+        const entry = {
+            id: `conflict_${Date.now()}`,
+            resource,
+            organ,
+            type,
+            timestamp: Date.now()
+        };
+
+        this.conflictLog.push(entry);
+        this.emit('conflictLogged', entry);
+
+        // الاحتفاظ بآخر 100 تعارض
+        if (this.conflictLog.length > 100) {
+            this.conflictLog = this.conflictLog.slice(-100);
+        }
+    }
+
+    /**
+     * الحصول على الأقفال الحالية
+     */
+    getCurrentLocks() {
+        const locks = [];
+        this.locks.forEach((lock, key) => {
+            locks.push({ ...lock, key });
+        });
+        return locks;
+    }
+
+    /**
+     * الحصول على قائمة الانتظار
+     */
+    getWaitQueue() {
+        const queue = [];
+        this.waitQueue.forEach((waiters, lockKey) => {
+            waiters.forEach(w => {
+                queue.push({ ...w, lockKey });
+            });
+        });
+        return queue;
+    }
+
+    /**
+     * الحصول على ملخص
+     */
+    getSummary() {
+        return {
+            activeLocks: this.locks.size,
+            waitingOrgans: this.getWaitQueue().length,
+            dependencies: this.dependencies.size,
+            conflicts: this.conflictLog.length,
+            hasDeadlock: this.detectLockDeadlock().hasDeadlock
+        };
+    }
+
+    /**
+     * مسح كل شيء
+     */
+    clear() {
+        this.locks.clear();
+        this.waitQueue.clear();
+        this.dependencies.clear();
+        this.conflictLog = [];
+
+        this.emit('cleared');
+        console.log('[ConflictResolver] 🧹 تم مسح كل الأقفال والتبعيات');
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+const conflictResolver = new ConflictResolver();
+
+export { ConflictResolver, LOCK_TYPES, conflictResolver };
+export default conflictResolver;

@@ -1,1 +1,486 @@
-const _0x4f3d38=_0xc218;(function(_0x914a9d,_0x78e4db){const _0x274bcd=_0xc218,_0x2dea01=_0x914a9d();while(!![]){try{const _0x198f40=parseInt(_0x274bcd(0x2f3))/0x1+parseInt(_0x274bcd(0x213))/0x2*(parseInt(_0x274bcd(0x20d))/0x3)+-parseInt(_0x274bcd(0x325))/0x4*(-parseInt(_0x274bcd(0x37e))/0x5)+-parseInt(_0x274bcd(0x205))/0x6+parseInt(_0x274bcd(0x327))/0x7*(parseInt(_0x274bcd(0x2e1))/0x8)+parseInt(_0x274bcd(0x24c))/0x9+parseInt(_0x274bcd(0x316))/0xa*(-parseInt(_0x274bcd(0x2e2))/0xb);if(_0x198f40===_0x78e4db)break;else _0x2dea01['push'](_0x2dea01['shift']());}catch(_0x1fa74c){_0x2dea01['push'](_0x2dea01['shift']());}}}(_0x280c,0x620c6));const _0x4022f5=_0x3ef3;(function(_0x34a46d,_0x53abda){const _0x4f905f=_0xc218,_0xcbdb8c=_0x3ef3,_0x232ba9=_0x34a46d();while(!![]){try{const _0x4971df=parseInt(_0xcbdb8c(0x1d7))/0x1*(-parseInt(_0xcbdb8c(0x1e7))/0x2)+parseInt(_0xcbdb8c(0x22b))/0x3*(parseInt(_0xcbdb8c(0x20f))/0x4)+parseInt(_0xcbdb8c(0x211))/0x5+parseInt(_0xcbdb8c(0x209))/0x6*(-parseInt(_0xcbdb8c(0x21b))/0x7)+parseInt(_0xcbdb8c(0x1eb))/0x8+parseInt(_0xcbdb8c(0x153))/0x9*(-parseInt(_0xcbdb8c(0x16f))/0xa)+parseInt(_0xcbdb8c(0x18b))/0xb*(parseInt(_0xcbdb8c(0x1c0))/0xc);if(_0x4971df===_0x53abda)break;else _0x232ba9[_0x4f905f(0x1f8)](_0x232ba9[_0x4f905f(0x329)]());}catch(_0x5cb80b){_0x232ba9[_0x4f905f(0x1f8)](_0x232ba9['shift']());}}}(_0x5e87,0x678e8));function _0x3ef3(_0x3aefc2,_0x3f293f){const _0x3b3212=_0xc218;_0x3aefc2=_0x3aefc2-0x150;const _0x4bc3cd=_0x5e87();let _0x5980fb=_0x4bc3cd[_0x3aefc2];if(_0x3ef3[_0x3b3212(0x383)]===undefined){var _0x3b0423=function(_0x48b7f7){const _0x2fe3fc=_0x3b3212,_0x2846aa='abcdefghij'+_0x2fe3fc(0x2d2)+_0x2fe3fc(0x33d)+_0x2fe3fc(0x214)+'OPQRSTUVWX'+_0x2fe3fc(0x2f0)+'89+/=';let _0x5e6bae='',_0x423dbb='';for(let _0x33d6d3=0x0,_0x2f829a,_0x46c296,_0x3b98ce=0x0;_0x46c296=_0x48b7f7['charAt'](_0x3b98ce++);~_0x46c296&&(_0x2f829a=_0x33d6d3%0x4?_0x2f829a*0x40+_0x46c296:_0x46c296,_0x33d6d3++%0x4)?_0x5e6bae+=String[_0x2fe3fc(0x336)+'de'](0xff&_0x2f829a>>(-0x2*_0x33d6d3&0x6)):0x0){_0x46c296=_0x2846aa[_0x2fe3fc(0x2d5)](_0x46c296);}for(let _0x443c70=0x0,_0x1680f3=_0x5e6bae[_0x2fe3fc(0x29a)];_0x443c70<_0x1680f3;_0x443c70++){_0x423dbb+='%'+('00'+_0x5e6bae['charCodeAt'](_0x443c70)[_0x2fe3fc(0x25f)](0x10))[_0x2fe3fc(0x334)](-0x2);}return decodeURIComponent(_0x423dbb);};_0x3ef3['EYuYgI']=_0x3b0423,_0x3ef3[_0x3b3212(0x26b)]={},_0x3ef3[_0x3b3212(0x383)]=!![];}const _0x2d2d77=_0x4bc3cd[0x0],_0x5b6c17=_0x3aefc2+_0x2d2d77,_0x248d23=_0x3ef3[_0x3b3212(0x26b)][_0x5b6c17];return!_0x248d23?(_0x5980fb=_0x3ef3[_0x3b3212(0x32e)](_0x5980fb),_0x3ef3[_0x3b3212(0x26b)][_0x5b6c17]=_0x5980fb):_0x5980fb=_0x248d23,_0x5980fb;}import{WEB_SEARCH_ENABLED}from'../config/models.config.js';const searchCache=new Map(),CACHE_TTL=0xa*0x3c*0x3e8,SEARCH_TRIGGERS_AR=[_0x4022f5(0x154),_0x4022f5(0x1c2),'دور',_0x4022f5(0x242),_0x4022f5(0x196),_0x4f3d38(0x307),_0x4f3d38(0x28c),_0x4022f5(0x179),_0x4022f5(0x227),_0x4022f5(0x207),_0x4022f5(0x265),_0x4022f5(0x221),_0x4022f5(0x163)+_0x4022f5(0x1ba),_0x4f3d38(0x26a)+_0x4f3d38(0x245),_0x4f3d38(0x304)+'ت',_0x4022f5(0x21a),_0x4022f5(0x1a2),_0x4022f5(0x17f),_0x4f3d38(0x39f),_0x4022f5(0x1bf),_0x4022f5(0x23d),_0x4022f5(0x194)+'نت',_0x4022f5(0x241),'على\x20الانتر'+'نت',_0x4f3d38(0x255),_0x4022f5(0x1e6),_0x4022f5(0x185),_0x4022f5(0x1fc)],SEARCH_TRIGGERS_EN=[_0x4022f5(0x22d),_0x4022f5(0x16b)+'ut',_0x4022f5(0x1fd),'find\x20info',_0x4022f5(0x1f4)+_0x4022f5(0x212),_0x4022f5(0x1e0)+'s',_0x4022f5(0x1bc),_0x4022f5(0x22e)+_0x4022f5(0x231),_0x4022f5(0x165)+_0x4022f5(0x262),_0x4f3d38(0x340)+_0x4022f5(0x262),_0x4022f5(0x248),_0x4022f5(0x1cf)+_0x4022f5(0x180),_0x4022f5(0x23c)+_0x4022f5(0x1cb),_0x4022f5(0x17a)+'eb',_0x4022f5(0x1c8),_0x4022f5(0x19c)+_0x4022f5(0x234),_0x4022f5(0x15f),_0x4022f5(0x169)+_0x4022f5(0x1d2),_0x4022f5(0x1a3)+_0x4022f5(0x222),_0x4f3d38(0x380)],ANTI_WEB_TRIGGERS=[_0x4022f5(0x1c5),_0x4022f5(0x1ff),_0x4022f5(0x210),_0x4022f5(0x269),_0x4022f5(0x232),_0x4022f5(0x1ea),_0x4022f5(0x162),_0x4022f5(0x184),_0x4022f5(0x164),_0x4022f5(0x1dd),_0x4f3d38(0x26e),_0x4022f5(0x252),_0x4022f5(0x25b)+'e',_0x4f3d38(0x2ee)+'e',_0x4022f5(0x1cc)+_0x4022f5(0x18f),_0x4f3d38(0x37b)+'e',_0x4022f5(0x23f)+'le',_0x4022f5(0x213)+_0x4022f5(0x246),_0x4022f5(0x243),_0x4f3d38(0x243),_0x4f3d38(0x229),_0x4022f5(0x25d),_0x4f3d38(0x3a5),_0x4022f5(0x21f)],TECH_CONTEXT_TRIGGERS=['react',_0x4022f5(0x26b),_0x4f3d38(0x2cc),_0x4f3d38(0x2b5),_0x4f3d38(0x2e0),_0x4022f5(0x18e),_0x4022f5(0x22f),_0x4022f5(0x1b4),_0x4022f5(0x225),_0x4022f5(0x18a),'deno',_0x4f3d38(0x2b2),_0x4022f5(0x1e1),_0x4f3d38(0x29f),_0x4022f5(0x171),_0x4022f5(0x1ab),'api',_0x4022f5(0x19d),_0x4022f5(0x230),_0x4022f5(0x236),_0x4022f5(0x249)];export function shouldSearch(_0x47aabe){const _0x11c4d2=_0x4f3d38,_0x1a77e3=_0x4022f5;if(!WEB_SEARCH_ENABLED)return![];const _0x440e9d=_0x47aabe[_0x1a77e3(0x215)+'e'](),_0xd5e702=ANTI_WEB_TRIGGERS[_0x1a77e3(0x1a8)](_0x2b7d55=>_0x440e9d[_0x1a77e3(0x186)](_0x2b7d55));if(_0xd5e702)return console[_0x11c4d2(0x216)](_0x1a77e3(0x245)+_0x1a77e3(0x19e)+_0x1a77e3(0x1b6)+_0x1a77e3(0x1b8)+_0x1a77e3(0x15d)+_0x1a77e3(0x183)+_0x11c4d2(0x2a0)+_0x1a77e3(0x1b9)),![];const _0x15ca50=[_0x1a77e3(0x16a),_0x1a77e3(0x237),_0x1a77e3(0x191),_0x11c4d2(0x20b)+'ح',_0x1a77e3(0x233)+'فح',_0x11c4d2(0x361),_0x1a77e3(0x188)+'er','playwright',_0x1a77e3(0x244),_0x1a77e3(0x24e)+'te',_0x1a77e3(0x239)+'قع',_0x1a77e3(0x25c),_0x1a77e3(0x1d0)+_0x1a77e3(0x25a)],_0x507d32=_0x15ca50[_0x1a77e3(0x1a8)](_0x2b4f92=>_0x440e9d[_0x1a77e3(0x186)](_0x2b4f92));if(_0x507d32)return console[_0x1a77e3(0x151)](_0x1a77e3(0x245)+_0x1a77e3(0x218)+_0x1a77e3(0x1dc)+_0x11c4d2(0x209)+_0x1a77e3(0x1a0)+'—\x20skipping'+_0x1a77e3(0x264)+'h'),![];if(/https?:\/\/[^\s]+/[_0x1a77e3(0x20c)](_0x440e9d))return!![];const _0x11ee53=[...SEARCH_TRIGGERS_AR,...SEARCH_TRIGGERS_EN][_0x1a77e3(0x1a8)](_0x56b73a=>_0x440e9d[_0x1a77e3(0x186)](_0x56b73a));if(_0x11ee53)return!![];const _0x4effc2=/[؟?]/[_0x11c4d2(0x310)](_0x47aabe)||/^(هل|ما|كيف|لماذا|أين|متى|is |what |how |why |where |when )/i[_0x1a77e3(0x20c)](_0x440e9d),_0x3e5f6a=TECH_CONTEXT_TRIGGERS[_0x11c4d2(0x395)](_0xc385a=>_0x440e9d[_0x11c4d2(0x2e3)](_0xc385a));if(_0x4effc2&&_0x3e5f6a)return!![];return![];}export function isWebSearchConfigured(){return WEB_SEARCH_ENABLED;}export function extractURL(_0xec13d){const _0x3d29f1=_0x4f3d38,_0x594645=_0xec13d[_0x3d29f1(0x30a)](/https?:\/\/[^\s]+/);return _0x594645?_0x594645[0x0]:null;}export async function webFetch(_0x4bf853){const _0x2145f8=_0x4f3d38,_0x1b9f24=_0x4022f5,_0x4461ea=_0x2145f8(0x337)+_0x4bf853,_0xcae135=searchCache[_0x1b9f24(0x238)](_0x4461ea);if(_0xcae135&&Date[_0x1b9f24(0x1fb)]()-_0xcae135['timestamp']<CACHE_TTL)return console[_0x1b9f24(0x151)](_0x2145f8(0x323)+'\x20📋\x20Cache\x20h'+'it:\x20\x22'+_0x4bf853[_0x1b9f24(0x174)](0x0,0x3c)+'\x22'),_0xcae135[_0x1b9f24(0x1d9)];console[_0x1b9f24(0x151)](_0x2145f8(0x323)+_0x1b9f24(0x1e9)+_0x1b9f24(0x251)+_0x4bf853[_0x1b9f24(0x174)](0x0,0x50)+'\x22');try{const _0x18d152=_0x1b9f24(0x205)+_0x1b9f24(0x1f5)+_0x1b9f24(0x203)+_0x2145f8(0x241)+encodeURIComponent(_0x4bf853),_0x265561=await fetch(_0x18d152,{'signal':AbortSignal[_0x1b9f24(0x168)](0x2ee0)});if(_0x265561['ok']){const _0x3242e6=await _0x265561[_0x1b9f24(0x172)](),_0x11b666=_0x3242e6[_0x1b9f24(0x156)]||'';if(_0x11b666){const _0x459a50=extractTextFromHTML(_0x11b666),_0x5b92df={'url':_0x4bf853,'title':extractTitle(_0x11b666),'content':_0x459a50[_0x2145f8(0x2ad)](0x0,0x1f40),'length':_0x459a50[_0x1b9f24(0x1ca)],'source':_0x1b9f24(0x159)};return searchCache[_0x1b9f24(0x229)](_0x4461ea,{'data':_0x5b92df,'timestamp':Date[_0x2145f8(0x2fc)]()}),console[_0x2145f8(0x216)](_0x1b9f24(0x1c1)+_0x1b9f24(0x1ad)+_0x5b92df[_0x1b9f24(0x187)][_0x2145f8(0x29a)]+_0x2145f8(0x2ac)),_0x5b92df;}}}catch(_0xee6941){console[_0x1b9f24(0x204)](_0x2145f8(0x323)+_0x1b9f24(0x1ee)+_0x2145f8(0x2da)+_0xee6941[_0x1b9f24(0x1fe)]);}try{const _0x8dc04a=await fetch(_0x4bf853,{'headers':{'User-Agent':_0x1b9f24(0x1d8)+_0x2145f8(0x3a6)+_0x1b9f24(0x261)+'umAI/1.0)'},'signal':AbortSignal[_0x1b9f24(0x168)](0x1f40)});if(_0x8dc04a['ok']){const _0x44b8b5=await _0x8dc04a[_0x1b9f24(0x1bd)](),_0x4c1a23=extractTextFromHTML(_0x44b8b5),_0x527bbd=extractImage(_0x44b8b5,_0x4bf853);let _0x29dd10=null;if(_0x527bbd){_0x29dd10=await fetchImageAsBase64(_0x527bbd);if(_0x29dd10)console[_0x1b9f24(0x151)](_0x1b9f24(0x1c1)+_0x2145f8(0x3a4)+_0x1b9f24(0x1c3)+_0x527bbd[_0x2145f8(0x2ad)](0x0,0x32));}const _0x4eec65={'url':_0x4bf853,'title':extractTitle(_0x44b8b5),'content':_0x4c1a23[_0x1b9f24(0x174)](0x0,0x1f40),'length':_0x4c1a23[_0x1b9f24(0x1ca)],'source':_0x1b9f24(0x25f),'image':_0x29dd10};return searchCache['set'](_0x4461ea,{'data':_0x4eec65,'timestamp':Date[_0x1b9f24(0x1fb)]()}),console[_0x1b9f24(0x151)](_0x1b9f24(0x1c1)+_0x2145f8(0x377)+'\x20'+_0x4eec65[_0x1b9f24(0x187)][_0x1b9f24(0x1ca)]+'\x20chars'),_0x4eec65;}}catch(_0x2a9ebe){console[_0x1b9f24(0x204)](_0x1b9f24(0x1c1)+_0x1b9f24(0x1be)+_0x1b9f24(0x1ae)+_0x1b9f24(0x200)+_0x2a9ebe[_0x1b9f24(0x1fe)]);}return console[_0x1b9f24(0x267)](_0x1b9f24(0x1c1)+_0x1b9f24(0x170)+_0x1b9f24(0x22c)+_0x1b9f24(0x167)+_0x4bf853),null;}function _0x280c(){const _0x4bedcb=['mNLOEvjX','twyYExb6seLKEG','ignOyxjZ','C3vIC3rYAw5N','yLn5Cq','qJi0tujnouzbAa','rfK1suf3nu5Stq','mMXL','yNvU','qNDMmhKYrW','mNLOEKLjzhPhoq','BMv4Dc5QCW','yLzdrW','C3rHCNrZv2L0Aa','AK16vKnnmuHeza','Au1yserNDLPeyW','A3zlyu8','mMX0EvvutwvPBG','CNz1rW','twuYEuP6svrjtW','mMSVEKLUsvGYEq','EK1mvxPJyLbctq','BK94Cq','AtzPyq','qu5UvKjh','rgDmvhP3otfeyq','twuYEwH5udLjuq','ogORDeHJyKiYEq','qK5YtennnuXeyq','wsbHCYb0Agv5ia','qZj2sennBK9PAa','sernzW','ELzdrW','t1LSrW','yw5NDwXHCG','qu05uejh','mMTgEKHUtwyYAW','otrfDe9h','rgD2DerOALbctq','rhC1s29jyq','A2XTBM9WCxjZDa','EhnKv041C3HPzG','rhHQuW','Aw5KzxHpzG','EhLrveKXmNLOEq','twuYA0z6svrnzW','q1qGBMfTzqOZlG','yNfdttK0rxnItq','ywLSzwq6ia','twuYExH6sg5nyG','twuYExH5vg5jwa','qxC1sKjODKT6Ea','zJbbCq','q2H2wKfH','BNv4Da','ogDUuNnMza','mtq0mtaXmxfUrMjgyG','Aw5JBhvKzxm','DtzPyq','q012sNP3ntbPzW','EMH2sKeYCJf5mG','mMTgEvjusveYAW','yK1bCq','q2H2v0nNDJb6DW','mMTsEvnX','AwHUthL4AKPbyW','Aw9RrePJyMjczW','s0C0t2n1','Aw4GDgHLignVza','qJnItejjyKLdtq','wvOWmtiZndu2nW','ogORDe9ZzhLqoq','AwH2wNP4AuDeEa','ntK0ntq2zMfAzurs','yJj6Cq','yuLcyq','rgC4r0mYDKHdtq','qMC5vxPx','DhjPBq','mNL4Eva5sve','C2vHCMnOihf1zq','sxnKEvbx','BM93','tZfSrW','qNDMmhKYseX6yW','zLveyq','mMTgEvvesvGYEq','ogORDe5ZzhLqoq','AKXdvW','rgHmv3P4BKPdtq','2yxzHIdyP9Me2kFzHTIQ2lhzHG','mNLkEKDh','mNLOEKLjzhPira','2kFyQnIT2kSG2lNzHG','DNn0y2jnqLC','mMXLnMLH','Bwf0y2G','mMTgEKHUtwyYEq','ExHQwxL4tgneDW','rhHUtenh','xsdIMQdVUi8GteXnihf1','DKPbvW','DgvZDa','CxDQwKrOAKH5mW','mNL0EvbzzhPjva','xsdINiuGrerhoIa','BuDdvW','BMHYzvC','mteWrwDABLrx','ExDQu3P3CtzPyq','mMSVEvnX','BNv0yq','sNPireLomMTprW','ENHQwuiZAq','twuYExH5verjvG','A3zly2jcmMTkEG','2yRyQsdyQnMk2kFzHTIN2kOG','twuYEwH6sw5nzq','ENDXr0f3muH6mG','rNLsy2r6serjnq','su4YExr6sernAq','w1DLyKzLDgnOxq','BuP5mg90AvLVzW','ndKWmdrozgzUzgK','BKP1mg5KBLbemq','nZK3otuXr2vft0Pu','otfeyq','C2HPzNq','mNLgEvbx','su4YExr6sw5nAW','EK5Qsej3DJncmW','AKPbyq','rvL1wwDj','zuCYA0z6sg5nzW','wdf6z3vh','BuPHmM1kCLD5DW','DKTPyq','tdbbyq','C2XPy2u','mMTgEKLUtwCYEq','zNjVBunOyxjdBW','zMv0y2HF','ihzLCNnPB24Sia','AwHMmxP4AJvPzW','yLLcvW','rgC5BuiZreXdsW','twuYExH5uvrjmq','Dxz3EhL6qujdra','D3fPzLnwAw5nzW','qxm1s0r3BLj6Aa','BMv3zxn0ihzLCG','mNL4EKC5sveYAW','svOYA1j5uLrjvG','mMXoEKHh','neDeyq','DhPjrW','ovvcyq','AwHethLh','mMTWEKLUtwDPBG','CKXeyq','rgDMuejOrfbctq','mMTSEvjusvHPBG','EhnKv041uvjPzq','Eti5vurNDLveyq','CK96Cq','EK5QvKjZyJbbzW','mMTsEvrX','mMTWEvjesvyYAW','qZn6tejOCKW','EMDmwxP3BJa','qZj2sennBK94vW','BxrHnw90AvPTAa','CLDeCq','qxC0r0rNsfbdwq','EMrprW','AhLsCq','Aw9Rq0HZyNfdtq','EMDMmhLX','EtjythL4Aq','BKHdvW','DgLVBNmGysbZCa','ogORBuTJyNH6DW','Dg9mB3DLCKnHCW','yNjVD3nLCG','CK9bCq','otnevW','xsdIMQdVUi8GrhvJA0r1','u0CYA3H5verjvG','EJi4vxKYovrSwG','qNDMmef3ovu','CJi5vNOYweXVsq','qxm1sejNwfzdtq','yMvbEgPmEtnXrW','mNLOEvjH','rgDmmejNDq','q00XserH','ve5cvW','qu12sKrH','Aw9RDKTVA3zlBW','mNLcEvbx','BK9WvW','ouHdyq','twCYA1j5u0rnzW','BNvTzxjPyW','q2HmmefNovu','iokCHsbeAxjLy3q6','CLPPyq','DLLdvW','sveYAZn5uJLnAW','Aw4GB3vYignVza','BKX5EgPkqwe','Bxr5mg4ZuhHcDq','mtCWq3jur2fv','qwHYmenH','z29Vz2XL','lwLZBgfTAwm','mNL0EvfUsvqYAW','swnuDeTO','qZi1uenOyKXeyq','y1vRDKTVA3zlBW','DhLqou1RmNL5','DZfethLlEKXezW','nuXevW','cGOTls0kcG','u2vHCMnOihjLCW','CMDMmhP2CLbcDW','qZn2sumZCLLbDW','svrjtJj5Eq','CKTMBxrLAMjXma','ELbcyq','BLz6yq','BxrMnxP2zLfetG','BsaXmcb3B3jKCW','mMTh','mKfOELbUtuSYqq','C29Tzq','Cu1mvxPAt0C','sNLtC2r5udLnzq','qwDmmg9jyuK','twuYExH5uKrjuq','s29RDKTHtW','CK1mwumZCNz1sW','mNLkEKL0tW','q012v0jNzKP6Cq','q05UueiYna','2kFyRDIV2kSG2kFyTDIV2kFySq','mNLsEKHh','q0LIser4CLzcDW','Dtj2sennBK9PAa','ovHWCq','ipcFLRZVUi8GrxH0CMfJDa','2kFzHnMf2ytzGsdyR9IN','mcaOy29TCgf0Aq','vNPiBK1R','w1DLyLnLyxjJAa','EK16Cq','DNC1mef4CLn6DW','tfn6Cq','DLLPyq','4Pwq4Pwq4PwqifSVinMg2yFyPW','tfDeyq','qJjMs3P3CuDgyW','qxC1ta','wgz1vW','qMC5vKfzyJfdyq','ogORC09ZzhLqoq','stuYExK','v0Ddm3jz','2yRyQsdzHTIQ2kFyPTISinIN','verPB2T2s29RDG','CKHeyq','EMDMmhL0tW','qwD1r3uWzM5YCW','BuPPnerorfvbta','qxCXshOYDq','mMTprZjRrNPiBG','mMXoEKHUtwPPBG','q01MsKrNtfzcsG','AwHethLjyLP6DW','EJj2ma','ChvZAa','Eu12wKrJyLDdtq','t0DPrW','qK1dr3P3wfP6Cq','rdjMwujh','ExHYthOYteXdwq','EK1ysemYuW','AwvuthP4yuDezW','AwHQtemZDLneAa','qK05mW','Du12wKr3wdbPyq','AhPiveLqAw5jtW','twuYA1j5udLjwa','mJG4nZe3nMXkvMvlyW','EMC5sKnzyK1cmW','qxHUyKnoAKHfCq','ou5cyq','B24GCMvXDwvZDa','qJiWvKmYDKHdtq','2ltyUTMeinIN2ytzHDIQ2lxzGq','EK5QvKjX','m1PHuvHcBa','ENnImumYDLLPzW','rgHQuejX','AuD5Cq','su4YExr6serjva','mMTgEvjusvHPBG','mtq2ntq1ng91tK1UCa','ruzhseLks0XntG','zKPeyq','Bg9N','qZj2wwLOreHctG','zLbcyq','AKH5vW','mMTgEKDesveYAW','AwnHrZHQk3vmwq','mNLsEvjktW','mMTp','ENDMwxKYr0DezW','EKXdrW','mNL4EKDusu4YBa','qMDMmhP4BJbPAa','EK05wxj3zKPbyq','2kFyQIdzHDMginIN2ytyPDMg','EK1mu0rNDLK','CMvWBgfJzq','DNLXCq','muXcrW','AwDyserNDLPeyW','2ylyR9IN2yxzGW','AuLIvKjjyMHcmG','qZnYuerODJb6CW','BwvZC2fNzq','DuDeCq','DgL0Bgu','8j+mMsdyP9Me2yFyRnIX2yO6ia','qZjyuhKYDq','qxC5vwLNou1PzG','mMTgEvnX','nfb3CtrqD3e0ua','DMD2nerH','qwHYmenOBtzSwq','zuCYBe56seC','zwnPzMLJihbYBW','mMXoEvresvHPBG','DLLcCq','twuYExb6sw5nzW','EMC5sKr3muXctG','mMTkEvjesvjPBG','mNL4EvfusteYEq','mMTxrZjRrNPiBG','twuYBhb6sw5jwa','rfvdz0HXDxe','p3vYBd0','yxiTu0eTDs1Jyq','2yFzHTIN','yK15Cq','2yxyP9IQ','DuDevW','qNLqvW','DMDcvW','ExHYtemZCuDetq','mMTWEvjusu8YAW','mMTgEvfh','nde5ndeXn0DRBgfyCa','odfSrW','C3bSAxq','zLL5vW','mvfdvW','qxDUtenx','Aw5jtJj5DhLqra','Aw9Rqu9VkZrkwq','mMXoEKHusvyYEq','2lNzHnMjinIN2ytzHTIQ','mNLkEvvX','rdjiserJyJbbzW','meCYA0z6sg5nzG','mMTqra','re52ta','zgf0yq','BKH5mKHmAwe','mMTgEvfUsvqYAW','ENDQsemYDq','Dg9tDhjPBMC','D3C5mwLNzLL6CW','Eu05vKrOBJbdtq','uerPB2T2s29RDG','qMD2vxOZCK8','ENHPr0mYzJvdwq','qMC5tG','BvPhwM5KBvHUEa','EK05wuj3zJa','BK9Pyq','EK12mhKYr0D6tq','2kFyR9Mk2yBzIIdzHDI52ytzIa','BuPfC2Hj','mMTsEKLH','EtjythL4AKX6yq','2lNzHTIV2yO','Dvv5vW','rgD2wKrJyJn6DW','q0CYEuz6r2e','q05lr3P4sdbdtq','8j+uLYa','suOYAZD5uw5jtG','we52tKC','mMTgEKHUtwuYEq','qK52vhP4ALb5vW','mMTsEvnetwCYAW','DJb5mKHqqKC','qMDmsunnzLLfCq','vgv4Da','qxC0r0rNseXPzW','EK1MwKrNzLDbCq','BKX6yq','qZjYuG','Ahr0Chm6','zM1dDNiXq1C','EtjuAejzyK15DW','yMfZzty0','EhnKv041B2XPzq','yKHPyq','ELPpr2Lh','r0LPyq','qK05s3PZnvfdvW','mNL4EKHjzhLqoq','yJbbyq','qND2wKmYzK56Cq','2k/zInIXinI52ytzIq','mNLSEvvX','AwDmmgLLDNLXDq','mNLOEKLjzhLqoq','ne9JDwLNtfv5mG','rfK1tKiYou5czW','ENHQnwLNDJreAa','AuLIvKjjyMnbDW','DcbptKXzihrOzq','EhLsreLrmNLkEG','rgDmvhP4BJb5DW','rgD2wKrH','qxC0r0rNseXPAa','Awu1zNzlDNnPAa','BgvUz3rO','wfz5mMztAwe','Dg9mB2nHBgveyq','ANr6D2zzEvC','qZj2sennBK9PzW','zgPHBMDV','ihnRAxbWAw5Nia','rNLtCq','CLrcyq','mMTkEva5twuYEq','DuDbCq','mMTt','B3iGDgvJAg5VBa','q1DpmgXjyNbeEa','su8YAZn5uvLKEG','A3zly2jcmNLcEq'];_0x280c=function(){return _0x4bedcb;};return _0x280c();}function _0xc218(_0x34935c,_0x48d558){_0x34935c=_0x34935c-0x1f2;const _0x280c52=_0x280c();let _0xc2185c=_0x280c52[_0x34935c];if(_0xc218['RvgaOF']===undefined){var _0x5b3264=function(_0x5657a5){const _0x267d67='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x34a46d='',_0x53abda='';for(let _0xcbdb8c=0x0,_0x232ba9,_0x4971df,_0x5cb80b=0x0;_0x4971df=_0x5657a5['charAt'](_0x5cb80b++);~_0x4971df&&(_0x232ba9=_0xcbdb8c%0x4?_0x232ba9*0x40+_0x4971df:_0x4971df,_0xcbdb8c++%0x4)?_0x34a46d+=String['fromCharCode'](0xff&_0x232ba9>>(-0x2*_0xcbdb8c&0x6)):0x0){_0x4971df=_0x267d67['indexOf'](_0x4971df);}for(let _0x3aefc2=0x0,_0x3f293f=_0x34a46d['length'];_0x3aefc2<_0x3f293f;_0x3aefc2++){_0x53abda+='%'+('00'+_0x34a46d['charCodeAt'](_0x3aefc2)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x53abda);};_0xc218['bPqBOz']=_0x5b3264,_0xc218['cZKVLw']={},_0xc218['RvgaOF']=!![];}const _0x577f51=_0x280c52[0x0],_0x474aba=_0x34935c+_0x577f51,_0x31adc8=_0xc218['cZKVLw'][_0x474aba];return!_0x31adc8?(_0xc2185c=_0xc218['bPqBOz'](_0xc2185c),_0xc218['cZKVLw'][_0x474aba]=_0xc2185c):_0xc2185c=_0x31adc8,_0xc2185c;}export async function webSearch(_0x411e2c,_0x3b3240=0x5){const _0x42781e=_0x4f3d38,_0x29aae5=_0x4022f5,_0x17a81a=_0x29aae5(0x17e)+_0x411e2c+'_'+_0x3b3240,_0x40c116=searchCache['get'](_0x17a81a);if(_0x40c116&&Date[_0x29aae5(0x1fb)]()-_0x40c116[_0x29aae5(0x26a)]<CACHE_TTL)return console[_0x29aae5(0x151)](_0x42781e(0x3a8)+_0x29aae5(0x254)+_0x29aae5(0x1d4)+_0x411e2c[_0x29aae5(0x174)](0x0,0x32)+'\x22'),_0x40c116[_0x42781e(0x25b)];console[_0x42781e(0x216)](_0x29aae5(0x245)+_0x29aae5(0x1ec)+'ing:\x20\x22'+_0x411e2c[_0x29aae5(0x174)](0x0,0x50)+'\x22');try{const _0x5b3701=await fetch(_0x29aae5(0x205)+_0x29aae5(0x1d1)+_0x29aae5(0x226)+encodeURIComponent(_0x411e2c)+(_0x29aae5(0x1e2)+_0x29aae5(0x1df)+'=1'),{'signal':AbortSignal[_0x29aae5(0x168)](0x1f40)});if(_0x5b3701['ok']){const _0xb953fc=await _0x5b3701[_0x29aae5(0x172)](),_0x2837f6=[];_0xb953fc[_0x29aae5(0x208)]&&_0x2837f6[_0x42781e(0x1f8)]({'title':_0xb953fc[_0x29aae5(0x1e8)]||_0x411e2c,'url':_0xb953fc[_0x29aae5(0x20e)+'L'],'snippet':_0xb953fc[_0x29aae5(0x208)][_0x42781e(0x2ad)](0x0,0x190)}),(_0xb953fc['RelatedTop'+_0x29aae5(0x18d)]||[])[_0x29aae5(0x1cd)](0x0,_0x3b3240-0x1)[_0x29aae5(0x224)](_0x521a1f=>{const _0x16f145=_0x42781e,_0x16b91c=_0x29aae5;_0x521a1f[_0x16b91c(0x160)]&&_0x521a1f[_0x16b91c(0x1ed)]&&_0x2837f6[_0x16b91c(0x18c)]({'title':_0x521a1f[_0x16f145(0x27b)][_0x16b91c(0x174)](0x0,0x50),'url':_0x521a1f[_0x16b91c(0x1ed)],'snippet':_0x521a1f[_0x16f145(0x27b)][_0x16b91c(0x174)](0x0,0x12c)});});if(_0x2837f6[_0x29aae5(0x1ca)]>0x0){const _0xc1e3a9={'results':_0x2837f6,'source':_0x29aae5(0x1a5)};return searchCache[_0x29aae5(0x229)](_0x17a81a,{'data':_0xc1e3a9,'timestamp':Date[_0x29aae5(0x1fb)]()}),console[_0x29aae5(0x151)](_0x29aae5(0x245)+_0x42781e(0x313)+_0x2837f6[_0x29aae5(0x1ca)]+_0x29aae5(0x15b)),_0xc1e3a9;}}}catch(_0x2c7536){console[_0x29aae5(0x204)](_0x29aae5(0x245)+_0x42781e(0x364)+_0x29aae5(0x181)+_0x29aae5(0x1c6)+_0x2c7536[_0x29aae5(0x1fe)]);}const _0x379a2a={'results':[{'title':_0x29aae5(0x259)+_0x411e2c,'url':_0x29aae5(0x176)+_0x29aae5(0x1a4)+_0x29aae5(0x17d)+'q='+encodeURIComponent(_0x411e2c),'snippet':_0x42781e(0x38a)+_0x29aae5(0x1de)+_0x411e2c+(_0x29aae5(0x1f7)+'e')},{'title':_0x29aae5(0x199)+_0x411e2c,'url':'https://ww'+_0x29aae5(0x1a6)+'/search?q='+encodeURIComponent(_0x411e2c),'snippet':_0x29aae5(0x217)+_0x29aae5(0x1de)+_0x411e2c+_0x29aae5(0x1f3)}],'source':_0x29aae5(0x263)};return searchCache[_0x29aae5(0x229)](_0x17a81a,{'data':_0x379a2a,'timestamp':Date[_0x42781e(0x2fc)]()}),_0x379a2a;}function extractSearchQueryBasic(_0xdff162){const _0x3adb69=_0x4f3d38,_0x1c034f=_0x4022f5;let _0x1fc9c4=_0xdff162;const _0x213da7=[/^(ابحث ?عن|ابحثلي ?عن|دور ?على|دورلي ?على|بحث ?عن)\s*/i,/^(search for|find info about|look up|find information about)\s*/i,/^(اديني معلومات عن|اعرف عن|اعرفلي عن)\s*/i];for(const _0x28acbe of _0x213da7)_0x1fc9c4=_0x1fc9c4[_0x1c034f(0x150)](_0x28acbe,'');_0x1fc9c4=_0x1fc9c4[_0x1c034f(0x150)](/[؟?!.,،؛:]+/g,'\x20')[_0x1c034f(0x1f0)]();if(_0x1fc9c4[_0x1c034f(0x1ca)]>0x3c)_0x1fc9c4=_0x1fc9c4[_0x1c034f(0x174)](0x0,0x3c)[_0x1c034f(0x1f0)]();if(_0x1fc9c4[_0x3adb69(0x29a)]<0x3)_0x1fc9c4=_0xdff162[_0x3adb69(0x225)](/[؟?!.,،]/g,'')[_0x1c034f(0x1f0)]()[_0x1c034f(0x174)](0x0,0x28);return _0x1fc9c4;}export async function extractSearchQuery(_0xe3d6bd){const _0x4ca7c7=_0x4f3d38,_0x9ff02d=_0x4022f5,_0x37f019=extractSearchQueryBasic(_0xe3d6bd);if(_0x37f019&&_0x37f019[_0x9ff02d(0x1ca)]>=0x5&&_0x37f019[_0x9ff02d(0x1ca)]<=0x50)return console[_0x4ca7c7(0x216)](_0x9ff02d(0x245)+_0x9ff02d(0x189)+_0x9ff02d(0x158)+_0x9ff02d(0x197)+_0x37f019+'\x22'),_0x37f019;try{const {chatWithModel:_0x406b66}=await import('./llm.js'),{MODELS:_0x57e2df}=await import('../config/models.config.js'),_0x6dc9f7=await _0x406b66(_0x57e2df[_0x9ff02d(0x260)],[{'role':_0x9ff02d(0x190),'content':_0x9ff02d(0x1aa)+_0x4ca7c7(0x2fa)+_0x9ff02d(0x166)+_0x9ff02d(0x1a7)+'t\x20EXACTLY\x20'+_0x9ff02d(0x1f1)+_0x9ff02d(0x216)+_0x9ff02d(0x1ac)+_0x9ff02d(0x202)+_0x9ff02d(0x20d)+_0x9ff02d(0x266)+_0x4ca7c7(0x35e)+_0x4ca7c7(0x237)+_0x9ff02d(0x173)+_0x4ca7c7(0x338)+_0x4ca7c7(0x2a6)+'ogy\x20—\x20keep'+_0x9ff02d(0x16c)+_0x4ca7c7(0x2c7)+_0x9ff02d(0x192)+'\x20If\x20the\x20us'+_0x9ff02d(0x1a1)+_0x9ff02d(0x1ef)+_0x9ff02d(0x1d6)+_0x9ff02d(0x19a)+_0x9ff02d(0x1db)+_0x9ff02d(0x193)+_0x4ca7c7(0x2d8)+_0x9ff02d(0x23e)+_0x9ff02d(0x16e)+_0x9ff02d(0x250)+_0x9ff02d(0x23a)+_0x9ff02d(0x1e3)+_0x9ff02d(0x161)+_0x4ca7c7(0x294)+_0x9ff02d(0x15a)+_0x9ff02d(0x175)+_0x9ff02d(0x21c)+_0x9ff02d(0x19f)+_0x9ff02d(0x1c9)+_0x9ff02d(0x195)+_0x9ff02d(0x182)+_0x9ff02d(0x177)+_0x9ff02d(0x19b)+_0x4ca7c7(0x392)},{'role':_0x9ff02d(0x155),'content':_0xe3d6bd}],{'max_tokens':0x1e,'temperature':0x0}),_0x5666fd=_0x6dc9f7[_0x4ca7c7(0x2f8)]()[_0x9ff02d(0x150)](/^["']|["']$/g,'');if(_0x5666fd&&_0x5666fd[_0x9ff02d(0x1ca)]>=0x3&&_0x5666fd[_0x4ca7c7(0x29a)]<=0x50)return console[_0x9ff02d(0x151)](_0x9ff02d(0x245)+']\x20🤖\x20LLM\x20qu'+'ery:\x20\x22'+_0x5666fd+'\x22'),_0x5666fd;}catch(_0x48c458){console[_0x9ff02d(0x204)](_0x9ff02d(0x245)+_0x4ca7c7(0x30e)+_0x9ff02d(0x1b1)+_0x9ff02d(0x214)+_0x9ff02d(0x1c6)+_0x48c458[_0x4ca7c7(0x22c)]);}return _0x37f019||_0xe3d6bd[_0x9ff02d(0x1f0)]()[_0x4ca7c7(0x2ad)](0x0,0x32);}export function formatSearchResults(_0x18ad3b){const _0x552ac2=_0x4f3d38,_0x567021=_0x4022f5;if(!_0x18ad3b)return'';const _0x31b76e=_0x18ad3b[_0x567021(0x1af)]||_0x18ad3b;if(!Array[_0x567021(0x1c7)](_0x31b76e)||_0x31b76e[_0x567021(0x1ca)]===0x0)return'';let _0x50b4b9=_0x567021(0x235)+_0x567021(0x152)+_0x567021(0x23b)+_0x567021(0x178);_0x50b4b9+=_0x567021(0x1da)+(_0x18ad3b[_0x567021(0x1f8)]||'web')+'\x0a\x0a';for(let _0x5e4867=0x0;_0x5e4867<_0x31b76e[_0x567021(0x1ca)];_0x5e4867++){const _0xcb885a=_0x31b76e[_0x5e4867];_0x50b4b9+=_0x567021(0x219)+(_0x5e4867+0x1)+']\x20'+(_0xcb885a[_0x567021(0x240)]||_0x567021(0x268)+(_0x5e4867+0x1))+'\x0a';if(_0xcb885a[_0x567021(0x15e)])_0x50b4b9+=_0x567021(0x1bb)+_0xcb885a[_0x567021(0x15e)][_0x567021(0x174)](0x0,0x12c)+'\x0a';if(_0xcb885a[_0x567021(0x1f2)])_0x50b4b9+=_0x567021(0x1a9)+_0xcb885a[_0x567021(0x1f2)]+'\x0a';_0x50b4b9+='\x0a';}return _0x50b4b9+=_0x567021(0x1e4)+_0x552ac2(0x3b6)+_0x567021(0x253),_0x50b4b9;}function _0x5e87(){const _0x5dd418=_0x4f3d38,_0x3b9305=['mwfstxH3vG','tw96AwXSys'+_0x5dd418(0x24d),_0x5dd418(0x35b),_0x5dd418(0x2f1)+_0x5dd418(0x31c)+_0x5dd418(0x309),_0x5dd418(0x2b9)+_0x5dd418(0x210),_0x5dd418(0x3a1)+_0x5dd418(0x2de),_0x5dd418(0x254)+_0x5dd418(0x247),'DwX0CYbMB3'+'iGiG',_0x5dd418(0x2af)+_0x5dd418(0x2a2),_0x5dd418(0x2e5)+_0x5dd418(0x388),_0x5dd418(0x376),_0x5dd418(0x2b8)+_0x5dd418(0x250),_0x5dd418(0x21e)+_0x5dd418(0x239),_0x5dd418(0x233)+_0x5dd418(0x33e)+_0x5dd418(0x32a),_0x5dd418(0x30c)+_0x5dd418(0x3a9),_0x5dd418(0x1f4)+_0x5dd418(0x32b)+_0x5dd418(0x393),_0x5dd418(0x355)+'jqDLbmuW','sgvHzgLUzW','ipcFK6uGrM'+_0x5dd418(0x279),'2yhzIIdyP9'+_0x5dd418(0x23f)+'2lm','mZK3ndy0v0'+'jSDNDT','xsdWN5snif'+_0x5dd418(0x37c),_0x5dd418(0x39b)+'W',_0x5dd418(0x253)+_0x5dd418(0x2d9),_0x5dd418(0x249)+_0x5dd418(0x379),_0x5dd418(0x20f),_0x5dd418(0x257)+_0x5dd418(0x22d),_0x5dd418(0x2d4),_0x5dd418(0x293)+'5N',_0x5dd418(0x2bf)+_0x5dd418(0x2ca),_0x5dd418(0x369)+'LNAq','8j+tHsdyP9'+_0x5dd418(0x204)+_0x5dd418(0x21c),_0x5dd418(0x22a)+_0x5dd418(0x208),'C291CMnL',_0x5dd418(0x3b9),'yxiTruC',_0x5dd418(0x201),_0x5dd418(0x348)+_0x5dd418(0x2d7),_0x5dd418(0x3b2),_0x5dd418(0x28b),_0x5dd418(0x28f)+'Me2ypzInIV','zwq6ia',_0x5dd418(0x2cd),'zM9YlGPsvu'+_0x5dd418(0x3b1),'BNmUD2LUl2'+'DLDa',_0x5dd418(0x1fc),_0x5dd418(0x235)+_0x5dd418(0x373),'2kFyODIPin'+_0x5dd418(0x211)+_0x5dd418(0x26c),'2yxyUDMe2y'+_0x5dd418(0x31a)+_0x5dd418(0x343),_0x5dd418(0x311)+'q',_0x5dd418(0x3bb)+'Dc',_0x5dd418(0x38b)+_0x5dd418(0x248),_0x5dd418(0x278)+_0x5dd418(0x262)+_0x5dd418(0x39a),_0x5dd418(0x297),'oGOXlIbjzI'+_0x5dd418(0x28a),'qwjZDhjHy3'+_0x5dd418(0x2bc),_0x5dd418(0x331)+'v3AxO','2yhzIIdyP9'+_0x5dd418(0x2dc)+_0x5dd418(0x256),_0x5dd418(0x266)+_0x5dd418(0x281),_0x5dd418(0x367),_0x5dd418(0x27c)+_0x5dd418(0x390),'DgLVBIbMyw'+_0x5dd418(0x3ab),_0x5dd418(0x33b)+_0x5dd418(0x35d),_0x5dd418(0x217)+_0x5dd418(0x378),_0x5dd418(0x3a2)+_0x5dd418(0x302),_0x5dd418(0x34c)+'jYB3DZzq','8j+tJcbB',_0x5dd418(0x289)+'Me2yByQG',_0x5dd418(0x326)+_0x5dd418(0x315),_0x5dd418(0x1fb)+_0x5dd418(0x2fd),_0x5dd418(0x394)+_0x5dd418(0x271),_0x5dd418(0x26d),_0x5dd418(0x30b)+'tzGsdyR9Mh','zMLUza',_0x5dd418(0x300)+'hzHnMk',_0x5dd418(0x3b0),_0x5dd418(0x228)+'a',_0x5dd418(0x222),_0x5dd418(0x303)+_0x5dd418(0x3ae),_0x5dd418(0x366)+_0x5dd418(0x3a3),_0x5dd418(0x24a)+_0x5dd418(0x2a1),_0x5dd418(0x2f7),'C2v0','cUkvKokvKo'+_0x5dd418(0x31d)+_0x5dd418(0x38d),'ndGZsNzoDv'+'bv',_0x5dd418(0x1fd)+_0x5dd418(0x244),_0x5dd418(0x29e)+_0x5dd418(0x2ca),'y3vYCMvUDc'+_0x5dd418(0x2f4),_0x5dd418(0x34a)+'q',_0x5dd418(0x27a),_0x5dd418(0x39e),_0x5dd418(0x28f)+'Me2yxzHnMb',_0x5dd418(0x21a)+_0x5dd418(0x258)+_0x5dd418(0x350),'Aw9UigzVCG',_0x5dd418(0x385)+_0x5dd418(0x2a9)+'QTIN2ky',_0x5dd418(0x32c)+'jR',_0x5dd418(0x2ce)+'RyTDMb2k0',_0x5dd418(0x1f7),_0x5dd418(0x2e7)+_0x5dd418(0x397)+'2yxzIa','zsb1C2vYj3'+_0x5dd418(0x314),_0x5dd418(0x252)+_0x5dd418(0x374)+_0x5dd418(0x259),_0x5dd418(0x34f)+_0x5dd418(0x2a4),_0x5dd418(0x220)+_0x5dd418(0x203)+_0x5dd418(0x3a0),_0x5dd418(0x299)+'n1yG',_0x5dd418(0x357)+_0x5dd418(0x2e8),_0x5dd418(0x36c),'2kFyUDI12l'+_0x5dd418(0x32f)+_0x5dd418(0x21d),_0x5dd418(0x2be)+_0x5dd418(0x345),'Bg9JywXSEq',_0x5dd418(0x2e9)+'vY','w1DLyLnLyx'+_0x5dd418(0x32d),_0x5dd418(0x25e),_0x5dd418(0x277),'y29TCgfYzq',_0x5dd418(0x341)+'JyQq',_0x5dd418(0x36d),_0x5dd418(0x2b3),_0x5dd418(0x3aa)+'q',_0x5dd418(0x1f2),_0x5dd418(0x270)+'jZAq',_0x5dd418(0x37f),'ignOyw5Nzs'+_0x5dd418(0x28a),_0x5dd418(0x286),_0x5dd418(0x2b4)+'Mi2k/zHTIN',_0x5dd418(0x382)+_0x5dd418(0x3b7)+_0x5dd418(0x39a),_0x5dd418(0x284)+_0x5dd418(0x25c),_0x5dd418(0x35c),_0x5dd418(0x2c5)+_0x5dd418(0x295)+_0x5dd418(0x2fb),_0x5dd418(0x317),_0x5dd418(0x267),_0x5dd418(0x368)+'a','2lKG2kJyP9'+_0x5dd418(0x33c)+_0x5dd418(0x2aa),_0x5dd418(0x27c)+_0x5dd418(0x38f),_0x5dd418(0x2bb)+_0x5dd418(0x322)+_0x5dd418(0x28d),_0x5dd418(0x276)+'OG2yhyP9IQ'+'2k0',_0x5dd418(0x312)+_0x5dd418(0x2ab)+'GTIX',_0x5dd418(0x353),_0x5dd418(0x38e)+'S','yMXLoYbrDw'+'fUDa','C2LVBG','zMfSBgjHy2'+'S',_0x5dd418(0x1f6)+_0x5dd418(0x24f),_0x5dd418(0x300)+_0x5dd418(0x236),_0x5dd418(0x20e)+_0x5dd418(0x227),_0x5dd418(0x31b),_0x5dd418(0x202),_0x5dd418(0x28f)+_0x5dd418(0x31f)+_0x5dd418(0x318),_0x5dd418(0x296)+'1W',_0x5dd418(0x25a),_0x5dd418(0x39d),_0x5dd418(0x265),_0x5dd418(0x23e)+_0x5dd418(0x2a8)+_0x5dd418(0x2c9),_0x5dd418(0x37d)+'nPzW','2kFyQnIT2k'+'S',_0x5dd418(0x30d),'y29UDgvUDh'+'m','xsdWN6E5ie'+_0x5dd418(0x25c),_0x5dd418(0x339)+'v4Da','ChjVEhK',_0x5dd418(0x2eb)+'bXDq',_0x5dd418(0x200)+'m',_0x5dd418(0x1f3)+'IT2k/zITIR'+'2kKG','As10CMLNz2'+_0x5dd418(0x3ac),_0x5dd418(0x384),_0x5dd418(0x206)+'i',_0x5dd418(0x234),_0x5dd418(0x2a7)+_0x5dd418(0x356),_0x5dd418(0x28f)+'Me2lpzITIX'+'2yhySq','2kpyRDIQ2k'+_0x5dd418(0x321)+'2ytzIa',_0x5dd418(0x306)+_0x5dd418(0x2c4)+_0x5dd418(0x371),_0x5dd418(0x221)+_0x5dd418(0x21f),_0x5dd418(0x272)+'fJDa','AwXLzcbMB3'+_0x5dd418(0x2c1),_0x5dd418(0x2c3),_0x5dd418(0x2c8)+_0x5dd418(0x34e),_0x5dd418(0x23d)+_0x5dd418(0x359),'C2vHCMnOig'+'fIBW',_0x5dd418(0x28e)+_0x5dd418(0x319),'B3jPz2LU',_0x5dd418(0x22b)+_0x5dd418(0x2b6),'mJK0mJbVAg'+_0x5dd418(0x275),_0x5dd418(0x2ec)+_0x5dd418(0x3b5),_0x5dd418(0x1fe),_0x5dd418(0x2c2),'zhvJDcbUyw'+'1Lla',_0x5dd418(0x38c)+'5N','zxj5lcbUB3'+_0x5dd418(0x362),_0x5dd418(0x235)+_0x5dd418(0x363),_0x5dd418(0x2f2)+_0x5dd418(0x27e),_0x5dd418(0x370)+_0x5dd418(0x2ba),_0x5dd418(0x34b)+_0x5dd418(0x274)+_0x5dd418(0x2b1),_0x5dd418(0x34f)+_0x5dd418(0x246),_0x5dd418(0x301)+_0x5dd418(0x399)+_0x5dd418(0x39c),'C3rHCNrZv2'+_0x5dd418(0x333),_0x5dd418(0x20a)+_0x5dd418(0x372),_0x5dd418(0x354),_0x5dd418(0x212)+_0x5dd418(0x37a)+_0x5dd418(0x2a5),_0x5dd418(0x251),_0x5dd418(0x282)+_0x5dd418(0x3ab),'BMD1ywDLih'+_0x5dd418(0x34e),_0x5dd418(0x2fe)+_0x5dd418(0x2ed),_0x5dd418(0x28f)+_0x5dd418(0x23a)+_0x5dd418(0x36b),_0x5dd418(0x335)+_0x5dd418(0x386),_0x5dd418(0x2dd)+'m',_0x5dd418(0x34d),_0x5dd418(0x2ef)+'93CW','xsdWN46Vie'+'rPCMvJDa',_0x5dd418(0x288),_0x5dd418(0x391)+'m',_0x5dd418(0x2df),'AwnZ',_0x5dd418(0x352),_0x5dd418(0x36f),'C3LZDgvT',_0x5dd418(0x2a3)+_0x5dd418(0x2d6)+'Rq','C2fPzcbPDa'+_0x5dd418(0x2cb),'BMqGDgHLie'+_0x5dd418(0x226),_0x5dd418(0x238)+'IN2ytyP9Mg'+_0x5dd418(0x2ea),_0x5dd418(0x3ba)+_0x5dd418(0x2ae),_0x5dd418(0x23c)+_0x5dd418(0x3b4),_0x5dd418(0x1f5)+_0x5dd418(0x1fa),_0x5dd418(0x2d3)+_0x5dd418(0x308),_0x5dd418(0x396),_0x5dd418(0x290)+_0x5dd418(0x330),'cJyUie1HEg'+'LTDq',_0x5dd418(0x23b)+_0x5dd418(0x3b8),_0x5dd418(0x27f),_0x5dd418(0x34c)+_0x5dd418(0x29b),_0x5dd418(0x1ff)+'HLia','igrLDgvJDg'+_0x5dd418(0x332),_0x5dd418(0x264)+_0x5dd418(0x2f5),_0x5dd418(0x289)+_0x5dd418(0x2bd),_0x5dd418(0x29e)+_0x5dd418(0x346),_0x5dd418(0x291)+_0x5dd418(0x26f),_0x5dd418(0x2e6)+_0x5dd418(0x36e),_0x5dd418(0x2b0)+'nVBq','B3iUiev4Dh'+_0x5dd418(0x219),'C29Tzq',_0x5dd418(0x21b)+'a',_0x5dd418(0x260)+_0x5dd418(0x285),_0x5dd418(0x27d),_0x5dd418(0x2f6)+_0x5dd418(0x268),_0x5dd418(0x35a)+_0x5dd418(0x2cf),_0x5dd418(0x269)+_0x5dd418(0x218),'CMvZDwX0CW',_0x5dd418(0x2d1),_0x5dd418(0x292)+_0x5dd418(0x219),'Dg9tDhjPBM'+'C',_0x5dd418(0x20c),_0x5dd418(0x261)+'fW',_0x5dd418(0x3af)+'bfBG',_0x5dd418(0x29e)+_0x5dd418(0x349),_0x5dd418(0x3b3)+_0x5dd418(0x342)+'2yuG2yC','zwn0zwqGkg'+_0x5dd418(0x2ff),'D2vIihnLyx'+_0x5dd418(0x32d),_0x5dd418(0x2f9),'icaG','BMv3CYbHyM'+_0x5dd418(0x328),'Dgv4Da',_0x5dd418(0x253)+_0x5dd418(0x36a),_0x5dd418(0x351)+_0x5dd418(0x365)+_0x5dd418(0x232),_0x5dd418(0x324)+_0x5dd418(0x240),_0x5dd418(0x387)+_0x5dd418(0x2c0),_0x5dd418(0x25d)+_0x5dd418(0x3a7),_0x5dd418(0x320)+_0x5dd418(0x2e4),_0x5dd418(0x35f)+_0x5dd418(0x29d),_0x5dd418(0x28f)+_0x5dd418(0x2db)+_0x5dd418(0x24b),_0x5dd418(0x358),_0x5dd418(0x207),'B25SAw5L','CxvLCNKGAw'+_0x5dd418(0x344),_0x5dd418(0x263),_0x5dd418(0x2c6),_0x5dd418(0x298)+_0x5dd418(0x33a),_0x5dd418(0x230),_0x5dd418(0x224),_0x5dd418(0x1f9)+_0x5dd418(0x215),_0x5dd418(0x21a)+_0x5dd418(0x258)+_0x5dd418(0x305),_0x5dd418(0x33f)+_0x5dd418(0x30f),_0x5dd418(0x347),_0x5dd418(0x2d0)+'C',_0x5dd418(0x398),'AcbfBMDPBM'+'uGBa',_0x5dd418(0x231)+_0x5dd418(0x287)];return _0x5e87=function(){return _0x3b9305;},_0x5e87();}export async function smartSearch(_0x2cb8d2,_0x34100a=![]){const _0xd96593=_0x4f3d38,_0x156f6e=_0x4022f5;if(!_0x34100a&&!shouldSearch(_0x2cb8d2))return{'needed':![],'query':null,'results':null,'formatted':''};let _0x281dee=null,_0x4090d8=null,_0x1328d2=null;const _0x5d0955=extractURL(_0x2cb8d2);_0x5d0955&&(console[_0x156f6e(0x151)](_0xd96593(0x3a8)+_0x156f6e(0x198)+_0x156f6e(0x1b0)+_0x5d0955),_0x1328d2=await webFetch(_0x5d0955));let _0x262117=await extractSearchQuery(_0x2cb8d2);if(_0x34100a&&(!_0x262117||_0x262117[_0x156f6e(0x1ca)]<0x3))_0x262117=_0x2cb8d2[_0x156f6e(0x1f0)]()[_0x156f6e(0x174)](0x0,0x32);if(_0x262117&&_0x262117[_0xd96593(0x29a)]>0x2&&!_0x2cb8d2[_0x156f6e(0x17c)]('http')){if(_0x34100a){const _0x457d10=await webSearch(_0x262117,0x5),_0x2faa3d=TECH_CONTEXT_TRIGGERS[_0x156f6e(0x1ce)](_0x914a51=>_0x262117[_0xd96593(0x360)+'e']()[_0xd96593(0x2e3)](_0x914a51));let _0x26c9b6=null;_0x2faa3d[_0x156f6e(0x1ca)]>0x0&&(_0x26c9b6=await webSearch(_0x2faa3d[_0x156f6e(0x201)]('\x20')+_0x156f6e(0x223)+_0x262117,0x3)),_0x281dee=_0x457d10||{'results':[]},_0x26c9b6?.[_0x156f6e(0x1af)]&&(_0x281dee[_0x156f6e(0x1af)]=[..._0x281dee[_0x156f6e(0x1af)]||[],..._0x26c9b6['results']]);}else _0x281dee=await webSearch(_0x262117,0x5);_0x4090d8=_0x262117;}const _0x513db3=new Date(),_0x2ca548=_0x513db3[_0xd96593(0x29c)+_0x156f6e(0x1d3)](_0x156f6e(0x1fa),{'weekday':_0x156f6e(0x228),'year':_0x156f6e(0x247),'month':_0x156f6e(0x228),'day':_0x156f6e(0x247)});let _0x10a1c0=_0x156f6e(0x21d);try{_0x10a1c0=new Intl[(_0x156f6e(0x20a))+(_0x156f6e(0x24a))](_0xd96593(0x242)+_0xd96593(0x381),{'day':'numeric','month':_0x156f6e(0x228),'year':_0xd96593(0x375)})[_0x156f6e(0x258)](_0x513db3);}catch(_0x572b43){}let _0x3d0e7a=_0x156f6e(0x22a)+_0xd96593(0x223)+_0x156f6e(0x20b);_0x3d0e7a+=_0x156f6e(0x1f6)+'\x20'+_0x2ca548+'\x0a',_0x3d0e7a+=_0xd96593(0x22f)+_0x10a1c0+'\x0a\x0a',_0x1328d2&&(_0x3d0e7a+=_0x156f6e(0x256)+'لرابط:\x20'+(_0x1328d2[_0xd96593(0x22e)]||_0x5d0955)+']\x0a',_0x3d0e7a+=_0xd96593(0x273)+_0x5d0955+'\x0a',_0x3d0e7a+=_0x156f6e(0x17b)+'\x0a'+(_0x1328d2[_0x156f6e(0x187)]?.[_0x156f6e(0x174)](0x0,0x1388)||_0x156f6e(0x25e)+_0x156f6e(0x206)+'ى')+_0xd96593(0x389));if(_0x281dee)_0x3d0e7a+=formatSearchResults(_0x281dee);return _0x3d0e7a+=_0xd96593(0x3ad)+_0xd96593(0x31e)+'الويب]\x20═══'+'\x0a',_0x3d0e7a+=_0x156f6e(0x1b7)+'ذه\x20البيانا'+_0x156f6e(0x15c)+'في\x20إجابتك.'+'\x0a',{'needed':!![],'query':_0x4090d8||_0x5d0955,'results':_0x281dee,'fetchResult':_0x1328d2,'formatted':_0x3d0e7a,'image':_0x1328d2?.[_0x156f6e(0x24d)]||null,'resultsCount':(_0x281dee?.[_0x156f6e(0x1af)]?.[_0x156f6e(0x1ca)]||0x0)+(_0x1328d2?0x1:0x0)};}function extractTextFromHTML(_0x14fb33){const _0x191104=_0x4f3d38,_0x4d7709=_0x4022f5;return _0x14fb33['replace'](/<script[\s\S]*?<\/script>/gi,'')[_0x4d7709(0x150)](/<style[\s\S]*?<\/style>/gi,'')[_0x4d7709(0x150)](/<nav[\s\S]*?<\/nav>/gi,'')['replace'](/<footer[\s\S]*?<\/footer>/gi,'')[_0x4d7709(0x150)](/<header[\s\S]*?<\/header>/gi,'')[_0x4d7709(0x150)](/<!--[\s\S]*?-->/g,'')[_0x4d7709(0x150)](/<[^>]+>/g,'\x20')[_0x191104(0x225)](/&nbsp;/g,'\x20')[_0x4d7709(0x150)](/&amp;/g,'&')[_0x4d7709(0x150)](/&lt;/g,'<')['replace'](/&gt;/g,'>')['replace'](/&quot;/g,'\x22')[_0x4d7709(0x150)](/\s{2,}/g,'\x20')[_0x4d7709(0x1f0)]();}function extractTitle(_0x8d53ee){const _0x26374d=_0x4022f5,_0x5eee83=_0x8d53ee[_0x26374d(0x24b)](/<title[^>]*>([^<]+)<\/title>/i);return _0x5eee83?_0x5eee83[0x1][_0x26374d(0x1f0)]():_0x26374d(0x24c);}function extractTitleFromText(_0x5c6890){const _0x285b54=_0x4f3d38,_0x28718c=_0x4022f5;return _0x5c6890[_0x285b54(0x24e)]('\x0a')[_0x28718c(0x220)](_0x3f2f3c=>_0x3f2f3c[_0x28718c(0x1f0)]()['length']>0x3)?.[_0x28718c(0x1f0)]()[_0x285b54(0x2ad)](0x0,0x50)||_0x28718c(0x24c);}function extractImage(_0xaa5cc7,_0x43032d){const _0x9d1406=_0x4f3d38,_0x359aa7=_0x4022f5;let _0x172129=_0xaa5cc7[_0x359aa7(0x24b)](/<meta[^>]*property=["']og:image["'][^>]*content=["']([^"']+)["']/i);if(!_0x172129)_0x172129=_0xaa5cc7[_0x359aa7(0x24b)](/<meta[^>]*content=["']([^"']+)["'][^>]*property=["']og:image["']/i);if(!_0x172129)_0x172129=_0xaa5cc7[_0x359aa7(0x24b)](/<img[^>]*src=["']([^"']+)["']/i);if(_0x172129&&_0x172129[0x1]){let _0x3698f5=_0x172129[0x1];if(_0x3698f5[_0x359aa7(0x17c)](_0x359aa7(0x1f9)))return null;if(_0x3698f5[_0x359aa7(0x17c)]('//'))_0x3698f5=_0x9d1406(0x280)+_0x3698f5;else{if(_0x3698f5[_0x9d1406(0x2b7)]('/'))try{const _0x412b83=new URL(_0x43032d);_0x3698f5=''+_0x412b83[_0x359aa7(0x16d)]+_0x3698f5;}catch(_0x24ac47){}else{if(!_0x3698f5[_0x359aa7(0x17c)](_0x359aa7(0x24f)))try{const _0x569bec=new URL(_0x43032d);_0x3698f5=_0x569bec['origin']+'/'+_0x3698f5;}catch(_0x35691d){}}}return _0x3698f5;}return null;}async function fetchImageAsBase64(_0x53d26d){const _0x4a5b95=_0x4f3d38,_0x335b76=_0x4022f5;try{const _0x2758d3=await fetch(_0x53d26d,{'signal':AbortSignal[_0x335b76(0x168)](0x1388)});if(_0x2758d3['ok']){const _0x5351fa=await _0x2758d3[_0x335b76(0x1e5)+'r']();return Buffer[_0x335b76(0x1b3)](_0x5351fa)[_0x335b76(0x1b2)](_0x4a5b95(0x283));}}catch(_0x5787c5){}return null;}export function clearSearchCache(){const _0x180cb0=_0x4022f5;searchCache[_0x180cb0(0x255)](),console[_0x180cb0(0x151)](_0x180cb0(0x245)+_0x180cb0(0x157)+_0x180cb0(0x21e));}console[_0x4022f5(0x151)](_0x4022f5(0x1c4)+_0x4022f5(0x1d5)+_0x4022f5(0x1b5)+_0x4022f5(0x257)+WEB_SEARCH_ENABLED);
+// core/webSearch.js
+// ═══════════════════════════════════════════════════════════════════
+// 🌐 WEB SEARCH & FETCH ENGINE — محرك البحث والتصفح الذكي
+// ═══════════════════════════════════════════════════════════════════
+// Primary: DuckDuckGo Instant Answers + allorigins/direct fetch
+import { WEB_SEARCH_ENABLED } from '../config/models.config.js';
+
+// ─── Cache ────────────────────────────────────────────────────────
+const searchCache = new Map();
+const CACHE_TTL = 10 * 60 * 1000; // 10 minutes
+
+// ─── Smart Detection Keywords ─────────────────────────────────────
+const SEARCH_TRIGGERS_AR = [
+    'ابحث', 'ابحثلي', 'دور', 'دورلي',
+    'بحث عن', 'ابحث عن', 'دور على',
+    'آخر أخبار', 'أخبار',
+    'معلومات عن', 'اعرف عن', 'اعرفلي',
+    'أحتاج معلومات', 'اديني معلومات',
+    'من الانترنت', 'من النت', 'من الويب',
+    'اخر تحديث', 'احدث اصدار', 'أحدث إصدار',
+    'مقارنة بين', 'عصر الانترنت', 'اعصر النت',
+    'على الانترنت', 'على النت', 'على الويب',
+    'اونلاين', 'أون لاين'
+];
+
+const SEARCH_TRIGGERS_EN = [
+    'search for', 'search about', 'look up', 'find info',
+    'find information', 'recent news', 'news about',
+    'current version', 'latest version', 'newest version',
+    'compare', 'best practices',
+    'from the internet', 'from the web', 'online',
+    'documentation for', 'docs for',
+    'search the web', 'search online', 'google'
+];
+
+// 🚫 مضادات البحث — لو موجودة يبقى المستخدم عايز بحث محلي مش إنترنت
+const ANTI_WEB_TRIGGERS = [
+    'في الملفات', 'في الكود', 'في المشروع', 'في الفولدر',
+    'في الملف', 'في السورس', 'في السيرفر', 'في الكونفج',
+    'في ملفاتنا', 'عندنا', 'عندي', 'في كودنا',
+    'in the file', 'in the code', 'in the project', 'in our code',
+    'in this file', 'in the codebase', 'locally',
+    'هنا', 'قدامك', 'اللي فاتح', 'الملف دا', 'الملف ده'
+];
+
+const TECH_CONTEXT_TRIGGERS = [
+    'react', 'vue', 'angular', 'next.js', 'nuxt', 'svelte',
+    'tailwind', 'bootstrap', 'typescript',
+    'node.js', 'deno', 'bun',
+    'python', 'django', 'flask', 'fastapi',
+    'api', 'sdk', 'library', 'framework', 'مكتبة'
+];
+
+// ═══════════════════════════════════════════════════════════════════
+// 🧠 shouldSearch — هل الرسالة تحتاج بحث؟
+// ═══════════════════════════════════════════════════════════════════
+export function shouldSearch(message) {
+    if (!WEB_SEARCH_ENABLED) return false;
+    const lower = message.toLowerCase();
+
+    // 🚫 أولاً: تحقق إن المستخدم مش عايز بحث محلي
+    const wantsLocalSearch = ANTI_WEB_TRIGGERS.some(t => lower.includes(t));
+    if (wantsLocalSearch) {
+        console.log(`[WebSearch] 🚫 Local search detected (anti-trigger matched) — skipping web search`);
+        return false;
+    }
+
+    // 🚫 تحقق إن المستخدم مش عايز تشغيل المتصفح (Browser automation)
+    const browserTriggers = [
+        'متصفح', 'المتصفح', 'بالمتصفح', 'شغل المتصفح', 'افتح المتصفح',
+        'browser', 'open browser', 'playwright', 'puppeteer', 'test website',
+        'اختبر الموقع', 'شغل الموقع', 'افتح الموقع بالمتصفح'
+    ];
+    const wantsBrowserAutomation = browserTriggers.some(t => lower.includes(t));
+    if (wantsBrowserAutomation) {
+        console.log(`[WebSearch] 🚫 Browser automation request detected — skipping web search`);
+        return false;
+    }
+
+    // URL detected → always fetch
+    if (/https?:\/\/[^\s]+/.test(lower)) return true;
+
+    // Direct trigger words
+    const hasDirectTrigger = [...SEARCH_TRIGGERS_AR, ...SEARCH_TRIGGERS_EN]
+        .some(t => lower.includes(t));
+    if (hasDirectTrigger) return true;
+
+    // Question + tech keyword
+    const isQuestion = /[؟?]/.test(message) ||
+        /^(هل|ما|كيف|لماذا|أين|متى|is |what |how |why |where |when )/i.test(lower);
+    const hasTechContext = TECH_CONTEXT_TRIGGERS.some(t => lower.includes(t));
+    if (isQuestion && hasTechContext) return true;
+
+    return false;
+}
+
+export function isWebSearchConfigured() {
+    return WEB_SEARCH_ENABLED;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔗 extractURL
+// ═══════════════════════════════════════════════════════════════════
+export function extractURL(message) {
+    const match = message.match(/https?:\/\/[^\s]+/);
+    return match ? match[0] : null;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📥 webFetch — جلب محتوى أي رابط
+// Strategy 1: allorigins proxy
+// Strategy 2: Direct fetch
+// Strategy 3: Ollama Web Fetch API (optional fallback)
+// ═══════════════════════════════════════════════════════════════════
+export async function webFetch(url) {
+    const cacheKey = `fetch_${url}`;
+    const cached = searchCache.get(cacheKey);
+    if (cached && Date.now() - cached.timestamp < CACHE_TTL) {
+        console.log(`[WebFetch] 📋 Cache hit: "${url.substring(0, 60)}"`);
+        return cached.data;
+    }
+
+    console.log(`[WebFetch] 📥 Fetching: "${url.substring(0, 80)}"`);
+
+    // ── Strategy 1: allorigins proxy ──────────────────────────────
+    try {
+        const proxyUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`;
+        const response = await fetch(proxyUrl, {
+            signal: AbortSignal.timeout(12000)
+        });
+
+        if (response.ok) {
+            const data = await response.json();
+            const html = data.contents || '';
+            if (html) {
+                const cleaned = extractTextFromHTML(html);
+                const result = {
+                    url,
+                    title: extractTitle(html),
+                    content: cleaned.substring(0, 8000),
+                    length: cleaned.length,
+                    source: 'proxy'
+                };
+                searchCache.set(cacheKey, { data: result, timestamp: Date.now() });
+                console.log(`[WebFetch] ✅ Proxy: ${result.content.length} chars`);
+                return result;
+            }
+        }
+    } catch (e) {
+        console.warn(`[WebFetch] ⚠️ Proxy failed: ${e.message}`);
+    }
+
+    // ── Strategy 3: Direct fetch ──────────────────────────────────
+    try {
+        const response = await fetch(url, {
+            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; QuantumAI/1.0)' },
+            signal: AbortSignal.timeout(8000)
+        });
+
+        if (response.ok) {
+            const html = await response.text();
+            const cleaned = extractTextFromHTML(html);
+            const imgUrl = extractImage(html, url);
+            let imageBase64 = null;
+            if (imgUrl) {
+                imageBase64 = await fetchImageAsBase64(imgUrl);
+                if (imageBase64) console.log(`[WebFetch] 🖼️ Extracted image: ${imgUrl.substring(0, 50)}`);
+            }
+
+            const result = {
+                url,
+                title: extractTitle(html),
+                content: cleaned.substring(0, 8000),
+                length: cleaned.length,
+                source: 'direct',
+                image: imageBase64
+            };
+            searchCache.set(cacheKey, { data: result, timestamp: Date.now() });
+            console.log(`[WebFetch] ✅ Direct: ${result.content.length} chars`);
+            return result;
+        }
+    } catch (e) {
+        console.warn(`[WebFetch] ⚠️ Direct fetch failed: ${e.message}`);
+    }
+
+    console.error(`[WebFetch] ❌ All strategies failed for: ${url}`);
+    return null;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔍 webSearch — البحث على الإنترنت
+// Strategy 1: DuckDuckGo Instant Answers
+// Strategy 2: Ollama Web Search API (optional fallback)
+// Strategy 3: Fallback links
+// ═══════════════════════════════════════════════════════════════════
+export async function webSearch(query, maxResults = 5) {
+    const cacheKey = `search_${query}_${maxResults}`;
+    const cached = searchCache.get(cacheKey);
+    if (cached && Date.now() - cached.timestamp < CACHE_TTL) {
+        console.log(`[WebSearch] 📋 Cache hit: "${query.substring(0, 50)}"`);
+        return cached.data;
+    }
+
+    console.log(`[WebSearch] 🔍 Searching: "${query.substring(0, 80)}"`);
+
+    // ── Strategy 1: DuckDuckGo Instant Answers ────────────────────
+    try {
+        const response = await fetch(
+            `https://api.duckduckgo.com/?q=${encodeURIComponent(query)}&format=json&no_html=1`,
+            { signal: AbortSignal.timeout(8000) }
+        );
+
+        if (response.ok) {
+            const data = await response.json();
+            const results = [];
+
+            if (data.Abstract) {
+                results.push({
+                    title: data.Heading || query,
+                    url: data.AbstractURL,
+                    snippet: data.Abstract.substring(0, 400)
+                });
+            }
+
+            (data.RelatedTopics || []).slice(0, maxResults - 1).forEach(topic => {
+                if (topic.Text && topic.FirstURL) {
+                    results.push({
+                        title: topic.Text.substring(0, 80),
+                        url: topic.FirstURL,
+                        snippet: topic.Text.substring(0, 300)
+                    });
+                }
+            });
+
+            if (results.length > 0) {
+                const finalData = { results, source: 'duckduckgo' };
+                searchCache.set(cacheKey, { data: finalData, timestamp: Date.now() });
+                console.log(`[WebSearch] ✅ DDG: ${results.length} results`);
+                return finalData;
+            }
+        }
+    } catch (e) {
+        console.warn(`[WebSearch] ⚠️ DuckDuckGo failed: ${e.message}`);
+    }
+
+    // ── Strategy 2: Fallback search links ─────────────────────────
+    const finalData = {
+        results: [
+            {
+                title: `Google: ${query}`,
+                url: `https://www.google.com/search?q=${encodeURIComponent(query)}`,
+                snippet: `Search results for "${query}" on Google`
+            },
+            {
+                title: `Bing: ${query}`,
+                url: `https://www.bing.com/search?q=${encodeURIComponent(query)}`,
+                snippet: `Search results for "${query}" on Bing`
+            }
+        ],
+        source: 'fallback'
+    };
+    searchCache.set(cacheKey, { data: finalData, timestamp: Date.now() });
+    return finalData;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎯 extractSearchQuery
+// ═══════════════════════════════════════════════════════════════════
+function extractSearchQueryBasic(message) {
+    let query = message;
+    const prefixes = [
+        /^(ابحث ?عن|ابحثلي ?عن|دور ?على|دورلي ?على|بحث ?عن)\s*/i,
+        /^(search for|find info about|look up|find information about)\s*/i,
+        /^(اديني معلومات عن|اعرف عن|اعرفلي عن)\s*/i
+    ];
+    for (const prefix of prefixes) query = query.replace(prefix, '');
+    query = query.replace(/[؟?!.,،؛:]+/g, ' ').trim();
+    if (query.length > 60) query = query.substring(0, 60).trim();
+    if (query.length < 3) query = message.replace(/[؟?!.,،]/g, '').trim().substring(0, 40);
+    return query;
+}
+
+export async function extractSearchQuery(message) {
+    // 🎯 أولاً: حاول تستخرج الكويري مباشرة من كلام المستخدم بدون LLM
+    // لأن المستخدم لما يقول "ابحث عن X" — هو عايز بالظبط X مش حاجة تانية!
+    const directQuery = extractSearchQueryBasic(message);
+    
+    // لو طلع كويري واضح (مش قصير أوي) — استخدمه مباشرة بدون LLM
+    if (directQuery && directQuery.length >= 5 && directQuery.length <= 80) {
+        console.log(`[WebSearch] 🎯 Direct query extraction: "${directQuery}"`);
+        return directQuery;
+    }
+
+    // Fallback: استخدم LLM بس مع تعليمات صارمة
+    try {
+        const { chatWithModel } = await import('./llm.js');
+        const { MODELS } = await import('../config/models.config.js');
+        const response = await chatWithModel(MODELS.FALLBACK, [
+            { role: 'system', content: `You are a search query extractor. Extract EXACTLY what the user wants to search for.
+RULES:
+1. If the user mentions a specific product name, version, or technology — keep it EXACTLY as they said it
+2. If the user says "latest version of X" — include "latest" and the EXACT name
+3. NEVER substitute or change the user's search terms
+4. Output ONLY the search query, nothing else
+5. Keep the query in the SAME language the user used
+6. Maximum 10 words` },
+            { role: 'user', content: message }
+        ], { max_tokens: 30, temperature: 0.0 });
+
+        const query = response.trim().replace(/^["']|["']$/g, '');
+        if (query && query.length >= 3 && query.length <= 80) {
+            console.log(`[WebSearch] 🤖 LLM query: "${query}"`);
+            return query;
+        }
+    } catch (e) {
+        console.warn(`[WebSearch] ⚠️ LLM query extraction failed: ${e.message}`);
+    }
+    return directQuery || message.trim().substring(0, 50);
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📋 formatSearchResults
+// ═══════════════════════════════════════════════════════════════════
+export function formatSearchResults(searchData) {
+    if (!searchData) return '';
+    const results = searchData.results || searchData;
+    if (!Array.isArray(results) || results.length === 0) return '';
+
+    let formatted = '\n═══ [نتائج البحث من الإنترنت] ═══\n';
+    formatted += `📡 المصدر: ${searchData.source || 'web'}\n\n`;
+
+    for (let i = 0; i < results.length; i++) {
+        const r = results[i];
+        formatted += `📌 [${i + 1}] ${r.title || `Result ${i + 1}`}\n`;
+        if (r.snippet) formatted += `   ${r.snippet.substring(0, 300)}\n`;
+        if (r.url) formatted += `   🔗 ${r.url}\n`;
+        formatted += '\n';
+    }
+
+    formatted += '═══ [/ نهاية نتائج البحث] ═══\n';
+    return formatted;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 smartSearch — Full pipeline
+// ═══════════════════════════════════════════════════════════════════
+export async function smartSearch(userMessage, isDeep = false) {
+    if (!isDeep && !shouldSearch(userMessage)) {
+        return { needed: false, query: null, results: null, formatted: '' };
+    }
+
+    let resultsData = null;
+    let queryUsed = null;
+    let fetchResult = null;
+
+    // 1. URL detected → fetch its content
+    const url = extractURL(userMessage);
+    if (url) {
+        console.log(`[WebSearch] 🔗 URL found: ${url}`);
+        fetchResult = await webFetch(url);
+    }
+
+    // 2. Extract query and search
+    let query = await extractSearchQuery(userMessage);
+    if (isDeep && (!query || query.length < 3)) query = userMessage.trim().substring(0, 50);
+
+    if (query && query.length > 2 && !userMessage.startsWith('http')) {
+        if (isDeep) {
+            const results1 = await webSearch(query, 5);
+            const techKeywords = TECH_CONTEXT_TRIGGERS.filter(k => query.toLowerCase().includes(k));
+            let results2 = null;
+            if (techKeywords.length > 0) {
+                results2 = await webSearch(`${techKeywords.join(' ')} latest ${query}`, 3);
+            }
+            resultsData = results1 || { results: [] };
+            if (results2?.results) {
+                resultsData.results = [...(resultsData.results || []), ...results2.results];
+            }
+        } else {
+            resultsData = await webSearch(query, 5);
+        }
+        queryUsed = query;
+    }
+
+    // 3. Format with date
+    const now = new Date();
+    const dateStr = now.toLocaleDateString('ar-EG', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+    let hijriStr = '١٤٤٧ هـ';
+    try {
+        hijriStr = new Intl.DateTimeFormat('ar-SA-u-ca-islamic', { day: 'numeric', month: 'long', year: 'numeric' }).format(now);
+    } catch (e) {}
+
+    let formatted = `\n═══ [بيانات من الإنترنت] ═══\n`;
+    formatted += `📅 التاريخ: ${dateStr}\n`;
+    formatted += `🌙 الهجري: ${hijriStr}\n\n`;
+
+    if (fetchResult) {
+        formatted += `📄 [محتوى الرابط: ${fetchResult.title || url}]\n`;
+        formatted += `🔗 ${url}\n`;
+        formatted += `📝 المحتوى:\n${fetchResult.content?.substring(0, 5000) || 'لا يمكن قراءة المحتوى'}\n\n---\n\n`;
+    }
+
+    if (resultsData) formatted += formatSearchResults(resultsData);
+
+    formatted += '═══ [/ نهاية بيانات الويب] ═══\n';
+    formatted += '💡 استخدم هذه البيانات الحديثة في إجابتك.\n';
+
+    return {
+        needed: true,
+        query: queryUsed || url,
+        results: resultsData,
+        fetchResult,
+        formatted,
+        image: fetchResult?.image || null, // 🖼️ Pass image base64 if found
+        resultsCount: (resultsData?.results?.length || 0) + (fetchResult ? 1 : 0)
+    };
+}
+
+// ─── Helpers ──────────────────────────────────────────────────────
+function extractTextFromHTML(html) {
+    return html
+        .replace(/<script[\s\S]*?<\/script>/gi, '')
+        .replace(/<style[\s\S]*?<\/style>/gi, '')
+        .replace(/<nav[\s\S]*?<\/nav>/gi, '')
+        .replace(/<footer[\s\S]*?<\/footer>/gi, '')
+        .replace(/<header[\s\S]*?<\/header>/gi, '')
+        .replace(/<!--[\s\S]*?-->/g, '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+        .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/\s{2,}/g, ' ').trim();
+}
+
+function extractTitle(html) {
+    const match = html.match(/<title[^>]*>([^<]+)<\/title>/i);
+    return match ? match[1].trim() : 'Untitled';
+}
+
+function extractTitleFromText(text) {
+    return text.split('\n').find(l => l.trim().length > 3)?.trim().substring(0, 80) || 'Untitled';
+}
+
+function extractImage(html, baseUrl) {
+    let match = html.match(/<meta[^>]*property=["']og:image["'][^>]*content=["']([^"']+)["']/i);
+    if (!match) match = html.match(/<meta[^>]*content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
+    if (!match) match = html.match(/<img[^>]*src=["']([^"']+)["']/i);
+    
+    if (match && match[1]) {
+        let imgUrl = match[1];
+        if (imgUrl.startsWith('data:')) return null; // Skip data URIs
+        if (imgUrl.startsWith('//')) imgUrl = 'https:' + imgUrl;
+        else if (imgUrl.startsWith('/')) {
+            try {
+                const base = new URL(baseUrl);
+                imgUrl = `${base.origin}${imgUrl}`;
+            } catch (e) {}
+        } else if (!imgUrl.startsWith('http')) {
+             try {
+                const base = new URL(baseUrl);
+                imgUrl = `${base.origin}/${imgUrl}`;
+            } catch (e) {}
+        }
+        return imgUrl;
+    }
+    return null;
+}
+
+async function fetchImageAsBase64(imgUrl) {
+    try {
+        const response = await fetch(imgUrl, { signal: AbortSignal.timeout(5000) });
+        if (response.ok) {
+            const arrayBuffer = await response.arrayBuffer();
+            return Buffer.from(arrayBuffer).toString('base64');
+        }
+    } catch (e) {}
+    return null;
+}
+
+// ─── Cache Management ─────────────────────────────────────────────
+export function clearSearchCache() {
+    searchCache.clear();
+    console.log('[WebSearch] 🧹 Cache cleared');
+}
+
+console.log(`🌐 WebSearch Engine loaded | Enabled: ${WEB_SEARCH_ENABLED}`);

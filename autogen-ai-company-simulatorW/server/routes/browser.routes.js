@@ -1,1 +1,263 @@
-const _0x48e3bf=_0x3dac;(function(_0x172022,_0x47315b){const _0x1957a8=_0x3dac,_0x4fa938=_0x172022();while(!![]){try{const _0x537ada=parseInt(_0x1957a8(0x1aa))/0x1+-parseInt(_0x1957a8(0x1c3))/0x2*(parseInt(_0x1957a8(0x1ad))/0x3)+parseInt(_0x1957a8(0x17b))/0x4+parseInt(_0x1957a8(0x1c9))/0x5+parseInt(_0x1957a8(0x1a6))/0x6*(parseInt(_0x1957a8(0x15b))/0x7)+-parseInt(_0x1957a8(0x182))/0x8+-parseInt(_0x1957a8(0x1c1))/0x9*(parseInt(_0x1957a8(0x1a5))/0xa);if(_0x537ada===_0x47315b)break;else _0x4fa938['push'](_0x4fa938['shift']());}catch(_0x962b19){_0x4fa938['push'](_0x4fa938['shift']());}}}(_0x1b6f,0x9b163));const _0x36b068=_0x2d1b;(function(_0x4609f3,_0x1adc28){const _0x5ad3c5=_0x3dac,_0x2b16cc=_0x2d1b,_0x465e24=_0x4609f3();while(!![]){try{const _0x16c071=parseInt(_0x2b16cc(0x122))/0x1*(parseInt(_0x2b16cc(0x165))/0x2)+-parseInt(_0x2b16cc(0x135))/0x3*(parseInt(_0x2b16cc(0x167))/0x4)+parseInt(_0x2b16cc(0x142))/0x5*(parseInt(_0x2b16cc(0x12a))/0x6)+parseInt(_0x2b16cc(0x15b))/0x7+-parseInt(_0x2b16cc(0x126))/0x8+-parseInt(_0x2b16cc(0x152))/0x9+-parseInt(_0x2b16cc(0x128))/0xa*(-parseInt(_0x2b16cc(0x117))/0xb);if(_0x16c071===_0x1adc28)break;else _0x465e24[_0x5ad3c5(0x1a2)](_0x465e24[_0x5ad3c5(0x1a9)]());}catch(_0x2475aa){_0x465e24[_0x5ad3c5(0x1a2)](_0x465e24[_0x5ad3c5(0x1a9)]());}}}(_0x4ed9,0x65d65));function _0x4ed9(){const _0x35cde5=_0x3dac,_0x5acf26=['Bgf1BMnO',_0x35cde5(0x1ca)+_0x35cde5(0x1b5),_0x35cde5(0x18a),'zxHLy3v0zv'+'rHCW','z2v0u3rHDh'+'vZ',_0x35cde5(0x160)+_0x35cde5(0x1b3),'mtKXnJaWmg'+_0x35cde5(0x1bc),_0x35cde5(0x185)+'uTDa','mtbmyxvqv0'+'O','zxjYB3i',_0x35cde5(0x187)+'u',_0x35cde5(0x1a3),_0x35cde5(0x18b),_0x35cde5(0x1d0),'l3nJCMvLBN'+'nOBW','zxzHBhvHDg'+'u',_0x35cde5(0x186)+_0x35cde5(0x184)+_0x35cde5(0x177),_0x35cde5(0x1d2),_0x35cde5(0x16e)+_0x35cde5(0x18f),_0x35cde5(0x1ab)+_0x35cde5(0x172),'C2nYzwvUC2'+_0x35cde5(0x17d),_0x35cde5(0x174)+_0x35cde5(0x191),_0x35cde5(0x1b7),_0x35cde5(0x1c6)+'u',_0x35cde5(0x1c4)+_0x35cde5(0x18c),'yMLSAxr5vh'+'jLzq','l2fJDgLVBG',_0x35cde5(0x1b8),'zgf0ytOGw0'+'rptG',_0x35cde5(0x17c)+_0x35cde5(0x1af),_0x35cde5(0x1d4)+_0x35cde5(0x1ba),'yw5HBhL6zv'+'bHzW','ywn0Aw9U','l2XHDw5JAa',_0x35cde5(0x1d1)+'nhqK5w',_0x35cde5(0x17e)+_0x35cde5(0x16a),'z2v0qwnJzx'+_0x35cde5(0x163),_0x35cde5(0x188),'DgfZAYbHBM'+_0x35cde5(0x15e),_0x35cde5(0x178),_0x35cde5(0x19c)+_0x35cde5(0x1cb),_0x35cde5(0x1a8)+_0x35cde5(0x179),_0x35cde5(0x199),'z2vUAxvZ',_0x35cde5(0x158)+'u',_0x35cde5(0x1be)+_0x35cde5(0x162),_0x35cde5(0x176)+'rL',_0x35cde5(0x1ae),_0x35cde5(0x1a0),'DxjSihjLCx'+_0x35cde5(0x175),_0x35cde5(0x1b4)+_0x35cde5(0x1cd),_0x35cde5(0x1cf)+'z5','2yRySDIN2y'+_0x35cde5(0x1bb)+_0x35cde5(0x17a),'tM8GyNjVD3'+'nLCG',_0x35cde5(0x180)+'5N',_0x35cde5(0x198)+'vY',_0x35cde5(0x167)+_0x35cde5(0x181),_0x35cde5(0x168),_0x35cde5(0x1ac),_0x35cde5(0x1d3)+_0x35cde5(0x1c7),'DcbSyxvUy2'+_0x35cde5(0x17f),_0x35cde5(0x1bf),_0x35cde5(0x1c8),_0x35cde5(0x19d),'zw5K',_0x35cde5(0x1b2),_0x35cde5(0x183),_0x35cde5(0x1b0),_0x35cde5(0x173),'mta0ndG0C0'+_0x35cde5(0x19b),_0x35cde5(0x197)+_0x35cde5(0x16f),_0x35cde5(0x161),_0x35cde5(0x189)+_0x35cde5(0x18d),_0x35cde5(0x166),_0x35cde5(0x192),_0x35cde5(0x16b),_0x35cde5(0x1a7),'B3jZ',_0x35cde5(0x159),'ihj1BM5PBM'+'C',_0x35cde5(0x16d)];return _0x4ed9=function(){return _0x5acf26;},_0x4ed9();}function _0x3dac(_0x54a842,_0x3a229c){_0x54a842=_0x54a842-0x157;const _0x1b6f9b=_0x1b6f();let _0x3dac4a=_0x1b6f9b[_0x54a842];if(_0x3dac['wOmhCM']===undefined){var _0x576c9c=function(_0x2fd5f3){const _0xb4fb04='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x495881='',_0x4609f3='';for(let _0x1adc28=0x0,_0x2b16cc,_0x465e24,_0x16c071=0x0;_0x465e24=_0x2fd5f3['charAt'](_0x16c071++);~_0x465e24&&(_0x2b16cc=_0x1adc28%0x4?_0x2b16cc*0x40+_0x465e24:_0x465e24,_0x1adc28++%0x4)?_0x495881+=String['fromCharCode'](0xff&_0x2b16cc>>(-0x2*_0x1adc28&0x6)):0x0){_0x465e24=_0xb4fb04['indexOf'](_0x465e24);}for(let _0x2475aa=0x0,_0x5acf26=_0x495881['length'];_0x2475aa<_0x5acf26;_0x2475aa++){_0x4609f3+='%'+('00'+_0x495881['charCodeAt'](_0x2475aa)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x4609f3);};_0x3dac['ezjxAO']=_0x576c9c,_0x3dac['SHidag']={},_0x3dac['wOmhCM']=!![];}const _0x18752d=_0x1b6f9b[0x0],_0x3bb14f=_0x54a842+_0x18752d,_0x3598b4=_0x3dac['SHidag'][_0x3bb14f];return!_0x3598b4?(_0x3dac4a=_0x3dac['ezjxAO'](_0x3dac4a),_0x3dac['SHidag'][_0x3bb14f]=_0x3dac4a):_0x3dac4a=_0x3598b4,_0x3dac4a;}import _0x495881 from'express';import{BrowserAgent,getOrCreateAgent,getActiveAgent}from'../browser-agent/browser-agent.js';function _0x2d1b(_0x4c3b52,_0x29f302){const _0x399b1a=_0x3dac;_0x4c3b52=_0x4c3b52-0x117;const _0x2eddcb=_0x4ed9();let _0x55b833=_0x2eddcb[_0x4c3b52];if(_0x2d1b[_0x399b1a(0x1c5)]===undefined){var _0x3ab078=function(_0x527ba2){const _0x5b7d3a=_0x399b1a,_0x178506='abcdefghij'+_0x5b7d3a(0x19e)+'uvwxyzABCD'+'EFGHIJKLMN'+_0x5b7d3a(0x1c2)+_0x5b7d3a(0x170)+_0x5b7d3a(0x1cc);let _0x3c776d='',_0x29e9fd='';for(let _0x19f409=0x0,_0x12a94e,_0x289ae6,_0x6c2a14=0x0;_0x289ae6=_0x527ba2[_0x5b7d3a(0x194)](_0x6c2a14++);~_0x289ae6&&(_0x12a94e=_0x19f409%0x4?_0x12a94e*0x40+_0x289ae6:_0x289ae6,_0x19f409++%0x4)?_0x3c776d+=String[_0x5b7d3a(0x1a1)+'de'](0xff&_0x12a94e>>(-0x2*_0x19f409&0x6)):0x0){_0x289ae6=_0x178506[_0x5b7d3a(0x157)](_0x289ae6);}for(let _0x501749=0x0,_0x498270=_0x3c776d['length'];_0x501749<_0x498270;_0x501749++){_0x29e9fd+='%'+('00'+_0x3c776d['charCodeAt'](_0x501749)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x29e9fd);};_0x2d1b['WZekOR']=_0x3ab078,_0x2d1b[_0x399b1a(0x19a)]={},_0x2d1b[_0x399b1a(0x1c5)]=!![];}const _0x35e10d=_0x2eddcb[0x0],_0x2589b6=_0x4c3b52+_0x35e10d,_0x5165e9=_0x2d1b[_0x399b1a(0x19a)][_0x2589b6];return!_0x5165e9?(_0x55b833=_0x2d1b[_0x399b1a(0x15c)](_0x55b833),_0x2d1b[_0x399b1a(0x19a)][_0x2589b6]=_0x55b833):_0x55b833=_0x5165e9,_0x55b833;}import{BrowserEngine}from'../browser-agent/browser-engine.js';const router=_0x495881[_0x36b068(0x163)]();function _0x1b6f(){const _0x118006=['mJe3oda3txrxDeP0','qK12meqYovLbma','EtjyvKmYDq','m2LtvKPfrq','CNyWA2nh','teLbCq','Du05murNDLK','Bgf5Bge','DgC5tKnx','yLvcvW','BNrLwM5KBtvTtG','ovn6Cq','y29UC29SzuXVzW','q012v0iZAJa','rgHmv3PX','CM9S','u0D5vW','u0CYBhr5udLnzG','DLr5mdLRCLC','C3rHDhvZ','q01xr0nnDLHeDW','rdnQuerNDq','qNjVD3nLCIbUBW','mJqZnZGZCvzZzgXX','t1bruLnuvvzxwa','mZe0nZi2EgPsCuLX','rgDmvKjjyJbfEa','swDpz1Ll','BdjUvKjoBLzczW','rgH3s25xCMe','EJj2ma','nJiXmteWnuTJrffUDa','EJj2mheYovvdmG','yJbbCq','odKRlZ0','ugXezuG1CuC','BwvZC2fNzq','qZnYwuf3nu5bDW','EK1mu0rNDLK','Bxrhmw5ABtf0zq','qZjUwuiYwfm','BuPhng90EvLTDq','BhHUmennDKHcDa','ANnVBG','Aw5KzxHpzG','qK04vhKYzKPbzW','EMDMmhL0t0C','z2v0u3rHDhvZ','ntm2nte1n1jcD1PUsG','v1PLA09s','Cg9ZDa','CuDeCq','l3n0yxr1CW','Cu5QvKqZBKXdsq','B2HIExDosfv1Cq','tfL6Cq','BLPbCq','zvzPC3vHBgX5','yM9KEq','q2C5wKrH','CtjMsKfNDvrXmG','EJj2mhjLow4','BgvUz3rO','tfzcrW','qZnYserODLO','C2vSzwn0','qMD2vxOZCK8','rgD2nerJouXetq','mwneCq','wvOWmtiZndu2nW','zgf0ytOGw0rptG','DLLdrW','BdjUu0iZBKW','B2r5ng5ABvH2mG','DLbdrW','Bdi1sernte55Ea','udLnzq','Eu05s0vX','DvrerW','mNL0Evbx','nda5mdm4oe1ezxHdsW','BdjMsNKYDLPdmG','sfzeyq','Cti5vujnDKPezW','seX6yq','qZn2sumZCLLbDW','ovveyq','nJqZmZm2ogfkthDKqG','qZnYtenH','twGYBgr6sfLKEq','Bdj2nhP3BJfezW','mMSZEKHUtwvPBG','BMriDerNELPfDq','ExHUuG','BKPhng5AAvHTzW','B3H6zNP3rhfeCq','qu5UvKjh','yKXVrW','whD3DZKZEvC','AgfYC2v0pxv0zG','DLveyq','2lxzGDIT2kKG2kJyTDIX2yRyPW','AJbetg5V','BdjYvKjX','C2nYB2XS','y2HHCKf0','A2vLCc1HBgL2zq','vw5RBM93BIbHyW','D2mXyNKYBKXcyW','qZj2mhnNDKH6zW','EK16tenntfv6vW','rLnUDxHq','ENncDxPy','qZj2u3P3BJb0mW','EtjyuhKYuW','A2XTBM9WCxjZDa','z290BW','BeK0vq','zNjVBunOyxjdBW','ChvZAa','qwC5mNP4Aq','2ySG2yJyO9I52lCG2kRzGTIX','nJeWr2fuvuTX','nMz5ChfXza','qND2wKmYzK56Cq','BdjMvxL3wdvftq','C2HPzNq'];_0x1b6f=function(){return _0x118006;};return _0x1b6f();}let manualEngine=null;router[_0x36b068(0x118)](_0x36b068(0x141),async(_0x1a7bb3,_0xde205)=>{const _0x3f2aca=_0x36b068;try{if(!manualEngine)manualEngine=new BrowserEngine();const _0x4ee8=await manualEngine[_0x3f2aca(0x120)](_0x1a7bb3['body']);_0xde205[_0x3f2aca(0x12c)]({'success':!![],..._0x4ee8});}catch(_0x20b917){_0xde205[_0x3f2aca(0x11a)](0x1f4)[_0x3f2aca(0x12c)]({'success':![],'error':_0x20b917[_0x3f2aca(0x11b)]});}}),router[_0x36b068(0x118)](_0x36b068(0x164),async(_0x1d31fa,_0x43cee3)=>{const _0x14f85a=_0x3dac,_0x392f74=_0x36b068;try{if(!manualEngine)return _0x43cee3[_0x392f74(0x12c)]({'success':!![],'message':_0x392f74(0x155)+_0x392f74(0x11e)});const _0x1e6711=await manualEngine[_0x392f74(0x15a)]();manualEngine=null,_0x43cee3[_0x14f85a(0x1d5)]({'success':!![],..._0x1e6711});}catch(_0x350292){_0x43cee3[_0x392f74(0x11a)](0x1f4)[_0x14f85a(0x1d5)]({'success':![],'error':_0x350292[_0x392f74(0x11b)]});}}),router[_0x48e3bf(0x15d)](_0x36b068(0x14e),async(_0x3cb2e9,_0x5caf64)=>{const _0x270dbc=_0x48e3bf,_0x5f14df=_0x36b068;try{if(!manualEngine)return _0x5caf64[_0x5f14df(0x11a)](0x190)[_0x5f14df(0x12c)]({'success':![],'error':_0x270dbc(0x1c0)+_0x5f14df(0x15c)});const {url:_0x5a4e7b}=_0x3cb2e9[_0x5f14df(0x147)];if(!_0x5a4e7b)return _0x5caf64[_0x5f14df(0x11a)](0x190)[_0x5f14df(0x12c)]({'success':![],'error':_0x5f14df(0x151)+'ed'});const _0x1c677f=await manualEngine[_0x270dbc(0x19f)](_0x5a4e7b);_0x5caf64[_0x5f14df(0x12c)](_0x1c677f);}catch(_0x1f8c5f){_0x5caf64[_0x5f14df(0x11a)](0x1f4)[_0x5f14df(0x12c)]({'success':![],'error':_0x1f8c5f[_0x5f14df(0x11b)]});}}),router[_0x36b068(0x118)](_0x36b068(0x12e)+'t',async(_0x355a8e,_0x135d66)=>{const _0x16cbd8=_0x48e3bf,_0x3ea0b0=_0x36b068;try{if(!manualEngine)return _0x135d66[_0x3ea0b0(0x11a)](0x190)[_0x16cbd8(0x1d5)]({'success':![],'error':_0x3ea0b0(0x125)+_0x3ea0b0(0x15c)});const _0x3320da=await manualEngine[_0x3ea0b0(0x134)](_0x355a8e[_0x3ea0b0(0x147)]);_0x135d66[_0x3ea0b0(0x12c)](_0x3320da);}catch(_0x13d277){_0x135d66[_0x16cbd8(0x1bd)](0x1f4)[_0x3ea0b0(0x12c)]({'success':![],'error':_0x13d277[_0x3ea0b0(0x11b)]});}}),router[_0x36b068(0x118)](_0x36b068(0x119),async(_0x67dfde,_0x109a54)=>{const _0x27aae9=_0x48e3bf,_0x313127=_0x36b068;try{if(!manualEngine)return _0x109a54[_0x313127(0x11a)](0x190)[_0x27aae9(0x1d5)]({'success':![],'error':_0x313127(0x125)+_0x313127(0x15c)});const _0xa80b39=await manualEngine[_0x313127(0x159)](_0x67dfde[_0x313127(0x147)]);_0x109a54[_0x27aae9(0x1d5)](_0xa80b39);}catch(_0x14cd39){_0x109a54['status'](0x1f4)[_0x313127(0x12c)]({'success':![],'error':_0x14cd39[_0x313127(0x11b)]});}}),router[_0x36b068(0x118)](_0x36b068(0x13d)+'lity',async(_0x2780aa,_0x3670ef)=>{const _0x7b078a=_0x48e3bf,_0x3d2d11=_0x36b068;try{if(!manualEngine)return _0x3670ef[_0x3d2d11(0x11a)](0x190)[_0x3d2d11(0x12c)]({'success':![],'error':_0x3d2d11(0x125)+'t\x20launched'});const _0x3cc5dd=await manualEngine[_0x3d2d11(0x144)+_0x3d2d11(0x139)]();_0x3670ef[_0x3d2d11(0x12c)](_0x3cc5dd);}catch(_0x364dc2){_0x3670ef[_0x3d2d11(0x11a)](0x1f4)[_0x3d2d11(0x12c)]({'success':![],'error':_0x364dc2[_0x7b078a(0x1ce)]});}}),router[_0x36b068(0x118)](_0x36b068(0x137),async(_0x4ad4d5,_0x817575)=>{const _0x1cc8ec=_0x36b068;try{if(!manualEngine)return _0x817575[_0x1cc8ec(0x12c)]({'success':!![],'logs':[],'count':0x0});const _0xbefb87=_0x4ad4d5[_0x1cc8ec(0x147)][_0x1cc8ec(0x12d)]||null,_0x69fa5d=manualEngine[_0x1cc8ec(0x121)+_0x1cc8ec(0x161)](_0xbefb87);_0x817575[_0x1cc8ec(0x12c)](_0x69fa5d);}catch(_0x49c027){_0x817575[_0x1cc8ec(0x11a)](0x1f4)[_0x1cc8ec(0x12c)]({'success':![],'error':_0x49c027[_0x1cc8ec(0x11b)]});}}),router[_0x48e3bf(0x15d)](_0x36b068(0x13a),async(_0x5b1136,_0x24f6ed)=>{const _0x32f324=_0x48e3bf,_0x4aa285=_0x36b068;try{if(!manualEngine)return _0x24f6ed[_0x4aa285(0x11a)](0x190)[_0x4aa285(0x12c)]({'success':![],'error':_0x4aa285(0x125)+_0x4aa285(0x15c)});const {type:_0x597a4d,selector:_0x356484,text:_0x317ad6,direction:_0x3b28ed,amount:_0x16b77c,code:_0x1d850b,value:_0x1629a9}=_0x5b1136[_0x4aa285(0x147)];let _0x2bbeb2;switch(_0x597a4d){case _0x4aa285(0x15f):_0x2bbeb2=await manualEngine[_0x4aa285(0x15f)](_0x356484);break;case _0x4aa285(0x13b):_0x2bbeb2=await manualEngine[_0x4aa285(0x13b)](_0x356484,_0x317ad6);break;case _0x4aa285(0x131):_0x2bbeb2=await manualEngine[_0x32f324(0x193)](_0x3b28ed,_0x16b77c);break;case _0x4aa285(0x12b):_0x2bbeb2=await manualEngine[_0x4aa285(0x12b)](_0x356484);break;case _0x32f324(0x16c):_0x2bbeb2=await manualEngine[_0x4aa285(0x148)+'on'](_0x356484,_0x1629a9);break;case _0x4aa285(0x12f):_0x2bbeb2=await manualEngine[_0x4aa285(0x12f)](_0x1d850b);break;default:_0x2bbeb2={'success':![],'error':_0x32f324(0x196)+_0x4aa285(0x138)+'\x20'+_0x597a4d};}_0x24f6ed[_0x4aa285(0x12c)](_0x2bbeb2);}catch(_0x15f420){_0x24f6ed[_0x4aa285(0x11a)](0x1f4)[_0x4aa285(0x12c)]({'success':![],'error':_0x15f420[_0x4aa285(0x11b)]});}}),router[_0x48e3bf(0x15d)](_0x36b068(0x127)+_0x36b068(0x145),async(_0x55c7d7,_0x244169)=>{const _0xddb355=_0x48e3bf,_0x41f8ec=_0x36b068,{task:_0xa303a7,url:_0x3492d5,agent:agent=_0x41f8ec(0x14b)}=_0x55c7d7[_0xddb355(0x165)];if(!_0xa303a7||!_0x3492d5)return _0x244169[_0x41f8ec(0x11a)](0x190)[_0x41f8ec(0x12c)]({'success':![],'error':_0x41f8ec(0x146)+_0x41f8ec(0x14d)+'d'});_0x244169[_0x41f8ec(0x157)]('Content-Ty'+'pe',_0x41f8ec(0x132)+_0x41f8ec(0x13e)+_0xddb355(0x18e)+'-8'),_0x244169[_0x41f8ec(0x157)](_0x41f8ec(0x158)+_0xddb355(0x1b9),_0x41f8ec(0x14c)),_0x244169[_0x41f8ec(0x157)](_0x41f8ec(0x143),_0xddb355(0x195)),_0x244169[_0x41f8ec(0x157)](_0x41f8ec(0x166)+_0x41f8ec(0x14a),'no');const _0x8ccf9d=getOrCreateAgent(agent);try{const _0x4bb6a8=await _0x8ccf9d[_0x41f8ec(0x123)+'k'](_0xa303a7,_0x3492d5,_0x43acc3=>{const _0x22dac9=_0xddb355,_0x58c552=_0x41f8ec,_0x2891c4={'type':_0x58c552(0x162),'step':_0x43acc3[_0x58c552(0x162)],'action':_0x43acc3[_0x58c552(0x140)],'screenshot':_0x43acc3[_0x58c552(0x134)]?_0x43acc3[_0x58c552(0x134)][_0x58c552(0x156)](0x0,0x64)+_0x58c552(0x150):null,'hasScreenshot':!!_0x43acc3['screenshot'],'consoleLogs':_0x43acc3[_0x22dac9(0x1b6)+'s']?.[_0x22dac9(0x169)]||0x0,'networkErrors':_0x43acc3[_0x58c552(0x133)+_0x58c552(0x11c)]?.[_0x58c552(0x11f)]||0x0};_0x244169[_0x58c552(0x15d)](_0x58c552(0x11d)+JSON[_0x58c552(0x153)](_0x2891c4)+'\x0a\x0a');});_0x244169[_0x41f8ec(0x15d)](_0x41f8ec(0x11d)+JSON[_0x41f8ec(0x153)]({'type':_0x41f8ec(0x136),..._0x4bb6a8})+'\x0a\x0a'),_0x244169[_0x41f8ec(0x15d)](_0xddb355(0x171)+_0x41f8ec(0x14f)),_0x244169[_0x41f8ec(0x160)]();}catch(_0x51e4f5){_0x244169[_0x41f8ec(0x15d)](_0x41f8ec(0x11d)+JSON[_0x41f8ec(0x153)]({'type':_0x41f8ec(0x129),'error':_0x51e4f5[_0x41f8ec(0x11b)]})+'\x0a\x0a'),_0x244169[_0x41f8ec(0x15d)](_0x41f8ec(0x13c)+_0x41f8ec(0x14f)),_0x244169[_0x41f8ec(0x160)]();}}),router[_0x48e3bf(0x15d)](_0x36b068(0x149)+'isual',async(_0x554ec2,_0x24708c)=>{const _0xe7cbbb=_0x48e3bf,_0x52030a=_0x36b068,{url:_0xc232cc,task:task=_0x52030a(0x130)+_0xe7cbbb(0x190)+_0xe7cbbb(0x1a4)+_0x52030a(0x154)+'ً',agent:agent=_0xe7cbbb(0x1b1)}=_0x554ec2[_0x52030a(0x147)];if(!_0xc232cc)return _0x24708c[_0x52030a(0x11a)](0x190)[_0xe7cbbb(0x1d5)]({'success':![],'error':_0x52030a(0x151)+'ed'});try{const _0x43068f=getOrCreateAgent(agent),_0x4bc6aa=await _0x43068f[_0x52030a(0x13f)+_0xe7cbbb(0x164)](_0xc232cc,task);_0x24708c[_0x52030a(0x12c)](_0x4bc6aa);}catch(_0x576f2d){_0x24708c[_0x52030a(0x11a)](0x1f4)[_0x52030a(0x12c)]({'success':![],'error':_0x576f2d[_0x52030a(0x11b)]});}}),router[_0x36b068(0x15e)](_0x48e3bf(0x15f),(_0x18e0c3,_0x2b772c)=>{const _0x4a1148=_0x48e3bf,_0x2f0e96=_0x36b068,_0x3fddac=getActiveAgent();_0x2b772c[_0x2f0e96(0x12c)]({'success':!![],'manualBrowser':manualEngine?manualEngine[_0x4a1148(0x15a)]():null,'agent':_0x3fddac?_0x3fddac[_0x2f0e96(0x124)]():null});});export default router;
+// server/routes/browser.routes.js
+// ═══════════════════════════════════════════════════════════════════
+// 🌐 BROWSER AGENT API ROUTES
+// التحكم بالمتصفح وتنفيذ مهام ذكية عبر Kimi K2.5 Vision
+// ═══════════════════════════════════════════════════════════════════
+
+import express from 'express';
+import { BrowserAgent, getOrCreateAgent, getActiveAgent } from '../browser-agent/browser-agent.js';
+import { BrowserEngine } from '../browser-agent/browser-engine.js';
+
+const router = express.Router();
+
+// Singleton engine for manual control
+let manualEngine = null;
+
+// ═══════════════════════════════════════════════════════════════
+// 🚀 LIFECYCLE
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * POST /api/browser/launch
+ * Launch a browser instance
+ */
+router.post('/launch', async (req, res) => {
+	try {
+		if (!manualEngine) manualEngine = new BrowserEngine();
+		const result = await manualEngine.launch(req.body);
+		res.json({ success: true, ...result });
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+/**
+ * POST /api/browser/close
+ * Close the browser
+ */
+router.post('/close', async (req, res) => {
+	try {
+		if (!manualEngine) return res.json({ success: true, message: 'No browser running' });
+		const result = await manualEngine.close();
+		manualEngine = null;
+		res.json({ success: true, ...result });
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+// ═══════════════════════════════════════════════════════════════
+// 🧭 NAVIGATION
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * POST /api/browser/navigate
+ * Navigate to a URL
+ * Body: { url: string }
+ */
+router.post('/navigate', async (req, res) => {
+	try {
+		if (!manualEngine) return res.status(400).json({ success: false, error: 'Browser not launched' });
+		const { url } = req.body;
+		if (!url) return res.status(400).json({ success: false, error: 'url required' });
+		const result = await manualEngine.goto(url);
+		res.json(result);
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+// ═══════════════════════════════════════════════════════════════
+// 👁️ OBSERVATION
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * POST /api/browser/screenshot
+ * Take a screenshot
+ */
+router.post('/screenshot', async (req, res) => {
+	try {
+		if (!manualEngine) return res.status(400).json({ success: false, error: 'Browser not launched' });
+		const result = await manualEngine.screenshot(req.body);
+		res.json(result);
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+/**
+ * POST /api/browser/dom
+ * Get simplified DOM
+ */
+router.post('/dom', async (req, res) => {
+	try {
+		if (!manualEngine) return res.status(400).json({ success: false, error: 'Browser not launched' });
+		const result = await manualEngine.getDOM(req.body);
+		res.json(result);
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+/**
+ * POST /api/browser/accessibility
+ * Get accessibility tree
+ */
+router.post('/accessibility', async (req, res) => {
+	try {
+		if (!manualEngine) return res.status(400).json({ success: false, error: 'Browser not launched' });
+		const result = await manualEngine.getAccessibilityTree();
+		res.json(result);
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+/**
+ * POST /api/browser/console
+ * Get console logs
+ */
+router.post('/console', async (req, res) => {
+	try {
+		if (!manualEngine) return res.json({ success: true, logs: [], count: 0 });
+		const filter = req.body.filter || null;
+		const result = manualEngine.getConsoleLogs(filter);
+		res.json(result);
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+// ═══════════════════════════════════════════════════════════════
+// 🖱️ ACTIONS
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * POST /api/browser/action
+ * Execute a browser action
+ * Body: { type: 'click'|'type'|'scroll'|'hover'|'evaluate', selector?, text?, direction?, code? }
+ */
+router.post('/action', async (req, res) => {
+	try {
+		if (!manualEngine) return res.status(400).json({ success: false, error: 'Browser not launched' });
+		const { type, selector, text, direction, amount, code, value } = req.body;
+
+		let result;
+		switch (type) {
+			case 'click':
+				result = await manualEngine.click(selector);
+				break;
+			case 'type':
+				result = await manualEngine.type(selector, text);
+				break;
+			case 'scroll':
+				result = await manualEngine.scroll(direction, amount);
+				break;
+			case 'hover':
+				result = await manualEngine.hover(selector);
+				break;
+			case 'select':
+				result = await manualEngine.selectOption(selector, value);
+				break;
+			case 'evaluate':
+				result = await manualEngine.evaluate(code);
+				break;
+			default:
+				result = { success: false, error: `Unknown action type: ${type}` };
+		}
+
+		res.json(result);
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+// ═══════════════════════════════════════════════════════════════
+// 🤖 AI-POWERED TASKS
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * POST /api/browser/execute-task
+ * Execute a full AI-powered browser task (SSE stream)
+ * Body: { task: string, url: string, agent?: string }
+ */
+router.post('/execute-task', async (req, res) => {
+	const { task, url, agent = 'genius' } = req.body;
+
+	if (!task || !url) {
+		return res.status(400).json({ success: false, error: 'task and url required' });
+	}
+
+	// SSE Headers
+	res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+	res.setHeader('Cache-Control', 'no-cache');
+	res.setHeader('Connection', 'keep-alive');
+	res.setHeader('X-Accel-Buffering', 'no');
+
+	const browserAgent = getOrCreateAgent(agent);
+
+	try {
+		const report = await browserAgent.executeTask(task, url, (step) => {
+			// Stream each step as SSE
+			const data = {
+				type: 'step',
+				step: step.step,
+				action: step.action,
+				screenshot: step.screenshot ? step.screenshot.substring(0, 100) + '...' : null,
+				hasScreenshot: !!step.screenshot,
+				consoleLogs: step.consoleLogs?.length || 0,
+				networkErrors: step.networkErrors?.length || 0,
+			};
+			res.write(`data: ${JSON.stringify(data)}\n\n`);
+		});
+
+		// Send final report
+		res.write(`data: ${JSON.stringify({ type: 'report', ...report })}\n\n`);
+		res.write(`data: [DONE]\n\n`);
+		res.end();
+	} catch (e) {
+		res.write(`data: ${JSON.stringify({ type: 'error', error: e.message })}\n\n`);
+		res.write(`data: [DONE]\n\n`);
+		res.end();
+	}
+});
+
+/**
+ * POST /api/browser/analyze-visual
+ * Analyze a page visually using K2.5 Vision (multi-frame)
+ * Body: { url: string, task?: string, agent?: string }
+ */
+router.post('/analyze-visual', async (req, res) => {
+	const { url, task = 'حلل هذه الصفحة بصرياً وأعط تقريراً شاملاً', agent = 'layla' } = req.body;
+
+	if (!url) {
+		return res.status(400).json({ success: false, error: 'url required' });
+	}
+
+	try {
+		const browserAgent = getOrCreateAgent(agent);
+		const result = await browserAgent.analyzePageVisually(url, task);
+		res.json(result);
+	} catch (e) {
+		res.status(500).json({ success: false, error: e.message });
+	}
+});
+
+// ═══════════════════════════════════════════════════════════════
+// 📊 STATUS
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * GET /api/browser/status
+ * Get browser status
+ */
+router.get('/status', (req, res) => {
+	const activeAgent = getActiveAgent();
+	res.json({
+		success: true,
+		manualBrowser: manualEngine ? manualEngine.getStatus() : null,
+		agent: activeAgent ? activeAgent.getStatus() : null,
+	});
+});
+
+export default router;

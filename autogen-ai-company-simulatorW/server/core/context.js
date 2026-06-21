@@ -1,1 +1,418 @@
-function _0x50e2(){const _0x16abaf=['mMXTrW','nti2nZGYt3LIEunm','Eti5venNweXezW','qNDMvW','CgfYC2u','wvOWmtiZndu2nW','rNLpC2r5udLnzq','qxHUwKr3DLO','EtnUwNznzLLbDW','C2vJDgLVBNndBW','EK05wxj3zKPbyq','zJj6Cq','2kFySDIO2lCG2ypzHcdyP9Me','DgvYthPntfvbEa','mNL4EKLUsvmYEq','Eu1ytenzzhLqoq','zMLUzeLUzgv4','BKXdvW','zNvUy3rPB25Z','zeLmEMrjthPHrW','su4YEvnhmNL4EG','C3vYwMLUtwKYAW','odKRlZ0','mNL0EKHX','nJznEwTYt0q','tZLnzW','2ytyPYdyQTI52yRyRYdyQTI5','y2HHCKf0','qu1MmNL4BKPdtq','mNPOEKDesvbVsq','qK05mW','shv0Cq','DKT1vW','mNL0Evjx','zNjVBunOyxjdBW','ExDUsKr3mtfczW','EK52vxKZCLbcmG','DMfYAwfIBgvZ','Aw9RDKTVA3zlBW','ywnJDw11Bgf0zq','zxH0CMfJDentuW','BgvUz3rO','mMTsEva5svqYAW','mMTWEvm5twyYAW','ENC1mgLNwfbdmW','Aw5jtZjRl3PiBG','qZnYserOBq','qJjYtgLNELLcmG','mMTsEvvh','Eti5vurNDLveyq','EtjysemZBKXdvW','qxCXv0iZAJbdvW','C3rHDhm','BNv2ANrltgnXvW','ANL6zxP3rhe','AhrTBa','BgnSv0D2','mMXOEKLutwjPBG','oeCYExH6seLKEq','sZzPyq','uwjSrezn','ntbdvW','mMTsEvjusvyYAW','rNj5BwTk','DhjPBq','mMTsEu85twqYAW','ntaYntK0mhjvrfjhBW','Aw5KzxHpzG','mNL0EKDH','uhrYyq','EK1mu3P4Bq','qxDYwG','nfbzzMLMBKX5mW','cGOVlYdILzdILzdILzaG','CKX6yq','AMf2yxnJCMLWDa','ovvdvW','zgvMAw5PDgLVBG','Dg9tDhjPBMC','sdr3DZLrDKC','zMLSzq','tfzcrW','rNPiBK1HAwDT','qNHIu3P4CKX6yq','EtnUwG','nZa5otiWnenlCLngvW','mNLkEva5twvPBG','A2XTBM9WCxjZDa','qK1XnMLH','wePZmhzsruC','q2H2wKfH','mMTgEKLx','mMTgEvjusveYAW','AwDyuejnDLO','ChvZAa','ywrKu2vJDgLVBG','A3zlB2T2s29RDG','qtj2nxPoAKHcDW','ndaYotzABuPQuwO','y3nZ','twKYA0z6sg5nzG','mMXKEKHx','su4YExr6r2nIuG','qZnYwur3BJbbDW','rhHYtenx','C3rYAw5NAwz5','AM9PBG','BMrcvW','twyYBhb5uw5nyW','nuHcCq','C2f2zvbVAw50CW','zenVzgu','C3rYDwn0Aw9UCW','mMTgEvm5sveYAW','ENHimennzKPezq','t0CYA0z6sg5nzG','qZj2sKrNtfzctG','yMfJAYb0BZOG','zwzPBML0Aw9UCW','ogORC1zjyNr5Ea','qZj2wKmYtfzcsW','CK5eDuWZD0C','qZi1senOBK9cmW','ruzhseLks0XntG','C3bSAxq','mMXoEvnX','n3Lsou1MAw5jtG','ELzeCq','ywjJzgvMz2HPAG','qZj2sKrNtfzcsW','qZjyuhKYDq','qK5YtevOCMDcmW','rgHQuejX','CKrPyq','qxC1mhP3rfL5Ea','mtKYnJaYmMD3zuf3ua','EtjysemZBM95DW','n3Lsou1MAw5nAa','y2HHCKnVzgvbDa','mNL0Evi5twKYAW','Bxr5m25kq1HTtG','EtnQthL4CKX1mG','zwn0Aw9UCW','EtnUwNeYweHdmW','odq4A01Py21U','mNLsEvnesu4YAW','BuP5nw5KEvLUzq','DZbUvKjoCKXfAa','mMTgEKHUsvyYEq','ENHithLx','mNLHrW','qxC1s3P4shb6rW','ENDUmef3ovvdvW','z2vUzxjHDgvdBW','Dxz3EhL6qujdra','BgLUzxm','BNr1vW','rgC5mhL3wg1bDW','qu05uejh','qK5Xr3KZAKX5Ea','qwHYvejH','BxrXm21kqZrbmq','udLjwG','igfKzgvKoIa','EMvUvNPNDq','qZnIrG','2yJyRnMi2k/yQq','A3zly2frBfDp','AxnbCNjHEq','q005u0jNAKH5mG','Eti5mujoCM1bDW','mNLOEKG5su4','Aw5jtJj5DhPhyW','wfbctunh','mNPOEKDesvbPBG','DhLWzq','y0DpvMTjzeLmEG','EKXPzMjwqxe','tfDeyq','EMDMmhL1zJbeAa','nJm1mJjzDeviBuy','DND1mKXJ','C2HPzNq','rNPiC2r6sfrnyG','y2XHC3nLCW','qxC1sKjODKT6Ea','EMD2tuf3nvbezW','zxHLyW','ntmYnJqYmMLiBxPRtG','EK1mu3PX','wgTctvbr','zxH0CMfJDeHutq','qMD2vxOZCK8','zwn0Aw9Uia','meD1vW','rNPiyq','seLH','rgDmsuf3wfbeAa','BM93','A2v5zNjHBwvZ','y29TCgXLDgvKuW','Aw5jtG','nuXdvW','BxrLwM9KEtfTzq','vhvcvW','ENHQwMLUsveYBa','qMDMwKmYDLPPBG','re1Mwuf3zKLczW','Dg90ywXmAw5LCW','qZjMmNP2yLzbDW','qZnYwuf3nu5bDW'];_0x50e2=function(){return _0x16abaf;};return _0x50e2();}const _0x1c3a23=_0x1313;function _0x1313(_0x508a72,_0x31ada7){_0x508a72=_0x508a72-0x1da;const _0x50e2ff=_0x50e2();let _0x13130d=_0x50e2ff[_0x508a72];if(_0x1313['uCBZiU']===undefined){var _0x267d33=function(_0x280612){const _0x15a394='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1624b5='',_0x376203='';for(let _0x368989=0x0,_0x194bb7,_0x4e7955,_0x3c77c6=0x0;_0x4e7955=_0x280612['charAt'](_0x3c77c6++);~_0x4e7955&&(_0x194bb7=_0x368989%0x4?_0x194bb7*0x40+_0x4e7955:_0x4e7955,_0x368989++%0x4)?_0x1624b5+=String['fromCharCode'](0xff&_0x194bb7>>(-0x2*_0x368989&0x6)):0x0){_0x4e7955=_0x15a394['indexOf'](_0x4e7955);}for(let _0x3dda22=0x0,_0x3f4a25=_0x1624b5['length'];_0x3dda22<_0x3f4a25;_0x3dda22++){_0x376203+='%'+('00'+_0x1624b5['charCodeAt'](_0x3dda22)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x376203);};_0x1313['RXQYtO']=_0x267d33,_0x1313['CDKrSF']={},_0x1313['uCBZiU']=!![];}const _0x49dad4=_0x50e2ff[0x0],_0x26358c=_0x508a72+_0x49dad4,_0x3968b0=_0x1313['CDKrSF'][_0x26358c];return!_0x3968b0?(_0x13130d=_0x1313['RXQYtO'](_0x13130d),_0x1313['CDKrSF'][_0x26358c]=_0x13130d):_0x13130d=_0x3968b0,_0x13130d;}(function(_0x57449a,_0x445574){const _0x389877=_0x1313,_0x1f03c4=_0x57449a();while(!![]){try{const _0x313f6d=-parseInt(_0x389877(0x258))/0x1+parseInt(_0x389877(0x20b))/0x2+parseInt(_0x389877(0x26f))/0x3*(parseInt(_0x389877(0x1e6))/0x4)+parseInt(_0x389877(0x299))/0x5+-parseInt(_0x389877(0x240))/0x6+-parseInt(_0x389877(0x2ac))/0x7+parseInt(_0x389877(0x214))/0x8*(parseInt(_0x389877(0x238))/0x9);if(_0x313f6d===_0x445574)break;else _0x1f03c4['push'](_0x1f03c4['shift']());}catch(_0x2af89d){_0x1f03c4['push'](_0x1f03c4['shift']());}}}(_0x50e2,0x7c564));const _0x487c27=_0x5d56;(function(_0x1624b5,_0x376203){const _0x314889=_0x1313,_0x368989=_0x5d56,_0x194bb7=_0x1624b5();while(!![]){try{const _0x4e7955=parseInt(_0x368989(0xdf))/0x1+-parseInt(_0x368989(0x10e))/0x2+parseInt(_0x368989(0xfc))/0x3+parseInt(_0x368989(0x137))/0x4*(parseInt(_0x368989(0xfd))/0x5)+parseInt(_0x368989(0x116))/0x6+parseInt(_0x368989(0x130))/0x7+-parseInt(_0x368989(0xeb))/0x8*(parseInt(_0x368989(0xdc))/0x9);if(_0x4e7955===_0x376203)break;else _0x194bb7[_0x314889(0x1e2)](_0x194bb7['shift']());}catch(_0x3c77c6){_0x194bb7[_0x314889(0x1e2)](_0x194bb7[_0x314889(0x23a)]());}}}(_0x5b40,0x5531e));function _0x5d56(_0x3dda22,_0x3f4a25){const _0x1998b1=_0x1313;_0x3dda22=_0x3dda22-0xbf;const _0x20d9ab=_0x5b40();let _0x2abf09=_0x20d9ab[_0x3dda22];if(_0x5d56[_0x1998b1(0x296)]===undefined){var _0x3e1e50=function(_0x528489){const _0x49c18c=_0x1998b1,_0x4cf6e6=_0x49c18c(0x204)+_0x49c18c(0x1db)+_0x49c18c(0x21e)+_0x49c18c(0x1ff)+'OPQRSTUVWX'+_0x49c18c(0x25c)+_0x49c18c(0x26d);let _0x145c34='',_0x3a6ead='';for(let _0xbe7bd7=0x0,_0x1150a2,_0x2334e3,_0x372b54=0x0;_0x2334e3=_0x528489[_0x49c18c(0x272)](_0x372b54++);~_0x2334e3&&(_0x1150a2=_0xbe7bd7%0x4?_0x1150a2*0x40+_0x2334e3:_0x2334e3,_0xbe7bd7++%0x4)?_0x145c34+=String[_0x49c18c(0x279)+'de'](0xff&_0x1150a2>>(-0x2*_0xbe7bd7&0x6)):0x0){_0x2334e3=_0x4cf6e6[_0x49c18c(0x29a)](_0x2334e3);}for(let _0x38c5ab=0x0,_0x21a491=_0x145c34[_0x49c18c(0x280)];_0x38c5ab<_0x21a491;_0x38c5ab++){_0x3a6ead+='%'+('00'+_0x145c34[_0x49c18c(0x20e)](_0x38c5ab)[_0x49c18c(0x2a5)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3a6ead);};_0x5d56['lclWGv']=_0x3e1e50,_0x5d56['QblDFM']={},_0x5d56[_0x1998b1(0x296)]=!![];}const _0x2f94a7=_0x20d9ab[0x0],_0x414bc5=_0x3dda22+_0x2f94a7,_0x261dc1=_0x5d56[_0x1998b1(0x293)][_0x414bc5];return!_0x261dc1?(_0x2abf09=_0x5d56[_0x1998b1(0x28f)](_0x2abf09),_0x5d56[_0x1998b1(0x293)][_0x414bc5]=_0x2abf09):_0x2abf09=_0x261dc1,_0x2abf09;}import{log}from'../utils/logging.js';function _0x5b40(){const _0x4a42d2=_0x1313,_0x472bea=[_0x4a42d2(0x27a)+'f0zq',_0x4a42d2(0x21c),_0x4a42d2(0x275),_0x4a42d2(0x241),'zxH0CMfJDe'+_0x4a42d2(0x276),_0x4a42d2(0x228),_0x4a42d2(0x24f)+_0x4a42d2(0x2a6),_0x4a42d2(0x28c),_0x4a42d2(0x223)+_0x4a42d2(0x2a1),'cGO8is0Tio'+_0x4a42d2(0x1e4)+'Ka',_0x4a42d2(0x253)+'vZ',_0x4a42d2(0x256)+'z5','4P2mifnHDM'+'uGug9P',_0x4a42d2(0x20c)+'1LCW','4O+QifjVBg'+_0x4a42d2(0x231),'CMvZzxq',_0x4a42d2(0x224),_0x4a42d2(0x298)+_0x4a42d2(0x291)+_0x4a42d2(0x226),_0x4a42d2(0x237)+'jPyG',_0x4a42d2(0x23d)+'m',_0x4a42d2(0x259)+_0x4a42d2(0x277),_0x4a42d2(0x252)+'IN2ytzHq','zwzPBML0Aw'+_0x4a42d2(0x2a3),_0x4a42d2(0x234)+_0x4a42d2(0x26a),'nJmYmtGWth'+'rJsvbv',_0x4a42d2(0x206),'y2HLy2TdB2'+'1Wyq',_0x4a42d2(0x290)+_0x4a42d2(0x1ea)+'zq',_0x4a42d2(0x29f)+'rPB24G','Ehrtzwn0Aw'+'9U',_0x4a42d2(0x1de),'C3bSAxq',_0x4a42d2(0x210)+_0x4a42d2(0x28d),_0x4a42d2(0x2aa),_0x4a42d2(0x25e),_0x4a42d2(0x219),_0x4a42d2(0x1fb)+_0x4a42d2(0x235),_0x4a42d2(0x27d)+'kvKaO','DhLWzq',_0x4a42d2(0x222),'2kRyO9Md2k'+_0x4a42d2(0x291)+_0x4a42d2(0x270),_0x4a42d2(0x1fc)+'LK',_0x4a42d2(0x230)+'bjrhm6ia',_0x4a42d2(0x215)+_0x4a42d2(0x1f7)+_0x4a42d2(0x201),_0x4a42d2(0x29d),_0x4a42d2(0x285),_0x4a42d2(0x266)+'Me2yxyUDIX','y3nZswrZ',_0x4a42d2(0x22d)+_0x4a42d2(0x250),_0x4a42d2(0x213)+_0x4a42d2(0x268),_0x4a42d2(0x288),'zxjYB3i',_0x4a42d2(0x295)+_0x4a42d2(0x23b)+_0x4a42d2(0x257),'BNqGBM90ig'+_0x4a42d2(0x203),_0x4a42d2(0x229),_0x4a42d2(0x1eb)+_0x4a42d2(0x2a3),_0x4a42d2(0x1f6)+_0x4a42d2(0x29c),_0x4a42d2(0x28a),'mti4ode1ng'+_0x4a42d2(0x1dd),_0x4a42d2(0x211)+_0x4a42d2(0x262),_0x4a42d2(0x221)+'5LCW',_0x4a42d2(0x273)+_0x4a42d2(0x236),_0x4a42d2(0x208),_0x4a42d2(0x249)+'K',_0x4a42d2(0x289),_0x4a42d2(0x216)+_0x4a42d2(0x1fd),_0x4a42d2(0x232)+_0x4a42d2(0x1f0)+'2kFzIW','rgvMAw5PDg'+_0x4a42d2(0x2a8),_0x4a42d2(0x20a)+'rPBW','z2vUzxjHDg'+'vjBG',_0x4a42d2(0x1e5)+'vZ',_0x4a42d2(0x1f6)+_0x4a42d2(0x220),'ug9PBNq',_0x4a42d2(0x244),_0x4a42d2(0x1e1),_0x4a42d2(0x27d)+_0x4a42d2(0x22b),_0x4a42d2(0x218)+'JyP9MeinIN'+_0x4a42d2(0x26e),_0x4a42d2(0x29e),_0x4a42d2(0x22f),_0x4a42d2(0x264)+'rPBW',_0x4a42d2(0x1f5)+_0x4a42d2(0x20d)+_0x4a42d2(0x1e9),_0x4a42d2(0x1f8)+_0x4a42d2(0x1ef),'BMfTzq',_0x4a42d2(0x281)+_0x4a42d2(0x292),_0x4a42d2(0x22e)+_0x4a42d2(0x24e),_0x4a42d2(0x265)+'JyR9IPoIa','D2fYBMLUz3'+'m','BwL4zwq',_0x4a42d2(0x1f5)+_0x4a42d2(0x202)+_0x4a42d2(0x29b),_0x4a42d2(0x286)+_0x4a42d2(0x246),_0x4a42d2(0x2ab),_0x4a42d2(0x23e)+_0x4a42d2(0x2a8),_0x4a42d2(0x20f)+_0x4a42d2(0x247),_0x4a42d2(0x274)+'a',_0x4a42d2(0x27d)+'kvKcaTlt4k','ndK1wM5nqL'+'z1',_0x4a42d2(0x284)+_0x4a42d2(0x26b)+_0x4a42d2(0x248),_0x4a42d2(0x282)+_0x4a42d2(0x25d)+_0x4a42d2(0x21a),_0x4a42d2(0x225)+_0x4a42d2(0x239),_0x4a42d2(0x1dc),_0x4a42d2(0x26c)+_0x4a42d2(0x2a9),_0x4a42d2(0x25f)+'fIBa',_0x4a42d2(0x207)+'jozq','C3rHCNruAw'+'1L',_0x4a42d2(0x217)+_0x4a42d2(0x209),_0x4a42d2(0x283)+'rLBG',_0x4a42d2(0x1f5)+_0x4a42d2(0x202)+_0x4a42d2(0x278),_0x4a42d2(0x1fe)+'q',_0x4a42d2(0x27b)+'5Z',_0x4a42d2(0x255)+_0x4a42d2(0x294),'mtq1mJK2BK'+_0x4a42d2(0x242),_0x4a42d2(0x25a),_0x4a42d2(0x205)+_0x4a42d2(0x1f1),_0x4a42d2(0x261),'2kpyRnIY2k'+'FyOsdzHDI5'+_0x4a42d2(0x1df),_0x4a42d2(0x21b),_0x4a42d2(0x1da)+_0x4a42d2(0x1e8)+_0x4a42d2(0x287),_0x4a42d2(0x1e0)+'JySsdzG9Me'+_0x4a42d2(0x24d),_0x4a42d2(0x251)+'NzHDMe',_0x4a42d2(0x1ec),'CgfYC2u'];return _0x5b40=function(){return _0x472bea;},_0x5b40();}class ContextManager{constructor(_0x3fd408){const _0x3d9883=_0x5d56;this[_0x3d9883(0x11f)]=_0x3fd408,this[_0x3d9883(0x105)]();}[_0x487c27(0x105)](){const _0x34ce7=_0x1313,_0xd526d4=_0x487c27;this[_0x34ce7(0x27e)+_0xd526d4(0xfb)]={'html':'','css':'','javascript':'','files':[]},this[_0xd526d4(0xd8)+'s']={'functions':[],'classes':[],'variables':[],'constants':[],'imports':[],'exports':[],'eventListeners':[],'ids':[],'classNames':[],'dataAttributes':[],'cssClasses':[],'cssIds':[],'cssVariables':[],'keyframes':[],'mediaQueries':[]},this[_0xd526d4(0x10a)+_0xd526d4(0xf7)]=[],this[_0xd526d4(0x118)]=[],this[_0xd526d4(0xd3)]=[],this[_0xd526d4(0x123)]={'totalLines':0x0,'totalFiles':0x0,'sectionsCompleted':0x0,'startTime':Date[_0x34ce7(0x24a)]()},this[_0xd526d4(0xea)]=[];}[_0x487c27(0x131)+_0x487c27(0xc5)](_0xd75ef8,_0x331169){const _0x4ad9ac=_0x1313,_0xebeb79=_0x487c27,_0xa1cd1e={'id':_0xebeb79(0x12c)+_0xd75ef8+'_'+Date[_0x4ad9ac(0x24a)](),'sectionId':_0xd75ef8,'sectionName':_0x331169,'timestamp':Date[_0xebeb79(0xf8)](),'snapshot':{'accumulatedCode':JSON[_0xebeb79(0xf5)](JSON[_0x4ad9ac(0x1ed)](this[_0x4ad9ac(0x27e)+_0xebeb79(0xfb)])),'definitions':JSON[_0x4ad9ac(0x25b)](JSON[_0xebeb79(0x101)](this[_0xebeb79(0xd8)+'s'])),'completedSections':[...this[_0xebeb79(0x10a)+_0xebeb79(0xf7)]],'stats':{...this[_0xebeb79(0x123)]}}};return this[_0xebeb79(0xea)][_0x4ad9ac(0x1e2)](_0xa1cd1e),log(_0xebeb79(0xe5)+_0xebeb79(0x11a)+_0xebeb79(0xfe)+':\x20'+_0xa1cd1e['id']),_0xa1cd1e;}[_0x487c27(0x126)](_0x31d040){const _0x564bd3=_0x1313,_0x510590=_0x487c27,_0x127e20=this[_0x564bd3(0x1f2)]['find'](_0x2facbf=>_0x2facbf['id']===_0x31d040);if(!_0x127e20)return console[_0x510590(0x129)](_0x510590(0xe5)+_0x510590(0x102)+_0x510590(0x12b)+_0x510590(0xe0)+_0x31d040),![];log(_0x510590(0xe5)+_0x510590(0x104)+_0x564bd3(0x1f9)+_0x127e20[_0x510590(0xed)+'e']),this[_0x510590(0xf6)+_0x564bd3(0x1f3)]=JSON[_0x510590(0xf5)](JSON[_0x564bd3(0x1ed)](_0x127e20[_0x510590(0xe8)][_0x510590(0xf6)+_0x510590(0xfb)])),this[_0x510590(0xd8)+'s']=JSON[_0x510590(0xf5)](JSON[_0x510590(0x101)](_0x127e20[_0x510590(0xe8)][_0x510590(0xd8)+'s'])),this[_0x510590(0x10a)+_0x564bd3(0x212)]=[..._0x127e20[_0x510590(0xe8)][_0x510590(0x10a)+_0x510590(0xf7)]],this[_0x510590(0x123)]={..._0x127e20[_0x510590(0xe8)][_0x510590(0x123)]};const _0x2884b1=this[_0x510590(0xea)][_0x510590(0xf0)](_0x127e20);return this[_0x510590(0xea)]=this[_0x510590(0xea)][_0x510590(0x10f)](0x0,_0x2884b1+0x1),!![];}[_0x1c3a23(0x1e3)+'Code'](_0x3be02e,_0x5d3b60,_0x4cb6d8,_0x2fd438=_0x487c27(0xd4)){const _0xf3d322=_0x1c3a23,_0x44a664=_0x487c27;log(_0x44a664(0xe5)+'📝\x20Adding\x20c'+_0x44a664(0xd6)+_0xf3d322(0x245)+_0x3be02e+':\x20'+_0x5d3b60),_0x4cb6d8[_0x44a664(0x106)]&&(this[_0x44a664(0xf6)+_0x44a664(0xfb)][_0x44a664(0x106)]+=_0x44a664(0xff)+'\x20'+_0x5d3b60+_0x44a664(0xdb)+_0x4cb6d8[_0x44a664(0x106)],this[_0x44a664(0xfa)+_0x44a664(0xcc)+'ns'](_0x4cb6d8[_0x44a664(0x106)])),_0x4cb6d8[_0x44a664(0xd7)]&&(this[_0x44a664(0xf6)+_0x44a664(0xfb)][_0x44a664(0xd7)]+=_0x44a664(0x10d)+_0x5d3b60+_0x44a664(0xc8)+_0x4cb6d8[_0xf3d322(0x1e7)],this[_0x44a664(0xc4)+_0x44a664(0xc0)+'s'](_0x4cb6d8[_0xf3d322(0x1e7)])),_0x4cb6d8[_0xf3d322(0x2a2)]&&(this[_0x44a664(0xf6)+_0xf3d322(0x1f3)][_0xf3d322(0x2a2)]+=_0xf3d322(0x2a0)+_0x5d3b60+_0x44a664(0x11b)+_0x4cb6d8[_0x44a664(0x133)],this[_0x44a664(0x12e)+_0x44a664(0x10c)](_0x4cb6d8[_0x44a664(0x133)])),_0x4cb6d8[_0x44a664(0x122)]&&Array[_0xf3d322(0x22c)](_0x4cb6d8[_0x44a664(0x122)])&&_0x4cb6d8[_0x44a664(0x122)]['forEach'](_0x499cbb=>{const _0x3c4789=_0xf3d322,_0xc37871=_0x44a664,_0x23aa28=this[_0xc37871(0xf6)+_0xc37871(0xfb)][_0xc37871(0x122)][_0x3c4789(0x267)](_0x31f557=>_0x31f557[_0xc37871(0xf9)]===_0x499cbb[_0x3c4789(0x2a7)]);_0x23aa28>=0x0?this[_0xc37871(0xf6)+_0x3c4789(0x1f3)][_0xc37871(0x122)][_0x23aa28][_0xc37871(0x128)]+='\x0a\x0a'+_0x499cbb[_0xc37871(0x128)]:this[_0xc37871(0xf6)+_0x3c4789(0x1f3)][_0xc37871(0x122)][_0xc37871(0x114)]({..._0x499cbb,'section':_0x5d3b60});});const _0x40572b=this[_0x44a664(0xd1)](_0x4cb6d8);this[_0x44a664(0x123)][_0xf3d322(0x254)]+=_0x40572b,this[_0x44a664(0x123)][_0xf3d322(0x260)+_0x44a664(0x117)]++,this[_0xf3d322(0x24c)+_0x44a664(0xf7)][_0x44a664(0x114)]({'id':_0x3be02e,'name':_0x5d3b60,'type':_0x2fd438,'lines':_0x40572b,'completedAt':Date[_0x44a664(0xf8)]()}),log(_0x44a664(0xe5)+_0x44a664(0x112)+_0x3be02e+_0xf3d322(0x227)+_0x40572b+_0x44a664(0xc7));}[_0x487c27(0x12e)+_0x1c3a23(0x1fa)](_0x43c80b){const _0xe6942=_0x487c27,_0x45b619=[/function\s+(\w+)\s*\(/g,/const\s+(\w+)\s*=\s*(?:async\s*)?\(/g,/const\s+(\w+)\s*=\s*function/g,/(\w+)\s*:\s*(?:async\s*)?function/g,/(\w+)\s*\([^)]*\)\s*{/g];_0x45b619[_0xe6942(0xee)](_0x5d4c72=>{const _0x1d2bfb=_0x1313,_0x22ebdd=_0xe6942;let _0x1eba63;while((_0x1eba63=_0x5d4c72[_0x22ebdd(0x119)](_0x43c80b))!==null){const _0xe2a8cd=_0x1eba63[0x1];_0xe2a8cd&&!this[_0x22ebdd(0xd8)+'s'][_0x22ebdd(0xe9)][_0x22ebdd(0x109)](_0xe2a8cd)&&this[_0x22ebdd(0xd8)+'s'][_0x1d2bfb(0x269)][_0x22ebdd(0x114)](_0xe2a8cd);}});const _0x5c2a26=/class\s+(\w+)/g;let _0x14111a;while((_0x14111a=_0x5c2a26[_0xe6942(0x119)](_0x43c80b))!==null){!this[_0xe6942(0xd8)+'s'][_0xe6942(0x136)]['includes'](_0x14111a[0x1])&&this[_0xe6942(0xd8)+'s'][_0xe6942(0x136)][_0xe6942(0x114)](_0x14111a[0x1]);}const _0x159238=[/^(?:const|let|var)\s+(\w+)\s*=/gm,/^(?:const|let|var)\s+{\s*([^}]+)\s*}/gm];_0x159238[_0xe6942(0xee)](_0x229ed4=>{const _0x222566=_0x1313,_0x23d005=_0xe6942;while((_0x14111a=_0x229ed4[_0x222566(0x23f)](_0x43c80b))!==null){const _0x576555=_0x14111a[0x1][_0x23d005(0x115)](',')[_0x23d005(0xec)](_0x5d8676=>_0x5d8676[_0x222566(0x297)]()[_0x23d005(0x115)](':')[0x0][_0x23d005(0x134)]());_0x576555[_0x23d005(0xee)](_0x19ca6c=>{const _0x51e342=_0x222566,_0x3a2a8b=_0x23d005;_0x19ca6c&&!this[_0x3a2a8b(0xd8)+'s'][_0x51e342(0x27c)][_0x3a2a8b(0x109)](_0x19ca6c)&&this[_0x3a2a8b(0xd8)+'s'][_0x3a2a8b(0x100)][_0x3a2a8b(0x114)](_0x19ca6c);});}});const _0x384e34=/import\s+(?:{[^}]+}|\w+)\s+from\s+['"]([^'"]+)['"]/g;while((_0x14111a=_0x384e34[_0xe6942(0x119)](_0x43c80b))!==null){!this[_0xe6942(0xd8)+'s'][_0xe6942(0x12f)][_0xe6942(0x109)](_0x14111a[0x0])&&this[_0xe6942(0xd8)+'s'][_0xe6942(0x12f)][_0xe6942(0x114)](_0x14111a[0x0]);}}[_0x1c3a23(0x243)+_0x487c27(0xcc)+'ns'](_0x4c07e0){const _0x43bb49=_0x487c27,_0x5c4efe=/id\s*=\s*["']([^"']+)["']/gi;let _0x5ad52f;while((_0x5ad52f=_0x5c4efe[_0x43bb49(0x119)](_0x4c07e0))!==null){!this[_0x43bb49(0xd8)+'s'][_0x43bb49(0xca)][_0x43bb49(0x109)](_0x5ad52f[0x1])&&this[_0x43bb49(0xd8)+'s'][_0x43bb49(0xca)][_0x43bb49(0x114)](_0x5ad52f[0x1]);}const _0x3d752f=/class\s*=\s*["']([^"']+)["']/gi;while((_0x5ad52f=_0x3d752f[_0x43bb49(0x119)](_0x4c07e0))!==null){const _0x40925b=_0x5ad52f[0x1][_0x43bb49(0x115)](/\s+/);_0x40925b[_0x43bb49(0xee)](_0x361d20=>{const _0x357031=_0x1313,_0x3b0ff0=_0x43bb49;_0x361d20&&!this[_0x3b0ff0(0xd8)+'s']['classNames'][_0x3b0ff0(0x109)](_0x361d20)&&this[_0x357031(0x2a4)+'s'][_0x3b0ff0(0x103)][_0x3b0ff0(0x114)](_0x361d20);});}const _0x292e5f=/data-(\w+[-\w]*)\s*=\s*["']([^"']*)["']/gi;while((_0x5ad52f=_0x292e5f[_0x43bb49(0x119)](_0x4c07e0))!==null){!this[_0x43bb49(0xd8)+'s'][_0x43bb49(0x108)+_0x43bb49(0xf4)][_0x43bb49(0x109)](_0x5ad52f[0x1])&&this[_0x43bb49(0xd8)+'s'][_0x43bb49(0x108)+_0x43bb49(0xf4)][_0x43bb49(0x114)](_0x5ad52f[0x1]);}}[_0x1c3a23(0x27f)+_0x487c27(0xc0)+'s'](_0x5ec30a){const _0x86f0b7=_0x1c3a23,_0x40144a=_0x487c27,_0x1ee15c=/\.([a-zA-Z_][\w-]*)/g;let _0x37a3b6;while((_0x37a3b6=_0x1ee15c[_0x40144a(0x119)](_0x5ec30a))!==null){!this['definition'+'s'][_0x40144a(0x127)][_0x40144a(0x109)](_0x37a3b6[0x1])&&this[_0x40144a(0xd8)+'s'][_0x40144a(0x127)][_0x40144a(0x114)](_0x37a3b6[0x1]);}const _0x28ce6a=/#([a-zA-Z_][\w-]*)/g;while((_0x37a3b6=_0x28ce6a[_0x40144a(0x119)](_0x5ec30a))!==null){!this[_0x40144a(0xd8)+'s'][_0x40144a(0x125)][_0x40144a(0x109)](_0x37a3b6[0x1])&&this[_0x40144a(0xd8)+'s'][_0x40144a(0x125)][_0x40144a(0x114)](_0x37a3b6[0x1]);}const _0x54ea47=/--([a-zA-Z_][\w-]*)/g;while((_0x37a3b6=_0x54ea47[_0x40144a(0x119)](_0x5ec30a))!==null){!this[_0x40144a(0xd8)+'s'][_0x40144a(0xe2)+'es'][_0x40144a(0x109)](_0x37a3b6[0x1])&&this[_0x40144a(0xd8)+'s'][_0x40144a(0xe2)+'es'][_0x40144a(0x114)](_0x37a3b6[0x1]);}const _0x5870b4=/@keyframes\s+(\w+)/g;while((_0x37a3b6=_0x5870b4[_0x40144a(0x119)](_0x5ec30a))!==null){!this[_0x86f0b7(0x2a4)+'s'][_0x86f0b7(0x24b)][_0x40144a(0x109)](_0x37a3b6[0x1])&&this[_0x40144a(0xd8)+'s'][_0x40144a(0xc3)][_0x86f0b7(0x1e2)](_0x37a3b6[0x1]);}}[_0x487c27(0xd1)](_0x33745){const _0x2795fd=_0x1c3a23,_0x5118f3=_0x487c27;let _0x2d1222=0x0;if(_0x33745[_0x2795fd(0x28e)])_0x2d1222+=_0x33745[_0x5118f3(0x106)][_0x5118f3(0x115)]('\x0a')[_0x5118f3(0xc6)];if(_0x33745[_0x5118f3(0xd7)])_0x2d1222+=_0x33745[_0x5118f3(0xd7)][_0x2795fd(0x200)]('\x0a')[_0x2795fd(0x280)];if(_0x33745[_0x5118f3(0x133)])_0x2d1222+=_0x33745['javascript'][_0x2795fd(0x200)]('\x0a')[_0x5118f3(0xc6)];return _0x33745[_0x5118f3(0x122)]&&_0x33745[_0x5118f3(0x122)][_0x5118f3(0xee)](_0x293673=>{const _0x2d83a4=_0x2795fd,_0x51892d=_0x5118f3;_0x2d1222+=(_0x293673[_0x51892d(0x128)]||'')[_0x51892d(0x115)]('\x0a')[_0x2d83a4(0x280)];}),_0x2d1222;}[_0x1c3a23(0x21d)+_0x487c27(0xe3)+_0x487c27(0x113)](_0x3d4552){const _0x27f156=_0x1c3a23,_0x2fc66a=_0x487c27,_0x3a917a={'completedSections':this[_0x27f156(0x24c)+_0x27f156(0x212)][_0x2fc66a(0xec)](_0x3ad661=>({'name':_0x3ad661[_0x2fc66a(0xcf)],'type':_0x3ad661[_0x27f156(0x233)],'lines':_0x3ad661[_0x27f156(0x21f)]})),'available':{'functions':this[_0x2fc66a(0xd8)+'s'][_0x2fc66a(0xe9)][_0x2fc66a(0x10f)](-0x14),'classes':this[_0x2fc66a(0xd8)+'s'][_0x27f156(0x23c)],'variables':this[_0x27f156(0x2a4)+'s'][_0x2fc66a(0x100)][_0x2fc66a(0x10f)](-0xa),'htmlIds':this[_0x2fc66a(0xd8)+'s'][_0x2fc66a(0xca)][_0x2fc66a(0x10f)](-0xf),'htmlClasses':this[_0x2fc66a(0xd8)+'s'][_0x2fc66a(0x103)][_0x2fc66a(0x10f)](-0x32),'cssClasses':this[_0x2fc66a(0xd8)+'s'][_0x2fc66a(0x127)][_0x2fc66a(0x10f)](-0x14),'cssVariables':this[_0x2fc66a(0xd8)+'s'][_0x2fc66a(0xe2)+'es'],'keyframes':this[_0x27f156(0x2a4)+'s'][_0x2fc66a(0xc3)]},'stats':{'totalLinesSoFar':this[_0x27f156(0x28b)][_0x2fc66a(0x132)],'sectionsCompleted':this[_0x2fc66a(0x123)][_0x2fc66a(0xce)+_0x2fc66a(0x117)],'elapsedTime':Date[_0x2fc66a(0xf8)]()-this[_0x2fc66a(0x123)]['startTime']},'instructions':this[_0x2fc66a(0xc2)+_0x2fc66a(0x12d)](_0x3d4552)};return _0x3a917a;}['generateIn'+_0x1c3a23(0x1f4)](_0x306146){const _0x27afda=_0x1c3a23,_0x194479=_0x487c27,_0x31e0fa=[];return _0x31e0fa[_0x194479(0x114)](_0x194479(0xe7)+_0x194479(0xf1)+_0x194479(0x121)+_0x194479(0xbf)+_0x194479(0xdd)+'إعادة\x20تعري'+_0x194479(0xcb)),_0x31e0fa[_0x194479(0x114)](_0x194479(0x107)+_0x194479(0x12a)+_0x194479(0xde)+_0x194479(0xe1)+_0x194479(0x10b)+_0x27afda(0x22a)),_0x306146[_0x194479(0x11c)]===_0x194479(0xd7)&&(_0x31e0fa[_0x194479(0x114)](_0x194479(0xd5)+'\x20CSS\x20varia'+_0x194479(0x124)+_0x194479(0xda)+this[_0x194479(0xd8)+'s'][_0x194479(0xe2)+'es'][_0x194479(0x10f)](0x0,0xa)[_0x27afda(0x1ee)](',\x20')),_0x31e0fa[_0x194479(0x114)](_0x27afda(0x271)+_0x194479(0x111)+'yframes\x20ال'+_0x194479(0xd2)+this[_0x27afda(0x2a4)+'s']['keyframes'][_0x27afda(0x1ee)](',\x20'))),_0x306146[_0x27afda(0x233)]===_0x194479(0x133)&&(_0x31e0fa[_0x194479(0x114)](_0x194479(0xc9)+_0x194479(0xd0)+this[_0x194479(0xd8)+'s'][_0x194479(0xe9)][_0x194479(0x10f)](-0x14)[_0x194479(0x11d)](',\x20')),_0x31e0fa['push'](_0x194479(0xcd)+_0x194479(0x120)+this[_0x194479(0xd8)+'s'][_0x194479(0xca)][_0x194479(0x10f)](0x0,0xf)[_0x194479(0x11d)](',\x20'))),_0x306146[_0x194479(0x11c)]===_0x194479(0xc1)+'n'&&(_0x31e0fa[_0x194479(0x114)](_0x27afda(0x263)+_0x194479(0xef)),_0x31e0fa[_0x194479(0x114)](_0x194479(0x11e)+'\x20كل\x20الـ\x20ev'+_0x194479(0xe6)+_0x194479(0xf3)),_0x31e0fa[_0x27afda(0x1e2)](_0x194479(0xf2)+_0x194479(0xd9))),_0x31e0fa;}[_0x487c27(0x110)+_0x487c27(0x135)](){const _0xa3987=_0x487c27,_0x25e0a9=[];return{'hasIssues':_0x25e0a9[_0xa3987(0xc6)]>0x0,'issues':_0x25e0a9};}['getSummary'](){const _0x193c59=_0x1c3a23,_0x269af7=_0x487c27;return{'sessionId':this[_0x269af7(0x11f)],'sectionsCompleted':this[_0x269af7(0x10a)+_0x269af7(0xf7)][_0x269af7(0xc6)],'totalLines':this[_0x269af7(0x123)][_0x269af7(0x132)],'definitions':{'functions':this[_0x269af7(0xd8)+'s'][_0x193c59(0x269)][_0x269af7(0xc6)],'classes':this[_0x269af7(0xd8)+'s'][_0x269af7(0x136)][_0x269af7(0xc6)],'variables':this[_0x269af7(0xd8)+'s'][_0x269af7(0x100)][_0x269af7(0xc6)],'htmlIds':this[_0x269af7(0xd8)+'s']['ids'][_0x269af7(0xc6)],'cssClasses':this[_0x269af7(0xd8)+'s'][_0x269af7(0x127)][_0x269af7(0xc6)]},'savePoints':this[_0x269af7(0xea)][_0x269af7(0xc6)],'elapsedTime':Date[_0x269af7(0xf8)]()-this[_0x193c59(0x28b)][_0x269af7(0xe4)]};}}export{ContextManager};
+
+import { log } from '../utils/logging.js';
+
+/**
+ * 📚 ContextManager - مدير السياق الذكي
+ * يحفظ كل المعلومات من كل قسم وينقلها للقسم التالي
+ */
+class ContextManager {
+    constructor(sessionId) {
+        this.sessionId = sessionId;
+        this.reset();
+    }
+
+    reset() {
+        // الكود المتراكم
+        this.accumulatedCode = {
+            html: '',
+            css: '',
+            javascript: '',
+            files: []
+        };
+
+        // العناصر المعرّفة
+        this.definitions = {
+            // JavaScript
+            functions: [],      // الدوال المعرّفة
+            classes: [],        // الكلاسات
+            variables: [],      // المتغيرات العامة
+            constants: [],      // الثوابت
+            imports: [],        // الـ imports
+            exports: [],        // الـ exports
+            eventListeners: [], // الـ event listeners
+
+            // HTML
+            ids: [],            // الـ IDs
+            classNames: [],     // الـ class names
+            dataAttributes: [], // الـ data attributes
+
+            // CSS
+            cssClasses: [],     // الـ CSS classes
+            cssIds: [],         // الـ CSS IDs
+            cssVariables: [],   // الـ CSS variables
+            keyframes: [],      // الـ @keyframes
+            mediaQueries: []    // الـ @media queries
+        };
+
+        // سجل الأقسام المكتملة
+        this.completedSections = [];
+
+        // الأخطاء والتحذيرات
+        this.issues = [];
+        this.warnings = [];
+
+        // إحصائيات
+        this.stats = {
+            totalLines: 0,
+            totalFiles: 0,
+            sectionsCompleted: 0,
+            startTime: Date.now()
+        };
+
+        // نقاط الحفظ (للـ rollback)
+        this.savePoints = [];
+    }
+
+    /**
+     * حفظ نقطة (للرجوع إليها لو حصل خطأ)
+     */
+    createSavePoint(sectionId, sectionName) {
+        const savePoint = {
+            id: `sp_${sectionId}_${Date.now()}`,
+            sectionId,
+            sectionName,
+            timestamp: Date.now(),
+            snapshot: {
+                accumulatedCode: JSON.parse(JSON.stringify(this.accumulatedCode)),
+                definitions: JSON.parse(JSON.stringify(this.definitions)),
+                completedSections: [...this.completedSections],
+                stats: { ...this.stats }
+            }
+        };
+
+        this.savePoints.push(savePoint);
+        log(`[Context] 💾 Save Point created: ${savePoint.id}`);
+
+        return savePoint;
+    }
+
+    /**
+     * الرجوع لنقطة حفظ سابقة
+     */
+    rollbackTo(savePointId) {
+        const savePoint = this.savePoints.find(sp => sp.id === savePointId);
+
+        if (!savePoint) {
+            console.error(`[Context] ❌ Save Point not found: ${savePointId}`);
+            return false;
+        }
+
+        log(`[Context] ⏪ Rolling back to: ${savePoint.sectionName}`);
+
+        this.accumulatedCode = JSON.parse(JSON.stringify(savePoint.snapshot.accumulatedCode));
+        this.definitions = JSON.parse(JSON.stringify(savePoint.snapshot.definitions));
+        this.completedSections = [...savePoint.snapshot.completedSections];
+        this.stats = { ...savePoint.snapshot.stats };
+
+        // حذف نقاط الحفظ بعد هذه النقطة
+        const index = this.savePoints.indexOf(savePoint);
+        this.savePoints = this.savePoints.slice(0, index + 1);
+
+        return true;
+    }
+
+    /**
+     * إضافة كود من قسم مكتمل
+     */
+    addSectionCode(sectionId, sectionName, code, type = 'mixed') {
+        log(`[Context] 📝 Adding code from Section ${sectionId}: ${sectionName}`);
+
+        // تحليل واستخراج التعريفات
+        if (code.html) {
+            this.accumulatedCode.html += '\n\n<!-- ═══ ' + sectionName + ' ═══ -->\n' + code.html;
+            this.extractHTMLDefinitions(code.html);
+        }
+
+        if (code.css) {
+            this.accumulatedCode.css += '\n\n/* ═══ ' + sectionName + ' ═══ */\n' + code.css;
+            this.extractCSSDefinitions(code.css);
+        }
+
+        if (code.javascript) {
+            this.accumulatedCode.javascript += '\n\n// ═══ ' + sectionName + ' ═══\n' + code.javascript;
+            this.extractJSDefinitions(code.javascript);
+        }
+
+        if (code.files && Array.isArray(code.files)) {
+            code.files.forEach(file => {
+                const existingIndex = this.accumulatedCode.files.findIndex(f => f.file === file.file);
+                if (existingIndex >= 0) {
+                    // تحديث الملف الموجود
+                    this.accumulatedCode.files[existingIndex].content += '\n\n' + file.content;
+                } else {
+                    // إضافة ملف جديد
+                    this.accumulatedCode.files.push({ ...file, section: sectionName });
+                }
+            });
+        }
+
+        // تحديث الإحصائيات
+        const lines = this.countLines(code);
+        this.stats.totalLines += lines;
+        this.stats.sectionsCompleted++;
+
+        // تسجيل القسم المكتمل
+        this.completedSections.push({
+            id: sectionId,
+            name: sectionName,
+            type,
+            lines,
+            completedAt: Date.now()
+        });
+
+        log(`[Context] ✅ Section ${sectionId} added: ${lines} lines`);
+    }
+
+    /**
+     * استخراج التعريفات من JavaScript
+     */
+    extractJSDefinitions(code) {
+        // الدوال
+        const functionPatterns = [
+            /function\s+(\w+)\s*\(/g,                    // function name()
+            /const\s+(\w+)\s*=\s*(?:async\s*)?\(/g,     // const name = () or const name = async ()
+            /const\s+(\w+)\s*=\s*function/g,             // const name = function
+            /(\w+)\s*:\s*(?:async\s*)?function/g,        // name: function (in objects)
+            /(\w+)\s*\([^)]*\)\s*{/g                     // name() { (methods)
+        ];
+
+        functionPatterns.forEach(pattern => {
+            let match;
+            while ((match = pattern.exec(code)) !== null) {
+                const funcName = match[1];
+                if (funcName && !this.definitions.functions.includes(funcName)) {
+                    this.definitions.functions.push(funcName);
+                }
+            }
+        });
+
+        // الكلاسات
+        const classPattern = /class\s+(\w+)/g;
+        let match;
+        while ((match = classPattern.exec(code)) !== null) {
+            if (!this.definitions.classes.includes(match[1])) {
+                this.definitions.classes.push(match[1]);
+            }
+        }
+
+        // المتغيرات العامة (const/let/var في المستوى الأعلى)
+        const varPatterns = [
+            /^(?:const|let|var)\s+(\w+)\s*=/gm,
+            /^(?:const|let|var)\s+{\s*([^}]+)\s*}/gm  // destructuring
+        ];
+
+        varPatterns.forEach(pattern => {
+            while ((match = pattern.exec(code)) !== null) {
+                const varNames = match[1].split(',').map(v => v.trim().split(':')[0].trim());
+                varNames.forEach(v => {
+                    if (v && !this.definitions.variables.includes(v)) {
+                        this.definitions.variables.push(v);
+                    }
+                });
+            }
+        });
+
+        // الـ imports
+        const importPattern = /import\s+(?:{[^}]+}|\w+)\s+from\s+['"]([^'"]+)['"]/g;
+        while ((match = importPattern.exec(code)) !== null) {
+            if (!this.definitions.imports.includes(match[0])) {
+                this.definitions.imports.push(match[0]);
+            }
+        }
+    }
+
+    /**
+     * استخراج التعريفات من HTML
+     */
+    extractHTMLDefinitions(code) {
+        // IDs
+        const idPattern = /id\s*=\s*["']([^"']+)["']/gi;
+        let match;
+        while ((match = idPattern.exec(code)) !== null) {
+            if (!this.definitions.ids.includes(match[1])) {
+                this.definitions.ids.push(match[1]);
+            }
+        }
+
+        // Classes
+        const classPattern = /class\s*=\s*["']([^"']+)["']/gi;
+        while ((match = classPattern.exec(code)) !== null) {
+            const classes = match[1].split(/\s+/);
+            classes.forEach(cls => {
+                if (cls && !this.definitions.classNames.includes(cls)) {
+                    this.definitions.classNames.push(cls);
+                }
+            });
+        }
+
+        // Data attributes
+        const dataPattern = /data-(\w+[-\w]*)\s*=\s*["']([^"']*)["']/gi;
+        while ((match = dataPattern.exec(code)) !== null) {
+            if (!this.definitions.dataAttributes.includes(match[1])) {
+                this.definitions.dataAttributes.push(match[1]);
+            }
+        }
+    }
+
+    /**
+     * استخراج التعريفات من CSS
+     */
+    extractCSSDefinitions(code) {
+        // CSS Classes
+        const classPattern = /\.([a-zA-Z_][\w-]*)/g;
+        let match;
+        while ((match = classPattern.exec(code)) !== null) {
+            if (!this.definitions.cssClasses.includes(match[1])) {
+                this.definitions.cssClasses.push(match[1]);
+            }
+        }
+
+        // CSS IDs
+        const idPattern = /#([a-zA-Z_][\w-]*)/g;
+        while ((match = idPattern.exec(code)) !== null) {
+            if (!this.definitions.cssIds.includes(match[1])) {
+                this.definitions.cssIds.push(match[1]);
+            }
+        }
+
+        // CSS Variables
+        const varPattern = /--([a-zA-Z_][\w-]*)/g;
+        while ((match = varPattern.exec(code)) !== null) {
+            if (!this.definitions.cssVariables.includes(match[1])) {
+                this.definitions.cssVariables.push(match[1]);
+            }
+        }
+
+        // Keyframes
+        const keyframesPattern = /@keyframes\s+(\w+)/g;
+        while ((match = keyframesPattern.exec(code)) !== null) {
+            if (!this.definitions.keyframes.includes(match[1])) {
+                this.definitions.keyframes.push(match[1]);
+            }
+        }
+    }
+
+    /**
+     * حساب عدد الأسطر
+     */
+    countLines(code) {
+        let total = 0;
+        if (code.html) total += code.html.split('\n').length;
+        if (code.css) total += code.css.split('\n').length;
+        if (code.javascript) total += code.javascript.split('\n').length;
+        if (code.files) {
+            code.files.forEach(f => {
+                total += (f.content || '').split('\n').length;
+            });
+        }
+        return total;
+    }
+
+    /**
+     * توليد السياق للقسم التالي
+     */
+    generateContextForNextSection(nextSection) {
+        const context = {
+            // ملخص الأقسام السابقة
+            completedSections: this.completedSections.map(s => ({
+                name: s.name,
+                type: s.type,
+                lines: s.lines
+            })),
+
+            // العناصر المتاحة للاستخدام
+            available: {
+                functions: this.definitions.functions.slice(-20), // قللنا من 50 لـ 20
+                classes: this.definitions.classes,
+                variables: this.definitions.variables.slice(-10), // قللنا من 30 لـ 10
+                htmlIds: this.definitions.ids.slice(-15),
+                htmlClasses: this.definitions.classNames.slice(-50),
+                cssClasses: this.definitions.cssClasses.slice(-20),
+                cssVariables: this.definitions.cssVariables,
+                keyframes: this.definitions.keyframes
+            },
+
+            // إحصائيات
+            stats: {
+                totalLinesSoFar: this.stats.totalLines,
+                sectionsCompleted: this.stats.sectionsCompleted,
+                elapsedTime: Date.now() - this.stats.startTime
+            },
+
+            // تعليمات خاصة
+            instructions: this.generateInstructions(nextSection)
+        };
+
+        return context;
+    }
+
+    /**
+     * توليد تعليمات للقسم التالي
+     */
+    generateInstructions(nextSection) {
+        const instructions = [];
+
+        // تعليمات عامة
+        instructions.push('استخدم الدوال والمتغيرات المعرّفة مسبقاً بدلاً من إعادة تعريفها');
+        instructions.push('تأكد من استخدام نفس أسماء الـ IDs والـ classes الموجودة');
+
+        // تعليمات حسب نوع القسم
+        if (nextSection.type === 'css') {
+            instructions.push('استخدم الـ CSS variables المعرّفة: ' + this.definitions.cssVariables.slice(0, 10).join(', '));
+            instructions.push('لا تعيد تعريف الـ keyframes الموجودة: ' + this.definitions.keyframes.join(', '));
+        }
+
+        if (nextSection.type === 'javascript') {
+            instructions.push('الدوال المتاحة: ' + this.definitions.functions.slice(-20).join(', '));
+            instructions.push('استخدم هذه الـ IDs: ' + this.definitions.ids.slice(0, 15).join(', '));
+        }
+
+        if (nextSection.type === 'integration') {
+            instructions.push('اربط كل الأجزاء معاً');
+            instructions.push('تأكد من أن كل الـ event listeners تعمل');
+            instructions.push('اختبر كل الدوال');
+        }
+
+        return instructions;
+    }
+
+    /**
+     * فحص التوافق (هل فيه مشاكل؟)
+     */
+    checkCompatibility() {
+        const issues = [];
+
+        // فحص: هل فيه دوال مستخدمة لكن غير معرفة؟
+        // (هذا سيتم في IntegrationDoctor)
+
+        // فحص: هل فيه CSS classes مستخدمة في JS لكن غير موجودة في CSS؟
+        // (هذا سيتم في IntegrationDoctor)
+
+        return {
+            hasIssues: issues.length > 0,
+            issues
+        };
+    }
+
+    /**
+     * الحصول على ملخص السياق
+     */
+    getSummary() {
+        return {
+            sessionId: this.sessionId,
+            sectionsCompleted: this.completedSections.length,
+            totalLines: this.stats.totalLines,
+            definitions: {
+                functions: this.definitions.functions.length,
+                classes: this.definitions.classes.length,
+                variables: this.definitions.variables.length,
+                htmlIds: this.definitions.ids.length,
+                cssClasses: this.definitions.cssClasses.length
+            },
+            savePoints: this.savePoints.length,
+            elapsedTime: Date.now() - this.stats.startTime
+        };
+    }
+}
+
+export { ContextManager };

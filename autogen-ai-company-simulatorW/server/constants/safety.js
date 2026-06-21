@@ -1,1 +1,194 @@
-const _0xe63c64=_0x2a73;(function(_0x28a9c1,_0x3ea40d){const _0x488b41=_0x2a73,_0x48fa73=_0x28a9c1();while(!![]){try{const _0x5a7abf=-parseInt(_0x488b41(0x1d1))/0x1+parseInt(_0x488b41(0x1f9))/0x2+-parseInt(_0x488b41(0x167))/0x3*(-parseInt(_0x488b41(0x1b3))/0x4)+-parseInt(_0x488b41(0x205))/0x5+-parseInt(_0x488b41(0x150))/0x6+parseInt(_0x488b41(0x18e))/0x7+-parseInt(_0x488b41(0x1d7))/0x8*(-parseInt(_0x488b41(0x1f3))/0x9);if(_0x5a7abf===_0x3ea40d)break;else _0x48fa73['push'](_0x48fa73['shift']());}catch(_0x232e00){_0x48fa73['push'](_0x48fa73['shift']());}}}(_0x15c9,0x47052));const _0x18b149=_0x4e41;(function(_0x3822fc,_0x5f0135){const _0x4d26e9=_0x2a73,_0x41d2a5=_0x4e41,_0x2e6293=_0x3822fc();while(!![]){try{const _0x3a3a15=-parseInt(_0x41d2a5(0xe9))/0x1*(parseInt(_0x41d2a5(0x156))/0x2)+-parseInt(_0x41d2a5(0x137))/0x3*(-parseInt(_0x41d2a5(0x143))/0x4)+-parseInt(_0x41d2a5(0x127))/0x5*(-parseInt(_0x41d2a5(0x132))/0x6)+-parseInt(_0x41d2a5(0x126))/0x7*(-parseInt(_0x41d2a5(0x119))/0x8)+parseInt(_0x41d2a5(0x103))/0x9+-parseInt(_0x41d2a5(0x11b))/0xa*(-parseInt(_0x41d2a5(0xf3))/0xb)+parseInt(_0x41d2a5(0xd2))/0xc*(-parseInt(_0x41d2a5(0x14b))/0xd);if(_0x3a3a15===_0x5f0135)break;else _0x2e6293[_0x4d26e9(0x156)](_0x2e6293['shift']());}catch(_0x2258e0){_0x2e6293[_0x4d26e9(0x156)](_0x2e6293[_0x4d26e9(0x1cf)]());}}}(_0x45cb,0xe3e79));export const SAFE_READ_COMMANDS=Object[_0x18b149(0x136)]([_0x18b149(0x152),_0x18b149(0x11c),'grep\x20',_0x18b149(0x147),_0x18b149(0x10c),_0xe63c64(0x1d3),_0x18b149(0x10e),_0xe63c64(0x1f7),_0xe63c64(0x1d4),_0x18b149(0xfe),_0x18b149(0xe3),_0x18b149(0x104),_0x18b149(0x134),_0x18b149(0xdd),_0x18b149(0x14d),_0xe63c64(0x160),_0x18b149(0x12d),_0x18b149(0x116),_0x18b149(0x154),_0xe63c64(0x19e),_0x18b149(0x12e),_0xe63c64(0x210),_0x18b149(0x146),_0x18b149(0xe7),_0x18b149(0x145),_0x18b149(0xf1),_0xe63c64(0x1b0),_0x18b149(0x11a),_0x18b149(0x100),'cut\x09',_0x18b149(0x114),_0x18b149(0x13b),_0x18b149(0xf4)+'l',_0x18b149(0xe8),_0x18b149(0xe6),'npm\x20test',_0xe63c64(0x163),_0x18b149(0xff),_0x18b149(0x13c),_0x18b149(0xee),_0x18b149(0x107),_0x18b149(0xfa),_0x18b149(0xe1),_0xe63c64(0x20a)+'ll',_0x18b149(0x111),'yarn\x20test',_0x18b149(0x133),_0x18b149(0xd3),_0x18b149(0xd1)+'ll',_0x18b149(0x12c),_0x18b149(0xca),_0x18b149(0x144),_0x18b149(0x14c),_0xe63c64(0x16d),_0x18b149(0x128),_0xe63c64(0x188),'git\x20pull',_0x18b149(0xd6),_0x18b149(0x11d),_0x18b149(0xd8),_0x18b149(0xfc)+'ut',_0x18b149(0x157),_0xe63c64(0x15b),_0x18b149(0x14f),_0x18b149(0xcd),_0xe63c64(0x1dd),_0x18b149(0xcb),_0x18b149(0x108),_0x18b149(0xf9),'pip\x20show',_0x18b149(0xd9),_0x18b149(0xce),'which\x20',_0xe63c64(0x1c4),_0x18b149(0x11f),_0x18b149(0x150),_0x18b149(0x102),_0x18b149(0x117),_0xe63c64(0x15a),_0x18b149(0x12f),_0xe63c64(0x1d6),'mv\x20','ln\x20',_0x18b149(0x109),_0x18b149(0xda),_0x18b149(0xcf),_0x18b149(0x13e),_0x18b149(0x141),_0x18b149(0x101),_0xe63c64(0x171)]);export const DANGEROUS_PATTERNS=Object[_0x18b149(0x136)]([_0x18b149(0x13f),_0x18b149(0xfd),'rm\x20-fr\x20/',_0xe63c64(0x1b4),_0xe63c64(0x186),_0x18b149(0x125),_0x18b149(0xcc),'chmod\x20-R\x207'+'77\x20/',_0x18b149(0x158)+_0x18b149(0xdc),_0x18b149(0x131)+_0x18b149(0x123),_0x18b149(0x131)+'f',_0x18b149(0x10d),_0x18b149(0x105)]);export const SAFE_PIPE_TARGETS=Object[_0x18b149(0x136)](['sort',_0x18b149(0xf8),_0xe63c64(0x159),_0x18b149(0xd7),'wc',_0x18b149(0xf5),_0x18b149(0x115),_0xe63c64(0x16c),_0x18b149(0x155),_0x18b149(0x10f),_0x18b149(0xe5),_0x18b149(0xd4),_0x18b149(0x12b),_0x18b149(0x14a),_0x18b149(0xed)]);function _0x2a73(_0x1655b8,_0x252325){_0x1655b8=_0x1655b8-0x14c;const _0x15c9dd=_0x15c9();let _0x2a73a8=_0x15c9dd[_0x1655b8];if(_0x2a73['xawtqu']===undefined){var _0xc422a=function(_0x46ed60){const _0x6b495c='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3822fc='',_0x5f0135='';for(let _0x41d2a5=0x0,_0x2e6293,_0x3a3a15,_0x2258e0=0x0;_0x3a3a15=_0x46ed60['charAt'](_0x2258e0++);~_0x3a3a15&&(_0x2e6293=_0x41d2a5%0x4?_0x2e6293*0x40+_0x3a3a15:_0x3a3a15,_0x41d2a5++%0x4)?_0x3822fc+=String['fromCharCode'](0xff&_0x2e6293>>(-0x2*_0x41d2a5&0x6)):0x0){_0x3a3a15=_0x6b495c['indexOf'](_0x3a3a15);}for(let _0x3febf0=0x0,_0x21d461=_0x3822fc['length'];_0x3febf0<_0x21d461;_0x3febf0++){_0x5f0135+='%'+('00'+_0x3822fc['charCodeAt'](_0x3febf0)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5f0135);};_0x2a73['FqfgfQ']=_0xc422a,_0x2a73['xIdqFn']={},_0x2a73['xawtqu']=!![];}const _0x4d6077=_0x15c9dd[0x0],_0x3e73d8=_0x1655b8+_0x4d6077,_0x3af90e=_0x2a73['xIdqFn'][_0x3e73d8];return!_0x3af90e?(_0x2a73a8=_0x2a73['FqfgfQ'](_0x2a73a8),_0x2a73['xIdqFn'][_0x3e73d8]=_0x2a73a8):_0x2a73a8=_0x3af90e,_0x2a73a8;}export const ABSOLUTE_BLOCKLIST=Object[_0x18b149(0x136)]([_0xe63c64(0x1f5),_0x18b149(0x135),_0x18b149(0xef),_0xe63c64(0x177)+_0xe63c64(0x15e),_0x18b149(0xde)+_0x18b149(0x13a),_0x18b149(0x158)+_0x18b149(0xdc)]);function _0x15c9(){const _0x4c791e=['EJnQtenH','EJjmmgLOBK9cmW','mJi1ntq4mfrJs3v1qq','qZj2sW','qJi5mg9oALzcmW','C2XPy2u','D0LkDenX','EwfYBIbPBNn0yq','qZj2sennBK8','qNnIwur3neD6zW','rgD2tgLH','tdbbyq','EtjMma','zwnOBYa','qK5IvgLOAJfcrW','qJiXvhL3nuTPzW','qZj1r0rnDLLbDW','q01mv0rJyKT6Ea','qK5IvgLNtfvdmW','C29Tzq','rgHQuejX','DMjYttfrreC','t1bruLnuvvzxwa','Bxr1mKj3oxLXtq','nuH6s0rTreC','tfn6yq','BKT5Cq','rdjTrW','BgnHtKjoyLrPAa','mvbeyq','qMHTrW','rgHUsMnX','CNzQC3qXAtzPzq','mZeWoduXmhHfuvryBG','qZn2s0jzyLrbmG','ovv6rW','BLLbCq','ALLIsKiYmvr5DW','rMnIs3PJyq','ChvZAa','EJjmmgLOBJb5Ea','qNC5wxPX','DgfPBa','BwTKAxiG','DhnJia','BvPiChvothbYtG','BuPTmg50AtrTzq','l3PLCM8','sfrnta','DgfPBaK','zNzdzMu','DJjQvW','BNbTigj1AwXK','qxHImeiZAvvPzG','qMD2wKnx','qJi0r3L3nuTPAa','mtK0ndnkz0Xssu4','q2HQuejoCKXctG','qK5IvgLNs0C','CgXLDgvKihDPDa','BLPPm25Aq1PTmW','Dw5PCq','z2L0igjYyw5JAa','rxDMwujjyKLeDW','qZi5wurJyq','EJjmmgLNCLb6tq','ExeG','B3bLCMX5igLUia','rgHPrW','q2C1v0jZyLbctG','qK5IvgLNwfO','AwHYtemZCu5RCW','zgqGAwy9l2rLDG','qZi5wurHsW','yJfeyq','EJjmmgLNBLzcDW','rxDMwujjyLPezW','DgHHDcb0AguGDa','Aw5JBhvKzxm','odKRlZ0','Dg9tDhjPBMC','qK5IvgLOBJb5Ea','qK5IngLH','qxC1sKjODKT6Ea','qwHYmenJyq','qK05s3PZyq','BLPXwM10sgz3tq','C3vKBYbYBq','Aw5KzxHpzG','z2L0igzLDgnO','qu5LrW','vM1WDMvW','AJfcrW','rhC1uenZyq','qNDutunx','mJa3mtC3nNPZrNrxvW','ChqGzgvZy3jPCa','zNjVBunOyxjdBW','qK5YwMLNotfeAa','BLjcvW','A2D1vxPznfnPyW','CeLHvNPNDJjSmW','rgDMuejJyq','AKHdrW','qZnIu0f4Cq','yLLbCq','CJfdvW','AuDdrW','q00WAG','zLLeyq','Etn2ma','DhjLzsa','EtjiveiYCuDSDG','rgC5wwLNtfPPzW','rgD2wKrH','q2HesW','DJbMC3rltg9YwG','yLP5vW','EJjmmgLOyJfdmG','EJjmmgLNBK96DW','DgvZDa','B3rhng50yMr0zq','ExHUtgLNBK96DW','q2HmmefNovvPyq','CuDSvW','ExC1sejOtfPbEa','EK1mtKr4AKX6yW','qZnYserJyq','r0DSCq','yxDRia','EtjivKqYneDSDG','BKPdrW','mJH0C1PMDLG','CM0GlwzYih4','rgC5mxKYr0C','Dxz3EhL6qujdra','EJjmmgLNmuXdtq','otfeyq','rdjetvm','ExHeuG','rgC5BuiZreXdsW','rfvdyq','q00Wr2X4AK1PyW','yLDdrW','C0XUEq','BxrLwM5kCtbUDa','EK1mvxPJyq','nvfdvW','B3r1v210DKT0mW','DhLWzsa','EK1mu3PZyq','BLzcrW','q012wer3tfL6Ea','ENnHtKjoyLrPAa','qwD2shPH','qNDMvW','AJbes1Hbq2u0','EtjMmgnX','qNDMmhKYrW','q2C5vW','C2HPzNq','rdjeterJyq','nde3odeZvNzQBwXA','q2DMsKeYzK56CW','zMLUzaK','Bhmk','BuD5Cq','y3aG','ofbhvgDtzG','AwHYsennreXeyW','BJbQu3iWwg92vW','BLzcCq','EJjmmgLNzKT6yq','s2TgvhPo','D2vICgfJAYa','vNvL','qZi5munnBKXPyq','BdnUmhPNDLLdsq','wvOWmtiZndu2nW','ruzhseLks0XntG','t0DXvW','CKHcyq','EJnQtenHsW','BLPdr2Xx','y2HHCKnVzgvbDa','Etn2mgLH','ExHeuMnX','BJb5Cq','q00WrW','q1nt','Dhb1Dc4GugXLyq','yLn6Cq','y2HHCKf0','AcbLBxb0EsbVDq','rxDMwujjyLLeDW','qwD2shPJyq','mta3mdKZmtz1Eun6Axy','ExHQtNP4CuDdmG','CM0GlxjMic8','DJz6Cq','Bhmj','Du52wKrH','mJKZmJy2rMLmC2fS','q2Dmv2LNELL6DW','q005u0jODLDPyq','A2XTBM9WCxjZDa','EtjMmgLH','BxrTmw1AyvPUsW','BhD6vKnnBKW','qMHTr2XX','C0XUChrh','EJjmmgLNwfz6vW'];_0x15c9=function(){return _0x4c791e;};return _0x15c9();}function _isPipedCommandSafe(_0x3febf0){const _0x3329b7=_0xe63c64,_0x21d461=_0x18b149,_0x23072d=_0x3febf0[_0x21d461(0x13d)]('|')[_0x21d461(0x11e)](_0x59070f=>_0x59070f[_0x21d461(0x15a)]());if(!SAFE_READ_COMMANDS[_0x3329b7(0x216)](_0x449e25=>_0x23072d[0x0][_0x21d461(0x142)](_0x449e25)))return![];for(const _0x59a097 of _0x23072d){if(DANGEROUS_PATTERNS[_0x3329b7(0x216)](_0x1566a2=>_0x59a097[_0x21d461(0xd0)](_0x1566a2)))return![];if(_0x59a097[_0x21d461(0xd0)]('>')&&!_0x59a097[_0x3329b7(0x17d)](_0x21d461(0x12a)))return![];}for(const _0x138ed4 of _0x23072d['slice'](0x1)){if(!SAFE_PIPE_TARGETS[_0x21d461(0xc9)](_0x4efdaf=>_0x138ed4['startsWith'](_0x4efdaf)))return![];}return!![];}export function isCommandSafe(_0x2bef9a){const _0xfb6c34=_0xe63c64,_0x32fd5e=_0x18b149,_0x577257=_0x2bef9a[_0x32fd5e(0xe4)+'e']()[_0x32fd5e(0x15a)](),_0x22b4e1=_0x577257[_0x32fd5e(0xd0)]('|');if(_0x22b4e1)return _isPipedCommandSafe(_0x577257);return SAFE_READ_COMMANDS[_0x32fd5e(0xc9)](_0x265a44=>_0x577257[_0x32fd5e(0x142)](_0x265a44))&&!DANGEROUS_PATTERNS[_0xfb6c34(0x216)](_0x46bd1a=>_0x577257[_0xfb6c34(0x17d)](_0x46bd1a))&&(!_0x577257[_0xfb6c34(0x17d)]('>')||_0x577257[_0xfb6c34(0x17d)](_0x32fd5e(0x12a)));}export function isBlocklisted(_0x1658f6){const _0x54a36b=_0x18b149;return ABSOLUTE_BLOCKLIST[_0x54a36b(0xc9)](_0x38b791=>_0x1658f6[_0x54a36b(0xd0)](_0x38b791));}function _0x45cb(){const _0x3b1f5e=_0xe63c64,_0x570325=[_0x3b1f5e(0x191)+_0x3b1f5e(0x179),_0x3b1f5e(0x1ce),_0x3b1f5e(0x1c9),'ChL0Ag9UmY'+'a','BM9Kzs4',_0x3b1f5e(0x1f4)+_0x3b1f5e(0x153),_0x3b1f5e(0x1a6)+_0x3b1f5e(0x192),'CM0GlxjMih'+'4',_0x3b1f5e(0x200),_0x3b1f5e(0x180)+'j0',_0x3b1f5e(0x1e8),_0x3b1f5e(0x189),'zxHWB3j0ia',_0x3b1f5e(0x16b)+_0x3b1f5e(0x218),'D2mj',_0x3b1f5e(0x155),'vfny',_0x3b1f5e(0x184),_0x3b1f5e(0x1aa),_0x3b1f5e(0x1eb),_0x3b1f5e(0x1a0)+_0x3b1f5e(0x1c6),_0x3b1f5e(0x166)+_0x3b1f5e(0x198),_0x3b1f5e(0x1c1),_0x3b1f5e(0x194)+_0x3b1f5e(0x21d),_0x3b1f5e(0x14d),_0x3b1f5e(0x173),'ihrVihn0zg'+_0x3b1f5e(0x1b8),_0x3b1f5e(0x16e)+_0x3b1f5e(0x21c),_0x3b1f5e(0x1f8),_0x3b1f5e(0x1cd),_0x3b1f5e(0x18c),_0x3b1f5e(0x19d),_0x3b1f5e(0x1c5),_0x3b1f5e(0x1df),'z2uUANnVBI'+_0x3b1f5e(0x1a4),_0x3b1f5e(0x15d)+'jwvejNyG',_0x3b1f5e(0x1e9),'mtbOC2vSz2'+'y',_0x3b1f5e(0x1cc),_0x3b1f5e(0x17a)+_0x3b1f5e(0x14c),_0x3b1f5e(0x1ca),'zw52ia',_0x3b1f5e(0x1ad)+_0x3b1f5e(0x1be),_0x3b1f5e(0x214)+_0x3b1f5e(0x1b2),_0x3b1f5e(0x1a3)+_0x3b1f5e(0x1e3),_0x3b1f5e(0x1ff),_0x3b1f5e(0x1c7)+_0x3b1f5e(0x1d5),_0x3b1f5e(0x151)+'zZ',_0x3b1f5e(0x1d9),_0x3b1f5e(0x1c3)+_0x3b1f5e(0x161),_0x3b1f5e(0x204)+'C','uhL0Ag9U','l2rLDI9UDw'+'XS',_0x3b1f5e(0x158),'Cg5WBsbIDw'+_0x3b1f5e(0x21c),'C2vKic1U',_0x3b1f5e(0x1a2),_0x3b1f5e(0x1b5),_0x3b1f5e(0x1d2)+_0x3b1f5e(0x1c2),_0x3b1f5e(0x1a5)+_0x3b1f5e(0x1af),'mtKYz09XDx'+'bb',_0x3b1f5e(0x17b)+_0x3b1f5e(0x19c),_0x3b1f5e(0x1f2),_0x3b1f5e(0x1bd)+'8Q','zNjLzxPL',_0x3b1f5e(0x1a8)+_0x3b1f5e(0x1b9),_0x3b1f5e(0x1a1),_0x3b1f5e(0x14f)+_0x3b1f5e(0x196),_0x3b1f5e(0x1e6),_0x3b1f5e(0x211),_0x3b1f5e(0x175),_0x3b1f5e(0x197),_0x3b1f5e(0x1d0),_0x3b1f5e(0x1bd)+'8',_0x3b1f5e(0x1c8)+_0x3b1f5e(0x18b),_0x3b1f5e(0x183),'C3rHCNrZv2'+_0x3b1f5e(0x20e),'mte2CMDlAg'+'vq',_0x3b1f5e(0x202),_0x3b1f5e(0x16f),'zhuG',_0x3b1f5e(0x1e5),_0x3b1f5e(0x20b),_0x3b1f5e(0x1e0)+'4',_0x3b1f5e(0x20f),_0x3b1f5e(0x21a)+'zP',_0x3b1f5e(0x170)+'y',_0x3b1f5e(0x195),_0x3b1f5e(0x1bf),_0x3b1f5e(0x14e),_0x3b1f5e(0x168)+'y','CMLWDhmGy2'+_0x3b1f5e(0x152),_0x3b1f5e(0x1fd),_0x3b1f5e(0x1ac)+'m',_0x3b1f5e(0x1ae),_0x3b1f5e(0x206),_0x3b1f5e(0x185)+'j0vLe',_0x3b1f5e(0x1b7)+'DL',_0x3b1f5e(0x1b1)+_0x3b1f5e(0x19a),_0x3b1f5e(0x212)+_0x3b1f5e(0x1da),_0x3b1f5e(0x217),_0x3b1f5e(0x213)+'z5ia','C29Tzq',_0x3b1f5e(0x157)+_0x3b1f5e(0x199),_0x3b1f5e(0x1fb),'C3vKBYbKza','DML0zsa',_0x3b1f5e(0x1fa)+_0x3b1f5e(0x1f6),'y3vYBca',_0x3b1f5e(0x182)+'m',_0x3b1f5e(0x174)+_0x3b1f5e(0x1ea),_0x3b1f5e(0x1fe)+_0x3b1f5e(0x21b),'Cg5WBsbYDw'+'4',_0x3b1f5e(0x165),_0x3b1f5e(0x201),_0x3b1f5e(0x1db),_0x3b1f5e(0x203),_0x3b1f5e(0x157)+'nO','CgLWigXPC3'+'q',_0x3b1f5e(0x19b),_0x3b1f5e(0x154)+'5Kia',_0x3b1f5e(0x207)+_0x3b1f5e(0x1ab),'AgvHzaK',_0x3b1f5e(0x19f)+'iGnW',_0x3b1f5e(0x176)+'4',_0x3b1f5e(0x1d8)+_0x3b1f5e(0x1a4),_0x3b1f5e(0x1f1)+'4','B3rOzxi',_0x3b1f5e(0x21e),_0x3b1f5e(0x1bb)+'nHCW',_0x3b1f5e(0x20d),'BNbTignP','zhuj',_0x3b1f5e(0x169),_0x3b1f5e(0x15c)+'e',_0x3b1f5e(0x1a9)+'nRia',_0x3b1f5e(0x21f)+_0x3b1f5e(0x18b),_0x3b1f5e(0x20c)+_0x3b1f5e(0x162),'EgfYz3m',_0x3b1f5e(0x181),_0x3b1f5e(0x18d),_0x3b1f5e(0x193)+_0x3b1f5e(0x1bc),_0x3b1f5e(0x178),_0x3b1f5e(0x164)+_0x3b1f5e(0x1ee),_0x3b1f5e(0x1c0)+_0x3b1f5e(0x1cb),_0x3b1f5e(0x215)+_0x3b1f5e(0x1e4),_0x3b1f5e(0x1ba)];return _0x45cb=function(){return _0x570325;},_0x45cb();}function _0x4e41(_0x4150ca,_0x42bbe3){const _0x4fdb55=_0xe63c64;_0x4150ca=_0x4150ca-0xc9;const _0x4c4aac=_0x45cb();let _0x9ca380=_0x4c4aac[_0x4150ca];if(_0x4e41['wIJtCq']===undefined){var _0x3a8d35=function(_0x537d39){const _0x4db170=_0x2a73,_0x2f920a='abcdefghij'+_0x4db170(0x1fc)+_0x4db170(0x1b6)+_0x4db170(0x1e2)+_0x4db170(0x219)+_0x4db170(0x1e1)+_0x4db170(0x17e);let _0x508645='',_0x24a6f9='';for(let _0x18b1ab=0x0,_0x5d8eb0,_0x587590,_0x496d7e=0x0;_0x587590=_0x537d39[_0x4db170(0x1ef)](_0x496d7e++);~_0x587590&&(_0x5d8eb0=_0x18b1ab%0x4?_0x5d8eb0*0x40+_0x587590:_0x587590,_0x18b1ab++%0x4)?_0x508645+=String[_0x4db170(0x190)+'de'](0xff&_0x5d8eb0>>(-0x2*_0x18b1ab&0x6)):0x0){_0x587590=_0x2f920a[_0x4db170(0x187)](_0x587590);}for(let _0x5ddf19=0x0,_0x24633a=_0x508645['length'];_0x5ddf19<_0x24633a;_0x5ddf19++){_0x24a6f9+='%'+('00'+_0x508645[_0x4db170(0x1e7)](_0x5ddf19)[_0x4db170(0x17f)](0x10))[_0x4db170(0x208)](-0x2);}return decodeURIComponent(_0x24a6f9);};_0x4e41[_0x4fdb55(0x18a)]=_0x3a8d35,_0x4e41[_0x4fdb55(0x1dc)]={},_0x4e41[_0x4fdb55(0x209)]=!![];}const _0x2b47d5=_0x4c4aac[0x0],_0x4971df=_0x4150ca+_0x2b47d5,_0x447f1b=_0x4e41[_0x4fdb55(0x1dc)][_0x4971df];return!_0x447f1b?(_0x9ca380=_0x4e41['Vmpvep'](_0x9ca380),_0x4e41[_0x4fdb55(0x1dc)][_0x4971df]=_0x9ca380):_0x9ca380=_0x447f1b,_0x9ca380;}export function classifyCommand(_0x49e7df){const _0x217a8f=_0xe63c64,_0x62c45a=_0x18b149,_0x136830=_0x49e7df[_0x62c45a(0xe4)+'e']()[_0x62c45a(0x15a)]();if(/^(?:cat|head|tail|sed\s+-n)\s/[_0x217a8f(0x1a7)](_0x136830)){const _0x44bd21=_0x49e7df['match'](/(?:cat|head|tail|sed\s+-n\s+['"]?\S+['"']?\s+)(?:-n\s+)?['"]?([^'"\s|>]+)/i);return{'kind':_0x62c45a(0x153),'fileName':_0x44bd21?_0x44bd21[0x1]:_0x49e7df[_0x62c45a(0x13d)](/\s+/)[_0x62c45a(0xf7)]()};}if(/^(?:grep|find)\s/[_0x62c45a(0x138)](_0x136830)){const _0x4ddc5c=_0x49e7df[_0x62c45a(0x113)](/(?:grep\s+(?:-[a-zA-Z]+\s+)*)(?:['"]([^'"]+)['"]|([^\s]+))/i);return{'kind':_0x62c45a(0x148),'query':_0x4ddc5c?_0x4ddc5c[0x1]||_0x4ddc5c[0x2]:_0x49e7df['slice'](0x0,0x28)};}return{'kind':_0x62c45a(0xe2)};}export const LANG_MAP=Object[_0x18b149(0x136)]({'js':'JS','ts':'TS','tsx':_0x18b149(0x106),'jsx':_0x18b149(0x14e),'css':_0xe63c64(0x1ec),'html':_0xe63c64(0x15f),'json':_0x18b149(0xd5),'md':'MD','py':_0x18b149(0x129),'go':'Go','rs':_0x18b149(0x112),'vue':_0xe63c64(0x1de)});export function validateTerminalCommand(_0x497290,_0x3f6889=null,_0x547f74=null){const _0x236a93=_0xe63c64,_0x195672=_0x18b149,_0x4ffd47=_0x497290[_0x195672(0x15a)](),_0x35ebef=/^(?:npm|yarn|pnpm)\s+run\s*$/i[_0x195672(0x138)](_0x4ffd47);if(_0x35ebef)return{'valid':![],'success':![],'output':_0x195672(0x139)+_0x195672(0x140)+_0x195672(0xdb)+_0x195672(0x124)+_0x195672(0xe0)+_0x195672(0x121)+_0x195672(0xf2)+_0x195672(0xea)+'your\x20packa'+_0x195672(0x118)+_0x195672(0x151)+'iguration\x20'+_0x195672(0xf0)+_0x195672(0xec)+_0x195672(0xeb)+_0x195672(0xdf)};const _0x3217ce=_0x3f6889!==null||_0x547f74!==null;if(_0x3217ce){const _0x40f635=/^(?:npm|yarn|pnpm)\s+(?:run|test|start|build)\b/i[_0x236a93(0x1a7)](_0x4ffd47),_0x302ec1=_0x3f6889||'',_0x221bb2=_0x547f74||'',_0x14d678=_0x302ec1[_0x195672(0x15a)]()===''&&_0x221bb2[_0x195672(0x15a)]()==='';if(_0x40f635&&_0x14d678)return{'valid':![],'success':![],'output':_0x195672(0x122)+_0x195672(0x159)+_0x236a93(0x16a)+_0x236a93(0x1f0)+_0x236a93(0x1ed)+_0x195672(0x15b)+_0x236a93(0x17c)+_0x195672(0xfb)+_0x236a93(0x18f)+_0x195672(0x10a)+_0x195672(0x120)+_0x236a93(0x172)+_0x195672(0x130)+_0x195672(0x10b)+_0x195672(0xf6)+_0x195672(0x110)+_0x195672(0x149)};}return{'valid':!![],'success':!![],'output':''};}
+// server/constants/safety.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔒 SAFETY CONSTANTS — مصدر واحد للحقيقة
+// كل قوائم الأمان والدوال المتعلقة بأمان الأوامر موجودة هنا فقط.
+// ═══════════════════════════════════════════════════════════════════
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 📋 قوائم الأوامر الآمنة للتنفيذ التلقائي
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+export const SAFE_READ_COMMANDS = Object.freeze([
+	// File inspection
+	'cat ', 'cat\t', 'grep ', 'grep\t', 'find ', 'find\t',
+	'ls ', 'ls\t', 'ls\n', 'ls -', 'wc ', 'wc\t',
+	'head ', 'head\t', 'tail ', 'tail\t',
+	'sed -n', 'file ', 'stat ', 'tree ', 'pwd', 'echo ',
+	'du ', 'du\t', 'sort ', 'sort\t', 'awk ', 'awk\t',
+	'cut ', 'cut\t', 'uniq ',
+	// Dev tools — safe to run automatically
+	'npm run', 'npm install', 'npm i ', 'npm ci', 'npm test',
+	'npm build', 'npm start', 'npm ls',
+	'npx ', 'node ', 'node.',
+	'yarn run', 'yarn install', 'yarn build', 'yarn test', 'yarn start',
+	'pnpm run', 'pnpm install', 'pnpm build',
+	// Git — read-only operations
+	'git status', 'git log', 'git diff', 'git branch',
+	'git show', 'git fetch', 'git pull',
+	'git add', 'git commit', 'git stash', 'git checkout', 'git merge',
+	// Build tools
+	'tsc ', 'tsc\t', 'vite ', 'webpack ', 'rollup ',
+	// Python
+	'python ', 'python3 ', 'pip show', 'pip list', 'pip freeze',
+	// System inspection
+	'which ', 'type ', 'env ', 'printenv', 'export ', 'source ',
+	// File operations (safe within workspace)
+	'mkdir ', 'touch ', 'cp ', 'mv ', 'ln ', 'rm ', 'rm\t',
+	// Network
+	'curl ', 'wget ', 'http ',
+	// Data tools
+	'jq ', 'yq ',
+]);
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🚫 أنماط خطيرة — يُرفض تنفيذها تلقائياً
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+export const DANGEROUS_PATTERNS = Object.freeze([
+	// Destructive / irreversible operations
+	'rm -rf /', 'rm -rf ~', 'rm -fr /', 'rm -fr ~',
+	'sudo rm', 'sudo mkfs', 'sudo dd',
+	'chmod -R 777 /', 'chown -R root:root /',
+	'git push --force', 'git push -f',
+	'> /dev/sda', '| dd ',
+]);
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🔗 أوامر pipe آمنة
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+export const SAFE_PIPE_TARGETS = Object.freeze([
+	'sort', 'head', 'tail', 'grep', 'wc', 'awk', 'cut', 'uniq',
+	'sed', 'tr ', 'tee ', 'less', 'more', 'cat', 'xargs'
+]);
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 💀 القائمة السوداء المطلقة — يُرفض بلا أي استئذان
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+export const ABSOLUTE_BLOCKLIST = Object.freeze([
+	'rm -rf /', 'rm -rf /*', 'mkfs', 'dd if=/dev/zero',
+	'chmod -R 777 /', 'chown -R root:root /'
+]);
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🧰 دوال الأمان — المصدر الوحيد
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+/**
+ * فحص أمان أمر piped (داخلي)
+ */
+function _isPipedCommandSafe(fullCmd) {
+	const segments = fullCmd.split('|').map(s => s.trim());
+	// الجزء الأول لازم يبدأ بأمر آمن
+	if (!SAFE_READ_COMMANDS.some(safe => segments[0].startsWith(safe))) return false;
+	// كل الأجزاء لازم تكون خالية من الأوامر الخطيرة
+	for (const seg of segments) {
+		if (DANGEROUS_PATTERNS.some(danger => seg.includes(danger))) return false;
+		// '>' مسموح بس لو لـ /dev/null
+		if (seg.includes('>') && !seg.includes('/dev/null')) return false;
+	}
+	// كل جزء بعد الأول لازم يبدأ بأمر pipe آمن
+	for (const seg of segments.slice(1)) {
+		if (!SAFE_PIPE_TARGETS.some(safe => seg.startsWith(safe))) return false;
+	}
+	return true;
+}
+
+/**
+ * هل الأمر آمن للتنفيذ التلقائي؟
+ * @param {string} command — الأمر الكامل
+ * @returns {boolean}
+ */
+export function isCommandSafe(command) {
+	const cmdLower = command.toLowerCase().trim();
+	const hasPipe = cmdLower.includes('|');
+	if (hasPipe) return _isPipedCommandSafe(cmdLower);
+	return (
+		SAFE_READ_COMMANDS.some(safe => cmdLower.startsWith(safe)) &&
+		!DANGEROUS_PATTERNS.some(danger => cmdLower.includes(danger)) &&
+		(!cmdLower.includes('>') || cmdLower.includes('/dev/null'))
+	);
+}
+
+/**
+ * هل الأمر في القائمة السوداء المطلقة؟
+ * @param {string} command
+ * @returns {boolean}
+ */
+export function isBlocklisted(command) {
+	return ABSOLUTE_BLOCKLIST.some(block => command.includes(block));
+}
+
+/**
+ * تحليل الأمر واستخراج معلومات النشاط
+ * @param {string} command
+ * @returns {{ kind: string, fileName?: string, query?: string }}
+ */
+export function classifyCommand(command) {
+	const lower = command.toLowerCase().trim();
+
+	if (/^(?:cat|head|tail|sed\s+-n)\s/.test(lower)) {
+		const m = command.match(
+			/(?:cat|head|tail|sed\s+-n\s+['"]?\S+['"']?\s+)(?:-n\s+)?['"]?([^'"\s|>]+)/i
+		);
+		return { kind: 'analysis', fileName: m ? m[1] : command.split(/\s+/).pop() };
+	}
+
+	if (/^(?:grep|find)\s/.test(lower)) {
+		const m = command.match(/(?:grep\s+(?:-[a-zA-Z]+\s+)*)(?:['"]([^'"]+)['"]|([^\s]+))/i);
+		return { kind: 'search', query: m ? (m[1] || m[2]) : command.slice(0, 40) };
+	}
+
+	return { kind: 'other' };
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 📂 Language map for file extensions
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+export const LANG_MAP = Object.freeze({
+	js: 'JS', ts: 'TS', tsx: 'TSX', jsx: 'JSX',
+	css: 'CSS', html: 'HTML', json: 'JSON', md: 'MD',
+	py: 'Python', go: 'Go', rs: 'Rust', vue: 'Vue'
+});
+
+/**
+ * Validates a terminal command and its output.
+ * Intercepts bare run commands and empty outputs for run/test commands.
+ * @param {string} command
+ * @param {string} stdout
+ * @param {string} stderr
+ * @returns {{ valid: boolean, success: boolean, output: string }}
+ */
+export function validateTerminalCommand(command, stdout = null, stderr = null) {
+	const trimmedCmd = command.trim();
+	const isBareRun = /^(?:npm|yarn|pnpm)\s+run\s*$/i.test(trimmedCmd);
+	
+	if (isBareRun) {
+		return {
+			valid: false,
+			success: false,
+			output: "ERROR: Bare 'npm run' command requires a target script descriptor. Please check your package.json scripts configuration (e.g., 'npm run dev', 'npm run test')."
+		};
+	}
+	
+	const isPostExecution = (stdout !== null || stderr !== null);
+	if (isPostExecution) {
+		const isRunOrTest = /^(?:npm|yarn|pnpm)\s+(?:run|test|start|build)\b/i.test(trimmedCmd);
+		const stdoutStr = stdout || '';
+		const stderrStr = stderr || '';
+		const isEmpty = (stdoutStr.trim() === '') && (stderrStr.trim() === '');
+		
+		if (isRunOrTest && isEmpty) {
+			return {
+				valid: false,
+				success: false,
+				output: "WARNING: Command completed with empty output. Please verify that the target script descriptor is configured properly in package.json and prints output to stdout/stderr."
+			};
+		}
+	}
+	
+	return { valid: true, success: true, output: '' };
+}
+

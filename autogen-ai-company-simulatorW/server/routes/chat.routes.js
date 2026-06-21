@@ -1,1 +1,263 @@
-function _0x47ed(_0x171d9,_0x37b93a){_0x171d9=_0x171d9-0x1a5;const _0x5c19f2=_0x5c19();let _0x47ed70=_0x5c19f2[_0x171d9];if(_0x47ed['qCfNzi']===undefined){var _0x320088=function(_0x39bf4c){const _0xe833d7='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x33b026='',_0x5b8d7b='';for(let _0x3031b3=0x0,_0x3e191e,_0x2de4b9,_0x560efb=0x0;_0x2de4b9=_0x39bf4c['charAt'](_0x560efb++);~_0x2de4b9&&(_0x3e191e=_0x3031b3%0x4?_0x3e191e*0x40+_0x2de4b9:_0x2de4b9,_0x3031b3++%0x4)?_0x33b026+=String['fromCharCode'](0xff&_0x3e191e>>(-0x2*_0x3031b3&0x6)):0x0){_0x2de4b9=_0xe833d7['indexOf'](_0x2de4b9);}for(let _0x404d61=0x0,_0x9b602f=_0x33b026['length'];_0x404d61<_0x9b602f;_0x404d61++){_0x5b8d7b+='%'+('00'+_0x33b026['charCodeAt'](_0x404d61)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5b8d7b);};_0x47ed['bEfkaM']=_0x320088,_0x47ed['BWUgec']={},_0x47ed['qCfNzi']=!![];}const _0x3df799=_0x5c19f2[0x0],_0x479ae7=_0x171d9+_0x3df799,_0x2926f4=_0x47ed['BWUgec'][_0x479ae7];return!_0x2926f4?(_0x47ed70=_0x47ed['bEfkaM'](_0x47ed70),_0x47ed['BWUgec'][_0x479ae7]=_0x47ed70):_0x47ed70=_0x2926f4,_0x47ed70;}(function(_0x2f09d4,_0x2b7bd3){const _0x338e09=_0x47ed,_0x5ed953=_0x2f09d4();while(!![]){try{const _0x4b7569=-parseInt(_0x338e09(0x1cf))/0x1*(-parseInt(_0x338e09(0x1b6))/0x2)+parseInt(_0x338e09(0x2b8))/0x3+parseInt(_0x338e09(0x21a))/0x4+parseInt(_0x338e09(0x27e))/0x5*(parseInt(_0x338e09(0x1d4))/0x6)+parseInt(_0x338e09(0x28f))/0x7*(-parseInt(_0x338e09(0x255))/0x8)+-parseInt(_0x338e09(0x2d5))/0x9*(-parseInt(_0x338e09(0x228))/0xa)+-parseInt(_0x338e09(0x27d))/0xb*(parseInt(_0x338e09(0x1f5))/0xc);if(_0x4b7569===_0x2b7bd3)break;else _0x5ed953['push'](_0x5ed953['shift']());}catch(_0x5618f9){_0x5ed953['push'](_0x5ed953['shift']());}}}(_0x5c19,0x84b59));function _0x53df(_0x33b026,_0x5b8d7b){const _0x2c2ea2=_0x47ed;_0x33b026=_0x33b026-0xec;const _0x3031b3=_0x5ab4();let _0x3e191e=_0x3031b3[_0x33b026];if(_0x53df[_0x2c2ea2(0x2b5)]===undefined){var _0x2de4b9=function(_0x2bb1ef){const _0x51d866=_0x2c2ea2,_0xcd0a43='abcdefghij'+'klmnopqrst'+_0x51d866(0x1ff)+_0x51d866(0x21f)+_0x51d866(0x1f3)+'YZ01234567'+_0x51d866(0x290);let _0x37b10d='',_0x462978='';for(let _0x13d692=0x0,_0x8f7e9d,_0x464157,_0x4d1eee=0x0;_0x464157=_0x2bb1ef[_0x51d866(0x244)](_0x4d1eee++);~_0x464157&&(_0x8f7e9d=_0x13d692%0x4?_0x8f7e9d*0x40+_0x464157:_0x464157,_0x13d692++%0x4)?_0x37b10d+=String[_0x51d866(0x2c2)+'de'](0xff&_0x8f7e9d>>(-0x2*_0x13d692&0x6)):0x0){_0x464157=_0xcd0a43['indexOf'](_0x464157);}for(let _0x56966c=0x0,_0x4efaa6=_0x37b10d['length'];_0x56966c<_0x4efaa6;_0x56966c++){_0x462978+='%'+('00'+_0x37b10d['charCodeAt'](_0x56966c)[_0x51d866(0x20d)](0x10))[_0x51d866(0x1af)](-0x2);}return decodeURIComponent(_0x462978);};_0x53df['EGykIg']=_0x2de4b9,_0x53df['tlnmcn']={},_0x53df[_0x2c2ea2(0x2b5)]=!![];}const _0x560efb=_0x3031b3[0x0],_0x404d61=_0x33b026+_0x560efb,_0x9b602f=_0x53df[_0x2c2ea2(0x1d1)][_0x404d61];return!_0x9b602f?(_0x3e191e=_0x53df[_0x2c2ea2(0x230)](_0x3e191e),_0x53df[_0x2c2ea2(0x1d1)][_0x404d61]=_0x3e191e):_0x3e191e=_0x9b602f,_0x3e191e;}(function(_0x45e50f,_0x4459dc){const _0x92951a=_0x47ed,_0x5f523c=_0x53df,_0x32b29a=_0x45e50f();while(!![]){try{const _0x16cb6f=parseInt(_0x5f523c(0x196))/0x1*(parseInt(_0x5f523c(0x11a))/0x2)+parseInt(_0x5f523c(0x18f))/0x3*(-parseInt(_0x5f523c(0x129))/0x4)+parseInt(_0x5f523c(0x134))/0x5*(parseInt(_0x5f523c(0x158))/0x6)+-parseInt(_0x5f523c(0x18c))/0x7*(-parseInt(_0x5f523c(0xf6))/0x8)+-parseInt(_0x5f523c(0x11f))/0x9+-parseInt(_0x5f523c(0x153))/0xa*(parseInt(_0x5f523c(0x141))/0xb)+-parseInt(_0x5f523c(0xfe))/0xc*(-parseInt(_0x5f523c(0x122))/0xd);if(_0x16cb6f===_0x4459dc)break;else _0x32b29a[_0x92951a(0x1b4)](_0x32b29a[_0x92951a(0x212)]());}catch(_0x170297){_0x32b29a[_0x92951a(0x1b4)](_0x32b29a[_0x92951a(0x212)]());}}}(_0x5ab4,0xe0ccd));import{log}from'../utils/logging.js';import{AGENT_DEFINITIONS}from'../agents/AgentRegistry.js';import{TagParser}from'../utils/tag-parser.js';const AGENTS=AGENT_DEFINITIONS;export function setupChatRoutes(_0x217545,{chatWithModel:_0x2777b8,pendingTerminalCommands:_0x305215,activeStreams:_0x5071ce,chatAgentStream:_0x125439,loadDB:_0x443362,saveDB:_0x2101b6}){const _0x288fac=_0x47ed,_0x5080a3=_0x53df;_0x217545[_0x5080a3(0x130)](_0x5080a3(0x143)+_0x5080a3(0x119)+'t',async(_0x387826,_0x1fd2f9)=>{const _0x253848=_0x47ed,_0x94eff4=_0x5080a3;try{const {selection:_0x12ddd7,surroundingContext:_0x111bc7,instruction:_0x25c132,filePath:_0x3780a2,language:_0x38796e,startLine:_0xe9ca5b,endLine:_0x57e986}=_0x387826[_0x94eff4(0x15b)];if(!_0x12ddd7||!_0x25c132)return _0x1fd2f9[_0x253848(0x1f1)](0x190)[_0x94eff4(0x179)]({'success':![],'error':_0x94eff4(0x104)+_0x94eff4(0x19f)+_0x94eff4(0x19c)+'on'});console[_0x94eff4(0xf1)](_0x94eff4(0x107)+_0x94eff4(0x148)+_0x253848(0x1d6)+_0x3780a2?.[_0x94eff4(0x17a)]('/')[_0x94eff4(0x197)]()+(_0x94eff4(0x13a)+_0x94eff4(0x10f))+_0x25c132);const _0x5c2a55=_0x94eff4(0x17d)+_0x94eff4(0x12d)+_0x253848(0x294)+_0x94eff4(0x19e)+_0x94eff4(0x10c)+_0x94eff4(0x10d)+_0x94eff4(0x17f)+_0x253848(0x2aa)+_0x3780a2+_0x94eff4(0x183)+_0x38796e+'\x0a'+(_0x111bc7?'\x0a---\x20السيا'+_0x94eff4(0x195)+_0x94eff4(0x142)+_0x111bc7+(_0x94eff4(0x160)+_0x94eff4(0x1a0)+'-\x0a'):'')+(_0x253848(0x2ae)+'محدد\x20المطل'+_0x94eff4(0x157)+_0x94eff4(0x19d))+_0x38796e+'\x0a'+_0x12ddd7+(_0x253848(0x277)+_0x94eff4(0x103)+'\x22')+_0x25c132+('\x22\x0a\x0a💡\x20**قوا'+_0x94eff4(0xfd)+_0x94eff4(0x173)+_0x94eff4(0xed)+_0x94eff4(0x174)+_0x94eff4(0x187)+_0x94eff4(0x105)+_0x253848(0x1bc)+_0x94eff4(0x175)+_0x253848(0x285)+_0x253848(0x2bb)+_0x94eff4(0x133)+_0x94eff4(0x171)+_0x94eff4(0x188)+_0x94eff4(0xed)+_0x94eff4(0x19a)+_0x94eff4(0x14a)+_0x94eff4(0x12e)+_0x253848(0x287)+_0x94eff4(0xf9)+_0x94eff4(0xf2)+_0x253848(0x20c)+_0x94eff4(0x16e)+_0x253848(0x1c8)),_0x33673c=process.env.CHAT_MODEL||_0x94eff4(0x184)+_0x253848(0x2b9),_0x28a6b2=[{'role':_0x94eff4(0x13c),'content':_0x5c2a55},{'role':_0x253848(0x2b0),'content':_0x25c132}],{chatWithModel:_0x2fd467}=await import('./core/llm.js'),_0x416d13=await _0x2fd467(_0x33673c,_0x28a6b2,{'temperature':0.1});let _0x598b32=_0x416d13;if(_0x598b32[_0x94eff4(0x181)](_0x94eff4(0x147))&&_0x598b32[_0x94eff4(0x151)](_0x94eff4(0x147))){const _0x1a773c=_0x598b32[_0x94eff4(0x17a)]('\x5cn');_0x1a773c[_0x253848(0x212)](),_0x1a773c['pop'](),_0x598b32=_0x1a773c[_0x94eff4(0x12b)]('\x5cn');}_0x1fd2f9[_0x253848(0x22c)]({'success':!![],'code':_0x598b32});}catch(_0x3ffe81){console[_0x94eff4(0x156)](_0x94eff4(0x107)+_0x94eff4(0x150)+'r:',_0x3ffe81),_0x1fd2f9[_0x94eff4(0xfa)](0x1f4)[_0x253848(0x22c)]({'success':![],'error':_0x3ffe81[_0x94eff4(0x167)]});}}),_0x217545[_0x5080a3(0x130)](_0x5080a3(0x143)+_0x5080a3(0x12f),async(_0x778720,_0x2ec38a)=>{const _0x1dec5c=_0x47ed,_0x1cd920=_0x5080a3;try{const {audioBase64:_0x2a91be}=_0x778720[_0x1cd920(0x15b)];if(!_0x2a91be)return _0x2ec38a[_0x1cd920(0xfa)](0x190)[_0x1cd920(0x179)]({'success':![],'error':_0x1cd920(0x152)+'dio\x20blob/b'+_0x1cd920(0x155)});console[_0x1cd920(0xf1)](_0x1cd920(0x1a2)+_0x1cd920(0x146)+_0x1dec5c(0x2c8)+'udio\x20(Leng'+_0x1dec5c(0x22b)+_0x2a91be[_0x1dec5c(0x28c)]+')');const {transcribeAudio:_0xe1bf74}=await import('../services/Summarizer.js'),_0x210997=await _0xe1bf74(_0x2a91be);console[_0x1cd920(0xf1)](_0x1dec5c(0x2be)+_0x1cd920(0x109)+_0x1cd920(0x1a1)+_0x1cd920(0x13b)+_0x210997),_0x2ec38a[_0x1cd920(0x179)]({'success':!![],'text':_0x210997});}catch(_0x25ba56){console[_0x1cd920(0x156)]('[Audio\x20Pro'+_0x1dec5c(0x262)+_0x1cd920(0x15c),_0x25ba56),_0x2ec38a[_0x1cd920(0xfa)](0x1f4)[_0x1cd920(0x179)]({'success':![],'error':_0x25ba56[_0x1cd920(0x167)]});}});const _0x4a103c=async(_0x15dccc,_0x7e5ca1)=>{const _0x3ba491=_0x47ed,_0x560a4f=_0x5080a3;_0x7e5ca1[_0x560a4f(0x17c)](_0x3ba491(0x2c6)+'pe',_0x560a4f(0x19b)+_0x560a4f(0x189)+_0x560a4f(0x186)+'-8'),_0x7e5ca1[_0x560a4f(0x17c)](_0x3ba491(0x200)+_0x560a4f(0xf4),_0x560a4f(0x14e)+_0x560a4f(0x164)+'rm'),_0x7e5ca1[_0x3ba491(0x271)](_0x560a4f(0x114),_0x560a4f(0x140)),_0x7e5ca1[_0x560a4f(0x17c)](_0x560a4f(0x154)+_0x560a4f(0x149),'no'),_0x7e5ca1[_0x560a4f(0x176)+'rs']();const _0x1fdf87=_0x26c684=>{const _0x7b15aa=_0x3ba491,_0x35452f=_0x560a4f;try{_0x7e5ca1[_0x35452f(0x12a)](_0x35452f(0x10b)+JSON[_0x35452f(0x120)](_0x26c684)+'\x0a\x0a');}catch(_0x27ce04){console[_0x35452f(0x156)](_0x7b15aa(0x2a8)+_0x35452f(0x138)+_0x35452f(0x169)+_0x35452f(0x136),_0x27ce04);}},_0x3c7281=(_0x36ce43,_0x861670=_0x560a4f(0x10e)+_0x3ba491(0x25b))=>{const _0x41e15d=_0x560a4f;if(!_0x36ce43)return;const _0x1ba1ab=_0x36ce43[_0x41e15d(0xee)](/.{1,24}/g)||[_0x36ce43];for(const _0x4e9fb4 of _0x1ba1ab){_0x1fdf87({'type':_0x861670,'content':_0x4e9fb4});}};_0x15dccc['on'](_0x560a4f(0x194),()=>{const _0xd2757a=_0x3ba491,_0x2444a5=_0x560a4f;console[_0xd2757a(0x23a)](_0x2444a5(0x15a)+_0x2444a5(0x123)+_0xd2757a(0x2ba)+_0x2444a5(0xf0)),_0x7e5ca1[_0x2444a5(0x198)]();});try{const {sessionId:_0x21ca93,cmdId:_0x4bcacc,terminalResult:_0x3a3fc1,workspacePath:_0x5f589c,nativeApply:_0x12d2ad}=_0x15dccc[_0x560a4f(0x15b)]||_0x15dccc[_0x560a4f(0x170)],_0x4b7d49=_0x12d2ad===!![]||_0x12d2ad===_0x560a4f(0x128);if(!_0x21ca93||!_0x4bcacc)return _0x1fdf87({'type':_0x560a4f(0x156),'message':_0x560a4f(0x104)+_0x560a4f(0x16d)+_0x560a4f(0x145)+_0x560a4f(0x190)+_0x560a4f(0x102)}),_0x7e5ca1[_0x560a4f(0x198)]();const _0x4a473c=_0x305215[_0x560a4f(0x17e)](_0x4bcacc);if(!_0x4a473c)return _0x1fdf87({'type':_0x560a4f(0x156),'message':_0x560a4f(0x110)+_0x560a4f(0x15e)+_0x560a4f(0x16b)+_0x560a4f(0x121)}),_0x7e5ca1[_0x560a4f(0x198)]();if(_0x4a473c[_0x560a4f(0x163)]!==_0x21ca93)return _0x1fdf87({'type':_0x560a4f(0x156),'message':_0x560a4f(0x16f)+_0x560a4f(0x100)+_0x560a4f(0xec)+_0x560a4f(0xf3)+_0x560a4f(0x15d)+'n'}),_0x7e5ca1[_0x560a4f(0x198)]();const _0x468569=_0x4a473c[_0x560a4f(0x108)];_0x305215[_0x560a4f(0x15f)](_0x4bcacc);const _0x126b87=_0x443362(),_0x321c11=_0x126b87[_0x560a4f(0x112)][_0x21ca93];if(!_0x321c11)return _0x1fdf87({'type':_0x560a4f(0x156),'message':_0x560a4f(0x126)+_0x3ba491(0x1d9)+_0x560a4f(0x18e)+_0x560a4f(0x14f)}),_0x7e5ca1[_0x560a4f(0x198)]();log(_0x560a4f(0x13d)+_0x560a4f(0xf8)+_0x560a4f(0x185)+_0x560a4f(0x124)+_0x21ca93+(_0x560a4f(0x199)+_0x560a4f(0x115))+_0x468569);const _0x46cf2f=0xf,_0x393d0d=_0x321c11[_0x560a4f(0x11b)][_0x560a4f(0x135)][_0x3ba491(0x1af)](-_0x46cf2f),_0x4ed5ab=_0x393d0d[_0x560a4f(0x182)](_0x27e0d5=>{const _0x3b135e=_0x3ba491,_0x5c0ec2=_0x560a4f;let _0x597947=_0x27e0d5[_0x5c0ec2(0x131)]||'';if(_0x27e0d5[_0x3b135e(0x24d)])return{'role':_0x27e0d5['role'],'content':[{'type':_0x5c0ec2(0x191),'text':_0x597947},{'type':'image_url','image_url':{'url':_0x27e0d5[_0x5c0ec2(0xff)]}}]};return{'role':_0x27e0d5[_0x5c0ec2(0x17b)],'content':_0x597947};}),_0x50345f=_0x560a4f(0x11d)+'tice:\x20The\x20'+_0x560a4f(0x11c)+_0x468569+(_0x560a4f(0x137)+_0x560a4f(0x13f)+_0x560a4f(0x11e))+(_0x3a3fc1||_0x560a4f(0x101))+'\x0a```';_0x4ed5ab[_0x3ba491(0x1b4)]({'role':_0x560a4f(0x13c),'content':_0x50345f}),_0x4ed5ab[_0x560a4f(0x177)]({'role':_0x560a4f(0x13c),'content':_0x3ba491(0x24b)+_0x560a4f(0x16a)+_0x3ba491(0x245)+_0x3ba491(0x258)+_0x560a4f(0x13e)+'executed\x20a'+_0x3ba491(0x1fb)+_0x560a4f(0x16c)+_0x3ba491(0x2d4)+_0x560a4f(0x139)+_0x560a4f(0x18d)+_0x3ba491(0x274)+'US\x20RESPONS'+_0x3ba491(0x2a9)+_0x560a4f(0x12c)+_0x3ba491(0x1c1)+_0x560a4f(0xf7)+_0x560a4f(0x111)+_0x3ba491(0x261)+_0x560a4f(0xf5)+_0x560a4f(0x14d)+_0x560a4f(0x180)+_0x560a4f(0x178)+_0x560a4f(0x165)+_0x3ba491(0x2a1)+_0x560a4f(0x1a3)+_0x560a4f(0x125)+_0x3ba491(0x24a)});const _0x4167c4=_0x560a4f(0x162),_0x19bd76=AGENTS[_0x4167c4]?_0x4167c4:_0x3ba491(0x219);_0x7e5ca1[_0x560a4f(0x12a)](_0x3ba491(0x251)+JSON[_0x560a4f(0x120)]({'type':_0x560a4f(0x106)+'rt','agentName':AGENTS[_0x19bd76][_0x560a4f(0xfb)]})+'\x0a\x0a');const _0x1dafca=new TagParser({'sse':{'send':_0x1fdf87,'chunk':_0x3c7281},'agentId':_0x19bd76,'agentName':AGENTS[_0x19bd76]?.[_0x560a4f(0xfb)]||_0x19bd76,'workspacePath':_0x5f589c||process[_0x560a4f(0x193)](),'nativeApply':_0x4b7d49,'toolManager':_0x217545[_0x3ba491(0x1c7)][_0x560a4f(0x127)+'r'],'pendingTerminalCommands':_0x305215,'sid':_0x21ca93}),_0xcb556c=await _0x125439(_0x19bd76,_0x4ed5ab,{'sessionId':_0x21ca93,'intent':_0x560a4f(0x11b),'projectFiles':[],'deepSearch':![],'onEvent':_0x1fdf87},async _0x228530=>{const _0x5bb1ce=_0x3ba491;await _0x1dafca[_0x5bb1ce(0x2b6)](_0x228530);});await _0x1dafca[_0x560a4f(0x172)]();const _0x463e80=_0xcb556c[_0x560a4f(0x191)]||'';try{const _0x5e88cc=_0x443362();if(_0x5e88cc[_0x560a4f(0x112)][_0x21ca93]){const _0x756c94=_0x5e88cc[_0x560a4f(0x112)][_0x21ca93][_0x560a4f(0x11b)][_0x560a4f(0x135)],_0x3737f4=_0x756c94[_0x756c94['length']-0x1];_0x3737f4&&_0x3737f4[_0x560a4f(0x17b)]===_0x560a4f(0x166)?_0x3737f4[_0x560a4f(0x131)]+='\x0a\x0a'+_0x50345f+'\x0a\x0a'+_0x463e80:_0x756c94[_0x3ba491(0x1b4)]({'id':_0x560a4f(0x118)+Date[_0x560a4f(0x14c)]()+(_0x560a4f(0x144)+_0x560a4f(0x113)),'role':_0x560a4f(0x166),'content':'\x0a\x0a'+_0x50345f+'\x0a\x0a'+_0x463e80,'timestamp':Date[_0x560a4f(0x14c)]()}),_0x5e88cc[_0x560a4f(0x112)][_0x21ca93][_0x560a4f(0x116)]=Date[_0x560a4f(0x14c)](),_0x2101b6(_0x5e88cc),log(_0x560a4f(0x15a)+_0x560a4f(0x14b)+_0x560a4f(0x159)+'d\x20messages'+_0x560a4f(0xef)+_0x560a4f(0x192)+_0x21ca93);}}catch(_0x2144f7){console[_0x560a4f(0x156)](_0x560a4f(0x15a)+_0x560a4f(0x132)+_0x560a4f(0x161)+_0x560a4f(0x18a)+_0x560a4f(0x10a),_0x2144f7);}_0x1fdf87({'type':_0x560a4f(0x117)}),log(_0x560a4f(0x15a)+_0x560a4f(0x168)+_0x560a4f(0x18b)+_0x560a4f(0xfc)+'.');}catch(_0x3c6818){console[_0x560a4f(0x156)](_0x3ba491(0x2a8)+_0x3ba491(0x209)+'ror:',_0x3c6818[_0x560a4f(0x167)]),_0x1fdf87({'type':_0x560a4f(0x156),'message':_0x3c6818[_0x3ba491(0x282)]});}_0x7e5ca1[_0x560a4f(0x198)]();};_0x217545[_0x5080a3(0x130)]('/api/chat/'+_0x288fac(0x266)+_0x288fac(0x270),_0x4a103c);}function _0x5c19(){const _0x106937=['BMqGDgHLig91Da','rgHQthL3murPCa','qxHYrgLVA0rkyW','DJb6Cq','Dxz3EhL6qujdra','q2fJAguTq29UDa','re11r0nnDLPeDW','q012sej2meC0ua','q05Xr0qYtdbbyW','CLbcrW','muHcrW','qZj2mhnNDKH6zW','Aw5jtW','rgD2nerJouXetq','CMvHBv0G4P2mievY','EMDMmhL0t0C','Eu05s0vX','2ypyP9MginI22lhzInIX2yRyPW','Dg9tDhjPBMC','teL6Cq','ENnIsKiYmvDczW','BKPlng1kDtjVDW','mMTgEKHUtwqYEq','C2HPzNq','qu05uejh','BJfcCq','oeCYA0z6sg5nzG','AwD2nenNweHctq','uM5jvG','DZfQtemZDLr6CW','zMfSBgjHy2S','mte2otC5mK53BMf3Aa','qZnYsenoCLP2mG','mMTgEKHUtwyYBa','EMD2u3P4CKW','mMTsEvnesvmYBa','ruzhseLks0XntG','DNC1ser4CK9cmW','kZrkwwjKrgHQuW','ExH2s0f3oa','zKT6Cq','mNLWEKLUsvzPBG','q2H2wKfH','y01Ir3LH','svyYEvj6sgnKEq','mJbVy0L3u1u','qZnIu0f4Cq','seX5vW','DgG6ia','ANnVBG','mvr5Cq','tdj6Cq','qZnYwuf3nu5bDW','ruD5A0LN','Etj2wKmYovL4CW','yMz6yq','su5PBKLmmMXKEq','zeLoAxvh','DLvPyq','D2mXyNKYBKXcyW','ENDUmhP3Cvu','q0LIwNP3nuTbDW','s1vPyq','Bg9N','rgD2s2LNzuDezW','tgHcmNO0reC','qZnYserODLO','qxHYrgLVA0nkkW','ENHUmuj3tfv6wq','EdnQtemZDLr6Cq','shrprW','ENC1s0mXrfbezW','CK96Cq','y2HHCKf0','Aw5HBcbJB21Tyq','twHSr1j5udLnzq','mNL0EKC5twKYAW','qtjMnwLjyLzdsq','wwzPzM5i','B24U','ww91ihjLCxvLCW','BMrlm21Kq1L5ta','Aw1Hz2u','m3PjBK1LmNLd','otbPyq','mNLPrZjRrNPiBG','zgf0ytOG','zJbSvW','EMrprW','qxC1u0f3nuXSDW','mtmXnZzxwwrttwK','AwHQtemZDLneyW','rfj5teC','BMqUieL0igHHCW','mMXoEvjx','qNDmwKrOAKHcyW','AhvUAW','zMLeD0GZ','re12s2LOAKXdmW','qu52wKrJyKPcmG','BdjMv0fZouPbzW','q2C5wKrH','rg8GBM90ihn0yq','y2vZC29YxsdINyWG','sg5nAG','qKPprW','rhDymg9hueD5zW','CMvZDw1Llxn0CG','sveYA0P5uJLnzq','q005uW','qND2wKmYzK56Ea','stnPBKLomNL0Eq','Aw5jtZj5qNLqoq','AwHUmennDKHcCW','BMrLmw1nCKPbma','mMS4vwnkAvvPBG','qMC5tG','zwfT','C2v0sgvHzgvY','rhHIs3L4CKX6zq','udLnzq','t1vsifbsrvzjtW','mMS4rZj5AhPhva','BxrLnw90yND2ta','cMbGyaOk2lFzHnIOia','wwzPzM4W','mMTkEKLusvHSsq','DKTbCq','qNHUtNHx','ExHUwKf4BJb5DW','mtf0z1fMBxi','mtyZmgfwvgXAAG','twyYBez6sw5jwa','DLr6Cq','BJb5Cq','BwvZC2fNzq','sNLswwr5udLnzq','zK56Cq','2ylzHsdyQnIL2lhyRnIN2lKG','q005u3PX','ie1HCMTKB3DUia','A2DIr3LJs0CYAW','q3H2temZCuDctq','CLbcvW','BLbcvW','BgvUz3rO','ANPZthu','u25nAW','mte5n0TjEgf5Eq','odKRlZ0','AwCXuemYmuHezW','ENHQtgLNtfPPAa','ExHUtg5kCq','2ytyQcdyP9Me2yxyS9IQ2k7yRW','tdbbyq','qwDMwumYDJbWEa','mNL1','ntbbCq','DhDmwKmYtfv6wq','q2H2mgLNtfPPAa','BK9Pyq','qZnUueiYnwP6yW','qZnUueiYndzPyq','AwD6vKnjyKPcmG','rgD2nerH','EdjMwKmYtfPezW','BNvLihrOzsbMBa','zfDondz6nZDjCa','q012sej2meDXmG','t1HSswr6r0C','twuYA0nhmMTp','mfrSCq','y0KWvgXZmfrSCW','w1jLC3vTzsbtDa','rsboqvrvuKfmta','2lpyP9IXoIa','oeCYA0z6sg5juW','EK16tenntfv6vW','Aw5jvq','cGRyP9Me2ypzInIVinIN2yq','BhmWvgXZmfrSCW','DxnLCG','qxC5vw9jyq','BNDumxyZuhzbvW','Aw5jmZj5DhLrBG','qK1MvhPX','q0rjBhfy','zMvLza','seLH','mZa1oda3mvLdswPTBq','CMDLlwXHDgvZDa','BNqGzgLZy29UBG','2kpzIIdyTnMk2keG2klyRTIX','DMHQsejoBKPdtq','DtfUzM9h','w0f1zgLVifbYBW','mNLtrZj5DhLrva','zhLrveKWmMXOEq','ufLH','zNjVBunOyxjdBW','wfb6Cq','BhHUmennDKHcDa','ALbfrW','q29UDgvUDc1uEq','B2rIz3nNEML6sW','uMvJzwL2zwqGyq','sfnem3jzCLC','q012wKnNovvdmG','ENHQwuiZAq','muX6yq','uNnH','Cti5vujnDKPezW','sgjerW','qNDMmhKYrW','ALLcvW','EtjyvKmYDq','AwC1vKrzyKL6DW','DMLKzwqGywjVDG','otu0mte3vLrTAwXO','AKXdvW','Aw5jtG','BJbbCq','CNHQwuiZAty','qZn2vhPX','yuLZyq','EMnItevNDKPeEa','stuYAY96svrnzq','yLL6Cq','AwCXtemZBKH6mG','rwHIuennDKS','Cti5vej3zLv6yW','DuD1vW','EJj2ma','AvnPyq','C2XPy2u','zJbbCq','y0zmAxfhDuC','yLzdrW','mMTgEKLzt1fVrW','ChvZAa','u0D5vW','mtCWogjQA2DWCa','ENm0r3vLwgzXDG','mMTgEvfh','AwHYvMLOBKXdmW','Aw5nAtj5DhLqwq','De04r0iZDJbdAa','2ytzG9Mi2k8G2kFzHnMf2k3yRW','EwnIm3L4BuD6Ea','EuDcrW','q012wKr3muX4mW','sNLswwfuBhmWAW','zYb0BYb0AguGBW','qK04vhKYzKPbzW','mM1PzxPi','qMD2sKrNtfzcsq','DJb6rW','BvP1m21Argnbtq','Bg9JywXZ','2ytzG9Mi2k8U','yuL0vW','q2C5vW','yLvcvW','mvn5Cq','y0XuC3P4BJfcDW','mNLXrZj5AhPhva','ndK5wvfXDuHI','svGYA1P5udLjnq','DgXUBwnU','twyYAZn6svrjmW','EtnesW','odeWyLLAvM5o','DLPVrW','k0SGAw5ZAwrLia','DuD3Cq','s1vJsM1vAw5nyW','DcbMB3vUzcbMBW','mNL4Evnx','uhP3zMjO','qZj2wKmYtfzcsW','Eti5vej3zLv6yW','DvnPyq','EJj2vuf4DLO','AwDUvhPLteTPzW','mNL1rZjRuNLvra','Eti5vurNDLveyq','ENDXr0mYDLPdmG','DLLcCq','qu5UvKjh','yLP5Cq','mNLkEvfJzhLrva','suGYEvnhmMXoEG','AuD6Cq','su4YExH5uxnKEq','zhPiBK1JmMS4rW','qNDMvW','yMzdtMPw','q012sej2meDYEa','BMzPyq','BLPlwuqZDNn2zG','C3rHDhvZ','rdnQuerNDq','t1bruLnuvvzxwa','mMTWEKHusvfPBG','mtqWmJuYnZzuvg13v0W','mNLdnG','qK04verOAKHctG','rhHYthPJnurJta','yLP6Cq','q0LIwKrOAKX5DW'];_0x5c19=function(){return _0x106937;};return _0x5c19();}function _0x5ab4(){const _0x23372a=_0x47ed,_0x4e4302=[_0x23372a(0x1c6)+'zpzvC',_0x23372a(0x2a3)+_0x23372a(0x2c3),_0x23372a(0x29d),_0x23372a(0x216)+_0x23372a(0x1b0),'u2vZC2LVBI'+_0x23372a(0x1cb),'Dg9VBe1HBM'+_0x23372a(0x284),'Dhj1zq','mty4ndrsyK'+_0x23372a(0x257),_0x23372a(0x1f2),_0x23372a(0x213),'wsWGCMvHy3'+_0x23372a(0x204),_0x23372a(0x279)+_0x23372a(0x1eb)+'2lC','2yJyTTI5in'+'I52ytyP9Mf'+_0x23372a(0x1b8),_0x23372a(0x222),_0x23372a(0x260),_0x23372a(0x1e2),_0x23372a(0x202)+_0x23372a(0x1c3),_0x23372a(0x1ba)+_0x23372a(0x2c0)+_0x23372a(0x2cd),_0x23372a(0x2b2),_0x23372a(0x269)+'m',_0x23372a(0x2bd),_0x23372a(0x1bd)+_0x23372a(0x22a),_0x23372a(0x1ee)+_0x23372a(0x2d1),_0x23372a(0x1b7)+_0x23372a(0x1ef),'iaPjBNn0CN'+'vJDa',_0x23372a(0x253),'C3LZDgvT',_0x23372a(0x1cd)+_0x23372a(0x1ac),_0x23372a(0x2d3)+_0x23372a(0x235),_0x23372a(0x1f8)+_0x23372a(0x2d6),'A2vLCc1HBg'+_0x23372a(0x22e),'mJq4nKXJDK'+_0x23372a(0x2cf),_0x23372a(0x211)+_0x23372a(0x1c0),_0x23372a(0x25f)+_0x23372a(0x252),_0x23372a(0x2a0)+'fUDa',_0x23372a(0x1e0)+'zVCG','y2vZC29Yxs'+_0x23372a(0x2a2)+'ia','ygbG',_0x23372a(0x23e)+_0x23372a(0x221),_0x23372a(0x2ac),_0x23372a(0x1ce)+'I3inIV2yJz'+_0x23372a(0x2b7),_0x23372a(0x202)+_0x23372a(0x249),'BM93',_0x23372a(0x248)+_0x23372a(0x1a5),_0x23372a(0x1c2)+_0x23372a(0x1de),'zxn1Bwu',_0x23372a(0x1fd)+_0x23372a(0x1ed),_0x23372a(0x242)+'G',_0x23372a(0x299)+'bHDq',_0x23372a(0x276)+_0x23372a(0x28d),_0x23372a(0x236)+'1cDq',_0x23372a(0x293),_0x23372a(0x2cb),_0x23372a(0x1e7)+_0x23372a(0x1a7)+_0x23372a(0x1f6),'mty0nZCZmK'+_0x23372a(0x23c),_0x23372a(0x25d)+_0x23372a(0x280),_0x23372a(0x218)+'btDa',_0x23372a(0x20b),_0x23372a(0x2d9),_0x23372a(0x1a6)+_0x23372a(0x28a),_0x23372a(0x289)+_0x23372a(0x24f),_0x23372a(0x21d),_0x23372a(0x2a7)+_0x23372a(0x2a6),'AwXLzcb0BY'+_0x23372a(0x1e6),_0x23372a(0x1df),_0x23372a(0x1dc)+'LK',_0x23372a(0x1f7)+'nMBW',_0x23372a(0x25e)+_0x23372a(0x298),_0x23372a(0x27c)+'50','BwvZC2fNzq','CMvHBv0G4P'+_0x23372a(0x278),_0x23372a(0x238)+'5Nia',_0x23372a(0x23b)+_0x23372a(0x1e4),'zM91BMqGB3'+_0x23372a(0x1e9),_0x23372a(0x29a)+'bYBW',_0x23372a(0x29c)+_0x23372a(0x1b2),_0x23372a(0x2bf)+'IX2ypzITIO'+'inIN',_0x23372a(0x220)+_0x23372a(0x2c5),'CxvLCNK',_0x23372a(0x211)+_0x23372a(0x283)+_0x23372a(0x1da),'zMX1C2G',_0x23372a(0x1b3)+_0x23372a(0x2a4),_0x23372a(0x247)+_0x23372a(0x2ab)+'2k/zIG',_0x23372a(0x26e)+_0x23372a(0x2a5),'zMX1C2Hizw'+_0x23372a(0x223),_0x23372a(0x225),_0x23372a(0x256)+_0x23372a(0x1ae),_0x23372a(0x1e5),_0x23372a(0x229),_0x23372a(0x286),_0x23372a(0x206)+'vY',_0x23372a(0x1f4)+_0x23372a(0x27f)+_0x23372a(0x2ad),_0x23372a(0x1ad),_0x23372a(0x2b3)+_0x23372a(0x246)+_0x23372a(0x297),_0x23372a(0x292)+_0x23372a(0x243),_0x23372a(0x21b)+_0x23372a(0x295),_0x23372a(0x1ec),'cTIN2ytzHn'+'I62kK6ia',_0x23372a(0x25a)+_0x23372a(0x1cc),_0x23372a(0x23f)+_0x23372a(0x1f9),_0x23372a(0x296)+_0x23372a(0x1c5),_0x23372a(0x275)+_0x23372a(0x26a)+_0x23372a(0x28e),_0x23372a(0x21e)+_0x23372a(0x1d8),_0x23372a(0x2c4)+_0x23372a(0x1b5),_0x23372a(0x201)+_0x23372a(0x2cc),'CMvHBsbYzx'+_0x23372a(0x214),'nJaXnty2AN'+_0x23372a(0x25c),'q09oveLovu'+_0x23372a(0x1d7),_0x23372a(0x1fa)+'0GCG',_0x23372a(0x1f0)+'fu',_0x23372a(0x26c)+_0x23372a(0x1a8),_0x23372a(0x29f),_0x23372a(0x264),_0x23372a(0x1d3),_0x23372a(0x2d2),_0x23372a(0x250)+_0x23372a(0x1d2)+_0x23372a(0x207),_0x23372a(0x24c)+_0x23372a(0x1db),_0x23372a(0x1ca),'zw5K',_0x23372a(0x29e)+_0x23372a(0x22d),_0x23372a(0x247)+_0x23372a(0x215)+_0x23372a(0x259),_0x23372a(0x208)+'vUDa','igLUC3rYDw'+_0x23372a(0x2d8),_0x23372a(0x226),_0x23372a(0x1e1)+_0x23372a(0x227)+_0x23372a(0x273),_0x23372a(0x1c4)+_0x23372a(0x1b2),_0x23372a(0x2af)+'0Tlq',_0x23372a(0x2bc)+_0x23372a(0x20e),'w0f1zgLVif'+'bYBW','B3CGB2yGEw'+'91CG',_0x23372a(0x291)+_0x23372a(0x29b),'2yuG2kJyPD'+_0x23372a(0x1d0)+_0x23372a(0x2d7),_0x23372a(0x2d0),_0x23372a(0x1b9)+_0x23372a(0x28b),_0x23372a(0x237),_0x23372a(0x26f),'2iWG2kxzHn'+_0x23372a(0x233)+_0x23372a(0x2c1),'zM9YignVBw'+_0x23372a(0x205),_0x23372a(0x268),_0x23372a(0x203)+_0x23372a(0x1c9),_0x23372a(0x2c7)+'G','DxrWDxqGAw'+_0x23372a(0x1be),_0x23372a(0x1fc)+_0x23372a(0x1b1),_0x23372a(0x288)+_0x23372a(0x24e),_0x23372a(0x23d),_0x23372a(0x2b4),_0x23372a(0x20f)+_0x23372a(0x1fe),'2lNyRYdzH9'+_0x23372a(0x1ea)+_0x23372a(0x217),_0x23372a(0x26d)+'nuAG','Aw1Hz2u',_0x23372a(0x1e3)+'LVBG',_0x23372a(0x1bb)+'v0',_0x23372a(0x2da),_0x23372a(0x21c)+'pyQTIU2k/z'+_0x23372a(0x241),_0x23372a(0x299)+_0x23372a(0x1f9),'inIZ2yRyS9'+_0x23372a(0x267)+_0x23372a(0x2d7),_0x23372a(0x1bf)+_0x23372a(0x281),'w0LUBgLUzs'+_0x23372a(0x232),'y29TBwfUza',_0x23372a(0x231)+_0x23372a(0x234),_0x23372a(0x1a9)+_0x23372a(0x1d5),_0x23372a(0x20a),_0x23372a(0x224)+'IN2ytzHDIT'+'2k/yRW',_0x23372a(0x26b)+_0x23372a(0x1e8)+_0x23372a(0x263),_0x23372a(0x2ca)+'vFyW',_0x23372a(0x2b1),_0x23372a(0x1ab)+_0x23372a(0x1a8),'zwnLC3nHCN'+_0x23372a(0x239),'C2vZC2LVBN'+'m',_0x23372a(0x240),_0x23372a(0x2ce)+'LVBG','BMq6ia',_0x23372a(0x272)+'f0','zg9Uzq',_0x23372a(0x27b),_0x23372a(0x254)+_0x23372a(0x27a),'ngznCLH1yW','y2HHDa',_0x23372a(0x1dd)+'bG','w1n5C3rLBs'+'boBW',_0x23372a(0x265)+'ak',_0x23372a(0x210)+_0x23372a(0x2c9),_0x23372a(0x22f)+'z5',_0x23372a(0x1aa)];return _0x5ab4=function(){return _0x4e4302;},_0x5ab4();}
+import { log } from '../utils/logging.js';
+import { AGENT_DEFINITIONS } from '../agents/AgentRegistry.js';
+import { TagParser } from '../utils/tag-parser.js';
+const AGENTS = AGENT_DEFINITIONS;
+
+export function setupChatRoutes(app, { 
+    chatWithModel, 
+    pendingTerminalCommands, 
+    activeStreams, 
+    chatAgentStream, 
+    loadDB, 
+    saveDB 
+}) {
+// -----------------------------------------------------------------------------
+// ✏️ /api/chat/inline-edit (For Ctrl+K Inline Actions)
+// -----------------------------------------------------------------------------
+app.post('/api/chat/inline-edit', async (req, res) => {
+	try {
+		const { selection, surroundingContext, instruction, filePath, language, startLine, endLine } = req.body;
+		if (!selection || !instruction) return res.status(400).json({ success: false, error: 'Missing selection or instruction' });
+
+		console.log(`[Inline Edit] ✏️ Ctrl+K inside ${filePath?.split('/').pop()} \nInstruction: ${instruction}`);
+
+		const systemPrompt = `أنت مطور خبير. لقد طلب المستخدم تعديل الكود المحدد بناءً على طلبه.
+المسار: ${filePath}
+اللغة: ${language}
+${surroundingContext ? `\n--- السياق المحيط بالكود ---\n${surroundingContext}\n--------------------\n` : ''}
+
+الكود المحدد المطلوب تعديله:
+\`\`\`${language}
+${selection}
+\`\`\`
+
+طلب المستخدم: "${instruction}"
+
+💡 **قواعد هامة جداً**:
+1. قم بإرجاع الكود الجديد فقط الذي سيستبدل الكود المحدد.
+2. لا تقم بإرجاع أي شيء آخر ولا تشرح الكود المسترجع.
+3. قم بإرجاع الكود المعدل فقط دون وضع علامات Markdown (\`\`\`) حوله، إلا إذا كان ضرورياً لتركيب الكود.`;
+
+		// Use a fast model for inline edits, or FALLBACK if needed
+		const model = process.env.CHAT_MODEL || 'mistral-large-latest';
+		const finalMessages = [{ role: 'system', content: systemPrompt }, { role: 'user', content: instruction }];
+
+		// We can use the standard chatWithModel stream or directly call ollama
+		const { chatWithModel } = await import('./core/llm.js');
+		const response = await chatWithModel(model, finalMessages, { temperature: 0.1 }); // Low temp for precision
+
+		// Clean up markdown block if the model returned it despite instructions
+		let newCode = response;
+		if (newCode.startsWith('```') && newCode.endsWith('```')) {
+			const lines = newCode.split('\\n');
+			lines.shift(); // remove first ```lang
+			lines.pop(); // remove last ```
+			newCode = lines.join('\\n');
+		}
+
+		res.json({ success: true, code: newCode });
+	} catch (error) {
+		console.error('[Inline Edit] ❌ Error:', error);
+		res.status(500).json({ success: false, error: error.message });
+	}
+});
+
+
+// -----------------------------------------------------------------------------
+// 🎙️ /api/chat/audio (For Microphone Integration - Audio to Text)
+// -----------------------------------------------------------------------------
+app.post('/api/chat/audio', async (req, res) => {
+	try {
+		const { audioBase64 } = req.body;
+		if (!audioBase64) return res.status(400).json({ success: false, error: 'Missing audio blob/base64' });
+
+		console.log(`[Audio Processor] 🎙️ Received audio (Length: ${audioBase64.length})`);
+		
+		// Use Summarizer service
+		const { transcribeAudio } = await import('../services/Summarizer.js');
+		const transcription = await transcribeAudio(audioBase64);
+		
+		console.log(`[Audio Processor] ✅ Transcribed: ${transcription}`);
+		res.json({ success: true, text: transcription });
+	} catch (error) {
+		console.error('[Audio Processor] ❌ Error:', error);
+		res.status(500).json({ success: false, error: error.message });
+	}
+});
+
+// -----------------------------------------------------------------------------
+// 🔄 /api/chat/resume-stream (For Inline Terminal Feedback - Windsurf Style)
+// -----------------------------------------------------------------------------
+const resumeStreamHandler = async (req, res) => {
+	// Set headers for SSE
+	res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+	res.setHeader('Cache-Control', 'no-cache, no-transform');
+	res.setHeader('Connection', 'keep-alive');
+	res.setHeader('X-Accel-Buffering', 'no');
+	res.flushHeaders();
+
+	const sendSSE = (data) => {
+		try {
+			res.write(`data: ${JSON.stringify(data)}\n\n`);
+		} catch (e) {
+			console.error('[Resume Stream] Error sending SSE:', e);
+		}
+	};
+
+	const streamChunk = (content, type = 'response_chunk') => {
+		if (!content) return;
+		const chunks = content.match(/.{1,24}/g) || [content];
+		for (const chunk of chunks) {
+			sendSSE({ type, content: chunk });
+		}
+	};
+
+	req.on('close', () => {
+		console.log('[Resume Stream] Client disconnected.');
+		res.end();
+	});
+
+	try {
+		const { sessionId, cmdId, terminalResult, workspacePath, nativeApply } = req.body || req.query;
+		const useNativeApply = nativeApply === true || nativeApply === 'true';
+
+		if (!sessionId || !cmdId) {
+			sendSSE({ type: 'error', message: 'Missing sessionId or cmdId for stream resume' });
+			return res.end();
+		}
+
+		const commandData = pendingTerminalCommands.get(cmdId);
+		if (!commandData) {
+			sendSSE({ type: 'error', message: 'Command request not found or expired' });
+			return res.end();
+		}
+
+		if (commandData.sessionId !== sessionId) {
+			sendSSE({ type: 'error', message: 'Unauthorized session mismatch for command execution' });
+			return res.end();
+		}
+
+		const executedCommand = commandData.command;
+		pendingTerminalCommands.delete(cmdId);
+
+		const db = loadDB();
+		const session = db.sessions[sessionId];
+		if (!session) {
+			sendSSE({ type: 'error', message: 'Session not found for stream resume' });
+			return res.end();
+		}
+
+		log(`\n[Resume Stream] 🔄 Resuming session: ${sessionId} for command: ${executedCommand}`);
+
+		// Build history context (ignoring the active assistant generation, just get the context up to the tool call)
+		const contextLimit = 15;
+		const historyToUse = session.chat.messages.slice(-contextLimit);
+
+		// Convert to OpenAI format
+		const messagesContext = historyToUse.map(m => {
+			let content = m.content || '';
+			if (m.image) {
+				return {
+					role: m.role,
+					content: [
+						{ type: "text", text: content },
+						{ type: "image_url", image_url: { url: m.image } }
+					]
+				};
+			}
+			return { role: m.role, content };
+		});
+
+		// We must somehow append the tool result AND ask the model to continue its previous turn.
+		// Since we don't have true "tool calls" in the history, we will append a system observation
+		// simulating the terminal output, and then let the model continue its assistant turn.
+
+		const formattedResult = `[System Notice: The command \`${executedCommand}\` was executed.]\nResult:\n\`\`\`\n${terminalResult || 'No output'}\n\`\`\``;
+
+		messagesContext.push({
+			role: 'system',
+			content: formattedResult
+		});
+
+		// Force system instructions to continue answering inline.
+		messagesContext.push({
+			role: 'system',
+			content: 'You requested a terminal command. It has now been executed and the output is provided above. PLEASE CONTINUE YOUR PREVIOUS RESPONSE NATURALLY, reacting to the output if necessary. Do not start with "Okay" or "Here is the result", just continue the flow of your explanation.'
+		});
+
+		// ✅ FIX: memorySettings was undefined here. Default to genius agent.
+		const activeAgentKey = 'genius';
+		const effectiveAgent = AGENTS[activeAgentKey] ? activeAgentKey : 'fallback';
+
+		res.write(`data: ${JSON.stringify({ type: 'resume_start', agentName: AGENTS[effectiveAgent].name })}\n\n`);
+
+		const parser = new TagParser({
+			sse: { send: sendSSE, chunk: streamChunk },
+			agentId: effectiveAgent,
+			agentName: AGENTS[effectiveAgent]?.name || effectiveAgent,
+			workspacePath: workspacePath || process.cwd(),
+			nativeApply: useNativeApply,
+			toolManager: app.locals.toolManager,
+			pendingTerminalCommands,
+			sid: sessionId
+		});
+
+		const streamResult = await chatAgentStream(
+			effectiveAgent,
+			messagesContext,
+			{
+				sessionId: sessionId,
+				intent: 'chat',
+				projectFiles: [],
+				deepSearch: false,
+				onEvent: sendSSE
+			},
+			async (chunk) => {
+				await parser.feed(chunk);
+			}
+		);
+
+		await parser.flush();
+		const fullResponse = streamResult.text || '';
+
+		// Save the new response appending to the history. Because it's a resume and not a new message,
+		// we technically should append to the last assistant message.
+		try {
+			const dbForSave = loadDB();
+			if (dbForSave.sessions[sessionId]) {
+				const chatMsgs = dbForSave.sessions[sessionId].chat.messages;
+				const lastMsg = chatMsgs[chatMsgs.length - 1];
+
+				// Append context + response to the last assistant message
+				if (lastMsg && lastMsg.role === 'assistant') {
+					lastMsg.content += `\n\n${formattedResult}\n\n${fullResponse}`;
+				} else {
+					// Fallback if not assistant for some reason
+					chatMsgs.push({
+						id: `msg_${Date.now()}_assistant_resume`,
+						role: 'assistant',
+						content: `\n\n${formattedResult}\n\n${fullResponse}`,
+						timestamp: Date.now()
+					});
+				}
+				dbForSave.sessions[sessionId].updatedAt = Date.now();
+				saveDB(dbForSave);
+				log(`[Resume Stream] ✅ Saved resumed messages to session: ${sessionId}`);
+			}
+		} catch (saveError) {
+			console.error('[Resume Stream] ❌ Failed to save resumed messages:', saveError);
+		}
+
+		sendSSE({ type: 'done' });
+		log(`[Resume Stream] ✅ Stream resume complete.`);
+
+	} catch (error) {
+		console.error('[Resume Stream] ❌ Error:', error.message);
+		sendSSE({ type: 'error', message: error.message });
+	}
+
+	res.end();
+};
+
+app.post('/api/chat/resume-stream', resumeStreamHandler);
+}

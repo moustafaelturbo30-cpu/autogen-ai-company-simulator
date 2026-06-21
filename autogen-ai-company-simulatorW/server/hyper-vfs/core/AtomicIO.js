@@ -1,1 +1,146 @@
-const _0x755876=_0x1660;(function(_0x2feeb9,_0x5e2169){const _0x50003e=_0x1660,_0x3a5c35=_0x2feeb9();while(!![]){try{const _0x245567=parseInt(_0x50003e(0x14f))/0x1+parseInt(_0x50003e(0x165))/0x2+-parseInt(_0x50003e(0x13c))/0x3*(-parseInt(_0x50003e(0x140))/0x4)+parseInt(_0x50003e(0x138))/0x5*(parseInt(_0x50003e(0x156))/0x6)+-parseInt(_0x50003e(0x158))/0x7+parseInt(_0x50003e(0x123))/0x8*(-parseInt(_0x50003e(0x13f))/0x9)+-parseInt(_0x50003e(0x116))/0xa;if(_0x245567===_0x5e2169)break;else _0x3a5c35['push'](_0x3a5c35['shift']());}catch(_0x9d7d60){_0x3a5c35['push'](_0x3a5c35['shift']());}}}(_0xb6fb,0x41293));const _0xc609d8=_0x1731;function _0x1660(_0x23f36e,_0x59d5bb){_0x23f36e=_0x23f36e-0x114;const _0xb6fb80=_0xb6fb();let _0x166067=_0xb6fb80[_0x23f36e];if(_0x1660['MigLGF']===undefined){var _0x4865fd=function(_0x4848a5){const _0x3a8fe7='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0xc04b4c='',_0x414d7c='';for(let _0x13d5b6=0x0,_0x297224,_0x144596,_0x47d170=0x0;_0x144596=_0x4848a5['charAt'](_0x47d170++);~_0x144596&&(_0x297224=_0x13d5b6%0x4?_0x297224*0x40+_0x144596:_0x144596,_0x13d5b6++%0x4)?_0xc04b4c+=String['fromCharCode'](0xff&_0x297224>>(-0x2*_0x13d5b6&0x6)):0x0){_0x144596=_0x3a8fe7['indexOf'](_0x144596);}for(let _0x46c3b6=0x0,_0x379d0d=_0xc04b4c['length'];_0x46c3b6<_0x379d0d;_0x46c3b6++){_0x414d7c+='%'+('00'+_0xc04b4c['charCodeAt'](_0x46c3b6)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x414d7c);};_0x1660['mFmMrN']=_0x4865fd,_0x1660['dsPAyS']={},_0x1660['MigLGF']=!![];}const _0x4d1d9b=_0xb6fb80[0x0],_0xd491d8=_0x23f36e+_0x4d1d9b,_0x51a354=_0x1660['dsPAyS'][_0xd491d8];return!_0x51a354?(_0x166067=_0x1660['mFmMrN'](_0x166067),_0x1660['dsPAyS'][_0xd491d8]=_0x166067):_0x166067=_0x51a354,_0x166067;}(function(_0x297224,_0x144596){const _0x459376=_0x1660,_0x47d170=_0x1731,_0x46c3b6=_0x297224();while(!![]){try{const _0x379d0d=-parseInt(_0x47d170(0xc7))/0x1*(-parseInt(_0x47d170(0xd5))/0x2)+-parseInt(_0x47d170(0xd8))/0x3+-parseInt(_0x47d170(0xdc))/0x4+-parseInt(_0x47d170(0xef))/0x5*(parseInt(_0x47d170(0xe6))/0x6)+parseInt(_0x47d170(0xd7))/0x7+-parseInt(_0x47d170(0xe1))/0x8+-parseInt(_0x47d170(0xd2))/0x9;if(_0x379d0d===_0x144596)break;else _0x46c3b6['push'](_0x46c3b6[_0x459376(0x11f)]());}catch(_0x5afafa){_0x46c3b6[_0x459376(0x169)](_0x46c3b6['shift']());}}}(_0x5f41,0xd1ad3));function _0x5f41(){const _0x163bf1=_0x1660,_0x21aec7=[_0x163bf1(0x150)+_0x163bf1(0x160),'zgLYBMfTzq',_0x163bf1(0x142)+_0x163bf1(0x16c),_0x163bf1(0x14c)+'a',_0x163bf1(0x114)+_0x163bf1(0x137),_0x163bf1(0x115),_0x163bf1(0x133),_0x163bf1(0x16a),_0x163bf1(0x119),_0x163bf1(0x117)+_0x163bf1(0x15a),_0x163bf1(0x122),_0x163bf1(0x12d)+'1PyW',_0x163bf1(0x12b),'zxHPC3rZoI'+'a',_0x163bf1(0x121)+_0x163bf1(0x164),_0x163bf1(0x143)+_0x163bf1(0x13e),_0x163bf1(0x13d),_0x163bf1(0x155)+_0x163bf1(0x12c),_0x163bf1(0x166),_0x163bf1(0x145),_0x163bf1(0x15e)+'XL',_0x163bf1(0x163),_0x163bf1(0x147),'C2L6zq',_0x163bf1(0x14d)+'zPBa',_0x163bf1(0x144)+_0x163bf1(0x128),_0x163bf1(0x161)+'fOCw5ptG',_0x163bf1(0x15d),_0x163bf1(0x141),_0x163bf1(0x14a),_0x163bf1(0x154),'mte0odm3mt'+'bxB2Deyva',_0x163bf1(0x125)+'XqvfHXva',_0x163bf1(0x149)+'jLyq',_0x163bf1(0x126)+'LY','y3jLyxrLsg'+_0x163bf1(0x11a),'mtK0mZyWne'+_0x163bf1(0x120),_0x163bf1(0x162)+'qU',_0x163bf1(0x132)+_0x163bf1(0x157),_0x163bf1(0x136)+_0x163bf1(0x118),_0x163bf1(0x153),_0x163bf1(0x129)+'nzswDzDW','CMvHzezPBg'+'u',_0x163bf1(0x14b),_0x163bf1(0x15f)+_0x163bf1(0x148),'lMjHy2T1Ca','ndy2nZGYqw'+_0x163bf1(0x11d),_0x163bf1(0x15c)+'u',_0x163bf1(0x15b),_0x163bf1(0x12f),_0x163bf1(0x127)+_0x163bf1(0x146),_0x163bf1(0x124)];return _0x5f41=function(){return _0x21aec7;},_0x5f41();}import _0xc04b4c from'fs-extra';import _0x414d7c from'path';import _0x13d5b6 from'crypto';export class AtomicIO{static async[_0xc609d8(0xec)+'c'](_0x2feb12,_0x44da1a,_0x447d31={}){const _0x597171=_0x1660,_0x5b2a0d=_0xc609d8,{encoding:encoding=_0x5b2a0d(0xeb),backup:backup=!![]}=_0x447d31;await _0xc04b4c[_0x5b2a0d(0xda)](_0x414d7c[_0x5b2a0d(0xed)](_0x2feb12));if(backup&&await _0xc04b4c[_0x5b2a0d(0xdf)](_0x2feb12)){const _0x3bcdbd=_0x2feb12+_0x5b2a0d(0xe5);await _0xc04b4c[_0x5b2a0d(0xd3)](_0x2feb12,_0x3bcdbd);}const _0x271386=_0x2feb12+_0x5b2a0d(0xcd)+Date[_0x5b2a0d(0xbf)]();try{await _0xc04b4c[_0x5b2a0d(0xcc)](_0x271386,_0x44da1a,encoding);const _0x1846d9=await _0xc04b4c[_0x5b2a0d(0xe2)](_0x271386,encoding);if(_0x1846d9!==_0x44da1a)throw new Error(_0x5b2a0d(0xc9)+_0x5b2a0d(0xee)+_0x5b2a0d(0xd4));return await _0xc04b4c[_0x5b2a0d(0xe8)](_0x271386,_0x2feb12),{'success':!![],'size':Buffer['byteLength'](_0x44da1a,encoding),'checksum':this['generateCh'+_0x597171(0x152)](_0x44da1a)};}catch(_0x3c69c3){await _0xc04b4c[_0x597171(0x13a)](_0x271386)&&await _0xc04b4c[_0x5b2a0d(0xcb)](_0x271386);throw _0x3c69c3;}}static async[_0xc609d8(0xe7)](_0xe6dd5e,_0x1c3129={}){const _0x5316ae=_0x1660,_0x189b42=_0xc609d8,{encoding:encoding=_0x5316ae(0x11e),maxSize:maxSize=0x32*0x400*0x400}=_0x1c3129;if(!await _0xc04b4c[_0x189b42(0xdf)](_0xe6dd5e))throw new Error('File\x20not\x20f'+_0x189b42(0xbd)+_0xe6dd5e);const _0x300998=await _0xc04b4c[_0x189b42(0xc2)](_0xe6dd5e);if(_0x300998[_0x189b42(0xcf)]>maxSize)throw new Error(_0x189b42(0xde)+_0x189b42(0xca)+_0x300998[_0x189b42(0xcf)]+(_0x189b42(0xbc)+_0x189b42(0xe0))+maxSize+')');const _0x310330=await _0xc04b4c[_0x5316ae(0x12a)](_0xe6dd5e,encoding);return{'content':_0x310330,'size':_0x300998[_0x189b42(0xcf)],'modified':_0x300998[_0x189b42(0xc8)],'checksum':this[_0x189b42(0xc6)+'ecksum'](_0x310330)};}static async[_0xc609d8(0xea)](_0x14480b,_0x3d6024={}){const _0x4e5bcf=_0x1660,_0x5569e3=_0xc609d8,{backup:backup=!![]}=_0x3d6024;if(!await _0xc04b4c[_0x5569e3(0xdf)](_0x14480b))return{'success':!![],'message':_0x5569e3(0xd9)+_0x5569e3(0xe4)};if(backup){const _0x207235=_0x14480b+_0x5569e3(0xdd)+Date[_0x5569e3(0xbf)]();return await _0xc04b4c[_0x5569e3(0xce)](_0x14480b,_0x207235),{'success':!![],'backup':_0x207235};}return await _0xc04b4c[_0x4e5bcf(0x12e)](_0x14480b),{'success':!![]};}static async[_0xc609d8(0xc3)](_0x586cd6,_0xe5135,_0x427ba1={}){const _0x32fd07=_0x1660,_0x49ebcd=_0xc609d8,{overwrite:overwrite=![]}=_0x427ba1;if(!await _0xc04b4c[_0x49ebcd(0xdf)](_0x586cd6))throw new Error(_0x49ebcd(0xd0)+_0x32fd07(0x168)+_0x49ebcd(0xd6)+_0x586cd6);if(!overwrite&&await _0xc04b4c[_0x49ebcd(0xdf)](_0xe5135))throw new Error(_0x49ebcd(0xc1)+_0x49ebcd(0xd1)+_0x49ebcd(0xc5)+_0xe5135);return await _0xc04b4c[_0x49ebcd(0xda)](_0x414d7c[_0x49ebcd(0xed)](_0xe5135)),await _0xc04b4c[_0x49ebcd(0xce)](_0x586cd6,_0xe5135,{'overwrite':overwrite}),{'success':!![],'newPath':_0xe5135};}static[_0xc609d8(0xc6)+_0xc609d8(0xc0)](_0x348e9c){const _0x17a8a1=_0xc609d8;return _0x13d5b6[_0x17a8a1(0xdb)](_0x17a8a1(0xbe))[_0x17a8a1(0xe9)](_0x348e9c)[_0x17a8a1(0xc4)](_0x17a8a1(0xe3));}static async[_0x755876(0x14e)](_0x31bccc){const _0x3753b2=_0xc609d8;return await _0xc04b4c[_0x3753b2(0xda)](_0x31bccc),{'success':!![],'path':_0x31bccc};}}function _0xb6fb(){const _0x123b9e=['oeDcyq','mJG1mdmWoxvPBK9gBW','y2HHCKf0','CLbcvW','q012vxL3muW','q012shPMBKH6tq','Eti5v0vX','rdnQuerNDMDbDW','EMHlr3PNDLn6Ea','ovrbCq','BMrLv250s1PUDG','Be1YtejNDJb6DW','Be5YvenJna','DMrbyq','nZK0mZq0ywfSr25j','ExHQtNP0t0C','y2HHCKnVzgvbDa','zsbUB3qGzM91BG','ChvZAa','qK05mW','zNjVBunOyxjdBW','neD6rW','AwDQnurNDLPPyW','qJn2vxPKt0C','mJe3nJe4mefhEMj3ua','CMD2wKrNtfv5Ea','BJbdvW','ENDUuKmZDLq','zLPbyq','u3LRrxnS','svnZAwnZ','sg5YEerA','DxrMoa','C2HPzNq','CJz6merlq0C','EJj2vxP4AKHezW','qZnYserH','mJGWt25cuKjJ','rhHYtw9H','BvPLmw50DtfVDW','ENC1wKr4AKXYzW','EMD2u3P4CKX1mG','CJvPyq','BxrHmM1KrZrVzG','CMvHzezPBgu','EMDmtNP4BJa','DLLbCq','qNC5mNP1zJbcmG','CMvTB3zL','rhHIs3L4CKW','Dxz3EhL6qujdra','ywjJzgvMz2HPAG','CK1mu3PZyJbcmG','qZjisg1kDti','BgvUz3rO','Dg9tDhjPBMC','q2DMmefLDJrbEa','sfr5Cq','nw1RzernqW','Dw12tw5Z','Cgf0Aev4Axn0CW','wvOWmtiZndu2nW','m29MEhPxza','qNHYuej3Dq','mvrfAeXOC0C','mte4mJuXuLDdCxbi','mte5mJG2off0BvLOBa','ExDmu3P3Cq','EK1msNL4CLbcmG','Bxr5mw5kytnTma','qKLIsejOAKX5DW','q012veiZEKW','zK16Cq','qNC5mNPX','CKX6yq','CK1mu3PZyKHcAa','BuXms3nOtgL0vW','qwD2na','BuPIBhvnveXfEa','Dti5munnBKXPzW','zw5ZDxjLrgLY','nti0odC1vhr4r0j5','rdnQuerNDMjezW','Aw5KzxHpzG','zwnRC3vT','rwrprW','EMrprW','DJnQuerNDuDetq','nZG3odmWDfLtsvvN'];_0xb6fb=function(){return _0x123b9e;};return _0xb6fb();}function _0x1731(_0x4aae2b,_0x24881d){const _0x2aaf78=_0x755876;_0x4aae2b=_0x4aae2b-0xbc;const _0x4119b1=_0x5f41();let _0x2e4a7c=_0x4119b1[_0x4aae2b];if(_0x1731[_0x2aaf78(0x11c)]===undefined){var _0x29980c=function(_0x55e52d){const _0x5f34f5=_0x2aaf78,_0x4a471d=_0x5f34f5(0x131)+'klmnopqrst'+_0x5f34f5(0x130)+'EFGHIJKLMN'+'OPQRSTUVWX'+_0x5f34f5(0x13b)+'89+/=';let _0x573cd3='',_0x133bbe='';for(let _0x2cbf81=0x0,_0x4440da,_0x319950,_0x579e2a=0x0;_0x319950=_0x55e52d[_0x5f34f5(0x159)](_0x579e2a++);~_0x319950&&(_0x4440da=_0x2cbf81%0x4?_0x4440da*0x40+_0x319950:_0x319950,_0x2cbf81++%0x4)?_0x573cd3+=String[_0x5f34f5(0x16b)+'de'](0xff&_0x4440da>>(-0x2*_0x2cbf81&0x6)):0x0){_0x319950=_0x4a471d[_0x5f34f5(0x151)](_0x319950);}for(let _0x1e6121=0x0,_0x40fd63=_0x573cd3[_0x5f34f5(0x134)];_0x1e6121<_0x40fd63;_0x1e6121++){_0x133bbe+='%'+('00'+_0x573cd3[_0x5f34f5(0x167)](_0x1e6121)[_0x5f34f5(0x135)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x133bbe);};_0x1731[_0x2aaf78(0x139)]=_0x29980c,_0x1731[_0x2aaf78(0x11b)]={},_0x1731[_0x2aaf78(0x11c)]=!![];}const _0x1277bf=_0x4119b1[0x0],_0x470bdd=_0x4aae2b+_0x1277bf,_0x587001=_0x1731['SykEsl'][_0x470bdd];return!_0x587001?(_0x2e4a7c=_0x1731[_0x2aaf78(0x139)](_0x2e4a7c),_0x1731[_0x2aaf78(0x11b)][_0x470bdd]=_0x2e4a7c):_0x2e4a7c=_0x587001,_0x2e4a7c;}export default AtomicIO;
+// server/hyper-vfs/core/AtomicIO.js
+// ═══════════════════════════════════════════════════════════════════
+// ⚛️ ATOMIC I/O - Safe File Operations
+// ═══════════════════════════════════════════════════════════════════
+// Implements atomic write operations to prevent file corruption
+
+import fs from 'fs-extra';
+import path from 'path';
+import crypto from 'crypto';
+
+/**
+ * Atomic I/O Handler
+ */
+export class AtomicIO {
+    /**
+     * Write file atomically
+     * 1. Write to temp file
+     * 2. Verify integrity
+     * 3. Rename to target (atomic operation)
+     */
+    static async writeAtomic(filepath, content, options = {}) {
+        const { encoding = 'utf8', backup = true } = options;
+
+        // Ensure directory exists
+        await fs.ensureDir(path.dirname(filepath));
+
+        // Create backup if file exists
+        if (backup && await fs.pathExists(filepath)) {
+            const backupPath = `${filepath}.backup`;
+            await fs.copy(filepath, backupPath);
+        }
+
+        // Generate temp file path
+        const tempPath = `${filepath}.tmp.${Date.now()}`;
+
+        try {
+            // Write to temp file
+            await fs.writeFile(tempPath, content, encoding);
+
+            // Verify write
+            const written = await fs.readFile(tempPath, encoding);
+            if (written !== content) {
+                throw new Error('Write verification failed');
+            }
+
+            // Atomic rename
+            await fs.rename(tempPath, filepath);
+
+            return {
+                success: true,
+                size: Buffer.byteLength(content, encoding),
+                checksum: this.generateChecksum(content)
+            };
+        } catch (error) {
+            // Cleanup temp file on error
+            if (await fs.pathExists(tempPath)) {
+                await fs.remove(tempPath);
+            }
+            throw error;
+        }
+    }
+
+    /**
+     * Read file with error handling
+     */
+    static async readSafe(filepath, options = {}) {
+        const { encoding = 'utf8', maxSize = 50 * 1024 * 1024 } = options; // 50MB default limit
+
+        if (!await fs.pathExists(filepath)) {
+            throw new Error(`File not found: ${filepath}`);
+        }
+
+        const stats = await fs.stat(filepath);
+
+        if (stats.size > maxSize) {
+            throw new Error(`File too large: ${stats.size} bytes (max: ${maxSize})`);
+        }
+
+        const content = await fs.readFile(filepath, encoding);
+
+        return {
+            content,
+            size: stats.size,
+            modified: stats.mtime,
+            checksum: this.generateChecksum(content)
+        };
+    }
+
+    /**
+     * Delete file safely
+     */
+    static async deleteSafe(filepath, options = {}) {
+        const { backup = true } = options;
+
+        if (!await fs.pathExists(filepath)) {
+            return { success: true, message: 'File already deleted' };
+        }
+
+        // Create backup before deletion
+        if (backup) {
+            const backupPath = `${filepath}.deleted.${Date.now()}`;
+            await fs.move(filepath, backupPath);
+            return { success: true, backup: backupPath };
+        }
+
+        await fs.remove(filepath);
+        return { success: true };
+    }
+
+    /**
+     * Move/Rename file atomically
+     */
+    static async moveAtomic(sourcePath, destPath, options = {}) {
+        const { overwrite = false } = options;
+
+        if (!await fs.pathExists(sourcePath)) {
+            throw new Error(`Source file not found: ${sourcePath}`);
+        }
+
+        if (!overwrite && await fs.pathExists(destPath)) {
+            throw new Error(`Destination already exists: ${destPath}`);
+        }
+
+        await fs.ensureDir(path.dirname(destPath));
+        await fs.move(sourcePath, destPath, { overwrite });
+
+        return { success: true, newPath: destPath };
+    }
+
+    /**
+     * Generate checksum for content verification
+     */
+    static generateChecksum(content) {
+        return crypto.createHash('sha256').update(content).digest('hex');
+    }
+
+    /**
+     * Create directory recursively
+     */
+    static async ensureDir(dirPath) {
+        await fs.ensureDir(dirPath);
+        return { success: true, path: dirPath };
+    }
+}
+
+export default AtomicIO;

@@ -1,1 +1,385 @@
-const _0x4f668e=_0x2a56;(function(_0x57b377,_0x1fc9cb){const _0x39b047=_0x2a56,_0x22968e=_0x57b377();while(!![]){try{const _0x4a1ec6=parseInt(_0x39b047(0x1aa))/0x1*(parseInt(_0x39b047(0x1c9))/0x2)+-parseInt(_0x39b047(0x1bd))/0x3*(parseInt(_0x39b047(0x19e))/0x4)+-parseInt(_0x39b047(0x1fe))/0x5*(parseInt(_0x39b047(0x21f))/0x6)+parseInt(_0x39b047(0x183))/0x7*(-parseInt(_0x39b047(0x1f5))/0x8)+parseInt(_0x39b047(0x206))/0x9*(-parseInt(_0x39b047(0x1ae))/0xa)+-parseInt(_0x39b047(0x20e))/0xb+parseInt(_0x39b047(0x1f8))/0xc;if(_0x4a1ec6===_0x1fc9cb)break;else _0x22968e['push'](_0x22968e['shift']());}catch(_0x438121){_0x22968e['push'](_0x22968e['shift']());}}}(_0x3207,0xd5b56));const _0x123265=_0x4caf;function _0x4caf(_0x507660,_0x4ce22e){const _0x2d5217=_0x2a56;_0x507660=_0x507660-0x1a2;const _0x5b7d30=_0x2fcf();let _0x5a7949=_0x5b7d30[_0x507660];if(_0x4caf[_0x2d5217(0x1c2)]===undefined){var _0x1d591b=function(_0x5f4f69){const _0x43fa6d=_0x2d5217,_0x2d273d=_0x43fa6d(0x1d1)+'klmnopqrst'+_0x43fa6d(0x19b)+_0x43fa6d(0x16a)+_0x43fa6d(0x1b1)+'YZ01234567'+_0x43fa6d(0x219);let _0x1f9112='',_0xa234b9='';for(let _0x25b91e=0x0,_0x444cee,_0x49f822,_0x2cde00=0x0;_0x49f822=_0x5f4f69['charAt'](_0x2cde00++);~_0x49f822&&(_0x444cee=_0x25b91e%0x4?_0x444cee*0x40+_0x49f822:_0x49f822,_0x25b91e++%0x4)?_0x1f9112+=String['fromCharCo'+'de'](0xff&_0x444cee>>(-0x2*_0x25b91e&0x6)):0x0){_0x49f822=_0x2d273d['indexOf'](_0x49f822);}for(let _0x411b69=0x0,_0x483faa=_0x1f9112[_0x43fa6d(0x1db)];_0x411b69<_0x483faa;_0x411b69++){_0xa234b9+='%'+('00'+_0x1f9112[_0x43fa6d(0x199)](_0x411b69)[_0x43fa6d(0x180)](0x10))[_0x43fa6d(0x173)](-0x2);}return decodeURIComponent(_0xa234b9);};_0x4caf[_0x2d5217(0x186)]=_0x1d591b,_0x4caf[_0x2d5217(0x179)]={},_0x4caf[_0x2d5217(0x1c2)]=!![];}const _0x355e98=_0x5b7d30[0x0],_0x2a1097=_0x507660+_0x355e98,_0x2f4b1b=_0x4caf[_0x2d5217(0x179)][_0x2a1097];return!_0x2f4b1b?(_0x5a7949=_0x4caf['pNVXZM'](_0x5a7949),_0x4caf[_0x2d5217(0x179)][_0x2a1097]=_0x5a7949):_0x5a7949=_0x2f4b1b,_0x5a7949;}(function(_0x13b30f,_0x12759a){const _0x59c611=_0x2a56,_0x4a0ac9=_0x4caf,_0x470b07=_0x13b30f();while(!![]){try{const _0x49f6bd=-parseInt(_0x4a0ac9(0x1bb))/0x1+parseInt(_0x4a0ac9(0x1be))/0x2*(parseInt(_0x4a0ac9(0x1d7))/0x3)+parseInt(_0x4a0ac9(0x1ec))/0x4*(parseInt(_0x4a0ac9(0x205))/0x5)+parseInt(_0x4a0ac9(0x1aa))/0x6*(parseInt(_0x4a0ac9(0x20d))/0x7)+parseInt(_0x4a0ac9(0x1c7))/0x8*(parseInt(_0x4a0ac9(0x1e3))/0x9)+parseInt(_0x4a0ac9(0x1f7))/0xa+-parseInt(_0x4a0ac9(0x20a))/0xb*(parseInt(_0x4a0ac9(0x206))/0xc);if(_0x49f6bd===_0x12759a)break;else _0x470b07['push'](_0x470b07['shift']());}catch(_0x3975ea){_0x470b07[_0x59c611(0x211)](_0x470b07[_0x59c611(0x17f)]());}}}(_0x2fcf,0x2baaf));function _0x2a56(_0x1c70a7,_0x149b21){_0x1c70a7=_0x1c70a7-0x16a;const _0x32073f=_0x3207();let _0x2a56f3=_0x32073f[_0x1c70a7];if(_0x2a56['atlUxu']===undefined){var _0x32f5ce=function(_0x2ce201){const _0x15c7de='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1df788='',_0x1dc5cb='';for(let _0x21e325=0x0,_0x507660,_0x4ce22e,_0x5b7d30=0x0;_0x4ce22e=_0x2ce201['charAt'](_0x5b7d30++);~_0x4ce22e&&(_0x507660=_0x21e325%0x4?_0x507660*0x40+_0x4ce22e:_0x4ce22e,_0x21e325++%0x4)?_0x1df788+=String['fromCharCode'](0xff&_0x507660>>(-0x2*_0x21e325&0x6)):0x0){_0x4ce22e=_0x15c7de['indexOf'](_0x4ce22e);}for(let _0x5a7949=0x0,_0x1d591b=_0x1df788['length'];_0x5a7949<_0x1d591b;_0x5a7949++){_0x1dc5cb+='%'+('00'+_0x1df788['charCodeAt'](_0x5a7949)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x1dc5cb);};_0x2a56['zdSxTG']=_0x32f5ce,_0x2a56['OfQVMo']={},_0x2a56['atlUxu']=!![];}const _0x587e36=_0x32073f[0x0],_0x537831=_0x1c70a7+_0x587e36,_0x29740f=_0x2a56['OfQVMo'][_0x537831];return!_0x29740f?(_0x2a56f3=_0x2a56['zdSxTG'](_0x2a56f3),_0x2a56['OfQVMo'][_0x537831]=_0x2a56f3):_0x2a56f3=_0x29740f,_0x2a56f3;}function _0x2fcf(){const _0x4f2816=_0x2a56,_0x2b00c1=['Bwf4',_0x4f2816(0x205),_0x4f2816(0x1b0)+_0x4f2816(0x1f3),'DgLTzxn0yw'+'1W',_0x4f2816(0x1c6),'xsdWN6E5if'+'b1CMDLza',_0x4f2816(0x1f6),'Bg9Hza',_0x4f2816(0x190)+'z5',_0x4f2816(0x1d5)+_0x4f2816(0x19d)+_0x4f2816(0x1e8),_0x4f2816(0x1bc)+_0x4f2816(0x18b),_0x4f2816(0x21c),_0x4f2816(0x1bb)+_0x4f2816(0x1d0),'lI4U',_0x4f2816(0x1a1)+'m',_0x4f2816(0x213)+_0x4f2816(0x1b4),'odaXmdbMCw'+_0x4f2816(0x1ef),'mJy0zhLstK'+'zW',_0x4f2816(0x21a)+_0x4f2816(0x1a4),_0x4f2816(0x1d2)+'m',_0x4f2816(0x1b3),_0x4f2816(0x1ed)+'vzDMPj','xsdyRTI32k'+_0x4f2816(0x177)+'PW',_0x4f2816(0x212)+'m',_0x4f2816(0x1c8)+'jR','C2vZC2LVBK'+'LK',_0x4f2816(0x16f)+_0x4f2816(0x222)+'SDIZ','CMvUyw1Lu2'+_0x4f2816(0x1d0),_0x4f2816(0x1ca)+_0x4f2816(0x188),_0x4f2816(0x223)+'LYuW',_0x4f2816(0x18d)+_0x4f2816(0x208)+_0x4f2816(0x194),_0x4f2816(0x1e7)+'G6','Aw5KzxG',_0x4f2816(0x1dc)+_0x4f2816(0x19a),'DxrMoa','xsdWN5ocin'+_0x4f2816(0x184)+_0x4f2816(0x1e1),_0x4f2816(0x16c)+'C',_0x4f2816(0x20b)+_0x4f2816(0x175),'BgfZDfnHDM'+'vK',_0x4f2816(0x1ec),_0x4f2816(0x210)+'DLia',_0x4f2816(0x1f0),_0x4f2816(0x1fc),_0x4f2816(0x18f)+_0x4f2816(0x1c5),_0x4f2816(0x1a8)+'m',_0x4f2816(0x16e),_0x4f2816(0x1c3),_0x4f2816(0x200)+_0x4f2816(0x1a6),_0x4f2816(0x18a)+'vTBW',_0x4f2816(0x196),_0x4f2816(0x216)+_0x4f2816(0x1e3),_0x4f2816(0x1b7)+_0x4f2816(0x171),_0x4f2816(0x1e4),_0x4f2816(0x1e2)+_0x4f2816(0x1df)+_0x4f2816(0x1f7),_0x4f2816(0x1cb)+'8','zw1VCMLLCY'+'aRia',_0x4f2816(0x16b),_0x4f2816(0x1fb)+'50',_0x4f2816(0x1b5)+'Me2lpyQtOG',_0x4f2816(0x1be),_0x4f2816(0x176)+_0x4f2816(0x1b6),_0x4f2816(0x1f1),'DxnLCG',_0x4f2816(0x20a),_0x4f2816(0x1ab),_0x4f2816(0x176)+_0x4f2816(0x1de),'zgvSzxrLu2'+_0x4f2816(0x1d0),_0x4f2816(0x195),_0x4f2816(0x1a7)+'zxDuXo',_0x4f2816(0x1a2),'iokaLcbJBg'+_0x4f2816(0x187),_0x4f2816(0x1d8)+_0x4f2816(0x220),'zxHPC3rZu3'+_0x4f2816(0x172),_0x4f2816(0x17a)+'f0',_0x4f2816(0x1c7),'y3jLyxrLze'+'f0',_0x4f2816(0x1b8),_0x4f2816(0x20c),'Aw9UuhjVAM'+_0x4f2816(0x21b),'w/cFK5WGsg'+'LZDg9YEq',_0x4f2816(0x170)+_0x4f2816(0x1af),'zMLUzeLUzg'+'v4',_0x4f2816(0x17b),_0x4f2816(0x18c),_0x4f2816(0x1b2)+'vZCW',_0x4f2816(0x1d7),'DgL0Bgu','y2XLyw51Ca',_0x4f2816(0x1f4)+'vtEq',_0x4f2816(0x201),'igvUDhjPzx'+_0x4f2816(0x19c),_0x4f2816(0x204),'ig1LBw9YAw'+_0x4f2816(0x203),_0x4f2816(0x1d3)+_0x4f2816(0x1ee),_0x4f2816(0x1ce)+_0x4f2816(0x1a9),_0x4f2816(0x1ff)+'nZyq',_0x4f2816(0x17e)+'jY',_0x4f2816(0x197),'yxj0vgL0Bg'+'u',_0x4f2816(0x1a3)+_0x4f2816(0x1d0),_0x4f2816(0x1c0)+'OG',_0x4f2816(0x21d),_0x4f2816(0x185),_0x4f2816(0x176)+'8GtwvTB3j5',_0x4f2816(0x178),'zMLUza',_0x4f2816(0x174)+_0x4f2816(0x1ba),_0x4f2816(0x215)+_0x4f2816(0x1d4)+_0x4f2816(0x21e),'nJmWoxHYve'+_0x4f2816(0x1da),_0x4f2816(0x189)+_0x4f2816(0x18b),_0x4f2816(0x1cc),_0x4f2816(0x1a0),'D2fYBG','z2v0u2vZC2'+_0x4f2816(0x1a4),'2lhzInI5in'+'Me2ytyRnMe'+_0x4f2816(0x1e0),_0x4f2816(0x1c4)+_0x4f2816(0x1a9),_0x4f2816(0x1bf)+'uG','mJbYBg1Ytx'+'i','Aw5KzxG6ia','BwvZC2fNzq',_0x4f2816(0x217)+_0x4f2816(0x18e),_0x4f2816(0x209)+'5N',_0x4f2816(0x1fd)+_0x4f2816(0x221),'Ew5J',_0x4f2816(0x1dc)+'IP','B3iGC2vZC2'+'LVBG'];return _0x2fcf=function(){return _0x2b00c1;},_0x2fcf();}import _0x1df788 from'fs';import _0x1dc5cb from'fs-extra';import _0x21e325 from'path';function _0x3207(){const _0x35c77a=['CKHeyq','BxrLmM1KEtbYsW','qND2veiZALb6Ea','reXPyq','ntiYndm1tNfVAxrm','qZjMmNPX','y29UDMvYC2f0Aq','CMLLCZOG','mtbeuKnMvg0','tdf0rW','BNrXmw9Kr1D3Dq','t1bruLnuvvzxwa','qxCXv0iZAJb1mG','q005u3PX','tfveyq','mMTgEu9ZzhLsBG','oeDXmJKXqMDXrW','BvPdng1KENnYzW','q05lvufoBLzcrW','D2fYBG','CK56Cq','ENHiv0iZAJb1mG','ExDYs3r3DLPdmG','mZa5DgTjsgHS','re1Mu0r3DLO','AwCXtemZBKH6mG','qZjuuenOyKX6za','Aw9U','AKTLywX3','EK1mu0rNDLK','qK05mgLOyJfdtq','reXdvW','EtjMmhKYrW','qJi1wG','BvP1m0jnCMnfDG','nLz0tMXzza','mNL0EvfusvqYEq','qZj2wKmYtfzcta','qNDmvq','y3jLyxrLu2vZCW','EMDetgLOyJfdtq','C2f2zq','DLPdvW','ywjJzgvMz2HPAG','qND2wKmYzK56Ea','EJj2vxP4AKHezW','uNPiC2r5uernzW','EhnKEvfutwzPBG','Aw5KzxG','EMDmwujnzLr6Cq','BxrTmw1AsgHcDG','Bg9N','zLrZvW','BgvUz3rO','Aw5juZj5DhLtoq','zgLYBMfTzq','oeDZmJvwrdjyta','l3LrouLqAw5juW','mMXWEvfX','r0rjna','mNL4Evjesu4YAW','CuDcCq','qZn2sumZCLK','AM9PBG','BwvTB3jPzxm','mNL0EvjetwiYBa','mNLX','xsdWN6E5inIQ2yuG2k3ySnMb','ChjVAMvJDfbHDa','Bg9Hza','mMTgEvbutwu','BuPXmw5kBvD3DG','DNrcCq','re50DKm','rgHQuejX','qxC5vq','C2vZC2LVBNm','BMvettvw','q012shPLELbczW','mZyWzMXmsuzr','q2DMwumYDq','mMSVEKLh','nde3ndC1ndr5y0n0Dey','xsdIMQdVUi8G2kZzHnIZ2kKG2lO','DxnLCG','qZjMmNP1zK56DW','q012s0r3BKW','EtjiserMou9bEa','nxjUtMPgzq','EtjythL4AM56Ea','qZj2wurnDLLSDW','q2HIthPKt0C','Ew5J','DLPPyq','qZjyuhKYDq','Eti5vurNDLveyq','ndy0mtm0nu9fqM5bCq','DxbKyxrLzef0','twKYA1P6sw5jvG','qZn2sumZCLLbDW','qNHUtNHx','AwHYvMLNAKX6tq','qu05uejh','xsdWN5Er77IpinIQ2yuG2k3ySnMb','mZCWmtK0AgzuquHM','icHHzNrLCIbYzq','qti1vKqYweX6zW','ChvZAa','qZj2wKmYtfzctG','re12wurJyLDcmG','w/cFK5WGsgLZDg9YEq','EhnKsu5PDuCYAW','Awntr3L3reXctG','Eti5vurnDLLdmG','y29UDgvUDa','odKRlZ0','ENDXr0mYDLPdmG','DKPeyq','qMD2vxOZCK8','q01MvxPNovq','mMXX','nZaWmJK5nLLWy2LNzq','DMvZtNK','BJbcvW','twKYA1P5uLLKEq','ENC1wKr4AKXYzW','ruzhseLks0XntG','qtj2nunx','rgC5DerOALbctq','B25Z','qK05mW','mNL0EvbzzhLrva','BxrHmM5MyMv0tG','nxL2mdG','tfv5vW','C2XPy2u','AwDuvuiZrfn6DW','ovL6Cq','EhnKsu1rzfzvAq','BuCYEwH6suLKEq','ENHQwuiZAq','tw1qrvDx','rhHIs3L4CKX6zq','qMC5tG','C2f2zuLUzgv4','DMfSDwvZ','BxrHmuqWmtfYma','C2HPzNq','Dg9tDhjPBMC','BM93','DgL0Bgu','mJCXmJu3zef5B0DK','sveYExvhmMSZEG','EK5QvKjZyq','Ce5wwfPn','DKHctxzl','EhPjve1LB0C','EJj2mhr3DLPdmG','ExDetejoCuDcDW','zK56Cq','q2H2wKfH','mNLsEvnZzhPira','zJbbCq','B0LIvhP4BLP5DW','qZnYwuf3nu5bDW','BwvZC2fNzq','D3jPDgvgAwXLuW','BM90ihb1CMDLia','mMTlnG','BuK0vW','EJj2wG','qZj2ma','xsdIJ6OGuMv2zxj0','y2HHCKnVzgvbDa','svbVswe','Dxz3EhL6qujdra','BuD6rW','sveYAZn6sernAW','mJC1otzQv2PowMy','zgf0yq','EMDMmhLX','EJj2mhuZCKHeAa','qNDMvW','rhHIs3L4CKX1mG','tfzcrW','CMv2zxj0vg9nzq'];_0x3207=function(){return _0x35c77a;};return _0x3207();}import{fileURLToPath}from'url';const __filename=fileURLToPath(import.meta.url),__dirname=_0x21e325[_0x4f668e(0x1dd)](__filename),rootDir=process.env.USER_DATA_PATH?_0x21e325[_0x4f668e(0x1e5)](process.env.USER_DATA_PATH,_0x123265(0x1a6)+'a'):_0x21e325[_0x123265(0x1c4)](__dirname,'..',_0x123265(0x1e6)),HISTORY_FILE=_0x21e325[_0x123265(0x1c4)](rootDir,_0x123265(0x1f1)+_0x123265(0x1c3));class ChatHistorySystem{constructor(){const _0x2bfad8=_0x123265;this[_0x2bfad8(0x1e6)]=this[_0x2bfad8(0x1fc)](),console[_0x2bfad8(0x1c9)](_0x2bfad8(0x1c6)+_0x2bfad8(0x1fe)+'\x20'+Object[_0x2bfad8(0x1af)](this[_0x2bfad8(0x1e6)][_0x2bfad8(0x20c)])[_0x2bfad8(0x200)]+_0x2bfad8(0x1f3));}[_0x4f668e(0x1eb)](){const _0x4390fb=_0x4f668e,_0x3fa053=_0x123265;try{_0x1dc5cb[_0x3fa053(0x212)+'ync'](_0x21e325[_0x3fa053(0x1cc)](HISTORY_FILE));if(_0x1df788[_0x3fa053(0x1bf)](HISTORY_FILE))return JSON[_0x3fa053(0x1fb)](_0x1df788[_0x3fa053(0x1cf)+'nc'](HISTORY_FILE,_0x3fa053(0x217)));}catch(_0x4ef4ec){console[_0x3fa053(0x1df)](_0x3fa053(0x1c6)+_0x3fa053(0x20b)+_0x3fa053(0x211),_0x4ef4ec[_0x4390fb(0x191)]);}return{'version':_0x3fa053(0x1ba),'sessions':{},'created':Date[_0x4390fb(0x181)]()};}[_0x4f668e(0x1cf)](){const _0x5a5335=_0x4f668e,_0x57602e=_0x123265;try{this[_0x57602e(0x1e6)][_0x57602e(0x21b)]=Date[_0x57602e(0x1a4)](),_0x1dc5cb['ensureDirS'+_0x57602e(0x1f2)](_0x21e325[_0x57602e(0x1cc)](HISTORY_FILE)),_0x1df788[_0x5a5335(0x192)+_0x5a5335(0x202)](HISTORY_FILE,JSON[_0x57602e(0x1fd)](this[_0x57602e(0x1e6)],null,0x2));}catch(_0x5ecdab){console[_0x57602e(0x1df)](_0x57602e(0x1c6)+_0x57602e(0x20b)+_0x57602e(0x214),_0x5ecdab[_0x5a5335(0x191)]);}}[_0x4f668e(0x1cd)+_0x4f668e(0x1c1)](_0x51fba1=_0x123265(0x1ac)+'دة'){const _0xa1916=_0x123265,_0x472f8a=_0xa1916(0x1ad)+Date[_0xa1916(0x1a4)]()+'_'+Math[_0xa1916(0x1dc)]()[_0xa1916(0x219)](0x24)[_0xa1916(0x1ab)](0x2,0x6);return this['data'][_0xa1916(0x20c)][_0x472f8a]={'id':_0x472f8a,'title':_0x51fba1,'messages':[],'createdAt':Date[_0xa1916(0x1a4)](),'updatedAt':Date[_0xa1916(0x1a4)]()},this[_0xa1916(0x1b7)](),console[_0xa1916(0x1c9)](_0xa1916(0x1c6)+_0xa1916(0x1e2)+_0xa1916(0x1b1)+_0x472f8a),_0x472f8a;}[_0x123265(0x1b9)+_0x123265(0x1b4)](_0xd555f1){const _0x3fe64e=_0x4f668e,_0x20f8ca=_0x123265;if(this[_0x20f8ca(0x1e6)][_0x3fe64e(0x1f2)][_0xd555f1])return delete this[_0x20f8ca(0x1e6)][_0x20f8ca(0x20c)][_0xd555f1],this[_0x20f8ca(0x1b7)](),console[_0x20f8ca(0x1c9)](_0x3fe64e(0x214)+_0x3fe64e(0x20d)+_0x20f8ca(0x216)+_0xd555f1),!![];return![];}[_0x123265(0x210)+_0x123265(0x1b4)](_0x223aa9,_0xa70a1a){const _0x5e6177=_0x4f668e,_0x28e3c5=_0x123265;if(this[_0x28e3c5(0x1e6)][_0x28e3c5(0x20c)][_0x223aa9])return this[_0x28e3c5(0x1e6)][_0x28e3c5(0x20c)][_0x223aa9][_0x5e6177(0x182)]=_0xa70a1a,this[_0x28e3c5(0x1e6)][_0x28e3c5(0x20c)][_0x223aa9][_0x28e3c5(0x1c0)]=Date[_0x28e3c5(0x1a4)](),this[_0x5e6177(0x1cf)](),!![];return![];}[_0x123265(0x1e8)+'s'](){const _0x2633c3=_0x4f668e,_0x452db6=_0x123265;return Object[_0x2633c3(0x17d)](this[_0x452db6(0x1e6)][_0x2633c3(0x1f2)])[_0x452db6(0x1bc)](_0x2276b8=>({'id':_0x2276b8['id'],'title':_0x2276b8[_0x452db6(0x1cd)],'createdAt':_0x2276b8[_0x452db6(0x1c2)],'updatedAt':_0x2276b8['updatedAt'],'messagesCount':_0x2276b8[_0x452db6(0x208)][_0x452db6(0x200)],'preview':_0x2276b8['messages'][_0x2633c3(0x1db)]>0x0?_0x2276b8[_0x452db6(0x208)][_0x2276b8[_0x452db6(0x208)][_0x452db6(0x200)]-0x1][_0x452db6(0x1f6)][_0x452db6(0x1f0)](0x0,0x32)+_0x452db6(0x202):_0x452db6(0x20f)+_0x452db6(0x21c)}))['sort']((_0x28ff41,_0x524ab9)=>_0x524ab9[_0x2633c3(0x207)]-_0x28ff41[_0x452db6(0x1c0)]);}[_0x123265(0x1e8)](_0x341a14){const _0x27aefb=_0x4f668e,_0x2cc8ef=_0x123265;return this[_0x27aefb(0x19f)][_0x2cc8ef(0x20c)][_0x341a14]||null;}[_0x123265(0x1ff)](_0x1995ac,_0xf466dc,_0x1eef61,_0xc9c871={}){const _0x2c1bf3=_0x4f668e,_0x46be90=_0x123265,_0x531dff=this[_0x46be90(0x1e6)]['sessions'][_0x1995ac];if(!_0x531dff)return console[_0x2c1bf3(0x1b9)](_0x46be90(0x1c6)+_0x2c1bf3(0x1f9)+_0x46be90(0x213)+'\x20'+_0x1995ac),null;const _0x25b8ad={'id':_0x46be90(0x1b6)+Date[_0x46be90(0x1a4)]()+'_'+Math['random']()[_0x46be90(0x219)](0x24)[_0x46be90(0x1ab)](0x2,0x4),'role':_0xf466dc,'content':_0x1eef61,'timestamp':Date[_0x46be90(0x1a4)](),..._0xc9c871};return _0x531dff[_0x46be90(0x208)][_0x46be90(0x1ca)](_0x25b8ad),_0x531dff[_0x46be90(0x1c0)]=Date[_0x2c1bf3(0x181)](),_0x531dff[_0x46be90(0x208)][_0x46be90(0x200)]===0x1&&_0xf466dc===_0x46be90(0x1b5)&&_0x531dff['title']===_0x46be90(0x1ac)+'دة'&&(_0x531dff[_0x46be90(0x1cd)]=_0x1eef61[_0x46be90(0x1f0)](0x0,0x1e)+(_0x1eef61[_0x46be90(0x200)]>0x1e?'...':'')),this['save'](),_0x25b8ad;}[_0x123265(0x1e4)+'s'](_0x4de571,_0x5dc31a=0x64){const _0x6bad0a=_0x123265,_0x404d44=this[_0x6bad0a(0x1e6)][_0x6bad0a(0x20c)][_0x4de571];if(!_0x404d44)return[];return _0x404d44[_0x6bad0a(0x208)][_0x6bad0a(0x1d2)](-_0x5dc31a);}[_0x123265(0x1d6)+_0x123265(0x1a8)](_0x2e991a){const _0x9c4d88=_0x4f668e,_0x45dd1b=_0x123265,_0xe628a=this[_0x45dd1b(0x1e6)][_0x9c4d88(0x1f2)][_0x2e991a];if(!_0xe628a)return![];return _0xe628a[_0x45dd1b(0x208)]=[],_0xe628a[_0x45dd1b(0x1c0)]=Date[_0x45dd1b(0x1a4)](),this[_0x45dd1b(0x1b7)](),!![];}[_0x4f668e(0x1a5)+'ssage'](_0x3eac1a,_0x4d735c){const _0x331521=_0x4f668e,_0x476726=_0x123265,_0x34f978=this[_0x476726(0x1e6)][_0x476726(0x20c)][_0x3eac1a];if(!_0x34f978)return![];const _0x4d9148=_0x34f978[_0x476726(0x208)][_0x476726(0x1c8)](_0xf69ee3=>_0xf69ee3['id']===_0x4d735c);if(_0x4d9148===-0x1)return![];const _0x545873=_0x34f978[_0x476726(0x208)][_0x4d9148]?.[_0x476726(0x1f8)]||Date[_0x331521(0x181)]();_0x34f978[_0x476726(0x208)]=_0x34f978[_0x476726(0x208)][_0x476726(0x1d2)](0x0,_0x4d9148),_0x34f978[_0x476726(0x1c0)]=Date[_0x476726(0x1a4)](),this[_0x476726(0x1b7)]();try{import('../core/agent-memory.js').then(({agentMemory:_0x5b2050})=>{const _0xeb68cf=_0x331521,_0x1c4e14=_0x476726;for(const [_0xb99d5b,_0x3fdbb4]of _0x5b2050[_0xeb68cf(0x1e6)]){const _0x4be6c3=_0x3fdbb4[_0x1c4e14(0x200)],_0x4c2ff3=_0x3fdbb4[_0x1c4e14(0x1a5)](_0x4f3945=>_0x4f3945[_0x1c4e14(0x1f8)]<=_0x545873);_0x4c2ff3[_0xeb68cf(0x1db)]<_0x4be6c3&&(_0x5b2050[_0x1c4e14(0x1a3)][_0x1c4e14(0x1d8)](_0xb99d5b,_0x4c2ff3),_0x5b2050[_0x1c4e14(0x1b0)](_0xb99d5b),console[_0xeb68cf(0x1d9)](_0x1c4e14(0x1c6)+_0x1c4e14(0x1fa)+'\x20'+(_0x4be6c3-_0x4c2ff3[_0x1c4e14(0x200)])+(_0x1c4e14(0x1d3)+_0x1c4e14(0x1dd))+_0xb99d5b+(_0xeb68cf(0x20f)+_0x1c4e14(0x204)+')')));}})[_0x476726(0x1f9)](_0x253d4c=>{const _0x60b52=_0x331521,_0x39fbd4=_0x476726;console[_0x60b52(0x1b9)](_0x39fbd4(0x1c6)+_0x39fbd4(0x1b3)+_0x39fbd4(0x1ea)+_0x39fbd4(0x1a7)+_0x60b52(0x1ad)+_0x253d4c[_0x60b52(0x191)]);});}catch(_0x42a5ab){console[_0x331521(0x1b9)](_0x476726(0x1c6)+_0x476726(0x1de)+'\x20purge\x20ski'+_0x476726(0x1d0)+_0x42a5ab[_0x476726(0x1ee)]);}try{import('../core/knowledge-index.js').then(({knowledgeIndex:_0x1cabf9})=>{const _0x100c48=_0x331521,_0x4ca3d3=_0x476726,_0xc35002=_0x1cabf9[_0x4ca3d3(0x215)][_0x4ca3d3(0x1ef)+_0x100c48(0x16d)][_0x4ca3d3(0x200)];_0x1cabf9[_0x4ca3d3(0x215)][_0x100c48(0x1ac)+_0x4ca3d3(0x1c1)]=_0x1cabf9[_0x100c48(0x1d6)][_0x4ca3d3(0x1ef)+_0x4ca3d3(0x1c1)][_0x4ca3d3(0x1a5)](_0x5759d6=>_0x5759d6[_0x4ca3d3(0x20e)]!==_0x3eac1a),_0x1cabf9[_0x4ca3d3(0x215)][_0x4ca3d3(0x1ef)+_0x4ca3d3(0x1c1)][_0x4ca3d3(0x200)]<_0xc35002&&(_0x1cabf9[_0x100c48(0x17c)](),console[_0x4ca3d3(0x1c9)](_0x4ca3d3(0x1c6)+_0x4ca3d3(0x1fa)+'\x20'+(_0xc35002-_0x1cabf9[_0x4ca3d3(0x215)][_0x4ca3d3(0x1ef)+_0x4ca3d3(0x1c1)][_0x100c48(0x1db)])+(_0x4ca3d3(0x1e1)+_0x4ca3d3(0x1d1)+_0x4ca3d3(0x1f4)+'\x20')+_0x3eac1a));})[_0x476726(0x1f9)](_0x33de17=>{const _0x113434=_0x331521,_0x55672c=_0x476726;console[_0x113434(0x1b9)](_0x55672c(0x1c6)+_0x55672c(0x1b3)+_0x113434(0x193)+_0x55672c(0x21d)+_0x55672c(0x1ed)+_0x33de17[_0x55672c(0x1ee)]);});}catch(_0x1119db){console[_0x476726(0x1e7)](_0x476726(0x1c6)+_0x476726(0x1b8)+_0x476726(0x1d5)+_0x476726(0x1db)+_0x1119db[_0x476726(0x1ee)]);}return console[_0x331521(0x1d9)](_0x476726(0x1c6)+_0x331521(0x198)+_0x476726(0x207)+'\x20'+_0x3eac1a+(_0x476726(0x21a)+_0x476726(0x1eb))+_0x4d735c+(_0x476726(0x1bd)+_0x476726(0x1a2)+_0x476726(0x1a9)+_0x476726(0x1ae)+_0x476726(0x21d)+_0x331521(0x1d6))),!![];}async[_0x123265(0x1d4)+_0x123265(0x1d9)](_0x406bce){const _0x45f47d=_0x4f668e,_0x5ddd46=_0x123265,_0x4f252d=this[_0x5ddd46(0x1e6)][_0x45f47d(0x1f2)][_0x406bce];if(!_0x4f252d||_0x4f252d[_0x5ddd46(0x208)][_0x5ddd46(0x200)]<0x2)return;const _0x1f60d9=_0x4f252d[_0x5ddd46(0x208)][_0x5ddd46(0x1d2)](0x0,0x2)[_0x5ddd46(0x1bc)](_0x4e1f13=>_0x4e1f13[_0x5ddd46(0x209)]+':\x20'+_0x4e1f13[_0x5ddd46(0x1f6)][_0x5ddd46(0x1f0)](0x0,0x64))[_0x45f47d(0x1e5)]('\x0a'),_0x457142=_0x4f252d[_0x5ddd46(0x208)][_0x5ddd46(0x1e0)](_0x2770cf=>_0x2770cf[_0x5ddd46(0x209)]===_0x45f47d(0x1fa));if(_0x457142){const _0x97209a=_0x457142[_0x45f47d(0x218)][_0x5ddd46(0x1f0)](0x0,0x28)[_0x5ddd46(0x21e)]();_0x4f252d[_0x5ddd46(0x1cd)]=_0x97209a+(_0x457142[_0x5ddd46(0x1f6)][_0x5ddd46(0x200)]>0x28?_0x5ddd46(0x202):''),this[_0x5ddd46(0x1b7)]();}}[_0x123265(0x203)](){const _0x4fb8dd=_0x123265,_0x2f53b6=Object[_0x4fb8dd(0x1b2)](this[_0x4fb8dd(0x1e6)][_0x4fb8dd(0x20c)]),_0x2c91e8=_0x2f53b6[_0x4fb8dd(0x21f)]((_0x51e71a,_0x300175)=>_0x51e71a+_0x300175[_0x4fb8dd(0x208)][_0x4fb8dd(0x200)],0x0);return{'totalSessions':_0x2f53b6[_0x4fb8dd(0x200)],'totalMessages':_0x2c91e8,'oldestSession':_0x2f53b6[_0x4fb8dd(0x200)]>0x0?Math[_0x4fb8dd(0x1e5)](..._0x2f53b6[_0x4fb8dd(0x1bc)](_0x171f4c=>_0x171f4c[_0x4fb8dd(0x1c2)])):null,'newestSession':_0x2f53b6[_0x4fb8dd(0x200)]>0x0?Math[_0x4fb8dd(0x1f5)](..._0x2f53b6[_0x4fb8dd(0x1bc)](_0x599b31=>_0x599b31[_0x4fb8dd(0x1c2)])):null};}[_0x123265(0x1ce)](){const _0x131132=_0x4f668e,_0x38cb1c=_0x123265;let _0x177ab3=0x0;for(const _0x5850a3 of Object[_0x38cb1c(0x1af)](this[_0x38cb1c(0x1e6)][_0x38cb1c(0x20c)])){const _0x27e5c7=this[_0x131132(0x19f)][_0x38cb1c(0x20c)][_0x5850a3];_0x27e5c7[_0x38cb1c(0x208)][_0x131132(0x1db)]===0x0&&(delete this[_0x131132(0x19f)][_0x38cb1c(0x20c)][_0x5850a3],_0x177ab3++);}return _0x177ab3>0x0&&(this[_0x38cb1c(0x1b7)](),console[_0x38cb1c(0x1c9)](_0x131132(0x214)+_0x131132(0x1e9)+'\x20'+_0x177ab3+('\x20جلسة\x20فارغ'+'ة'))),_0x177ab3;}[_0x123265(0x201)+_0x123265(0x1b4)](_0x31b431){const _0x4a4165=_0x4f668e;return this['data'][_0x4a4165(0x1f2)][_0x31b431]||null;}[_0x123265(0x1cb)+_0x123265(0x1b4)](_0x1d24bf){const _0x264929=_0x4f668e,_0x4ba03d=_0x123265;if(_0x1d24bf&&_0x1d24bf['id'])return this[_0x4ba03d(0x1e6)]['sessions'][_0x1d24bf['id']]=_0x1d24bf,this[_0x264929(0x1cf)](),!![];return![];}[_0x123265(0x1da)+_0x123265(0x1c5)](_0x5024b6,_0xee4ff4){const _0x19c1a8=_0x4f668e,_0x5c5c90=_0x123265;if(this[_0x19c1a8(0x19f)][_0x5c5c90(0x20c)][_0x5024b6])return this[_0x5c5c90(0x1e6)][_0x5c5c90(0x20c)][_0x5024b6][_0x19c1a8(0x1ea)+'h']=_0xee4ff4,this[_0x5c5c90(0x1e6)]['sessions'][_0x5024b6][_0x5c5c90(0x1c0)]=Date[_0x5c5c90(0x1a4)](),this[_0x5c5c90(0x1b7)](),console['log'](_0x5c5c90(0x1c6)+_0x5c5c90(0x218)+'\x20مسار\x20المش'+_0x5c5c90(0x1e9)+':\x20'+_0x5024b6),!![];return![];}}export const chatHistory=new ChatHistorySystem();export default chatHistory;
+/**
+ * 🗂️ نظام سجل المحادثات الاحترافي (Professional Chat History System)
+ * 
+ * نظام منظم وبسيط لإدارة جلسات المحادثة وتخزينها
+ * @version 2.0
+ */
+
+import fs from 'fs';
+import fse from 'fs-extra';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// 📁 مسار ملف التخزين
+// 📁 مسار ملف التخزين
+// 🔥 FIX: Use AppData if available
+const rootDir = process.env.USER_DATA_PATH
+    ? path.join(process.env.USER_DATA_PATH, 'server-data')
+    : path.join(__dirname, '..', 'data');
+
+const HISTORY_FILE = path.join(rootDir, 'chat_history.json');
+
+/**
+ * 🗂️ كلاس إدارة سجل المحادثات
+ */
+class ChatHistorySystem {
+    constructor() {
+        this.data = this.load();
+        console.log(`[📜 History] تم تحميل ${Object.keys(this.data.sessions).length} جلسة`);
+    }
+
+    /**
+     * تحميل البيانات من الملف
+     */
+    load() {
+        try {
+            fse.ensureDirSync(path.dirname(HISTORY_FILE));
+            if (fs.existsSync(HISTORY_FILE)) {
+                return JSON.parse(fs.readFileSync(HISTORY_FILE, 'utf8'));
+            }
+        } catch (e) {
+            console.error('[📜 History] خطأ في التحميل:', e.message);
+        }
+
+        // البنية الافتراضية
+        return {
+            version: '2.0',
+            sessions: {},
+            created: Date.now()
+        };
+    }
+
+    /**
+     * حفظ البيانات للملف
+     */
+    save() {
+        try {
+            this.data.lastSaved = Date.now();
+            fse.ensureDirSync(path.dirname(HISTORY_FILE));
+            fs.writeFileSync(HISTORY_FILE, JSON.stringify(this.data, null, 2));
+        } catch (e) {
+            console.error('[📜 History] خطأ في الحفظ:', e.message);
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📋 إدارة الجلسات
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * إنشاء جلسة جديدة
+     * @param {string} title - عنوان الجلسة (اختياري)
+     * @returns {string} - معرف الجلسة الجديدة
+     */
+    createSession(title = 'محادثة جديدة') {
+        const sessionId = `session_${Date.now()}_${Math.random().toString(36).substr(2, 6)}`;
+
+        this.data.sessions[sessionId] = {
+            id: sessionId,
+            title,
+            messages: [],
+            createdAt: Date.now(),
+            updatedAt: Date.now()
+        };
+
+        this.save();
+        console.log(`[📜 History] ✅ تم إنشاء جلسة: ${sessionId}`);
+        return sessionId;
+    }
+
+    /**
+     * حذف جلسة
+     * @param {string} sessionId
+     * @returns {boolean}
+     */
+    deleteSession(sessionId) {
+        if (this.data.sessions[sessionId]) {
+            delete this.data.sessions[sessionId];
+            this.save();
+            console.log(`[📜 History] 🗑️ تم حذف جلسة: ${sessionId}`);
+            return true;
+        }
+        return false;
+    }
+
+    /**
+     * إعادة تسمية جلسة
+     * @param {string} sessionId
+     * @param {string} newTitle
+     * @returns {boolean}
+     */
+    renameSession(sessionId, newTitle) {
+        if (this.data.sessions[sessionId]) {
+            this.data.sessions[sessionId].title = newTitle;
+            this.data.sessions[sessionId].updatedAt = Date.now();
+            this.save();
+            return true;
+        }
+        return false;
+    }
+
+    /**
+     * جلب كل الجلسات
+     * @returns {Array} قائمة الجلسات مرتبة بالأحدث
+     */
+    getSessions() {
+        return Object.values(this.data.sessions)
+            .map(session => ({
+                id: session.id,
+                title: session.title,
+                createdAt: session.createdAt,
+                updatedAt: session.updatedAt,
+                messagesCount: session.messages.length,
+                preview: session.messages.length > 0
+                    ? session.messages[session.messages.length - 1].content.substring(0, 50) + '...'
+                    : 'لا توجد رسائل'
+            }))
+            .sort((a, b) => b.updatedAt - a.updatedAt);
+    }
+
+    /**
+     * جلب جلسة محددة
+     * @param {string} sessionId
+     * @returns {Object|null}
+     */
+    getSession(sessionId) {
+        return this.data.sessions[sessionId] || null;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 💬 إدارة الرسائل
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * إضافة رسالة لجلسة
+     * @param {string} sessionId
+     * @param {string} role - 'user' | 'assistant' | 'system'
+     * @param {string} content
+     * @param {Object} metadata - بيانات إضافية (اختياري)
+     * @returns {Object|null} الرسالة المضافة
+     */
+    addMessage(sessionId, role, content, metadata = {}) {
+        const session = this.data.sessions[sessionId];
+        if (!session) {
+            console.warn(`[📜 History] ⚠️ جلسة غير موجودة: ${sessionId}`);
+            return null;
+        }
+
+        const message = {
+            id: `msg_${Date.now()}_${Math.random().toString(36).substr(2, 4)}`,
+            role,
+            content,
+            timestamp: Date.now(),
+            ...metadata
+        };
+
+        session.messages.push(message);
+        session.updatedAt = Date.now();
+
+        // تسمية ذكية للجلسة من أول رسالة
+        if (session.messages.length === 1 && role === 'user' && session.title === 'محادثة جديدة') {
+            session.title = content.substring(0, 30) + (content.length > 30 ? '...' : '');
+        }
+
+        this.save();
+        return message;
+    }
+
+    /**
+     * جلب رسائل جلسة
+     * @param {string} sessionId
+     * @param {number} limit - عدد الرسائل (اختياري)
+     * @returns {Array}
+     */
+    getMessages(sessionId, limit = 100) {
+        const session = this.data.sessions[sessionId];
+        if (!session) return [];
+
+        return session.messages.slice(-limit);
+    }
+
+    /**
+     * مسح رسائل جلسة
+     * @param {string} sessionId
+     * @returns {boolean}
+     */
+    clearMessages(sessionId) {
+        const session = this.data.sessions[sessionId];
+        if (!session) return false;
+
+        session.messages = [];
+        session.updatedAt = Date.now();
+        this.save();
+        return true;
+    }
+
+    /**
+     * حذف رسالة وما بعدها (Revert) — حذف شامل من كل الطبقات
+     * @param {string} sessionId
+     * @param {string} messageId
+     * @returns {boolean}
+     */
+    revertToMessage(sessionId, messageId) {
+        const session = this.data.sessions[sessionId];
+        if (!session) return false;
+
+        const msgIndex = session.messages.findIndex(m => m.id === messageId);
+        if (msgIndex === -1) return false;
+
+        // 1️⃣ حفظ الـ timestamp بتاع الرسالة اللي هنرجع لها عشان نمسح الذكريات بعدها
+        const revertTimestamp = session.messages[msgIndex]?.timestamp || Date.now();
+
+        // 2️⃣ حذف الرسائل من الشات
+        session.messages = session.messages.slice(0, msgIndex);
+        session.updatedAt = Date.now();
+        this.save();
+
+        // 3️⃣ حذف الذكريات اللي اتعملت بعد الرسالة دي من ذاكرة الوكيل
+        try {
+            import('../core/agent-memory.js').then(({ agentMemory }) => {
+                for (const [agentId, memories] of agentMemory.memories) {
+                    const before = memories.length;
+                    const filtered = memories.filter(m => m.timestamp <= revertTimestamp);
+                    if (filtered.length < before) {
+                        agentMemory.memories.set(agentId, filtered);
+                        agentMemory.saveAgent(agentId);
+                        console.log(`[📜 History] 🧹 Purged ${before - filtered.length} memories from ${agentId} (after revert point)`);
+                    }
+                }
+            }).catch(e => {
+                console.warn(`[📜 History] ⚠️ Could not purge agent memories: ${e.message}`);
+            });
+        } catch (e) {
+            console.warn(`[📜 History] ⚠️ Memory purge skipped: ${e.message}`);
+        }
+
+        // 4️⃣ حذف ملخصات المعرفة المرتبطة بالجلسة من الـ Knowledge Index
+        try {
+            import('../core/knowledge-index.js').then(({ knowledgeIndex }) => {
+                // حذف أي conversation summaries مرتبطة بالـ sessionId
+                const beforeCount = knowledgeIndex.index.conversations.length;
+                knowledgeIndex.index.conversations = knowledgeIndex.index.conversations.filter(
+                    c => c.sessionId !== sessionId
+                );
+                if (knowledgeIndex.index.conversations.length < beforeCount) {
+                    knowledgeIndex.saveIndex();
+                    console.log(`[📜 History] 🧹 Purged ${beforeCount - knowledgeIndex.index.conversations.length} knowledge entries for session ${sessionId}`);
+                }
+            }).catch(e => {
+                console.warn(`[📜 History] ⚠️ Could not purge knowledge index: ${e.message}`);
+            });
+        } catch (e) {
+            console.warn(`[📜 History] ⚠️ Knowledge purge skipped: ${e.message}`);
+        }
+
+        console.log(`[📜 History] ⏪ Reverted session ${sessionId} to before message ${messageId} — cleaned: messages + agent memories + knowledge index`);
+        return true;
+    }
+
+    /**
+     * تحديث اسم الجلسة ذكياً من المحادثة
+     * @param {string} sessionId
+     */
+    async generateSmartTitle(sessionId) {
+        const session = this.data.sessions[sessionId];
+        if (!session || session.messages.length < 2) return;
+
+        // أخذ أول رسالتين كعينة
+        const sample = session.messages.slice(0, 2)
+            .map(m => `${m.role}: ${m.content.substring(0, 100)}`)
+            .join('\n');
+
+        // تسمية بسيطة من أول رسالة المستخدم
+        const firstUserMsg = session.messages.find(m => m.role === 'user');
+        if (firstUserMsg) {
+            const title = firstUserMsg.content.substring(0, 40).trim();
+            session.title = title + (firstUserMsg.content.length > 40 ? '...' : '');
+            this.save();
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔧 أدوات مساعدة
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * إحصائيات النظام
+     */
+    getStats() {
+        const sessions = Object.values(this.data.sessions);
+        const totalMessages = sessions.reduce((sum, s) => sum + s.messages.length, 0);
+
+        return {
+            totalSessions: sessions.length,
+            totalMessages,
+            oldestSession: sessions.length > 0
+                ? Math.min(...sessions.map(s => s.createdAt))
+                : null,
+            newestSession: sessions.length > 0
+                ? Math.max(...sessions.map(s => s.createdAt))
+                : null
+        };
+    }
+
+    /**
+     * تنظيف الجلسات الفارغة
+     */
+    cleanup() {
+        let deleted = 0;
+        for (const sessionId of Object.keys(this.data.sessions)) {
+            const session = this.data.sessions[sessionId];
+            if (session.messages.length === 0) {
+                delete this.data.sessions[sessionId];
+                deleted++;
+            }
+        }
+        if (deleted > 0) {
+            this.save();
+            console.log(`[📜 History] 🧹 تم حذف ${deleted} جلسة فارغة`);
+        }
+        return deleted;
+    }
+
+    /**
+     * تصدير جلسة كـ JSON
+     * @param {string} sessionId
+     */
+    exportSession(sessionId) {
+        return this.data.sessions[sessionId] || null;
+    }
+
+    /**
+     * استيراد جلسة
+     * @param {Object} sessionData
+     */
+    importSession(sessionData) {
+        if (sessionData && sessionData.id) {
+            this.data.sessions[sessionData.id] = sessionData;
+            this.save();
+            return true;
+        }
+        return false;
+    }
+    /**
+     * تحديث مسار المشروع للجلسة
+     * @param {string} sessionId
+     * @param {string} projectPath
+     */
+    updateSessionProject(sessionId, projectPath) {
+        if (this.data.sessions[sessionId]) {
+            this.data.sessions[sessionId].projectPath = projectPath;
+            this.data.sessions[sessionId].updatedAt = Date.now();
+            this.save();
+            console.log(`[📜 History] 📂 تم حفظ مسار المشروع للجلسة: ${sessionId}`);
+            return true;
+        }
+        return false;
+    }
+}
+
+// 🌍 Instance واحد للكل التطبيق
+export const chatHistory = new ChatHistorySystem();
+export default chatHistory;

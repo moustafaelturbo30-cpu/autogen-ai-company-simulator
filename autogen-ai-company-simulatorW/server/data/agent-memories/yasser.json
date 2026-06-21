@@ -1,0 +1,410 @@
+[
+  {
+    "key": "bug_1778938035493_0",
+    "value": "handling",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1778938035493,
+    "accessCount": 8
+  },
+  {
+    "key": "bug_1778938035493_1",
+    "value": "handling`",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1778938035493,
+    "accessCount": 6
+  },
+  {
+    "key": "conv_session_1778937900565_oayihn",
+    "value": "Conversation: // Execution with professional error handling\nامسح... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1778938035493,
+    "accessCount": 11
+  },
+  {
+    "key": "decision_1778961241658_0",
+    "value": "a `div` ref at the bottom of the list and calling `scrollInt",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1778961241658,
+    "accessCount": 13
+  },
+  {
+    "key": "bug_1778961241658_1",
+    "value": "when opening an old chat",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1778961241658,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1778961241658_2",
+    "value": "in chat interfaces",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1778961241658,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1778961241658_3",
+    "value": "where old chats open at the top",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1778961241658,
+    "accessCount": 0
+  },
+  {
+    "key": "conv_session_1778952748089_xn67if",
+    "value": "Conversation: شوف مشكلتها مش شغاله ليه انت معاك كود نفسك 😂 (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779006145361,
+    "accessCount": 11
+  },
+  {
+    "key": "bug_1779006145361_0",
+    "value": "إن الكود اللي في `[agents",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779006145361,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1779006145361_1",
+    "value": "البحث، فبما إني \"صنايعي\" ومعايا الكود، خليني أكون صريح معاك: أنا عندي الأداة (`w",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779006145361,
+    "accessCount": 4
+  },
+  {
+    "key": "bug_1779006145361_2",
+    "value": "مش في \"مهارتي\" أنا، لكن في \"الماسورة\" اللي بتجيب البيانات من الإنترنت للسيرفر",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779006145361,
+    "accessCount": 4
+  },
+  {
+    "key": "decision_1779361168988_0",
+    "value": "إني أرفع أحدث نسخة مني بنفسي على GitHub من يومين، في 19 مايو",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1779361168988,
+    "accessCount": 0
+  },
+  {
+    "key": "pref_1779361168988_1",
+    "value": "يتعمل له format والمصيبه انه انت كنت عالكمبيوتر عل",
+    "importance": "high",
+    "category": "preferences",
+    "timestamp": 1779361168988,
+    "accessCount": 10
+  },
+  {
+    "key": "conv_session_1779360615217_g0hfhm",
+    "value": "Conversation: انا مصدوم دلوقتي انت مش عارف ايه اللي حصل انا الكم... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1779361168988,
+    "accessCount": 3
+  },
+  {
+    "key": "user_is_developer",
+    "value": "المستخدم هو المطور الفعلي للبيئة والواجهة التي يعمل فيها المساعد الذكي حالياً ولديه القدرة على تعديل الكود والملفات الخاصة بالمنصة.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1779436986064,
+    "accessCount": 18
+  },
+  {
+    "key": "tool_output_display_preference",
+    "value": "يرغب المستخدم في تعديل واجهة المحادثة بحيث تظهر جميع عمليات استخدام الأدوات (tool executions) بالكامل في نافذة أو عنصر واجهة محدد يرمز له بـ 'w'.",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1779436986065,
+    "accessCount": 4
+  },
+  {
+    "key": "decision_1779436986073_0",
+    "value": "`expandedTools` or `toggleTool`?",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1779436986073,
+    "accessCount": 8
+  },
+  {
+    "key": "bug_1779436986073_1",
+    "value": "in the chat interface where I am communicating with them",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779436986073,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1779436986073_2",
+    "value": "\"المفروض لما تستخدم الادوات بتاعتك تظهر كلها في worked for واحده فقط ولكن الي بي",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779436986073,
+    "accessCount": 9
+  },
+  {
+    "key": "bug_1779436986073_3",
+    "value": "and fix it",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779436986073,
+    "accessCount": 0
+  },
+  {
+    "key": "tool_visibility_in_ui",
+    "value": "طلب المستخدم تعديل واجهة المحادثة (البيئة التي يعمل فيها البوت) بحيث تظهر خطوات واستدعاءات الأدوات (tool calls) بالكامل في الواجهة (أشار إليها بـ 'w' والتي قد ترمز إلى Window أو Workspace أو عنصر واجهة محدد).",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1779441485513,
+    "accessCount": 1
+  },
+  {
+    "key": "bug_1779441511791_0",
+    "value": "= message",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779441511791,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779441511791_1",
+    "value": "= toolCall",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779441511791,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779441511791_2",
+    "value": "? \"text-destructive\" : \"text-foreground\"",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779441511791,
+    "accessCount": 0
+  },
+  {
+    "key": "chat_message_item_path",
+    "value": "ملف مكون رسائل المحادثة في الواجهة الأمامية يقع في المسار client/src/components/chat/message-item.tsx ويحتوي على منطق عرض الرسائل واستدعاءات الأدوات.",
+    "importance": "medium",
+    "category": "general",
+    "timestamp": 1779442645223,
+    "accessCount": 3
+  },
+  {
+    "key": "tool_visibility_bug",
+    "value": "يوجد خلل في واجهة المستخدم (UI) الخاصة بالمحادثة، حيث لا تظهر استدعاءات الأدوات (tool calls) التي يستخدمها المساعد بشكل كامل أو صحيح داخل مكون الرسالة.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1779442645223,
+    "accessCount": 4
+  },
+  {
+    "key": "chat_ui_tool_calls_display",
+    "value": "المستخدم يطلب تعديل واجهة المحادثة في الملف `client/src/components/chat/message-item.tsx` بحيث يتم عرض استدعاءات الأدوات (Tool Calls) بشكل منظم ومجمع داخل عنصر واجهة مستخدم مناسب لتجنب تشتيت الشات.",
+    "importance": "medium",
+    "category": "bug",
+    "timestamp": 1779442677610,
+    "accessCount": 7
+  },
+  {
+    "key": "bug_1779442677615_0",
+    "value": "first)",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779442677615,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779442677615_1",
+    "value": "in my code?",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779442677615,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779442677615_2",
+    "value": "in the console",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779442677615,
+    "accessCount": 0
+  },
+  {
+    "key": "chat_ui_tool_display_bug",
+    "value": "هناك مشكلة في واجهة مستخدم الشات (UI) حيث لا تظهر استدعاءات الأدوات (tool calls) بالعرض الكامل المطلوب (غالباً w-full)، والملف المعني بالمعاينة والتعديل هو `client/src/components/chat/message-item.tsx`.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1779442724098,
+    "accessCount": 7
+  },
+  {
+    "key": "decision_1779442724113_0",
+    "value": "`find_by_name` or `list_dir`",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1779442724113,
+    "accessCount": 0
+  },
+  {
+    "key": "decision_1779442724113_1",
+    "value": "`view_file`",
+    "importance": "high",
+    "category": "decisions",
+    "timestamp": 1779442724113,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779442724113_2",
+    "value": "message",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779442724113,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1779442724113_3",
+    "value": "or not return? Ah",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779442724113,
+    "accessCount": 2
+  },
+  {
+    "key": "bug_1779442724113_4",
+    "value": "= tool",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1779442724113,
+    "accessCount": 0
+  },
+  {
+    "key": "عملية self-check قبل إكمال المهام",
+    "value": "قبل تعليم أي مهمة كمكتملة، يجب التحقق بشكل متشكك: هل تم اختبار التغيير فعلًا أم مجرد افتراض أنه يعمل؟ هل تم قراءة الملفات الفعلية بدل الاعتماد على ذاكرة قديمة؟ هل تم النظر في edge cases؟",
+    "importance": "high",
+    "category": "preference",
+    "timestamp": 1781429536794,
+    "accessCount": 1
+  },
+  {
+    "key": "عدم افتراض الوصول للمشروع",
+    "value": "المستخدم سأل إن كان المشروع ظاهرًا؛ لا يجب افتراض رؤية المشروع أو ملفاته أو مشكلته إلا إذا توفرت الملفات أو الأدوات أو وصف واضح.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781429536795,
+    "accessCount": 1
+  },
+  {
+    "key": "لغة التواصل",
+    "value": "المستخدم بدأ بالعربية، لذا الأفضل الرد بالعربية ما لم يطلب غير ذلك.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781429536796,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429536799_0",
+    "value": "أو الخطأ اللي ظاهر، وأنا هفتشه في المشروع قدامي وأصلحه مباشرة",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429536799,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429536799_1",
+    "value": "من التيرمنال/الكونسول، ابعتها؛ ولو مش عارف، اكتب بس: \"شوف المشروع\" وهبدأ التشخيص",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429536799,
+    "accessCount": 0
+  },
+  {
+    "key": "عزل المحادثات",
+    "value": "المشكلة الأساسية أن المحادثات الجديدة في المشروع تبدو متصلة بمحتوى المحادثات السابقة، بحيث يبدأ الـ AI بالحديث عن محادثة سابقة عند فتح محادثة جديدة. المطلوب أن تكون كل محادثة معزولة عن الأخرى.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781429986469,
+    "accessCount": 0
+  },
+  {
+    "key": "خطأ ctx غير معرّف",
+    "value": "ظهر خطأ أثناء تنفيذ أمر/أداة: `tool:list_dir` فشل مع الرسالة `Error: ctx is not defined`. هذا يشير إلى وجود متغير أو كائن اسمُه `ctx` يتم استخدامه قبل تعريفه أو تمريره.",
+    "importance": "high",
+    "category": "bug",
+    "timestamp": 1781429986469,
+    "accessCount": 0
+  },
+  {
+    "key": "تفضيل اللغة",
+    "value": "المستخدم يتواصل بالعربية، ويفضل أن تكون الإجابات النهائية بالعربية.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1781429986470,
+    "accessCount": 0
+  },
+  {
+    "key": "توقف استخدام الأدوات عند وجود خطأ",
+    "value": "يوجد توجيه واضح بعدم الاستمرار في استخدام الأدوات إذا ظهر خطأ، بل تقديم الإجابة النهائية بالعربية ما لم يكن الخطأ يحتاج إصلاحًا مباشرًا.",
+    "importance": "medium",
+    "category": "pattern",
+    "timestamp": 1781429986471,
+    "accessCount": 0
+  },
+  {
+    "key": "سياق المشروع",
+    "value": "المشروع على الأغلب يتعامل مع إدارة محادثات أو جلسات AI، ويحتاج ضمان عدم تسريب السياق بين الجلسات أو المحادثات المختلفة.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1781429986471,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429986472_0",
+    "value": "when they create a new conversation",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429986472,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429986473_1",
+    "value": "من نوع `ctx is not defined` — يعني البيئة مش شغالة تمام دلوقتي",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429986473,
+    "accessCount": 0
+  },
+  {
+    "key": "bug_1781429986473_2",
+    "value": "في الـ UI بس ولا حتى لما تطلب من الـ API مباشرة؟",
+    "importance": "medium",
+    "category": "bugs",
+    "timestamp": 1781429986473,
+    "accessCount": 0
+  },
+  {
+    "key": "files_session_1781427728206_h9h0em",
+    "value": "Files discussed: src/app.js",
+    "importance": "low",
+    "category": "context",
+    "timestamp": 1781429986473,
+    "accessCount": 0
+  },
+  {
+    "key": "conv_session_1781427728206_h9h0em",
+    "value": "Conversation: بص هي مشكله ان المشروع الي قدمك كل محادثاته متصله ... (2 msgs)",
+    "importance": "medium",
+    "category": "context",
+    "timestamp": 1781429986473,
+    "accessCount": 0
+  }
+]

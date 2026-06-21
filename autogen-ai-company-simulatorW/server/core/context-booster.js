@@ -1,1 +1,114 @@
-const _0x41f2b5=_0x5d72;function _0x4b6f(){const _0x5ccd3e=['Aw1WB3j0','Eti5venNovv6DW','m2f6Benlra','qZnYwuf3nu4','tfv6vW','ovvPyq','yxv0Aa','mZCZmJu0mejKs1vfrG','q2DMsKeYzK56CW','rgD2wKrOBq','BgvUz3rO','ywPHEa','ndm0nZDXzgnLy0m','yJfdvW','q005murNDLO','mtq4otqYnezjr1DUzq','wvOWmtiZndu2nW','Aw5KzxHpzG','qZjmnNPX','q005murNDq','ENC1s0mXrfbezW','yxbP','BJOG','EK52vxKZCLbcmG','otn2tM5s','C2XPy2u','qJnUmhP4AKrPCa','zNjVBunOyxjdBW','Dg9tDhjPBMC','zxHWCMvZCW','rgC5BuiZreXdsW','q1vbrW','B2rdm250sZfUAa','Dxz3EhL6qujdra','y0DqqNnnzLL6mG','re1Mwuf3zKLczW','BLP5mg1AEtvcDW','BKX1vW','A2XTBM9WCxjZDa','s0DevW','t1bruLnuvvzxwa','BM9XmdflEKC','EK5QvKjoCKXctq','mvPVrW','BvPLmM1Ks1LUtG','Cgf0Aa','BKHdvW','Ag9VAW','ChvZAa','BxrLmurLnxf2Dq','B3r1mw1kAtvUtG','ExH2mefH','BwfW','mty5mJeZq0XluKnf','ntbdvW','qu05uejh','qxHUyKnoAKHfCq','rgHUsKiYnu1bDW','Bw9KzwXZ','Dg9mB3DLCKnHCW','BJnmsej3vdj3rW','yM9VC3rLzfnJBW','A0HVu21q','mJm0qwfuuLb2','ywjJzgvMz2HPAG','y2HHCKf0','DMHQsejoBLn5Ea','mtu0nJqXmZbjyNrorNq','BuXQs0mYwhbbCq','rgz3AfbzqNe','mtu1otC5oe5RvhzLwG','qxHYt2LNALbczW','rgC5uNP3na','ExHIua','odKRlZ0','mtj1meGX','rhHOwK1V','Eti5wxPX','ndq0nZCYoenHC3HfCW','BvPIwxr1nwzemG','EMDMmhL3AKHdmG','zgf0ywjHC2u','BLPdmg1AzvLZma','Bwv0Ag9K','ruzhseLks0XntG','CLbcvW','nfjvzxjuuW','weXdrW','B2rTmM1KCKH1tq','ywrK'];_0x4b6f=function(){return _0x5ccd3e;};return _0x4b6f();}(function(_0x3dd03d,_0x6dca5){const _0x410934=_0x5d72,_0x2bee2c=_0x3dd03d();while(!![]){try{const _0x241d99=-parseInt(_0x410934(0x158))/0x1+parseInt(_0x410934(0x169))/0x2*(-parseInt(_0x410934(0x125))/0x3)+-parseInt(_0x410934(0x11f))/0x4*(-parseInt(_0x410934(0x12a))/0x5)+-parseInt(_0x410934(0x162))/0x6*(parseInt(_0x410934(0x12f))/0x7)+-parseInt(_0x410934(0x132))/0x8+-parseInt(_0x410934(0x171))/0x9+parseInt(_0x410934(0x166))/0xa;if(_0x241d99===_0x6dca5)break;else _0x2bee2c['push'](_0x2bee2c['shift']());}catch(_0x252c28){_0x2bee2c['push'](_0x2bee2c['shift']());}}}(_0x4b6f,0x66d5a));function _0x5d72(_0x31b25a,_0x783d76){_0x31b25a=_0x31b25a-0x11f;const _0x4b6fe5=_0x4b6f();let _0x5d72b1=_0x4b6fe5[_0x31b25a];if(_0x5d72['NLTPch']===undefined){var _0x336265=function(_0x5d3aaa){const _0x4ceee9='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x24dad7='',_0x5cc2bd='';for(let _0x1a5f8b=0x0,_0x34c2eb,_0x38f5e0,_0x4fadd6=0x0;_0x38f5e0=_0x5d3aaa['charAt'](_0x4fadd6++);~_0x38f5e0&&(_0x34c2eb=_0x1a5f8b%0x4?_0x34c2eb*0x40+_0x38f5e0:_0x38f5e0,_0x1a5f8b++%0x4)?_0x24dad7+=String['fromCharCode'](0xff&_0x34c2eb>>(-0x2*_0x1a5f8b&0x6)):0x0){_0x38f5e0=_0x4ceee9['indexOf'](_0x38f5e0);}for(let _0x13df35=0x0,_0x45e2e8=_0x24dad7['length'];_0x13df35<_0x45e2e8;_0x13df35++){_0x5cc2bd+='%'+('00'+_0x24dad7['charCodeAt'](_0x13df35)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5cc2bd);};_0x5d72['jdLoMH']=_0x336265,_0x5d72['aynFin']={},_0x5d72['NLTPch']=!![];}const _0xb1787b=_0x4b6fe5[0x0],_0x5dd177=_0x31b25a+_0xb1787b,_0x4d710c=_0x5d72['aynFin'][_0x5dd177];return!_0x4d710c?(_0x5d72b1=_0x5d72['jdLoMH'](_0x5d72b1),_0x5d72['aynFin'][_0x5dd177]=_0x5d72b1):_0x5d72b1=_0x4d710c,_0x5d72b1;}const _0x424c07=_0x439e;(function(_0x24dad7,_0x5cc2bd){const _0x41267a=_0x5d72,_0x1a5f8b=_0x439e,_0x34c2eb=_0x24dad7();while(!![]){try{const _0x38f5e0=-parseInt(_0x1a5f8b(0x13c))/0x1*(parseInt(_0x1a5f8b(0x131))/0x2)+parseInt(_0x1a5f8b(0x129))/0x3+-parseInt(_0x1a5f8b(0x12f))/0x4*(parseInt(_0x1a5f8b(0x122))/0x5)+-parseInt(_0x1a5f8b(0x134))/0x6+-parseInt(_0x1a5f8b(0x13b))/0x7*(-parseInt(_0x1a5f8b(0x151))/0x8)+parseInt(_0x1a5f8b(0x13e))/0x9+-parseInt(_0x1a5f8b(0x138))/0xa*(-parseInt(_0x1a5f8b(0x145))/0xb);if(_0x38f5e0===_0x5cc2bd)break;else _0x34c2eb[_0x41267a(0x153)](_0x34c2eb['shift']());}catch(_0x4fadd6){_0x34c2eb['push'](_0x34c2eb['shift']());}}}(_0x18cd,0xc1a75));function _0x18cd(){const _0x43fcb8=_0x5d72,_0x13df35=['nta1nti3sM'+_0x43fcb8(0x13b),_0x43fcb8(0x12b)+'5QCW','y2XHC3m','Aw5JBhvKzx'+'m',_0x43fcb8(0x16c),'C2vYDMvY','DwfSihrLCM'+_0x43fcb8(0x14e),_0x43fcb8(0x165)+_0x43fcb8(0x178),'zxiGCxvLCN'+_0x43fcb8(0x14a),'w0nVBNrLEh'+'rcBW',_0x43fcb8(0x13a)+'4',_0x43fcb8(0x124)+'50',_0x43fcb8(0x155)+'fWEfbVrW',_0x43fcb8(0x16a)+_0x43fcb8(0x127),_0x43fcb8(0x146)+'u','CMvSzxzHBM'+_0x43fcb8(0x148),'Cgf0Aa','C3rHDgu','Bg9NCW',_0x43fcb8(0x145)+_0x43fcb8(0x128),'C3bSAxq','y29UDhjVBg'+_0x43fcb8(0x120),_0x43fcb8(0x131),_0x43fcb8(0x154)+'LS',_0x43fcb8(0x136),_0x43fcb8(0x135),_0x43fcb8(0x124)+_0x43fcb8(0x159),'EhbHBMrLzc'+_0x43fcb8(0x130),_0x43fcb8(0x13d)+'cFMOaGrq',_0x43fcb8(0x15a),_0x43fcb8(0x175)+'j1zMLP','Bg9N','lMvUDG',_0x43fcb8(0x173)+'u','yMfJA2vUza','Bw9KzwW',_0x43fcb8(0x121)+'ntA3y','DhjPBq',_0x43fcb8(0x167),_0x43fcb8(0x15c)+_0x43fcb8(0x142),_0x43fcb8(0x14d)+'q',_0x43fcb8(0x14f)+_0x43fcb8(0x168),'Ag9VA3m',_0x43fcb8(0x16b),_0x43fcb8(0x141)+_0x43fcb8(0x151),_0x43fcb8(0x172)+'y','C29U','C29YDa',_0x43fcb8(0x15f),_0x43fcb8(0x147)+_0x43fcb8(0x16e),_0x43fcb8(0x156),_0x43fcb8(0x143)+_0x43fcb8(0x14c),'DgvYBwLUyw'+'W',_0x43fcb8(0x126),_0x43fcb8(0x15b),_0x43fcb8(0x137)+'G',_0x43fcb8(0x170),_0x43fcb8(0x12c)];return _0x18cd=function(){return _0x13df35;},_0x18cd();}import{log}from'../utils/logging.js';const JARGON_MAP={'كنترولر':_0x424c07(0x120),'كنترولرز':_0x424c07(0x120)+'s','موديل':_0x424c07(0x12e),'موديلز':_0x41f2b5(0x15d),'راوت':_0x424c07(0x123),'راوتس':_0x424c07(0x121),'إيه\x20بي\x20آي':_0x41f2b5(0x138),'اي\x20بي\x20اي':_0x424c07(0x149),'داتابيز':_0x424c07(0x12c),'قاعدة\x20بيانات':_0x41f2b5(0x174),'قواعد\x20بيانات':_0x424c07(0x12c),'سيرفر':_0x424c07(0x14a),'باكيند':_0x424c07(0x12d),'فرونتيند':_0x424c07(0x133),'ستيت':_0x424c07(0x11c),'كومبوننت':_0x424c07(0x150),'كومبوننتس':_0x424c07(0x125),'هوك':_0x41f2b5(0x152),'هوكس':_0x424c07(0x135),'ميدل\x20وير':'middleware','ميدلوير':'middleware','إكسبريس':_0x41f2b5(0x140),'جاكس':_0x41f2b5(0x12e),'تيرمنال':_0x424c07(0x13f),'لوج':_0x424c07(0x12a),'لوجز':_0x424c07(0x11d),'فانكشن':_0x424c07(0x14f),'كلاس':_0x424c07(0x147),'ميثود':_0x41f2b5(0x176),'فاريابل':_0x424c07(0x119),'إمبورت':_0x41f2b5(0x123),'أوتش':_0x424c07(0x13d),'أوث':_0x41f2b5(0x129),'توكن':_0x424c07(0x136),'تست':'test','تستات':_0x424c07(0x144)};function _0x439e(_0x45e2e8,_0x37987f){const _0xf0db28=_0x41f2b5;_0x45e2e8=_0x45e2e8-0x118;const _0x1c94ae=_0x18cd();let _0x2e2797=_0x1c94ae[_0x45e2e8];if(_0x439e['CcrSdC']===undefined){var _0xbbc18c=function(_0x21eb81){const _0x564364=_0x5d72,_0x45d259=_0x564364(0x163)+_0x564364(0x149)+_0x564364(0x144)+_0x564364(0x177)+_0x564364(0x14b)+_0x564364(0x133)+_0x564364(0x16d);let _0x3469b9='',_0x4c54f3='';for(let _0x47fe36=0x0,_0x8f2d36,_0x4c4946,_0x50bba7=0x0;_0x4c4946=_0x21eb81[_0x564364(0x164)](_0x50bba7++);~_0x4c4946&&(_0x8f2d36=_0x47fe36%0x4?_0x8f2d36*0x40+_0x4c4946:_0x4c4946,_0x47fe36++%0x4)?_0x3469b9+=String[_0x564364(0x13e)+'de'](0xff&_0x8f2d36>>(-0x2*_0x47fe36&0x6)):0x0){_0x4c4946=_0x45d259[_0x564364(0x134)](_0x4c4946);}for(let _0x220428=0x0,_0xac76d=_0x3469b9[_0x564364(0x12d)];_0x220428<_0xac76d;_0x220428++){_0x4c54f3+='%'+('00'+_0x3469b9['charCodeAt'](_0x220428)[_0x564364(0x13f)](0x10))[_0x564364(0x13c)](-0x2);}return decodeURIComponent(_0x4c54f3);};_0x439e[_0xf0db28(0x16f)]=_0xbbc18c,_0x439e[_0xf0db28(0x161)]={},_0x439e['CcrSdC']=!![];}const _0x50df45=_0x1c94ae[0x0],_0x4cc47f=_0x45e2e8+_0x50df45,_0x6172e6=_0x439e[_0xf0db28(0x161)][_0x4cc47f];return!_0x6172e6?(_0x2e2797=_0x439e['DxhZMo'](_0x2e2797),_0x439e['kHoSmP'][_0x4cc47f]=_0x2e2797):_0x2e2797=_0x6172e6,_0x2e2797;}export function expandBilingualJargon(_0x4bc025){const _0x519034=_0x41f2b5,_0x3fe22a=_0x424c07;if(!_0x4bc025||typeof _0x4bc025!==_0x3fe22a(0x140))return'';let _0x65af56=_0x4bc025[_0x3fe22a(0x137)+'e']();const _0x142ae2=_0x4bc025[_0x3fe22a(0x11f)](/[\s,.\-()\[\]{}!?]+/),_0x14c21d=new Set();for(const _0x584aea of _0x142ae2){const _0x1f62e2=_0x584aea[_0x3fe22a(0x130)]()[_0x519034(0x15e)+'e']();if(JARGON_MAP[_0x1f62e2]){const _0x8f9f59=JARGON_MAP[_0x1f62e2];!_0x4bc025[_0x3fe22a(0x137)+'e']()[_0x3fe22a(0x148)](_0x8f9f59)&&_0x14c21d[_0x519034(0x122)](_0x8f9f59);}}if(_0x14c21d[_0x3fe22a(0x124)]>0x0){const _0x1b611c=Array['from'](_0x14c21d);_0x65af56+=_0x3fe22a(0x11e)+_0x3fe22a(0x14c)+'n\x20Expansio'+_0x519034(0x139)+_0x1b611c[_0x3fe22a(0x128)](',\x20')+']',log(_0x3fe22a(0x14e)+_0x3fe22a(0x127)+_0x3fe22a(0x126)+_0x3fe22a(0x14d)+_0x3fe22a(0x118)+_0x3fe22a(0x14b)+'\x20'+_0x1b611c[_0x3fe22a(0x128)](',\x20'));}return _0x65af56;}export function rankFilesByRecency(_0x55f7db,_0x1fc837){const _0x5bff60=_0x41f2b5,_0x33fd2e=_0x424c07;if(!Array[_0x33fd2e(0x141)](_0x55f7db))return[];return _0x55f7db[_0x5bff60(0x157)](_0x25c39f=>{const _0x534d5d=_0x5bff60,_0x462a57=_0x33fd2e;let _0x2ccccf=_0x25c39f[_0x462a57(0x11a)+_0x462a57(0x143)]||0x0;return _0x1fc837&&_0x25c39f[_0x462a57(0x11b)]&&_0x1fc837[_0x462a57(0x142)](_0x25c39f['path'])&&(_0x2ccccf+=0x5),_0x25c39f[_0x462a57(0x11b)]&&(_0x25c39f[_0x534d5d(0x150)][_0x462a57(0x142)](_0x462a57(0x146)+'on')||_0x25c39f[_0x462a57(0x11b)][_0x462a57(0x142)](_0x462a57(0x132)+_0x462a57(0x139))||_0x25c39f[_0x462a57(0x11b)]['endsWith'](_0x462a57(0x12b)))&&(_0x2ccccf+=1.5),{..._0x25c39f,'boostedScore':_0x2ccccf};})[_0x33fd2e(0x13a)]((_0x39a4b6,_0x3de0df)=>_0x3de0df[_0x5bff60(0x160)+'re']-_0x39a4b6[_0x5bff60(0x160)+'re']);}
+// server/core/context-booster.js
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 SEMANTIC CONTEXT BOOSTER — Phase 46: High-Fidelity Jargon Mapper
+// Enhances keyword matching for bilingual (AR-EN) developer jargon.
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+
+// Dictionary of common Arabic developer jargon transliterated to English technical terms
+const JARGON_MAP = {
+    'كنترولر': 'controller',
+    'كنترولرز': 'controllers',
+    'موديل': 'model',
+    'موديلز': 'models',
+    'راوت': 'route',
+    'راوتس': 'routes',
+    'إيه بي آي': 'api',
+    'اي بي اي': 'api',
+    'داتابيز': 'database',
+    'قاعدة بيانات': 'database',
+    'قواعد بيانات': 'database',
+    'سيرفر': 'server',
+    'باكيند': 'backend',
+    'فرونتيند': 'frontend',
+    'ستيت': 'state',
+    'كومبوننت': 'component',
+    'كومبوننتس': 'components',
+    'هوك': 'hook',
+    'هوكس': 'hooks',
+    'ميدل وير': 'middleware',
+    'ميدلوير': 'middleware',
+    'إكسبريس': 'express',
+    'جاكس': 'ajax',
+    'تيرمنال': 'terminal',
+    'لوج': 'log',
+    'لوجز': 'logs',
+    'فانكشن': 'function',
+    'كلاس': 'class',
+    'ميثود': 'method',
+    'فاريابل': 'variable',
+    'إمبورت': 'import',
+    'أوتش': 'auth',
+    'أوث': 'auth',
+    'توكن': 'token',
+    'تست': 'test',
+    'تستات': 'tests'
+};
+
+/**
+ * Normalizes and expands Arabic-English developer jargon in the user's message.
+ * This ensures that when we run keyword-based semantic searching or matching (Phase 44),
+ * Arabic descriptions of files successfully match the English filenames and terms.
+ * 
+ * @param {string} message - Raw user message (Arabic, English, or mixed)
+ * @returns {string} - Expanded message containing translated terms
+ */
+export function expandBilingualJargon(message) {
+    if (!message || typeof message !== 'string') return '';
+    
+    let expanded = message.toLowerCase();
+    
+    // Check for each known jargon word and append its English equivalent to help keyword indexer
+    const words = message.split(/[\s,.\-()\[\]{}!?]+/);
+    const addedTerms = new Set();
+    
+    for (const word of words) {
+        const cleanWord = word.trim().toLowerCase();
+        if (JARGON_MAP[cleanWord]) {
+            const englishTerm = JARGON_MAP[cleanWord];
+            if (!message.toLowerCase().includes(englishTerm)) {
+                addedTerms.add(englishTerm);
+            }
+        }
+    }
+    
+    if (addedTerms.size > 0) {
+        const termsArray = Array.from(addedTerms);
+        expanded += `\n\n[Jargon Translation Expansion: ${termsArray.join(', ')}]`;
+        log(`[ContextBooster] 🚀 Expanded user query with bilingual terms: ${termsArray.join(', ')}`);
+    }
+    
+    return expanded;
+}
+
+/**
+ * Calculates a recency and relevance weight for workspace files.
+ * Prioritizes active files and recently modified files.
+ * 
+ * @param {Array} files - List of candidate files
+ * @param {string} activeFilePath - Path of the file currently active in VS Code
+ * @returns {Array} - Ranked and scored files
+ */
+export function rankFilesByRecency(files, activeFilePath) {
+    if (!Array.isArray(files)) return [];
+    
+    return files.map(file => {
+        let score = file.relevanceScore || 0;
+        
+        // Boost active file significantly (+5.0 boost)
+        if (activeFilePath && file.path && activeFilePath.endsWith(file.path)) {
+            score += 5.0;
+        }
+        
+        // Boost configuration files slightly (+1.5 boost) if the user is asking about build/setup
+        if (file.path && (file.path.endsWith('package.json') || file.path.endsWith('tsconfig.json') || file.path.endsWith('.env'))) {
+            score += 1.5;
+        }
+        
+        return {
+            ...file,
+            boostedScore: score
+        };
+    }).sort((a, b) => b.boostedScore - a.boostedScore);
+}

@@ -1,1 +1,247 @@
-const _0xe8c185=_0x1ad2;(function(_0x31d3b9,_0x385961){const _0x80e63c=_0x1ad2,_0x550ae0=_0x31d3b9();while(!![]){try{const _0x3ae0e9=-parseInt(_0x80e63c(0xee))/0x1+-parseInt(_0x80e63c(0xab))/0x2+parseInt(_0x80e63c(0x89))/0x3*(-parseInt(_0x80e63c(0x11c))/0x4)+parseInt(_0x80e63c(0x10f))/0x5*(parseInt(_0x80e63c(0xd1))/0x6)+-parseInt(_0x80e63c(0x86))/0x7+parseInt(_0x80e63c(0x113))/0x8*(-parseInt(_0x80e63c(0x8c))/0x9)+parseInt(_0x80e63c(0x102))/0xa;if(_0x3ae0e9===_0x385961)break;else _0x550ae0['push'](_0x550ae0['shift']());}catch(_0x564f71){_0x550ae0['push'](_0x550ae0['shift']());}}}(_0xd4a4,0x1d902));const _0x34c6d6=_0x300b;(function(_0x14486a,_0x1ec485){const _0x4d3f07=_0x1ad2,_0x31fa16=_0x300b,_0x2f8e90=_0x14486a();while(!![]){try{const _0x206079=parseInt(_0x31fa16(0x215))/0x1*(parseInt(_0x31fa16(0x1cf))/0x2)+-parseInt(_0x31fa16(0x1db))/0x3*(parseInt(_0x31fa16(0x22c))/0x4)+parseInt(_0x31fa16(0x23b))/0x5+parseInt(_0x31fa16(0x227))/0x6*(-parseInt(_0x31fa16(0x224))/0x7)+-parseInt(_0x31fa16(0x1d0))/0x8*(-parseInt(_0x31fa16(0x1e8))/0x9)+-parseInt(_0x31fa16(0x1f7))/0xa+parseInt(_0x31fa16(0x204))/0xb*(parseInt(_0x31fa16(0x1ed))/0xc);if(_0x206079===_0x1ec485)break;else _0x2f8e90['push'](_0x2f8e90[_0x4d3f07(0x105)]());}catch(_0x5790ed){_0x2f8e90[_0x4d3f07(0xfe)](_0x2f8e90[_0x4d3f07(0x105)]());}}}(_0x2aae,0xaec3e));import{spawn,execSync}from'child_process';function _0x1ad2(_0x2d7546,_0x1591ab){_0x2d7546=_0x2d7546-0x67;const _0xd4a404=_0xd4a4();let _0x1ad25d=_0xd4a404[_0x2d7546];if(_0x1ad2['vxqWks']===undefined){var _0x3e6a2f=function(_0x3257e){const _0x5727f0='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x5251a0='',_0xdab77b='';for(let _0x53a1f0=0x0,_0x14486a,_0x1ec485,_0x31fa16=0x0;_0x1ec485=_0x3257e['charAt'](_0x31fa16++);~_0x1ec485&&(_0x14486a=_0x53a1f0%0x4?_0x14486a*0x40+_0x1ec485:_0x1ec485,_0x53a1f0++%0x4)?_0x5251a0+=String['fromCharCode'](0xff&_0x14486a>>(-0x2*_0x53a1f0&0x6)):0x0){_0x1ec485=_0x5727f0['indexOf'](_0x1ec485);}for(let _0x2f8e90=0x0,_0x206079=_0x5251a0['length'];_0x2f8e90<_0x206079;_0x2f8e90++){_0xdab77b+='%'+('00'+_0x5251a0['charCodeAt'](_0x2f8e90)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xdab77b);};_0x1ad2['pQHvpp']=_0x3e6a2f,_0x1ad2['iuiPmR']={},_0x1ad2['vxqWks']=!![];}const _0x1234ab=_0xd4a404[0x0],_0x3b383f=_0x2d7546+_0x1234ab,_0x1604ed=_0x1ad2['iuiPmR'][_0x3b383f];return!_0x1604ed?(_0x1ad25d=_0x1ad2['pQHvpp'](_0x1ad25d),_0x1ad2['iuiPmR'][_0x3b383f]=_0x1ad25d):_0x1ad25d=_0x1604ed,_0x1ad25d;}function _0xd4a4(){const _0x9a190c=['q2DmvxPznfvSrW','BxrMnxvmDMLfDG','v1z5rW','B3rIs3OYoxn5DG','nZK2mNvIEMDcsG','qJnQmgLH','zxH0zw5ZAw9UlG','qK1Mmef4EKW','CMvWBgfJzq','kZrkwwjMrwDmma','nvbcrW','qMC5sNL3v1zdmG','ENHQmNP4Avz2Ea','rdnUuW','ENHQrgLVA0fpBW','BdnIwuiYBvzetq','B3r5wM5kytjdmG','BgvUz3rO','ovL5Cq','CKXSCq','Dg9tDhjPBMC','sfzdvW','kZrkwwjMrwHYta','BK95Cq','ENHQrgLH','lY5SB2nHBc9ZAa','wNPTs1Lc','ExDYnwLOAJfctq','qK5UueiYneDczW','AvvbrW','Dtbxr0iYneDdzW','zwqGD2L0AcbJBW','BKHdvW','mti2odm2tMPsBw10','zxjYB3i','CLDVrW','EMDMmhLX','ENHimhP3nvPbDW','ue95mKHsDKC','q0KXwNP4CJbbDW','qxC0vNKYouT6CW','A2XTBM9WCxjZDa','kZrkwwj0ENHYma','B2zM','DLvbzujb','zJbPyq','Bu1UEef1EMHevW','CIbSAxn0zw5PBG','q0LIsKnnDKHezW','ChvZAa','Bxrhww5kCtjUDW','y3DK','rfnKtNHz','nZaXotmWmen1EvbLtW','q012v0jNzKP6Cq','ntbeCq','C2HPzNq','rxnIserJyK9eAa','qwDms3PNDLvRCq','EJnTr3L4yLDczW','BdnUt3L4AKXSmG','zxj2zxiVzxH0zq','icyMigXUic1ZzG','B2rXmM1kztnTtq','C3rKzxjY','CNzLCIaTlwf1Da','ndbiBeXAy0S','ENHiuemZCLP1mW','EMD1rW','C2zYDxvJyLP6Ea','nZaYndHRr2X2Dw4','BM9Uzq','BMrlmw5kEtfTzq','DLLerW','ovPbyq','ovvdvW','BwTKAxiGlxaGFG','AwmWvhLntfv6yW','qwnIvuiYnuXPyW','nte3nM90uMLUtW','rgC5BuiZreXdsW','qMnHvhPjyKPcmG','Dxz3EhL6qujdra','ruzhseLks0XntG','EJj1r21knfz6zW','Eti5s3PZmvP6Ea','muXPyq','nu5dvW','BKHcyq','B2rLlxnLCNzLCG','Be1qwKiYna','qwHYmenKt1zSmG','rgDmvxPzyJjbDW','l21UDc8','qxC1sKjODKT6Ea','qxC1tMLMzJf5DW','yLDcyq','rgC5DerOALbctq','DLLdvW','yvvTyq','vfbcyq','C2vYDMvYidi+lW','ENHQrgLWy0znnq','BLz6yq','ywXOB3n0oG','nwzYtxjA','q00Wr2X4AK1PAa','mxjbmdLiDge','rgCXv3PNtfK','ALn6Cq','wfz5vW','ENHQrgLLzLndtq','ENHPvNKYouT6Ea','B3r6Cuj3tfrbta','Aw5JBhvKzxm','qNDMnwLNnuX6DW','Bg9N','Bxr1wM5AEvDZzG','CIaTCcb+lY5SBW','zxjDiokCHsbwuYbd','nfzSrW','qMC5tG','veTbCq','w2nVzguTC2vYDG','DKTSyq','q2Dmv3PX','ENHQwuiZAq','ENHiuerH','y2HHCKnVzgvbDa','ENHQrgLVA0niCW','AwHUterOCLbctq','mJe0nZm5sMfTvLDh','qND2wKmYzK56Cq','EMD2mMWYntfczW','mJu4q1fbuunj','BxrPwg1Ks1PeDq','rKK4vujNouP5DW','mte3AwfhEfDU','ovLeyq','rhHYtw9H','BuPHm0n1EJzdzW','CuDcCq','AJj6Cq','BwvZC2fNzq','DJjSvW','mtz0mxzIq1C','CLbcrW','ExC1mxL3v0D5Ea','qNnIyNnZyMrbzW','ENHQrgLWy0zntW','zxjDipcFK6yGtgLUAW','rhHYtwX0rW','muH6yq','qxC1tKnzyK1cmG','CM0GlwyGFI8UBa','DKH6yq','EJz3AgjQ','zuD1m3jwq2e','DvrdvW','BNr1ic0TigjHCW','zuD2vW','sfruucbZzxj2zq','y2fSl3nOyxjLlW','Aw5KzxHpzG','yMjcAgPm','qtjmu0jH','CMD2txL4DLneyW','tfv5vW','nde3mdeYAMzICM1P','l1vZzxiVD29YAW','CKHdrW','BKXdrW','teX6yq','EsbYDw5UAw5N','Dg9mB3DLCKnHCW','Aw9U','C29Uidi+l2rLDG','q0LIu0f4BJb6DW','BNnPB25ZicyMia','vwj1BNr1','BfK1u0iYBKHcyW','seHeyq','rgHQuejX','qu05uejh','weT6Cq','EMHPr21JnfDSsG','yMfZAa','lxrLBgvTzxrYEq','Ahr0CdOVl2XVyW','rhCWvhL3s1r5mG','igzHAwXLzdO','CgLWzq','DZjUvNPNDvrdmG','rgDmvhP3otfeyq','seHdrW','zxjDia','ENDXr0rNoeDdmW','C2XPy2u','Dvz5vW','BuPLwg1kq1L6zq','yNn6D2zl','re12wwWYDJrezW'];_0xd4a4=function(){return _0x9a190c;};return _0xd4a4();}import _0x5251a0 from'fs';import _0xdab77b from'os';import _0x53a1f0 from'path';function _0x2aae(){const _0x3b9e8b=_0x1ad2,_0x361ce2=['BNvSBa','zxjDiokCHs'+_0x3b9e8b(0xa7),_0x3b9e8b(0xda),'zxjDiokAOo'+_0x3b9e8b(0xd6),_0x3b9e8b(0x73)+_0x3b9e8b(0xea),_0x3b9e8b(0xd2),_0x3b9e8b(0x112)+_0x3b9e8b(0x91),_0x3b9e8b(0xcc)+'vUCW','C3bHy2u6ia',_0x3b9e8b(0xfb),_0x3b9e8b(0x12e)+'C','Dc93zwXJB2'+_0x3b9e8b(0x123),'l21UDc8',_0x3b9e8b(0x110)+_0x3b9e8b(0xaa),_0x3b9e8b(0x9a),_0x3b9e8b(0x7c),_0x3b9e8b(0x11d)+_0x3b9e8b(0xed),_0x3b9e8b(0xa8),_0x3b9e8b(0x69)+_0x3b9e8b(0xa0),_0x3b9e8b(0x84)+_0x3b9e8b(0xcb),_0x3b9e8b(0x97)+_0x3b9e8b(0xfa),_0x3b9e8b(0xd9)+_0x3b9e8b(0xae),_0x3b9e8b(0x9c)+_0x3b9e8b(0xbb),'AcaTyYaICg'+_0x3b9e8b(0x67),_0x3b9e8b(0x8a)+'Lluxzt',_0x3b9e8b(0xf2)+_0x3b9e8b(0x118),_0x3b9e8b(0x12c)+_0x3b9e8b(0x104),_0x3b9e8b(0x74)+'a','ywWVC2HHCM'+_0x3b9e8b(0xc9),'yMfZAa',_0x3b9e8b(0x121)+_0x3b9e8b(0x93),'CxvHBNr1Bs'+'1HAq',_0x3b9e8b(0x78)+_0x3b9e8b(0x9f),_0x3b9e8b(0xe8)+'5PBG','CMvZB2X2zq',_0x3b9e8b(0x128)+_0x3b9e8b(0x71),_0x3b9e8b(0x122)+'j2zq',_0x3b9e8b(0xb4)+_0x3b9e8b(0xd7),_0x3b9e8b(0xeb)+_0x3b9e8b(0x8d),'zxjDiokeUE'+_0x3b9e8b(0xf7),'Ew5J','zs1Zzxj2zx'+'iVvq','BwLJCM9ZB2'+'z0',_0x3b9e8b(0xd8)+_0x3b9e8b(0xc5),_0x3b9e8b(0xdc)+_0x3b9e8b(0x12f),_0x3b9e8b(0x82),_0x3b9e8b(0xe9)+'LUAW',_0x3b9e8b(0xff)+_0x3b9e8b(0xf3),_0x3b9e8b(0x6d)+_0x3b9e8b(0x7b),'lY9SB2nHBg'+_0x3b9e8b(0xe2),'CMSGtw9Kzx'+'jU',_0x3b9e8b(0x85)+'DZia',_0x3b9e8b(0xd4),'ywXOB3n0oG','jYb+lY5SB2'+_0x3b9e8b(0x125),_0x3b9e8b(0x80),_0x3b9e8b(0x96)+_0x3b9e8b(0x12d),_0x3b9e8b(0xb7)+_0x3b9e8b(0x117),'icyMignWic'+'C',_0x3b9e8b(0x98)+'aGu3rHCG',_0x3b9e8b(0xdd)+'r1ueH0',_0x3b9e8b(0xca)+_0x3b9e8b(0x6c),'y3DK',_0x3b9e8b(0x88)+'WI','ic0TzgLZyw'+_0x3b9e8b(0x70),'B2nHBc9ZAg'+'fYzq','l251BgW7ih'+'jTia',_0x3b9e8b(0xf5)+'1Zzq',_0x3b9e8b(0xfd)+_0x3b9e8b(0x7f),_0x3b9e8b(0xf4)+_0x3b9e8b(0x124),'lwnOyxq',_0x3b9e8b(0x108)+_0x3b9e8b(0xaf),_0x3b9e8b(0xd0)+'e',_0x3b9e8b(0xc4),_0x3b9e8b(0xf1),_0x3b9e8b(0xe5),'BNr1ic0Tig'+'jHCW','D3nSic1Kif'+'vIDq',_0x3b9e8b(0xc3)+_0x3b9e8b(0x116),'zxjDiokDJc'+'btCgf3',_0x3b9e8b(0xb9),'zYbVBIbWB3'+'j0ia','z3mUANnVBG','yxjLl2nVzg'+_0x3b9e8b(0xa1),_0x3b9e8b(0x11b)+'0TCa',_0x3b9e8b(0x8f)+'zJ','C3bHy2vtDg'+_0x3b9e8b(0xdf),_0x3b9e8b(0x8b)+_0x3b9e8b(0xcf),_0x3b9e8b(0x103),_0x3b9e8b(0xa9)+'beyq',_0x3b9e8b(0x10c)+_0x3b9e8b(0x94),_0x3b9e8b(0x6f),'yM90Dg9T',_0x3b9e8b(0x8e),'icHTzw51l2'+_0x3b9e8b(0xe4),_0x3b9e8b(0x127),_0x3b9e8b(0xcd),_0x3b9e8b(0x12b)+'m',_0x3b9e8b(0xba),_0x3b9e8b(0xbc)+_0x3b9e8b(0x130),_0x3b9e8b(0x115)+_0x3b9e8b(0x6e),_0x3b9e8b(0x109)+_0x3b9e8b(0x6a),_0x3b9e8b(0x111),_0x3b9e8b(0x87),_0x3b9e8b(0x76)+_0x3b9e8b(0x90),_0x3b9e8b(0x106)+_0x3b9e8b(0xf0),_0x3b9e8b(0xdb)+_0x3b9e8b(0xe3),_0x3b9e8b(0xc7)+_0x3b9e8b(0xad),'AcaTyYaIBw'+_0x3b9e8b(0x7d),'zxjDiokDJc'+'bgywLS','B2rLihnLDh'+_0x3b9e8b(0x95),_0x3b9e8b(0x129)+_0x3b9e8b(0xa3),'zs1Zzxj2zx'+'iVzq',_0x3b9e8b(0xce)+'O',_0x3b9e8b(0x11e)+_0x3b9e8b(0xe0),_0x3b9e8b(0xc0)+_0x3b9e8b(0xb8),_0x3b9e8b(0x107),_0x3b9e8b(0x11a)+_0x3b9e8b(0x9b),_0x3b9e8b(0x72)+_0x3b9e8b(0x9e),'CMvHzezPBg'+'vtEq',_0x3b9e8b(0x81)];return _0x2aae=function(){return _0x361ce2;},_0x2aae();}let codeServerProcess=null,isRunning=![];const CODE_SERVER_PORT=0x20fb,IS_WSL=_0x5251a0[_0x34c6d6(0x219)](_0x34c6d6(0x238)+_0xe8c185(0xb2))&&_0x5251a0[_0x34c6d6(0x20a)+'nc'](_0x34c6d6(0x238)+_0xe8c185(0xb2),_0x34c6d6(0x1f0))[_0x34c6d6(0x21c)+'e']()[_0x34c6d6(0x1f4)](_0x34c6d6(0x236));function runWsl(_0x4715c7){const _0x30cc9d=_0x34c6d6;if(IS_WSL)return _0x4715c7;return'wsl\x20-d\x20Ubu'+_0x30cc9d(0x1df)+'h\x20-c\x20\x22'+_0x4715c7[_0x30cc9d(0x1eb)](/"/g,'\x5c\x22')+'\x22';}const VSCODE_SETTINGS=JSON['stringify']({'window.menuBarVisibility':'hidden','window.titleBarStyle':_0x34c6d6(0x1c7),'workbench.startupEditor':_0xe8c185(0x114),'workbench.tips.enabled':![],'workbench.welcomePage.walkthroughs.openOnInstall':![],'chat.commandCenter.enabled':![],'chat.editor.fontFamily':'','github.copilot.enable':{'*':![]},'workbench.secondarySideBar.visible':![],'workbench.secondarySideBar.defaultOpen':![],'workbench.layoutControl.enabled':![],'workbench.activityBar.location':'side','workbench.colorTheme':_0x34c6d6(0x1ec)+_0x34c6d6(0x23e),'editor.minimap.enabled':!![],'breadcrumbs.enabled':!![],'telemetry.telemetryLevel':_0xe8c185(0xf8),'update.mode':'none','extensions.ignoreRecommendations':!![],'workbench.panel.defaultLocation':_0x34c6d6(0x1ef)},null,0x2);function applyVSCodeSettings(){const _0x490aeb=_0xe8c185,_0x369ab6=_0x34c6d6;try{const _0x47b9b6=_0x53a1f0[_0x369ab6(0x1f5)](_0xdab77b[_0x369ab6(0x1ee)](),'code-serve'+_0x369ab6(0x1d8)+_0x369ab6(0x1f2));_0x5251a0['writeFileS'+_0x369ab6(0x234)](_0x47b9b6,VSCODE_SETTINGS,_0x369ab6(0x21a));const _0x4af51a=_0x47b9b6[_0x369ab6(0x1eb)](/\\\\/g,'/')[_0x369ab6(0x1eb)](/^([A-Za-z]):/,(_0x38c550,_0x469c8c)=>_0x369ab6(0x218)+_0x469c8c[_0x490aeb(0xb1)+'e']());execSync(runWsl(_0x490aeb(0x119)+_0x369ab6(0x1cc)+_0x369ab6(0x1e6)+_0x369ab6(0x221)+_0x369ab6(0x1cd)+_0x4af51a+(_0x369ab6(0x1c9)+_0x369ab6(0x1f8)+_0x369ab6(0x235)+'ser/settin'+_0x369ab6(0x1e5))),{'stdio':_0x490aeb(0xc2),'timeout':0x1388}),console[_0x490aeb(0x77)](_0x490aeb(0x7e)+_0x490aeb(0x7a)+_0x369ab6(0x201)+_0x369ab6(0x1da)+_0x369ab6(0x1f1)+_0x369ab6(0x217)+_0x369ab6(0x207));}catch(_0x4691f6){try{execSync(_0x369ab6(0x1e0)+_0x369ab6(0x1df)+_0x369ab6(0x1ff)+_0x490aeb(0x79)+_0x490aeb(0xa5)+_0x369ab6(0x230)+'r/User\x22',{'stdio':_0x369ab6(0x1ca),'timeout':0xbb8}),console[_0x490aeb(0x77)](_0x490aeb(0x7e)+_0x369ab6(0x233)+_0x369ab6(0x222)+_0x369ab6(0x1d7)+_0x369ab6(0x1c6)+_0x369ab6(0x1fb)+_0x369ab6(0x1cb)+'y');}catch{}}}async function isAlreadyRunning(){const _0x575974=_0xe8c185,_0x44263e=_0x34c6d6;try{return await fetch(_0x575974(0xbf)+_0x575974(0x6b)+CODE_SERVER_PORT,{'signal':AbortSignal[_0x44263e(0x1dc)](0x7d0)}),!![];}catch{return![];}}function _0x300b(_0x2766bf,_0x3455a7){const _0x58f966=_0xe8c185;_0x2766bf=_0x2766bf-0x1c6;const _0x327448=_0x2aae();let _0x90cc8a=_0x327448[_0x2766bf];if(_0x300b['vUAeBA']===undefined){var _0x2775aa=function(_0x4575b2){const _0xae253=_0x1ad2,_0x58666f='abcdefghij'+_0xae253(0xf6)+_0xae253(0x11f)+_0xae253(0x120)+'OPQRSTUVWX'+'YZ01234567'+'89+/=';let _0x2548c1='',_0x5b9063='';for(let _0x102333=0x0,_0x3c9e4e,_0x3f2c19,_0x16783c=0x0;_0x3f2c19=_0x4575b2['charAt'](_0x16783c++);~_0x3f2c19&&(_0x3c9e4e=_0x102333%0x4?_0x3c9e4e*0x40+_0x3f2c19:_0x3f2c19,_0x102333++%0x4)?_0x2548c1+=String['fromCharCo'+'de'](0xff&_0x3c9e4e>>(-0x2*_0x102333&0x6)):0x0){_0x3f2c19=_0x58666f[_0xae253(0xa6)](_0x3f2c19);}for(let _0x1f299f=0x0,_0x5d694e=_0x2548c1[_0xae253(0xde)];_0x1f299f<_0x5d694e;_0x1f299f++){_0x5b9063+='%'+('00'+_0x2548c1[_0xae253(0x83)](_0x1f299f)[_0xae253(0xe1)](0x10))[_0xae253(0xc8)](-0x2);}return decodeURIComponent(_0x5b9063);};_0x300b[_0x58f966(0xe7)]=_0x2775aa,_0x300b[_0x58f966(0x101)]={},_0x300b[_0x58f966(0xf9)]=!![];}const _0x15e8ff=_0x327448[0x0],_0x30df71=_0x2766bf+_0x15e8ff,_0x493f0b=_0x300b['DSdNxY'][_0x30df71];return!_0x493f0b?(_0x90cc8a=_0x300b[_0x58f966(0xe7)](_0x90cc8a),_0x300b[_0x58f966(0x101)][_0x30df71]=_0x90cc8a):_0x90cc8a=_0x493f0b,_0x90cc8a;}export async function startCodeServer(_0x236401){const _0x1a2a1a=_0xe8c185,_0x25c590=_0x34c6d6;if(isRunning)return console['log'](_0x1a2a1a(0x7e)+_0x25c590(0x209)+_0x1a2a1a(0xb0)),{'success':!![],'port':CODE_SERVER_PORT};if(await isAlreadyRunning())return console[_0x25c590(0x21b)](_0x25c590(0x1e1)+_0x25c590(0x20d)+_0x25c590(0x22d)+_0x25c590(0x1e4)+CODE_SERVER_PORT),isRunning=!![],{'success':!![],'port':CODE_SERVER_PORT};applyVSCodeSettings();try{console['log'](_0x25c590(0x1e1)+_0x25c590(0x1ce)+_0x25c590(0x202)+_0x25c590(0x232)+'\x20'+CODE_SERVER_PORT+'...');let _0x5897f3='';if(_0x236401)_0x5897f3=_0x236401[_0x25c590(0x1eb)](/\\/g,'/')[_0x25c590(0x1eb)](/^([A-Za-z]):/,(_0x1a2a0a,_0x223fe4)=>_0x25c590(0x218)+_0x223fe4[_0x25c590(0x21c)+'e']());else{const _0x2b5d54=process[_0x25c590(0x1d1)]();_0x5897f3=_0x2b5d54[_0x25c590(0x1eb)](/\\/g,'/')[_0x25c590(0x1eb)](/^([A-Za-z]):/,(_0x5998f3,_0x365cb8)=>_0x1a2a1a(0x12a)+_0x365cb8[_0x25c590(0x21c)+'e']());}console[_0x25c590(0x21b)](_0x25c590(0x1e1)+'er]\x20📂\x20Work'+_0x25c590(0x214)+_0x5897f3);try{execSync(runWsl(_0x1a2a1a(0x9d)+_0x25c590(0x1d4)+'/code-serv'+_0x25c590(0x210)+_0x1a2a1a(0xb3)+_0x25c590(0x1d5)+'-rf\x20~/.loc'+_0x25c590(0x228)+_0x1a2a1a(0x126)+_0x1a2a1a(0xac)+_0x25c590(0x1e9)+_0x25c590(0x22a)+_0x25c590(0x20c)),{'stdio':_0x25c590(0x1ca),'timeout':0x1388});}catch{}const _0x259572=_0x53a1f0[_0x25c590(0x22e)](process[_0x1a2a1a(0x100)](),_0x25c590(0x225),_0x25c590(0x22b)+_0x25c590(0x1d9)),_0x11746b=_0x259572[_0x25c590(0x1eb)](/\\/g,'/')[_0x1a2a1a(0xd5)](/^([A-Za-z]):/,(_0x152d8f,_0x537d87)=>_0x25c590(0x218)+_0x537d87[_0x1a2a1a(0xb1)+'e']());try{console[_0x1a2a1a(0x77)](_0x25c590(0x1e1)+_0x1a2a1a(0x99)+_0x25c590(0x226)+_0x25c590(0x220)+_0x1a2a1a(0xd3)+'..'),execSync(runWsl(_0x1a2a1a(0x119)+_0x1a2a1a(0xe6)+_0x25c590(0x1e6)+_0x1a2a1a(0x10a)+_0x1a2a1a(0xb5)+_0x25c590(0x23c)+_0x25c590(0x237)+'e/code-ser'+_0x25c590(0x213)+'ions/quant'+_0x25c590(0x206)+_0x1a2a1a(0x10b)+'\x20\x27'+_0x11746b+(_0x25c590(0x1c9)+_0x25c590(0x1f8)+_0x25c590(0x203)+'xtensions/'+_0x25c590(0x22b)+_0x25c590(0x1d9))),{'stdio':_0x25c590(0x1ca),'timeout':0x2710}),console[_0x25c590(0x21b)](_0x1a2a1a(0x7e)+'er]\x20✅\x20Exte'+_0x25c590(0x23a)+'ed');}catch(_0xd193b4){console[_0x25c590(0x21b)](_0x25c590(0x1e1)+_0x25c590(0x1fd)+_0x25c590(0x23a)+_0x1a2a1a(0xc1),_0xd193b4[_0x25c590(0x1fa)]);}const _0x2face6=_0x25c590(0x1ea)+_0x25c590(0x1d6)+_0x1a2a1a(0x10e)+_0x25c590(0x1e7)+_0x25c590(0x211)+CODE_SERVER_PORT+(_0x25c590(0x1d3)+_0x1a2a1a(0xbe)+_0x25c590(0x208)+_0x25c590(0x1f6)+':')+CODE_SERVER_PORT+'\x20\x22'+_0x5897f3+'\x22';return IS_WSL?codeServerProcess=spawn(_0x1a2a1a(0xbd),['-c',_0x2face6],{'stdio':[_0x25c590(0x1ca),_0x25c590(0x1ca),_0x25c590(0x1ca)]}):codeServerProcess=spawn(_0x25c590(0x20e),['-d',_0x1a2a1a(0xb6),'--',_0x25c590(0x229),'-c',_0x2face6],{'stdio':[_0x1a2a1a(0xc2),'pipe',_0x1a2a1a(0xc2)],'windowsHide':!![]}),codeServerProcess['stdout']['on'](_0x25c590(0x1dd),_0x50cdec=>{const _0x368b4b=_0x1a2a1a,_0x420716=_0x25c590,_0x1ae2f9=_0x50cdec[_0x368b4b(0xe1)]()['trim']();if(_0x1ae2f9)console[_0x368b4b(0x77)](_0x420716(0x1e1)+_0x368b4b(0xc6)+_0x1ae2f9);_0x1ae2f9[_0x420716(0x1f4)](_0x368b4b(0xa4)+_0x420716(0x231)+'g')&&(isRunning=!![],console[_0x420716(0x21b)](_0x420716(0x1e1)+_0x420716(0x21f)+_0x420716(0x1fc)+_0x420716(0x23d)+'t:'+CODE_SERVER_PORT));}),codeServerProcess[_0x1a2a1a(0x10d)]['on'](_0x25c590(0x1dd),_0x11ded8=>{const _0x2f2ec5=_0x1a2a1a,_0x547636=_0x25c590,_0x2f9066=_0x11ded8[_0x547636(0x216)]()[_0x547636(0x1e3)]();if(_0x2f9066)console[_0x547636(0x21b)](_0x547636(0x1e1)+_0x547636(0x1de)+_0x2f9066);_0x2f9066[_0x2f2ec5(0x75)](_0x547636(0x212)+_0x2f2ec5(0xfc)+'g')&&(isRunning=!![],console[_0x2f2ec5(0x77)](_0x547636(0x1e1)+_0x547636(0x21f)+_0x547636(0x1fc)+_0x547636(0x23d)+'t:'+CODE_SERVER_PORT));}),codeServerProcess['on'](_0x25c590(0x20b),_0x5b7d27=>{const _0x9f1c21=_0x1a2a1a,_0x4a7e62=_0x25c590;console[_0x9f1c21(0xef)](_0x4a7e62(0x1e1)+_0x4a7e62(0x1e2)+'n\x20error:',_0x5b7d27[_0x4a7e62(0x1fa)]),isRunning=![];}),codeServerProcess['on'](_0x25c590(0x239),_0xdd5939=>{const _0x201350=_0x1a2a1a,_0x1708ca=_0x25c590;console[_0x201350(0x77)](_0x1708ca(0x1e1)+_0x1708ca(0x20f)+_0x201350(0xec)+_0x1708ca(0x1f9)+_0xdd5939),isRunning=![],codeServerProcess=null;}),isRunning=!![],{'success':!![],'port':CODE_SERVER_PORT};}catch(_0x19db8e){return console[_0x1a2a1a(0xef)]('[code-serv'+_0x25c590(0x200)+_0x25c590(0x1fe)+'t:',_0x19db8e[_0x1a2a1a(0x92)]),{'success':![],'error':_0x19db8e[_0x25c590(0x1fa)]};}}export function stopCodeServer(){const _0x4b4069=_0xe8c185,_0x425c9b=_0x34c6d6;codeServerProcess&&(console[_0x425c9b(0x21b)](_0x4b4069(0x7e)+_0x425c9b(0x21e)+_0x425c9b(0x1f3)),codeServerProcess[_0x425c9b(0x21d)](),codeServerProcess=null,isRunning=![]);try{execSync(_0x425c9b(0x1e0)+_0x4b4069(0xa2)+_0x425c9b(0x223)+_0x425c9b(0x205)+_0x4b4069(0x68)+_0x425c9b(0x1d2),{'stdio':_0x425c9b(0x1ca)});}catch{}}export function getCodeServerStatus(){const _0x15ac9c=_0x34c6d6;return{'running':isRunning,'port':CODE_SERVER_PORT,'url':_0x15ac9c(0x22f)+_0x15ac9c(0x1c8)+CODE_SERVER_PORT,'pid':codeServerProcess?.['pid']||null};}export function openFolder(_0x13eb72){return stopCodeServer(),startCodeServer(_0x13eb72);}export default{'startCodeServer':startCodeServer,'stopCodeServer':stopCodeServer,'getCodeServerStatus':getCodeServerStatus,'openFolder':openFolder};
+// server/services/codeServerLauncher.js
+// ═══════════════════════════════════════════════════════════════
+// 🚀 Code-Server Launcher — VS Code via WSL
+// Auto-starts code-server inside WSL Ubuntu on port 8443
+// Writes VS Code settings to disable chat/welcome on startup
+// ═══════════════════════════════════════════════════════════════
+
+import { spawn, execSync } from 'child_process';
+import fs from 'fs';
+import os from 'os';
+import path from 'path';
+
+let codeServerProcess = null;
+let isRunning = false;
+const CODE_SERVER_PORT = 8443;
+const IS_WSL = fs.existsSync('/proc/version') && fs.readFileSync('/proc/version', 'utf8').toLowerCase().includes('microsoft');
+
+function runWsl(cmd) {
+    if (IS_WSL) return cmd; // Already in WSL, run directly
+    return `wsl -d Ubuntu -- bash -c "${cmd.replace(/"/g, '\\"')}"`;
+}
+
+// VS Code settings to inject: strips VS Code down to pure editor
+const VSCODE_SETTINGS = JSON.stringify({
+    // Hide menu bar (File/Edit/View...) — our TitleBar replaces it
+    "window.menuBarVisibility": "hidden",
+    "window.titleBarStyle": "native",
+    // No welcome / startup noise
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false,
+    "workbench.welcomePage.walkthroughs.openOnInstall": false,
+    // Hide chat / copilot / secondary sidebar completely
+    "chat.commandCenter.enabled": false,
+    "chat.editor.fontFamily": "",
+    "github.copilot.enable": { "*": false },
+    "workbench.secondarySideBar.visible": false,
+    "workbench.secondarySideBar.defaultOpen": false,
+    // Hide layout controls (the extra buttons top-right)
+    "workbench.layoutControl.enabled": false,
+    // Activity bar: keep left side only (explorer, search, git)
+    "workbench.activityBar.location": "side",
+    // Theme & editor
+    "workbench.colorTheme": "Default Dark Modern",
+    "editor.minimap.enabled": true,
+    "breadcrumbs.enabled": true,
+    // Telemetry & updates off
+    "telemetry.telemetryLevel": "off",
+    "update.mode": "none",
+    "extensions.ignoreRecommendations": true,
+    // Panel at bottom (terminal, output, problems)
+    "workbench.panel.defaultLocation": "bottom"
+}, null, 2);
+
+/**
+ * Write VS Code settings into WSL to strip down the UI
+ */
+function applyVSCodeSettings() {
+    try {
+        // Write settings to a temp file in Windows, then copy to WSL
+        const tempPath = path.join(os.tmpdir(), 'code-server-settings.json');
+        fs.writeFileSync(tempPath, VSCODE_SETTINGS, 'utf-8');
+
+        // Convert temp path to WSL path
+        const wslTempPath = tempPath.replace(/\\\\/g, '/').replace(/^([A-Za-z]):/, (_, d) => `/mnt/${d.toLowerCase()}`);
+
+        execSync(
+            runWsl(`mkdir -p ~/.local/share/code-server/User && cp '${wslTempPath}' ~/.local/share/code-server/User/settings.json`),
+            { stdio: 'pipe', timeout: 5000 }
+        );
+        console.log('[code-server] ✅ VS Code settings applied (menu/chat/welcome hidden)');
+    } catch (err) {
+        // Fallback: try direct heredoc
+        try {
+            execSync(
+                `wsl -d Ubuntu -- bash -c "mkdir -p ~/.local/share/code-server/User"`,
+                { stdio: 'pipe', timeout: 3000 }
+            );
+            console.log('[code-server] ℹ️ Settings folder created, settings may need manual apply');
+        } catch { /* ignore */ }
+    }
+}
+
+
+/**
+ * Check if code-server is already running on the port
+ */
+async function isAlreadyRunning() {
+    try {
+        await fetch(`http://localhost:${CODE_SERVER_PORT}`, { signal: AbortSignal.timeout(2000) });
+        return true;
+    } catch {
+        return false;
+    }
+}
+
+/**
+ * Start code-server via WSL
+ */
+export async function startCodeServer(workspacePath) {
+    if (isRunning) {
+        console.log('[code-server] Already running');
+        return { success: true, port: CODE_SERVER_PORT };
+    }
+
+    // Check if already running (maybe from a previous session)
+    if (await isAlreadyRunning()) {
+        console.log('[code-server] ✅ Already running on port ' + CODE_SERVER_PORT);
+        isRunning = true;
+        return { success: true, port: CODE_SERVER_PORT };
+    }
+
+    // Apply VS Code settings silently
+    applyVSCodeSettings();
+
+    try {
+        console.log(`[code-server] 🚀 Starting via WSL on port ${CODE_SERVER_PORT}...`);
+
+        // Convert Windows path to WSL path
+        let wslWorkspace = '';
+        if (workspacePath) {
+            wslWorkspace = workspacePath
+                .replace(/\\/g, '/')
+                .replace(/^([A-Za-z]):/, (_, d) => `/mnt/${d.toLowerCase()}`);
+        } else {
+            const cwd = process.cwd();
+            wslWorkspace = cwd
+                .replace(/\\/g, '/')
+                .replace(/^([A-Za-z]):/, (_, d) => `/mnt/${d.toLowerCase()}`);
+        }
+
+        console.log(`[code-server] 📂 Workspace: ${wslWorkspace}`);
+
+        // Clear cached workspace state (prevents Windows path from persisting)
+        try {
+            execSync(
+                runWsl(`rm -f ~/.local/share/code-server/coder.json 2>/dev/null; rm -rf ~/.local/share/code-server/User/workspaceStorage 2>/dev/null`),
+                { stdio: 'pipe', timeout: 5000 }
+            );
+        } catch { /* ignore */ }
+
+        // Install our custom extension via symlink
+        const extensionDir = path.resolve(process.cwd(), 'extensions', 'quantum-ai-chat');
+        const wslExtDir = extensionDir.replace(/\\/g, '/').replace(/^([A-Za-z]):/, (_, d) => `/mnt/${d.toLowerCase()}`);
+
+        try {
+            console.log('[code-server] 📦 Linking Quantum AI Chat extension...');
+            execSync(
+                runWsl(`mkdir -p ~/.local/share/code-server/extensions && rm -rf ~/.local/share/code-server/extensions/quantum-ai-chat && ln -sf '${wslExtDir}' ~/.local/share/code-server/extensions/quantum-ai-chat`),
+                { stdio: 'pipe', timeout: 10000 }
+            );
+            console.log('[code-server] ✅ Extension linked');
+        } catch (err) {
+            console.log('[code-server] ⚠️ Extension link failed:', err.message);
+        }
+
+        const cmd = `~/.local/bin/code-server --auth none --port ${CODE_SERVER_PORT} --disable-telemetry --bind-addr 0.0.0.0:${CODE_SERVER_PORT} "${wslWorkspace}"`;
+
+        if (IS_WSL) {
+            codeServerProcess = spawn('bash', ['-c', cmd], {
+                stdio: ['pipe', 'pipe', 'pipe']
+            });
+        } else {
+            codeServerProcess = spawn('wsl', ['-d', 'Ubuntu', '--', 'bash', '-c', cmd], {
+                stdio: ['pipe', 'pipe', 'pipe'],
+                windowsHide: true,
+            });
+        }
+
+        codeServerProcess.stdout.on('data', (data) => {
+            const msg = data.toString().trim();
+            if (msg) console.log(`[code-server] ${msg}`);
+            if (msg.includes('HTTP server listening')) {
+                isRunning = true;
+                console.log(`[code-server] ✅ Ready at http://localhost:${CODE_SERVER_PORT}`);
+            }
+        });
+
+        codeServerProcess.stderr.on('data', (data) => {
+            const msg = data.toString().trim();
+            if (msg) console.log(`[code-server] ${msg}`);
+            if (msg.includes('HTTP server listening')) {
+                isRunning = true;
+                console.log(`[code-server] ✅ Ready at http://localhost:${CODE_SERVER_PORT}`);
+            }
+        });
+
+        codeServerProcess.on('error', (err) => {
+            console.error('[code-server] ❌ Spawn error:', err.message);
+            isRunning = false;
+        });
+
+        codeServerProcess.on('exit', (code) => {
+            console.log(`[code-server] ⚠️ Exited with code ${code}`);
+            isRunning = false;
+            codeServerProcess = null;
+        });
+
+        isRunning = true;
+        return { success: true, port: CODE_SERVER_PORT };
+
+    } catch (err) {
+        console.error('[code-server] ❌ Failed to start:', err.message);
+        return { success: false, error: err.message };
+    }
+}
+
+/**
+ * Stop code-server
+ */
+export function stopCodeServer() {
+    if (codeServerProcess) {
+        console.log('[code-server] 🛑 Stopping...');
+        codeServerProcess.kill();
+        codeServerProcess = null;
+        isRunning = false;
+    }
+    try {
+        execSync('wsl -d Ubuntu -- bash -c "pkill -f code-server 2>/dev/null"', { stdio: 'pipe' });
+    } catch { /* ignore */ }
+}
+
+/**
+ * Get status
+ */
+export function getCodeServerStatus() {
+    return {
+        running: isRunning,
+        port: CODE_SERVER_PORT,
+        url: `http://localhost:${CODE_SERVER_PORT}`,
+        pid: codeServerProcess?.pid || null,
+    };
+}
+
+/**
+ * Open a specific folder in code-server
+ */
+export function openFolder(folderPath) {
+    stopCodeServer();
+    return startCodeServer(folderPath);
+}
+
+export default {
+    startCodeServer,
+    stopCodeServer,
+    getCodeServerStatus,
+    openFolder,
+};

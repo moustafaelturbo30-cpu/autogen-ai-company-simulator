@@ -1,1 +1,306 @@
-const _0x3fe3e3=_0x2e19;(function(_0x5d6aef,_0x39dabf){const _0x5db567=_0x2e19,_0x2ff4f6=_0x5d6aef();while(!![]){try{const _0x30eb1b=-parseInt(_0x5db567(0x1a0))/0x1*(-parseInt(_0x5db567(0x1e5))/0x2)+-parseInt(_0x5db567(0x251))/0x3*(parseInt(_0x5db567(0x18d))/0x4)+-parseInt(_0x5db567(0x1e7))/0x5*(-parseInt(_0x5db567(0x261))/0x6)+-parseInt(_0x5db567(0x20e))/0x7+-parseInt(_0x5db567(0x1b1))/0x8+-parseInt(_0x5db567(0x1ac))/0x9*(-parseInt(_0x5db567(0x18a))/0xa)+parseInt(_0x5db567(0x276))/0xb;if(_0x30eb1b===_0x39dabf)break;else _0x2ff4f6['push'](_0x2ff4f6['shift']());}catch(_0xbf2538){_0x2ff4f6['push'](_0x2ff4f6['shift']());}}}(_0x3e1d,0x31463));const _0x1362cd=_0x5d75;(function(_0x491c1a,_0x2c07b9){const _0x13fab1=_0x2e19,_0x1c870b=_0x5d75,_0x119abd=_0x491c1a();while(!![]){try{const _0x4f730a=parseInt(_0x1c870b(0xd2))/0x1*(-parseInt(_0x1c870b(0xbb))/0x2)+parseInt(_0x1c870b(0xe2))/0x3*(-parseInt(_0x1c870b(0xd9))/0x4)+parseInt(_0x1c870b(0xe4))/0x5*(-parseInt(_0x1c870b(0x8c))/0x6)+-parseInt(_0x1c870b(0x9b))/0x7+-parseInt(_0x1c870b(0x7b))/0x8+parseInt(_0x1c870b(0x85))/0x9*(-parseInt(_0x1c870b(0xaa))/0xa)+parseInt(_0x1c870b(0xc5))/0xb*(parseInt(_0x1c870b(0x8d))/0xc);if(_0x4f730a===_0x2c07b9)break;else _0x119abd[_0x13fab1(0x21c)](_0x119abd[_0x13fab1(0x1b8)]());}catch(_0x6115a8){_0x119abd[_0x13fab1(0x21c)](_0x119abd['shift']());}}}(_0x21eb,0xa3a1a));function _0x3e1d(){const _0x69db1f=['BK9py0PQ','BvPUu3vmsfbdmW','Dtj2sennBK96DW','AxjLy3rVCNKU','B0LHsxP4sfDcmW','q2y5wNP3zLL5mG','Be1euerH','B0LHsufNzLv6zW','CMvSyxrPDMu','EtSGDxnLignVza','ExHYtW','AvnPyq','DLvdvW','mtm1rNfiBu5d','CLzcvW','ovL1DMjI','CMDbCq','DLv6y2e','EKXdrW','CuD5Cq','qND2wKmYzK56Cq','yuLdyq','qxC1s0f3nu5PzW','BLL5vW','BKX1yq','CuDPrW','AJbSrW','BguGCgf0AhmGyq','CgHYvKiYwez5mG','mZbqveDUr1u','EdnUthL4AKPbzq','ExHYt2Lkt0DPtG','Eu05vKjNDKHcrW','AuDdrW','rwnIv3L4CJb6Ea','zwjHC2vFC2vHCG','AwHYtennmeDcmW','ExDUwuiZBLPPzW','qxDytenzna','B3r1mM90Btbfzq','ELLItuf4ALPeyW','ywjJzgvMz2HPAG','B0LImenoDKXPAa','CJb6Cq','igfZigeGCMvNzq','qxHUzuf4AKX5mW','EJnQtenMovP6DW','rgD2wKrH','qxHUz0f3nvbezW','ALvSrW','mteYntm1nvDeDMDMzG','Aw5JBhvKzxm','yKHdrW','CJf5Cq','rfL6Cq','AKX6vW','BgnHswTjntbdmW','qJn1r0eYnvzewq','qK1MvhPX','zLP6Cq','BMfTzq','y0zlu0jY','v0DcvW','qwnIvuiZCuD6tq','zLncyq','qNDMna','AwnQuemXAKX6mG','EJfcrW','BMqGBgLUzsbUDq','weX1vW','swyGDhj1zsWGAq','q2DMmerNDLLcsq','yLP6Cq','mZeWtw5ry3vR','Dxz3EhL6qujdra','AwHIserOCKXdtq','mtC2mdrXD2TXEhe','phrVB2XFy2fSBa','y1vRDuDVA3vhyq','AwC1sej3DtLPtq','yLbcrW','DJrPrW','CJfcyq','qKzpBwLt','yLnbCq','CuDdrW','AJvPyq','AwHUthL4AKPbyW','yKHeyq','Cgf0Aa','qMvZDcbMB3iGzG','qJi5mgLJAvvPsq','AuDdyq','qZj2vxPMBNrYCq','uMv0DxjUCYbTyq','oda0odLeuxzmwxG','AuDgCq','yLL6Cq','DLDSrW','DMDitgLOBKX5Ea','C2vUzfntrq','AwC5murOBLb6zW','AwvYthPnzJfcAa','qNDmvq','DNHUtgLOre96DW','qxHUC3P3reXfyq','tLnurufeig9Mia','nJeXmtLtv0nPsMy','C2XPy2u','EKXdvW','Eu1MwKfJyK5dtq','BxrPwM1KztjUDG','mJe3mtaZmK9lyMr3sa','BNHXmem','Etjhr0f3nvPezW','Aw5KzxHpzG','AuLIuenzyLvcmW','igzVCIb2ywD1zq','r0LSyq','C2HPzNq','yxr0zxjUlG','ELbcyq','qK11r0joDLr5tq','ig1VCMuGzxHPCW','A2XTBM9WCxjZDa','BeLIzxP3EKHeDW','DhDmwKmYtfv6wq','oeD1mKHwrdjmvq','AwD6vKr3nuTPzW','y0Dssu1rzfzvAq','EJj2ngLOyKHeAa','AxrPDMu','nvPPyq','rgHYtennnfu','y2HHCKnVzgvbDa','BLD5Cq','DKHdrW','AwrxvKrNovzczG','CxvLCNK','CKPbyq','qxHUz0f3weW','tdbbyq','BMrHmg5Krdn2Ea','qJnPr3Pntfn6CW','DgvZDa','q0LIwxP3reXfyW','EJi1vKnnDuD5mG','Dtj2sennBK9PzW','AwDmvurnzLnbDW','nu5SrW','DgnOicHKzwzHDq','DdiXuerJyJbcwq','CMvHDcbXDwvYEq','AKPbyq','AwDUvKjnBKXdAa','CK1mu3PZyK5czW','AwDMvxPJyLL6DW','y2HHCKf0','xcqM','ig1HDgnOkgvZkq','t1bruLnuvvzxwa','CM4GDg8GzMLUza','AwHtr2LozJf6Ea','wdbVrW','ngrgy2zlEq','odKRlZ0','mJu1oti1D2L5tez4','otfcrW','oeLSyq','DLLdvW','zxmGD2L0AcbMAq','seXdvW','Eti5vurNDJrezq','yJnbCq','neDfCq','qZn2wunnotfctq','ExCXterNDLLSrW','EtjMwNP1tfvdmG','yLPbyq','C3C1mNL3wfb6yW','EtjuwMLVA2fmyW','x3nLyxjJAezPBa','Eu52uejNCq','ELLIu0f3nuXdwq','CLbcrW','yLD5Cq','yxjJAcbHBgWGzG','EdjUvKjNweX5mW','qZnmvhLnovnSyW','zxHLy3v0zq','qZj2sennBK8','EtjithPH','rwDMsKrJyLPeAa','Be01muvOCq','Dtj2sennBK9PAa','rgD2nerJv0DbDW','Au1mvxKYwdf6zW','De04r0j3zJb5mG','ExDetenzv0DcmW','wdvXm3e','qMy5sNL3wfnWrW','BgnHsunNzJbbyW','Bxr1wM90ENn2tG','Bxr2z3f1veLcsW','rdi5wueZBLD5DW','nda5mZq2DNreEuHA','AwD6vKnjyuK','wfbcrW','BdnYvKiYwez5mG','BxrQuemWENbdDW','DLP6Cq','AtzPyq','EK1Mu0mYDuDRzW','y3DK','yLH2D0C','qMD2wG','ouP5Cq','Be01tevOCq','r0LWrW','ChvZAa','qxC1sKjODKT6Ea','yJfdvW','qZnYsenoCLP2mG','BuP1ww50ytr1mG','wvOWmtiZndu2nW','qMD2vxOZCK8','AwHIserNr0DcmW','Etj1vq','qwDMwG','A016mujnBJbbDW','DKH6yq','reP0D2z1CMe','ou1Pyq','EMrpr2Lh','q05Xr0nNzJbbyW','De52vhLnDLLPzW','BKP5m290AvDVzG','zNjVBunOyxjdBW','qwnHsq','Eu1MwNP3nuHcDW','AwD2nhL3BJbPAa','zLL5vW','AM9PBG','AwCXserNBK9PzW','BgvUz3rO','swyGDhj1zsWGDa','q2DMmefH','CLzdrW','qu05uejh','DgnOAw5NigXPBG','rgnIvKnjyLL6DW','ouLPyq','rgDiwMLNzLv6yW','BLPLwg5kzMzftq','ELzdrW','q012wKiYwdj6Cq','qZnYwuf3nu4','DNHUtgLOCK9bEa','qK05s3P2ovrcmG'];_0x3e1d=function(){return _0x69db1f;};return _0x3e1d();}import _0x319549 from'path';function _0x2e19(_0x46f400,_0x31a4cc){_0x46f400=_0x46f400-0x184;const _0x3e1ddb=_0x3e1d();let _0x2e1927=_0x3e1ddb[_0x46f400];if(_0x2e19['haYhPg']===undefined){var _0x5d2f85=function(_0x36211c){const _0x34842c='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x319549='',_0x491c1a='';for(let _0x2c07b9=0x0,_0x1c870b,_0x119abd,_0x4f730a=0x0;_0x119abd=_0x36211c['charAt'](_0x4f730a++);~_0x119abd&&(_0x1c870b=_0x2c07b9%0x4?_0x1c870b*0x40+_0x119abd:_0x119abd,_0x2c07b9++%0x4)?_0x319549+=String['fromCharCode'](0xff&_0x1c870b>>(-0x2*_0x2c07b9&0x6)):0x0){_0x119abd=_0x34842c['indexOf'](_0x119abd);}for(let _0x6115a8=0x0,_0x43724e=_0x319549['length'];_0x6115a8<_0x43724e;_0x6115a8++){_0x491c1a+='%'+('00'+_0x319549['charCodeAt'](_0x6115a8)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x491c1a);};_0x2e19['QOFhTo']=_0x5d2f85,_0x2e19['HMyRpo']={},_0x2e19['haYhPg']=!![];}const _0x1956a4=_0x3e1ddb[0x0],_0x3c78d7=_0x46f400+_0x1956a4,_0x13405c=_0x2e19['HMyRpo'][_0x3c78d7];return!_0x13405c?(_0x2e1927=_0x2e19['QOFhTo'](_0x2e1927),_0x2e19['HMyRpo'][_0x3c78d7]=_0x2e1927):_0x2e1927=_0x13405c,_0x2e1927;}function _0x21eb(){const _0x43ef80=_0x2e19,_0x43724e=[_0x43ef80(0x258),_0x43ef80(0x231)+'rLEa',_0x43ef80(0x26c)+'a',_0x43ef80(0x1ed)+_0x43ef80(0x210),_0x43ef80(0x1fd)+_0x43ef80(0x195),_0x43ef80(0x204)+'1WBW','BcbKAxnJB3'+_0x43ef80(0x256),'igzPBguOCY'+'K6cG','CMvWBgfJzq',_0x43ef80(0x1f8)+_0x43ef80(0x1f3),_0x43ef80(0x285),_0x43ef80(0x22a),_0x43ef80(0x24e),'lYiGFsa8l3'+_0x43ef80(0x252),_0x43ef80(0x274)+'u','Bhq6ia',_0x43ef80(0x207)+'iGzq',_0x43ef80(0x198)+_0x43ef80(0x191),_0x43ef80(0x23d)+_0x43ef80(0x195),'iIbYzxnVBh'+_0x43ef80(0x1ae),'BhrLCIaOzs'+_0x43ef80(0x1d6),_0x43ef80(0x19e),_0x43ef80(0x26e)+'0Gpa','rg8GBM90ih'+_0x43ef80(0x213),_0x43ef80(0x206)+_0x43ef80(0x1ec),'icHKzwzHDw'+_0x43ef80(0x1e4),_0x43ef80(0x1dc)+_0x43ef80(0x23c),_0x43ef80(0x1f4)+_0x43ef80(0x1a2),_0x43ef80(0x22b)+_0x43ef80(0x282),_0x43ef80(0x24b)+_0x43ef80(0x186),_0x43ef80(0x18f)+'O',_0x43ef80(0x242)+'mGsq','rgLYzwn0B3'+_0x43ef80(0x197),_0x43ef80(0x226)+'9UiG',_0x43ef80(0x201)+'jPBG',_0x43ef80(0x22f),_0x43ef80(0x27d)+'bHia',_0x43ef80(0x205)+'vZiG',_0x43ef80(0x1d5)+_0x43ef80(0x25d),_0x43ef80(0x27e),_0x43ef80(0x1bf)+'bVCG',_0x43ef80(0x22d)+'DHCxz2Eq',_0x43ef80(0x18c)+_0x43ef80(0x1c5),_0x43ef80(0x1fc)+_0x43ef80(0x254),_0x43ef80(0x21d)+'m',_0x43ef80(0x22c)+_0x43ef80(0x229),_0x43ef80(0x1ca)+_0x43ef80(0x219),_0x43ef80(0x1e3)+'j5iG',_0x43ef80(0x239),'BMCSigvYCM'+'9Yia','BJOG',_0x43ef80(0x1b0)+'fPB2fQwa','ihnLyxjJAc'+_0x43ef80(0x1ee),_0x43ef80(0x1f2)+_0x43ef80(0x250),_0x43ef80(0x1b3)+_0x43ef80(0x227),_0x43ef80(0x1a8),_0x43ef80(0x23b)+'DLEa',_0x43ef80(0x21f)+_0x43ef80(0x1ce),_0x43ef80(0x26b)+_0x43ef80(0x253),_0x43ef80(0x20b)+_0x43ef80(0x1b2),_0x43ef80(0x203)+_0x43ef80(0x199),'iNnLCNzLCI'+_0x43ef80(0x1e9),_0x43ef80(0x1a6)+'uGDa',_0x43ef80(0x286)+_0x43ef80(0x192),'DgHLihnLyx'+'jJAa',_0x43ef80(0x234)+'jSBW',_0x43ef80(0x273),_0x43ef80(0x264),_0x43ef80(0x1a4)+_0x43ef80(0x1da),'ywDLBNroyw'+'1L',_0x43ef80(0x266)+_0x43ef80(0x275),'DwjTAxqIlc'+_0x43ef80(0x259),_0x43ef80(0x230)+'u','nZq2mtiWmL'+_0x43ef80(0x228),_0x43ef80(0x20f),_0x43ef80(0x215)+'XPDa',_0x43ef80(0x1d8)+_0x43ef80(0x189),_0x43ef80(0x249)+_0x43ef80(0x21b),_0x43ef80(0x1d3)+_0x43ef80(0x27f),_0x43ef80(0x27c)+_0x43ef80(0x1b7),_0x43ef80(0x211)+_0x43ef80(0x284),_0x43ef80(0x223)+_0x43ef80(0x19d),'BgW+','yxjPywjSzs'+_0x43ef80(0x21e),'C3bSAxq',_0x43ef80(0x1f0)+_0x43ef80(0x1f9),_0x43ef80(0x1dd)+'DLEa',_0x43ef80(0x1a7)+'q6ia','ndbIwhbAv2'+'0','ihbYB2PLy3'+_0x43ef80(0x196),_0x43ef80(0x19c)+'KU',_0x43ef80(0x240),_0x43ef80(0x1a9)+_0x43ef80(0x1ef),_0x43ef80(0x248)+_0x43ef80(0x25e),_0x43ef80(0x1c1)+_0x43ef80(0x23f),'zxmUia',_0x43ef80(0x224),_0x43ef80(0x20a)+_0x43ef80(0x214),'ChvZAa',_0x43ef80(0x262)+_0x43ef80(0x1ba),_0x43ef80(0x25a)+_0x43ef80(0x184),'8j+uJIbgB3'+_0x43ef80(0x255),_0x43ef80(0x269)+_0x43ef80(0x1ba),_0x43ef80(0x1d4)+'zVCG',_0x43ef80(0x260)+'fSBa',_0x43ef80(0x212)+'q','ywDLBNrjza',_0x43ef80(0x24a),_0x43ef80(0x200),'DgGGzMLSzs'+_0x43ef80(0x1fa),_0x43ef80(0x222),_0x43ef80(0x271)+_0x43ef80(0x238),'oIaIkI50CY'+_0x43ef80(0x1a1),_0x43ef80(0x1aa),'x2DSB2juB1'+_0x43ef80(0x27b),_0x43ef80(0x1cf)+_0x43ef80(0x217),_0x43ef80(0x268)+_0x43ef80(0x265),_0x43ef80(0x202),'CxvLCNKIih'+_0x43ef80(0x278),_0x43ef80(0x1ff),_0x43ef80(0x21a),_0x43ef80(0x1f1),_0x43ef80(0x241),'CxvLCNK',_0x43ef80(0x1db)+_0x43ef80(0x279),_0x43ef80(0x1c6),_0x43ef80(0x263)+_0x43ef80(0x25b),_0x43ef80(0x188)+'bMAq',_0x43ef80(0x23e)+_0x43ef80(0x208),_0x43ef80(0x243)+_0x43ef80(0x193),_0x43ef80(0x1c2)+_0x43ef80(0x1c0),_0x43ef80(0x1d0)+'b0BW',_0x43ef80(0x1bb)+_0x43ef80(0x1ea),'DxrMltG',_0x43ef80(0x1c3)+'rLCG',_0x43ef80(0x220)+'njwunI','lMnHy2HL',_0x43ef80(0x1f7),'ywDLBNrFC2'+_0x43ef80(0x1c9),_0x43ef80(0x190)+_0x43ef80(0x27a),_0x43ef80(0x1d2)+_0x43ef80(0x1fa),_0x43ef80(0x20d)+_0x43ef80(0x25c),_0x43ef80(0x225),_0x43ef80(0x246)+'q',_0x43ef80(0x245)+'G','AguGD29YA3'+_0x43ef80(0x1c8),_0x43ef80(0x20c)+'4','oIaIve9etY'+_0x43ef80(0x24f),_0x43ef80(0x26a),_0x43ef80(0x1cd),_0x43ef80(0x283)+_0x43ef80(0x1e8),_0x43ef80(0x272)+_0x43ef80(0x232),_0x43ef80(0x1f5)+'a',_0x43ef80(0x237),'rxHHy3qGDg'+'v4Da','zxjHBcbTyx'+_0x43ef80(0x1cc),'B2jQzwn0',_0x43ef80(0x209),_0x43ef80(0x1be)+_0x43ef80(0x1e4),'B3DUihbLCI'+'bTyq',_0x43ef80(0x1af)+_0x43ef80(0x1a3),'zwDLEcbWyx'+_0x43ef80(0x26f),_0x43ef80(0x218),_0x43ef80(0x1b5)+_0x43ef80(0x257)];return _0x21eb=function(){return _0x43724e;},_0x21eb();}import{readdir,readFile,stat}from'fs/promises';import{BaseTool}from'../BaseTool.js';function _0x5d75(_0xc4dc95,_0x481119){const _0x416754=_0x2e19;_0xc4dc95=_0xc4dc95-0x6c;const _0x4509fc=_0x21eb();let _0x40fe59=_0x4509fc[_0xc4dc95];if(_0x5d75['nOOcJj']===undefined){var _0x4f500b=function(_0x8d427d){const _0x258d5a=_0x2e19,_0x1166fe=_0x258d5a(0x26d)+_0x258d5a(0x1bd)+_0x258d5a(0x18b)+'EFGHIJKLMN'+_0x258d5a(0x1e1)+_0x258d5a(0x221)+_0x258d5a(0x1e6);let _0x5a1462='',_0x366bd7='';for(let _0x4f2089=0x0,_0x1c22e2,_0x36e78d,_0xc98651=0x0;_0x36e78d=_0x8d427d[_0x258d5a(0x1de)](_0xc98651++);~_0x36e78d&&(_0x1c22e2=_0x4f2089%0x4?_0x1c22e2*0x40+_0x36e78d:_0x36e78d,_0x4f2089++%0x4)?_0x5a1462+=String[_0x258d5a(0x22e)+'de'](0xff&_0x1c22e2>>(-0x2*_0x4f2089&0x6)):0x0){_0x36e78d=_0x1166fe[_0x258d5a(0x1b4)](_0x36e78d);}for(let _0x594da5=0x0,_0x53a31f=_0x5a1462[_0x258d5a(0x235)];_0x594da5<_0x53a31f;_0x594da5++){_0x366bd7+='%'+('00'+_0x5a1462[_0x258d5a(0x1c7)](_0x594da5)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x366bd7);};_0x5d75[_0x416754(0x281)]=_0x4f500b,_0x5d75[_0x416754(0x194)]={},_0x5d75[_0x416754(0x244)]=!![];}const _0x16e422=_0x4509fc[0x0],_0xadfa85=_0xc4dc95+_0x16e422,_0x103b49=_0x5d75[_0x416754(0x194)][_0xadfa85];return!_0x103b49?(_0x40fe59=_0x5d75[_0x416754(0x281)](_0x40fe59),_0x5d75[_0x416754(0x194)][_0xadfa85]=_0x40fe59):_0x40fe59=_0x103b49,_0x40fe59;}const SKIP_DIRS=new Set([_0x1362cd(0xd3)+'es',_0x1362cd(0xbd),'dist',_0x1362cd(0xdb),_0x1362cd(0xca),_0x1362cd(0xc7),'coverage',_0x1362cd(0xda)]),MAX_MATCH_BLOCKS=0x32,DEFAULT_CONTEXT_LINES=0x2;export class GrepSearchTool extends BaseTool{constructor(){const _0x16f5f1=_0x2e19,_0x5616bb=_0x1362cd;super({'name':_0x5616bb(0xe9)+'h','description':_0x5616bb(0xb9)+_0x5616bb(0xf7)+_0x5616bb(0x8a)+_0x5616bb(0x7c)+_0x5616bb(0xb8)+_0x5616bb(0xb1)+(_0x16f5f1(0x19f)+_0x16f5f1(0x23a)+_0x16f5f1(0x1eb)+_0x16f5f1(0x25f)+_0x16f5f1(0x185)+'mbers.\x20')+(_0x5616bb(0x71)+_0x16f5f1(0x1ab)+_0x5616bb(0xf2)+'\x20')+(_0x16f5f1(0x19b)+_0x5616bb(0xb6)+'ction\x20defi'+'nitions,\x20v'+_0x5616bb(0xa5)+_0x5616bb(0x106)+_0x5616bb(0x74)+'gs.'),'category':_0x5616bb(0xc9),'capability':_0x5616bb(0xec)+_0x5616bb(0xa8)+_0x5616bb(0x86)+_0x5616bb(0xbf)+_0x5616bb(0x108)+_0x5616bb(0xd6)+'.','whenToUse':_0x5616bb(0xae)+_0x5616bb(0x76)+_0x5616bb(0xfa)+'teral\x20stri'+_0x5616bb(0x83)+_0x5616bb(0xfb)+_0x5616bb(0x6e)+_0x5616bb(0xde)+_0x5616bb(0xcf),'whenNotToUse':_0x5616bb(0x10d)+_0x16f5f1(0x1b6)+_0x5616bb(0xce)+_0x5616bb(0xfc)+_0x16f5f1(0x24d)+_0x16f5f1(0x267)+_0x5616bb(0x88)+'.','parameters':{'type':_0x5616bb(0xee),'required':[_0x5616bb(0xcd)],'properties':{'query':{'type':_0x5616bb(0xcc),'description':_0x5616bb(0x96)+_0x5616bb(0xc6)+_0x5616bb(0xf3)+_0x16f5f1(0x1e2)+'.'},'path':{'type':_0x5616bb(0xcc),'description':_0x5616bb(0x72)+_0x5616bb(0xd5)+_0x5616bb(0x107)+_0x5616bb(0x10f)+_0x5616bb(0xab)+_0x5616bb(0xac)},'includes':{'type':_0x5616bb(0xcc),'description':_0x5616bb(0x6c)+_0x5616bb(0xd1)+_0x5616bb(0x10a)+_0x5616bb(0xa1)+'\x20\x22*.js\x22).\x20'+_0x5616bb(0x9e)+_0x16f5f1(0x1fb)+_0x5616bb(0xe6)},'isRegex':{'type':_0x5616bb(0x95),'description':_0x16f5f1(0x236)+_0x16f5f1(0x1d9)+_0x16f5f1(0x270)+_0x5616bb(0x98)+_0x5616bb(0xa9)+_0x5616bb(0x9d)+_0x5616bb(0xed)+').'},'caseInsensitive':{'type':_0x5616bb(0x95),'description':_0x16f5f1(0x187)+_0x5616bb(0xa0)+_0x5616bb(0xf0)+'\x20false.'},'contextLines':{'type':'number','description':_0x5616bb(0x7f)+_0x5616bb(0xa7)+_0x5616bb(0xff)+_0x5616bb(0xf1)+_0x16f5f1(0x1d7)+_0x5616bb(0x105)+DEFAULT_CONTEXT_LINES+').'}}},'examples':[_0x5616bb(0xba)+_0x5616bb(0xdd)+_0x5616bb(0x9f)+_0x5616bb(0x81)+_0x5616bb(0x6f)+_0x5616bb(0x99)+_0x5616bb(0xd0)+_0x5616bb(0x103)+_0x5616bb(0xef),_0x5616bb(0xba)+_0x5616bb(0xdd)+_0x5616bb(0x9f)+_0x5616bb(0x81)+_0x5616bb(0xaf)+_0x5616bb(0x73)+_0x5616bb(0xb3)+_0x5616bb(0x8f)+_0x5616bb(0x91)+_0x5616bb(0x10c)+_0x5616bb(0xa2)+'>',_0x16f5f1(0x18e)+_0x5616bb(0xdd)+_0x5616bb(0x9f)+_0x5616bb(0x81)+_0x5616bb(0xe5)+_0x5616bb(0x77)+_0x5616bb(0xc2)+_0x5616bb(0x80)+_0x5616bb(0xa4)]});}[_0x1362cd(0xc4)+'ex'](_0xec120a){const _0x590072=_0x2e19,_0x47daa6=_0x1362cd,_0x934ca7=_0xec120a[_0x47daa6(0xfe)](/[.+^${}()|[\]\\]/g,_0x590072(0x1df))[_0x47daa6(0xfe)](/\*/g,'.*')[_0x47daa6(0xfe)](/\?/g,'.');return new RegExp('^'+_0x934ca7+'$','i');}async[_0x1362cd(0x7d)+_0x1362cd(0xf4)](_0x30bc7c,_0x204f39,_0x51f3d2){const _0x32c5c8=_0x2e19,_0x3fa2f3=_0x1362cd;let _0x5d0a6c;try{_0x5d0a6c=await readdir(_0x30bc7c,{'withFileTypes':!![]});}catch{return;}for(const _0x409691 of _0x5d0a6c){if(_0x409691[_0x3fa2f3(0xc1)+'y']()){!SKIP_DIRS[_0x3fa2f3(0xe0)](_0x409691[_0x3fa2f3(0x79)])&&await this[_0x3fa2f3(0x7d)+_0x3fa2f3(0xf4)](_0x319549[_0x32c5c8(0x233)](_0x30bc7c,_0x409691[_0x3fa2f3(0x79)]),_0x204f39,_0x51f3d2);continue;}if(!_0x409691[_0x3fa2f3(0xe7)]())continue;if(_0x204f39&&!_0x204f39[_0x3fa2f3(0x94)](_0x409691[_0x3fa2f3(0x79)]))continue;_0x51f3d2[_0x32c5c8(0x21c)](_0x319549[_0x3fa2f3(0x82)](_0x30bc7c,_0x409691[_0x32c5c8(0x280)]));}}async[_0x1362cd(0xb5)+'e'](_0x15a3da,_0x3f9bf9,_0x2eb06a,_0x1e76a0){const _0x31f58b=_0x2e19,_0x47773c=_0x1362cd;let _0xb3459e;try{_0xb3459e=await readFile(_0x15a3da,_0x47773c(0xd7));}catch{return{'blocks':[],'matchCount':0x0};}if(_0xb3459e[_0x31f58b(0x1ad)](0x0,0x200)[_0x47773c(0x7e)]('\x00'))return{'blocks':[],'matchCount':0x0};const _0x4e74d1=_0xb3459e[_0x47773c(0xa6)]('\x0a'),_0x2afe62=_0x319549[_0x31f58b(0x24c)](_0x1e76a0,_0x15a3da),_0x165e91=[];let _0x2efb74=0x0;for(let _0x554ebb=0x0;_0x554ebb<_0x4e74d1[_0x47773c(0xc0)];_0x554ebb++){if(!_0x3f9bf9[_0x31f58b(0x1d1)](_0x4e74d1[_0x554ebb]))continue;_0x2efb74++;const _0x37ad50=Math[_0x47773c(0x100)](0x0,_0x554ebb-_0x2eb06a),_0x469fd7=Math[_0x47773c(0x89)](_0x4e74d1[_0x31f58b(0x235)]-0x1,_0x554ebb+_0x2eb06a),_0xc27530=[];for(let _0x427638=_0x37ad50;_0x427638<=_0x469fd7;_0x427638++){const _0x41f5ab=_0x427638+0x1,_0x438d17=_0x427638===_0x554ebb?':':'-';_0xc27530[_0x47773c(0xb4)](_0x2afe62+':'+_0x41f5ab+_0x438d17+'\x20'+_0x4e74d1[_0x427638]);}_0x165e91[_0x47773c(0xb4)](_0xc27530[_0x47773c(0x82)]('\x0a')),_0x554ebb=_0x469fd7;}return{'blocks':_0x165e91,'matchCount':_0x2efb74};}async[_0x3fe3e3(0x1fe)](_0x1538ee,_0x3c34f5){const _0x4f012d=_0x3fe3e3,_0x3b2298=_0x1362cd;if(!_0x1538ee[_0x3b2298(0xcd)]||typeof _0x1538ee[_0x3b2298(0xcd)]!==_0x3b2298(0xcc))return{'success':![],'output':_0x3b2298(0x7a)+_0x3b2298(0x78)+_0x3b2298(0xc8)+_0x3b2298(0xcb)};const _0x34fa00=_0x3c34f5[_0x3b2298(0xdf)+_0x3b2298(0x102)]||process[_0x4f012d(0x216)](),_0x110922=_0x319549[_0x3b2298(0xad)](_0x34fa00,_0x1538ee[_0x3b2298(0xeb)]||'.');if(!_0x110922[_0x3b2298(0x8b)](_0x34fa00))return{'success':![],'output':_0x3b2298(0x8e)+_0x3b2298(0x75)+_0x1538ee['path']+(_0x3b2298(0x109)+_0x3b2298(0x90)+_0x3b2298(0xe3)+_0x3b2298(0xb2))};const _0x539f40=Math[_0x3b2298(0x100)](0x0,Number[_0x3b2298(0x104)](_0x1538ee['contextLin'+'es'])?_0x1538ee[_0x3b2298(0xf9)+'es']:DEFAULT_CONTEXT_LINES);let _0x26eded;try{const _0x196c49=_0x1538ee[_0x3b2298(0x87)+_0x4f012d(0x1c4)]?'gi':'g';_0x26eded=_0x1538ee[_0x3b2298(0xc3)]?new RegExp(_0x1538ee[_0x4f012d(0x1cb)],_0x196c49):new RegExp(_0x1538ee[_0x4f012d(0x1cb)][_0x3b2298(0xfe)](/[.*+?^${}()|[\]\\]/g,_0x4f012d(0x1df)),_0x196c49);}catch(_0x1bd357){return{'success':![],'output':_0x3b2298(0x6d)+_0x3b2298(0xd8)+_0x3b2298(0x84)+_0x1bd357[_0x3b2298(0xf6)]};}let _0x14f6b4;try{_0x14f6b4=await stat(_0x110922);}catch{return{'success':![],'output':_0x3b2298(0x8e)+_0x3b2298(0xe8)+_0x3b2298(0x101)+(_0x1538ee[_0x4f012d(0x19a)]||'.')+'\x22'};}const _0x2134a8=_0x1538ee[_0x4f012d(0x277)]?this[_0x3b2298(0xc4)+'ex'](_0x1538ee[_0x3b2298(0x7e)]):null,_0x2dd632=[];if(_0x14f6b4[_0x3b2298(0xe7)]())(!_0x2134a8||_0x2134a8[_0x4f012d(0x1d1)](_0x319549[_0x3b2298(0x9a)](_0x110922)))&&_0x2dd632[_0x3b2298(0xb4)](_0x110922);else{if(_0x14f6b4[_0x3b2298(0xc1)+'y']())await this[_0x3b2298(0x7d)+_0x3b2298(0xf4)](_0x110922,_0x2134a8,_0x2dd632);else return{'success':![],'output':'\x22'+_0x1538ee[_0x3b2298(0xeb)]+(_0x3b2298(0xf5)+'\x20file\x20or\x20d'+_0x4f012d(0x247))};}const _0x4b8859=[];let _0x23fd4a=0x0,_0x43331c=![];for(const _0x39336d of _0x2dd632){if(_0x43331c)break;const {blocks:_0x30057e,matchCount:_0x2155bc}=await this[_0x4f012d(0x1f6)+'e'](_0x39336d,_0x26eded,_0x539f40,_0x34fa00);_0x23fd4a+=_0x2155bc;for(const _0x45b17f of _0x30057e){if(_0x4b8859[_0x4f012d(0x235)]>=MAX_MATCH_BLOCKS){_0x43331c=!![];break;}_0x4b8859[_0x4f012d(0x21c)](_0x45b17f);}}_0x3c34f5[_0x3b2298(0x10b)]&&_0x3c34f5[_0x4f012d(0x1a5)]({'type':_0x3b2298(0xdc)+_0x3b2298(0xbe),'agentId':_0x3c34f5[_0x3b2298(0xbc)],'agentName':_0x3c34f5[_0x3b2298(0x97)],'query':_0x1538ee[_0x3b2298(0xcd)],'resultsCount':_0x23fd4a,'label':_0x3b2298(0xe1)});if(_0x4b8859[_0x3b2298(0xc0)]===0x0)return{'success':!![],'output':_0x3b2298(0x10e)+_0x3b2298(0xb0)+'\x20\x22'+_0x1538ee[_0x3b2298(0xcd)]+'\x22.'};const _0x1bc55e=_0x43331c?_0x3b2298(0xd4)+_0x3b2298(0xf8)+MAX_MATCH_BLOCKS+(_0x3b2298(0x93)+_0x3b2298(0xea))+(_0x23fd4a-_0x4b8859[_0x3b2298(0xc0)])+(_0x4f012d(0x1bc)+'t.\x20Narrow\x20'+_0x3b2298(0x92)+_0x3b2298(0xa3)+_0x4f012d(0x1b9)):'',_0x36f5dc=_0x3b2298(0xb7)+_0x23fd4a+(_0x4f012d(0x1e0)+_0x3b2298(0x9c))+_0x1538ee[_0x3b2298(0xcd)]+'\x22\x20across\x20'+_0x2dd632[_0x3b2298(0xc0)]+(_0x3b2298(0xfd)+'\x0a')+_0x4b8859[_0x3b2298(0x82)](_0x3b2298(0x70))+_0x1bc55e;return{'success':!![],'output':_0x36f5dc};}}
+// server/tools/implementations/GrepSearchTool.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔎 GREP SEARCH TOOL — Exact text/regex search across files
+// Pure Node.js — no shell, no platform dependency, no injection risk
+// ═══════════════════════════════════════════════════════════════════
+
+import path from 'path';
+import { readdir, readFile, stat } from 'fs/promises';
+import { BaseTool } from '../BaseTool.js';
+
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Directories that are never worth searching inside. */
+const SKIP_DIRS = new Set([
+	'node_modules', '.git', 'dist', 'build',
+	'.next', '.nuxt', 'coverage', '.cache',
+]);
+
+/** Maximum individual match blocks returned (each block = match + context lines). */
+const MAX_MATCH_BLOCKS = 50;
+
+/** Default number of surrounding context lines shown per match. */
+const DEFAULT_CONTEXT_LINES = 2;
+
+// ─────────────────────────────────────────────────────────────────────────────
+
+export class GrepSearchTool extends BaseTool {
+
+	constructor() {
+		super({
+			name: 'grep_search',
+			description:
+				'Search for exact text or regex patterns across files. ' +
+				'Returns matching lines with file paths and line numbers. ' +
+				'Use this INSTEAD of bash grep. ' +
+				'Best for finding function definitions, variable usages, or exact strings.',
+			category: 'search',
+			capability: 'Exact text and regex search with file paths and line numbers.',
+			whenToUse:
+				'Use when you know a symbol, literal string, error text, import path, or regex pattern.',
+			whenNotToUse:
+				'Do not use for vague conceptual discovery; use codebase_search instead.',
+			parameters: {
+				type: 'object',
+				required: ['query'],
+				properties: {
+					query: {
+						type: 'string',
+						description: 'The search term or regex pattern to find.',
+					},
+					path: {
+						type: 'string',
+						description: 'Directory or file to search in (default: project root ".").',
+					},
+					includes: {
+						type: 'string',
+						description: 'File glob pattern filter (e.g., "*.tsx", "*.js"). Omit to search all files.',
+					},
+					isRegex: {
+						type: 'boolean',
+						description: 'If true, treat query as a regex pattern. Default: false (literal match).',
+					},
+					caseInsensitive: {
+						type: 'boolean',
+						description: 'If true, ignore case. Default: false.',
+					},
+					contextLines: {
+						type: 'number',
+						description: `Number of surrounding lines shown per match (default: ${DEFAULT_CONTEXT_LINES}).`,
+					},
+				},
+			},
+			examples: [
+				'<tool_call name="grep_search"> { "query": "handleSubmit", "path": "src/" } </tool_call>',
+				'<tool_call name="grep_search"> { "query": "export.*function", "path": "server/", "isRegex": true } </tool_call>',
+				'<tool_call name="grep_search"> { "query": "TODO", "includes": "*.ts" } </tool_call>',
+			],
+		});
+	}
+
+	// ─────────────────────────────────────────────────────────────────────────
+	// 🔧 Private Helpers
+	// ─────────────────────────────────────────────────────────────────────────
+
+	/**
+	 * Convert a simple glob pattern (supports `*` and `?`) into a RegExp
+	 * that matches a file's basename.
+	 *
+	 * @param {string} glob  - e.g. "*.tsx" or "App.?s"
+	 * @returns {RegExp}
+	 */
+	_globToRegex(glob) {
+		const escaped = glob
+			.replace(/[.+^${}()|[\]\\]/g, '\\$&')
+			.replace(/\*/g, '.*')
+			.replace(/\?/g, '.');
+		return new RegExp(`^${escaped}$`, 'i');
+	}
+
+	/**
+	 * Recursively collect every file path under `dir`, skipping SKIP_DIRS.
+	 * If `includesRegex` is provided only files whose basename matches are kept.
+	 *
+	 * @param {string}      dir
+	 * @param {RegExp|null} includesRegex
+	 * @param {string[]}    acc  - Accumulator (mutated)
+	 * @returns {Promise<void>}
+	 */
+	async _collectFiles(dir, includesRegex, acc) {
+		let entries;
+		try {
+			entries = await readdir(dir, { withFileTypes: true });
+		} catch {
+			return; // Unreadable directory — skip
+		}
+
+		for (const entry of entries) {
+			if (entry.isDirectory()) {
+				if (!SKIP_DIRS.has(entry.name)) {
+					await this._collectFiles(
+						path.join(dir, entry.name),
+						includesRegex,
+						acc
+					);
+				}
+				continue;
+			}
+
+			if (!entry.isFile()) continue;
+			if (includesRegex && !includesRegex.test(entry.name)) continue;
+
+			acc.push(path.join(dir, entry.name));
+		}
+	}
+
+	/**
+	 * Search a single file for lines matching `pattern`.
+	 * Returns an array of match-block strings ready for display.
+	 *
+	 * Each block looks like:
+	 *   path/to/file:10:   matching line
+	 *   path/to/file:11-   context line
+	 *
+	 * @param {string}  filePath
+	 * @param {RegExp}  pattern
+	 * @param {number}  contextLines
+	 * @param {string}  workspaceDir  - Used to make paths relative
+	 * @returns {Promise<{ blocks: string[], matchCount: number }>}
+	 */
+	async _searchFile(filePath, pattern, contextLines, workspaceDir) {
+		let content;
+		try {
+			content = await readFile(filePath, 'utf-8');
+		} catch {
+			return { blocks: [], matchCount: 0 };
+		}
+
+		// Skip binary-looking files (null bytes in first 512 chars)
+		if (content.slice(0, 512).includes('\x00')) {
+			return { blocks: [], matchCount: 0 };
+		}
+
+		const lines = content.split('\n');
+		const relPath = path.relative(workspaceDir, filePath);
+		const blocks = [];
+		let matchCount = 0;
+
+		for (let i = 0; i < lines.length; i++) {
+			if (!pattern.test(lines[i])) continue;
+
+			matchCount++;
+
+			// Collect context window
+			const ctxStart = Math.max(0, i - contextLines);
+			const ctxEnd = Math.min(lines.length - 1, i + contextLines);
+			const blockLines = [];
+
+			for (let j = ctxStart; j <= ctxEnd; j++) {
+				const lineNo = j + 1; // 1-indexed
+				const marker = j === i ? ':' : '-'; // ':' = match, '-' = context
+				blockLines.push(`${relPath}:${lineNo}${marker} ${lines[j]}`);
+			}
+
+			blocks.push(blockLines.join('\n'));
+
+			// Reset to avoid re-matching the same region in dense matches
+			i = ctxEnd;
+		}
+
+		return { blocks, matchCount };
+	}
+
+	// ─────────────────────────────────────────────────────────────────────────
+	// ⚙️ Core Execute
+	// ─────────────────────────────────────────────────────────────────────────
+
+	async execute(params, context) {
+		// ── Validate query ──
+		if (!params.query || typeof params.query !== 'string') {
+			return { success: false, output: 'Missing or invalid "query" parameter.' };
+		}
+
+		// ── Resolve search root ──
+		const workspaceDir = context.workspacePath || process.cwd();
+		const searchRoot = path.resolve(workspaceDir, params.path || '.');
+
+		// Guard: must stay inside workspace
+		if (!searchRoot.startsWith(workspaceDir)) {
+			return {
+				success: false,
+				output: `Search path "${params.path}" resolves outside the workspace.`,
+			};
+		}
+
+		// ── Validate contextLines ──
+		const contextLines = Math.max(
+			0,
+			Number.isFinite(params.contextLines) ? params.contextLines : DEFAULT_CONTEXT_LINES
+		);
+
+		// ── Build search pattern ──
+		let pattern;
+		try {
+			const flags = params.caseInsensitive ? 'gi' : 'g';
+			pattern = params.isRegex
+				? new RegExp(params.query, flags)
+				: new RegExp(params.query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), flags);
+		} catch (err) {
+			return { success: false, output: `Invalid regex pattern: ${err.message}` };
+		}
+
+		// ── Determine whether we're searching a single file or a directory ──
+		let targetStat;
+		try {
+			targetStat = await stat(searchRoot);
+		} catch {
+			return {
+				success: false,
+				output: `Search path not found: "${params.path || '.'}"`,
+			};
+		}
+
+		// ── Collect candidate files ──
+		const includesRegex = params.includes ? this._globToRegex(params.includes) : null;
+		const files = [];
+
+		if (targetStat.isFile()) {
+			// Single-file search — respect includes filter if given
+			if (!includesRegex || includesRegex.test(path.basename(searchRoot))) {
+				files.push(searchRoot);
+			}
+		} else if (targetStat.isDirectory()) {
+			await this._collectFiles(searchRoot, includesRegex, files);
+		} else {
+			return { success: false, output: `"${params.path}" is not a file or directory.` };
+		}
+
+		// ── Search each file ──
+		const allBlocks = [];
+		let totalMatch = 0;
+		let capped = false;
+
+		for (const file of files) {
+			if (capped) break;
+
+			const { blocks, matchCount } = await this._searchFile(
+				file, pattern, contextLines, workspaceDir
+			);
+
+			totalMatch += matchCount;
+
+			for (const block of blocks) {
+				if (allBlocks.length >= MAX_MATCH_BLOCKS) { capped = true; break; }
+				allBlocks.push(block);
+			}
+		}
+
+		// ── Emit UI activity event ──
+		if (context.sendSSE) {
+			context.sendSSE({
+				type: 'agent_searched',
+				agentId: context.agentId,
+				agentName: context.agentName,
+				query: params.query,
+				resultsCount: totalMatch,
+				label: 'Searched',
+			});
+		}
+
+		// ── Format output ──
+		if (allBlocks.length === 0) {
+			return { success: true, output: `No matches found for "${params.query}".` };
+		}
+
+		const cappedNote = capped
+			? `\n\n⚠️ Showing first ${MAX_MATCH_BLOCKS} match blocks — ${totalMatch - allBlocks.length} more exist. Narrow the search path or pattern.`
+			: '';
+
+		const output =
+			`🔎 Found ${totalMatch} match(es) for "${params.query}" across ${files.length} file(s):\n\n` +
+			allBlocks.join('\n──\n') +
+			cappedNote;
+
+		return { success: true, output };
+	}
+}

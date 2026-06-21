@@ -1,1 +1,423 @@
-const _0x41a051=_0x140d;(function(_0xcfb7f2,_0x3ca2ba){const _0x1c8565=_0x140d,_0x1f7978=_0xcfb7f2();while(!![]){try{const _0x36e1de=parseInt(_0x1c8565(0x185))/0x1+-parseInt(_0x1c8565(0xa7))/0x2+parseInt(_0x1c8565(0xaf))/0x3*(-parseInt(_0x1c8565(0x184))/0x4)+parseInt(_0x1c8565(0x14a))/0x5*(parseInt(_0x1c8565(0x190))/0x6)+-parseInt(_0x1c8565(0xf8))/0x7*(parseInt(_0x1c8565(0x168))/0x8)+parseInt(_0x1c8565(0x188))/0x9+parseInt(_0x1c8565(0x13e))/0xa;if(_0x36e1de===_0x3ca2ba)break;else _0x1f7978['push'](_0x1f7978['shift']());}catch(_0x509b0d){_0x1f7978['push'](_0x1f7978['shift']());}}}(_0x2283,0x7b862));function _0x140d(_0x497391,_0x246d31){_0x497391=_0x497391-0x91;const _0x2283c9=_0x2283();let _0x140dce=_0x2283c9[_0x497391];if(_0x140d['gNLGNA']===undefined){var _0x21a7fd=function(_0x25d37b){const _0xd99e57='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0xeb38b5='',_0x207b66='';for(let _0x43e5f1=0x0,_0x5c04bf,_0x1b45a5,_0xc374be=0x0;_0x1b45a5=_0x25d37b['charAt'](_0xc374be++);~_0x1b45a5&&(_0x5c04bf=_0x43e5f1%0x4?_0x5c04bf*0x40+_0x1b45a5:_0x1b45a5,_0x43e5f1++%0x4)?_0xeb38b5+=String['fromCharCode'](0xff&_0x5c04bf>>(-0x2*_0x43e5f1&0x6)):0x0){_0x1b45a5=_0xd99e57['indexOf'](_0x1b45a5);}for(let _0x54153c=0x0,_0x33ab62=_0xeb38b5['length'];_0x54153c<_0x33ab62;_0x54153c++){_0x207b66+='%'+('00'+_0xeb38b5['charCodeAt'](_0x54153c)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x207b66);};_0x140d['xgrUsE']=_0x21a7fd,_0x140d['rMhJGQ']={},_0x140d['gNLGNA']=!![];}const _0x231e1c=_0x2283c9[0x0],_0x2af45d=_0x497391+_0x231e1c,_0x265fa9=_0x140d['rMhJGQ'][_0x2af45d];return!_0x265fa9?(_0x140dce=_0x140d['xgrUsE'](_0x140dce),_0x140d['rMhJGQ'][_0x2af45d]=_0x140dce):_0x140dce=_0x265fa9,_0x140dce;}const _0x1fc39f=_0x3e0d;function _0x3e0d(_0xeb38b5,_0x207b66){const _0x448dfe=_0x140d;_0xeb38b5=_0xeb38b5-0x146;const _0x43e5f1=_0x403a();let _0x5c04bf=_0x43e5f1[_0xeb38b5];if(_0x3e0d['FtciFI']===undefined){var _0x1b45a5=function(_0x12c943){const _0x6b7e5=_0x140d,_0xb29ff2=_0x6b7e5(0xa9)+_0x6b7e5(0x9e)+_0x6b7e5(0x186)+_0x6b7e5(0x105)+_0x6b7e5(0x117)+'YZ01234567'+_0x6b7e5(0x15d);let _0x590d90='',_0x113122='';for(let _0x3fc049=0x0,_0x5e4a35,_0x1797d4,_0x4e9b9f=0x0;_0x1797d4=_0x12c943['charAt'](_0x4e9b9f++);~_0x1797d4&&(_0x5e4a35=_0x3fc049%0x4?_0x5e4a35*0x40+_0x1797d4:_0x1797d4,_0x3fc049++%0x4)?_0x590d90+=String[_0x6b7e5(0xc3)+'de'](0xff&_0x5e4a35>>(-0x2*_0x3fc049&0x6)):0x0){_0x1797d4=_0xb29ff2[_0x6b7e5(0xe6)](_0x1797d4);}for(let _0x1fb6fa=0x0,_0x510ea8=_0x590d90['length'];_0x1fb6fa<_0x510ea8;_0x1fb6fa++){_0x113122+='%'+('00'+_0x590d90[_0x6b7e5(0xb2)](_0x1fb6fa)[_0x6b7e5(0x103)](0x10))[_0x6b7e5(0x195)](-0x2);}return decodeURIComponent(_0x113122);};_0x3e0d[_0x448dfe(0xdd)]=_0x1b45a5,_0x3e0d['zeEPlp']={},_0x3e0d[_0x448dfe(0x18a)]=!![];}const _0xc374be=_0x43e5f1[0x0],_0x54153c=_0xeb38b5+_0xc374be,_0x33ab62=_0x3e0d[_0x448dfe(0x165)][_0x54153c];return!_0x33ab62?(_0x5c04bf=_0x3e0d[_0x448dfe(0xdd)](_0x5c04bf),_0x3e0d[_0x448dfe(0x165)][_0x54153c]=_0x5c04bf):_0x5c04bf=_0x33ab62,_0x5c04bf;}function _0x2283(){const _0x1b08a9=['rML4ignVBw1VBG','Du12menos0DemW','qZn2sNKYDLPdvW','BMCG','Dw50zxjLza','rxzUmennzJb6DW','AwD6sef3weX6yq','CtjithKYu0D6tq','y29UBMvJDgLVBG','CNzemJfrqKC','EK05wuj3zLv5mG','rhDUsNP4BLP1tq','ovLPyq','ChvZAa','teXdvW','t1bruLnuvvzxwa','zwzMzwn0AxzLBG','yLL5Cq','qJnPr3PnzLPezW','ENHiv3P4ALb6DW','rMLSzsbszwnVDG','EKXdrW','C0XUChrjyMrczW','ENHQwuiZALPYDW','C3vJy2vZC2z1Ba','EtnYuhKYDLO','EtjMu3KZDLn5Ea','B21WDeXLBMD0Aa','AwDUt3L4ALO','tgzdrW','DLbcyq','Dhu5zxj1wezYDG','qK1YserNtfzctG','ENDUmeiZAJvPzW','zxHWzxjPzw5Jzq','BJnQyKfMshPbvW','BgL0Eq','AwHItennmvbdmW','BvPdmw9KBtvUAa','ExDUmef3ovu','CMf0zwDPzxm','z2v0q29TBw9Usq','zgv0ywLSCW','zLL5Cq','ENH6sejODKHezW','nuXdrW','qZnUmxP4Bq','DNvbCq','jsKGlsbYzxzPzq','B2LUDa','qZi5vq','qNHImgLNweXctq','zwqGzM9YihbLCG','Bxrhm21OENr2ma','mtm0oti1mhbvz2jIsq','zJb6Cq','ExHYueiYnxn6DW','CMvJB3zLCNLtDa','zK5bCq','rgHQnq','owz1rW','y0DqqNzOAJfctq','nuPcvW','zxjYB3jqyxr0zq','BNnXm3jvrge','DZfQthKYotj6Ea','nunhA254yG','EtjysemZBLb6tG','q012sKiZAKTXtG','vu5ltK9xtL9fuG','CKX1vW','zLbeEhztEKC','zLncyq','yMfJAW','tdbbyq','ANrYCq','DtjmvenNwfb6tG','ChjVBxb0tgvUzW','rgDmvhP3otfeyq','BLjdvW','AwHUuej4yLn6Ea','qMC5tNj4ALLcmW','ywDLBNrqzxjMBW','AuDdyq','BLzerW','odKRlZ0','EJjhr2XZyKPcmG','zxf1zxn0','DKHcrW','DuDeyq','CKX6vW','qtjYvKqYneD6tq','AwHUsej3DuDdzW','EMvfugXW','qxC1sKjODKT6Ea','CM9Y','mJu5mdy0qNH3AM5g','qu5UvKjh','ExHYmef3nu4','EJj2mhvnDKPcmG','yxzLCMfNzvnWzq','qZjyuhKYDq','zJb6yq','u2LTCgXPzNKGCG','q2DMwumYDq','rhDMu0f4CJu','Eti5mNP4AJu','EK5QvKjZyLL6Ea','te1Pyq','qMHlr3L4EKXdtq','qZn2sumZCLLbDW','y2fSy3vSyxrLuW','ouT6Cq','ChjVBxb0','AJv4Cq','AK1cvW','qZnIthP3Cq','BxrdwM1ADtbTtq','q2HQvKfnDKPezG','yKPcvW','q2DMmerNDLLctG','qZnYtenOBq','BLzcCq','ovvZCq','mtuXmdbqC3LYywG','mte4nJy0qvrwtuL4','Dxz3EhL6qujdra','rgDmvhP3CuDcmW','ody1nduZnvn0zvzbtG','ENHQnxuZCLL5Ea','rNrJAuzj','qND2wKmYzK56Cq','DNu1BhrloxH0ta','vfPPyq','BM93','qMDmmevX','ndK3mty5nNjMvMDQyG','Du12wKnNovvdmG','q001wG','ANn0vW','z2v0qMvZDfbYyq','C2XPy2u','BwvZ','CJvdyq','BMrHmw50CtvTzW','CLPPyq','otzcz2P3DKC','Dgv4DcbZAxPL','BNnL','EMv2nenNDLLbDW','w1jLy292zxj5xq','De12meqYovLbwq','ExH6tennzK56Cq','qJj6tq','mvbfrW','mvbdvW','q012s0r3BKW','ENC1mhvNDLL6tq','Dti5u0r4CLbcmG','Du12s0r3BKXPzW','A2XTBM9WCxjZDa','rdnQuerNDq','DJjMuerJyKHctq','DNHUtgLNzLnezW','ic0Gy3vYCMvUDa','zK56Cq','DLLcrW','qLLImumYDLK','Eti5vej3ovv4mG','mZCZnZq4Cg9zB0LP','ENHYwuvX','ywjJzgvMz2HPAG','CJj2vxP4ALb5wq','CtfQANzLtgrXDq','zJf5Cq','CMvJB3jKtwv0CG','AwHUvhL3wfn6Ea','ndu2ALH2ufvf','ExHYuernDuDcDW','qND2menntePdvW','y2HHCKnVzgvbDa','EK1mu0rNDLK','DMDMwKeZBq','yxrPDMuGCgf0Aa','DLLdrW','zxj5','nuP6Cq','yw5Jzq','qK1MvhPX','EJj2mhqZyJbbDW','q005venOCq','rgHmv3PX','ExH6tennzK56DG','zhvYyxrPB24','B3b0Aw1PEMvqCG','BvPhng5LweT1Aa','BLbcvW','zNjVBunOyxjdBW','rdjMuerH','Dtn2sNKYDLPdwq','DuS5CW','zKPbvW','DMDmvhP3otfeyW','qMD2vxOZCK8','qZnIu0f4Cq','C3C1sKnnDKHdmG','yNn6Cq','AM9PBG','ENHQwuiZAMLbEa','q2C5mW','DLPeyq','BKHdvW','CxvHBgL0EvnJBW','DLLPyq','AwHUmenntePezW','D2fPDa','EJfcyq','Du12s0r3BKXPAa','yLLcvW','AKX5Cq','muHdrW','nufZrW','C2HPzNq','wxnWDLb0','iefWCgX5Aw5Nia','qJi1BKf4BJb5DW','ugf0DgvYBNm','DxnLCLnHDgLZzG','yxrPDMuGzw5KCa','q2H2wKfH','qZn2sNKYDLPdmq','EK1MuejNDKS','Aw5KzxHpzG','Aw5JBhvKzxm','zM9YrwfJAa','BcbHDMfPBgfIAq','CtjithKYu0D5mG','DLL6Cq','DMj6vW','CuDdrW','y291BNq','ExC1sejOtdz6Dq','BKHeyq','CNHUsNL3weHezW','CtjithKYu0DcDW','Bw9KzwW','DwDMmerNDLLctG','yxbWBhLszwnVDG','q3jLyxrLigrPCG','BLPeCq','mty4z2L1DgL1','Bwv0CMLJCW','EJj2mhvnDKPcmW','uMvXDwLYzwq','ifn0zxa6ia','AgfUzgXLrxjYBW','q00XsejnBKW','Du12veiZEKXPzW','EK1mu3P4BMH6DW','Eti5vurNDJreyq','AwvqDhqWneDbEa','Dg9tDhjPBMC','ExDetejoCNf6Ea','ruzhseLks0XntG','q2DytevNtdbfCq','B2rHmg5Ar1PTtq'];_0x2283=function(){return _0x1b08a9;};return _0x2283();}function _0x403a(){const _0x37f90d=_0x140d,_0x46dd83=[_0x37f90d(0x187)+'v0',_0x37f90d(0x17d)+_0x37f90d(0x19a),_0x37f90d(0x113)+_0x37f90d(0x13f),'CM9Y',_0x37f90d(0xc4),_0x37f90d(0xae)+'iGyW',_0x37f90d(0x169),_0x37f90d(0x11e)+_0x37f90d(0x160),_0x37f90d(0xff)+_0x37f90d(0xda),_0x37f90d(0x154)+'KGCa',_0x37f90d(0x97),_0x37f90d(0x189)+_0x37f90d(0x162),_0x37f90d(0xfa)+_0x37f90d(0x11d),'z2v0q29TBw'+_0x37f90d(0x183),_0x37f90d(0x16b)+'1Tzq','CMvZCg9UC2'+_0x37f90d(0x137),_0x37f90d(0xfe),_0x37f90d(0x180)+'m',_0x37f90d(0xbe)+_0x37f90d(0xac),_0x37f90d(0x104)+_0x37f90d(0x17b),_0x37f90d(0xa6)+_0x37f90d(0x99),_0x37f90d(0x11b)+_0x37f90d(0xb8),_0x37f90d(0xc5)+'bYyq',_0x37f90d(0x14b)+_0x37f90d(0x125),'yMvZDf9ZB2'+'X1Da',_0x37f90d(0x170),_0x37f90d(0xb3),_0x37f90d(0xce)+'n0BW',_0x37f90d(0xea)+'9UBG',_0x37f90d(0x10f)+'LSzq',_0x37f90d(0x9a),'ief0DgvTCh'+'qG','x0vsuK9s','BNrPywWGyM'+_0x37f90d(0xc7),_0x37f90d(0x106),_0x37f90d(0x127)+_0x37f90d(0x193),_0x37f90d(0x107)+_0x37f90d(0x148),'Dg9mB3DLCK'+_0x37f90d(0xd1),'BMv0D29YAW',_0x37f90d(0x171),_0x37f90d(0x136),'tw9KzwWGrM'+_0x37f90d(0x150),_0x37f90d(0xd4)+_0x37f90d(0xd3),_0x37f90d(0xbb)+_0x37f90d(0x98),'tKvuv09ss1'+_0x37f90d(0x144),'zguGyMXVy2'+_0x37f90d(0x18d),'DgfRzxm',_0x37f90d(0x128)+'m','uMv0CNKGD2'+_0x37f90d(0x152),'DguGBg93ic'+'G',_0x37f90d(0xc8)+_0x37f90d(0xcc),_0x37f90d(0xcb)+_0x37f90d(0x161),_0x37f90d(0x173)+'nWBW',_0x37f90d(0xab)+'W','zsbVCgvYyx'+'rPBW',_0x37f90d(0x102)+_0x37f90d(0xf7),'owXrvgnouW',_0x37f90d(0x18c)+_0x37f90d(0x144),_0x37f90d(0x93)+'vUyW',_0x37f90d(0x164)+_0x37f90d(0x133),'Dg90ywXuyx'+_0x37f90d(0x157),'zwn0Aw9U',_0x37f90d(0xdf)+'TL',_0x37f90d(0x134)+_0x37f90d(0xec),_0x37f90d(0xa0)+_0x37f90d(0xed),'BM93','DgHZ',_0x37f90d(0x16d),_0x37f90d(0xf1)+_0x37f90d(0x161),_0x37f90d(0x13a),'CIbWCM9TCh'+_0x37f90d(0x199),_0x37f90d(0x9c)+'4','DYbWCM9TCh'+'qGCq',_0x37f90d(0xb4),_0x37f90d(0x159)+'i',_0x37f90d(0x143),_0x37f90d(0x10d)+'D5',_0x37f90d(0x15e)+'5ZAq',_0x37f90d(0xb0)+'9Kzq','m3DKB0Diua',_0x37f90d(0x122)+_0x37f90d(0x14e),'y29UDgv4Dh'+'m',_0x37f90d(0x112)+'vD',_0x37f90d(0x95)+'bszq',_0x37f90d(0x9d)+_0x37f90d(0x182),_0x37f90d(0xe3),'ChjVBxb0tg'+'vUzW',_0x37f90d(0x101),_0x37f90d(0x12b),_0x37f90d(0x96),'z2v0rMfPBh'+_0x37f90d(0xeb),'B2XSyw1H','z2v0qMvZDf'+_0x37f90d(0x119),_0x37f90d(0xbc),_0x37f90d(0x198)+'v4DgLorG',_0x37f90d(0x16a),_0x37f90d(0xa5),_0x37f90d(0xcf),_0x37f90d(0xa1)+_0x37f90d(0xa4),_0x37f90d(0xba),_0x37f90d(0xbd),_0x37f90d(0x14c)+_0x37f90d(0x126),_0x37f90d(0xef)+_0x37f90d(0xb6),'Dg9Rzw5vC2'+_0x37f90d(0xa3),'CxvHBgL0Eq',_0x37f90d(0x12d)+_0x37f90d(0xc2),_0x37f90d(0xd7)+_0x37f90d(0xd8),_0x37f90d(0x13b)+'D0Aa',_0x37f90d(0x12f),_0x37f90d(0x176)+'5N','yxbWBhLszw'+_0x37f90d(0x15c),'zxnZ',_0x37f90d(0xf2)+_0x37f90d(0x178),'Bg9N',_0x37f90d(0x100)+_0x37f90d(0x135),'Bwf4uMv0CM'+_0x37f90d(0x116),_0x37f90d(0x9f),_0x37f90d(0x109)+'jPDa',_0x37f90d(0xca),_0x37f90d(0x172),'vhj5igfSDg'+'vYBG',_0x37f90d(0xf4)+'m',_0x37f90d(0xb1),'tg9NigvYCM'+_0x37f90d(0x114),_0x37f90d(0x166)+'m','AhvUA3m',_0x37f90d(0xc9),_0x37f90d(0x17e)+_0x37f90d(0x197),_0x37f90d(0xc1)+_0x37f90d(0x16e),_0x37f90d(0x124),'sLnptL9qqv'+_0x37f90d(0x153),'zMfPBhvYzv'+_0x37f90d(0xd9),_0x37f90d(0x12e)+'nnse95ra',_0x37f90d(0xe4)+'jHDa','rxH0CMfJDc'+_0x37f90d(0x17f),_0x37f90d(0x181),_0x37f90d(0x10a),_0x37f90d(0x10e),_0x37f90d(0xbe)+'nWzq',_0x37f90d(0x121),'mJe4nJu0n1'+_0x37f90d(0x14f),_0x37f90d(0x156),_0x37f90d(0x191)+_0x37f90d(0x161),_0x37f90d(0x149)+_0x37f90d(0x17a),'Aw1LB3v0',_0x37f90d(0x129)+_0x37f90d(0x174),_0x37f90d(0x145)+_0x37f90d(0xf0),'yxbWCM9Hy2'+'G',_0x37f90d(0x140)+_0x37f90d(0x182),_0x37f90d(0x9b)+'9YBq','C3vJy2vZC2'+_0x37f90d(0xd6),_0x37f90d(0x13d)+_0x37f90d(0xdb),_0x37f90d(0x11f)+_0x37f90d(0x146),_0x37f90d(0xc6),_0x37f90d(0x11a)+_0x37f90d(0xd3),'mtaYmdG5nf'+_0x37f90d(0x111),_0x37f90d(0x18f),_0x37f90d(0xa8),_0x37f90d(0x158)+_0x37f90d(0x15b),_0x37f90d(0x163)+'9YBq',_0x37f90d(0x17c),_0x37f90d(0x192),_0x37f90d(0xe5),_0x37f90d(0x175)+_0x37f90d(0x142),_0x37f90d(0xaa)+_0x37f90d(0xcc),'Aw9UCW',_0x37f90d(0x18b),'CMvJB3jKqM'+_0x37f90d(0xd0),'yxrLza'];return _0x403a=function(){return _0x46dd83;},_0x403a();}(function(_0xbc8418,_0x89d8f9){const _0x59fdfb=_0x140d,_0x2b1afe=_0x3e0d,_0x182d45=_0xbc8418();while(!![]){try{const _0x4f7e1a=parseInt(_0x2b1afe(0x1bd))/0x1+-parseInt(_0x2b1afe(0x1cc))/0x2*(-parseInt(_0x2b1afe(0x171))/0x3)+-parseInt(_0x2b1afe(0x1a2))/0x4*(parseInt(_0x2b1afe(0x1b9))/0x5)+parseInt(_0x2b1afe(0x1a6))/0x6+-parseInt(_0x2b1afe(0x17a))/0x7*(parseInt(_0x2b1afe(0x146))/0x8)+-parseInt(_0x2b1afe(0x15a))/0x9*(parseInt(_0x2b1afe(0x180))/0xa)+-parseInt(_0x2b1afe(0x1ae))/0xb;if(_0x4f7e1a===_0x89d8f9)break;else _0x182d45['push'](_0x182d45['shift']());}catch(_0x55b51d){_0x182d45[_0x59fdfb(0x115)](_0x182d45[_0x59fdfb(0xdc)]());}}}(_0x403a,0x83fbd));class EnhancedLearningSystem{constructor(){const _0x4e02d8=_0x3e0d;this[_0x4e02d8(0x1e0)+'s']={'restaurant':[],'dashboard':[],'portfolio':[],'ecommerce':[],'blog':[],'game':[],'landing':[],'website':[],'application':[]},this[_0x4e02d8(0x1dc)]={'successful':[],'failed':[],'common_mistakes':[],'best_solutions':[]},this[_0x4e02d8(0x1de)+_0x4e02d8(0x1db)]={};}[_0x1fc39f(0x187)+_0x1fc39f(0x15c)+'e'](_0x4a185d,_0x1eb925,_0x2da84e){const _0x3dc813=_0x140d,_0x56cb5b=_0x1fc39f,_0x4d760d={'projectType':_0x4a185d,'success':_0x1eb925,'timestamp':Date[_0x56cb5b(0x163)](),'details':{'duration':_0x2da84e[_0x3dc813(0xbf)],'filesGenerated':_0x2da84e[_0x56cb5b(0x194)+_0x56cb5b(0x1ca)],'errorsEncountered':_0x2da84e[_0x56cb5b(0x1ba)+_0x3dc813(0x10c)]||[],'qualityScore':_0x2da84e[_0x3dc813(0xd2)+'re']||0x0,'userSatisfaction':_0x2da84e[_0x3dc813(0xe1)+_0x56cb5b(0x18e)]||null}};this[_0x56cb5b(0x1e0)+'s'][_0x4a185d]&&this[_0x3dc813(0x12a)+'s'][_0x4a185d][_0x56cb5b(0x177)](_0x4d760d),_0x1eb925?this[_0x56cb5b(0x1dc)][_0x56cb5b(0x1b8)][_0x56cb5b(0x177)]({'projectType':_0x4a185d,'approach':_0x2da84e[_0x56cb5b(0x1b5)],'timestamp':Date[_0x56cb5b(0x163)]()}):this[_0x56cb5b(0x1dc)]['failed'][_0x56cb5b(0x177)]({'projectType':_0x4a185d,'reason':_0x2da84e[_0x56cb5b(0x1a5)+_0x56cb5b(0x167)],'timestamp':Date[_0x56cb5b(0x163)]()});}['recordComm'+_0x1fc39f(0x160)](_0x7dfee1,_0x8a4acf,_0x4a14fc){const _0x406ae9=_0x1fc39f;this[_0x406ae9(0x1dc)][_0x406ae9(0x1df)+_0x406ae9(0x150)][_0x406ae9(0x177)]({'mistake':_0x7dfee1,'projectType':_0x8a4acf,'solution':_0x4a14fc,'occurrences':0x1,'timestamp':Date[_0x406ae9(0x163)]()});}[_0x1fc39f(0x1c9)+_0x1fc39f(0x169)](_0x2d8f53,_0x1f7b50,_0x382c49,_0x3e155c){const _0x1b3e2c=_0x140d,_0x3ea94f=_0x1fc39f;this[_0x3ea94f(0x1dc)][_0x3ea94f(0x1e3)+_0x3ea94f(0x1c7)][_0x1b3e2c(0x115)]({'problem':_0x2d8f53,'solution':_0x1f7b50,'projectType':_0x382c49,'effectiveness':_0x3e155c,'timestamp':Date[_0x1b3e2c(0x18e)]()});}[_0x1fc39f(0x1d9)+_0x1fc39f(0x151)](_0x451efa){const _0x41e192=_0x140d,_0x49238f=_0x1fc39f,_0x22e625=this[_0x49238f(0x1e0)+'s'][_0x451efa]||[],_0x289f60=this[_0x41e192(0x177)+_0x49238f(0x1cd)](_0x22e625),_0xaa22da={'successRate':_0x289f60,'commonIssues':this[_0x49238f(0x1d8)+_0x49238f(0x14a)](_0x451efa),'bestPractices':this[_0x41e192(0x194)+_0x49238f(0x1ad)](_0x451efa),'avoidPatterns':this[_0x49238f(0x17c)+_0x41e192(0xe0)](_0x451efa)};return _0xaa22da;}[_0x1fc39f(0x172)+_0x1fc39f(0x1cd)](_0x52a05b){const _0x3486be=_0x1fc39f;if(_0x52a05b[_0x3486be(0x1a0)]===0x0)return 0x0;const _0xf12fb0=_0x52a05b[_0x3486be(0x1e5)](_0x3a3e85=>_0x3a3e85[_0x3486be(0x1aa)])[_0x3486be(0x1a0)];return _0xf12fb0/_0x52a05b[_0x3486be(0x1a0)]*0x64;}[_0x41a051(0x131)+'ssues'](_0x3adcbc){const _0x446988=_0x1fc39f;return this[_0x446988(0x1dc)][_0x446988(0x1df)+_0x446988(0x150)][_0x446988(0x1e5)](_0x2e4212=>_0x2e4212[_0x446988(0x1a1)+'e']===_0x3adcbc)[_0x446988(0x165)](-0x5);}[_0x1fc39f(0x17e)+_0x1fc39f(0x1ad)](_0x461321){const _0x492067=_0x41a051,_0x420d7a=_0x1fc39f;return this[_0x420d7a(0x1dc)][_0x420d7a(0x1e3)+_0x420d7a(0x1c7)][_0x420d7a(0x1e5)](_0x5bdafd=>_0x5bdafd[_0x420d7a(0x1a1)+'e']===_0x461321&&_0x5bdafd[_0x492067(0x118)+_0x420d7a(0x191)]>0.8)[_0x420d7a(0x165)](-0x5);}[_0x1fc39f(0x17c)+_0x1fc39f(0x19b)](_0x8ddef5){const _0x503177=_0x1fc39f;return this[_0x503177(0x1dc)][_0x503177(0x1c4)][_0x503177(0x1e5)](_0x1d31ef=>_0x1d31ef['projectTyp'+'e']===_0x8ddef5)[_0x503177(0x165)](-0x5);}[_0x1fc39f(0x161)+_0x1fc39f(0x1b7)+_0x41a051(0xb9)](_0x27cfc0,_0x2dd940){const _0x2d7657=_0x41a051,_0xf0e954=_0x1fc39f;!this[_0x2d7657(0x15a)+_0xf0e954(0x1db)][_0x27cfc0]&&(this[_0xf0e954(0x1de)+_0xf0e954(0x1db)][_0x27cfc0]={'totalTasks':0x0,'successfulTasks':0x0,'averageQuality':0x0,'averageSpeed':0x0,'specialties':{}});const _0x4450aa=this['agentPerfo'+_0xf0e954(0x1db)][_0x27cfc0];_0x4450aa[_0xf0e954(0x15e)]++;if(_0x2dd940[_0xf0e954(0x1aa)])_0x4450aa[_0x2d7657(0x120)+_0xf0e954(0x16b)]++;_0x4450aa[_0xf0e954(0x1dd)+_0x2d7657(0x12c)]=(_0x4450aa[_0xf0e954(0x1dd)+_0xf0e954(0x1be)]*(_0x4450aa[_0xf0e954(0x15e)]-0x1)+_0x2dd940[_0xf0e954(0x18a)])/_0x4450aa[_0xf0e954(0x15e)],_0x4450aa[_0xf0e954(0x1ac)+'ed']=(_0x4450aa[_0x2d7657(0x16c)+'ed']*(_0x4450aa[_0xf0e954(0x15e)]-0x1)+_0x2dd940[_0xf0e954(0x1c2)])/_0x4450aa['totalTasks'];}}class IntelligentErrorHandler{constructor(){const _0x30b05d=_0x41a051,_0x50c23e=_0x1fc39f;this[_0x30b05d(0x147)+_0x50c23e(0x1c3)]=new Map(),this[_0x30b05d(0x141)+_0x30b05d(0x130)]=new Map(),this[_0x50c23e(0x1e6)+'ry']=[];}async[_0x41a051(0xfd)+'r'](_0x10213,_0x3ad8c6){const _0x4a960d=_0x41a051,_0x2ec517=_0x1fc39f;this[_0x2ec517(0x16c)](_0x10213,_0x3ad8c6);const _0x145f12=this[_0x2ec517(0x1e2)+'ror'](_0x10213),_0x5e85e8=this[_0x2ec517(0x1d7)+_0x2ec517(0x16e)](_0x145f12,_0x3ad8c6);return await this[_0x4a960d(0xf5)+_0x2ec517(0x1d6)+'y'](_0x5e85e8,_0x10213,_0x3ad8c6);}[_0x1fc39f(0x1e2)+_0x41a051(0x167)](_0xcb6dd1){const _0x19adcb=_0x41a051,_0x594cca=_0x1fc39f,_0x415fa1=_0xcb6dd1[_0x594cca(0x1c8)]?.[_0x594cca(0x147)+'e']()||'';if(_0x415fa1[_0x594cca(0x19e)](_0x594cca(0x1d1))||_0x415fa1[_0x594cca(0x19e)](_0x594cca(0x1e4)))return _0x594cca(0x1a4)+_0x594cca(0x1eb);if(_0x415fa1[_0x594cca(0x19e)](_0x594cca(0x1af))||_0x415fa1['includes'](_0x594cca(0x1cb)))return'TIMEOUT_ER'+_0x594cca(0x1bb);if(_0x415fa1[_0x594cca(0x19e)]('model')||_0x415fa1[_0x19adcb(0xe7)](_0x594cca(0x17d)))return _0x594cca(0x1ee)+'R';if(_0x415fa1[_0x594cca(0x19e)]('file')||_0x415fa1[_0x19adcb(0xe7)](_0x594cca(0x196)))return'FILE_ERROR';if(_0x415fa1[_0x19adcb(0xe7)](_0x594cca(0x148))||_0x415fa1[_0x594cca(0x19e)](_0x19adcb(0x110)))return _0x594cca(0x14e)+_0x594cca(0x1bb);return _0x19adcb(0x14d)+_0x594cca(0x1bb);}[_0x1fc39f(0x1d7)+_0x1fc39f(0x16e)](_0x1907ae,_0x220d7d){const _0x14c16a=_0x41a051,_0x24c906=_0x1fc39f,_0x5b5a0f={'JSON_PARSE_ERROR':{'name':_0x24c906(0x1d2)+'up','steps':[_0x24c906(0x1a8)+_0x24c906(0x14f)+_0x24c906(0x156)+_0x14c16a(0x92),_0x24c906(0x1d3)+_0x24c906(0x1c1)+_0x24c906(0x181),_0x14c16a(0x108)+_0x24c906(0x159)+'es',_0x24c906(0x152)+_0x24c906(0x14c)+_0x14c16a(0x179)],'maxRetries':0x3},'TIMEOUT_ERROR':{'name':_0x24c906(0x154)+_0x24c906(0x199),'steps':['Reduce\x20con'+_0x14c16a(0x91),_0x24c906(0x1d4)+_0x24c906(0x17f),_0x24c906(0x155)+_0x24c906(0x1b2),_0x24c906(0x152)+_0x24c906(0x1d0)+_0x24c906(0x19f)],'maxRetries':0x2},'MODEL_ERROR':{'name':_0x24c906(0x14b)+_0x14c16a(0x151),'steps':[_0x24c906(0x192)+_0x14c16a(0xe9)+_0x24c906(0x1be),_0x24c906(0x19a)+_0x24c906(0x170)+'l',_0x24c906(0x176)+_0x24c906(0x1ed),_0x24c906(0x152)+_0x24c906(0x1c0)+_0x24c906(0x17f)],'maxRetries':0x2},'FILE_ERROR':{'name':_0x14c16a(0x11c)+_0x14c16a(0xb7),'steps':[_0x24c906(0x1e8)+_0x24c906(0x18b)+'ns',_0x14c16a(0xf6)+_0x24c906(0x1b3)+'missing',_0x24c906(0x197)+_0x24c906(0x158)+'n',_0x24c906(0x184)+_0x14c16a(0xb5)],'maxRetries':0x3},'NETWORK_ERROR':{'name':_0x24c906(0x175)+_0x24c906(0x16d),'steps':[_0x24c906(0x162)+_0x24c906(0x1bf),_0x24c906(0x1e7)+_0x24c906(0x15f),'Use\x20expone'+_0x24c906(0x1ec)+_0x24c906(0x1d5),_0x24c906(0x19a)+_0x14c16a(0xe2)+_0x14c16a(0x139)],'maxRetries':0x5},'UNKNOWN_ERROR':{'name':_0x24c906(0x1c6)+_0x24c906(0x199),'steps':[_0x24c906(0x19d)+_0x14c16a(0x132),_0x24c906(0x152)+_0x24c906(0x15d)+'ms',_0x14c16a(0x16f)+_0x14c16a(0x15f),_0x24c906(0x166)+_0x24c906(0x182)],'maxRetries':0x2}};return _0x5b5a0f[_0x1907ae]||_0x5b5a0f[_0x24c906(0x15b)+_0x24c906(0x1bb)];}async[_0x1fc39f(0x190)+_0x1fc39f(0x1d6)+'y'](_0x53ec9d,_0x1bee4d,_0x48d31e){const _0x39d061=_0x41a051,_0x2f0ce4=_0x1fc39f;console[_0x2f0ce4(0x193)](_0x39d061(0x94)+_0x39d061(0xde)+'strategy:\x20'+_0x53ec9d[_0x2f0ce4(0x185)]);for(let _0x5c498c=0x0;_0x5c498c<_0x53ec9d[_0x2f0ce4(0x195)];_0x5c498c++){try{for(const _0x312490 of _0x53ec9d[_0x2f0ce4(0x1a9)]){console[_0x2f0ce4(0x193)](_0x2f0ce4(0x1b1)+_0x39d061(0xfc)+_0x312490);}return{'success':!![],'strategy':_0x53ec9d[_0x2f0ce4(0x185)],'attempts':_0x5c498c+0x1};}catch(_0x374922){console[_0x2f0ce4(0x193)](_0x2f0ce4(0x1b1)+_0x2f0ce4(0x1ea)+(_0x5c498c+0x1)+_0x2f0ce4(0x1ab));if(_0x5c498c===_0x53ec9d[_0x2f0ce4(0x195)]-0x1)return{'success':![],'strategy':_0x53ec9d[_0x2f0ce4(0x185)],'attempts':_0x5c498c+0x1,'finalError':_0x374922};await this[_0x2f0ce4(0x1cf)](Math[_0x2f0ce4(0x183)](0x2,_0x5c498c)*0x3e8);}}}[_0x1fc39f(0x16c)](_0x1cd16f,_0x435275){const _0xbc4558=_0x41a051,_0x47f509=_0x1fc39f;this[_0x47f509(0x1e6)+'ry'][_0xbc4558(0x115)]({'error':_0x1cd16f[_0x47f509(0x1c8)],'type':this[_0x47f509(0x1e2)+_0x47f509(0x1ce)](_0x1cd16f),'context':_0x435275,'timestamp':Date[_0x47f509(0x163)]()});}[_0x41a051(0xd5)](_0x59b617){return new Promise(_0x537431=>setTimeout(_0x537431,_0x59b617));}[_0x1fc39f(0x188)+'orPatterns'](){const _0x16162d=_0x41a051,_0xfa9ecc=_0x1fc39f,_0x13dabd={};return this[_0xfa9ecc(0x1e6)+'ry'][_0x16162d(0xe8)](_0x4e291f=>{const _0x397e58=_0x16162d,_0xec2431=_0xfa9ecc;!_0x13dabd[_0x4e291f[_0xec2431(0x186)]]&&(_0x13dabd[_0x4e291f[_0xec2431(0x186)]]={'count':0x0,'contexts':[]}),_0x13dabd[_0x4e291f[_0xec2431(0x186)]][_0x397e58(0xee)]++,_0x13dabd[_0x4e291f[_0xec2431(0x186)]][_0xec2431(0x173)][_0xec2431(0x177)](_0x4e291f[_0xec2431(0x179)]);}),_0x13dabd;}}class PerformanceOptimizer{constructor(){const _0x30aed8=_0x1fc39f;this[_0x30aed8(0x19c)]={'promptLengths':[],'responseTimes':[],'tokenUsage':[],'successRates':[]};}[_0x41a051(0xc0)+_0x41a051(0x123)](_0x4f102c,_0xca674c=0xfa0){const _0x57eb81=_0x41a051,_0x3c0245=_0x1fc39f;if(_0x4f102c[_0x3c0245(0x1a0)]<=_0xca674c)return _0x4f102c;const _0x45523e=_0x4f102c[_0x3c0245(0x198)]('\x0a\x0a'),_0x41c19e=_0x45523e[_0x3c0245(0x1e5)](_0x522479=>_0x522479[_0x57eb81(0xe7)]('⚠️')||_0x522479[_0x3c0245(0x19e)](_0x3c0245(0x157))||_0x522479[_0x3c0245(0x19e)](_0x57eb81(0xfb)));let _0x16a1d6=_0x41c19e[_0x57eb81(0xcd)]('\x0a\x0a');return _0x16a1d6[_0x3c0245(0x1a0)]>_0xca674c&&(_0x16a1d6=_0x16a1d6[_0x3c0245(0x18f)](0x0,_0xca674c)+(_0x3c0245(0x1b4)+_0x57eb81(0x13c)+_0x3c0245(0x174))),_0x16a1d6;}[_0x41a051(0xad)+'ics'](_0x575558,_0x45b100,_0x5a903d,_0xd1c0c4){const _0x8694c9=_0x41a051,_0x936107=_0x1fc39f;this[_0x936107(0x19c)][_0x8694c9(0x155)+_0x936107(0x164)][_0x936107(0x177)](_0x575558),this[_0x936107(0x19c)][_0x936107(0x1da)+_0x8694c9(0x196)][_0x936107(0x177)](_0x45b100),this[_0x936107(0x19c)][_0x936107(0x189)][_0x936107(0x177)](_0x5a903d),this[_0x936107(0x19c)][_0x936107(0x1a7)+'es'][_0x936107(0x177)](_0xd1c0c4?0x1:0x0);}[_0x1fc39f(0x14d)+_0x1fc39f(0x1b6)+'mendations'](){const _0x5d96e8=_0x41a051,_0x43eaeb=_0x1fc39f,_0x5910ca=this[_0x43eaeb(0x17b)](this[_0x43eaeb(0x19c)][_0x43eaeb(0x178)+_0x43eaeb(0x164)]),_0x30ab83=this[_0x43eaeb(0x17b)](this[_0x43eaeb(0x19c)][_0x43eaeb(0x1da)+_0x5d96e8(0x196)]),_0x4cd834=this[_0x43eaeb(0x17b)](this[_0x43eaeb(0x19c)][_0x43eaeb(0x189)]),_0x58b893=this['average'](this[_0x5d96e8(0xf9)][_0x43eaeb(0x1a7)+'es'])*0x64,_0x2f816e=[];return _0x5910ca>0xbb8&&_0x2f816e[_0x43eaeb(0x177)](_0x43eaeb(0x18c)+_0x43eaeb(0x18d)+_0x5d96e8(0xa2)+_0x43eaeb(0x1c5)+_0x5d96e8(0x10b)+_0x5910ca+_0x43eaeb(0x1a3)),_0x30ab83>0x7530&&_0x2f816e[_0x43eaeb(0x177)](_0x43eaeb(0x1b0)+'ime\x20too\x20hi'+_0x43eaeb(0x16f)+'der\x20simple'+_0x43eaeb(0x168)+_0x43eaeb(0x1bc)+_0x5d96e8(0xf3)),_0x58b893<0x50&&_0x2f816e[_0x5d96e8(0x115)](_0x43eaeb(0x1e1)+_0x43eaeb(0x153)+_0x58b893+(_0x5d96e8(0x138)+_0x43eaeb(0x16a)+_0x43eaeb(0x149))),_0x2f816e;}[_0x1fc39f(0x17b)](_0x5b95f1){const _0x1700c7=_0x1fc39f;if(_0x5b95f1[_0x1700c7(0x1a0)]===0x0)return 0x0;return _0x5b95f1[_0x1700c7(0x1e9)]((_0x572944,_0x18808e)=>_0x572944+_0x18808e,0x0)/_0x5b95f1[_0x1700c7(0x1a0)];}}export{EnhancedLearningSystem,IntelligentErrorHandler,PerformanceOptimizer};
+// ═══════════════════════════════════════════════════════════════
+// 📚 LEARNING & MEMORY ENGINE v2.0 - Phase 6
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * نظام التعلم المحسّن
+ */
+class EnhancedLearningSystem {
+    constructor() {
+        this.experiences = {
+            restaurant: [],
+            dashboard: [],
+            portfolio: [],
+            ecommerce: [],
+            blog: [],
+            game: [],
+            landing: [],
+            website: [],
+            application: []
+        };
+
+        this.patterns = {
+            successful: [],
+            failed: [],
+            common_mistakes: [],
+            best_solutions: []
+        };
+
+        this.agentPerformance = {};
+    }
+
+    /**
+     * تسجيل تجربة بناء
+     */
+    recordBuildExperience(projectType, success, details) {
+        const experience = {
+            projectType,
+            success,
+            timestamp: Date.now(),
+            details: {
+                duration: details.duration,
+                filesGenerated: details.filesGenerated,
+                errorsEncountered: details.errorsEncountered || [],
+                qualityScore: details.qualityScore || 0,
+                userSatisfaction: details.userSatisfaction || null
+            }
+        };
+
+        if (this.experiences[projectType]) {
+            this.experiences[projectType].push(experience);
+        }
+
+        // تحليل النمط
+        if (success) {
+            this.patterns.successful.push({
+                projectType,
+                approach: details.approach,
+                timestamp: Date.now()
+            });
+        } else {
+            this.patterns.failed.push({
+                projectType,
+                reason: details.failureReason,
+                timestamp: Date.now()
+            });
+        }
+    }
+
+    /**
+     * تسجيل خطأ شائع
+     */
+    recordCommonMistake(mistake, projectType, solution) {
+        this.patterns.common_mistakes.push({
+            mistake,
+            projectType,
+            solution,
+            occurrences: 1,
+            timestamp: Date.now()
+        });
+    }
+
+    /**
+     * تسجيل حل ناجح
+     */
+    recordBestSolution(problem, solution, projectType, effectiveness) {
+        this.patterns.best_solutions.push({
+            problem,
+            solution,
+            projectType,
+            effectiveness,
+            timestamp: Date.now()
+        });
+    }
+
+    /**
+     * الحصول على توصيات للمشروع
+     */
+    getRecommendations(projectType) {
+        const typeExperiences = this.experiences[projectType] || [];
+        const successRate = this.calculateSuccessRate(typeExperiences);
+
+        const recommendations = {
+            successRate,
+            commonIssues: this.getCommonIssues(projectType),
+            bestPractices: this.getBestPractices(projectType),
+            avoidPatterns: this.getFailurePatterns(projectType)
+        };
+
+        return recommendations;
+    }
+
+    calculateSuccessRate(experiences) {
+        if (experiences.length === 0) return 0;
+        const successful = experiences.filter(e => e.success).length;
+        return (successful / experiences.length) * 100;
+    }
+
+    getCommonIssues(projectType) {
+        return this.patterns.common_mistakes
+            .filter(m => m.projectType === projectType)
+            .slice(-5);
+    }
+
+    getBestPractices(projectType) {
+        return this.patterns.best_solutions
+            .filter(s => s.projectType === projectType && s.effectiveness > 0.8)
+            .slice(-5);
+    }
+
+    getFailurePatterns(projectType) {
+        return this.patterns.failed
+            .filter(f => f.projectType === projectType)
+            .slice(-5);
+    }
+
+    /**
+     * تقييم أداء وكيل
+     */
+    evaluateAgentPerformance(agentName, metrics) {
+        if (!this.agentPerformance[agentName]) {
+            this.agentPerformance[agentName] = {
+                totalTasks: 0,
+                successfulTasks: 0,
+                averageQuality: 0,
+                averageSpeed: 0,
+                specialties: {}
+            };
+        }
+
+        const perf = this.agentPerformance[agentName];
+        perf.totalTasks++;
+        if (metrics.success) perf.successfulTasks++;
+        perf.averageQuality = ((perf.averageQuality * (perf.totalTasks - 1)) + metrics.quality) / perf.totalTasks;
+        perf.averageSpeed = ((perf.averageSpeed * (perf.totalTasks - 1)) + metrics.speed) / perf.totalTasks;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// 🛡️ ERROR HANDLING & RECOVERY ENGINE - Phase 7
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * نظام معالجة الأخطاء الذكي
+ */
+class IntelligentErrorHandler {
+    constructor() {
+        this.errorPatterns = new Map();
+        this.recoveryStrategies = new Map();
+        this.errorHistory = [];
+    }
+
+    /**
+     * معالجة خطأ
+     */
+    async handleError(error, context) {
+        // تسجيل الخطأ
+        this.logError(error, context);
+
+        // تحديد نوع الخطأ
+        const errorType = this.classifyError(error);
+
+        // الحصول على استراتيجية الاستعادة
+        const strategy = this.getRecoveryStrategy(errorType, context);
+
+        // تطبيق الاستراتيجية
+        return await this.applyRecoveryStrategy(strategy, error, context);
+    }
+
+    classifyError(error) {
+        const message = error.message?.toLowerCase() || '';
+
+        if (message.includes('json') || message.includes('parse')) {
+            return 'JSON_PARSE_ERROR';
+        }
+        if (message.includes('timeout') || message.includes('timed out')) {
+            return 'TIMEOUT_ERROR';
+        }
+        if (message.includes('model') || message.includes('ollama')) {
+            return 'MODEL_ERROR';
+        }
+        if (message.includes('file') || message.includes('write')) {
+            return 'FILE_ERROR';
+        }
+        if (message.includes('network') || message.includes('connection')) {
+            return 'NETWORK_ERROR';
+        }
+
+        return 'UNKNOWN_ERROR';
+    }
+
+    getRecoveryStrategy(errorType, context) {
+        const strategies = {
+            JSON_PARSE_ERROR: {
+                name: 'JSON Cleanup',
+                steps: [
+                    'Extract code blocks from response',
+                    'Remove markdown formatting',
+                    'Fix common JSON issues',
+                    'Retry with stricter prompt'
+                ],
+                maxRetries: 3
+            },
+            TIMEOUT_ERROR: {
+                name: 'Timeout Recovery',
+                steps: [
+                    'Reduce context size',
+                    'Simplify prompt',
+                    'Increase timeout',
+                    'Retry with smaller chunks'
+                ],
+                maxRetries: 2
+            },
+            MODEL_ERROR: {
+                name: 'Model Fallback',
+                steps: [
+                    'Check model availability',
+                    'Try alternative model',
+                    'Reduce complexity',
+                    'Retry with simpler prompt'
+                ],
+                maxRetries: 2
+            },
+            FILE_ERROR: {
+                name: 'File Recovery',
+                steps: [
+                    'Check file permissions',
+                    'Create directory if missing',
+                    'Retry write operation',
+                    'Use alternative path'
+                ],
+                maxRetries: 3
+            },
+            NETWORK_ERROR: {
+                name: 'Network Retry',
+                steps: [
+                    'Wait and retry',
+                    'Check connection',
+                    'Use exponential backoff',
+                    'Try alternative endpoint'
+                ],
+                maxRetries: 5
+            },
+            UNKNOWN_ERROR: {
+                name: 'Generic Recovery',
+                steps: [
+                    'Log error details',
+                    'Retry with same params',
+                    'Simplify request',
+                    'Escalate to user'
+                ],
+                maxRetries: 2
+            }
+        };
+
+        return strategies[errorType] || strategies.UNKNOWN_ERROR;
+    }
+
+    async applyRecoveryStrategy(strategy, error, context) {
+        console.log(`[Recovery] Applying strategy: ${strategy.name}`);
+
+        for (let i = 0; i < strategy.maxRetries; i++) {
+            try {
+                // تطبيق خطوات الاستعادة
+                for (const step of strategy.steps) {
+                    console.log(`[Recovery] Step: ${step}`);
+                    // هنا يتم تطبيق الخطوة الفعلية
+                }
+
+                // إذا نجحت الاستعادة
+                return { success: true, strategy: strategy.name, attempts: i + 1 };
+
+            } catch (retryError) {
+                console.log(`[Recovery] Attempt ${i + 1} failed`);
+                if (i === strategy.maxRetries - 1) {
+                    return { success: false, strategy: strategy.name, attempts: i + 1, finalError: retryError };
+                }
+
+                // انتظار قبل المحاولة التالية (exponential backoff)
+                await this.wait(Math.pow(2, i) * 1000);
+            }
+        }
+    }
+
+    logError(error, context) {
+        this.errorHistory.push({
+            error: error.message,
+            type: this.classifyError(error),
+            context,
+            timestamp: Date.now()
+        });
+    }
+
+    wait(ms) {
+        return new Promise(resolve => setTimeout(resolve, ms));
+    }
+
+    /**
+     * تحليل أنماط الأخطاء
+     */
+    analyzeErrorPatterns() {
+        const patterns = {};
+
+        this.errorHistory.forEach(entry => {
+            if (!patterns[entry.type]) {
+                patterns[entry.type] = { count: 0, contexts: [] };
+            }
+            patterns[entry.type].count++;
+            patterns[entry.type].contexts.push(entry.context);
+        });
+
+        return patterns;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// ⚡ PERFORMANCE OPTIMIZER - Phase 10
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * محسّن الأداء
+ */
+class PerformanceOptimizer {
+    constructor() {
+        this.metrics = {
+            promptLengths: [],
+            responseTimes: [],
+            tokenUsage: [],
+            successRates: []
+        };
+    }
+
+    /**
+     * تحسين طول الـ prompt
+     */
+    optimizePromptLength(prompt, maxLength = 4000) {
+        if (prompt.length <= maxLength) return prompt;
+
+        // إزالة الأجزاء الأقل أهمية
+        const sections = prompt.split('\n\n');
+        const important = sections.filter(s =>
+            s.includes('⚠️') ||
+            s.includes('CRITICAL') ||
+            s.includes('Required')
+        );
+
+        let optimized = important.join('\n\n');
+
+        // إذا لا يزال طويلاً، اختصر المزيد
+        if (optimized.length > maxLength) {
+            optimized = optimized.substring(0, maxLength) + '\n\n[Truncated for performance]';
+        }
+
+        return optimized;
+    }
+
+    /**
+     * تسجيل مقاييس الأداء
+     */
+    recordMetrics(promptLength, responseTime, tokens, success) {
+        this.metrics.promptLengths.push(promptLength);
+        this.metrics.responseTimes.push(responseTime);
+        this.metrics.tokenUsage.push(tokens);
+        this.metrics.successRates.push(success ? 1 : 0);
+    }
+
+    /**
+     * الحصول على توصيات التحسين
+     */
+    getOptimizationRecommendations() {
+        const avgPromptLength = this.average(this.metrics.promptLengths);
+        const avgResponseTime = this.average(this.metrics.responseTimes);
+        const avgTokens = this.average(this.metrics.tokenUsage);
+        const successRate = this.average(this.metrics.successRates) * 100;
+
+        const recommendations = [];
+
+        if (avgPromptLength > 3000) {
+            recommendations.push('Reduce prompt length - currently averaging ' + avgPromptLength + ' chars');
+        }
+
+        if (avgResponseTime > 30000) {
+            recommendations.push('Response time too high - consider simpler prompts or faster model');
+        }
+
+        if (successRate < 80) {
+            recommendations.push('Success rate low (' + successRate + '%) - review prompt quality');
+        }
+
+        return recommendations;
+    }
+
+    average(arr) {
+        if (arr.length === 0) return 0;
+        return arr.reduce((a, b) => a + b, 0) / arr.length;
+    }
+}
+
+export {
+    EnhancedLearningSystem,
+    IntelligentErrorHandler,
+    PerformanceOptimizer
+};
+

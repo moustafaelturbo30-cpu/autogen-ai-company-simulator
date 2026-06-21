@@ -1,1 +1,236 @@
-const _0x526f72=_0x5434;(function(_0x5eff07,_0x4d1e34){const _0x495351=_0x5434,_0x93314e=_0x5eff07();while(!![]){try{const _0x4ab043=-parseInt(_0x495351(0x1c2))/0x1*(parseInt(_0x495351(0x112))/0x2)+parseInt(_0x495351(0x131))/0x3*(parseInt(_0x495351(0x1a1))/0x4)+parseInt(_0x495351(0x125))/0x5*(-parseInt(_0x495351(0x1b3))/0x6)+parseInt(_0x495351(0x10d))/0x7+parseInt(_0x495351(0x1be))/0x8*(parseInt(_0x495351(0x1d1))/0x9)+parseInt(_0x495351(0x106))/0xa+-parseInt(_0x495351(0x16e))/0xb;if(_0x4ab043===_0x4d1e34)break;else _0x93314e['push'](_0x93314e['shift']());}catch(_0x550087){_0x93314e['push'](_0x93314e['shift']());}}}(_0x52dc,0x6c184));const _0x56db05=_0x5789;(function(_0x2f7856,_0x1e175b){const _0x124dd1=_0x5434,_0x2e4b1a=_0x5789,_0x2d8ceb=_0x2f7856();while(!![]){try{const _0x1c80c0=parseInt(_0x2e4b1a(0x26a))/0x1*(parseInt(_0x2e4b1a(0x227))/0x2)+parseInt(_0x2e4b1a(0x26d))/0x3+parseInt(_0x2e4b1a(0x27b))/0x4*(-parseInt(_0x2e4b1a(0x1f8))/0x5)+parseInt(_0x2e4b1a(0x215))/0x6*(-parseInt(_0x2e4b1a(0x20b))/0x7)+parseInt(_0x2e4b1a(0x251))/0x8*(parseInt(_0x2e4b1a(0x1f7))/0x9)+parseInt(_0x2e4b1a(0x25c))/0xa+-parseInt(_0x2e4b1a(0x270))/0xb;if(_0x1c80c0===_0x1e175b)break;else _0x2d8ceb[_0x124dd1(0x19c)](_0x2d8ceb[_0x124dd1(0x14c)]());}catch(_0x352f4d){_0x2d8ceb['push'](_0x2d8ceb[_0x124dd1(0x14c)]());}}}(_0x3098,0xf1034));import _0x487f48 from'fs';import _0x5c0c8d from'os';import _0x5ede62 from'path';function _0x5789(_0x3ff81d,_0x546dbf){const _0x254009=_0x5434;_0x3ff81d=_0x3ff81d-0x1f1;const _0x9a51aa=_0x3098();let _0x1407ce=_0x9a51aa[_0x3ff81d];if(_0x5789['kHTPPm']===undefined){var _0x5a34e8=function(_0xcdaf65){const _0x588603=_0x5434,_0x1fa5c1=_0x588603(0x121)+_0x588603(0x1c8)+_0x588603(0x159)+_0x588603(0xf4)+_0x588603(0x13c)+_0x588603(0xf1)+_0x588603(0x1aa);let _0x110cf9='',_0x5083f5='';for(let _0x383cdc=0x0,_0x1147aa,_0x4bc7c9,_0x54bbfb=0x0;_0x4bc7c9=_0xcdaf65[_0x588603(0x190)](_0x54bbfb++);~_0x4bc7c9&&(_0x1147aa=_0x383cdc%0x4?_0x1147aa*0x40+_0x4bc7c9:_0x4bc7c9,_0x383cdc++%0x4)?_0x110cf9+=String[_0x588603(0x142)+'de'](0xff&_0x1147aa>>(-0x2*_0x383cdc&0x6)):0x0){_0x4bc7c9=_0x1fa5c1[_0x588603(0x15b)](_0x4bc7c9);}for(let _0x482fec=0x0,_0x392b00=_0x110cf9[_0x588603(0x1b8)];_0x482fec<_0x392b00;_0x482fec++){_0x5083f5+='%'+('00'+_0x110cf9[_0x588603(0x1ad)](_0x482fec)[_0x588603(0x11f)](0x10))[_0x588603(0x1a3)](-0x2);}return decodeURIComponent(_0x5083f5);};_0x5789[_0x254009(0x19b)]=_0x5a34e8,_0x5789['ZdhIIG']={},_0x5789[_0x254009(0x16f)]=!![];}const _0x4d488a=_0x9a51aa[0x0],_0x4a9bfe=_0x3ff81d+_0x4d488a,_0x1f9ad4=_0x5789[_0x254009(0x1bb)][_0x4a9bfe];return!_0x1f9ad4?(_0x1407ce=_0x5789[_0x254009(0x19b)](_0x1407ce),_0x5789['ZdhIIG'][_0x4a9bfe]=_0x1407ce):_0x1407ce=_0x1f9ad4,_0x1407ce;}function _0x3098(){const _0x552bba=_0x5434,_0x971153=['DxrMoa','iokaLcb0Ag'+_0x552bba(0x13a),'BM9Uzq',_0x552bba(0x11c)+'uG','igjHy2TZBg'+_0x552bba(0x153),_0x552bba(0x17e),'tK9uihj1BI'+_0x552bba(0x16d),_0x552bba(0x12f),_0x552bba(0x180)+_0x552bba(0x161),_0x552bba(0x143)+'1Uyq','lsbbBgWGCg'+_0x552bba(0x168),_0x552bba(0x189),_0x552bba(0x16c),_0x552bba(0x19a)+_0x552bba(0x15d),_0x552bba(0x16b)+'OG',_0x552bba(0x1ba)+'9JzW',_0x552bba(0xfc),'mtq2nJu2ot'+'HWAgvmqNG','ntmXnxvcCv'+_0x552bba(0x1ab),_0x552bba(0x12e),'ywXSia','EgrLChrOid'+_0x552bba(0x1ae),'DwXLCW','EwfYBG',_0x552bba(0x103)+'vYCW','Aw5JBhvKzx'+'m',_0x552bba(0x127),_0x552bba(0x1c7)+'4',_0x552bba(0x18c),_0x552bba(0x1cd)+_0x552bba(0x1cc),_0x552bba(0x128)+'W9',_0x552bba(0x166),_0x552bba(0x17a)+'q','lMv4zq',_0x552bba(0x185),_0x552bba(0x137),'lIbeBYbot1'+_0x552bba(0x1b9),_0x552bba(0x177),_0x552bba(0x18e),_0x552bba(0x11a)+_0x552bba(0x113),_0x552bba(0x109)+'WG',_0x552bba(0x114)+_0x552bba(0x182),_0x552bba(0x1d0),_0x552bba(0x10c),_0x552bba(0x1c4)+_0x552bba(0x169),_0x552bba(0x1a8),_0x552bba(0x1a2)+_0x552bba(0x155),_0x552bba(0x196)+_0x552bba(0x191),_0x552bba(0x176)+_0x552bba(0x195),_0x552bba(0x198)+_0x552bba(0x102),_0x552bba(0x160),'CMvWBgfJzq',_0x552bba(0x188)+_0x552bba(0x181),'BMf0AxzLic'+_0x552bba(0x1c6),_0x552bba(0x11b)+'vT',_0x552bba(0x15c)+_0x552bba(0x158),_0x552bba(0x151),_0x552bba(0x110)+_0x552bba(0x175),'BgLUDxG',_0x552bba(0x139),_0x552bba(0xf6)+_0x552bba(0x15f),_0x552bba(0x12a)+_0x552bba(0x138),_0x552bba(0x120),'CMvKignVBw'+_0x552bba(0x1cc),_0x552bba(0x194)+_0x552bba(0x193),_0x552bba(0x1a9)+_0x552bba(0x197),_0x552bba(0x152)+_0x552bba(0x105),_0x552bba(0x1a7)+'rHBa','y3rLzcdIGj'+_0x552bba(0xfb),_0x552bba(0xed),_0x552bba(0x1b0)+'a',_0x552bba(0xec),_0x552bba(0xf2)+'iI',_0x552bba(0x18a),_0x552bba(0x145),_0x552bba(0x13b),_0x552bba(0xef),_0x552bba(0x17f)+_0x552bba(0x136),_0x552bba(0x119)+'0',_0x552bba(0x167)+'aY',_0x552bba(0x108),'zxv0AwXZlI'+_0x552bba(0x1b5),'zM9YD2fYzc'+_0x552bba(0x162),_0x552bba(0x12c)+'8P',_0x552bba(0x1a6),_0x552bba(0x17d),'BMrVD3mGDx'+_0x552bba(0x1cb),_0x552bba(0x14f)+_0x552bba(0x133),_0x552bba(0x1c3)+_0x552bba(0x1b7),'kg5VBMuGzg'+_0x552bba(0x123),_0x552bba(0xff),_0x552bba(0xf0)+'DZ',_0x552bba(0x17b)+'z0',_0x552bba(0xfd)+_0x552bba(0x13d),_0x552bba(0x10e),_0x552bba(0x147)+_0x552bba(0x104),_0x552bba(0x1a5),'Cg93zxjZAg'+_0x552bba(0x184),_0x552bba(0xfe),_0x552bba(0x11d),'lsbzB3uGyx'+'jLia',_0x552bba(0x135),_0x552bba(0x157),'lvjLy3vYC2'+'u',_0x552bba(0x13f),'v1nml0XPBN'+'v4',_0x552bba(0x18f),_0x552bba(0x163),'Cg5WBq',_0x552bba(0x132)+'qGCG',_0x552bba(0x1bd)+_0x552bba(0x10b),_0x552bba(0x170)+_0x552bba(0x1ca),'C3n1BwuGr0'+_0x552bba(0x1c9),_0x552bba(0x116)+'0','FcbtzwfYy2'+'GGDa',_0x552bba(0x124)+_0x552bba(0x12b),_0x552bba(0x1bc)+'nO',_0x552bba(0x1a4),_0x552bba(0x173)+_0x552bba(0xe8),_0x552bba(0xe7)+'vTia',_0x552bba(0x178),_0x552bba(0x174),_0x552bba(0x14e)+'a',_0x552bba(0x130),_0x552bba(0x164),'Cgf0AfnLCg'+_0x552bba(0x134),_0x552bba(0x18b)+_0x552bba(0x12d),_0x552bba(0x16a)+_0x552bba(0xee),_0x552bba(0x15e)+_0x552bba(0x1bf),'AxnxAw4',_0x552bba(0x141)+_0x552bba(0x16d),_0x552bba(0x143)+_0x552bba(0x187),_0x552bba(0xf8),_0x552bba(0xe9)+'j0yq','r2v0lunOAw'+_0x552bba(0xea),'ndKXmtGWn0'+'rQuK1oua',_0x552bba(0x10f)+'m',_0x552bba(0xf7)+'4VDa','ndC4ntG2nt'+_0x552bba(0x199),_0x552bba(0x11e)+_0x552bba(0x140),_0x552bba(0x1ac)+'v0zq',_0x552bba(0x156)+'rZia',_0x552bba(0x1af)+_0x552bba(0x165),_0x552bba(0x129),_0x552bba(0x14d),'lsbqBgf0zM'+_0x552bba(0x183),_0x552bba(0x192)+'DYpq',_0x552bba(0x1b6),_0x552bba(0x1bc)+_0x552bba(0x1d2),'mJa1nLD3Cw'+_0x552bba(0x115),_0x552bba(0x15a)+_0x552bba(0x122),_0x552bba(0x19f),_0x552bba(0x18d),_0x552bba(0x13e)+_0x552bba(0x175)];return _0x3098=function(){return _0x971153;},_0x3098();}import{log}from'./logging.js';function _readProcVersion(){const _0xb92361=_0x5434,_0x1487e2=_0x5789;try{return _0x487f48[_0x1487e2(0x233)+'nc'](_0x1487e2(0x1fe)+_0x1487e2(0x210),'utf8')[_0xb92361(0x1b4)+'e']();}catch{return'';}}function _detectWSL(_0x481dfb){const _0x3049c9=_0x5789;if(!_0x481dfb)return![];if(_0x481dfb[_0x3049c9(0x1ff)](_0x3049c9(0x242))||_0x481dfb[_0x3049c9(0x1ff)](_0x3049c9(0x22d)))return!![];if(process.env.WSL_DISTRO_NAME||process.env.WSLENV)return!![];return![];}function _detectContainer(){const _0x2dd4bf=_0x5434,_0x598ff5=_0x5789;if(_0x487f48[_0x2dd4bf(0x148)](_0x598ff5(0x222)+'v'))return!![];try{const _0x4a10e9=_0x487f48[_0x598ff5(0x233)+'nc'](_0x598ff5(0x1f5)+_0x598ff5(0x240),_0x598ff5(0x280));if(_0x4a10e9[_0x598ff5(0x1ff)](_0x2dd4bf(0x1ce))||_0x4a10e9[_0x598ff5(0x1ff)]('kubepods')||_0x4a10e9[_0x598ff5(0x1ff)](_0x598ff5(0x1f3)))return!![];}catch{}return![];}function _detectPackageManager(){const _0xf93ef8=_0x5789,_0x17bc9c=_0x5af73d=>{const _0xc5dfbe=_0x5434,_0x2efe6d=_0x5789;try{const {execSync:_0x41bc86}=require('child_process');return _0x41bc86(_0x2efe6d(0x254)+'\x20'+_0x5af73d,{'stdio':_0x2efe6d(0x246),'shell':_0xc5dfbe(0x172)}),!![];}catch{return![];}};if(_0x17bc9c(_0xf93ef8(0x252)))return _0xf93ef8(0x252);if(_0x17bc9c(_0xf93ef8(0x1fd)))return _0xf93ef8(0x1fd);if(_0x17bc9c(_0xf93ef8(0x208)))return _0xf93ef8(0x208);return null;}function _buildEnvInfo(){const _0x5acf6a=_0x5434,_0x151507=_0x5789,_0x5386e0=_readProcVersion(),_0x4b53fc=process[_0x151507(0x234)]===_0x151507(0x220),_0x1cd360=process[_0x151507(0x234)]===_0x151507(0x261),_0x48455c=process[_0x151507(0x234)]===_0x151507(0x218),_0x4babc0=_0x4b53fc&&_detectWSL(_0x5386e0),_0x4f3a88=_detectContainer(),_0x119926=_0x4b53fc||_0x1cd360;let _0x37bd29;if(_0x4babc0||_0x4b53fc||_0x1cd360)_0x37bd29=_0x487f48[_0x151507(0x23d)](_0x5acf6a(0x149))?_0x151507(0x25a):_0x151507(0x209);else _0x48455c?_0x37bd29=_0x151507(0x247)+_0x151507(0x207):_0x37bd29=_0x151507(0x209);const _0x25f677=_0x119926?'/':_0x5ede62[_0x151507(0x221)],_0x443ac5={'list':_0x119926?_0x151507(0x287):_0x5acf6a(0x100)+_0x151507(0x23e),'cat':_0x119926?_0x151507(0x25b):_0x5acf6a(0x10a)+'t','tree':_0x119926?_0x487f48[_0x5acf6a(0x148)](_0x151507(0x26f)+_0x5acf6a(0x186))?_0x151507(0x235):_0x151507(0x269)+_0x151507(0x1fb)+_0x151507(0x231):_0x151507(0x255)+'F','find':_0x119926?_0x151507(0x289)+'me':_0x151507(0x26c)+_0x151507(0x217)+_0x5acf6a(0xf5),'grep':_0x119926?_0x151507(0x201):_0x151507(0x21a)+'ing\x20-Path','mkdir':_0x119926?_0x151507(0x260):_0x5acf6a(0xf3)+_0x5acf6a(0x1c1)+_0x5acf6a(0xf9)+_0x5acf6a(0x117),'rm':_0x119926?_0x151507(0x275):'Remove-Ite'+_0x151507(0x223)+_0x151507(0x1f6),'cp':_0x119926?_0x151507(0x1f1):_0x151507(0x25d)+_0x151507(0x24d),'mv':_0x119926?'mv':_0x151507(0x21c),'stat':_0x119926?_0x151507(0x262):_0x151507(0x257),'pwd':_0x119926?'pwd':_0x151507(0x228)+'on','forbidden':_0x119926?[_0x151507(0x248),_0x151507(0x247)+_0x5acf6a(0x1b1)+_0x151507(0x22e),_0x5acf6a(0x19e),_0x5acf6a(0x19d),_0x5acf6a(0x126),_0x5acf6a(0x101)]:[_0x151507(0x27a)+'-c',_0x151507(0x268)+_0x151507(0x24c),_0x151507(0x229)+'l',_0x151507(0x27e)]},_0x24a544={'platform':process[_0x151507(0x234)],'arch':process[_0x5acf6a(0x171)],'osType':_0x1cd360?_0x151507(0x22f):_0x48455c?'windows':_0x4b53fc?_0x151507(0x220):_0x151507(0x1f9),'isWSL':_0x4babc0,'isLinux':_0x4b53fc,'isMac':_0x1cd360,'isWin':_0x48455c,'isUnixLike':_0x119926,'isContainer':_0x4f3a88,'nodeVersion':process[_0x151507(0x276)],'cwd':process[_0x151507(0x21e)](),'home':_0x5c0c8d[_0x151507(0x285)](),'tmp':_0x5c0c8d[_0x151507(0x1f2)](),'shell':_0x37bd29,'shellArgs':_0x119926?['-c']:[_0x5acf6a(0x150),_0x151507(0x212)+_0x151507(0x22b),_0x151507(0x206)],'pathSeparator':_0x25f677,'posixPath':_0x52080a=>_0x119926?_0x52080a:_0x52080a[_0x151507(0x219)](/\\\\/g,'/'),'nativePath':_0x28e7b9=>_0x119926?_0x28e7b9:_0x28e7b9[_0x151507(0x219)](/\//g,'\x5c\x5c'),'commands':_0x443ac5,'packageManager':_0x119926?_detectPackageManager():null,'hasGit':((()=>{const _0x2455f1=_0x151507;try{return require('child_process').execSync(_0x2455f1(0x271)+_0x2455f1(0x210),{'stdio':_0x2455f1(0x246),'shell':_0x37bd29}),!![];}catch{return![];}})()),'envSummary':((()=>{const _0x3698b2=_0x5acf6a,_0x542e50=_0x151507,_0x279342=[];_0x279342[_0x542e50(0x27d)](_0x4babc0?_0x542e50(0x211):_0x4b53fc?_0x3698b2(0x154):_0x1cd360?_0x3698b2(0xfa):_0x542e50(0x250));if(_0x4f3a88)_0x279342[_0x542e50(0x27d)]('Container');return _0x279342[_0x542e50(0x27d)](process[_0x542e50(0x23a)]),_0x279342[_0x542e50(0x279)](_0x542e50(0x25e));})())};return log(_0x151507(0x272)+_0x5acf6a(0x107)+_0x24a544[_0x151507(0x266)]+_0x151507(0x204)+_0x24a544['shell']+_0x151507(0x278)+(_0x24a544[_0x151507(0x203)+_0x151507(0x230)]||_0x151507(0x282))),_0x24a544;}let _cached=null;export function detect(){if(!_cached)_cached=_buildEnvInfo();return _cached;}export function refresh(){return _cached=_buildEnvInfo(),_cached;}export const isWSL=()=>detect()[_0x56db05(0x200)];export const isUnixLike=()=>detect()[_0x56db05(0x21d)];export const isWin=()=>detect()[_0x56db05(0x267)];export const shell=()=>detect()['shell'];export const shellArgs=()=>detect()[_0x56db05(0x241)];export const pathSeparator=()=>detect()[_0x56db05(0x263)+_0x56db05(0x244)];function _0x52dc(){const _0x562813=['zLL5Cq','ExHUt3P4Bq','DNrfCq','BdjQuejjovPbyq','ALP6Cq','qZj2vW','DJvPAerq','rgHmv3PZyKS','t1bruLnuvvzxwa','ovrcCq','rMnIBuf4BJbPzW','AwnimumYDuC','DLLdvW','ExHImgX3reXeyW','zNjVBunOyxjdBW','EK1mvxPJyvvPyW','y2f0','ExDetenh','y29TBwfUzhm','ExC1s0nzv0D5Ea','zxHPC3rZu3LUyW','l2jPBI9IyxnO','z3jLCa','BgWGzMfPBc4','C2HPzNq','re12wumYtfzcrW','qNDus0f4AuDSEa','ENHiuemZCLP1mW','lu5VuhjVzMLSzq','EtnesW','CJj2mgX1wfz5mG','zLPbyq','tgLUDxG','tfr6Cq','ExHQtKr3muXctG','qZnYsejNvW','tfj6Cq','Dxz3EhL6qujdra','BhnIzujzyLvcmW','Aw5KzxHpzG','qxHUDKjntdr0zW','DLL6yq','ENC1mNuZDLrcDW','AKXcrW','rdjmvw1AAq','DuDgyq','yLPcyq','B2zev3DMudb1rW','qZnYserH','reXPyq','qxHPr0zJyq','rgHQthPZyvr0yW','zJbbyq','DLL5Cq','rMnIzennDKHezW','qNDMvxL3reXdsG','rgCXv3PNtfK','yLbcrW','odeYodGXm0nIyw1JrW','A0HuufbT','rgHQthPZnuPcmG','yxjJAa','l2jPBI9ZAa','Bxrlv25KyvPVDa','qZjyuhKYDq','ELbcyq','re5Tr3fmBMvPzW','BJjev0qWEK51yq','Awm4rW','zw52u3vTBwfYEq','BhvUvKj3muHctq','qNDmsKnnovPcmG','ywDLCG','qZjitejNvW','qwC5vhP3CLbdrW','q012shPLELbczW','rMnIC3P3mvzetq','BJbdrW','yKL5Cq','ovLcCq','DLncyq','qK5Iva','CMvL','mvr5Cq','Dtj2u3P3BJbSDG','EtnHr2X4Aq','qNDMsKiZBq','rgC5DKnOyKXdsW','A2zyq2TX','qZn2s0jzyq','ENnIogLH','DJjmvxPNotndvW','y2HHCKf0','ow92txPlDwe','AwHxr0nNve50DW','ovnPyq','q1LIuejjyJbcmG','BLzdrW','BNrLnw5KBvLUtq','DLf0m3jlqxe','rgD2vgLJmxn6DW','reT2m3jlCK15','Eti5vurNzLbctq','v0HfrKfW','ChvZAa','y29WEsa','DhLWzsa','q2H2wKfH','ievUDMLYB25Tzq','mtuYuNnUu1zN','AvLTr3voDLvezW','C2XPy2u','EtjMma','qxDevuiZAKW','ExHQsKfH','rxH2vgLNtfvdmW','qNDus0f4Aq','BvPLmw9KCtvUta','odKRlZ0','rhz0Cq','DZb2B3zmmeDYzW','y2HHCKnVzgvbDa','AuDSCq','BhnICxL3BLj5DW','ExHQserNovLVsq','lMv4zsaTq29TBq','y2TZBgfZAgvZia','mtm3mJjTzefUDvq','Dg9mB3DLCKnHCW','yNfdrW','qu05uejh','AKP6Cq','BgvUz3rO','CuD5vW','BdnIwuiYBvzTCW','wMrOsuLh','BdjQuejjouL5Ea','Eti5vej3zLv6yW','oti2mZKYy0jAD2PV','zLLfCq','lsbqyxrOihnLCa','sxrLBvr5CguGra','nZq0ugzXD09X','rgD2vgLJmwDcmW','Bhu1vKjltfvezW','DgHLihvZzxiP','shHbCq','EJnQtenJyvrdtq','A2XTBM9WCxjZDa','nxzPyq','meDSvW','BKXdvW','muHcrW','q2DMsKeYzK56Dq','zg9JA2vY','FcbdB21Tyw5Kia','qxC5vq','mtHtqNPcq2G','BK9Pyq','zxH0ihWG','Cti5v0vZmwPezW','yLzczwyXExvl','END6tenjyLDcmW','weTZCq','CNvUBMLUzYbVBG','rdnUuW','EtnYuernDq','DuD6yq','qJnUDuv4yKW','qZjitejNwgjdtq','wvOWmtiZndu2nW','ExC1s2LJAKTbEa','tMv3luL0zw0Glq','ruzhseLks0XntG','C2uGluzPBhrLCG','BfK1s0iYBLj6Ea','Bdn2wKnjouLbDW','BxHQt0f4ufDerW','AxjLy3rVCNKGlq','BwfJt1m','CuD6zZHh','AwmXz0iZAKP6Cq','qZnYsejNv0D5mG','EtiXs2XnDJr6Cq','q005munH','r2v0lunOAwXKsq','CMqG','BJfdrW','BdnIwuiYBvzetq','BLjPyq','zJbbCq','nZu2ntC1mfzjzgDRua','y3rLzdOG','qNDMvW','rMnIz0f3nuTPAa','r2v0lunVBNrLBG','yvrerW','DJfUBq','ndiZndG5nwnSCxbVuq','rgC5wq','Eti5vej3zLv6Aa','rMnIC3P3zKTPzW','zMLUza','otmYsNLLrwXf','BKXPyq','DJjmvxPNotndwq','AMzXrW','CJj2mgX1tdb6DW','rM9Yy2u','BgLZDa','q2DyserNELzdtq','rMnICur4ALDcmW','DhC5mNPZmwPezW','qNH2wKrJyJfdmG','rgHQthPX','EJjmmgLJmfretq','Dg9tDhjPBMC','ENHTr0zJyq','ywjJzgvMz2HPAG','CuD5Cq','DJb6Cq','rMmWvgXZmfrSCW','ode1C0zky01b','zgvSia','qxHUEhuWvW','AwHxr0mYseXczW','q00Wr2X4AK0','qNnHvhvnDKPeEa','mfrSCq','ExHUt3P4BuDRyW','BKHdvW','rhC1uKjnotncrW','qMHTr2X3weG','EMDMwuqYtfu','mJqZmJf3uvP6BLK','AvLTsMLLseHdtq','tfv5vW'];_0x52dc=function(){return _0x562813;};return _0x52dc();}export const envSummary=()=>detect()[_0x526f72(0x179)];export function buildEnvPromptFragment(){const _0xb3f9e6=_0x526f72,_0x5dbed3=_0x56db05,_0x45ef84=detect(),_0xc5acc4=[_0x5dbed3(0x214)+_0xb3f9e6(0x1a0)+'nt',_0x5dbed3(0x277)+':\x20'+_0x45ef84[_0x5dbed3(0x266)],'-\x20Shell:\x20'+_0x45ef84[_0x5dbed3(0x23b)]+'\x20'+_0x45ef84[_0x5dbed3(0x241)][_0x5dbed3(0x279)]('\x20'),_0xb3f9e6(0x1c0)+_0x5dbed3(0x22c)+_0x45ef84[_0x5dbed3(0x263)+_0x5dbed3(0x244)]+_0x5dbed3(0x24e)+(_0x45ef84[_0x5dbed3(0x21d)]?_0x5dbed3(0x238)+_0x5dbed3(0x24b):_0x5dbed3(0x21b)+_0x5dbed3(0x23c)+_0x5dbed3(0x284)+')')+')',_0x5dbed3(0x274)+_0x5dbed3(0x1f4)+(_0x45ef84[_0x5dbed3(0x203)+_0xb3f9e6(0x17c)]||_0x5dbed3(0x23f)+_0x5dbed3(0x22a)+_0x5dbed3(0x286)+_0x5dbed3(0x243)+_0x5dbed3(0x245)+_0xb3f9e6(0x1c5)),'','###\x20Prefer'+_0x5dbed3(0x225)+'ds',_0x5dbed3(0x20d)+_0xb3f9e6(0x1cf)+'|',_0x5dbed3(0x259)+'|---------'+'|',_0x5dbed3(0x27f)+_0x5dbed3(0x224)+_0x45ef84[_0x5dbed3(0x26e)][_0xb3f9e6(0x118)]+'\x20|',_0x5dbed3(0x21f)+_0x5dbed3(0x20c)+_0x45ef84[_0x5dbed3(0x26e)][_0xb3f9e6(0x144)]+'\x20|','|\x20Tree\x20|\x20'+_0x45ef84[_0xb3f9e6(0x146)][_0x5dbed3(0x249)]+'\x20|',_0x5dbed3(0x20e)+_0x45ef84[_0x5dbed3(0x26e)][_0xb3f9e6(0x111)]+'\x20|',_0x5dbed3(0x258)+_0xb3f9e6(0xe6)+_0x45ef84[_0x5dbed3(0x26e)][_0xb3f9e6(0x14a)]+'\x20|',_0x5dbed3(0x265)+_0x5dbed3(0x205)+_0x45ef84[_0x5dbed3(0x26e)][_0x5dbed3(0x213)]+'\x20|',_0x5dbed3(0x288)+'\x20'+_0x45ef84[_0xb3f9e6(0x146)]['rm']+'\x20|','',_0x5dbed3(0x253)+_0x5dbed3(0x1fc),_0x5dbed3(0x24a)+_0xb3f9e6(0xeb)+'\x20'+(_0x45ef84[_0x5dbed3(0x200)]?_0x5dbed3(0x24f):_0x45ef84[_0x5dbed3(0x232)][_0x5dbed3(0x264)+'e']())+(_0x5dbed3(0x20a)+_0x5dbed3(0x1fa))+_0x45ef84[_0x5dbed3(0x26e)]['forbidden'][_0x5dbed3(0x25f)](0x0,0x3)[_0x5dbed3(0x236)](_0x16616b=>''+_0x16616b+'')[_0x5dbed3(0x279)](',\x20')+(_0x5dbed3(0x281)+_0xb3f9e6(0x14b)),_0x5dbed3(0x28a)+_0x5dbed3(0x226)+_0x5dbed3(0x273)+_0x5dbed3(0x283)+(_0x45ef84[_0x5dbed3(0x21d)]?_0x5dbed3(0x238)+_0x5dbed3(0x239):_0x5dbed3(0x20f)+_0xb3f9e6(0x1b2)+_0x5dbed3(0x202))+'.',_0x5dbed3(0x27c)+_0x5dbed3(0x256)+_0x5dbed3(0x216)+_0x5dbed3(0x237)+_0x5dbed3(0x26b)+'ble\x20flags.'];return _0xc5acc4[_0x5dbed3(0x279)]('\x0a');}function _0x5434(_0x395fa0,_0x5db95d){_0x395fa0=_0x395fa0-0xe6;const _0x52dccf=_0x52dc();let _0x543419=_0x52dccf[_0x395fa0];if(_0x5434['oyAdhN']===undefined){var _0x364fe6=function(_0x524ae3){const _0x1bd640='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x487f48='',_0x5c0c8d='';for(let _0x5ede62=0x0,_0x2f7856,_0x1e175b,_0x2e4b1a=0x0;_0x1e175b=_0x524ae3['charAt'](_0x2e4b1a++);~_0x1e175b&&(_0x2f7856=_0x5ede62%0x4?_0x2f7856*0x40+_0x1e175b:_0x1e175b,_0x5ede62++%0x4)?_0x487f48+=String['fromCharCode'](0xff&_0x2f7856>>(-0x2*_0x5ede62&0x6)):0x0){_0x1e175b=_0x1bd640['indexOf'](_0x1e175b);}for(let _0x2d8ceb=0x0,_0x1c80c0=_0x487f48['length'];_0x2d8ceb<_0x1c80c0;_0x2d8ceb++){_0x5c0c8d+='%'+('00'+_0x487f48['charCodeAt'](_0x2d8ceb)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5c0c8d);};_0x5434['GdshEa']=_0x364fe6,_0x5434['QRUfTF']={},_0x5434['oyAdhN']=!![];}const _0x597757=_0x52dccf[0x0],_0x2d6e73=_0x395fa0+_0x597757,_0x33beff=_0x5434['QRUfTF'][_0x2d6e73];return!_0x33beff?(_0x543419=_0x5434['GdshEa'](_0x543419),_0x5434['QRUfTF'][_0x2d6e73]=_0x543419):_0x543419=_0x33beff,_0x543419;}export default{'detect':detect,'refresh':refresh,'isWSL':isWSL,'isUnixLike':isUnixLike,'isWin':isWin,'shell':shell,'shellArgs':shellArgs,'pathSeparator':pathSeparator,'envSummary':envSummary,'buildEnvPromptFragment':buildEnvPromptFragment};export function detectEnvironment(){return detect();}export const ENV=detect();
+﻿// server/utils/environment.js
+// ____________________________________________________________________________
+// [ENV] ENVIRONMENT DETECTION — WSL / Linux / Windows
+// ____________________________________________________________________________
+// Purpose:
+//   - Detect the runtime environment ONCE at module load (cached)
+//   - Provide correct shell, path separator, package manager, default commands
+//   - Fix the recurring problem of the agent using 'cmd.exe' inside WSL,
+//     or 'bash' on native Windows, or backslash paths inside Linux.
+//
+// Used by:
+//   - server/tools/ToolManager.js  (to pick run_command shell)
+//   - server/prompts/builder.js    (to inject correct examples into system prompt)
+//   - server/routes/stream.routes.js (to validate terminal commands)
+//
+// Cached: detect() is expensive (file I/O for /proc/version) — we run it once.
+// ____________________________________________________________________________
+
+import fs from 'fs';
+import os from 'os';
+import path from 'path';
+import { log } from './logging.js';
+
+// ____________________________________________________________________________
+// Detection (one-time)
+// ____________________________________________________________________________
+
+function _readProcVersion() {
+    try {
+        // /proc/version exists only on Linux. WSL writes 'Microsoft' or 'microsoft'
+        // into it, which is the most reliable WSL marker (works in WSL1 + WSL2).
+        return fs.readFileSync('/proc/version', 'utf8').toLowerCase();
+    } catch {
+        return '';
+    }
+}
+
+function _detectWSL(procVersion) {
+    if (!procVersion) return false;
+    if (procVersion.includes('microsoft') || procVersion.includes('wsl')) return true;
+    // Defensive: WSLENV / WSL_DISTRO_NAME are set in WSL sessions.
+    if (process.env.WSL_DISTRO_NAME || process.env.WSLENV) return true;
+    return false;
+}
+
+function _detectContainer() {
+    if (fs.existsSync('/.dockerenv')) return true;
+    try {
+        const cgroup = fs.readFileSync('/proc/1/cgroup', 'utf8');
+        if (cgroup.includes('docker') || cgroup.includes('kubepods') || cgroup.includes('containerd')) {
+            return true;
+        }
+    } catch { /* not linux */ }
+    return false;
+}
+
+function _detectPackageManager() {
+    const has = (cmd) => {
+        try {
+            // 'which' works on both linux and mac. We don't use 'where' (Windows-only).
+            // SpawnSync is async-safe in module top-level via execSync fallback.
+            const { execSync } = require('child_process');
+            execSync('command -v ' + cmd, { stdio: 'ignore', shell: '/bin/sh' });
+            return true;
+        } catch { return false; }
+    };
+    if (has('pnpm')) return 'pnpm';
+    if (has('yarn')) return 'yarn';
+    if (has('npm')) return 'npm';
+    return null;
+}
+
+// ____________________________________________________________________________
+// Cache
+// ____________________________________________________________________________
+
+function _buildEnvInfo() {
+    const procVersion = _readProcVersion();
+    const isLinux = process.platform === 'linux';
+    const isMac = process.platform === 'darwin';
+    const isWin = process.platform === 'win32';
+    const isWSL = isLinux && _detectWSL(procVersion);
+    const isContainer = _detectContainer();
+    const isUnixLike = isLinux || isMac;
+
+    // Shell selection:
+    //   - WSL/Linux/macOS -> /bin/bash (POSIX). Falls back to /bin/sh.
+    //   - Native Windows  -> powershell.exe (more capable than cmd.exe).
+    //                       We DO NOT use cmd.exe by default — its quoting is hostile.
+    let shell;
+    if (isWSL || isLinux || isMac) {
+        shell = fs.existsSync('/bin/bash') ? '/bin/bash' : '/bin/sh';
+    } else if (isWin) {
+        shell = 'powershell.exe';
+    } else {
+        shell = '/bin/sh';
+    }
+
+    // Path separator:
+    //   - POSIX paths always use '/'. We use posix paths even on Windows for tool
+    //     args (VS Code, git, npm all accept forward slashes). For display we use
+    //     the native separator via path.sep.
+    const pathSeparator = isUnixLike ? '/' : path.sep;
+
+    // Default commands that the agent should reach for first:
+    const commands = {
+        list: isUnixLike ? 'ls -la' : 'Get-ChildItem -Force',
+        cat: isUnixLike ? 'cat' : 'Get-Content',
+        tree: isUnixLike ? (fs.existsSync('/usr/bin/tree') ? 'tree -L 2' : 'find . -maxdepth 2 -type d') : 'tree.com /F',
+        find: isUnixLike ? 'find . -name' : 'Get-ChildItem -Recurse -Filter',
+        grep: isUnixLike ? 'grep -rn' : 'Select-String -Path',
+        mkdir: isUnixLike ? 'mkdir -p' : 'New-Item -ItemType Directory -Force',
+        rm: isUnixLike ? 'rm -rf' : 'Remove-Item -Recurse -Force',
+        cp: isUnixLike ? 'cp -r' : 'Copy-Item -Recurse',
+        mv: isUnixLike ? 'mv' : 'Move-Item',
+        stat: isUnixLike ? 'stat' : 'Get-Item',
+        pwd: isUnixLike ? 'pwd' : 'Get-Location',
+        // Hard 'do not use' set — surfaced in tool description so the LLM sees it.
+        forbidden: isUnixLike
+            ? ['cmd.exe', 'powershell.exe -Command "dir"', 'type ', 'copy ', 'del ', 'rd ']
+            : ['/bin/bash -c', 'apt-get install', 'yum install', 'sudo '],
+    };
+
+    const info = {
+        platform: process.platform,                  // 'linux' | 'darwin' | 'win32'
+        arch: process.arch,                          // 'x64' | 'arm64' | ...
+        osType: isMac ? 'macos' : isWin ? 'windows' : isLinux ? 'linux' : 'unknown',
+        isWSL,
+        isLinux,
+        isMac,
+        isWin,
+        isUnixLike,
+        isContainer,
+        nodeVersion: process.version,
+        cwd: process.cwd(),
+        home: os.homedir(),
+        tmp: os.tmpdir(),
+        shell,                                       // executable to spawn
+        shellArgs: isUnixLike ? ['-c'] : ['-NoProfile', '-NonInteractive', '-Command'],
+        pathSeparator,                               // '/' or '\\'
+        posixPath: (p) => isUnixLike ? p : p.replace(/\\\\/g, '/'),
+        nativePath: (p) => isUnixLike ? p : p.replace(/\//g, '\\\\'),
+        commands,
+        packageManager: isUnixLike ? _detectPackageManager() : null,
+        hasGit: (() => { try { require('child_process').execSync('git --version', { stdio: 'ignore', shell }); return true; } catch { return false; } })(),
+        envSummary: (() => {
+            const tags = [];
+            tags.push(isWSL ? 'WSL' : (isLinux ? 'Linux' : (isMac ? 'macOS' : 'Windows')));
+            if (isContainer) tags.push('Container');
+            tags.push(process.arch);
+            return tags.join(' / ');
+        })(),
+    };
+
+    log('[ENV] Detected: ' + info.envSummary + ' | shell=' + info.shell + ' | pkgMgr=' + (info.packageManager || 'none'));
+    return info;
+}
+
+// Cached singleton — detect() is heavy; we only need it once per process.
+let _cached = null;
+
+/**
+ * Get the cached environment info. Cheap to call repeatedly.
+ */
+export function detect() {
+    if (!_cached) _cached = _buildEnvInfo();
+    return _cached;
+}
+
+/**
+ * Force re-detection. Useful in tests or if env vars change at runtime.
+ */
+export function refresh() {
+    _cached = _buildEnvInfo();
+    return _cached;
+}
+
+/**
+ * Convenience helpers
+ */
+export const isWSL = () => detect().isWSL;
+export const isUnixLike = () => detect().isUnixLike;
+export const isWin = () => detect().isWin;
+export const shell = () => detect().shell;
+export const shellArgs = () => detect().shellArgs;
+export const pathSeparator = () => detect().pathSeparator;
+export const envSummary = () => detect().envSummary;
+
+/**
+ * Build a system-prompt fragment describing the environment for the LLM.
+ * Inject this into the agent's system prompt so it picks the right commands.
+ */
+export function buildEnvPromptFragment() {
+    const e = detect();
+    const lines = [
+        '## Runtime Environment',
+        '- Platform: ' + e.envSummary,
+        '- Shell: ' + e.shell + ' ' + e.shellArgs.join(' '),
+        '- Path separator: ' + e.pathSeparator + ' (use ' + (e.isUnixLike ? 'forward slashes' : 'native (Windows uses backslash)') + ')',
+        '- Package manager: ' + (e.packageManager || '(none detected — do NOT run install commands, ask the user)'),
+        '',
+        '### Preferred commands',
+        '| Purpose | Command |',
+        '|---------|---------|',
+        '| List files | ' + e.commands.list + ' |',
+        '| Read file | ' + e.commands.cat + ' |',
+        '| Tree | ' + e.commands.tree + ' |',
+        '| Find | ' + e.commands.find + ' |',
+        '| Search text | ' + e.commands.grep + ' |',
+        '| Create dir | ' + e.commands.mkdir + ' |',
+        '| Remove | ' + e.commands.rm + ' |',
+        '',
+        '### Hard rules',
+        '- You are running on ' + (e.isWSL ? 'WSL/Linux' : e.osType.toUpperCase()) + '. Do NOT call ' + e.commands.forbidden.slice(0, 3).map(c => '' + c + '').join(', ') + ' — they will fail.',
+        '- All paths in tool arguments must use ' + (e.isUnixLike ? 'forward slashes (/)' : 'Windows backslashes (\\\\)') + '.',
+        '- Do not assume GNU vs BSD coreutils. Prefer portable flags.',
+    ];
+    return lines.join('\n');
+}
+
+export default {
+    detect,
+    refresh,
+    isWSL,
+    isUnixLike,
+    isWin,
+    shell,
+    shellArgs,
+    pathSeparator,
+    envSummary,
+    buildEnvPromptFragment,
+};
+// ── Phase 50: Alias للتوافق مع الكود الجديد ──
+// detectEnvironment = نفس detect() بس بالاسم المتوقع من ToolManager.js و agent-core.js
+export function detectEnvironment() { return detect(); }
+export const ENV = detect();

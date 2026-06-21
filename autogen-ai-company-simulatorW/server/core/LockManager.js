@@ -1,1 +1,375 @@
-const _0x32c33c=_0x23bd;function _0x23bd(_0x5b49ce,_0xf8e135){_0x5b49ce=_0x5b49ce-0x1b5;const _0x5d1c9b=_0x5d1c();let _0x23bd32=_0x5d1c9b[_0x5b49ce];if(_0x23bd['RmHReI']===undefined){var _0x4e7c32=function(_0x213768){const _0x2db0a3='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x24e2c3='',_0x1ad1d8='';for(let _0x589f28=0x0,_0x4a0d10,_0x33cf77,_0x742678=0x0;_0x33cf77=_0x213768['charAt'](_0x742678++);~_0x33cf77&&(_0x4a0d10=_0x589f28%0x4?_0x4a0d10*0x40+_0x33cf77:_0x33cf77,_0x589f28++%0x4)?_0x24e2c3+=String['fromCharCode'](0xff&_0x4a0d10>>(-0x2*_0x589f28&0x6)):0x0){_0x33cf77=_0x2db0a3['indexOf'](_0x33cf77);}for(let _0x45df3f=0x0,_0x58269f=_0x24e2c3['length'];_0x45df3f<_0x58269f;_0x45df3f++){_0x1ad1d8+='%'+('00'+_0x24e2c3['charCodeAt'](_0x45df3f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x1ad1d8);};_0x23bd['XNTZlm']=_0x4e7c32,_0x23bd['NYdlPd']={},_0x23bd['RmHReI']=!![];}const _0x10fbcc=_0x5d1c9b[0x0],_0x34046d=_0x5b49ce+_0x10fbcc,_0x3848da=_0x23bd['NYdlPd'][_0x34046d];return!_0x3848da?(_0x23bd32=_0x23bd['XNTZlm'](_0x23bd32),_0x23bd['NYdlPd'][_0x34046d]=_0x23bd32):_0x23bd32=_0x3848da,_0x23bd32;}(function(_0x4f1ed6,_0x1a2e95){const _0x220e0b=_0x23bd,_0x2dfdce=_0x4f1ed6();while(!![]){try{const _0x3c3917=-parseInt(_0x220e0b(0x1d2))/0x1*(-parseInt(_0x220e0b(0x1b7))/0x2)+parseInt(_0x220e0b(0x229))/0x3*(-parseInt(_0x220e0b(0x236))/0x4)+parseInt(_0x220e0b(0x226))/0x5*(-parseInt(_0x220e0b(0x228))/0x6)+-parseInt(_0x220e0b(0x234))/0x7+parseInt(_0x220e0b(0x20d))/0x8+parseInt(_0x220e0b(0x1ef))/0x9*(parseInt(_0x220e0b(0x201))/0xa)+-parseInt(_0x220e0b(0x212))/0xb;if(_0x3c3917===_0x1a2e95)break;else _0x2dfdce['push'](_0x2dfdce['shift']());}catch(_0x1ca03e){_0x2dfdce['push'](_0x2dfdce['shift']());}}}(_0x5d1c,0xb9e4e));const _0x4e7f27=_0x5626;function _0x5626(_0x1ad1d8,_0x589f28){const _0x1326c9=_0x23bd;_0x1ad1d8=_0x1ad1d8-0x13b;const _0x4a0d10=_0x53d3();let _0x33cf77=_0x4a0d10[_0x1ad1d8];if(_0x5626[_0x1326c9(0x1ba)]===undefined){var _0x742678=function(_0x2404e7){const _0x9cea15=_0x1326c9,_0x4c0c00=_0x9cea15(0x1e2)+_0x9cea15(0x1e7)+_0x9cea15(0x1ea)+_0x9cea15(0x1f0)+'OPQRSTUVWX'+_0x9cea15(0x20b)+_0x9cea15(0x1da);let _0x417d4a='',_0x11cf21='';for(let _0x2cb532=0x0,_0x38208c,_0x13ec97,_0x1efe82=0x0;_0x13ec97=_0x2404e7['charAt'](_0x1efe82++);~_0x13ec97&&(_0x38208c=_0x2cb532%0x4?_0x38208c*0x40+_0x13ec97:_0x13ec97,_0x2cb532++%0x4)?_0x417d4a+=String[_0x9cea15(0x21a)+'de'](0xff&_0x38208c>>(-0x2*_0x2cb532&0x6)):0x0){_0x13ec97=_0x4c0c00[_0x9cea15(0x1c1)](_0x13ec97);}for(let _0x16407e=0x0,_0x81eac3=_0x417d4a[_0x9cea15(0x23c)];_0x16407e<_0x81eac3;_0x16407e++){_0x11cf21+='%'+('00'+_0x417d4a[_0x9cea15(0x1c8)](_0x16407e)[_0x9cea15(0x1f6)](0x10))[_0x9cea15(0x1c2)](-0x2);}return decodeURIComponent(_0x11cf21);};_0x5626[_0x1326c9(0x1c4)]=_0x742678,_0x5626[_0x1326c9(0x235)]={},_0x5626['qrunAN']=!![];}const _0x45df3f=_0x4a0d10[0x0],_0x58269f=_0x1ad1d8+_0x45df3f,_0x2e0b4d=_0x5626['tJHsqd'][_0x58269f];return!_0x2e0b4d?(_0x33cf77=_0x5626[_0x1326c9(0x1c4)](_0x33cf77),_0x5626[_0x1326c9(0x235)][_0x58269f]=_0x33cf77):_0x33cf77=_0x2e0b4d,_0x33cf77;}(function(_0x14ccae,_0x278639){const _0x5d9446=_0x23bd,_0x4505c4=_0x5626,_0xb2c2fa=_0x14ccae();while(!![]){try{const _0x4f17c5=-parseInt(_0x4505c4(0x170))/0x1+-parseInt(_0x4505c4(0x141))/0x2*(-parseInt(_0x4505c4(0x183))/0x3)+-parseInt(_0x4505c4(0x17e))/0x4*(-parseInt(_0x4505c4(0x15c))/0x5)+parseInt(_0x4505c4(0x144))/0x6+-parseInt(_0x4505c4(0x16a))/0x7+parseInt(_0x4505c4(0x17c))/0x8+-parseInt(_0x4505c4(0x145))/0x9*(parseInt(_0x4505c4(0x167))/0xa);if(_0x4f17c5===_0x278639)break;else _0xb2c2fa['push'](_0xb2c2fa[_0x5d9446(0x204)]());}catch(_0x408364){_0xb2c2fa['push'](_0xb2c2fa['shift']());}}}(_0x53d3,0x60850));import _0x24e2c3 from'events';const LOCK_TIMEOUT=0x7530;function _0x53d3(){const _0x55e1bd=_0x23bd,_0x4d369a=['y2XLyw51Ce'+_0x55e1bd(0x1c5),_0x55e1bd(0x1e9)+'a',_0x55e1bd(0x1f3),_0x55e1bd(0x21b)+'4G',_0x55e1bd(0x208)+_0x55e1bd(0x1d1),'x3jLBw92zu'+_0x55e1bd(0x1c6),_0x55e1bd(0x1d3)+_0x55e1bd(0x21d),_0x55e1bd(0x1d9),_0x55e1bd(0x221),_0x55e1bd(0x1fd),_0x55e1bd(0x22b)+_0x55e1bd(0x1cc),_0x55e1bd(0x1bc)+'q','z2v0tg9JA3'+'m',_0x55e1bd(0x1cb)+_0x55e1bd(0x1bf),_0x55e1bd(0x20a)+'m',_0x55e1bd(0x1b5),_0x55e1bd(0x1df),_0x55e1bd(0x1bb)+_0x55e1bd(0x238),_0x55e1bd(0x20e)+'v1zq',_0x55e1bd(0x1d6)+'q',_0x55e1bd(0x1fb),_0x55e1bd(0x210)+_0x55e1bd(0x20f),_0x55e1bd(0x23d)+'u','Bg9JA3m',_0x55e1bd(0x211)+_0x55e1bd(0x1eb),'zMLSDgvY','Bg9JA0fJCx'+_0x55e1bd(0x1dc),'zxjDipcFLj'+'iG',_0x55e1bd(0x1fc)+'e',_0x55e1bd(0x1f2)+_0x55e1bd(0x213),_0x55e1bd(0x237),_0x55e1bd(0x1d8)+_0x55e1bd(0x233),_0x55e1bd(0x20c)+_0x55e1bd(0x216),_0x55e1bd(0x203),_0x55e1bd(0x1dd)+_0x55e1bd(0x1cc),_0x55e1bd(0x223),_0x55e1bd(0x220)+_0x55e1bd(0x215),_0x55e1bd(0x200),_0x55e1bd(0x1e5),_0x55e1bd(0x217)+_0x55e1bd(0x215),'ywnXDwLYzw'+_0x55e1bd(0x1be),_0x55e1bd(0x205)+'f0','z2v0u3rHDh'+'m','C2L6zq',_0x55e1bd(0x1f5)+'KGq2XLyq',_0x55e1bd(0x21e)+'aG','igj5ia',_0x55e1bd(0x227)+'G','igv4CgLYzw'+'qGBa',_0x55e1bd(0x23a)+_0x55e1bd(0x1e6),'AxjLzeXVy2'+'TZ',_0x55e1bd(0x1fe)+'v4Ca',_0x55e1bd(0x1d5),_0x55e1bd(0x1e0)+_0x55e1bd(0x222),_0x55e1bd(0x207)+'CGzG',_0x55e1bd(0x1fa)+'rQAhLuva',_0x55e1bd(0x22d),'zxjDipcFLj'+_0x55e1bd(0x232),'z2v0',_0x55e1bd(0x1ee),_0x55e1bd(0x1d7),'B3iG',_0x55e1bd(0x1e4),'x3bYB2nLC3'+_0x55e1bd(0x202),_0x55e1bd(0x1e3)+_0x55e1bd(0x1cf),_0x55e1bd(0x214)+_0x55e1bd(0x1c3),'mZbWDfLktv'+'G',_0x55e1bd(0x214)+_0x55e1bd(0x1c7),'AxnfEhbPCM'+'vK',_0x55e1bd(0x225)+'jequDUCG',_0x55e1bd(0x22e),_0x55e1bd(0x23b),'y2XLyxi','zxj2ywW','Axn0zw5LCN'+'m',_0x55e1bd(0x1f7)+'zKtNu',_0x55e1bd(0x22c),_0x55e1bd(0x1cd),_0x55e1bd(0x224),_0x55e1bd(0x1b8),_0x55e1bd(0x1f1)];return _0x53d3=function(){return _0x4d369a;},_0x53d3();}export const LockType={'READ':_0x4e7f27(0x17d),'WRITE':_0x4e7f27(0x174)};export const LockStatus={'ACQUIRED':_0x32c33c(0x218),'WAITING':_0x32c33c(0x1c9),'RELEASED':_0x32c33c(0x1f9),'TIMEOUT':_0x4e7f27(0x15d)};class LockInfo{constructor(_0x3dd34e,_0x1ac71e,_0x1599f4){const _0x531530=_0x4e7f27;this[_0x531530(0x154)]=_0x3dd34e,this[_0x531530(0x18a)]=_0x1ac71e,this[_0x531530(0x13b)]=_0x1599f4,this[_0x531530(0x14d)]=Date[_0x531530(0x178)](),this[_0x531530(0x14e)]=Date[_0x531530(0x178)]()+LOCK_TIMEOUT,this[_0x531530(0x14b)]=LockStatus[_0x531530(0x189)];}[_0x32c33c(0x1b9)](){const _0x55aad6=_0x4e7f27;return Date[_0x55aad6(0x178)]()>this[_0x55aad6(0x14e)];}[_0x32c33c(0x21c)](_0x1e4908=LOCK_TIMEOUT){const _0x57293b=_0x4e7f27;this[_0x57293b(0x14e)]=Date['now']()+_0x1e4908;}}function _0x5d1c(){const _0x5e45e8=['Aw5KzxHpzG','C2XPy2u','wfz5vW','q0HjBfHM','tfveyq','ELLcvW','zLncyq','y2HHCKnVzgvbDa','D2fPDgLUzW','BMvKia','BxrHv25KCtvemG','tfL6Cq','DgC5sKfx','y2fUqwnXDwLYzq','zJf6Cq','x3bYB2nLC3nxyq','yLncvW','mte3ntm4zwTrshHx','BxrPmg1krZvUta','AgfZ','q012wKiYwdj6Cq','CxvUCNz1thnYDq','EMD2wKrOALzfCq','BvPhnw1Kq1PTzW','q012shPH','odKRlZ0','AxrPBMDrDwv1zq','DLbdrW','qMC5sKeWDJrdzW','x3jLBw92zuzYBW','re1Mu0r3DLO','AwDyvNKYvfPPzW','CMvSzwfZzuXVyW','ywjJzgvMz2HPAG','rdjMuerNtfv6mq','qMC5tG','qZnYserODLO','nuH6vW','A2XTBM9WCxjZDa','tg9JA3m','qMC5sKfzyLzcsq','Dxz3EhL6qujdra','yM1cmM5s','D2fPDgLUz1f1zq','Bg9JA3m','ENC1mennteXdvW','nduZntC3nwLjqxPtuq','ruzhseLks0XntG','qJjUuKnx','AwD2nenNtfL6DW','qK05mW','Bg9JA1r5Cgu','ENHQrgLWy0zqnW','Dg9tDhjPBMC','BKPXwM1ADJn3DW','y2SGDhLWztOG','CMvSzwfZzwq','Bxr1wg9KEtjUEa','ExDetejoCMP6yq','BMrICKroCJndDG','DuT2yNjH','EtjythL3ntfdzq','CMvTB3zLqwXSta','ExHUthPJyq','mJbMu1fsAw4','BNH5Cq','qZj2ma','C2HPzNq','ENHiv0f4AKXdma','zxj2ywW','AwHesef4CLbctq','C3C1mNL3wfb6yW','ywDLBNrjza','qxC1sKjODKT6Ea','wvOWmtiZndu2nW','BuPdww1KDvHTEa','ndq5ndG0ofLhs09jsG','qxHYuejnrhjeDW','CLbcCq','qZjmmef3ovvPAa','ENHQrgLVA3btyW','mtm3nZeYodvxtLbRq3a','CtzPyq','q012u3P3zLP6Dq','DKTPyq','sfPYD2PsqLC','AwHQtejNDKHdmG','ywnXDwLYzwq','Bg9JA1jLBgvHCW','zNjVBunOyxjdBW','AwDyvNKYu0DcmG','zxH0zw5K','sdbdmfaZrhe','ENHQrgLWy0zmEG','z2v0','AwDMsKn4DLbdtq','BMHitur3DMj3Cq','ELzdrW','qNzMmxP4DKW','EK1mvxPH','BuPhm25KrZfVzq','mti4nxr3t3rTsW','EK1mu3P2yKHezW','nZG0mNvYs2Tyra','odGYDgPqB2Pj','tg9JAYbHy3f1Aq','EtjMvxf3BLHeDW','ENCXuerH','rgDmvhP3otfeyq','EMD2u3P4CKW','zxjDipcFLjmG','uKvbra','Bg9N','BuD1txztENe','BNfYD1bQqxe','mJiZmtq0nM5ZC2jpDG','DePiC3fK','ndi0ogfhrerHyG','AwC5vwLH','ouPbvW','zxzLCNK','DZbyvNKYvg55DW','DJfQANzLDq','BgvUz3rO','qMC5sKeXCJvdzW','ywnXDwLYzuXVyW','qMD2vxOZCK8','DMfSDwvZ','mJrLwufoEK0','rdnQuerNDq','AxnfEhbPCMvK','Cxj1BKfo','EdjewxL3ntb0zW','qxHUBuiYBLj6DW','Bvf1zxvL','CMjeyq','mxjeteHl','ChvZAa'];_0x5d1c=function(){return _0x5e45e8;};return _0x5d1c();}export class LockManager extends _0x24e2c3{constructor(){const _0x49de95=_0x32c33c,_0x353170=_0x4e7f27;super(),this[_0x353170(0x13c)]=new Map(),this[_0x353170(0x165)+'ue']=new Map(),this[_0x353170(0x176)+_0x49de95(0x206)]=setInterval(()=>this[_0x353170(0x158)+_0x353170(0x157)](),0x1388);}async[_0x32c33c(0x23e)+'k'](_0x43212a,_0xf548a6,_0x5c59ee=LockType[_0x32c33c(0x230)],_0x3bffe3=LOCK_TIMEOUT){const _0x2829de=_0x32c33c,_0x3693af=_0x4e7f27;if(!Object[_0x2829de(0x1b6)](LockType)[_0x3693af(0x184)](_0x5c59ee))throw new Error(_0x3693af(0x17a)+_0x2829de(0x1f8)+_0x5c59ee);if(this[_0x3693af(0x180)+_0x3693af(0x172)](_0x43212a,_0x5c59ee))return this[_0x3693af(0x187)](_0x43212a,_0xf548a6,_0x5c59ee,_0x3bffe3);return new Promise((_0x35334e,_0x30da56)=>{const _0x1fe92a=_0x2829de,_0x5c81e5=_0x3693af;!this[_0x5c81e5(0x165)+'ue'][_0x1fe92a(0x1d4)](_0x43212a)&&this[_0x1fe92a(0x1ec)+'ue'][_0x5c81e5(0x146)](_0x43212a,[]);const _0x220839=setTimeout(()=>{const _0x272e27=_0x1fe92a,_0x5d0feb=_0x5c81e5;this[_0x272e27(0x1de)+_0x5d0feb(0x148)](_0x43212a,_0xf548a6),_0x30da56(new Error(_0x272e27(0x22a)+_0x5d0feb(0x18b)+'eout\x20for\x20'+_0x43212a+_0x5d0feb(0x153)+_0xf548a6));},_0x3bffe3);this['waitingQue'+'ue'][_0x5c81e5(0x15f)](_0x43212a)[_0x1fe92a(0x1c0)]({'agentId':_0xf548a6,'lockType':_0x5c59ee,'resolve':_0x2f020a=>{clearTimeout(_0x220839),_0x35334e(_0x2f020a);},'reject':_0x211305=>{clearTimeout(_0x220839),_0x30da56(_0x211305);}}),console[_0x5c81e5(0x163)](_0x5c81e5(0x156)+_0x5c81e5(0x152)+_0xf548a6+(_0x5c81e5(0x15b)+_0x5c81e5(0x162))+_0x5c59ee+_0x5c81e5(0x179)+_0x43212a);});}[_0x32c33c(0x1e1)+'k'](_0x1b957f,_0x202b3c){const _0x5d97f9=_0x32c33c,_0x29961c=_0x4e7f27,_0x199374=this[_0x29961c(0x13c)][_0x29961c(0x15f)](_0x1b957f);if(!_0x199374)return![];const _0x3327fe=_0x199374[_0x29961c(0x185)],_0x1588b4=_0x199374[_0x29961c(0x13e)](_0x260a43=>_0x260a43[_0x29961c(0x18a)]!==_0x202b3c);if(_0x1588b4[_0x5d97f9(0x23c)]===_0x3327fe)return![];return _0x1588b4[_0x29961c(0x185)]===0x0?this[_0x29961c(0x13c)][_0x29961c(0x16b)](_0x1b957f):this[_0x29961c(0x13c)][_0x29961c(0x146)](_0x1b957f,_0x1588b4),console[_0x29961c(0x163)](_0x29961c(0x156)+_0x5d97f9(0x22f)+_0x202b3c+(_0x29961c(0x14c)+_0x29961c(0x177))+_0x1b957f),this[_0x5d97f9(0x1d0)+_0x29961c(0x188)](_0x1b957f),this[_0x29961c(0x171)](_0x5d97f9(0x219)+'ed',{'filePath':_0x1b957f,'agentId':_0x202b3c}),!![];}[_0x4e7f27(0x168)+_0x32c33c(0x1e8)](_0x1bb6d1){const _0x2702bd=_0x32c33c,_0x52e697=_0x4e7f27;let _0x51eda6=0x0;for(const [_0x3b3a98,_0x29d9b5]of this[_0x52e697(0x13c)][_0x52e697(0x160)]()){const _0x4a0559=_0x29d9b5[_0x52e697(0x13e)](_0x4a7d9a=>_0x4a7d9a[_0x2702bd(0x209)]===_0x1bb6d1);_0x51eda6+=_0x4a0559[_0x52e697(0x185)],_0x4a0559[_0x52e697(0x185)]>0x0&&this[_0x52e697(0x166)+'k'](_0x3b3a98,_0x1bb6d1);}return _0x51eda6>0x0&&console[_0x52e697(0x163)](_0x52e697(0x156)+_0x52e697(0x15e)+_0x52e697(0x14a)+_0x51eda6+(_0x52e697(0x15a)+'\x20')+_0x1bb6d1),_0x51eda6;}[_0x4e7f27(0x181)](_0x609bd2){const _0x27c742=_0x4e7f27,_0x2d65b9=this[_0x27c742(0x13c)][_0x27c742(0x15f)](_0x609bd2);return _0x2d65b9&&_0x2d65b9[_0x27c742(0x185)]>0x0;}[_0x4e7f27(0x182)](_0x2e80fb){const _0x30b769=_0x4e7f27;return this['locks'][_0x30b769(0x15f)](_0x2e80fb)||[];}['hasLock'](_0x124ec1,_0x25aa43){const _0x9654dd=_0x4e7f27,_0x118238=this[_0x9654dd(0x13c)][_0x9654dd(0x15f)](_0x124ec1);if(!_0x118238)return null;return _0x118238[_0x9654dd(0x173)](_0x1fbec0=>_0x1fbec0[_0x9654dd(0x18a)]===_0x25aa43)||null;}[_0x32c33c(0x1ce)+_0x4e7f27(0x172)](_0x5be849,_0x395c80){const _0x36c202=_0x32c33c,_0x4738fa=_0x4e7f27,_0x3a100=this[_0x4738fa(0x13c)][_0x4738fa(0x15f)](_0x5be849);if(!_0x3a100||_0x3a100[_0x4738fa(0x185)]===0x0)return!![];if(_0x395c80===LockType[_0x4738fa(0x16c)])return![];return _0x3a100[_0x36c202(0x239)](_0x4708cc=>_0x4708cc[_0x36c202(0x1f4)]===LockType[_0x4738fa(0x17f)]);}[_0x4e7f27(0x187)](_0xb3b049,_0x59d906,_0x1a488f,_0x283f0a){const _0x42bfe5=_0x32c33c,_0x2c4bef=_0x4e7f27,_0x5e8bdd=new LockInfo(_0xb3b049,_0x59d906,_0x1a488f);return _0x5e8bdd[_0x2c4bef(0x14e)]=Date[_0x2c4bef(0x178)]()+_0x283f0a,!this[_0x2c4bef(0x13c)][_0x42bfe5(0x1d4)](_0xb3b049)&&this[_0x2c4bef(0x13c)][_0x2c4bef(0x146)](_0xb3b049,[]),this[_0x42bfe5(0x1ed)][_0x2c4bef(0x15f)](_0xb3b049)['push'](_0x5e8bdd),console[_0x2c4bef(0x163)](_0x2c4bef(0x156)+_0x2c4bef(0x140)+_0x59d906+_0x2c4bef(0x149)+_0x1a488f+_0x2c4bef(0x179)+_0xb3b049),this[_0x2c4bef(0x171)](_0x2c4bef(0x13f)+'ed',{'filePath':_0xb3b049,'agentId':_0x59d906,'lockType':_0x1a488f}),_0x5e8bdd;}[_0x32c33c(0x1d0)+_0x4e7f27(0x188)](_0x2d1ce1){const _0x218734=_0x32c33c,_0x421222=_0x4e7f27,_0x18b05f=this[_0x421222(0x165)+'ue'][_0x218734(0x21f)](_0x2d1ce1);if(!_0x18b05f||_0x18b05f[_0x421222(0x185)]===0x0)return;const _0x5deea4=[];for(const _0x9dd626 of _0x18b05f){if(this[_0x218734(0x1ce)+_0x421222(0x172)](_0x2d1ce1,_0x9dd626[_0x218734(0x1f4)])){const _0x225306=this[_0x421222(0x187)](_0x2d1ce1,_0x9dd626[_0x421222(0x18a)],_0x9dd626[_0x421222(0x13b)],LOCK_TIMEOUT);_0x9dd626[_0x421222(0x159)](_0x225306);}else _0x5deea4[_0x218734(0x1c0)](_0x9dd626);}_0x5deea4[_0x421222(0x185)]===0x0?this[_0x421222(0x165)+'ue'][_0x421222(0x16b)](_0x2d1ce1):this[_0x421222(0x165)+'ue'][_0x421222(0x146)](_0x2d1ce1,_0x5deea4);}[_0x4e7f27(0x17b)+_0x32c33c(0x1bd)](_0x558ada,_0x37d098){const _0x972db7=_0x4e7f27,_0x27dda1=this[_0x972db7(0x165)+'ue'][_0x972db7(0x15f)](_0x558ada);if(!_0x27dda1)return;const _0x20e757=_0x27dda1[_0x972db7(0x13e)](_0x46d06a=>_0x46d06a[_0x972db7(0x18a)]!==_0x37d098);_0x20e757[_0x972db7(0x185)]===0x0?this[_0x972db7(0x165)+'ue']['delete'](_0x558ada):this[_0x972db7(0x165)+'ue'][_0x972db7(0x146)](_0x558ada,_0x20e757);}[_0x4e7f27(0x158)+_0x4e7f27(0x157)](){const _0x501bbd=_0x32c33c,_0x48aece=_0x4e7f27;let _0xa2e9ec=0x0;for(const [_0x272bd3,_0x10ec33]of this[_0x48aece(0x13c)][_0x48aece(0x160)]()){const _0x1fd4f0=_0x10ec33[_0x48aece(0x13e)](_0x468597=>{const _0x56d749=_0x23bd,_0x1ead86=_0x48aece;if(_0x468597[_0x1ead86(0x169)]())return console[_0x56d749(0x231)](_0x1ead86(0x156)+_0x1ead86(0x13d)+_0x1ead86(0x142)+_0x468597[_0x1ead86(0x18a)]+_0x1ead86(0x143)+_0x272bd3),this['emit'](_0x1ead86(0x147)+'d',{'filePath':_0x272bd3,'agentId':_0x468597[_0x1ead86(0x18a)]}),_0xa2e9ec++,![];return!![];});if(_0x1fd4f0[_0x48aece(0x185)]===0x0)this[_0x48aece(0x13c)][_0x48aece(0x16b)](_0x272bd3),this[_0x48aece(0x164)+_0x48aece(0x188)](_0x272bd3);else _0x1fd4f0[_0x48aece(0x185)]!==_0x10ec33[_0x48aece(0x185)]&&(this[_0x501bbd(0x1ed)][_0x48aece(0x146)](_0x272bd3,_0x1fd4f0),this['_processWa'+_0x501bbd(0x1db)](_0x272bd3));}_0xa2e9ec>0x0&&console[_0x48aece(0x163)](_0x48aece(0x156)+_0x48aece(0x151)+_0x501bbd(0x1ca)+_0xa2e9ec+(_0x48aece(0x155)+_0x48aece(0x175)));}[_0x4e7f27(0x14f)](){const _0x498f82=_0x4e7f27;let _0x212f35=0x0,_0x294af4=0x0,_0x1b810e=0x0,_0x1f0583=0x0;for(const _0x44b63a of this[_0x498f82(0x13c)][_0x498f82(0x186)]()){_0x212f35+=_0x44b63a[_0x498f82(0x185)],_0x294af4+=_0x44b63a[_0x498f82(0x13e)](_0x4a189e=>_0x4a189e[_0x498f82(0x13b)]===LockType[_0x498f82(0x17f)])[_0x498f82(0x185)],_0x1b810e+=_0x44b63a[_0x498f82(0x13e)](_0x51d6f0=>_0x51d6f0[_0x498f82(0x13b)]===LockType['WRITE'])[_0x498f82(0x185)];}for(const _0x437125 of this[_0x498f82(0x165)+'ue'][_0x498f82(0x186)]()){_0x1f0583+=_0x437125[_0x498f82(0x185)];}return{'totalLocks':_0x212f35,'readLocks':_0x294af4,'writeLocks':_0x1b810e,'lockedFiles':this['locks'][_0x498f82(0x150)],'waitingRequests':_0x1f0583};}[_0x4e7f27(0x161)](){const _0x364810=_0x32c33c,_0x2bd7bc=_0x4e7f27;this[_0x2bd7bc(0x176)+_0x2bd7bc(0x16e)]&&(clearInterval(this[_0x2bd7bc(0x176)+_0x2bd7bc(0x16e)]),this[_0x2bd7bc(0x176)+_0x2bd7bc(0x16e)]=null),this[_0x2bd7bc(0x13c)][_0x2bd7bc(0x16d)](),this[_0x2bd7bc(0x165)+'ue'][_0x2bd7bc(0x16d)](),this[_0x364810(0x1ff)+_0x2bd7bc(0x16f)]();}}export default new LockManager();
+// server/core/LockManager.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔒 LOCK MANAGER - نظام قفل الملفات المتقدم
+// ═══════════════════════════════════════════════════════════════════
+// يمنع التعديلات المتزامنة ويحل مشكلة race conditions
+// يدعم read locks (متعددة) و write locks (حصرية)
+// ═══════════════════════════════════════════════════════════════════
+
+import EventEmitter from 'events';
+
+const LOCK_TIMEOUT = 30000; // 30 seconds default timeout
+
+/**
+ * Lock Types
+ */
+export const LockType = {
+    READ: 'read',
+    WRITE: 'write'
+};
+
+/**
+ * Lock Status
+ */
+export const LockStatus = {
+    ACQUIRED: 'acquired',
+    WAITING: 'waiting',
+    RELEASED: 'released',
+    TIMEOUT: 'timeout'
+};
+
+/**
+ * Lock Information
+ */
+class LockInfo {
+    constructor(filePath, agentId, lockType) {
+        this.filePath = filePath;
+        this.agentId = agentId;
+        this.lockType = lockType;
+        this.acquiredAt = Date.now();
+        this.expiresAt = Date.now() + LOCK_TIMEOUT;
+        this.status = LockStatus.ACQUIRED;
+    }
+
+    isExpired() {
+        return Date.now() > this.expiresAt;
+    }
+
+    extend(duration = LOCK_TIMEOUT) {
+        this.expiresAt = Date.now() + duration;
+    }
+}
+
+/**
+ * Lock Manager Class
+ * Handles file locking with support for multiple readers and exclusive writers
+ */
+export class LockManager extends EventEmitter {
+    constructor() {
+        super();
+
+        // Map: filePath -> Array<LockInfo>
+        this.locks = new Map();
+
+        // Map: filePath -> Array<{agentId, lockType, resolve, reject}>
+        this.waitingQueue = new Map();
+
+        // Auto-cleanup expired locks every 5 seconds
+        this.cleanupInterval = setInterval(() => this.cleanupExpiredLocks(), 5000);
+    }
+
+    /**
+     * Acquire a lock on a file
+     * @param {string} filePath - Path to the file
+     * @param {string} agentId - ID of the agent requesting the lock
+     * @param {string} lockType - Type of lock (read or write)
+     * @param {number} timeout - Lock timeout in milliseconds
+     * @returns {Promise<LockInfo>} Lock information
+     */
+    async acquireLock(filePath, agentId, lockType = LockType.READ, timeout = LOCK_TIMEOUT) {
+        // Validate lock type
+        if (!Object.values(LockType).includes(lockType)) {
+            throw new Error(`Invalid lock type: ${lockType}`);
+        }
+
+        // Check if lock can be acquired immediately
+        if (this.canAcquireLock(filePath, lockType)) {
+            return this._grantLock(filePath, agentId, lockType, timeout);
+        }
+
+        // Add to waiting queue
+        return new Promise((resolve, reject) => {
+            if (!this.waitingQueue.has(filePath)) {
+                this.waitingQueue.set(filePath, []);
+            }
+
+            const timeoutId = setTimeout(() => {
+                this._removeFromQueue(filePath, agentId);
+                reject(new Error(`Lock acquisition timeout for ${filePath} by ${agentId}`));
+            }, timeout);
+
+            this.waitingQueue.get(filePath).push({
+                agentId,
+                lockType,
+                resolve: (lock) => {
+                    clearTimeout(timeoutId);
+                    resolve(lock);
+                },
+                reject: (error) => {
+                    clearTimeout(timeoutId);
+                    reject(error);
+                }
+            });
+
+            console.log(`[LockManager] 🕐 ${agentId} waiting for ${lockType} lock on ${filePath}`);
+        });
+    }
+
+    /**
+     * Release a lock
+     * @param {string} filePath - Path to the file
+     * @param {string} agentId - ID of the agent releasing the lock
+     * @returns {boolean} True if lock was released
+     */
+    releaseLock(filePath, agentId) {
+        const locks = this.locks.get(filePath);
+        if (!locks) {
+            return false;
+        }
+
+        const initialLength = locks.length;
+        const remainingLocks = locks.filter(lock => lock.agentId !== agentId);
+
+        if (remainingLocks.length === initialLength) {
+            // Lock not found
+            return false;
+        }
+
+        if (remainingLocks.length === 0) {
+            this.locks.delete(filePath);
+        } else {
+            this.locks.set(filePath, remainingLocks);
+        }
+
+        console.log(`[LockManager] 🔓 ${agentId} released lock on ${filePath}`);
+
+        // Process waiting queue
+        this._processWaitingQueue(filePath);
+
+        this.emit('lockReleased', { filePath, agentId });
+
+        return true;
+    }
+
+    /**
+     * Release all locks held by an agent
+     * @param {string} agentId - ID of the agent
+     * @returns {number} Number of locks released
+     */
+    releaseAllLocks(agentId) {
+        let count = 0;
+
+        for (const [filePath, locks] of this.locks.entries()) {
+            const agentLocks = locks.filter(lock => lock.agentId === agentId);
+            count += agentLocks.length;
+
+            if (agentLocks.length > 0) {
+                this.releaseLock(filePath, agentId);
+            }
+        }
+
+        if (count > 0) {
+            console.log(`[LockManager] 🔓 Released ${count} locks for ${agentId}`);
+        }
+
+        return count;
+    }
+
+    /**
+     * Check if a file is locked
+     * @param {string} filePath - Path to the file
+     * @returns {boolean} True if file is locked
+     */
+    isLocked(filePath) {
+        const locks = this.locks.get(filePath);
+        return locks && locks.length > 0;
+    }
+
+    /**
+     * Get current locks on a file
+     * @param {string} filePath - Path to the file
+     * @returns {Array<LockInfo>} Array of lock information
+     */
+    getLocks(filePath) {
+        return this.locks.get(filePath) || [];
+    }
+
+    /**
+     * Check if an agent has a lock on a file
+     * @param {string} filePath - Path to the file
+     * @param {string} agentId - ID of the agent
+     * @returns {LockInfo|null} Lock information or null
+     */
+    hasLock(filePath, agentId) {
+        const locks = this.locks.get(filePath);
+        if (!locks) return null;
+
+        return locks.find(lock => lock.agentId === agentId) || null;
+    }
+
+    /**
+     * Check if a lock can be acquired
+     * @param {string} filePath - Path to the file
+     * @param {string} lockType - Type of lock to acquire
+     * @returns {boolean} True if lock can be acquired
+     */
+    canAcquireLock(filePath, lockType) {
+        const existingLocks = this.locks.get(filePath);
+
+        if (!existingLocks || existingLocks.length === 0) {
+            return true; // No locks, can acquire
+        }
+
+        if (lockType === LockType.WRITE) {
+            return false; // Write lock requires exclusive access
+        }
+
+        // Read lock can be acquired if all existing locks are read locks
+        return existingLocks.every(lock => lock.lockType === LockType.READ);
+    }
+
+    /**
+     * Grant a lock (internal method)
+     * @private
+     */
+    _grantLock(filePath, agentId, lockType, timeout) {
+        const lock = new LockInfo(filePath, agentId, lockType);
+        lock.expiresAt = Date.now() + timeout;
+
+        if (!this.locks.has(filePath)) {
+            this.locks.set(filePath, []);
+        }
+
+        this.locks.get(filePath).push(lock);
+
+        console.log(`[LockManager] 🔒 ${agentId} acquired ${lockType} lock on ${filePath}`);
+
+        this.emit('lockAcquired', { filePath, agentId, lockType });
+
+        return lock;
+    }
+
+    /**
+     * Process waiting queue for a file
+     * @private
+     */
+    _processWaitingQueue(filePath) {
+        const queue = this.waitingQueue.get(filePath);
+        if (!queue || queue.length === 0) {
+            return;
+        }
+
+        // Try to grant locks to waiting requests
+        const remaining = [];
+
+        for (const request of queue) {
+            if (this.canAcquireLock(filePath, request.lockType)) {
+                const lock = this._grantLock(filePath, request.agentId, request.lockType, LOCK_TIMEOUT);
+                request.resolve(lock);
+            } else {
+                remaining.push(request);
+            }
+        }
+
+        if (remaining.length === 0) {
+            this.waitingQueue.delete(filePath);
+        } else {
+            this.waitingQueue.set(filePath, remaining);
+        }
+    }
+
+    /**
+     * Remove a request from waiting queue
+     * @private
+     */
+    _removeFromQueue(filePath, agentId) {
+        const queue = this.waitingQueue.get(filePath);
+        if (!queue) return;
+
+        const filtered = queue.filter(req => req.agentId !== agentId);
+
+        if (filtered.length === 0) {
+            this.waitingQueue.delete(filePath);
+        } else {
+            this.waitingQueue.set(filePath, filtered);
+        }
+    }
+
+    /**
+     * Cleanup expired locks
+     * @private
+     */
+    cleanupExpiredLocks() {
+        let cleanedCount = 0;
+
+        for (const [filePath, locks] of this.locks.entries()) {
+            const validLocks = locks.filter(lock => {
+                if (lock.isExpired()) {
+                    console.log(`[LockManager] ⏰ Lock expired: ${lock.agentId} on ${filePath}`);
+                    this.emit('lockExpired', { filePath, agentId: lock.agentId });
+                    cleanedCount++;
+                    return false;
+                }
+                return true;
+            });
+
+            if (validLocks.length === 0) {
+                this.locks.delete(filePath);
+                this._processWaitingQueue(filePath);
+            } else if (validLocks.length !== locks.length) {
+                this.locks.set(filePath, validLocks);
+                this._processWaitingQueue(filePath);
+            }
+        }
+
+        if (cleanedCount > 0) {
+            console.log(`[LockManager] 🧹 Cleaned ${cleanedCount} expired locks`);
+        }
+    }
+
+    /**
+     * Get statistics about current locks
+     * @returns {Object} Lock statistics
+     */
+    getStats() {
+        let totalLocks = 0;
+        let readLocks = 0;
+        let writeLocks = 0;
+        let waitingRequests = 0;
+
+        for (const locks of this.locks.values()) {
+            totalLocks += locks.length;
+            readLocks += locks.filter(l => l.lockType === LockType.READ).length;
+            writeLocks += locks.filter(l => l.lockType === LockType.WRITE).length;
+        }
+
+        for (const queue of this.waitingQueue.values()) {
+            waitingRequests += queue.length;
+        }
+
+        return {
+            totalLocks,
+            readLocks,
+            writeLocks,
+            lockedFiles: this.locks.size,
+            waitingRequests
+        };
+    }
+
+    /**
+     * Destroy the lock manager and cleanup
+     */
+    destroy() {
+        if (this.cleanupInterval) {
+            clearInterval(this.cleanupInterval);
+            this.cleanupInterval = null;
+        }
+
+        this.locks.clear();
+        this.waitingQueue.clear();
+        this.removeAllListeners();
+    }
+}
+
+// Export singleton instance
+export default new LockManager();

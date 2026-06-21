@@ -1,1 +1,568 @@
-const _0x8a5d92=_0x3b61;(function(_0x168a0c,_0x2cf1ea){const _0x5cf46b=_0x3b61,_0x459d6c=_0x168a0c();while(!![]){try{const _0xef9f55=-parseInt(_0x5cf46b(0x1a6))/0x1*(parseInt(_0x5cf46b(0x120))/0x2)+-parseInt(_0x5cf46b(0x152))/0x3+parseInt(_0x5cf46b(0x19a))/0x4+-parseInt(_0x5cf46b(0x158))/0x5+parseInt(_0x5cf46b(0x255))/0x6*(-parseInt(_0x5cf46b(0x1ec))/0x7)+parseInt(_0x5cf46b(0x1d4))/0x8+parseInt(_0x5cf46b(0x25c))/0x9*(parseInt(_0x5cf46b(0x13f))/0xa);if(_0xef9f55===_0x2cf1ea)break;else _0x459d6c['push'](_0x459d6c['shift']());}catch(_0x1be4f3){_0x459d6c['push'](_0x459d6c['shift']());}}}(_0x251a,0xd77fb));const _0x565df8=_0x23b1;function _0x23b1(_0x36ebc6,_0x36b537){const _0x280d4c=_0x3b61;_0x36ebc6=_0x36ebc6-0xce;const _0xc49ac8=_0x1495();let _0x5714b6=_0xc49ac8[_0x36ebc6];if(_0x23b1['tQKYrN']===undefined){var _0x40a00=function(_0x256fa6){const _0xd7deeb=_0x3b61,_0x27afb5=_0xd7deeb(0x1dd)+_0xd7deeb(0x109)+_0xd7deeb(0x242)+_0xd7deeb(0x2ab)+_0xd7deeb(0x15e)+_0xd7deeb(0x19c)+_0xd7deeb(0x1da);let _0x5bb51f='',_0xdf6775='';for(let _0x2c0861=0x0,_0x3f5589,_0x45cda3,_0x4f77b2=0x0;_0x45cda3=_0x256fa6[_0xd7deeb(0x1b1)](_0x4f77b2++);~_0x45cda3&&(_0x3f5589=_0x2c0861%0x4?_0x3f5589*0x40+_0x45cda3:_0x45cda3,_0x2c0861++%0x4)?_0x5bb51f+=String[_0xd7deeb(0x1de)+'de'](0xff&_0x3f5589>>(-0x2*_0x2c0861&0x6)):0x0){_0x45cda3=_0x27afb5[_0xd7deeb(0x278)](_0x45cda3);}for(let _0x319a78=0x0,_0xe0adb8=_0x5bb51f['length'];_0x319a78<_0xe0adb8;_0x319a78++){_0xdf6775+='%'+('00'+_0x5bb51f[_0xd7deeb(0x1be)](_0x319a78)[_0xd7deeb(0x27b)](0x10))[_0xd7deeb(0x1f9)](-0x2);}return decodeURIComponent(_0xdf6775);};_0x23b1['ULCrLI']=_0x40a00,_0x23b1['bGXYMP']={},_0x23b1[_0x280d4c(0x156)]=!![];}const _0x54c6d7=_0xc49ac8[0x0],_0x36d098=_0x36ebc6+_0x54c6d7,_0x372a74=_0x23b1['bGXYMP'][_0x36d098];return!_0x372a74?(_0x5714b6=_0x23b1[_0x280d4c(0x104)](_0x5714b6),_0x23b1[_0x280d4c(0x161)][_0x36d098]=_0x5714b6):_0x5714b6=_0x372a74,_0x5714b6;}(function(_0x54333d,_0x2b00e2){const _0x290f1f=_0x3b61,_0x56988d=_0x23b1,_0x20af79=_0x54333d();while(!![]){try{const _0x14ea40=-parseInt(_0x56988d(0x1c0))/0x1+parseInt(_0x56988d(0x1f6))/0x2+parseInt(_0x56988d(0xfb))/0x3*(-parseInt(_0x56988d(0xce))/0x4)+parseInt(_0x56988d(0xe5))/0x5*(parseInt(_0x56988d(0x190))/0x6)+parseInt(_0x56988d(0xd8))/0x7*(-parseInt(_0x56988d(0x1db))/0x8)+parseInt(_0x56988d(0x129))/0x9*(parseInt(_0x56988d(0x1ce))/0xa)+parseInt(_0x56988d(0x144))/0xb;if(_0x14ea40===_0x2b00e2)break;else _0x20af79[_0x290f1f(0x119)](_0x20af79['shift']());}catch(_0x270b3b){_0x20af79[_0x290f1f(0x119)](_0x20af79[_0x290f1f(0x121)]());}}}(_0x1495,0xb0b26));function _0x251a(){const _0x4ac435=['BLDcvW','qxHUmxL3v0D5mG','DuDdvW','EK05wuj3zJa','DtjUsejNzKLczW','DNnbCq','yJbdrW','ovLfCq','EMDMmhL2ovPeAa','qti1vKqYnuzczW','qZnmwKrNDLq','CMC5sKr3muXctG','qwDMvxPNou16rW','AxrOihLVDtOk','y2XLyxi','AwHIwxL3BJbbDW','zLnbCq','CK05wxrnDJrezq','CuDevW','AxnZDwvZ','zKLcyq','zKTfCq','qZj2wer3DLvezW','Dxz3EhL6qujdra','yJvcvW','qZnYwur3BJbeEa','y29SBgfIB3jHDa','qZj1vq','q012sKiZAKT0zW','CK5QvKjoCKXctq','zJfeyq','DMD2wKrNtfv6wq','re12vurNtfzctG','u2XVD2vY','DLveyq','teP5Cq','qZn2sumZCLLbDW','zv9JB25ZAwrLCG','zLnPyq','q2HIvKnoCq','B3DyAhDNugH3yq','CMnfCq','nJa2odGYr3zJqK95','Eti5u0iZAuDetq','qxHUueiYnvO','EK1mu3P2ouL5Ea','ovPeCq','CK9Pyq','BNb1rW','ntK0nJm5qMzxBgzn','Eti5u0iZAKzdzW','ExDUmef4EKX1mG','zgvZAwDUzxi','qZjyuhKYDq','DKz6rW','C2DMvxPNweXPzq','Cu1MsKeYDLv6yW','C2DMvxPNweXPzW','rgDmvKjjyKPcmG','u3vNz2vZDcbPBq','ENDXvq','DLPdvW','tdj6Cq','DhH2u0rNtfDczW','ExDUmef4EKW','qKLIsKfNzLnczW','qK1Xr0mZCJvczW','BuP1mw1kAM15ma','q2HQvKrnDLr6DW','EMD2v3P3nuT6DW','DLL6Cq','ENC1s3zNtfr6Cq','EJj2mheYovrdAa','qZjisennDKT0DW','DMrcvW','CNn0','Eu1MsKeYDLv6yq','Aw5KzxHpzG','DwHQthPNtePezW','zgv2zwXVCgvY','Dg9tDhjPBMC','ENC1mhP3Cvu','ChjVAMvJDf9ZDa','EdnUmhL3BLi','rgDmvKjh','ExH2mefNDLvezW','AwD6vKnjyLL6Ea','twf0y2GGzgf0yq','CKzeCq','EJn2uhPNDLnbDW','ovD6Cq','Cti5venNweXfyW','AwDmvenOALzetq','BJvdvW','otbfCq','rgD2wKrNDLK','rgHYta','zLncyq','muX4vW','cUkCHsbxAgf0ieKG','qxD2s2LNnuHcDW','qZj2ma','zLneCq','qZn2sNKYDLPdvW','q2HQvKfnDKPezG','ovncyq','CK05u0jNotnPAa','Etn2wunnDLvezG','weXPyq','CMjeyq','rgHQmxKZCJfdtq','BKX6yq','Eti5vurNDJrezG','q2Dysejnnvbctq','CK05sKr4BKX6yW','rgD1vwLLBLzczW','ovvdvW','CKHeyq','zJbbCq','ENDMwKr4AKXdvW','C2HHCMvKtwvTBW','CND6tuf3BLb6DW','neD5vW','q012wKnNovvdmG','qK1dvq','ALLcvW','CNv6rW','qwDLBNrZihDVCG','ruzhseLks0XntG','EJj2mhuZDLrcDW','C2DMvxPNou16sq','DtnIthKYteHczW','qZjmnNPX','rgDMmef3ovvdvW','EMH2wxL4CLbcmG','mvfXmJq','qKSXtemZBKH6mG','s1vPyq','Cti5s3PZyLL6DW','Dgv4Da','yJncvW','AKXbyq','vuXdCKXj','Aw9UlG','DhrL','neD1rW','qxDevwLOBJbfDW','A2XTBM9WCxjZDa','zMLSDgvY','ENCXtejoCKX6yW','zgvJB21WB3nPDa','q2DisemYDLO','qJnQvhL4CLO','DKPeyq','zxzLBa','C3CXv0jNDLr6DW','Du12mer4ALvPzW','ENHiv3P3BJb6DW','qK5YwNGYnuX6DW','zLn6Cq','qMDmmevX','CuDdvW','EMD2wKf3rfv6Ea','ChvZAa','DMfSDwu','CKX5vW','CKX6yq','q2HLy2SGyMvZDa','tfPdvW','EJj2vxP4AKHezW','mte3mtC1mM1IqMPJqW','C2HPzNq','tfPeyq','ovr6Cq','AwDYthPntfv6DW','EK12serODLL6Ea','zLv6yq','C2LZDgvUDcbYzq','q01ywG','rgD2wKrMouT5Ea','tfzcrW','qZnIshKYtfv6mq','ntb4vW','yMfJA2vUza','DY4GqwXSigzLyq','ntb5Cq','zwHHDMLVCG','q0LIsejnotbbzW','ENHQwuiZAuDbzW','AwDisejnCLn6Ea','qZjmvKjh','CMvWCM9KDwn0Aq','BgXHyM9YyxrPBW','BLPeCq','ENDYtNP2ouP5Ea','yMPdvW','q012vhP3ntbdvW','CNHiv3P4AJbPAa','vg9emxiXCNe','Cti5vurNtfveDW','qND2vurOBuD6zW','mtaWDwjtswX6','CtjythL4AuDcmW','y29TCgXLDgvFBW','reXcrW','qZj2sKr4ALbeAa','z2v0qwDLBNrpDq','qwDMvxOYDLO','q2HQvKfnDKPezq','qJi5vW','sw1WBgvTzw50ia','zMLSzv9VCMDHBG','zgvJAxnPB25Z','yLzbCq','ELLcvW','DK12wuf3EJvPAa','rfvdz3OZ','BuPlww50EK9emq','BJbPyq','q1LIsKjNDKHdtq','nZmWmdC3whzPq0DU','rgH2wxP4BuDbDW','DuDbCq','mvDcyq','Dfflwxjo','q012wKiYwdj6DW','mtK2mJu1mgnWsgXvrq','ExDetejoCNbeEa','EK1mu0rNDLK','AwDUvKjoEKXctG','AKX5vW','q012wer3DLPezG','t1bruLnuvvzxwa','AxPHDgLVBG','qZjisennDKT4mG','yKDywu1q','qK5YserNtfzcrW','uNLty2r5udLnzq','BxrPwg5kq1PTzG','EJj2mhf3reXctG','rgDmvKjmou1czW','rfv6Cq','rdnUtenjyKPcmG','rgHImurH','Eu5QvKqZBKXdta','qMD2vxOZCK8','qJi1wKf4BJb6DW','zxrLza','EK5QvKjZyq','ogORDeLzyNHbzW','DK12wuf3EJvPzW','q2D2wxPnovLcDW','q012sKiZAKTZEa','ovPbyq','q0Ddyq','BLz6yq','CMvZzxq','AKXdvW','EJnQsenNsdvPAa','CK05u0jNotnPzW','wfz5Cq','qZnYsenoCNvbDW','ovv5Cq','CLb5vW','qZnIvKjoBKXdvW','y29SBgfIxW','CLbcvW','ExDeta','ENnIwKfNzLL6DW','Eti5venNovv6DW','BLzcrW','BgvUz3rO','qNvNlwzYzwu','qtnUz0nnovr1zW','C2v0uhjVAMvJDa','CMvJB3jKrgvJAq','DMDmvhPZmuPcmG','EMy5txP3zJbeEa','yLn6Cq','rgD2va','q012v0jNzKP6Cq','ovf6Cq','rgHmv0iYrfL5Ea','tezcyq','q012sejMotbbDW','ovLdvW','wfn6Cq','B3jKAw5HDgLVBG','CKHdvW','DhLWzxm','zLv5vW','BNrTnw90BtbXta','mJm4ntm2oe5rAfHQuq','EK12thPNAKH5mG','wvOWmtiZndu2nW','vezcyq','q012sKiZAKTXDW','lcbMB250CYWGyq','ExDyu2LOyLn5DW','ExH6ueiZAq','uMvWB3j0igj1zW','AgfZzsbJB21WBa','EMD2sKf4BLbcmG','v0D6rW','mxjxq2nkEa','2kRzHTMb2yRyScdyP9Me2yJyPW','DhDMuejoCKHbDW','CLbcrW','BLb6rW','ovLbvW','DNHUtgLNBLzdtG','zxjYB3jFy29Kzq','ovbcrW','DwC5mhP3ntbbDW','zwf0DxjLCW','y2HHCKf0','BxbSzw1LBNrHDa','EJj2vurOBuDemG','BM93','DwDysejnnvbctq','zJbeyq','ywDLBNrpDxrWDq','rgD2vgLNBLzcEa','CNbeCq','BuDdvW','z2v0uhjVAMvJDa','CM1HDhm','tfzeCq','y2HHCKnVzgvbDa','Eu52tKmXou1cmW','CNDMsKfJyKH6mG','qZnYserODLO','twfPBNrHAw4GDG','qwDMvxPNou16ta','DuD5Cq','EMD2mNP3wfzdzW','yMj1yq','EMD2wKf3rfv4mW','weHcrW','qK1YtejnBLb6Ea','BNnPDMuGzgvZAq','qMDmvxPx','q012mKf3DJn6Ea','q0LIwxP4zJf6Ea','q29UDgv4Da','BxrHmw5nCLbctG','zf9UzwvKCW','EK05wxj3zKPbyq','ntbdvW','DKTcmKm','nZu4ode4nhrStMDUyq','q2H2wKfH','ALnfCq','ChjVAMvJDenVBG','BwvZC2fNzq','tezcCq','odKRlZ0','CK1mngLNBLLbEa','tfveyq','ywjJzgvMz2HPAG','zNjVBunOyxjdBW','mMTsEKHutwiYEq','EMD2wKf3rfv4mG','qZnUshOYDq','DvLIv0nnovD6Ea','zM9YBwfUy2u','ouPeCq','C3HTr0nnDKH6Aa','qNnInuiZDtzJrW','yK95Cq','y29Kzv9JAgfUzW','qvLIvKjnDuD5DW','C3rLBq','DgLVBL9Yzxf1Aq','n2jiy3vcsa','Eti5vxPnwfb5mW','AwHQtemZyLzctG','rgDmsuf3wfbeAa','ntb6Cq','ENC1wKf4EKX1mW','Cti5vKnnCLbctq','teHcyq','DLv6vW','Aw1WCM92zw1LBG','BxrPmg5kyvHUzG','qxC5vq','qZj2mNP4ALbeAa','C2XPy2u','q2DysejnnuXdrW','uhjVAMvJDcbWBa','qMC5tKf3Bq','q012wKiYwdfezW','CuD5vW','rgD2sKfNnvzczW','re1MvxKYDKTXmG','qK1Mvef3nu54mG','tfv6vW','yK9fCq','DLv6yq','zgvZAwDUx3n0Eq','sxrLCMf0AxzL','rgD2wxL4CLbcmG','nuXdvW','ovP1s0Xk','CNvJDhvYzq','ExHQthPH','Dhb1Da','EJj2mhvOALzbtq','zLLfCq','EMD2tuf3nuX6yW','ogORDffJyM56Ea','nvPeCq','Aw9UihbYB3zPza','qJi1rKmZCKXdAa','mvD5Cq','DLD6Cq','ENHQvq','CxHIv0jOs0DeAa','DKHdrW','qwnItujNotm','Eti5u0jNzKLcmW','AwD6vKnjyJb6Ea','ovrPyq','qZn2tenzyKTcmG','ywWGyNvNCYbMAq','AwDYtemYte5crW','rgD1vwLLBLzctG','rgC5z0f4seX6yq','qJn2wKjOsW','Aw5PDgLHDgvbza','C3rHDhvZ','rgD2nerH','zJbPzuToreC','BJbfCq','ueKGCMvXDwLYzq','y29SB3jFCgfSzq','AwHUuej4DLnezW'];_0x251a=function(){return _0x4ac435;};return _0x251a();}const COLLABORATION_PROTOCOLS={'planner_to_developer':{'context_shared':[_0x8a5d92(0x27d)+_0x8a5d92(0x20a),_0x8a5d92(0x149)+_0x8a5d92(0x15f),_0x565df8(0x1f2)+_0x565df8(0xfa),_0x565df8(0x136)+_0x565df8(0x1a7),_0x565df8(0x149)+'es'],'handoff_message':_0x8a5d92(0x1fb)+'an\x20ready.\x20'+_0x565df8(0x196)+_0x565df8(0xe4)+'eady\x20for\x20i'+_0x8a5d92(0x1b2)+_0x8a5d92(0x105),'expectations':[_0x565df8(0x188)+_0x565df8(0x1f8)+_0x565df8(0x153),_0x565df8(0xde)+_0x565df8(0x1a4)+_0x565df8(0x140)+'ns',_0x8a5d92(0x148)+_0x565df8(0x19e)+_0x565df8(0x193),_0x565df8(0x14d)+_0x565df8(0x1b7)]},'designer_to_frontend':{'context_shared':[_0x565df8(0xd2)+_0x565df8(0x1d1),_0x565df8(0x1c3)+'_system',_0x565df8(0x13d)+'le',_0x565df8(0x1a0)+_0x8a5d92(0x1ea),_0x565df8(0x1ed)+_0x565df8(0x16e),_0x565df8(0xfc)+_0x565df8(0x194)+'ts'],'handoff_message':_0x565df8(0x142)+_0x565df8(0x133)+_0x565df8(0x1d9)+_0x8a5d92(0x19f)+_0x565df8(0x15d)+_0x565df8(0x123),'expectations':[_0x565df8(0x17b)+_0x565df8(0x1b4)+'es',_0x565df8(0xd5)+_0x565df8(0xe6)+_0x565df8(0x1b1),_0x565df8(0x178)+_0x565df8(0x139)+_0x565df8(0xdc),_0x565df8(0x1eb)+_0x565df8(0xfc)+_0x565df8(0x16c),_0x8a5d92(0x1c2)+_0x565df8(0x17a)+_0x565df8(0xed)]},'frontend_to_backend':{'context_shared':[_0x565df8(0x1b2)+_0x565df8(0x11e),_0x565df8(0xee)+_0x565df8(0xcf),_0x565df8(0xd9)+_0x8a5d92(0x1eb)+_0x565df8(0x126),_0x565df8(0x146)+_0x565df8(0x176),_0x565df8(0x1be)+_0x8a5d92(0x1d0)],'handoff_message':_0x565df8(0x171)+_0x565df8(0x12e)+_0x8a5d92(0x228)+_0x565df8(0x150)+'mented.','expectations':[_0x565df8(0x143)+_0x565df8(0x186)+_0x565df8(0x104),_0x8a5d92(0x282)+_0x565df8(0x164)+'s',_0x565df8(0x1eb)+_0x565df8(0xd9)+_0x565df8(0x1ac),_0x565df8(0x107)+_0x565df8(0xe9),_0x565df8(0x110)+_0x8a5d92(0x127)+_0x565df8(0xf7)]},'backend_to_frontend':{'context_shared':[_0x565df8(0x106)+_0x565df8(0xeb),_0x565df8(0x18d)+_0x565df8(0x1c1),_0x565df8(0x10d)+_0x8a5d92(0x1bc),_0x565df8(0x165)+_0x565df8(0x11c),_0x8a5d92(0x1ad)+'s',_0x565df8(0xd9)+_0x565df8(0x1e7)],'handoff_message':_0x565df8(0xf8)+_0x565df8(0x111)+_0x565df8(0x124)+_0x8a5d92(0x212)+_0x565df8(0x19a),'expectations':[_0x565df8(0x159)+_0x565df8(0x155)+'s',_0x565df8(0xef)+_0x565df8(0x1b6)+_0x565df8(0x1c4),_0x565df8(0x1c8)+_0x565df8(0x184)+_0x8a5d92(0x197),_0x565df8(0x1eb)+_0x565df8(0x1ec)+_0x565df8(0x158),_0x565df8(0x1e1)+_0x565df8(0x1e5)]},'developer_to_tester':{'context_shared':[_0x565df8(0x170)+_0x565df8(0x148),_0x565df8(0x13e)+_0x565df8(0x1bc),_0x565df8(0x15a),_0x565df8(0x1a6)+_0x565df8(0x1a1),_0x565df8(0xf4)],'handoff_message':_0x565df8(0x179)+_0x565df8(0x1b0)+_0x565df8(0xea)+_0x565df8(0x19d)+_0x565df8(0x1d3),'expectations':[_0x565df8(0x154)+_0x8a5d92(0x1b0),_0x565df8(0xd3)+_0x565df8(0x109),_0x565df8(0x1a5)+_0x565df8(0x1e6)+_0x565df8(0x162),_0x565df8(0x1b3)+_0x8a5d92(0x1ca)+'gn',_0x8a5d92(0x1a2)+_0x565df8(0x180)]},'tester_to_developer':{'context_shared':[_0x565df8(0x1f0),_0x8a5d92(0x135)+_0x565df8(0xf5),_0x565df8(0x15b)+_0x8a5d92(0x130),_0x565df8(0x13c)+_0x565df8(0x1e4),_0x565df8(0x15c)+_0x8a5d92(0x110)],'handoff_message':_0x565df8(0x1f5)+_0x565df8(0x127)+_0x565df8(0x175)+_0x565df8(0x1ea),'expectations':[_0x565df8(0x185)+_0x8a5d92(0x21e)+_0x8a5d92(0x276),_0x565df8(0x152)+'roduction\x20'+'steps',_0x565df8(0x19b)+'es','Update\x20tes'+'ts',_0x565df8(0x1ca)+_0x565df8(0x1e8)]},'developer_to_reviewer':{'context_shared':[_0x8a5d92(0x1e8)+'es',_0x565df8(0x137)+_0x565df8(0x1f9),_0x565df8(0x16a)+_0x8a5d92(0x250)+_0x565df8(0x1a3),_0x565df8(0x19f)+_0x565df8(0x1bf),'test_cover'+_0x565df8(0xf1)],'handoff_message':_0x565df8(0xe7)+_0x565df8(0x16d)+_0x8a5d92(0x12e)+_0x565df8(0xec)+_0x565df8(0x14e),'expectations':[_0x565df8(0x14f)+_0x565df8(0xfe),_0x8a5d92(0x11d)+_0x565df8(0xf2),_0x565df8(0x1de)+_0x8a5d92(0x1e3),_0x565df8(0x18f)+_0x565df8(0xe1),_0x8a5d92(0x266)+_0x565df8(0x12a)]}};class SharedMemory{constructor(){const _0x292112=_0x8a5d92,_0x212c32=_0x565df8;this[_0x212c32(0x1c5)+_0x212c32(0x14a)]={},this[_0x292112(0x1b7)+'ts']={},this[_0x292112(0x14a)]=[],this[_0x292112(0x23e)]=[],this[_0x212c32(0x1cb)]=[];}[_0x565df8(0x1f4)+_0x565df8(0x1cc)](_0x11b0aa,_0x525bce){const _0x1591c3=_0x8a5d92,_0x5c6d54=_0x565df8;this[_0x5c6d54(0x1c5)+_0x1591c3(0x2b6)][_0x11b0aa]={'value':_0x525bce,'timestamp':Date['now'](),'updatedBy':_0x5c6d54(0xf0)};}[_0x565df8(0x14b)+_0x565df8(0x1cc)](_0x37d258){const _0x165547=_0x565df8;return this[_0x165547(0x1c5)+_0x165547(0x14a)][_0x37d258]?.[_0x165547(0x1ad)];}[_0x565df8(0x138)+_0x565df8(0x19c)](_0x1b78ea,_0x299bb1,_0xd4e65c={}){const _0x5c0d3d=_0x565df8;!this['agentOutpu'+'ts'][_0x1b78ea]&&(this[_0x5c0d3d(0xfd)+'ts'][_0x1b78ea]=[]),this[_0x5c0d3d(0xfd)+'ts'][_0x1b78ea][_0x5c0d3d(0x172)]({'output':_0x299bb1,'metadata':_0xd4e65c,'timestamp':Date[_0x5c0d3d(0x1c6)]()});}[_0x565df8(0x1fb)+_0x565df8(0x15e)](_0x7166bf,_0x31a1a7=-0x1){const _0x3e09af=_0x8a5d92,_0x22374d=_0x565df8,_0x1202c3=this[_0x22374d(0xfd)+'ts'][_0x7166bf];if(!_0x1202c3||_0x1202c3[_0x3e09af(0x185)]===0x0)return null;if(_0x31a1a7===-0x1)return _0x1202c3[_0x1202c3[_0x3e09af(0x185)]-0x1];return _0x1202c3[_0x31a1a7];}[_0x8a5d92(0x189)+_0x565df8(0x197)](_0x1753dd,_0x450f28,_0x58d3ab){const _0x2cf74e=_0x565df8;this[_0x2cf74e(0x1d2)][_0x2cf74e(0x172)]({'decision':_0x1753dd,'reason':_0x450f28,'madeBy':_0x58d3ab,'timestamp':Date[_0x2cf74e(0x1c6)]()});}[_0x565df8(0x17c)+'e'](_0x1a1ff5,_0x50860d,_0x21a3a8){const _0x1ce9f6=_0x565df8;this[_0x1ce9f6(0x117)][_0x1ce9f6(0x172)]({'issue':_0x1a1ff5,'severity':_0x50860d,'reportedBy':_0x21a3a8,'status':_0x1ce9f6(0x18e),'timestamp':Date[_0x1ce9f6(0x1c6)]()});}[_0x565df8(0xe0)+'ue'](_0x20e35d,_0x25cce1,_0x2cc7fb){const _0x6fc7d6=_0x8a5d92,_0x583a8e=_0x565df8;this[_0x6fc7d6(0x23e)][_0x20e35d]&&(this[_0x6fc7d6(0x23e)][_0x20e35d]['status']=_0x583a8e(0x1dc),this[_0x583a8e(0x117)][_0x20e35d][_0x583a8e(0x11f)]=_0x25cce1,this['issues'][_0x20e35d][_0x583a8e(0x1f3)]=_0x2cc7fb,this[_0x583a8e(0x117)][_0x20e35d][_0x583a8e(0xd0)]=Date[_0x583a8e(0x1c6)]());}[_0x565df8(0x177)+'ning'](_0x535404,_0x23b31f,_0x20e716){const _0x5428d8=_0x8a5d92,_0x108b9a=_0x565df8;this[_0x108b9a(0x1cb)][_0x108b9a(0x172)]({'learning':_0x535404,'category':_0x23b31f,'learnedBy':_0x20e716,'timestamp':Date[_0x5428d8(0x1b4)]()});}[_0x565df8(0x12c)+_0x565df8(0x1aa)+'nt'](_0x444522,_0x57765b){const _0x5b9dc2=_0x8a5d92,_0xef9754=_0x565df8,_0xc2eacf=COLLABORATION_PROTOCOLS[_0x444522+_0xef9754(0x135)+_0x57765b];if(!_0xc2eacf)return{'message':_0xef9754(0xf3)+_0xef9754(0xff)+_0xef9754(0x161),'context':this[_0x5b9dc2(0x1d7)+_0xef9754(0x14a)]};const _0x2c4030={};return _0xc2eacf[_0xef9754(0xdd)+_0xef9754(0x125)][_0xef9754(0x112)](_0x558a11=>{const _0x2a306d=_0x5b9dc2,_0x56af17=_0xef9754;this[_0x56af17(0x1c5)+_0x2a306d(0x2b6)][_0x558a11]&&(_0x2c4030[_0x558a11]=this[_0x56af17(0x1c5)+_0x56af17(0x14a)][_0x558a11][_0x2a306d(0x11a)]);}),{'message':_0xc2eacf['handoff_me'+_0xef9754(0x1d4)],'context':_0x2c4030,'expectations':_0xc2eacf[_0xef9754(0x1ae)+'ns'],'previousOutput':this[_0x5b9dc2(0x144)+_0x5b9dc2(0x20c)](_0x444522),'openIssues':this['issues'][_0xef9754(0xda)](_0x517480=>_0x517480[_0xef9754(0x1c9)]===_0xef9754(0x18e)),'recentDecisions':this[_0xef9754(0x1d2)][_0xef9754(0x1a8)](-0x5)};}}function _0x3b61(_0x351731,_0x129c08){_0x351731=_0x351731-0x104;const _0x251af3=_0x251a();let _0x3b613d=_0x251af3[_0x351731];if(_0x3b61['LLHPMP']===undefined){var _0x62eb09=function(_0x3066bb){const _0x547f32='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x36ebc6='',_0x36b537='';for(let _0xc49ac8=0x0,_0x5714b6,_0x40a00,_0x54c6d7=0x0;_0x40a00=_0x3066bb['charAt'](_0x54c6d7++);~_0x40a00&&(_0x5714b6=_0xc49ac8%0x4?_0x5714b6*0x40+_0x40a00:_0x40a00,_0xc49ac8++%0x4)?_0x36ebc6+=String['fromCharCode'](0xff&_0x5714b6>>(-0x2*_0xc49ac8&0x6)):0x0){_0x40a00=_0x547f32['indexOf'](_0x40a00);}for(let _0x36d098=0x0,_0x372a74=_0x36ebc6['length'];_0x36d098<_0x372a74;_0x36d098++){_0x36b537+='%'+('00'+_0x36ebc6['charCodeAt'](_0x36d098)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x36b537);};_0x3b61['TyPVcb']=_0x62eb09,_0x3b61['wjMHsg']={},_0x3b61['LLHPMP']=!![];}const _0x45c51f=_0x251af3[0x0],_0x1605be=_0x351731+_0x45c51f,_0x4713d6=_0x3b61['wjMHsg'][_0x1605be];return!_0x4713d6?(_0x3b613d=_0x3b61['TyPVcb'](_0x3b613d),_0x3b61['wjMHsg'][_0x1605be]=_0x3b613d):_0x3b613d=_0x4713d6,_0x3b613d;}const COLLABORATION_PATTERNS={'sequential':{'name':_0x565df8(0x1da),'description':_0x8a5d92(0x2aa)+_0x565df8(0x1e3)+_0x565df8(0x15f),'flow':[_0x565df8(0xe3),_0x8a5d92(0x25f),_0x565df8(0x13f),_0x565df8(0xe8),_0x565df8(0x167),_0x565df8(0x173)],'handoff':_0x8a5d92(0x141)+_0x565df8(0x10f),'advantages':[_0x565df8(0x1ab)+_0x565df8(0x1df),_0x565df8(0x118)+_0x565df8(0x1bb),_0x565df8(0x1cd)+'e'],'disadvantages':[_0x8a5d92(0x24c),_0x565df8(0x100)+'lization']},'parallel':{'name':_0x565df8(0x12b),'description':_0x565df8(0x1d5)+_0x565df8(0xf6)+_0x565df8(0x114)+_0x565df8(0x189),'flow':{'phase1':[_0x565df8(0xe3),_0x565df8(0x157)],'phase2':[_0x565df8(0x13f),_0x8a5d92(0x12d)],'phase3':[_0x565df8(0x167),_0x565df8(0x173)]},'handoff':_0x565df8(0x134)+_0x8a5d92(0x2b6),'advantages':[_0x565df8(0x13a),_0x565df8(0x1e0),_0x565df8(0x168)],'disadvantages':[_0x565df8(0x145)+_0x8a5d92(0x195),_0x565df8(0x17f)+_0x565df8(0x11a)]},'iterative':{'name':_0x8a5d92(0x206),'description':'Agents\x20ite'+_0x565df8(0x169)+_0x8a5d92(0x1f5)+'ts','flow':[_0x565df8(0x160),_0x565df8(0x167),_0x8a5d92(0x27a),_0x565df8(0x173),_0x565df8(0x160)],'handoff':_0x565df8(0x182)+_0x565df8(0x116),'advantages':[_0x565df8(0x115)+'ty',_0x565df8(0x1d6)+_0x565df8(0x1e9)+'nt',_0x8a5d92(0x186)],'disadvantages':[_0x565df8(0x17e)+'ming',_0x565df8(0x1f1)+_0x565df8(0x103)]},'specialist':{'name':_0x565df8(0x166),'description':_0x565df8(0x120)+_0x565df8(0x101)+'pecific\x20pa'+'rt','assignments':{'html':_0x565df8(0x13f),'css':_0x565df8(0x157),'javascript':_0x565df8(0x160),'api':_0x565df8(0xe8),'tests':_0x565df8(0x167)},'handoff':_0x565df8(0x181),'advantages':[_0x565df8(0x1c2)+_0x565df8(0x151),_0x565df8(0x130)+'rship',_0x565df8(0xe2)+'rk'],'disadvantages':[_0x565df8(0x10c)+_0x565df8(0x18a)+'es',_0x565df8(0x1d7)+'on\x20needed']}};class CollaborationManager{constructor(){const _0x11cf9c=_0x565df8;this[_0x11cf9c(0x105)+'ry']=new SharedMemory(),this[_0x11cf9c(0x12d)+_0x11cf9c(0x1ee)]=_0x11cf9c(0x18c),this[_0x11cf9c(0xdb)+'se']=null,this[_0x11cf9c(0x1ef)+_0x11cf9c(0x192)]=new Map(),this[_0x11cf9c(0x1d0)+_0x11cf9c(0x174)]=[];}[_0x565df8(0x141)+'ct'](_0x3a1ce0,_0x2117c5,_0x547649,_0x406772,_0x485904){const _0x5e45db=_0x8a5d92,_0x275cf5=_0x565df8;this[_0x5e45db(0x2a3)+'ry'][_0x275cf5(0x1f4)+_0x275cf5(0x1cc)](_0x275cf5(0x1d8)+'pe',_0x3a1ce0),this[_0x275cf5(0x105)+'ry'][_0x275cf5(0x1f4)+_0x275cf5(0x1cc)](_0x275cf5(0xd1)+'me',_0x2117c5),this[_0x275cf5(0x105)+'ry'][_0x275cf5(0x1f4)+_0x275cf5(0x1cc)](_0x275cf5(0xd2)+_0x5e45db(0x106),_0x547649),this[_0x5e45db(0x2a3)+'ry'][_0x275cf5(0x1f4)+_0x275cf5(0x1cc)](_0x275cf5(0x1c3),_0x406772),this[_0x275cf5(0x105)+'ry'][_0x5e45db(0x188)+_0x275cf5(0x1cc)](_0x5e45db(0x205)+'le',_0x485904),this[_0x5e45db(0x2a3)+'ry'][_0x275cf5(0x1f4)+_0x5e45db(0x1ce)](_0x275cf5(0x195),Date[_0x5e45db(0x1b4)]());}[_0x565df8(0x17d)](_0xe6dab9,_0x4131f0,_0x5cd59b,_0x27a78a={}){const _0x1f997d=_0x565df8;this[_0x1f997d(0x105)+'ry']['recordAgen'+_0x1f997d(0x19c)](_0xe6dab9,_0x5cd59b,_0x27a78a);const _0x2891f4=this[_0x1f997d(0x105)+'ry'][_0x1f997d(0x12c)+_0x1f997d(0x1aa)+'nt'](_0xe6dab9,_0x4131f0);return{..._0x2891f4,'fromAgent':_0xe6dab9,'toAgent':_0x4131f0,'handoffTime':Date[_0x1f997d(0x1c6)]()};}[_0x565df8(0x131)+_0x565df8(0x163)](_0x13adaa,_0x118260){const _0x5181c9=_0x8a5d92,_0x29391e=_0x565df8,_0x53e178={'project':{'type':this[_0x29391e(0x105)+'ry'][_0x29391e(0x14b)+_0x29391e(0x1cc)](_0x29391e(0x1d8)+'pe'),'name':this['sharedMemo'+'ry'][_0x5181c9(0x1bb)+_0x29391e(0x1cc)](_0x29391e(0xd1)+'me')},'design':{'palette':this[_0x29391e(0x105)+'ry'][_0x29391e(0x14b)+_0x29391e(0x1cc)](_0x5181c9(0x229)+_0x29391e(0x1d1)),'typography':this[_0x29391e(0x105)+'ry']['getProject'+_0x5181c9(0x1ce)](_0x29391e(0x1c3)),'style':this[_0x29391e(0x105)+'ry'][_0x29391e(0x14b)+_0x5181c9(0x1ce)](_0x29391e(0x13d)+'le')},'previousWork':{'planner':this[_0x5181c9(0x2a3)+'ry'][_0x5181c9(0x144)+_0x29391e(0x15e)](_0x29391e(0xe3)),'designer':this[_0x29391e(0x105)+'ry'][_0x29391e(0x1fb)+_0x29391e(0x15e)](_0x5181c9(0x25f)),'frontend':this[_0x29391e(0x105)+'ry'][_0x29391e(0x1fb)+_0x29391e(0x15e)](_0x29391e(0x13f)),'backend':this[_0x29391e(0x105)+'ry'][_0x5181c9(0x144)+_0x29391e(0x15e)](_0x5181c9(0x12d))},'decisions':this[_0x29391e(0x105)+'ry'][_0x5181c9(0x14a)][_0x29391e(0x1a8)](-0xa),'openIssues':this[_0x5181c9(0x2a3)+'ry'][_0x29391e(0x117)][_0x5181c9(0x10a)](_0x290033=>_0x290033[_0x5181c9(0x224)]===_0x29391e(0x18e)),'recentLearnings':this[_0x29391e(0x105)+'ry'][_0x29391e(0x1cb)][_0x29391e(0x1a8)](-0x5),'currentSection':_0x118260};return _0x53e178;}[_0x565df8(0x1dd)+_0x8a5d92(0x136)+_0x565df8(0x1f7)](_0x1db740,_0x4240c4){const _0x4c7740=_0x8a5d92,_0x3c857b=_0x565df8,_0x5b66de=COLLABORATION_PROTOCOLS[_0x1db740+_0x3c857b(0x135)+_0x4240c4];if(!_0x5b66de)return _0x3c857b(0x1bd)+_0x1db740+(_0x3c857b(0x1b9)+_0x3c857b(0x1c7)+_0x3c857b(0x12f)+'ur\x20experti'+_0x3c857b(0x10e));let _0x9d9ae1=_0x3c857b(0x156)+_0x3c857b(0x1b5)+_0x1db740+':\x0a\x0a';return _0x9d9ae1+=_0x5b66de[_0x3c857b(0x13b)+_0x3c857b(0x1d4)]+'\x0a\x0a',_0x9d9ae1+=_0x3c857b(0x1a2)+_0x3c857b(0x122)+_0x4c7740(0x238),_0x5b66de[_0x3c857b(0xdd)+_0x3c857b(0x125)][_0x3c857b(0x112)](_0x3a6565=>{const _0x36684c=_0x3c857b;_0x9d9ae1+='-\x20'+_0x3a6565[_0x36684c(0x10a)](/_/g,'\x20')+'\x0a';}),_0x9d9ae1+=_0x4c7740(0x28e)+_0x3c857b(0x1e2)+_0x3c857b(0xd4),_0x5b66de[_0x3c857b(0x1ae)+'ns'][_0x3c857b(0x112)](_0x4360e8=>{_0x9d9ae1+='-\x20'+_0x4360e8+'\x0a';}),_0x9d9ae1;}async[_0x8a5d92(0x223)+_0x565df8(0x147)+_0x565df8(0x108)](_0x269b83,_0x590d97={}){const _0x2de78d=_0x8a5d92,_0x147fe4=_0x565df8,_0x2c4fbc=_0x2de78d(0x17f)+Date[_0x147fe4(0x1c6)](),_0xa798e2={'id':_0x2c4fbc,'task':_0x269b83,'options':_0x590d97,'phases':[],'status':_0x147fe4(0x113),'startTime':Date[_0x147fe4(0x1c6)](),'endTime':null,'result':null};this[_0x147fe4(0x1ef)+_0x147fe4(0x192)][_0x147fe4(0x1cf)](_0x2c4fbc,_0xa798e2);try{_0xa798e2[_0x147fe4(0xd7)][_0x147fe4(0x172)]({'name':_0x147fe4(0x18b),'status':_0x147fe4(0x10b),'result':{'success':!![],'message':_0x147fe4(0x16f)+_0x2de78d(0x1a3)+_0x2de78d(0x16d)}});const _0x40a0a6=this[_0x147fe4(0x191)+_0x147fe4(0x187)](_0x269b83);return _0xa798e2[_0x147fe4(0xd7)][_0x2de78d(0x119)]({'name':_0x2de78d(0x10c)+_0x147fe4(0xdf),'subTasks':_0x40a0a6}),_0xa798e2[_0x147fe4(0xd7)][_0x147fe4(0x172)]({'name':_0x147fe4(0x1a9),'status':_0x147fe4(0x10b),'results':{'success':!![]}}),_0xa798e2['status']=_0x147fe4(0x10b),_0xa798e2[_0x147fe4(0x198)]=Date[_0x147fe4(0x1c6)](),_0xa798e2[_0x147fe4(0x183)]={'success':!![],'phases':_0xa798e2[_0x147fe4(0xd7)]['length'],'duration':_0xa798e2[_0x147fe4(0x198)]-_0xa798e2[_0x147fe4(0x199)]},this[_0x147fe4(0x1d0)+_0x147fe4(0x174)][_0x2de78d(0x119)]({'id':_0x2c4fbc,'task':_0x269b83[_0x147fe4(0x1ba)](0x0,0xc8),'success':_0xa798e2[_0x147fe4(0x183)][_0x147fe4(0x102)],'duration':_0xa798e2['result'][_0x147fe4(0xf9)],'timestamp':Date[_0x147fe4(0x1c6)]()}),_0xa798e2;}catch(_0x6fb2b){return _0xa798e2[_0x147fe4(0x1c9)]=_0x147fe4(0x1af),_0xa798e2[_0x147fe4(0x1af)]=_0x6fb2b[_0x2de78d(0x1d8)],_0xa798e2;}}[_0x565df8(0x191)+'ksFromPlan'](_0x2cf901){const _0x4d7918=_0x8a5d92,_0x196b96=_0x565df8,_0x388192=[];return _0x388192[_0x4d7918(0x119)]({'name':_0x196b96(0x11d)+'كل','type':_0x196b96(0x132),'priority':_0x196b96(0x1b8)},{'name':_0x4d7918(0x1a7)+_0x196b96(0x121),'type':_0x196b96(0x13f),'priority':_0x196b96(0x1b8)},{'name':_0x196b96(0x16b)+'طق','type':_0x196b96(0x1fa),'priority':_0x196b96(0x1b8)}),_0x388192;}[_0x565df8(0x14c)+_0x565df8(0x119)+'s'](){const _0x16a310=_0x8a5d92,_0x5a80f9=_0x565df8;return{'collaborations':{'total':this[_0x16a310(0x245)+_0x5a80f9(0x174)][_0x16a310(0x185)],'successRate':this[_0x5a80f9(0x1d0)+_0x5a80f9(0x174)][_0x5a80f9(0x128)]>0x0?(this[_0x5a80f9(0x1d0)+_0x5a80f9(0x174)][_0x5a80f9(0xda)](_0x56a6e8=>_0x56a6e8[_0x5a80f9(0x102)])[_0x5a80f9(0x128)]/this[_0x16a310(0x245)+_0x5a80f9(0x174)][_0x5a80f9(0x128)]*0x64)[_0x5a80f9(0xd6)](0x1)+'%':'0%','activeSessions':this[_0x5a80f9(0x1ef)+_0x5a80f9(0x192)][_0x5a80f9(0x11b)]},'memory':{'decisions':this[_0x5a80f9(0x105)+'ry'][_0x16a310(0x14a)]['length'],'issues':this[_0x5a80f9(0x105)+'ry'][_0x5a80f9(0x117)][_0x5a80f9(0x128)],'learnings':this[_0x5a80f9(0x105)+'ry'][_0x5a80f9(0x1cb)][_0x16a310(0x185)]}};}[_0x8a5d92(0x176)](){const _0x476102=_0x8a5d92,_0x14d394=_0x565df8;this[_0x14d394(0x1ef)+_0x14d394(0x192)][_0x476102(0x239)](),this[_0x14d394(0x105)+'ry']=new SharedMemory();}}function _0x1495(){const _0x58a6ad=_0x8a5d92,_0x366552=[_0x58a6ad(0x145),_0x58a6ad(0x287)+'vTzq',_0x58a6ad(0x27c),'sw1WBgvTzw'+'50ia',_0x58a6ad(0x132)+_0x58a6ad(0x126),_0x58a6ad(0x183)+_0x58a6ad(0x12c),_0x58a6ad(0x216),_0x58a6ad(0x25e)+_0x58a6ad(0x268),_0x58a6ad(0x1bf)+_0x58a6ad(0x204),_0x58a6ad(0x26a)+_0x58a6ad(0x154),_0x58a6ad(0x201)+_0x58a6ad(0x184),_0x58a6ad(0x157)+_0x58a6ad(0x254),'C2v0uhjVAM'+_0x58a6ad(0x10f),_0x58a6ad(0x24a)+'bJBW','mJG1nZiWng'+_0x58a6ad(0x13c),_0x58a6ad(0x2b3)+'u',_0x58a6ad(0x124)+_0x58a6ad(0x117),_0x58a6ad(0x257),_0x58a6ad(0x1fc),_0x58a6ad(0x165)+_0x58a6ad(0x1b9),'mtjqu1zUDL'+'G','DhvYzxm',_0x58a6ad(0x157)+_0x58a6ad(0x298),_0x58a6ad(0x293)+_0x58a6ad(0x17c),_0x58a6ad(0x25d)+_0x58a6ad(0x115),'q2HLy2SGzw'+'rNzq',_0x58a6ad(0x1e6),_0x58a6ad(0x217)+'LWBW',_0x58a6ad(0x221),_0x58a6ad(0x10d),_0x58a6ad(0x26e)+_0x58a6ad(0x2b2),_0x58a6ad(0x280)+_0x58a6ad(0x24e),_0x58a6ad(0x15a),_0x58a6ad(0x296)+_0x58a6ad(0x1e7),_0x58a6ad(0x284)+_0x58a6ad(0x208),_0x58a6ad(0x29b)+_0x58a6ad(0x173),'vxnLihnWzw'+_0x58a6ad(0x1aa),_0x58a6ad(0x1f7),'CMvZB2X2zu'+_0x58a6ad(0x11e),'zwn1CML0Eq',_0x58a6ad(0x29d)+_0x58a6ad(0x2b7),_0x58a6ad(0x1fa),_0x58a6ad(0x20f)+_0x58a6ad(0x107),'mtb5CuHqsg'+'K',_0x58a6ad(0x178)+_0x58a6ad(0x288),_0x58a6ad(0x2b5)+'fKEq',_0x58a6ad(0x277),_0x58a6ad(0x1e2)+_0x58a6ad(0x1d6),'zxrLlIbszw'+_0x58a6ad(0x240),_0x58a6ad(0x162),_0x58a6ad(0x153)+_0x58a6ad(0x155),'Axn0zw5JEq',_0x58a6ad(0x233)+'j1yW','u2vUzcbWCM'+_0x58a6ad(0x285),_0x58a6ad(0x235),_0x58a6ad(0x181),_0x58a6ad(0x23a)+'nLCW',_0x58a6ad(0x2ad)+'bMCG',_0x58a6ad(0x129)+'rH',_0x58a6ad(0x213)+'m',_0x58a6ad(0x1b3)+_0x58a6ad(0x1ab),_0x58a6ad(0x17e),_0x58a6ad(0x263)+_0x58a6ad(0x1c6),_0x58a6ad(0x2b1)+'4',_0x58a6ad(0x24b)+'m','nJa5mJq5r2'+_0x58a6ad(0x209),'CMvZCg9UC2'+_0x58a6ad(0x269),_0x58a6ad(0x159)+'rWDq','zsbXDwfSAx'+'r5','B20GChjLDM'+_0x58a6ad(0x1bd),'tM8GCgfYyw'+_0x58a6ad(0x194),_0x58a6ad(0x133)+_0x58a6ad(0x1ba),_0x58a6ad(0x292),_0x58a6ad(0x207)+'5Z','Cg9PBNrZ',_0x58a6ad(0x274)+'vTBW','yxbPx2rVy3'+'vTzq',_0x58a6ad(0x262)+_0x58a6ad(0x25b),'ywjVCMf0Aw'+'9U','ignHC2vZ',_0x58a6ad(0x18e),'y29TCgXLDg'+'vK','sw50zwDYyx'+_0x58a6ad(0x180),_0x58a6ad(0x15d)+'9MBW',_0x58a6ad(0x246),'DxrWDxq',_0x58a6ad(0x112)+_0x58a6ad(0x184),_0x58a6ad(0x1e5)+_0x58a6ad(0x2b4),_0x58a6ad(0x1d1),_0x58a6ad(0x26b),_0x58a6ad(0x22a)+'fUzq','sgLNAcbXDw'+_0x58a6ad(0x23b),_0x58a6ad(0x147),'AxnZDwvZ','rwfZEsb0BY'+_0x58a6ad(0x231),_0x58a6ad(0x1f1)+_0x58a6ad(0x2a0),_0x58a6ad(0x1ed)+'rZ',_0x58a6ad(0x2af),_0x58a6ad(0x10e),'2kRyTDMf2y'+'RzHsdyP9Me'+'2yFzIG',_0x58a6ad(0x114)+_0x58a6ad(0x11c),_0x58a6ad(0x1fd)+_0x58a6ad(0x12a),_0x58a6ad(0x1c0)+_0x58a6ad(0x24d),'2kZzH9IP',_0x58a6ad(0x182)+_0x58a6ad(0x23d),_0x58a6ad(0x20f)+'4',_0x58a6ad(0x236)+_0x58a6ad(0x2a0),_0x58a6ad(0x20b),_0x58a6ad(0x13a),'BxbSzxrLlI'+_0x58a6ad(0x139),_0x58a6ad(0x16b),_0x58a6ad(0x253),_0x58a6ad(0x26f)+_0x58a6ad(0x1d2),'ugfYywXSzw'+'W',_0x58a6ad(0x2ac)+_0x58a6ad(0x20e),'ywn0AxzLug'+_0x58a6ad(0x1b6),'B21WBgv0zs'+'4Gqq','DwuGD2L0Ac'+_0x58a6ad(0x243),_0x58a6ad(0x140)+_0x58a6ad(0x167),_0x58a6ad(0x11f)+_0x58a6ad(0x230),_0x58a6ad(0x244)+'jL',_0x58a6ad(0x1b8)+_0x58a6ad(0x18c),_0x58a6ad(0x160)+'nVBG','x3rVxW',_0x58a6ad(0x1ff)+'9NEq',_0x58a6ad(0x1e0)+_0x58a6ad(0x11b),_0x58a6ad(0x19e)+_0x58a6ad(0x142),_0x58a6ad(0x108)+_0x58a6ad(0x297),'rMfZDgvY',_0x58a6ad(0x1c3)+_0x58a6ad(0x123),'ywn0DwfSx2'+'jLAa',_0x58a6ad(0x1c7)+_0x58a6ad(0x227),_0x58a6ad(0x234)+'LTAq','zNjVBNrLBM'+'q',_0x58a6ad(0x15b)+_0x58a6ad(0x180),'C3rHCNrqCM'+_0x58a6ad(0x18f),'rgvZAwDUih'+_0x58a6ad(0x288),'uhjVDMLKzs'+'bYzq',_0x58a6ad(0x1f6)+'fkB0Dduq',_0x58a6ad(0x286)+'bJBW',_0x58a6ad(0x192)+_0x58a6ad(0x28d),_0x58a6ad(0x200)+_0x58a6ad(0x294),_0x58a6ad(0x18b)+_0x58a6ad(0x177),_0x58a6ad(0x270)+'5JAq',_0x58a6ad(0x225),_0x58a6ad(0x20d)+'vJDa',_0x58a6ad(0x273)+_0x58a6ad(0x2b8),_0x58a6ad(0x1a8)+_0x58a6ad(0x2a5),_0x58a6ad(0x10b)+'4','uMv2Awv3ig'+_0x58a6ad(0x175),_0x58a6ad(0x13e)+_0x58a6ad(0x1e4),_0x58a6ad(0x116),_0x58a6ad(0x295)+'jLCa',_0x58a6ad(0x299)+'u','vgvZDcbHBg'+_0x58a6ad(0x1a5),'DcbLBMrWB2'+_0x58a6ad(0x1dc),_0x58a6ad(0x210)+'nZywDLia',_0x58a6ad(0x118)+'i',_0x58a6ad(0x1cb),_0x58a6ad(0x1ac)+_0x58a6ad(0x15c),_0x58a6ad(0x138)+'nLCW',_0x58a6ad(0x113)+'rFyG',_0x58a6ad(0x1f8)+_0x58a6ad(0x191),_0x58a6ad(0x26d)+'vZia',_0x58a6ad(0x169),_0x58a6ad(0x131)+'vY',_0x58a6ad(0x1c5)+'vY','CYbHz2vUDa',_0x58a6ad(0x1ef)+'K','y2HdB250zx'+'H0','ihn0CNvJDh'+_0x58a6ad(0x271),_0x58a6ad(0x2a6)+_0x58a6ad(0x261),_0x58a6ad(0x2ae)+_0x58a6ad(0x122),_0x58a6ad(0x28a),_0x58a6ad(0x22f)+'u','CMf0zsb3Ax'+_0x58a6ad(0x25a),_0x58a6ad(0x171)+_0x58a6ad(0x198),_0x58a6ad(0x1df)+_0x58a6ad(0x163)+'2yxzHG',_0x58a6ad(0x21f),_0x58a6ad(0x281)+'zPzq','AgLLCMfYy2'+'H5',_0x58a6ad(0x1b5)+_0x58a6ad(0x174),'Aw1WBgvTzw'+_0x58a6ad(0x1f0),_0x58a6ad(0x248)+_0x58a6ad(0x1fe),_0x58a6ad(0x1d5),_0x58a6ad(0x1cc)+'i','Aw9UsgLZDg'+_0x58a6ad(0x232),_0x58a6ad(0x21d)+'n1Bq',_0x58a6ad(0x125)+'m',_0x58a6ad(0x247)+_0x58a6ad(0x218),_0x58a6ad(0x179)+'rLCW',_0x58a6ad(0x111)+_0x58a6ad(0x12f),_0x58a6ad(0x22c)+_0x58a6ad(0x29f),'vxnLigv4yw'+_0x58a6ad(0x150),_0x58a6ad(0x172)+_0x58a6ad(0x137),_0x58a6ad(0x237),_0x58a6ad(0x18a)+_0x58a6ad(0x211),_0x58a6ad(0x1af)+_0x58a6ad(0x251),_0x58a6ad(0x151)+'X5',_0x58a6ad(0x258)+_0x58a6ad(0x29a),_0x58a6ad(0x19b)+_0x58a6ad(0x19d),'CMvZDwX0',_0x58a6ad(0x1ee)+'nLia',_0x58a6ad(0x1db)+_0x58a6ad(0x17d),'CxvPCMvKig'+_0x58a6ad(0x204),_0x58a6ad(0x187)+_0x58a6ad(0x1c8),_0x58a6ad(0x295)+'rOzq',_0x58a6ad(0x222),_0x58a6ad(0x26c)+_0x58a6ad(0x1f4),_0x58a6ad(0x29c)+'C',_0x58a6ad(0x241)+_0x58a6ad(0x1f3),'zw5KCg9PBN'+_0x58a6ad(0x283),'B3bLBG','vMfSAwrHDg'+_0x58a6ad(0x22d),_0x58a6ad(0x199)+_0x58a6ad(0x14e),'zxH0CMfJDf'+_0x58a6ad(0x196),'Aw9UCW','zcbMzwf0Dx'+_0x58a6ad(0x177),'x2jYzwfRCg'+_0x58a6ad(0x1ae),'C3rHCNrFDg'+'LTzq','u3rYDwn0Dx'+'jLia',_0x58a6ad(0x134),_0x58a6ad(0x272),_0x58a6ad(0x17b)+'1L',_0x58a6ad(0x267),'vMvYAwz5ig'+'zPEa','De91Dhb1Da',_0x58a6ad(0x21b)+'n0Aq',_0x58a6ad(0x1a0)+'5Uzq',_0x58a6ad(0x143)+_0x58a6ad(0x1d9),_0x58a6ad(0x12b)+'9ZEq',_0x58a6ad(0x252),_0x58a6ad(0x16f)+_0x58a6ad(0x226),'yxrPB25Z',_0x58a6ad(0x28f)+_0x58a6ad(0x202),_0x58a6ad(0x170)+_0x58a6ad(0x2a8),_0x58a6ad(0x16a)+_0x58a6ad(0x259),_0x58a6ad(0x27e),_0x58a6ad(0x260),'zxHLy3v0Aw'+'9U',_0x58a6ad(0x23c)+'fNzq','q2XLyxiGzg'+_0x58a6ad(0x215),_0x58a6ad(0x27f),'DMfSDwu','zxHWzwn0yx'+_0x58a6ad(0x180),'zxjYB3i',_0x58a6ad(0x265)+_0x58a6ad(0x155),_0x58a6ad(0x18d),'yxbPx2vUzh'+_0x58a6ad(0x14b),'vgvZDcbYzx'+_0x58a6ad(0x22b),_0x58a6ad(0x256)+_0x58a6ad(0x291),_0x58a6ad(0x16e),_0x58a6ad(0x1cd)+_0x58a6ad(0x150),_0x58a6ad(0x16c)+'5JEq','AgLNAa','igLZignVBx'+_0x58a6ad(0x18c),_0x58a6ad(0x24f)+'5N','ywnR',_0x58a6ad(0x2b0),'v29YAYbMCM'+_0x58a6ad(0x21c),'zMLSzv91Cg'+_0x58a6ad(0x17a),_0x58a6ad(0x2a2),_0x58a6ad(0x14f)+_0x58a6ad(0x1d3),_0x58a6ad(0x128),_0x58a6ad(0x13b)+'f1yq',_0x58a6ad(0x190)+_0x58a6ad(0x203),_0x58a6ad(0x22e),_0x58a6ad(0x146)+_0x58a6ad(0x184),'BM93',_0x58a6ad(0x220)+_0x58a6ad(0x1a9),_0x58a6ad(0x264)+_0x58a6ad(0x28c),_0x58a6ad(0x1c1),_0x58a6ad(0x236)+_0x58a6ad(0x1fe),'BgvHCM5PBM'+'DZ','q29UDgv4Da',_0x58a6ad(0x279)+_0x58a6ad(0x23f),_0x58a6ad(0x164)+'b4r1jfBW',_0x58a6ad(0x290),_0x58a6ad(0x21a)+'jHDa',_0x58a6ad(0x28b),_0x58a6ad(0x1a4)+'5Z',_0x58a6ad(0x2a7),_0x58a6ad(0x1e1),_0x58a6ad(0x26a)+_0x58a6ad(0x1c4),_0x58a6ad(0x13d)+'91CW',_0x58a6ad(0x1f2)+_0x58a6ad(0x2a1),_0x58a6ad(0x293)+_0x58a6ad(0x289),_0x58a6ad(0x29e)+_0x58a6ad(0x193),'u2vXDwvUDg'+_0x58a6ad(0x1f3),_0x58a6ad(0x1cf)+_0x58a6ad(0x2a9),_0x58a6ad(0x157)+'q',_0x58a6ad(0x11f)+_0x58a6ad(0x275),_0x58a6ad(0x14d)+'bLCG',_0x58a6ad(0x1c9)+'m',_0x58a6ad(0x2a4)+'50',_0x58a6ad(0x179)+_0x58a6ad(0x249),'zxHWzwn0ig'+_0x58a6ad(0x14c),_0x58a6ad(0x1e9)+'z0zq',_0x58a6ad(0x1a1),_0x58a6ad(0x219),_0x58a6ad(0x168)+_0x58a6ad(0x214),_0x58a6ad(0x166)+'93'];return _0x1495=function(){return _0x366552;},_0x1495();}export{COLLABORATION_PROTOCOLS,COLLABORATION_PATTERNS,SharedMemory,CollaborationManager};
+// ═══════════════════════════════════════════════════════════════
+// 🤝 AGENT COLLABORATION ENGINE v2.0
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * نظام التعاون بين الوكلاء
+ */
+
+/**
+ * بروتوكولات التواصل بين الوكلاء
+ */
+const COLLABORATION_PROTOCOLS = {
+    // من المخطط → المطور
+    planner_to_developer: {
+        context_shared: [
+            'project_structure',
+            'file_organization',
+            'naming_conventions',
+            'technology_stack',
+            'dependencies'
+        ],
+        handoff_message: 'Project plan ready. Structure defined. Ready for implementation.',
+        expectations: [
+            'Follow the defined structure',
+            'Use specified naming conventions',
+            'Implement all planned features',
+            'Maintain consistency'
+        ]
+    },
+
+    // من المصمم → المطور Frontend
+    designer_to_frontend: {
+        context_shared: [
+            'color_palette',
+            'typography_system',
+            'design_style',
+            'spacing_system',
+            'component_hierarchy',
+            'responsive_breakpoints'
+        ],
+        handoff_message: 'Design system complete. Colors, fonts, and styles defined.',
+        expectations: [
+            'Use exact color values',
+            'Apply typography system',
+            'Follow design style guidelines',
+            'Implement responsive design',
+            'Maintain visual consistency'
+        ]
+    },
+
+    // من Frontend → Backend
+    frontend_to_backend: {
+        context_shared: [
+            'api_endpoints_needed',
+            'data_structures',
+            'authentication_requirements',
+            'real_time_features',
+            'file_upload_needs'
+        ],
+        handoff_message: 'Frontend complete. API requirements documented.',
+        expectations: [
+            'Provide required endpoints',
+            'Match data structures',
+            'Implement authentication',
+            'Handle CORS properly',
+            'Return consistent responses'
+        ]
+    },
+
+    // من Backend → Frontend
+    backend_to_frontend: {
+        context_shared: [
+            'api_documentation',
+            'endpoint_urls',
+            'request_formats',
+            'response_formats',
+            'error_codes',
+            'authentication_flow'
+        ],
+        handoff_message: 'Backend APIs ready. Documentation provided.',
+        expectations: [
+            'Use correct endpoints',
+            'Send proper request format',
+            'Handle all response types',
+            'Implement error handling',
+            'Follow auth flow'
+        ]
+    },
+
+    // من المطور → المختبر
+    developer_to_tester: {
+        context_shared: [
+            'implemented_features',
+            'known_limitations',
+            'edge_cases',
+            'browser_support',
+            'test_data'
+        ],
+        handoff_message: 'Implementation complete. Ready for testing.',
+        expectations: [
+            'Test all features',
+            'Check edge cases',
+            'Verify browser compatibility',
+            'Test responsive design',
+            'Report bugs clearly'
+        ]
+    },
+
+    // من المختبر → المطور
+    tester_to_developer: {
+        context_shared: [
+            'bugs_found',
+            'reproduction_steps',
+            'expected_behavior',
+            'actual_behavior',
+            'severity_level'
+        ],
+        handoff_message: 'Testing complete. Issues documented.',
+        expectations: [
+            'Fix critical bugs first',
+            'Follow reproduction steps',
+            'Verify fixes',
+            'Update tests',
+            'Document changes'
+        ]
+    },
+
+    // من المطور → مراجع الجودة
+    developer_to_reviewer: {
+        context_shared: [
+            'code_changes',
+            'design_decisions',
+            'performance_considerations',
+            'security_measures',
+            'test_coverage'
+        ],
+        handoff_message: 'Code ready for review. All features implemented.',
+        expectations: [
+            'Review code quality',
+            'Check best practices',
+            'Verify performance',
+            'Validate security',
+            'Suggest improvements'
+        ]
+    }
+};
+
+/**
+ * نظام الذاكرة المشتركة بين الوكلاء
+ */
+class SharedMemory {
+    constructor() {
+        this.projectContext = {};
+        this.agentOutputs = {};
+        this.decisions = [];
+        this.issues = [];
+        this.learnings = [];
+    }
+
+    /**
+     * حفظ سياق المشروع
+     */
+    setProjectContext(key, value) {
+        this.projectContext[key] = {
+            value,
+            timestamp: Date.now(),
+            updatedBy: 'system'
+        };
+    }
+
+    /**
+     * الحصول على سياق المشروع
+     */
+    getProjectContext(key) {
+        return this.projectContext[key]?.value;
+    }
+
+    /**
+     * حفظ مخرجات وكيل
+     */
+    recordAgentOutput(agentName, output, metadata = {}) {
+        if (!this.agentOutputs[agentName]) {
+            this.agentOutputs[agentName] = [];
+        }
+
+        this.agentOutputs[agentName].push({
+            output,
+            metadata,
+            timestamp: Date.now()
+        });
+    }
+
+    /**
+     * الحصول على مخرجات وكيل سابق
+     */
+    getAgentOutput(agentName, index = -1) {
+        const outputs = this.agentOutputs[agentName];
+        if (!outputs || outputs.length === 0) return null;
+
+        if (index === -1) {
+            return outputs[outputs.length - 1];
+        }
+        return outputs[index];
+    }
+
+    /**
+     * تسجيل قرار تصميمي
+     */
+    recordDecision(decision, reason, madeBy) {
+        this.decisions.push({
+            decision,
+            reason,
+            madeBy,
+            timestamp: Date.now()
+        });
+    }
+
+    /**
+     * تسجيل مشكلة
+     */
+    recordIssue(issue, severity, reportedBy) {
+        this.issues.push({
+            issue,
+            severity,
+            reportedBy,
+            status: 'open',
+            timestamp: Date.now()
+        });
+    }
+
+    /**
+     * حل مشكلة
+     */
+    resolveIssue(issueIndex, resolution, resolvedBy) {
+        if (this.issues[issueIndex]) {
+            this.issues[issueIndex].status = 'resolved';
+            this.issues[issueIndex].resolution = resolution;
+            this.issues[issueIndex].resolvedBy = resolvedBy;
+            this.issues[issueIndex].resolvedAt = Date.now();
+        }
+    }
+
+    /**
+     * تسجيل تعلم
+     */
+    recordLearning(learning, category, learnedBy) {
+        this.learnings.push({
+            learning,
+            category,
+            learnedBy,
+            timestamp: Date.now()
+        });
+    }
+
+    /**
+     * الحصول على ملخص للوكيل التالي
+     */
+    getSummaryForNextAgent(currentAgent, nextAgent) {
+        const protocol = COLLABORATION_PROTOCOLS[`${currentAgent}_to_${nextAgent}`];
+
+        if (!protocol) {
+            return {
+                message: 'Handoff from previous agent',
+                context: this.projectContext
+            };
+        }
+
+        const relevantContext = {};
+        protocol.context_shared.forEach(key => {
+            if (this.projectContext[key]) {
+                relevantContext[key] = this.projectContext[key].value;
+            }
+        });
+
+        return {
+            message: protocol.handoff_message,
+            context: relevantContext,
+            expectations: protocol.expectations,
+            previousOutput: this.getAgentOutput(currentAgent),
+            openIssues: this.issues.filter(i => i.status === 'open'),
+            recentDecisions: this.decisions.slice(-5)
+        };
+    }
+}
+
+/**
+ * أنماط التعاون
+ */
+const COLLABORATION_PATTERNS = {
+    // نمط Sequential: كل وكيل ينتظر السابق
+    sequential: {
+        name: 'Sequential',
+        description: 'Agents work one after another',
+        flow: ['planner', 'designer', 'frontend', 'backend', 'tester', 'reviewer'],
+        handoff: 'complete_output',
+        advantages: ['Clear dependencies', 'Easy to track', 'Predictable'],
+        disadvantages: ['Slower', 'No parallelization']
+    },
+
+    // نمط Parallel: وكلاء متعددون يعملون معاً
+    parallel: {
+        name: 'Parallel',
+        description: 'Multiple agents work simultaneously',
+        flow: {
+            phase1: ['planner', 'designer'],
+            phase2: ['frontend', 'backend'],
+            phase3: ['tester', 'reviewer']
+        },
+        handoff: 'shared_context',
+        advantages: ['Faster', 'Efficient', 'Scalable'],
+        disadvantages: ['Complex coordination', 'Potential conflicts']
+    },
+
+    // نمط Iterative: تكرار مع تحسينات
+    iterative: {
+        name: 'Iterative',
+        description: 'Agents iterate with improvements',
+        flow: ['developer', 'tester', 'developer', 'reviewer', 'developer'],
+        handoff: 'feedback_loop',
+        advantages: ['High quality', 'Continuous improvement', 'Bug-free'],
+        disadvantages: ['Time-consuming', 'Multiple iterations']
+    },
+
+    // نمط Specialist: كل وكيل متخصص في جزء
+    specialist: {
+        name: 'Specialist',
+        description: 'Each agent handles specific part',
+        assignments: {
+            html: 'frontend',
+            css: 'designer',
+            javascript: 'developer',
+            api: 'backend',
+            tests: 'tester'
+        },
+        handoff: 'file_based',
+        advantages: ['Expert quality', 'Clear ownership', 'Focused work'],
+        disadvantages: ['Integration challenges', 'Coordination needed']
+    }
+};
+
+/**
+ * مدير التعاون - النسخة المتقدمة 🚀
+ * يدمج كل أنظمة التعاون المتقدمة
+ */
+class CollaborationManager {
+    constructor() {
+        this.sharedMemory = new SharedMemory();
+        this.activePattern = 'sequential';
+        this.currentPhase = null;
+
+        // 🔥 Advanced Features
+        this.activeSessions = new Map();
+        this.collaborationHistory = [];
+    }
+
+    /**
+     * بدء مشروع جديد
+     */
+    startProject(projectType, projectName, palette, typography, designStyle) {
+        this.sharedMemory.setProjectContext('project_type', projectType);
+        this.sharedMemory.setProjectContext('project_name', projectName);
+        this.sharedMemory.setProjectContext('color_palette', palette);
+        this.sharedMemory.setProjectContext('typography', typography);
+        this.sharedMemory.setProjectContext('design_style', designStyle);
+        this.sharedMemory.setProjectContext('start_time', Date.now());
+    }
+
+    /**
+     * تسليم العمل من وكيل لآخر
+     */
+    handoff(fromAgent, toAgent, output, metadata = {}) {
+        // حفظ مخرجات الوكيل الحالي
+        this.sharedMemory.recordAgentOutput(fromAgent, output, metadata);
+
+        // الحصول على ملخص للوكيل التالي
+        const summary = this.sharedMemory.getSummaryForNextAgent(fromAgent, toAgent);
+
+        return {
+            ...summary,
+            fromAgent,
+            toAgent,
+            handoffTime: Date.now()
+        };
+    }
+
+    /**
+     * توليد سياق غني للوكيل
+     */
+    generateRichContext(agentName, section) {
+        const context = {
+            // معلومات المشروع
+            project: {
+                type: this.sharedMemory.getProjectContext('project_type'),
+                name: this.sharedMemory.getProjectContext('project_name')
+            },
+
+            // نظام التصميم
+            design: {
+                palette: this.sharedMemory.getProjectContext('color_palette'),
+                typography: this.sharedMemory.getProjectContext('typography'),
+                style: this.sharedMemory.getProjectContext('design_style')
+            },
+
+            // مخرجات الوكلاء السابقين
+            previousWork: {
+                planner: this.sharedMemory.getAgentOutput('planner'),
+                designer: this.sharedMemory.getAgentOutput('designer'),
+                frontend: this.sharedMemory.getAgentOutput('frontend'),
+                backend: this.sharedMemory.getAgentOutput('backend')
+            },
+
+            // القرارات المتخذة
+            decisions: this.sharedMemory.decisions.slice(-10),
+
+            // المشاكل المفتوحة
+            openIssues: this.sharedMemory.issues.filter(i => i.status === 'open'),
+
+            // التعلمات الأخيرة
+            recentLearnings: this.sharedMemory.learnings.slice(-5),
+
+            // القسم الحالي
+            currentSection: section
+        };
+
+        return context;
+    }
+
+    /**
+     * توليد رسالة تعاون
+     */
+    generateCollaborationMessage(fromAgent, toAgent) {
+        const protocol = COLLABORATION_PROTOCOLS[`${fromAgent}_to_${toAgent}`];
+
+        if (!protocol) {
+            return `Work from ${fromAgent} is complete. Continue with your expertise.`;
+        }
+
+        let message = `📨 Message from ${fromAgent}:\n\n`;
+        message += `${protocol.handoff_message}\n\n`;
+        message += `📋 What I've shared with you:\n`;
+        protocol.context_shared.forEach(item => {
+            message += `- ${item.replace(/_/g, ' ')}\n`;
+        });
+        message += `\n✅ What I expect from you:\n`;
+        protocol.expectations.forEach(exp => {
+            message += `- ${exp}\n`;
+        });
+
+        return message;
+    }
+
+    /**
+     * 🚀 بدء تعاون متقدم (Advanced Collaboration)
+     */
+    async initiateAdvancedCollaboration(task, options = {}) {
+        const sessionId = `collab_${Date.now()}`;
+
+        const session = {
+            id: sessionId,
+            task,
+            options,
+            phases: [],
+            status: 'active',
+            startTime: Date.now(),
+            endTime: null,
+            result: null
+        };
+
+        this.activeSessions.set(sessionId, session);
+
+        try {
+            // Phase 1: Planning
+            session.phases.push({
+                name: 'planning',
+                status: 'completed',
+                result: { success: true, message: 'Planning phase completed' }
+            });
+
+            // Phase 2: Task Decomposition
+            const subTasks = this.extractTasksFromPlan(task);
+            session.phases.push({ name: 'decomposition', subTasks });
+
+            // Phase 3: Execution
+            session.phases.push({
+                name: 'execution',
+                status: 'completed',
+                results: { success: true }
+            });
+
+            // Final Result
+            session.status = 'completed';
+            session.endTime = Date.now();
+            session.result = {
+                success: true,
+                phases: session.phases.length,
+                duration: session.endTime - session.startTime
+            };
+
+            // Save to history
+            this.collaborationHistory.push({
+                id: sessionId,
+                task: task.substring(0, 200),
+                success: session.result.success,
+                duration: session.result.duration,
+                timestamp: Date.now()
+            });
+
+            return session;
+
+        } catch (error) {
+            session.status = 'error';
+            session.error = error.message;
+            return session;
+        }
+    }
+
+    /**
+     * استخراج المهام من الخطة
+     */
+    extractTasksFromPlan(originalTask) {
+        const tasks = [];
+
+        // إضافة مهام افتراضية
+        tasks.push(
+            { name: 'تصميم الهيكل', type: 'structure', priority: 'high' },
+            { name: 'تنفيذ الواجهة', type: 'frontend', priority: 'high' },
+            { name: 'تنفيذ المنطق', type: 'logic', priority: 'high' }
+        );
+
+        return tasks;
+    }
+
+    /**
+     * الحصول على إحصائيات شاملة
+     */
+    getComprehensiveStats() {
+        return {
+            collaborations: {
+                total: this.collaborationHistory.length,
+                successRate: this.collaborationHistory.length > 0
+                    ? ((this.collaborationHistory.filter(c => c.success).length / this.collaborationHistory.length) * 100).toFixed(1) + '%'
+                    : '0%',
+                activeSessions: this.activeSessions.size
+            },
+            memory: {
+                decisions: this.sharedMemory.decisions.length,
+                issues: this.sharedMemory.issues.length,
+                learnings: this.sharedMemory.learnings.length
+            }
+        };
+    }
+
+    /**
+     * إعادة ضبط الحالة
+     */
+    reset() {
+        this.activeSessions.clear();
+        this.sharedMemory = new SharedMemory();
+    }
+}
+
+export {
+    COLLABORATION_PROTOCOLS,
+    COLLABORATION_PATTERNS,
+    SharedMemory,
+    CollaborationManager
+};
+

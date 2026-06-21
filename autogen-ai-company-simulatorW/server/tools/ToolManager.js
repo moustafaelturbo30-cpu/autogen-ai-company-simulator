@@ -1,1 +1,613 @@
-function _0x3bb4(_0x374d60,_0x6ce374){_0x374d60=_0x374d60-0x8c;const _0x30e760=_0x30e7();let _0x3bb42f=_0x30e760[_0x374d60];if(_0x3bb4['AoVsek']===undefined){var _0x2ccc9e=function(_0x54cc08){const _0x3923fb='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3e1ef1='',_0x3ee9c7='';for(let _0x384232=0x0,_0x246013,_0x5d85e9,_0x24238d=0x0;_0x5d85e9=_0x54cc08['charAt'](_0x24238d++);~_0x5d85e9&&(_0x246013=_0x384232%0x4?_0x246013*0x40+_0x5d85e9:_0x5d85e9,_0x384232++%0x4)?_0x3e1ef1+=String['fromCharCode'](0xff&_0x246013>>(-0x2*_0x384232&0x6)):0x0){_0x5d85e9=_0x3923fb['indexOf'](_0x5d85e9);}for(let _0x13bc5f=0x0,_0x2c049b=_0x3e1ef1['length'];_0x13bc5f<_0x2c049b;_0x13bc5f++){_0x3ee9c7+='%'+('00'+_0x3e1ef1['charCodeAt'](_0x13bc5f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3ee9c7);};_0x3bb4['MqUdsw']=_0x2ccc9e,_0x3bb4['QJvdeN']={},_0x3bb4['AoVsek']=!![];}const _0x135e17=_0x30e760[0x0],_0x5be17f=_0x374d60+_0x135e17,_0x385341=_0x3bb4['QJvdeN'][_0x5be17f];return!_0x385341?(_0x3bb42f=_0x3bb4['MqUdsw'](_0x3bb42f),_0x3bb4['QJvdeN'][_0x5be17f]=_0x3bb42f):_0x3bb42f=_0x385341,_0x3bb42f;}const _0x1c3f4c=_0x3bb4;(function(_0x19a529,_0x2d84ab){const _0x2e82e2=_0x3bb4,_0x4909a0=_0x19a529();while(!![]){try{const _0xfaabf6=parseInt(_0x2e82e2(0xb6))/0x1+-parseInt(_0x2e82e2(0x2ca))/0x2*(-parseInt(_0x2e82e2(0x18a))/0x3)+-parseInt(_0x2e82e2(0x1c4))/0x4+parseInt(_0x2e82e2(0x209))/0x5+parseInt(_0x2e82e2(0xe3))/0x6*(-parseInt(_0x2e82e2(0x1ad))/0x7)+parseInt(_0x2e82e2(0x1b1))/0x8*(parseInt(_0x2e82e2(0x2c4))/0x9)+-parseInt(_0x2e82e2(0x123))/0xa;if(_0xfaabf6===_0x2d84ab)break;else _0x4909a0['push'](_0x4909a0['shift']());}catch(_0x24c3af){_0x4909a0['push'](_0x4909a0['shift']());}}}(_0x30e7,0xc8c78));const _0x14e38c=_0x41bc;(function(_0x3e1ef1,_0x3ee9c7){const _0x146e9e=_0x3bb4,_0x384232=_0x41bc,_0x246013=_0x3e1ef1();while(!![]){try{const _0x5d85e9=parseInt(_0x384232(0x19d))/0x1+-parseInt(_0x384232(0x1e1))/0x2*(-parseInt(_0x384232(0x2af))/0x3)+parseInt(_0x384232(0x2e1))/0x4+-parseInt(_0x384232(0x15e))/0x5*(parseInt(_0x384232(0x248))/0x6)+parseInt(_0x384232(0x222))/0x7*(-parseInt(_0x384232(0x269))/0x8)+parseInt(_0x384232(0x2b7))/0x9+parseInt(_0x384232(0x1d3))/0xa;if(_0x5d85e9===_0x3ee9c7)break;else _0x246013[_0x146e9e(0x211)](_0x246013[_0x146e9e(0x102)]());}catch(_0x24238d){_0x246013[_0x146e9e(0x211)](_0x246013[_0x146e9e(0x102)]());}}}(_0x41b2,0x322a6));function _0x30e7(){const _0x566fea=['BvPYB3zoCKL3ta','CuD5vW','rgDMwKfznvr6yq','tfv6yq','iIdIHPiGiG','DJjMuerJyK1cmW','ogORBuTJyNH6DW','y2fUig11Dgf0zq','rhHUtgLNnuHezW','EK1mu3P2ovP6DW','Cgf0Aa','q3H2tenosW','rZzPyq','qJn2mejNtfv6Cq','ENC1mNrNzKL6DW','rgnIsKjNzLbcCW','mtaWmdntA1HtDvm','zwq9iNrYDwuIpG','qxHXvwnjmeD1Aa','tfPPyq','ogHHEvj4DG','qNH2u0rNtezdtq','ENnIsenOyLLcmW','Cti5s3P1BLzctG','rgD2wujnzLn0DW','yKL6Cq','DcbvsEkaPG','qwD2u0jJyKPcmG','AwzYtennmvbctq','sff6teHJD3e','qNHTnG','rgC5vKjOBq','CxDQwKiYwdfezW','seXPyq','AwD2s0f4CLbctq','ntb6Cq','nuHdrW','weH5rW','DtnYsenoCM1bDW','ntqZmteYohPWufjxuG','A3zly2e','CLbcvW','zsbKAxjLy3rSEq','BuPLnw1KBtvTzq','ENHQwuiZAq','ALbcrW','rgD2wwLH','DZbUuennBJfczW','C2vHCMnO','rdjitejlnvzezG','ogORDuPZyNr6DW','A3rprW','BgvFy29UDgvUDa','EJnQtenMovP6DW','ENHTr0j3zJvPAa','ENnxr0jNtfPezG','DdbyrNrlzM5YCW','y29UDgvUDa','qK5YtejoCLPSsq','zMP2yq','rgDmvKjjyK15DW','Edj2nhP3BJfezW','sg50yq','BLD2yq','B250CMfKAwn0CW','ruzhseLks0XntG','muXSrW','qZnIu0f4Cq','s0DbCq','q012wer3tfL6DW','zLr6Cq','AfzMtgD5','DgLVBL9WBgfU','Bwf5ihjLCxvPCG','CLz2Cq','EK5QvKjX','qZj2sennBK94mG','ENC1s3rNtfv6Cq','yLncvW','yMH6DZvmq01MuW','qZnYwuf3nu4','q052vxGYBLzcDW','CgHYvKiYwez6zW','wvOWmtiZndu2nW','Aw9Rz0TjyLL6DW','AwC5wwLOAJfcsq','ENnItejnotf6mG','AsTJrW','rdnQuerNDKzezW','qMDmwKrMouTbEa','qMDmwKrLBLr6yq','Etjhr3PnovLPzW','Bxv0yxrLC1DVCG','qZj2wMLNzLv6yW','ihjLywqGDgHLia','rfbeyq','B0LHsq','cUkvKokvKokvKca','BxvSDgLFzwrPDa','BtzPyq','yw5KigfKyxb0lG','ENHPr0rNseXPzW','te5Pyq','Eti5s3PX','Bg9N','ENDQsemYDq','tfvdvW','CKz6yq','mJy0mZq5mfHuq1jlzW','AuLIsejOAKX5DW','rgDmvxPzyJbcwq','q1aGDg9VBa','y0PymeiYovn4mG','BuPdmw10yLDeDW','qKLIEef3nuTcmW','AKX6yq','ChvZAa','zLnSvW','qNH2mhL4CKXdwq','qJi1mhP3nta','Dg9tDhjPBMC','zw50ihrVB2WGBG','rgC5vKjJyKP5DW','EMD2wKrMyKHezW','Aw5KzxHpzG','nw5YCq','ywjJzgvMz2HPAG','qJjYtgXJyKX6zW','EJjmma','BtzJrW','EMD2wKrH','BgvUz3rO','nvHemem','tdj6Cq','qK1Mmef4EKXXEa','zeLmAwe','cLLVDsbOyxzLia','ELbcyq','zNjVBunOyxjdBW','B0LIu0nzv0D5mG','otndmNzzAwe','Edi1vKnnmuHczW','B3v0Chv0','Awz6DgLLBLz6zW','qZj2sennBK8','Bd4GDgfNCYbVCG','wfnPyq','tfn6Cq','qJi5u2LOAKXdmW','yLv6Cq','owL0tKS','BeLIDhP3zLL5mG','zgvZy3jPChrPBW','A2XTBM9WCxjZDa','qJnXr0nnDK5bEa','ENnIver4BJbPzW','AKXSyq','zJbSyq','ENHUt3eYovvezW','tgLKsuXPzeLmAq','CMvTB3zLx2zPBa','tdbbCq','q012wer3DLPezW','qNC5mNP2ou1bDW','qZjmnNPX','DMC5vKjOBuC0ua','EK1mvxPMou1bDW','qNHImef3ovvSyW','yKXcCq','B2jQzwn0','v0D5vW','qZj2vxPMouPcmG','DKTSyq','mvz6yq','C2L6zq','rxnIwKrOALbctq','ywnLx2zPBgvFyW','CK9bCq','D2vMzhzLwhPPAa','yKH6rW','C2f5CYbZBY4klq','DLLerW','AwDUt3L3tfvbDW','zNvUy3rPB24','zsb2Awv3x2zPBa','Dg9mB3DLCKnHCW','BvvJrW','zJbbyq','y0DssuXPzeLmAq','ExHQsKfJv0D6tq','q2H2wKfH','DvvJrW','t0DWyq','rgDmmejNDq','nuHeyq','EJnQtenH','C2XPy2u','DKHdrW','AwCXsennveTcmW','BuP5mw5kyLPdDW','qxD2m3GYELbczW','EK1mvxPH','BgLZDf9KAxi','Eti5v0v2ou1bDW','zKLcyq','y0LHr3eWoxn1sW','DuDdrW','u0D6yq','ENrprW','rdjMu0eZCK9dtq','id4PcI0GvgHLia','DLveyq','C2uGz3jLCf9Zzq','qK1MvhPZAsTPyW','owXcD1bvq3e','q2DysejmouTcmG','qZnYwur3BJbeEa','yJveyq','AfzvAtHhC3C1ma','AwC1vNPNDvnPAa','yJbcvW','C2e0uhnHnfbZyq','t1bruLnuvvzxwa','yKHdyq','uevsqvrjtKCGuW','qxHQwKrJv0DezW','ogORBuTJyMndtq','tdbfCq','q1PprW','zhvWBgLJyxrLxW','qZnYwuf3nu5bDW','nuPeyq','EdjUsejNwfbctq','Dg9VBhm','Awv2nerH','EMD2wNKZALbdAa','A3zly2rxtJvZBq','rhC1sKrNtfzctG','CuD6rW','yJfcrW','zLL5mKDtAwe','zLv6vW','sw5WDxq','q2DMmerNDLLcrW','DJreyq','re1Mu0r3DLO','z2v0','BxvSDgLFCMvWBa','Ac5Tza','qxDytgLNELzdsq','yK1bCq','BMf0AxzLqxbWBa','x2rVy1r5CgvgCG','AwrymeiYovn4mG','ENm5tKnnDLD4mW','qJjxr0nnDLPeDW','ELLIuejoCKXdtq','EJj2mhqZyKXcsW','yMn6Cq','CfDzDhjI','ExDxr3r1BNfPAa','DLncyq','BMCGDgHLig5LEa','qLLIvuiZCuD5mG','AwHYsennreXeyW','rgDMwxOYDJb4mG','AKHeyq','EtnQthL4CKX4mG','x25VCM1HBgL6zq','qMD2rNKYovvezW','AwHYvKiYwfPPzW','Eti5v0vX','re1mteqXou1bDW','EMC5sNzOtfD6Cq','q2Dysejh','AwHxr3qXBtzPyq','DJn4vW','C3vIC3rYAw5N','rgD2vurH','AKXPyq','y2HHCKf0','yKPbyq','yM5Xmwfh','zMLUzf9IEv9Uyq','qJjxr3KYovv6tq','B3iGzxHHy3qGBa','re1Mu2XjyMP6sq','CMnLChrLzcb3CG','EtjMv3L3ALbczW','ogORqK9VkZrkwq','EKX2yq','AuDeyq','qMnxr0qZALbezW','qwDMwNzNovzcyq','zgLY','mtq0ndy4odfwtK1ODfK','qxHUzKnoALzdrW','BLPeCq','Dxz3EhL6qujdra','ENHisej4yLn6Ea','BuDcvW','nJrSBLPNv2K','CuDZrW','rdjitejmCLz2Ea','yNzdvW','DxH2tenosW','yw5Fzg9JDw1LBG','EJj2mhzNovzczq','wgz1vW','yLv5Cq','EMDmwwXJyJbfEa','nu5Pyq','AwD6sef3weX6yW','q012tKf4BJb6Ea','mvDeyq','qK1YwMLLow90zG','CM93zxn0ihn1zG','Dg9VBcbLEgvJDq','q012v0jNzKP6DG','EdjQnxGYnuHcDW','qMvQu0iYBLi','ChjVCgvYDgLLCW','C2vHCMnOx3DLyG','EdnQtejnCKXdta','v0D0Cq','iIbUB3qGzM91BG','q1LIwxP4BLzcAa','yKXSyq','EMDmtxPmou1bDW','BMjdyq','BhnIzhL3wfnPAa','zLL5Cq','zKPeyq','qxCXv0jNDLr6DW','ovP6Cq','BLzcCq','EtjMma','ENHQrgLVA0rkyW','DLneyq','AgfZ','zwrPDf9MAwXL','ogORDuXzyMHbEa','yNvcvW','ExHYueiYneDQsq','ngTSCq','DcbYzxzPzxCGAq','ExHQsKfJotjbDW','BJfcCq','DLLdvW','qMHTr0rnteHPAa','qwC5vw1xt0DPzG','DNHUtgLOre96DW','q012vxL3muX4mG','meLVrW','BejSB2nR','qJjysW','CNHisej4yLn6Ea','D2fSA3rOCM91zW','BKHcyq','qK1MvhP0meLezW','DLLem2Pq','CLnbCq','qwDmvufzyLz6sq','Aw5WDxrty2HLBq','CKX6rW','ovzcyq','y1vRDKTVA3zlBW','AwHet3P3ndzPyq','EK1mu3P2ouTbDW','CMvXDwLYzxmGzG','EJjmmgLNovD6Ea','AwHUt0iZq0DezW','rdj2sxGZBKX5Ea','tfv6vW','yKPcvW','DenVBNrLBNq','BMfTzq','Aw5Nigv4DgvYBG','CIWGz3jLCf9Zzq','4Psa4Psa4Psa4Psa4Psa4Psa4Psa4Psa4Psa4Psa','C3rYAw5NAwz5','zxjDiokAOo+4JYbuB29S','zgvZDgLUyxrPBW','DLr1yq','AwDewxP4yKzdmG','BwfUzdOGvvnfia','ELLcvW','BLzcrW','ovveyq','mvr5Cq','ENnImumYDLLPAa','qJi5uW','qxHYuejnqW','y291BNq','qxC5vunzyJbbzW','qJn1r0fNzJj6CW','BeDpvgLLCLzPzq','AwD2s0f4CLzdsq','ENHishKZCuDdtq','qZjyuhKYDq','ENC1ma','q012shPMou1bDW','q012wer3tfL6Ea','BM93','rgDhr3KYwfzdmG','qtj2nunx','Eti5s3P3AKHdmG','ENHTvwnjmeD2Ea','rgDmmNPZyMj1zq','DMD2wKrNtfv6vW','teXdvW','qxDyta','qZnYtennDKTVsq','DuDcCq','EtnXr0rNDJreyW','q012wKfJyKPcmG','BxrHwM1ACvPUAa','w1rVB2Xnyw5HzW','qK1YwMXJyLvcmW','qK1du2LNouLdmG','vg9VBcaI','CLzcvW','q1LImejzyKPdtq','BKPlmM5kEKXezW','yK95Cq','v0D1ttKXrge','qtnUv3L3BKW','B3qGz3vLC3mGCa','ndK3mJG5rgjwEw1H','Cgm5meiYovn4mG','EtiXs3n3Cq','CNvUx2nVBw1HBG','weX4vW','zJbPyq','CgXHBL9KB2n1Bq','CNHithKZDJbbDW','meD2yq','rxvQtefNzJjbDW','q2Dysejjnvr6yq','DMDdrW','rhHYuejnq0C','CNHimhP4ALv5DW','y0T2B3zlthn0ma','DK1bCq','uxvLCNK','AwzMoYbKBYbUBW','z2vUzxjHBa','DJr5Cq','BNvPyq','EdjYvNKXCJvdzW','q012v0jNzKP6DW','qNnItuf3weXdwq','EK1mu3P0t0D5mG','zxHLy3v0zq','wfbcrW','ENHQrgLVA0niCW','ntbPyq','AwH2wNPZyKHPAa','zKTbCq','qxDeserNDq','qK1dr0nOALz5mG','nfbZytrqC2e0ua','Aw9RDKTVA3zlBW','ouLfCq','BxrIBxzLzLv0tq','qxC5vwX3BKHczW','q005venOCq','Awn5r3eYovrcDW','DuD6yq','rgC5vKjJyLvcmW','q2DMmefH','zxHLyW','AxngyxrHBa','mtmWmKriyvrruW','qxHUEhuWvW','y0KWr0noDLv4mG','qK1MvhPX','ENnIveiYCKXPzW','Eti5s3PZyK16DW','vfLgsg9K','zLvSrW','ugfYyw1LDgvYCW','Aw5LCY4klsbeBW','rgC5vKjMouP5DW','yxjJAcbMB3iGCW','zg9JvgL0Bgu','ExHYueiYnvO','rdj2sq','rfb5vW','qJi5u0mWALLbDW','DMLLD19MAwXL','ExDUthGYELbczW','B0DpvgLMCK96CW','q012vxL3muW','EK1mu3PX','Eti5vej3zLv6yq','icj2ywX1zsiGFq','qK1dvKjNtfPezW','Edi1sej3DuD6tq','Eu11r0rnzLnbDW','qMrprW','EtjMmhP3rfzdtG','AwHewuf4CKXPzG','CLr5txu','C2HPzNq','qJn2vxPJyKTeEa','CuDXD1HqExe','seXcrW','rgnIsKiYntb5DW','qMDmwKrLzLnczG','zxjDiokAOsbfEgvJ','DgLUzY4','DhvUCwLOCLzcmG','y0KWr3rNtfPeyW','muXcrW','ExDxr3P3CLbeAa','DLPdvW','AwC1vKrJyJfdmG','qJiXvhL3nuTdwq','pg5HDgL2zv9MDq','BMuGBNvTyMvYCW','ExnIvuiYnfr6DW','BMnfCq','tdz6Cq','q01Ut2LNAKX6tq','zw5KtgLUzq','CtjMmhP3rfzdtG','yJbdrW','A2zeuejnCLzemW','DLrbCq','rvLHsunNzLL5DW','qJn2menODJa','EK1mu3P2ovzeEa','q2HQvKrnzLnPzW','DgfYz2v0q29UDa','EK1msKf3DLveyW','Eti5vurNDLveyq','ndy2mde3mg13t1jLwG','EKH5vW','qK05mhP4BtzPyq','l3nLyxjJAgLUzW','rhn0vW','nuP6Cq','ENm5thPNtdbPzW','qu05uejh','ELLIBNz2BNvPzW','AuDQswj2DuC','ndzPyq','EMD2wKrNtfv5Ea','BNrLEhqGAwyGAq','DuD5vW','ExHYt0nzv0DdmW','qJjywMLNtfvPzW','qxHXr0nnDJjbDW','AwC1v0jZv0D6mG','zwrPDg9Y','CMvTB3zL','qK1Umef3ovv4mG','CKXcrW','CgfYyw1LDgvYCW','AKXdCq','qJjxnMLNwfbdmW','s0D6rW','qZnYshKYuW','EJj2ma','tLqGq09ovfjbqW','Eu05s0vZyM52DG','AwHYt3PZyKXfzW','BLbHDgG','zw50','ExDYsW','ou1bCq','Eu05s0vX','qZnQsG','BKX5Cq','BKXdvW','DJfUBq','AwDmv3KYovv6tq','Du12wKr3wdbPzW','EKHcyq','qMD2wM9jyq','CMC4r0jnotbPAa','CtjMv3L3ALbczW','EMy5semZtfv5vW','qMD1nMLH','rhHUtenjngTSCW','DwDMwxL3muXezW','nuHcCq','otf6vW','Eu5QvKqZBKW','Eu5QvKqZBKXdrW','BhnIANPjyKHPAa','phbHDgG+cG','AwD6uejNDLPSsq','r0D6rW','EK1mu3P1nuHcDW','EJj2mhrnzJbbEa','qMnIwxP4BJfcAa','Be0XsW','Dta5B2njmeD0mG','qK12m3eYovvezW','qZi5munnBKX1zW','iIbLEgvJDxrPBW','qMD2vxOZCK8','nuXPyq','qxC1uerNtfzctG','C3rYAw5N','qZn2sNKYDLPdvW','EMm0r3f4EKHbDW','nxb2yq','qMC5tG','wdbPyq','ENHQrgLWy0zmAq','ntb5Cq','rgDmu2LOCK96CW','DgvYBwLUywW','B2XZlcbVCIbSAq','cJWVDg9VBf9Jyq','yNvbyq','CY4kpc9UyxrPDG','DZfYvKiYwg55DW','qwDMuejntfv6wq','ovLPyq','qJi5u0nx','ENHQrgLWy0znnG','zKTPyq','ELbcz3vhCtnQta','DKzdvW','qMDxk2nhuhn2Dq','y29TBwfUzeLK','rgDmvKjjyLDczW','zMLSzw5HBwu','B250zw50','CLbdtxzk','yLDcyq','qNC5mNPX','DYbMAwXLCYWGCG','yMfZAc1ZCgvJAq','AwvmvwLNnuHezW','qxD2m0nzyJbbzW','mZa0nZDIzKTbDu4','D3jPDgvFDg9FzG','zJj5Cq','B2XZigfZihnLBG','EtjMu0jMCLzcmG','BKXPyq','BhnIC3P3zKTPAa','ExDmu3P3CtzPyq','qJjys3eYovvezW','rdjMwujh','Bxrhnw1kCLv0DW','Eti5venNzLL6DG','q012s2Xh','ENCXsejoCLb5wq','qMDmvxPzyKXctq','rgDMwKfx','rgm0A2nmCNb0ma','rgDmvKjmovDczW','EMD2u3P4CKW'];_0x30e7=function(){return _0x566fea;};return _0x30e7();}import{mcpClient}from'../mcp/mcp-client.js';import{detectEnvironment}from'../utils/environment.js';const PLAN_FILE_NAMES=new Set([_0x14e38c(0x1c8),_0x14e38c(0x15f),_0x14e38c(0x259)+_0x1c3f4c(0x295),_0x14e38c(0x140)+_0x14e38c(0x2be)+'md']),DOC_TYPE_MAP={'task':_0x14e38c(0x1ed),'walkthrough':_0x1c3f4c(0x302)+'h'},EXEMPT_SUMMARIZATION_TOOLS=new Set([_0x14e38c(0x1ac),_0x14e38c(0x14e)+'h',_0x14e38c(0x261)+_0x14e38c(0x2eb),_0x14e38c(0x22e),_0x14e38c(0x2bb)+_0x14e38c(0x24e),_0x14e38c(0x1a9)]),CATEGORY_LABELS={'terminal':_0x14e38c(0x2df)+_0x14e38c(0x265)+'s','editor':_0x14e38c(0x1ff)+_0x14e38c(0x203)+_0x14e38c(0x178),'search':_0x14e38c(0x13b)+_0x14e38c(0x2c2)+_0x14e38c(0x1a4),'web':_0x14e38c(0x1b3)+'Ls','browser':_0x14e38c(0x13f)+_0x14e38c(0x16f),'git':_0x14e38c(0x151)+_0x14e38c(0x29f),'general':_0x14e38c(0x287)},CATEGORY_ORDER=[_0x1c3f4c(0x1cd),_0x1c3f4c(0x135),_0x1c3f4c(0x171),_0x14e38c(0x1a9),_0x14e38c(0x2db),_0x14e38c(0x275),_0x14e38c(0x1ba)];function _0x41bc(_0x13bc5f,_0x2c049b){const _0x195d30=_0x1c3f4c;_0x13bc5f=_0x13bc5f-0x13a;const _0x53d9c2=_0x41b2();let _0x486cae=_0x53d9c2[_0x13bc5f];if(_0x41bc[_0x195d30(0x1e4)]===undefined){var _0x521458=function(_0x413381){const _0x5147e8=_0x195d30,_0x2287e0=_0x5147e8(0x21b)+_0x5147e8(0x236)+_0x5147e8(0x2c7)+_0x5147e8(0x1de)+_0x5147e8(0x27b)+_0x5147e8(0x1f0)+'89+/=';let _0x3060b8='',_0x52d5cb='';for(let _0x1eb431=0x0,_0x34e9d6,_0x37973e,_0x38da94=0x0;_0x37973e=_0x413381[_0x5147e8(0x2b5)](_0x38da94++);~_0x37973e&&(_0x34e9d6=_0x1eb431%0x4?_0x34e9d6*0x40+_0x37973e:_0x37973e,_0x1eb431++%0x4)?_0x3060b8+=String[_0x5147e8(0x227)+'de'](0xff&_0x34e9d6>>(-0x2*_0x1eb431&0x6)):0x0){_0x37973e=_0x2287e0[_0x5147e8(0x219)](_0x37973e);}for(let _0x87b338=0x0,_0x392c76=_0x3060b8['length'];_0x87b338<_0x392c76;_0x87b338++){_0x52d5cb+='%'+('00'+_0x3060b8['charCodeAt'](_0x87b338)[_0x5147e8(0x215)](0x10))[_0x5147e8(0x261)](-0x2);}return decodeURIComponent(_0x52d5cb);};_0x41bc['pWYtrb']=_0x521458,_0x41bc[_0x195d30(0xe9)]={},_0x41bc[_0x195d30(0x1e4)]=!![];}const _0x11c472=_0x53d9c2[0x0],_0x3d5398=_0x13bc5f+_0x11c472,_0x481eae=_0x41bc[_0x195d30(0xe9)][_0x3d5398];return!_0x481eae?(_0x486cae=_0x41bc[_0x195d30(0x2a0)](_0x486cae),_0x41bc[_0x195d30(0xe9)][_0x3d5398]=_0x486cae):_0x486cae=_0x481eae,_0x486cae;}export class ToolManager{constructor(){const _0x6d7764=_0x1c3f4c,_0x4b2928=_0x14e38c;this[_0x4b2928(0x1fe)]=new Map(),this[_0x4b2928(0x23d)]=new Map([['write_file',_0x6d7764(0x18b)+'ile'],[_0x4b2928(0x22c)+'e',_0x4b2928(0x257)+_0x4b2928(0x2e8)],[_0x6d7764(0x2f1),_0x4b2928(0x264)+_0x4b2928(0x2f0)],[_0x6d7764(0x1ff),_0x4b2928(0x1cd)+_0x6d7764(0x24d)+_0x4b2928(0x2b1)],[_0x4b2928(0x170),_0x6d7764(0x2df)],[_0x4b2928(0x155),_0x6d7764(0xf4)],[_0x4b2928(0x2e9),_0x4b2928(0x2d4)+'me'],[_0x4b2928(0x20c)+_0x4b2928(0x21c),_0x4b2928(0x261)+_0x4b2928(0x2eb)],[_0x4b2928(0x1bb)+_0x4b2928(0x156),_0x4b2928(0x1bb)+'d'],[_0x4b2928(0x20d),_0x4b2928(0x14e)+'h'],[_0x4b2928(0x153)+'es','grep_searc'+'h'],[_0x4b2928(0x2f2)+'h',_0x6d7764(0x2b8)+'me'],[_0x4b2928(0x159),_0x4b2928(0x2d4)+'me'],[_0x4b2928(0x276),_0x4b2928(0x1ac)],[_0x4b2928(0x22f),_0x4b2928(0x1ac)],[_0x6d7764(0xe1),'run_comman'+'d'],[_0x4b2928(0x20b),_0x6d7764(0xb9)+'d'],[_0x6d7764(0x171),_0x6d7764(0xb9)+'d'],[_0x4b2928(0x2f1),'browser'],[_0x4b2928(0x195),_0x6d7764(0xbc)+_0x6d7764(0x143)],[_0x4b2928(0x1eb),_0x4b2928(0x20f)+'e'],[_0x6d7764(0x136),_0x4b2928(0x20f)+'e'],[_0x6d7764(0x23d)+'e',_0x4b2928(0x20f)+'e'],[_0x4b2928(0x2f8),_0x4b2928(0x2b9)+'e'],[_0x4b2928(0x2ed),_0x4b2928(0x2b9)+'e'],[_0x4b2928(0x2c9),_0x4b2928(0x2b9)+'e'],[_0x4b2928(0x1e3),_0x4b2928(0x1dd)],[_0x6d7764(0x282)+_0x4b2928(0x150),_0x4b2928(0x1dd)],[_0x4b2928(0x18f),_0x4b2928(0x277)],[_0x4b2928(0x2d2),_0x4b2928(0x277)],[_0x4b2928(0x229)+'les',_0x4b2928(0x277)]]);}[_0x14e38c(0x182)+_0x14e38c(0x1d7)](_0x46629b,_0x5f0fe3){const _0x3dc0ab=_0x1c3f4c,_0x5a4b38=_0x14e38c;if(!_0x5f0fe3||typeof _0x5f0fe3!==_0x3dc0ab(0x246))return{};const _0x2f9e97={..._0x5f0fe3};!_0x2f9e97[_0x3dc0ab(0x1a7)]&&(_0x2f9e97[_0x5a4b38(0x29e)]=_0x2f9e97[_0x5a4b38(0x196)]||_0x2f9e97[_0x5a4b38(0x149)]||_0x2f9e97[_0x5a4b38(0x150)]||_0x2f9e97[_0x5a4b38(0x219)]||_0x2f9e97[_0x5a4b38(0x14f)+'th']||'');if(_0x2f9e97[_0x5a4b38(0x2f7)]===undefined){if(_0x2f9e97[_0x5a4b38(0x280)+'t']!==undefined)_0x2f9e97['content']=_0x2f9e97[_0x5a4b38(0x280)+'t'];else{if(_0x2f9e97[_0x5a4b38(0x2bf)]!==undefined)_0x2f9e97[_0x5a4b38(0x2f7)]=_0x2f9e97[_0x5a4b38(0x2bf)];else{if(_0x2f9e97[_0x5a4b38(0x241)+'t']!==undefined)_0x2f9e97[_0x3dc0ab(0x1d6)]=_0x2f9e97[_0x5a4b38(0x241)+'t'];else{if(_0x2f9e97[_0x5a4b38(0x239)]!==undefined&&_0x46629b!==_0x3dc0ab(0x2df))_0x2f9e97[_0x3dc0ab(0x1d6)]=_0x2f9e97['text'];}}}}switch(_0x46629b){case _0x5a4b38(0x14e)+'h':if(!_0x2f9e97[_0x5a4b38(0x1fd)])_0x2f9e97[_0x5a4b38(0x1fd)]=_0x2f9e97[_0x5a4b38(0x17b)]||_0x2f9e97[_0x3dc0ab(0x1cd)]||_0x2f9e97[_0x5a4b38(0x2ea)]||_0x2f9e97[_0x5a4b38(0x239)]||'';if(!_0x2f9e97[_0x5a4b38(0x29e)])_0x2f9e97[_0x5a4b38(0x29e)]=_0x2f9e97['SearchPath']||_0x2f9e97[_0x5a4b38(0x189)]||_0x2f9e97[_0x5a4b38(0x1b1)]||'.';break;case _0x5a4b38(0x2d4)+'me':if(!_0x2f9e97[_0x3dc0ab(0x315)])_0x2f9e97['name']=_0x2f9e97[_0x5a4b38(0x1fd)]||_0x2f9e97[_0x5a4b38(0x17b)]||_0x2f9e97[_0x3dc0ab(0x181)]||_0x2f9e97['pattern']||'';break;case _0x5a4b38(0x261)+_0x5a4b38(0x2eb):if(!_0x2f9e97['query'])_0x2f9e97[_0x5a4b38(0x1fd)]=_0x2f9e97[_0x5a4b38(0x17b)]||_0x2f9e97[_0x3dc0ab(0x1cd)]||_0x2f9e97['text']||'';break;case _0x3dc0ab(0x2df):if(!_0x2f9e97[_0x5a4b38(0x1fd)])_0x2f9e97[_0x5a4b38(0x1fd)]=_0x2f9e97[_0x3dc0ab(0xc6)]||_0x2f9e97[_0x5a4b38(0x27f)]||_0x2f9e97[_0x5a4b38(0x239)]||'';break;case _0x5a4b38(0x1bb)+'d':if(!_0x2f9e97[_0x5a4b38(0x201)])_0x2f9e97[_0x5a4b38(0x201)]=_0x2f9e97['CommandLin'+'e']||_0x2f9e97['cmd']||_0x2f9e97[_0x3dc0ab(0xe1)]||'';break;case _0x5a4b38(0x264)+_0x3dc0ab(0x1d1):!_0x2f9e97[_0x5a4b38(0x2b0)+_0x5a4b38(0x270)]&&(_0x2f9e97[_0x5a4b38(0x2b0)+_0x5a4b38(0x270)]=_0x2f9e97[_0x3dc0ab(0x120)+_0x5a4b38(0x270)]||_0x2f9e97[_0x5a4b38(0x224)+_0x5a4b38(0x235)]||_0x2f9e97[_0x5a4b38(0x258)]||_0x2f9e97[_0x5a4b38(0x146)]||_0x2f9e97[_0x5a4b38(0x27f)]||''),_0x2f9e97[_0x5a4b38(0x2f7)]===undefined&&(_0x2f9e97['content']=_0x2f9e97[_0x5a4b38(0x184)+'t']||_0x2f9e97[_0x5a4b38(0x18d)]||_0x2f9e97[_0x5a4b38(0x22b)+_0x3dc0ab(0x314)]||'');if(!_0x2f9e97[_0x5a4b38(0x2e6)]&&_0x2f9e97[_0x5a4b38(0x1dc)])_0x2f9e97[_0x5a4b38(0x2e6)]=_0x2f9e97['StartLine'];if(!_0x2f9e97[_0x3dc0ab(0x117)]&&_0x2f9e97[_0x5a4b38(0x1ad)])_0x2f9e97[_0x5a4b38(0x25c)]=_0x2f9e97[_0x5a4b38(0x1ad)];break;case _0x3dc0ab(0x294)+_0x5a4b38(0x1ea)+_0x3dc0ab(0x182):if(!_0x2f9e97[_0x5a4b38(0x29e)])_0x2f9e97[_0x3dc0ab(0x1a7)]=_0x2f9e97[_0x5a4b38(0x196)]||'';break;case _0x5a4b38(0x21b)+_0x3dc0ab(0x143):if(!_0x2f9e97[_0x5a4b38(0x206)])_0x2f9e97[_0x5a4b38(0x206)]=_0x2f9e97[_0x5a4b38(0x2cf)]||_0x2f9e97[_0x3dc0ab(0xef)]||_0x5a4b38(0x195);if(!_0x2f9e97[_0x5a4b38(0x2f7)])_0x2f9e97[_0x3dc0ab(0x1d6)]=_0x2f9e97[_0x5a4b38(0x171)]||_0x2f9e97[_0x5a4b38(0x239)]||_0x2f9e97[_0x5a4b38(0x16a)]||'';if(!_0x2f9e97[_0x5a4b38(0x18b)])_0x2f9e97[_0x5a4b38(0x18b)]=_0x2f9e97[_0x5a4b38(0x283)]||_0x5a4b38(0x140)+_0x3dc0ab(0x1e5);break;case _0x3dc0ab(0xf4):if(!_0x2f9e97[_0x5a4b38(0x2e6)]&&_0x2f9e97[_0x5a4b38(0x1dc)])_0x2f9e97[_0x5a4b38(0x2e6)]=_0x2f9e97[_0x5a4b38(0x1dc)];if(!_0x2f9e97[_0x5a4b38(0x25c)]&&_0x2f9e97[_0x5a4b38(0x1ad)])_0x2f9e97[_0x5a4b38(0x25c)]=_0x2f9e97[_0x5a4b38(0x1ad)];break;case _0x3dc0ab(0x267):if(!_0x2f9e97[_0x5a4b38(0x29e)])_0x2f9e97['path']=_0x2f9e97[_0x5a4b38(0x189)]||_0x2f9e97[_0x3dc0ab(0x2c3)]||_0x2f9e97[_0x5a4b38(0x247)]||'.';break;case _0x5a4b38(0x176)+_0x5a4b38(0x2c6):if(!_0x2f9e97['commandId'])_0x2f9e97[_0x3dc0ab(0x17f)]=_0x2f9e97['CommandId']||_0x2f9e97[_0x5a4b38(0x2b3)]||'';if(!_0x2f9e97['input'])_0x2f9e97[_0x5a4b38(0x143)]=_0x2f9e97[_0x3dc0ab(0x28f)]||_0x2f9e97[_0x5a4b38(0x239)]||'';break;case _0x5a4b38(0x2b9)+'e':case _0x5a4b38(0x1dd):if(!_0x2f9e97[_0x5a4b38(0x1b9)])_0x2f9e97[_0x5a4b38(0x1b9)]=_0x2f9e97[_0x5a4b38(0x1e4)]||_0x2f9e97[_0x5a4b38(0x15d)]||_0x2f9e97[_0x5a4b38(0x2d0)]||_0x2f9e97[_0x5a4b38(0x29e)]||'';if(!_0x2f9e97[_0x5a4b38(0x1f9)+'n'])_0x2f9e97[_0x5a4b38(0x1f9)+'n']=_0x2f9e97[_0x5a4b38(0x190)]||_0x2f9e97['to']||_0x2f9e97[_0x5a4b38(0x2e4)]||_0x2f9e97[_0x3dc0ab(0x31b)+_0x3dc0ab(0x142)]||'';break;case _0x5a4b38(0x20f)+'e':if(!_0x2f9e97[_0x5a4b38(0x29e)])_0x2f9e97[_0x5a4b38(0x29e)]=_0x2f9e97[_0x5a4b38(0x150)]||_0x2f9e97[_0x5a4b38(0x149)]||'';break;}return _0x2f9e97;}[_0x14e38c(0x2a5)+_0x14e38c(0x186)](_0x298737){const _0x365c58=_0x14e38c;for(const [_0x2557f5,_0x17e604]of Object[_0x365c58(0x278)](DOC_TYPE_MAP)){if(_0x298737[_0x365c58(0x291)](_0x2557f5))return _0x17e604;}return _0x365c58(0x140)+_0x365c58(0x1d4);}[_0x14e38c(0x202)+_0x14e38c(0x2ce)](_0x40e6a0){const _0x2b37fd=_0x1c3f4c,_0x1773e9=_0x14e38c;let _0x38e697='###\x20'+_0x40e6a0[_0x2b37fd(0x315)]+'\x0a';_0x38e697+=_0x40e6a0[_0x2b37fd(0x235)+'n']+'\x0a';if(_0x40e6a0[_0x1773e9(0x2c3)])_0x38e697+=_0x1773e9(0x2a0)+':\x20'+_0x40e6a0[_0x1773e9(0x2c3)]+'\x0a';if(_0x40e6a0[_0x1773e9(0x1cb)])_0x38e697+=_0x1773e9(0x1d0)+_0x40e6a0[_0x1773e9(0x1cb)]+'\x0a';if(_0x40e6a0[_0x1773e9(0x288)+'se'])_0x38e697+=_0x1773e9(0x1a2)+_0x1773e9(0x246)+_0x40e6a0[_0x1773e9(0x288)+'se']+'\x0a';const _0xb06b2e=[];if(_0x40e6a0['requiresFr'+_0x1773e9(0x220)])_0xb06b2e[_0x1773e9(0x162)](_0x2b37fd(0x30e)+_0x1773e9(0x152)+'xt');if(_0x40e6a0[_0x2b37fd(0x1f9)+_0x1773e9(0x24b)])_0xb06b2e[_0x2b37fd(0x211)](_0x1773e9(0x282)+_0x1773e9(0x18c));if(_0x40e6a0[_0x1773e9(0x26d)+'proval'])_0xb06b2e[_0x1773e9(0x162)](_0x2b37fd(0x1e6)+_0x1773e9(0x27b));if(_0x40e6a0[_0x2b37fd(0x298)+_0x1773e9(0x165)])_0xb06b2e[_0x1773e9(0x162)](_0x1773e9(0x252)+_0x1773e9(0x1bd)+_0x40e6a0[_0x1773e9(0x20a)+_0x1773e9(0x165)]);if(_0xb06b2e[_0x1773e9(0x295)]>0x0)_0x38e697+=_0x1773e9(0x185)+_0x1773e9(0x2cc)+_0xb06b2e[_0x1773e9(0x21d)](';\x20')+';\x0a';if(_0x40e6a0['parameters']?.[_0x1773e9(0x13a)]){_0x38e697+=_0x1773e9(0x1c0)+':\x0a';for(const [_0x1c0671,_0x4a308c]of Object[_0x1773e9(0x278)](_0x40e6a0[_0x1773e9(0x1f2)][_0x2b37fd(0x2de)])){const _0x5200f1=_0x40e6a0[_0x1773e9(0x1f2)][_0x1773e9(0x19b)]?.[_0x1773e9(0x291)](_0x1c0671);_0x38e697+='\x20\x20'+(_0x5200f1?'★':'○')+'\x20'+_0x1c0671+'\x20('+(_0x4a308c[_0x1773e9(0x283)]||_0x1773e9(0x2ca))+_0x1773e9(0x17e)+(_0x4a308c[_0x1773e9(0x177)+'n']||'')+'\x0a';}}if(_0x40e6a0[_0x1773e9(0x1f7)]?.[_0x1773e9(0x295)]>0x0){_0x38e697+=_0x1773e9(0x1b2);for(const _0x28b00b of _0x40e6a0[_0x1773e9(0x1f7)]){_0x38e697+='\x20\x20'+_0x28b00b+'\x0a';}}return _0x38e697+'\x0a';}[_0x14e38c(0x1d5)+'ol'](_0x39b3b2){const _0x5bed52=_0x1c3f4c,_0x121515=_0x14e38c;this[_0x121515(0x1fe)][_0x121515(0x227)](_0x39b3b2[_0x121515(0x2cf)])&&console[_0x121515(0x271)](_0x121515(0x14a)+_0x5bed52(0x31a)+'\x20\x22'+_0x39b3b2[_0x121515(0x2cf)]+(_0x121515(0x292)+_0x121515(0x2e5)+_0x121515(0x19a)+_0x5bed52(0x109))),this[_0x121515(0x1fe)][_0x121515(0x217)](_0x39b3b2[_0x121515(0x2cf)],_0x39b3b2),console[_0x5bed52(0x205)](_0x5bed52(0xab)+_0x121515(0x28e)+_0x121515(0x17d)+_0x39b3b2[_0x121515(0x2cf)]+'\x20('+_0x39b3b2[_0x121515(0x1e5)]+')');}async[_0x14e38c(0x17f)+'l'](_0x49c5db,_0x3fcf47,_0x585d18){const _0x5c9d88=_0x1c3f4c,_0x587029=_0x14e38c;if(!_0x49c5db||typeof _0x49c5db!==_0x587029(0x2ca))return{'success':![],'output':_0x587029(0x17f)+_0x587029(0x243)+_0x587029(0x1a3)+_0x587029(0x194)+_0x587029(0x233)};if(_0x49c5db[_0x587029(0x291)]('/'))return this[_0x587029(0x167)+_0x587029(0x1e0)+_0x587029(0x285)](_0x49c5db,_0x3fcf47);const _0x3a587d=this[_0x5c9d88(0x286)][_0x587029(0x227)](_0x49c5db)?_0x49c5db:this['aliases'][_0x587029(0x200)](_0x49c5db)??_0x49c5db;_0x3a587d!==_0x49c5db&&console[_0x5c9d88(0x205)](_0x587029(0x14a)+_0x587029(0x208)+_0x587029(0x1b7)+_0x587029(0x297)+_0x49c5db+_0x5c9d88(0x1a1)+_0x3a587d+'\x22');let _0x291e3d=this[_0x5c9d88(0x286)][_0x587029(0x200)](_0x3a587d);if(!_0x291e3d){const _0x5374db=[...this[_0x587029(0x1fe)][_0x587029(0x1e6)]()][_0x587029(0x21d)](',\x20');throw new Error(_0x587029(0x14d)+_0x49c5db+(_0x5c9d88(0x2e2)+_0x587029(0x2e2)+_0x587029(0x2b6))+_0x5374db);}let _0x1a9999=_0x3a587d,_0x48acf3=this[_0x5c9d88(0x2a9)+_0x587029(0x1d7)](_0x3a587d,_0x3fcf47);if(_0x1a9999===_0x587029(0x257)+_0x587029(0x2e8)){const _0x4e0376=_0x48acf3[_0x587029(0x29e)]||_0x48acf3['TargetFile']||'',_0x51517a=_0x4e0376[_0x587029(0x199)](/[/\\]/)[_0x587029(0x298)]()[_0x5c9d88(0x256)+'e']();if(PLAN_FILE_NAMES[_0x587029(0x227)](_0x51517a)){console[_0x5c9d88(0x205)](_0x587029(0x14a)+_0x587029(0x1f0)+_0x5c9d88(0x2bc)+_0x587029(0x290)+_0x587029(0x173)+_0x51517a+'\x22'+(_0x587029(0x250)+_0x587029(0x28a)+_0x5c9d88(0x2cf)+_0x5c9d88(0x1b7)));const _0x3c8c99=this[_0x587029(0x1fe)][_0x587029(0x200)](_0x587029(0x21b)+_0x587029(0x270));if(!_0x3c8c99)return console[_0x587029(0x2c0)](_0x587029(0x14a)+_0x587029(0x1f5)+_0x587029(0x187)+_0x587029(0x2dd)+_0x587029(0x232)+_0x587029(0x23f)+_0x587029(0x1d1)),{'success':![],'output':_0x587029(0x21b)+_0x5c9d88(0x216)+_0x587029(0x281)+_0x587029(0x193)};_0x1a9999='plan_docum'+_0x587029(0x270),_0x48acf3={'title':_0x48acf3[_0x587029(0x206)]||_0x51517a[_0x587029(0x272)](_0x587029(0x23a),''),'content':_0x48acf3[_0x587029(0x2f7)]||_0x48acf3[_0x587029(0x280)+'t']||'','docType':this[_0x5c9d88(0x299)+_0x587029(0x186)](_0x51517a)},_0x291e3d=_0x3c8c99;}}console[_0x587029(0x2ec)](_0x587029(0x14a)+_0x5c9d88(0x108)+_0x587029(0x2d7)+_0x1a9999+(_0x587029(0x1fa)+'ms:'),JSON[_0x5c9d88(0x319)](_0x48acf3)[_0x5c9d88(0x2b2)](0x0,0xc8));const _0xfc26fb=Date[_0x5c9d88(0x9d)]();try{const _0xe9dbd4=await _0x291e3d[_0x5c9d88(0xcf)](_0x48acf3,_0x585d18),_0x2ae0e3=Date[_0x587029(0x27c)]()-_0xfc26fb;if(!EXEMPT_SUMMARIZATION_TOOLS[_0x5c9d88(0x2f0)](_0x1a9999)&&typeof _0xe9dbd4?.[_0x587029(0x1aa)]===_0x587029(0x2ca)&&_0xe9dbd4[_0x5c9d88(0x22b)][_0x587029(0x295)]>0x1f40){const {summarizeToolOutput:_0x1e1d17}=await import('../services/Summarizer.js');_0xe9dbd4[_0x587029(0x1aa)]=await _0x1e1d17(_0xe9dbd4[_0x587029(0x1aa)],_0x587029(0x14c)+'m\x20'+_0x1a9999);}return console[_0x5c9d88(0x205)](_0x587029(0x14a)+_0x587029(0x1df)+_0x1a9999+(_0x587029(0x1af)+'\x20in\x20')+_0x2ae0e3+(_0x587029(0x1a5)+_0x587029(0x1c5))+_0xe9dbd4?.[_0x587029(0x2b5)]+')'),_0xe9dbd4;}catch(_0x1b2acc){const _0x25b37d=Date[_0x587029(0x27c)]()-_0xfc26fb;console[_0x587029(0x2c0)](_0x587029(0x14a)+_0x587029(0x26b)+_0x1a9999+(_0x587029(0x27a)+_0x587029(0x267))+_0x25b37d+_0x587029(0x226),_0x1b2acc[_0x587029(0x2ee)]||_0x1b2acc['message']);if(_0x1b2acc instanceof TypeError||_0x1b2acc instanceof ReferenceError||_0x1b2acc instanceof SyntaxError||_0x1b2acc[_0x5c9d88(0xe2)])throw _0x1b2acc;return{'success':![],'output':_0x5c9d88(0xae)+_0x1a9999+(_0x5c9d88(0x164)+'n\x20error:\x20')+_0x1b2acc[_0x587029(0x142)]};}}async[_0x14e38c(0x167)+_0x14e38c(0x1e0)+_0x14e38c(0x285)](_0x34f5f5,_0x4f7b72){const _0x2b75d2=_0x1c3f4c,_0x4111a6=_0x14e38c,_0x7b18de=_0x34f5f5[_0x4111a6(0x24c)]('/'),_0x555b2a=_0x34f5f5['slice'](0x0,_0x7b18de),_0x161942=_0x34f5f5[_0x4111a6(0x163)](_0x7b18de+0x1);console[_0x4111a6(0x2ec)]('[ToolManag'+_0x4111a6(0x18a)+_0x2b75d2(0x316)+_0x4111a6(0x253)+_0x4111a6(0x181)+_0x555b2a+'/'+_0x161942);try{const _0x203560=await mcpClient[_0x4111a6(0x218)](_0x555b2a,_0x161942,_0x4f7b72);return{'success':!_0x203560[_0x4111a6(0x1a7)],'output':typeof _0x203560===_0x2b75d2(0x168)?_0x203560:((()=>{const _0x239714=_0x4111a6;try{const _0x560941=new WeakSet();return JSON[_0x239714(0x23b)](_0x203560,(_0x3d9a1e,_0x581829)=>{const _0x25a50b=_0x239714;if(typeof _0x581829===_0x25a50b(0x216)&&_0x581829!==null){if(_0x560941[_0x25a50b(0x227)](_0x581829))return _0x25a50b(0x191);_0x560941[_0x25a50b(0x26f)](_0x581829);}return _0x581829;});}catch{return String(_0x203560)[_0x239714(0x163)](0x0,0x1f4);}})())};}catch(_0x90cf75){return console[_0x4111a6(0x2c0)](_0x4111a6(0x14a)+_0x4111a6(0x192)+_0x2b75d2(0x2da)+_0x4111a6(0x262)+'d:',_0x90cf75),{'success':![],'output':_0x4111a6(0x214)+'xecution\x20f'+_0x4111a6(0x197)+_0x90cf75[_0x4111a6(0x142)]};}}[_0x14e38c(0x1de)](_0x140d29){const _0x57a064=_0x1c3f4c,_0x184ccd=_0x14e38c;return this[_0x184ccd(0x1fe)][_0x57a064(0x2f0)](_0x140d29);}get[_0x1c3f4c(0x93)](){const _0x145eb9=_0x1c3f4c,_0x1cea6f=_0x14e38c;return this[_0x1cea6f(0x1fe)][_0x145eb9(0x24b)];}[_0x14e38c(0x21a)+'es'](){const _0x2b53ab=_0x14e38c;return[...this[_0x2b53ab(0x1fe)][_0x2b53ab(0x1e6)]()];}[_0x14e38c(0x1d9)+_0x14e38c(0x25e)](){const _0x8202d6=_0x1c3f4c,_0x382faa=_0x14e38c,_0x214fc2=new Map();for(const _0x1fe750 of this[_0x382faa(0x1fe)][_0x382faa(0x2a2)]()){const _0x213216=_0x1fe750[_0x382faa(0x1e5)]||_0x8202d6(0xc8);if(!_0x214fc2[_0x8202d6(0x2f0)](_0x213216))_0x214fc2[_0x382faa(0x217)](_0x213216,[]);_0x214fc2[_0x382faa(0x200)](_0x213216)[_0x382faa(0x162)](_0x1fe750);}return _0x214fc2;}[_0x14e38c(0x28b)+_0x14e38c(0x21e)](){const _0x220184=_0x1c3f4c,_0x265a58=_0x14e38c,_0x486e8d=[];for(const _0x4b78aa of this[_0x265a58(0x1fe)][_0x265a58(0x2a2)]()){const _0x2887d1=_0x4b78aa[_0x220184(0x139)]?.[_0x265a58(0x13a)]?_0x4b78aa[_0x265a58(0x1f2)]:{'type':_0x265a58(0x216),'properties':{},'required':[]};_0x486e8d[_0x220184(0x211)]({'type':_0x220184(0x254),'function':{'name':_0x4b78aa[_0x265a58(0x2cf)],'description':[_0x4b78aa[_0x265a58(0x177)+'n'],_0x4b78aa[_0x265a58(0x1cb)]?_0x265a58(0x1d0)+_0x4b78aa[_0x265a58(0x1cb)]:'',_0x4b78aa[_0x265a58(0x288)+'se']?_0x265a58(0x2aa)+':\x20'+_0x4b78aa[_0x265a58(0x288)+'se']:'']['filter'](Boolean)['join']('\x20'),'parameters':_0x2887d1}});}return _0x486e8d;}[_0x14e38c(0x19f)+_0x14e38c(0x279)](){const _0xead994=_0x1c3f4c,_0x1cddcd=_0x14e38c,_0x4df16b=this[_0x1cddcd(0x21a)+'es']()[_0x1cddcd(0x21d)](',\x20');return _0xead994(0x111)+_0x1cddcd(0x209)+_0x1cddcd(0x2ac)+_0xead994(0x1ae)+_0xead994(0x225)+this[_0x1cddcd(0x1fe)][_0x1cddcd(0x2c7)]+('\x20tools\x20exp'+_0x1cddcd(0x1d6)+_0x1cddcd(0x13d)+_0x1cddcd(0x2e7))+_0x4df16b+(_0x1cddcd(0x1c1)+_0x1cddcd(0x242)+_0x1cddcd(0x2de)+_0x1cddcd(0x1a6)+_0x1cddcd(0x286)+_0x1cddcd(0x180)+_0xead994(0x1c7)+_0x1cddcd(0x23e)+_0x1cddcd(0x16c)+_0x1cddcd(0x147)+_0xead994(0x22e)+_0x1cddcd(0x172)+_0x1cddcd(0x175)+_0x1cddcd(0x1f4)+_0x1cddcd(0x296)+_0x1cddcd(0x2d9)+_0x1cddcd(0x257)+_0x1cddcd(0x19c)+_0xead994(0x186)+_0x1cddcd(0x27d)+_0x1cddcd(0x148)+_0x1cddcd(0x2ad)+_0x1cddcd(0x141)+_0x1cddcd(0x204)+_0x1cddcd(0x19e)+_0x1cddcd(0x25f)+_0x1cddcd(0x1db)+_0x1cddcd(0x249)+_0x1cddcd(0x274)+_0x1cddcd(0x2e0)+_0x1cddcd(0x15b)+_0x1cddcd(0x237)+_0x1cddcd(0x28d)+_0x1cddcd(0x2c1)+_0x1cddcd(0x22d)+_0x1cddcd(0x268)+_0x1cddcd(0x205)+_0x1cddcd(0x1b6)+_0x1cddcd(0x21f)+_0x1cddcd(0x1f1)+_0x1cddcd(0x1b0)+_0x1cddcd(0x169)+_0x1cddcd(0x29a)+_0xead994(0x175)+_0x1cddcd(0x22a)+_0x1cddcd(0x28c));}[_0x14e38c(0x2d1)+_0x14e38c(0x2c4)](){const _0x21402e=_0x1c3f4c,_0x5ee119=_0x14e38c,_0x839798=this[_0x5ee119(0x1d9)+_0x5ee119(0x25e)](),_0x706173=[],_0x1e5b7d=detectEnvironment(),_0x4ee174=_0x5ee119(0x2cd)+_0x21402e(0x13f)+_0x5ee119(0x255)+':\x20'+_0x1e5b7d['shell']+_0x5ee119(0x1d8)+_0x1e5b7d[_0x5ee119(0x179)]+(_0x5ee119(0x266)+_0x21402e(0x31e)+'FOR\x20bash/s'+_0x5ee119(0x2c8)+_0x5ee119(0x1ef)+'n\x20')+_0x1e5b7d[_0x5ee119(0x179)]+(_0x5ee119(0x1cf)+_0x5ee119(0x2ef)+_0x5ee119(0x1c2)+_0x5ee119(0x1c7)+_0x5ee119(0x20e)+_0x5ee119(0x256))+(_0x1e5b7d[_0x5ee119(0x1ec)]?_0x5ee119(0x2ba):'this\x20env')+':\x20'+(_0x1e5b7d[_0x5ee119(0x1ec)]?_0x5ee119(0x1b8)+_0x5ee119(0x1e2)+_0x5ee119(0x1da)+_0x5ee119(0x1c6):_0x21402e(0x187)+_0x5ee119(0x15c)+_0x5ee119(0x1ce))+(_0x5ee119(0x2cb)+_0x5ee119(0x240))+_0x1e5b7d[_0x5ee119(0x25b)]+(_0x5ee119(0x164)+_0x5ee119(0x299)+_0x21402e(0x15a));_0x706173[_0x5ee119(0x162)](_0x4ee174),_0x706173[_0x21402e(0x211)](_0x5ee119(0x1ee)+_0x5ee119(0x2a8)+_0x5ee119(0x183)+this[_0x5ee119(0x1fe)][_0x5ee119(0x2c7)]+(_0x5ee119(0x26e)+_0x5ee119(0x293)+_0x5ee119(0x284)+_0x5ee119(0x2a4)+_0x5ee119(0x225)+'s\x20format:\x0a'+_0x5ee119(0x188)+'l\x20name=\x22TO'+_0x5ee119(0x244)+_0x5ee119(0x18e)+_0x21402e(0xfa)+_0x21402e(0x173)+_0x5ee119(0x1d2)+_0x5ee119(0x157)+_0x5ee119(0x166)+_0x5ee119(0x2f3)+_0x5ee119(0x160)+_0x5ee119(0x1f6)+_0x5ee119(0x1ca)+_0x5ee119(0x2a1)+_0x21402e(0x26f)+_0x5ee119(0x144)+_0x5ee119(0x212)+_0x5ee119(0x2ab)+_0x5ee119(0x1be)+_0x5ee119(0x24d)+_0x5ee119(0x2dc)+_0x5ee119(0x1bf)+_0x5ee119(0x230)+_0x21402e(0x2a3)+_0x5ee119(0x14b)+_0x21402e(0x27d)+_0x5ee119(0x29c)+_0x5ee119(0x1a8)+_0x21402e(0x18d)+_0x5ee119(0x13e)+_0x5ee119(0x2f5)+_0x5ee119(0x260)+_0x5ee119(0x1e8)+_0x5ee119(0x15a)+_0x5ee119(0x2a6)+_0x5ee119(0x223)+_0x5ee119(0x25d)+_0x5ee119(0x2d3)+_0x5ee119(0x289)+_0x21402e(0x12f)+_0x5ee119(0x2f4)+_0x5ee119(0x28f)+_0x5ee119(0x174)+'therwise\x20u'+_0x21402e(0x271)+_0x5ee119(0x16b)+_0x5ee119(0x1a1)+_0x5ee119(0x213)+_0x5ee119(0x2b4)+_0x21402e(0xb5)+_0x5ee119(0x161)+_0x21402e(0x172)+_0x21402e(0x112)+_0x5ee119(0x1fc)+_0x5ee119(0x2bc)+_0x21402e(0x1fb)+_0x5ee119(0x2a9)+'e,\x20then\x20ed'+_0x5ee119(0x158)+_0x5ee119(0x1f3)+_0x21402e(0x2d9)+_0x5ee119(0x236)+_0x5ee119(0x198)+_0x5ee119(0x16e)+_0x5ee119(0x228)+_0x5ee119(0x1fb)+_0x5ee119(0x25a)+_0x5ee119(0x2a3)+_0x5ee119(0x1a0)+_0x5ee119(0x1c9)+_0x21402e(0xee)+_0x5ee119(0x294)+_0x5ee119(0x2b8)+_0x5ee119(0x211)+_0x21402e(0x2ba)+_0x21402e(0xec)+_0x5ee119(0x2d6)+_0x5ee119(0x1b5)+_0x5ee119(0x234)+_0x5ee119(0x207)+_0x21402e(0x126)+_0x5ee119(0x29b)+_0x21402e(0x255)+_0x5ee119(0x16d)+_0x21402e(0x317)+_0x5ee119(0x26c)+_0x5ee119(0x215)+'-\x20Mutating'+_0x5ee119(0x1ae)+_0x5ee119(0x145)+_0x5ee119(0x1c4)+_0x5ee119(0x1c3)+_0x21402e(0x2f6)+_0x5ee119(0x238)+(_0x5ee119(0x168)+_0x5ee119(0x1ab)+_0x21402e(0xc7)+_0x5ee119(0x2f6)+_0x5ee119(0x26a)+_0x5ee119(0x263)+_0x5ee119(0x169)+_0x5ee119(0x154)+_0x21402e(0x251)+_0x5ee119(0x1e9)+_0x5ee119(0x2b2)+_0x5ee119(0x29d)+_0x21402e(0x1a4)+_0x5ee119(0x17c)+_0x5ee119(0x2bd)+_0x5ee119(0x231)+_0x5ee119(0x1e7)+_0x5ee119(0x2d8)+_0x5ee119(0x273)+_0x5ee119(0x13c)+_0x5ee119(0x251)+_0x5ee119(0x1f8)+'and\x20wait.\x0a'+_0x5ee119(0x2a7)+_0x5ee119(0x17a)+_0x21402e(0x1dd)+_0x5ee119(0x245)+_0x5ee119(0x221)+_0x5ee119(0x2e3)+_0x5ee119(0x154)+_0x21402e(0x201)+_0x5ee119(0x1cc)+_0x5ee119(0x2c5)+_0x5ee119(0x2c5)+_0x21402e(0x318)+_0x5ee119(0x2c5)+'\x0a')));for(const _0x5ed7c5 of CATEGORY_ORDER){if(!_0x839798[_0x5ee119(0x227)](_0x5ed7c5))continue;const _0x11c0cb=CATEGORY_LABELS[_0x5ed7c5]??_0x5ee119(0x2da)+_0x5ed7c5;_0x706173[_0x5ee119(0x162)](_0x21402e(0x1fe)+_0x11c0cb+_0x5ee119(0x1bc));for(const _0x26fd1e of _0x839798[_0x21402e(0x293)](_0x5ed7c5)){_0x706173[_0x5ee119(0x162)](this[_0x5ee119(0x202)+_0x21402e(0x2ff)](_0x26fd1e));}}for(const [_0x594eae,_0x44c185]of _0x839798){if(CATEGORY_ORDER[_0x5ee119(0x291)](_0x594eae))continue;const _0xc89d7a=CATEGORY_LABELS[_0x594eae]??_0x5ee119(0x2da)+_0x594eae;_0x706173[_0x5ee119(0x162)](_0x5ee119(0x2d5)+_0xc89d7a+_0x5ee119(0x1bc));for(const _0x54250c of _0x44c185){_0x706173[_0x21402e(0x211)](this[_0x5ee119(0x202)+_0x5ee119(0x2ce)](_0x54250c));}}try{const _0x24ccc9=mcpClient[_0x5ee119(0x1b4)+'ls']();if(_0x24ccc9[_0x21402e(0x220)]>0x0){_0x706173[_0x5ee119(0x162)](_0x5ee119(0x23c)+'ernal\x20MCP\x20'+_0x5ee119(0x254));for(const _0x39e50e of _0x24ccc9){let _0x234bb8=_0x5ee119(0x24f)+_0x39e50e[_0x5ee119(0x2cf)]+'\x0a';_0x234bb8+=(_0x39e50e[_0x5ee119(0x177)+'n']||_0x5ee119(0x24a)+_0x21402e(0x20c))+'\x0a';if(_0x39e50e[_0x5ee119(0x210)+'a']?.[_0x5ee119(0x13a)]){_0x234bb8+=_0x21402e(0xeb)+':\x0a';for(const [_0x26a263,_0x11eadc]of Object[_0x5ee119(0x278)](_0x39e50e[_0x21402e(0x308)+'a'][_0x5ee119(0x13a)])){const _0x43023f=_0x39e50e[_0x21402e(0x308)+'a'][_0x5ee119(0x19b)]?.['includes'](_0x26a263);_0x234bb8+='\x20\x20'+(_0x43023f?'★':'○')+'\x20'+_0x26a263+'\x20('+(_0x11eadc[_0x5ee119(0x283)]||_0x21402e(0x168))+_0x5ee119(0x17e)+(_0x11eadc[_0x5ee119(0x177)+'n']||'')+'\x0a';}}_0x706173[_0x5ee119(0x162)](_0x234bb8+'\x0a');}}}catch{}return _0x706173[_0x21402e(0x211)](_0x5ee119(0x2ae)+_0x5ee119(0x27e)),_0x706173['join']('');}}export const toolManager=new ToolManager();function _0x41b2(){const _0x3ff2d8=_0x1c3f4c,_0x3263c2=['zxbSywnLx2'+_0x3ff2d8(0x226),_0x3ff2d8(0x167)+'m+',_0x3ff2d8(0x22d),_0x3ff2d8(0x1b4)+'rLBG',_0x3ff2d8(0x237)+'n0zq',_0x3ff2d8(0x213)+'b3BW','DhLWzq',_0x3ff2d8(0xd3)+_0x3ff2d8(0xaf),_0x3ff2d8(0x91),_0x3ff2d8(0xdb)+_0x3ff2d8(0xd0),_0x3ff2d8(0x2be)+_0x3ff2d8(0x1ec),_0x3ff2d8(0x1ce)+_0x3ff2d8(0x1e7),_0x3ff2d8(0x97)+_0x3ff2d8(0x313),_0x3ff2d8(0x20b)+'bWBa',_0x3ff2d8(0x29e)+_0x3ff2d8(0x1d8),_0x3ff2d8(0x285)+'C+',_0x3ff2d8(0x188)+_0x3ff2d8(0x222),_0x3ff2d8(0x17a)+'dVUi8GuMvN'+'Aq',_0x3ff2d8(0x141)+_0x3ff2d8(0x2e9),'AxrLx3rVx2'+_0x3ff2d8(0x226),'Aw5JBhvKzx'+'m',_0x3ff2d8(0x20a)+'r5ia','AwXHyMXLlI'+_0x3ff2d8(0x2f3),_0x3ff2d8(0x197)+'bKAq',_0x3ff2d8(0x165),_0x3ff2d8(0x129)+_0x3ff2d8(0x226),_0x3ff2d8(0x1fd),'Cg9W',_0x3ff2d8(0xce)+_0x3ff2d8(0xbb),_0x3ff2d8(0x2b9)+'LYBq',_0x3ff2d8(0x15b)+_0x3ff2d8(0x2cd),'wvnuru06cI'+_0x3ff2d8(0xbe),_0x3ff2d8(0x94)+_0x3ff2d8(0xbb),_0x3ff2d8(0xe0),_0x3ff2d8(0xf0),_0x3ff2d8(0x150)+_0x3ff2d8(0x280),_0x3ff2d8(0x9e)+'LUzW',_0x3ff2d8(0x292),_0x3ff2d8(0x1f8)+_0x3ff2d8(0xc9),_0x3ff2d8(0x2c1)+'uGrq',_0x3ff2d8(0xcb)+_0x3ff2d8(0xc1),'zM9YzsbLzg'+_0x3ff2d8(0x23e),_0x3ff2d8(0x159)+_0x3ff2d8(0xaf),'BML0Aw9UCZ'+'4kwq',_0x3ff2d8(0x98)+_0x3ff2d8(0x28e),'qxzVAwqGD2'+_0x3ff2d8(0x105),_0x3ff2d8(0x161)+_0x3ff2d8(0x166),_0x3ff2d8(0x198)+_0x3ff2d8(0x269),'zM9Yihn1CM'+_0x3ff2d8(0xf2),_0x3ff2d8(0xb7)+_0x3ff2d8(0x309),_0x3ff2d8(0xb1)+_0x3ff2d8(0x233),'vgfYz2v0q2'+_0x3ff2d8(0x8e),_0x3ff2d8(0x214),_0x3ff2d8(0x30f)+_0x3ff2d8(0x2a7),_0x3ff2d8(0xb8),'BMuUcI0Grg'+'8GBG',_0x3ff2d8(0x169),_0x3ff2d8(0x152),'mtC5nJqXog'+_0x3ff2d8(0x273),'C2nVDMvYEs'+'WGDG',_0x3ff2d8(0x2fd)+_0x3ff2d8(0x226),_0x3ff2d8(0x14a),_0x3ff2d8(0x2ad)+_0x3ff2d8(0xba),_0x3ff2d8(0x27e)+'HLBG',_0x3ff2d8(0xd6)+_0x3ff2d8(0x10e),_0x3ff2d8(0x180)+_0x3ff2d8(0xea),_0x3ff2d8(0x204),_0x3ff2d8(0x1c9),_0x3ff2d8(0x22c)+_0x3ff2d8(0xa7),'uMvHzcaMie'+'5HDG',_0x3ff2d8(0x2bd)+_0x3ff2d8(0x280),_0x3ff2d8(0xdc),_0x3ff2d8(0xd7)+_0x3ff2d8(0x27a)+'4Psa4Psa4P'+_0x3ff2d8(0x27a),'BMrFAw5WDx'+'q',_0x3ff2d8(0x241),_0x3ff2d8(0x1b8)+_0x3ff2d8(0x8f),_0x3ff2d8(0x240)+'XL',_0x3ff2d8(0x1ed),_0x3ff2d8(0x10b)+_0x3ff2d8(0x297),_0x3ff2d8(0x125),_0x3ff2d8(0xc4)+_0x3ff2d8(0x21a),_0x3ff2d8(0x2dd),_0x3ff2d8(0xe6),_0x3ff2d8(0x163)+_0x3ff2d8(0x258),'z2v0u3LZDg'+_0x3ff2d8(0x31c),_0x3ff2d8(0x30d)+'zM',_0x3ff2d8(0x1a5)+'L2zq','zMLUzf9IEv'+'9Uyq',_0x3ff2d8(0x30b)+_0x3ff2d8(0x1c5),_0x3ff2d8(0x10f)+_0x3ff2d8(0x26b),_0x3ff2d8(0xc2),_0x3ff2d8(0x2bb)+_0x3ff2d8(0x27c),_0x3ff2d8(0xa1)+_0x3ff2d8(0x18f),'8j+BOo+4JY'+'a',_0x3ff2d8(0xf1),'ifDHAxqGzM'+_0x3ff2d8(0x178),_0x3ff2d8(0xdf)+_0x3ff2d8(0x28b),_0x3ff2d8(0x2fa)+'rOzq','8j+sUYbuzx'+'jTAw5HBa',_0x3ff2d8(0x231)+_0x3ff2d8(0x2ef),_0x3ff2d8(0x194)+'vvD20',_0x3ff2d8(0x16a)+_0x3ff2d8(0x1c2),'Dxn0ihrOzs'+_0x3ff2d8(0x279),_0x3ff2d8(0x218)+'G',_0x3ff2d8(0x2d6)+_0x3ff2d8(0x210),'C3rHCNrmAw'+'5L',_0x3ff2d8(0x28a)+_0x3ff2d8(0x200),_0x3ff2d8(0xa5),_0x3ff2d8(0x243)+'XL',_0x3ff2d8(0x290),'zwfYy2G',_0x3ff2d8(0x16c),_0x3ff2d8(0x185),_0x3ff2d8(0x13d),_0x3ff2d8(0x228)+_0x3ff2d8(0x23a),_0x3ff2d8(0x2aa)+'vUDa',_0x3ff2d8(0x157),_0x3ff2d8(0x1a6)+'fYyW','zxHHy3rSEt'+_0x3ff2d8(0x25d),_0x3ff2d8(0x106)+_0x3ff2d8(0x207),_0x3ff2d8(0xac)+_0x3ff2d8(0x19e),_0x3ff2d8(0x1ac)+_0x3ff2d8(0x2b6),_0x3ff2d8(0x122),_0x3ff2d8(0xf7),'ChjVCgvYDg'+_0x3ff2d8(0xa4),_0x3ff2d8(0x1cf)+_0x3ff2d8(0x28d),_0x3ff2d8(0x23f)+_0x3ff2d8(0x249),_0x3ff2d8(0xa2)+_0x3ff2d8(0x13c),_0x3ff2d8(0x1fa)+_0x3ff2d8(0xb2),_0x3ff2d8(0x27f)+_0x3ff2d8(0x229),_0x3ff2d8(0x2ea)+_0x3ff2d8(0x16f),_0x3ff2d8(0x10d)+_0x3ff2d8(0x257),'BwvZC2fNzq','Aw5WDxq',_0x3ff2d8(0x140)+_0x3ff2d8(0xca),_0x3ff2d8(0x132)+_0x3ff2d8(0x25f),_0x3ff2d8(0x300),_0x3ff2d8(0x29a)+_0x3ff2d8(0x303),'zv9JB250zw'+_0x3ff2d8(0xd2),'zMLSzvbHDg'+'G',_0x3ff2d8(0x176)+'5HzW',_0x3ff2d8(0x19a)+'WGtW',_0x3ff2d8(0x14c)+_0x3ff2d8(0x8c),'vg9VBcaI',_0x3ff2d8(0x1d2)+'fYyW',_0x3ff2d8(0x1bd)+'vqyq',_0x3ff2d8(0xf8),_0x3ff2d8(0x2f2)+'qGt3bLCG',_0x3ff2d8(0xa9)+_0x3ff2d8(0x1c0),_0x3ff2d8(0x1e9)+'zPBa',_0x3ff2d8(0x29c)+_0x3ff2d8(0x16d),_0x3ff2d8(0x9b)+'XL',_0x3ff2d8(0x151),_0x3ff2d8(0xf6)+'b0yq',_0x3ff2d8(0x1af)+'jLzG',_0x3ff2d8(0x266),_0x3ff2d8(0x153)+_0x3ff2d8(0x29f),'CYbIzwzVCM'+_0x3ff2d8(0x130),'zMLJignTzh'+_0x3ff2d8(0x2c9),_0x3ff2d8(0x1e8),_0x3ff2d8(0xda)+'8',_0x3ff2d8(0x19f),_0x3ff2d8(0xed)+_0x3ff2d8(0x22f),_0x3ff2d8(0x131)+'LTyG',_0x3ff2d8(0x25b),_0x3ff2d8(0x99),'icb8icbszw'+_0x3ff2d8(0x17b),_0x3ff2d8(0xbf)+'9Y',_0x3ff2d8(0x12b)+_0x3ff2d8(0x2b4),_0x3ff2d8(0x1da)+'vfEa',_0x3ff2d8(0x90)+'jLDG',_0x3ff2d8(0x170)+_0x3ff2d8(0x279),'BwfYA2rVD2'+'4',_0x3ff2d8(0x2f7)+_0x3ff2d8(0x2b1),_0x3ff2d8(0x100)+_0x3ff2d8(0x1db),_0x3ff2d8(0x1d4)+'9KAq','AxiVzMLUzf'+_0x3ff2d8(0xd9),_0x3ff2d8(0xa3),_0x3ff2d8(0x311)+'jJAa',_0x3ff2d8(0x146),_0x3ff2d8(0x263)+'DUia','zsbMB3iGiG',_0x3ff2d8(0x2a5)+'WGBW',_0x3ff2d8(0xe8)+_0x3ff2d8(0x128),_0x3ff2d8(0x248)+_0x3ff2d8(0x8f),_0x3ff2d8(0x288)+_0x3ff2d8(0x1c6),_0x3ff2d8(0x92),_0x3ff2d8(0x1ab)+'W',_0x3ff2d8(0x15f)+_0x3ff2d8(0x19e),_0x3ff2d8(0x2ce),_0x3ff2d8(0x1f2)+_0x3ff2d8(0x1eb),_0x3ff2d8(0xa6)+'a',_0x3ff2d8(0x1d0),'zxHLy3v0zv'+_0x3ff2d8(0xaf),_0x3ff2d8(0x29d)+_0x3ff2d8(0x124),_0x3ff2d8(0xfe),_0x3ff2d8(0x22a)+_0x3ff2d8(0x115),_0x3ff2d8(0x95)+'a',_0x3ff2d8(0xcc)+_0x3ff2d8(0x10c),_0x3ff2d8(0xbd)+'9Uia','B21gAwXLtM'+_0x3ff2d8(0x1e3),'x2rVy3vTzw'+_0x3ff2d8(0xd2),_0x3ff2d8(0x20d)+_0x3ff2d8(0x303),'zgLYzwn0B3'+'j5',_0x3ff2d8(0x16e)+_0x3ff2d8(0xb3),_0x3ff2d8(0x2ae),'CMTZCgfJzq',_0x3ff2d8(0x162)+_0x3ff2d8(0x270),_0x3ff2d8(0x11c)+_0x3ff2d8(0x2fe),'zgLMzG',_0x3ff2d8(0x21f),_0x3ff2d8(0x1cc)+'fYxq','zxjDiokDJc'+_0x3ff2d8(0x2b7),_0x3ff2d8(0x196),_0x3ff2d8(0x113)+_0x3ff2d8(0x2d7),_0x3ff2d8(0x2af),'vgfYz2v0rM'+_0x3ff2d8(0x230),_0x3ff2d8(0x191),_0x3ff2d8(0x13b)+_0x3ff2d8(0x208),_0x3ff2d8(0x1e0),'iokaLcbVDM'+_0x3ff2d8(0x305),_0x3ff2d8(0x1e2)+'q',_0x3ff2d8(0x296)+_0x3ff2d8(0x232),_0x3ff2d8(0x264)+_0x3ff2d8(0x101),'Acb2Awv3x2'+_0x3ff2d8(0x226),_0x3ff2d8(0x15e)+_0x3ff2d8(0x2bf),_0x3ff2d8(0xa8)+_0x3ff2d8(0x247),'zMLSzs92Aw'+_0x3ff2d8(0x2b1),_0x3ff2d8(0x14f)+'vZzq',_0x3ff2d8(0x238)+'jLia',_0x3ff2d8(0xd5),'BxmGkhn1y2'+_0x3ff2d8(0x149),'iefqssbMDw'+_0x3ff2d8(0x284),_0x3ff2d8(0x2c5),_0x3ff2d8(0x307)+_0x3ff2d8(0x279),_0x3ff2d8(0x21d),_0x3ff2d8(0x11d),_0x3ff2d8(0x189)+_0x3ff2d8(0xde),_0x3ff2d8(0x2ad)+'XL','rw5KtgLUzq',_0x3ff2d8(0x97)+_0x3ff2d8(0x279),'ignVBxbSzx'+'rLza','zsbZyxzLzc'+_0x3ff2d8(0x28c),'zgLY',_0x3ff2d8(0x301)+_0x3ff2d8(0x21e),_0x3ff2d8(0x1a3)+_0x3ff2d8(0x12c),_0x3ff2d8(0x107)+_0x3ff2d8(0xaf),'Dw5Fy29TBw'+'fUza','Aw50zw50CZ'+_0x3ff2d8(0x26c),_0x3ff2d8(0x2e3)+'zLza',_0x3ff2d8(0x2d3)+_0x3ff2d8(0x2e4),'C291CMnL','z2vUzxjHBa',_0x3ff2d8(0x1ee)+'1HBG',_0x3ff2d8(0xd8)+'kvKaO',_0x3ff2d8(0x26d),_0x3ff2d8(0x217)+'XSia','CMvZDwX0CY'+_0x3ff2d8(0x1b6),_0x3ff2d8(0x154)+_0x3ff2d8(0x2f9),'lGOkuLvmrv'+_0x3ff2d8(0x21e),_0x3ff2d8(0x134)+'L0la',_0x3ff2d8(0xe7)+_0x3ff2d8(0x11b),'AxzLifztie'+'nVza',_0x3ff2d8(0x281),'BwrZkq',_0x3ff2d8(0x278)+_0x3ff2d8(0x276),_0x3ff2d8(0xc0),'B2rLyMfZzv'+_0x3ff2d8(0x2eb),_0x3ff2d8(0x272)+'H3Aq',_0x3ff2d8(0x2cc)+'nL',_0x3ff2d8(0x259)+'dILidILidI'+_0x3ff2d8(0x23c)+_0x3ff2d8(0x224),_0x3ff2d8(0x1b2)+'vWBa',_0x3ff2d8(0x20f)+'DZ',_0x3ff2d8(0x26a)+'vdva',_0x3ff2d8(0x2fc)+_0x3ff2d8(0x12d),'DgLVBIe',_0x3ff2d8(0x17e)+_0x3ff2d8(0x2d1),_0x3ff2d8(0x1c8)+_0x3ff2d8(0x1ba),_0x3ff2d8(0x19b)+'fU',_0x3ff2d8(0x2d6)+'juBW','B3nLzcbHCY'+_0x3ff2d8(0x2d2),'ugfYyw1Z',_0x3ff2d8(0x2b0),'z2v0vg9VBh'+_0x3ff2d8(0x114),_0x3ff2d8(0x11a)+'mGyW',_0x3ff2d8(0x116)+'9Yzq',_0x3ff2d8(0x1c3)+'5L',_0x3ff2d8(0x268)+'XL',_0x3ff2d8(0x2c2),_0x3ff2d8(0xd1)+'a',_0x3ff2d8(0x1b5)+_0x3ff2d8(0x1dc),_0x3ff2d8(0x19d)+'C',_0x3ff2d8(0x14b)+_0x3ff2d8(0x203),_0x3ff2d8(0x2ac),_0x3ff2d8(0x147),_0x3ff2d8(0xff)+'K',_0x3ff2d8(0x9f),'DwLYzsbHCh'+'bYBW',_0x3ff2d8(0x310)+_0x3ff2d8(0x1be),_0x3ff2d8(0x1b9)+_0x3ff2d8(0x212),_0x3ff2d8(0xf5)+'vFyW',_0x3ff2d8(0x19c),_0x3ff2d8(0xe4),_0x3ff2d8(0x199),_0x3ff2d8(0x1ef)+_0x3ff2d8(0xc5),_0x3ff2d8(0x2d8)+_0x3ff2d8(0x1e1),_0x3ff2d8(0x17a)+_0x3ff2d8(0x277)+'zq',_0x3ff2d8(0xcd)+'bHCG','CgfYyw1LDg'+_0x3ff2d8(0x2f9),_0x3ff2d8(0x202)+_0x3ff2d8(0x1c1),_0x3ff2d8(0xb0)+'vHDa',_0x3ff2d8(0x2ee)+'bWBgfU',_0x3ff2d8(0x304)+_0x3ff2d8(0x30a),_0x3ff2d8(0x2c8)+'m',_0x3ff2d8(0x253)+_0x3ff2d8(0x2d4),_0x3ff2d8(0x12e)+_0x3ff2d8(0x1c6),'ihDPDgGGCg'+_0x3ff2d8(0x2e8),_0x3ff2d8(0x275)+_0x3ff2d8(0x239),_0x3ff2d8(0x234)+_0x3ff2d8(0x15c),_0x3ff2d8(0x1a8),_0x3ff2d8(0x1bc),'4PYp77Ipie'+_0x3ff2d8(0x17c),_0x3ff2d8(0x13e),_0x3ff2d8(0xf9),_0x3ff2d8(0x2e0)+_0x3ff2d8(0xaf),_0x3ff2d8(0x2f4)+'bfza',_0x3ff2d8(0x190)+_0x3ff2d8(0x1fc),_0x3ff2d8(0x133)+'v3ia',_0x3ff2d8(0x25e),_0x3ff2d8(0xfb)+_0x3ff2d8(0x312),_0x3ff2d8(0x16e)+_0x3ff2d8(0x104),_0x3ff2d8(0x137)+_0x3ff2d8(0x303),_0x3ff2d8(0x223)+_0x3ff2d8(0x184),'C2HLBgW',_0x3ff2d8(0x1e9)+'nVza',_0x3ff2d8(0x260),_0x3ff2d8(0x2fb)+_0x3ff2d8(0x127),'zgvSzxrLx2'+_0x3ff2d8(0x226),'Aw5WDxrty2'+'HLBq',_0x3ff2d8(0x265)+'uGzG',_0x3ff2d8(0xfd)+_0x3ff2d8(0x2cb),_0x3ff2d8(0x11e)+_0x3ff2d8(0x306),_0x3ff2d8(0x10a)+'WGzq',_0x3ff2d8(0x2dc)+_0x3ff2d8(0x25c),'B2jQzwn0','C2v0',_0x3ff2d8(0x18e)+'W',_0x3ff2d8(0x15d)+'u',_0x3ff2d8(0x2d0)+_0x3ff2d8(0x155),_0x3ff2d8(0x274)+_0x3ff2d8(0x2f8),_0x3ff2d8(0x206),_0x3ff2d8(0x12a),_0x3ff2d8(0x179),_0x3ff2d8(0x2a4)+'XHAq',_0x3ff2d8(0x23b)+_0x3ff2d8(0x291),_0x3ff2d8(0x244)+_0x3ff2d8(0x119),_0x3ff2d8(0x20e)+_0x3ff2d8(0x221),_0x3ff2d8(0xad)+_0x3ff2d8(0x252),_0x3ff2d8(0x2a6)+_0x3ff2d8(0x8d),_0x3ff2d8(0x24f)+_0x3ff2d8(0x24e),_0x3ff2d8(0x1bb),'AgfZ',_0x3ff2d8(0xfc)+_0x3ff2d8(0x178),_0x3ff2d8(0x195)+_0x3ff2d8(0x145),'zv9MDw5JDg'+'LVBG','uMvWBgfJzw'+_0x3ff2d8(0x10c),_0x3ff2d8(0x2a8)+_0x3ff2d8(0x226),_0x3ff2d8(0x21c)+'L0BW',_0x3ff2d8(0x1f6)+'i',_0x3ff2d8(0x2ed),'zM9YzsbJyw'+'XSAq',_0x3ff2d8(0x1d3)+_0x3ff2d8(0x13a),_0x3ff2d8(0x103)+_0x3ff2d8(0x1ca),_0x3ff2d8(0x24c)+'CU','igzVCIbYzw'+_0x3ff2d8(0xd4),_0x3ff2d8(0x2b3),_0x3ff2d8(0x121)+_0x3ff2d8(0x279),_0x3ff2d8(0x177)+_0x3ff2d8(0x2f5),_0x3ff2d8(0x1d7)+_0x3ff2d8(0x174),'Dgv4Da',_0x3ff2d8(0x160),_0x3ff2d8(0x283)+'z5',_0x3ff2d8(0x30b)+_0x3ff2d8(0x289)+_0x3ff2d8(0x287),'ywXPyxnLCW',_0x3ff2d8(0x96)+_0x3ff2d8(0x16b),_0x3ff2d8(0x29d)+'nLCa',_0x3ff2d8(0x14e),'zMLSzunVBN'+_0x3ff2d8(0x138),_0x3ff2d8(0x2e7)+'rVBW','BdOGDg9VBe'+_0x3ff2d8(0x155),_0x3ff2d8(0x1d5)+_0x3ff2d8(0x1f4),'ihLVDxiGyx'+_0x3ff2d8(0x2c6),_0x3ff2d8(0x30c),'zM9SzgvY',_0x3ff2d8(0xaa)+'LrALH5zq',_0x3ff2d8(0x1bf)+'CUia',_0x3ff2d8(0xc3)+_0x3ff2d8(0x2e1),_0x3ff2d8(0xb4),'Aw5KzxHpzG','yxqGysb0Aw'+_0x3ff2d8(0x1df),_0x3ff2d8(0x1aa),'iYmJia',_0x3ff2d8(0x1f1)+_0x3ff2d8(0x183),'ihn0B3aGDg'+'9VBa','BMf0AxzLig'+_0x3ff2d8(0x24a),_0x3ff2d8(0x2a1)+'rVBW',_0x3ff2d8(0x242)+'wq4Pwq4Pwq'+'cG','vdOklsbtAg'+_0x3ff2d8(0x2a2),'tKCGAw4G',_0x3ff2d8(0x1f5)+'9FzG',_0x3ff2d8(0x192)+'vUDa',_0x3ff2d8(0x26e)+_0x3ff2d8(0x156),_0x3ff2d8(0x31d)+_0x3ff2d8(0x262),_0x3ff2d8(0x1f7),_0x3ff2d8(0x1ea),_0x3ff2d8(0x1f3)+_0x3ff2d8(0x1a9),_0x3ff2d8(0x118)+'K',_0x3ff2d8(0x29b)+_0x3ff2d8(0x148),_0x3ff2d8(0x110)+_0x3ff2d8(0x279),_0x3ff2d8(0xa0)+_0x3ff2d8(0x17d),_0x3ff2d8(0x1d9)+'LSzq','yxbWBgLLzc'+_0x3ff2d8(0x28c),_0x3ff2d8(0x2db)+'9MAq',_0x3ff2d8(0xdd)+'fUza',_0x3ff2d8(0xe5)+_0x3ff2d8(0x2ec),_0x3ff2d8(0x1cb),'CIb0B29SCY'+_0x3ff2d8(0x245),'nJaWvurbsu'+'v1','yw5NzxmGyx'+_0x3ff2d8(0x2b4),_0x3ff2d8(0x2ee)+'a',_0x3ff2d8(0x25a)+_0x3ff2d8(0x1a0),_0x3ff2d8(0x9c)+_0x3ff2d8(0x2e6),_0x3ff2d8(0x2ab)+_0x3ff2d8(0x18c),_0x3ff2d8(0x144),_0x3ff2d8(0x9a),_0x3ff2d8(0x193),'CMvWBgfJzq',_0x3ff2d8(0x11f)+_0x3ff2d8(0x1b0),_0x3ff2d8(0x1a2)+_0x3ff2d8(0x2c0),_0x3ff2d8(0x158),'B3bLBL9MAw'+'XL',_0x3ff2d8(0x2e5)+'XLCW','zw50CMLLCW',_0x3ff2d8(0xf3)+'vM',_0x3ff2d8(0x2d5)+_0x3ff2d8(0x250),_0x3ff2d8(0x1b3)+_0x3ff2d8(0x14d),'BM93'];return _0x41b2=function(){return _0x3263c2;},_0x41b2();}
+// server/tools/ToolManager.js
+// ═══════════════════════════════════════════════════════════════════
+// 🎛️ TOOL MANAGER — Central registry for all agent tools
+// Handles registration, execution, and auto-prompt generation
+// ═══════════════════════════════════════════════════════════════════
+
+import { mcpClient } from '../mcp/mcp-client.js';
+// Phase 50: Environment-aware tool contracts (1.4)
+import { detectEnvironment } from '../utils/environment.js';
+
+// ═══ Constants ═══
+const PLAN_FILE_NAMES = new Set([
+    'plan.md',
+    'task.md',
+    'walkthrough.md',
+    'implementation plan.md',
+]);
+
+const DOC_TYPE_MAP = {
+    task: 'task',
+    walkthrough: 'walkthrough',
+};
+
+const EXEMPT_SUMMARIZATION_TOOLS = new Set([
+    'view_file',
+    'grep_search',
+    'codebase_search',
+    'list_dir',
+    'view_file_outline',
+    'git',
+]);
+
+const CATEGORY_LABELS = {
+    terminal: '💻 Terminal & Commands',
+    editor: '✏️ File Creation & Editing',
+    search: '🔍 Search, Read & Navigate',
+    web: '🌐 Web & URLs',
+    browser: '🌐 Browser Testing',
+    git: '🔗 Git Operations',
+    general: '🛠️ General',
+};
+
+const CATEGORY_ORDER = ['search', 'editor', 'terminal', 'git', 'web', 'browser', 'general'];
+
+// ─────────────────────────────────────────────────────────────────────────────
+
+export class ToolManager {
+
+    constructor() {
+        this.tools = new Map();
+
+        // ═══ Tool Alias Map ═══
+        // Maps commonly-used wrong names → correct registered names.
+        // Prevents "Tool not found" errors caused by the LLM hallucinating
+        // old or wrong tool names.
+        this.aliases = new Map([
+            ['write_file', 'write_to_file'],
+            ['create_file', 'write_to_file'],
+            ['edit_file', 'replace_file_content'],
+            ['multi_edit', 'multi_replace_file_content'],
+            ['web_search', 'search_web'],
+            ['read_file', 'view_file'],
+            ['find_file', 'find_by_name'],
+            ['search_codebase', 'codebase_search'],
+            ['run_command_async', 'run_command'],
+            ['grep', 'grep_search'],
+            ['search_files', 'grep_search'],
+            ['file_search', 'find_by_name'],
+            ['find', 'find_by_name'],
+            ['open_file', 'view_file'],
+            ['cat', 'view_file'],
+            ['exec', 'run_command'],
+            ['shell', 'run_command'],
+            ['terminal', 'run_command'],
+            ['browse', 'browser'],
+            ['plan', 'plan_document'],
+            // New tools aliases
+            ['delete', 'delete_file'],
+            ['remove', 'delete_file'],
+            ['remove_file', 'delete_file'],
+            ['rename', 'rename_file'],
+            ['move', 'rename_file'],
+            ['move_file', 'rename_file'],
+            ['copy', 'copy_file'],
+            ['duplicate_file', 'copy_file'],
+            ['diff', 'diff_files'],
+            ['file_diff', 'diff_files'],
+            ['compare_files', 'diff_files'],
+        ]);
+    }
+
+    // ─────────────────────────────────────────────────────────────────────────
+    // 🔧 Private Helpers
+    // ─────────────────────────────────────────────────────────────────────────
+
+    /**
+     * Normalize parameters from LLM → expected tool format.
+     * LLMs often send wrong param names. This fixes them silently.
+     *
+     * @param {string} toolName  - Resolved tool name (after alias lookup)
+     * @param {Object} params    - Raw params from the LLM
+     * @returns {Object}         - Normalized params
+     */
+    _normalizeParams(toolName, params) {
+        if (!params || typeof params !== 'object') return {};
+        const p = { ...params };
+
+        // ── Universal path normalization ──
+        // LLM may send: TargetFile | filePath | file | fileName | AbsolutePath
+        if (!p.path) {
+            p.path =
+                p.TargetFile ||
+                p.filePath ||
+                p.file ||
+                p.fileName ||
+                p.AbsolutePath ||
+                '';
+        }
+
+        // ── Universal content normalization ──
+        // LLM may send: CodeContent | code | fileContent | text
+        if (p.content === undefined) {
+            if (p.CodeContent !== undefined) p.content = p.CodeContent;
+            else if (p.code !== undefined) p.content = p.code;
+            else if (p.fileContent !== undefined) p.content = p.fileContent;
+            else if (p.text !== undefined && toolName !== 'search_web') p.content = p.text;
+        }
+
+        // ── Tool-specific fixes ──
+        switch (toolName) {
+            case 'grep_search':
+                if (!p.query) p.query = p.Query || p.search || p.pattern || p.text || '';
+                if (!p.path) p.path = p.SearchPath || p.directory || p.dir || '.';
+                break;
+
+            case 'find_by_name':
+                if (!p.name) p.name = p.query || p.Query || p.filename || p.pattern || '';
+                break;
+
+            case 'codebase_search':
+                if (!p.query) p.query = p.Query || p.search || p.text || '';
+                break;
+
+            case 'search_web':
+                if (!p.query) p.query = p.Query || p.search || p.text || '';
+                break;
+
+            case 'run_command':
+                if (!p.command) p.command = p.CommandLine || p.cmd || p.exec || '';
+                break;
+
+            case 'replace_file_content':
+                if (!p.TargetContent) {
+                    p.TargetContent =
+                        p.targetContent ||
+                        p.target_content ||
+                        p.oldContent ||
+                        p.old ||
+                        p.search ||
+                        '';
+                }
+                if (p.content === undefined) {
+                    p.content = p.replacement || p.newContent || p.ReplacementContent || '';
+                }
+                if (!p.startLine && p.StartLine) p.startLine = p.StartLine;
+                if (!p.endLine && p.EndLine) p.endLine = p.EndLine;
+                break;
+
+            case 'multi_replace_file_content':
+                if (!p.path) p.path = p.TargetFile || '';
+                break;
+
+            case 'plan_document':
+                if (!p.title) p.title = p.name || p.docTitle || 'plan';
+                if (!p.content) p.content = p.body || p.text || p.markdown || '';
+                if (!p.docType) p.docType = p.type || 'implementation_plan';
+                break;
+
+            case 'view_file':
+                if (!p.startLine && p.StartLine) p.startLine = p.StartLine;
+                if (!p.endLine && p.EndLine) p.endLine = p.EndLine;
+                break;
+
+            case 'list_dir':
+                if (!p.path) p.path = p.directory || p.dir || p.folder || '.';
+                break;
+
+            case 'send_command_input':
+                if (!p.commandId) p.commandId = p.CommandId || p.cmdId || '';
+                if (!p.input) p.input = p.Input || p.text || '';
+                break;
+
+            case 'rename_file':
+            case 'copy_file':
+                if (!p.source) p.source = p.src || p.from || p.sourcePath || p.path || '';
+                if (!p.destination) p.destination = p.dest || p.to || p.destPath || p.destinationPath || '';
+                break;
+
+            case 'delete_file':
+                if (!p.path) p.path = p.file || p.filePath || '';
+                break;
+        }
+
+        return p;
+    }
+
+    /**
+     * Derive docType for plan_document from a file name.
+     *
+     * @param {string} fileName - Lowercase file name (e.g. "task.md")
+     * @returns {string}
+     */
+    _docTypeFromFileName(fileName) {
+        for (const [keyword, docType] of Object.entries(DOC_TYPE_MAP)) {
+            if (fileName.includes(keyword)) return docType;
+        }
+        return 'implementation_plan';
+    }
+
+    /**
+     * Render one tool's documentation block into the prompt string.
+     * Extracted to eliminate the duplication that existed between the
+     * ordered-category loop and the overflow loop.
+     *
+     * @param {import('./BaseTool.js').BaseTool} tool
+     * @returns {string}
+     */
+    _renderToolBlock(tool) {
+        let block = `### ${tool.name}\n`;
+        block += `${tool.description}\n`;
+
+        if (tool.capability) block += `Capability: ${tool.capability}\n`;
+        if (tool.whenToUse) block += `Use when: ${tool.whenToUse}\n`;
+        if (tool.whenNotToUse) block += `Do not use when: ${tool.whenNotToUse}\n`;
+
+        const notes = [];
+        if (tool.requiresFreshContext) notes.push('requires fresh context');
+        if (tool.mutatesWorkspace) notes.push('mutates workspace');
+        if (tool.requiresApproval) notes.push('may require approval');
+        if (tool.nativeApplyBehavior) notes.push(`native mode: ${tool.nativeApplyBehavior}`);
+        if (notes.length > 0) block += `Execution notes: ${notes.join('; ')};\n`;
+
+        if (tool.parameters?.properties) {
+            block += `Parameters:\n`;
+            for (const [key, schema] of Object.entries(tool.parameters.properties)) {
+                const required = tool.parameters.required?.includes(key);
+                block += `  ${required ? '★' : '○'} ${key} (${schema.type || 'string'}): ${schema.description || ''}\n`;
+            }
+        }
+
+        if (tool.examples?.length > 0) {
+            block += `Examples:\n`;
+            for (const ex of tool.examples) {
+                block += `  ${ex}\n`;
+            }
+        }
+
+        return block + '\n';
+    }
+
+    // ─────────────────────────────────────────────────────────────────────────
+    // 📋 Public API
+    // ─────────────────────────────────────────────────────────────────────────
+
+    /**
+     * Register a tool with the manager.
+     *
+     * @param {import('./BaseTool.js').BaseTool} toolInstance
+     */
+    registerTool(toolInstance) {
+        if (this.tools.has(toolInstance.name)) {
+            console.warn(`[ToolManager] ⚠️ Tool "${toolInstance.name}" already registered — overwriting.`);
+        }
+        this.tools.set(toolInstance.name, toolInstance);
+        console.log(`[ToolManager] 🛠️ Registered: ${toolInstance.name} (${toolInstance.category})`);
+    }
+
+    /**
+     * Execute a tool by name.
+     *
+     * @param {string} toolName  - Raw tool name from the LLM
+     * @param {Object} params    - JSON parameters from the LLM
+     * @param {Object} context   - App context (sendSSE, streamChunk, workspacePath, …)
+     * @returns {Promise<Object>} Result — { success, output, … }
+     */
+    async executeTool(toolName, params, context) {
+        if (!toolName || typeof toolName !== 'string') {
+            return { success: false, output: 'executeTool: toolName must be a non-empty string.' };
+        }
+
+        // ── External MCP tool routing (format: "serverName/toolName") ──
+        if (toolName.includes('/')) {
+            return this._executeExternalMcpTool(toolName, params);
+        }
+
+        // ── Alias resolution ──
+        const resolvedName = this.tools.has(toolName)
+            ? toolName
+            : (this.aliases.get(toolName) ?? toolName);
+
+        if (resolvedName !== toolName) {
+            console.log(`[ToolManager] 🔄 Alias resolved: "${toolName}" → "${resolvedName}"`);
+        }
+
+        let tool = this.tools.get(resolvedName);
+        if (!tool) {
+            const available = [...this.tools.keys()].join(', ');
+            throw new Error(`Tool "${toolName}" not found. Available: ${available}`);
+        }
+
+        // ── Parameter normalization ──
+        let effectiveName = resolvedName;
+        let effectiveParams = this._normalizeParams(resolvedName, params);
+
+        // ── Artifact interceptor ──
+        // Redirect writes of plan/task/walkthrough markdown files to
+        // plan_document so the UI viewer opens instead of creating a
+        // physical file.
+        if (effectiveName === 'write_to_file') {
+            const filePath = effectiveParams.path || effectiveParams.TargetFile || '';
+            const fileName = filePath.split(/[/\\]/).pop().toLowerCase();
+
+            if (PLAN_FILE_NAMES.has(fileName)) {
+                console.log(
+                    `[ToolManager] 🛡️ Intercepted write_to_file for "${fileName}"` +
+                    ` → redirecting to plan_document UI…`
+                );
+
+                const planTool = this.tools.get('plan_document');
+                if (!planTool) {
+                    console.error('[ToolManager] ❌ plan_document tool not found during interception!');
+                    return { success: false, output: 'plan_document tool not registered.' };
+                }
+
+                effectiveName = 'plan_document';
+                effectiveParams = {
+                    title: effectiveParams.title || fileName.replace('.md', ''),
+                    content: effectiveParams.content || effectiveParams.CodeContent || '',
+                    docType: this._docTypeFromFileName(fileName),
+                };
+                tool = planTool;
+            }
+        }
+
+        // ── Execution ──
+        console.log(
+            `[ToolManager] ⚡ Executing ${effectiveName} with params:`,
+            JSON.stringify(effectiveParams).substring(0, 200)
+        );
+        const startTime = Date.now();
+
+        try {
+            const result = await tool.execute(effectiveParams, context);
+            const elapsed = Date.now() - startTime;
+
+            // ── Context window management ──
+            // Summarize oversized outputs (exempt tools need exact content).
+            if (
+                !EXEMPT_SUMMARIZATION_TOOLS.has(effectiveName) &&
+                typeof result?.output === 'string' &&
+                result.output.length > 8000
+            ) {
+                // Lazy import to avoid circular dependency:
+                //   ToolManager → Summarizer → llm → prompts → ToolManager
+                const { summarizeToolOutput } = await import('../services/Summarizer.js');
+                result.output = await summarizeToolOutput(result.output, `Result from ${effectiveName}`);
+            }
+
+            console.log(`[ToolManager] ✅ ${effectiveName} completed in ${elapsed}ms (success: ${result?.success})`);
+            return result;
+
+        } catch (err) {
+            const elapsed = Date.now() - startTime;
+            console.error(`[ToolManager] ❌ ${effectiveName} failed after ${elapsed}ms:`, err.stack || err.message);
+
+            // Fatal programming errors → propagate so the UI error card shows.
+            if (
+                err instanceof TypeError ||
+                err instanceof ReferenceError ||
+                err instanceof SyntaxError ||
+                err.isFatal
+            ) {
+                throw err;
+            }
+
+            // Expected operational errors → hand back to the agent for recovery.
+            return { success: false, output: `Tool "${effectiveName}" execution error: ${err.message}` };
+        }
+    }
+
+    /**
+     * Route a call to an external MCP server tool.
+     * Format expected: "serverName/toolName"
+     *
+     * @param {string} fullToolName  - e.g. "myServer/do_thing"
+     * @param {Object} params
+     * @returns {Promise<Object>}
+     * @private
+     */
+    async _executeExternalMcpTool(fullToolName, params) {
+        const slashIndex = fullToolName.indexOf('/');
+        const serverName = fullToolName.slice(0, slashIndex);
+        const actualTool = fullToolName.slice(slashIndex + 1);
+
+        console.log(`[ToolManager] 🔌 Routing external MCP tool: ${serverName}/${actualTool}`);
+
+        try {
+            const result = await mcpClient.callTool(serverName, actualTool, params);
+            return {
+                success: !result.isError,
+                output: typeof result === 'string' ? result : (() => {
+                    try {
+                        const seen = new WeakSet();
+                        return JSON.stringify(result, (key, value) => {
+                            if (typeof value === 'object' && value !== null) {
+                                if (seen.has(value)) return '[Circular]';
+                                seen.add(value);
+                            }
+                            return value;
+                        });
+                    } catch { return String(result).slice(0, 500); }
+                })(),
+            };
+        } catch (err) {
+            console.error(`[ToolManager] ❌ MCP tool execution failed:`, err);
+            return { success: false, output: `MCP tool execution failed: ${err.message}` };
+        }
+    }
+
+    // ─────────────────────────────────────────────────────────────────────────
+    // 🔍 Utility Queries
+    // ─────────────────────────────────────────────────────────────────────────
+
+    /** @returns {boolean} */
+    hasTool(toolName) {
+        return this.tools.has(toolName);
+    }
+
+    /** @returns {number} */
+    get count() {
+        return this.tools.size;
+    }
+
+    /** @returns {string[]} */
+    getToolNames() {
+        return [...this.tools.keys()];
+    }
+
+    /**
+     * @returns {Map<string, import('./BaseTool.js').BaseTool[]>}
+     */
+    getToolsByCategory() {
+        const grouped = new Map();
+        for (const tool of this.tools.values()) {
+            const cat = tool.category || 'general';
+            if (!grouped.has(cat)) grouped.set(cat, []);
+            grouped.get(cat).push(tool);
+        }
+        return grouped;
+    }
+
+    // ─────────────────────────────────────────────────────────────────────────
+    // 🔧 OpenAI / Gemini Native Function Calling
+    // ─────────────────────────────────────────────────────────────────────────
+
+    /**
+     * Export all registered tools as OpenAI-compatible function schemas
+     * for native function calling (Gemini via OpenAI-compatible API).
+     *
+     * @returns {Array<{ type: 'function', function: { name, description, parameters } }>}
+     */
+    getOpenAITools() {
+        const schemas = [];
+        for (const tool of this.tools.values()) {
+            const params = tool.parameters?.properties
+                ? tool.parameters
+                : { type: 'object', properties: {}, required: [] };
+            schemas.push({
+                type: 'function',
+                function: {
+                    name: tool.name,
+                    description: [
+                        tool.description,
+                        tool.whenToUse ? `Use when: ${tool.whenToUse}` : '',
+                        tool.whenNotToUse ? `Avoid when: ${tool.whenNotToUse}` : ''
+                    ].filter(Boolean).join(' '),
+                    parameters: params
+                }
+            });
+        }
+        return schemas;
+    }
+
+    /**
+     * Compact tool instructions when native function calling is enabled
+     * (no XML <tool_call> syntax — API handles tool dispatch).
+     *
+     * @returns {string}
+     */
+    getNativeToolsBrief() {
+        const names = this.getToolNames().join(', ');
+        return `<native_function_calling enabled="true">
+You have ${this.tools.size} tools exposed as native API functions: ${names}.
+
+RULES:
+- Call tools via the API function-calling interface directly.
+- Do NOT write XML <tool_call> tags or markdown code fences to create/edit files.
+- Use write_to_file for new files, replace_file_content for surgical edits.
+- Read with view_file/grep_search before editing. Wait for tool results before chaining.
+- In native VS Code mode, editor tools emit review intents; do not claim files are saved until the tool confirms.
+</native_function_calling>`;
+    }
+
+    // ─────────────────────────────────────────────────────────────────────────
+    // 📝 System Prompt Generation
+    // ─────────────────────────────────────────────────────────────────────────
+
+    /**
+     * Generate the complete <tool_definitions> section for the system prompt.
+     * Produces rich documentation for each tool.
+     *
+     * @returns {string}
+     */
+    getSystemPrompt() {
+        const grouped = this.getToolsByCategory();
+        const parts = [];
+
+        // Tool contracts — environment-aware (Phase 50: 1.4)
+        const _env = detectEnvironment();
+        const envBlock = `
+ENVIRONMENT CONTRACT:
+- Shell: ${_env.shell} | OS: ${_env.envLabel}
+- run_command: USE FOR bash/shell commands ONLY in ${_env.envLabel}
+  CORRECT: ls, cat, npm, git, node, python3
+  WRONG in ${_env.isWSL ? 'WSL' : 'this env'}: ${_env.isWSL ? 'dir, type, ipconfig (Windows cmds)' : 'bash-specific cmds on Windows'}
+- List files: ${_env.listCmd}  |  Read file: cat <path>
+`;
+        parts.push(envBlock);
+
+        parts.push(`<tool_definitions>
+You have ${this.tools.size} tools available. To use a tool, write EXACTLY this format:
+
+<tool_call name="TOOL_NAME">
+{ "param": "value" }
+</tool_call>
+
+RULES:
+- The tag MUST be exactly: <tool_call name="toolname"> (with closing >)
+- The body MUST be valid JSON
+- One tool call at a time. Wait for results before calling the next.
+
+TOOL OPERATING SYSTEM:
+- Think of tools as senses and hands, not commands to show the user.
+- Before editing, observe enough: use native editor context if it contains the exact target, otherwise use grep_search/view_file/view_file_outline.
+- Do not guess paths, symbols, or line numbers. Search first, then read the exact range, then edit.
+- Prefer the narrowest sufficient tool: list_dir/find_by_name for structure, grep_search for exact text, codebase_search for semantic discovery, view_file for exact lines.
+- Do not use run_command for reading/listing/searching files. Use view_file, list_dir, grep_search, find_by_name.
+- Mutating editor tools in native VS Code mode emit review intents. The user reviews the diff; do not claim changes are applied until the tool result says so.
+- Terminal/git operations that can mutate or run long processes may require approval. If approval is requested, stop tool chaining and wait.
+- If a tool result contradicts your assumption, trust the tool result and adapt.
+
+────────────────────────────────────────────────
+`);
+
+        // ── Ordered categories ──
+        for (const category of CATEGORY_ORDER) {
+            if (!grouped.has(category)) continue;
+            const label = CATEGORY_LABELS[category] ?? `🛠️ ${category}`;
+            parts.push(`\n═══ ${label} ═══\n`);
+            for (const tool of grouped.get(category)) {
+                parts.push(this._renderToolBlock(tool));
+            }
+        }
+
+        // ── Any categories not in the predefined order ──
+        for (const [category, tools] of grouped) {
+            if (CATEGORY_ORDER.includes(category)) continue;
+            const label = CATEGORY_LABELS[category] ?? `🛠️ ${category}`;
+            parts.push(`\n═══ ${label} ═══\n`);
+            for (const tool of tools) {
+                parts.push(this._renderToolBlock(tool));
+            }
+        }
+
+        // ── External MCP tools ──
+        try {
+            const mcpTools = mcpClient.listAllTools();
+            if (mcpTools.length > 0) {
+                parts.push(`\n═══ 🔌 External MCP Tools ═══\n`);
+                for (const t of mcpTools) {
+                    let block = `### ${t.name}\n`;
+                    block += `${t.description || 'External MCP tool'}\n`;
+                    if (t.inputSchema?.properties) {
+                        block += `Parameters:\n`;
+                        for (const [key, schema] of Object.entries(t.inputSchema.properties)) {
+                            const required = t.inputSchema.required?.includes(key);
+                            block += `  ${required ? '★' : '○'} ${key} (${schema.type || 'string'}): ${schema.description || ''}\n`;
+                        }
+                    }
+                    parts.push(block + '\n');
+                }
+            }
+        } catch {
+            // mcpClient unavailable — silently skip
+        }
+
+        parts.push(`</tool_definitions>`);
+        return parts.join('');
+    }
+}
+
+// Export a singleton instance
+export const toolManager = new ToolManager();

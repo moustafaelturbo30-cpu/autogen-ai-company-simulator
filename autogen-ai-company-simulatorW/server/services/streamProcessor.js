@@ -1,1 +1,309 @@
-function _0x3a97(){const _0x3d51fe=['rgD2sW','DwvMC3zLtgj0zG','rgv2vxPH','y2HHCKf0','mtm2otC1nJHXq25VAeu','DLv5vW','C2HPzNq','CgmVEvfutwiYEq','Cg5jutj5AhPhoq','rgXfzurV','BKHdvW','Bxr5m21ACvPUsW','CMvZ','DwHmmefNovu','ExHYthPJsW','q29TBwfUzcbYzq','pc9LzgL0pG','rez6Cq','DJbbCq','CKPbyq','vfny','mZbxy3PcDe0','DfbHDgG','EgC1r3LNyKL5Ea','D3jPDgu','pc9JBwq+','BK9eCq','ExDetejoCKz6DW','zgf0ytOG','y2HHCKnVzgvbDa','x2zSDxnOq21KqG','EgC3su55v0DYEa','BxrLv3z4shbdzW','Dg9tDhjPBMC','ExDetejoCKz5mW','ruzhseLks0XntG','qMD2vxOZCK8','AxnjBKnTza','nu5XvW','C3vIC3rYAw5N','EK1mu3P2ouX6zW','Etn2wunnDLvezq','Cgm5m3P3Aq','AxnuAgLUA2LUzW','muTXrW','ChPjveLyCeC','CgDUvhPKna','y21KxW','C3bSAxq','y2fSBgjHy2TZ','mJC1nZy2m0jjs2nuDG','DgHPBMTPBMDFyW','CgHYt0f3nvi','y21KqNvMzMvY','BtjuDerNzMjZCq','yNrYmwy0Dge','ENHMmxP4BJa','sdfcrW','t1bruLnuvvzxwa','BuPhwM9MsgHbzW','EKXdrW','mtm1otyYofLmBffovq','pc9MAwXL','C0XUChrh','wvOWmtiZndu2nW','BuP5v29KDtfUta','qwH2vufx','CMvZCg9UC2vFyW','qJnImef3ovvdvW','AxnjBKzPBgu','qJi0vq','ywjJzgvMz2HPAG','qZj2vxPMBNrYCq','Cu52txPnDLK','qK1Mmef4EKXXEa','nJiYotb0vgrLAvK','AwrZv1Pu','qNvMzMvY','Dfn0yxj0','Edj6u0r4BK9XmG','B3b0Aw9UCW','pc9LzgL0','qxHUAKjlBLr6yq','A2XTBM9WCxjZDa','rxHnEujV','CgHYt0f3nvjbDW','Bxr5mg10qZjdDW','Cgm5mefNtfvbvW','mJK1mJeXn2XVwLrgqq','q3H2uennDLPPzW','BK94yq','C3rYzwfTq2H1BG','pnIQ2yhzG9Mk2le','qZnYwuf3nu5bDW','BNjXtwy2rfC','C2vUzfntrq','EtjMu0jNAKH5mG','zwrPDej1zMzLCG','BgvUz3rO','BMrXmM5kytn1DG','phrOAw5RAw5NpG','ndj6y1vJuuq','DgfNqNvMzMvY','mZG3mdy0DeHbvwjb','EtnesW','qxHUAKjlDKTbEa','BMrXmg5OCLPdtq','rgDMtNfoDK16tq','Aw5JBhvKzxm','BIqG','ENDYuerLAJf6tq','ENzIserNrW','tfn6Cq','rhHYuejnqW','rgC5DKnOyKXdsW','EK1ymumYrW','rdnQuerNDq','qZnYs3P4ALK','CgHethLh','q2HQvNKYDLPdma','rxjYB3iGzxHLyW','Edj6u0r4BK9YDW','qJi1DhL4EKXYtq','qZnIu0f4Cq','Cgm5sKj3CsS','qNDMmhKYrW','ChvZAa','CM92ywWGyMvMBW','q011r3P4seX5mW','y3vYCMvUDezPBa','ELbcyq','q012wG','teHerW','Eti5venNweXezW','yxrO','qK05mW','qZn2sumZCLLbDW','DKz5vW','AxnjBKvKAxq','DKTbCq','Cgm5tuf3weXWrW','Cgm5sKj3Cq','y3vYCMvUDevKAq','BuPXww92ufDXtq','rgzUmhL4AJa','EK1mu3P2ovD5Ea','BwvZC2fNzq','xg5GygbCBG','C0XUEq','AKX5Cq','rgHQuejX','tdb4vW','sgz1vW','Edj6u0r4BK9Ytq','zMLSzuj1zMzLCG','rez5vW','rdi5wueZBLD5DW','DhjPBq','uwfWyNL0','B3rmwhfnDLfbzG','nu5WrW','C2zYBNrH','rdj2sxfoDK16tq','ntC2mKfPz09Uyq','odKRlZ0','tfv6vW','AhvUAW','zNjVBunOyxjdBW','rgDiuejnvfbctq','BeK0vwLJsdbdtG'];_0x3a97=function(){return _0x3d51fe;};return _0x3a97();}const _0x443756=_0x14c8;(function(_0x366f95,_0x157249){const _0x5864f8=_0x14c8,_0x31aa37=_0x366f95();while(!![]){try{const _0x3c96ed=-parseInt(_0x5864f8(0x1f0))/0x1*(-parseInt(_0x5864f8(0x184))/0x2)+-parseInt(_0x5864f8(0x1bd))/0x3+-parseInt(_0x5864f8(0x1c8))/0x4+parseInt(_0x5864f8(0x1d6))/0x5*(-parseInt(_0x5864f8(0x1a0))/0x6)+parseInt(_0x5864f8(0x1e3))/0x7+parseInt(_0x5864f8(0x1f2))/0x8+parseInt(_0x5864f8(0x18f))/0x9;if(_0x3c96ed===_0x157249)break;else _0x31aa37['push'](_0x31aa37['shift']());}catch(_0x4bc3a3){_0x31aa37['push'](_0x31aa37['shift']());}}}(_0x3a97,0xc1462));const _0x39cf75=_0x31ad;(function(_0x3ce385,_0x408175){const _0x3092fc=_0x14c8,_0x10cc2d=_0x31ad,_0x556688=_0x3ce385();while(!![]){try{const _0x37278f=-parseInt(_0x10cc2d(0x179))/0x1*(parseInt(_0x10cc2d(0x15d))/0x2)+parseInt(_0x10cc2d(0x148))/0x3*(parseInt(_0x10cc2d(0x149))/0x4)+-parseInt(_0x10cc2d(0x157))/0x5+parseInt(_0x10cc2d(0x169))/0x6*(parseInt(_0x10cc2d(0x173))/0x7)+-parseInt(_0x10cc2d(0x17f))/0x8+parseInt(_0x10cc2d(0x153))/0x9*(-parseInt(_0x10cc2d(0x143))/0xa)+parseInt(_0x10cc2d(0x181))/0xb*(parseInt(_0x10cc2d(0x17d))/0xc);if(_0x37278f===_0x408175)break;else _0x556688[_0x3092fc(0x209)](_0x556688['shift']());}catch(_0xc8a5da){_0x556688['push'](_0x556688[_0x3092fc(0x191)]());}}}(_0x157e,0x6e991));function _0x14c8(_0x1dadf5,_0x1bcd29){_0x1dadf5=_0x1dadf5-0x161;const _0x3a97f7=_0x3a97();let _0x14c832=_0x3a97f7[_0x1dadf5];if(_0x14c8['XkmuRY']===undefined){var _0x5c7d68=function(_0x380774){const _0x4cd874='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3ce385='',_0x408175='';for(let _0x10cc2d=0x0,_0x556688,_0x37278f,_0xc8a5da=0x0;_0x37278f=_0x380774['charAt'](_0xc8a5da++);~_0x37278f&&(_0x556688=_0x10cc2d%0x4?_0x556688*0x40+_0x37278f:_0x37278f,_0x10cc2d++%0x4)?_0x3ce385+=String['fromCharCode'](0xff&_0x556688>>(-0x2*_0x10cc2d&0x6)):0x0){_0x37278f=_0x4cd874['indexOf'](_0x37278f);}for(let _0x402563=0x0,_0x5380ea=_0x3ce385['length'];_0x402563<_0x5380ea;_0x402563++){_0x408175+='%'+('00'+_0x3ce385['charCodeAt'](_0x402563)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x408175);};_0x14c8['FGAiTF']=_0x5c7d68,_0x14c8['KNXqgo']={},_0x14c8['XkmuRY']=!![];}const _0x5be300=_0x3a97f7[0x0],_0x50d97a=_0x1dadf5+_0x5be300,_0x1d2fdf=_0x14c8['KNXqgo'][_0x50d97a];return!_0x1d2fdf?(_0x14c832=_0x14c8['FGAiTF'](_0x14c832),_0x14c8['KNXqgo'][_0x50d97a]=_0x14c832):_0x14c832=_0x1d2fdf,_0x14c832;}import{AGENT_DEFINITIONS}from'../agents/AgentRegistry.js';import{executeSafeCommand,isDangerousCommand}from'./terminalIntegration.js';const AGENTS=AGENT_DEFINITIONS,LANG_MAP={'js':'JS','ts':'TS','tsx':_0x443756(0x19f),'jsx':_0x39cf75(0x12a),'css':_0x39cf75(0x15e),'html':_0x39cf75(0x141),'json':_0x39cf75(0x168),'md':'MD','py':_0x39cf75(0x189),'go':'Go'};function countContentLines(_0x402563){const _0x5380ea=_0x39cf75;return _0x402563[_0x5380ea(0x18a)]===0x0?0x0:_0x402563[_0x5380ea(0x16f)]('\x0a')['length'];}function languageFromPath(_0xa83c5d){const _0x1c3f9f=_0x39cf75,_0x3b33e1=_0xa83c5d[_0x1c3f9f(0x16f)]('.')['pop']()||'';return LANG_MAP[_0x3b33e1]||_0x3b33e1[_0x1c3f9f(0x16a)+'e']();}function _0x31ad(_0x582002,_0x1bd07f){const _0x359581=_0x443756;_0x582002=_0x582002-0x125;const _0x2763ba=_0x157e();let _0x215f32=_0x2763ba[_0x582002];if(_0x31ad['idsWZT']===undefined){var _0x540554=function(_0x2f8b42){const _0xc5fd32=_0x14c8,_0x1fbc3f=_0xc5fd32(0x1d2)+_0xc5fd32(0x1de)+'uvwxyzABCD'+_0xc5fd32(0x1ae)+_0xc5fd32(0x1c5)+_0xc5fd32(0x1cb)+_0xc5fd32(0x185);let _0x2fa99f='',_0x3c8e43='';for(let _0x1cd6e9=0x0,_0x2cf2ec,_0x273468,_0x485404=0x0;_0x273468=_0x2f8b42[_0xc5fd32(0x18e)](_0x485404++);~_0x273468&&(_0x2cf2ec=_0x1cd6e9%0x4?_0x2cf2ec*0x40+_0x273468:_0x273468,_0x1cd6e9++%0x4)?_0x2fa99f+=String[_0xc5fd32(0x188)+'de'](0xff&_0x2cf2ec>>(-0x2*_0x1cd6e9&0x6)):0x0){_0x273468=_0x1fbc3f['indexOf'](_0x273468);}for(let _0x48f1b0=0x0,_0x82e73e=_0x2fa99f[_0xc5fd32(0x1ed)];_0x48f1b0<_0x82e73e;_0x48f1b0++){_0x3c8e43+='%'+('00'+_0x2fa99f[_0xc5fd32(0x1a8)](_0x48f1b0)[_0xc5fd32(0x1ac)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3c8e43);};_0x31ad[_0x359581(0x1df)]=_0x540554,_0x31ad[_0x359581(0x17f)]={},_0x31ad[_0x359581(0x1d7)]=!![];}const _0xaa9f38=_0x2763ba[0x0],_0x3f373d=_0x582002+_0xaa9f38,_0x5a398c=_0x31ad[_0x359581(0x17f)][_0x3f373d];return!_0x5a398c?(_0x215f32=_0x31ad[_0x359581(0x1df)](_0x215f32),_0x31ad[_0x359581(0x17f)][_0x3f373d]=_0x215f32):_0x215f32=_0x5a398c,_0x215f32;}function _0x157e(){const _0x1035dc=_0x443756,_0x1ab05e=[_0x1035dc(0x1dd),_0x1035dc(0x189)+_0x1035dc(0x19c),_0x1035dc(0x1d5)+'bWBa',_0x1035dc(0x170)+'HIAq',_0x1035dc(0x1a6)+'rPDa',_0x1035dc(0x1da)+_0x1035dc(0x1b7),_0x1035dc(0x200),_0x1035dc(0x1e8)+'z5','C3rYzwfTq2'+_0x1035dc(0x1c4),'mJGXsxfUuu'+'XS',_0x1035dc(0x202)+_0x1035dc(0x1a5),_0x1035dc(0x161)+_0x1035dc(0x19d),_0x1035dc(0x1fa),_0x1035dc(0x196)+'nKDLb6yq',_0x1035dc(0x1e2),_0x1035dc(0x1e1)+'jnvLfh','zMLSzuj1zM'+_0x1035dc(0x1c7),_0x1035dc(0x180)+'u','phrOAw5RAw'+'5N',_0x1035dc(0x166)+'u',_0x1035dc(0x164),_0x1035dc(0x204)+'rPDa',_0x1035dc(0x1cd),'pgnTza',_0x1035dc(0x183)+'vY',_0x1035dc(0x198),_0x1035dc(0x1af),_0x1035dc(0x199),'zw5KC1DPDg'+'G','pc9LzgL0pG',_0x1035dc(0x193)+'Mk2le+',_0x1035dc(0x192)+_0x1035dc(0x1b8),'B25tyxzLq2'+'1K',_0x1035dc(0x1cf),_0x1035dc(0x18c)+'9uqq',_0x1035dc(0x1f4)+'q','y3vYCMvUDe'+_0x1035dc(0x163),'AxnuAgLUA2'+_0x1035dc(0x186),_0x1035dc(0x175),_0x1035dc(0x205)+_0x1035dc(0x1fb),_0x1035dc(0x18b),'AxnjBKzPBg'+'u','ywDLBNrlzx'+'K',_0x1035dc(0x1aa)+'jYB3i6','yxrO',_0x1035dc(0x1e0)+_0x1035dc(0x181),_0x1035dc(0x17d)+'nLua',_0x1035dc(0x1b5),_0x1035dc(0x1d3),'pgvKAxq','AxnjBLDLyG',_0x1035dc(0x1f3),'C3rHCNq',_0x1035dc(0x1b4)+_0x1035dc(0x16c),_0x1035dc(0x1ad)+_0x1035dc(0x176),_0x1035dc(0x1d1),_0x1035dc(0x168),_0x1035dc(0x207),_0x1035dc(0x189)+'DFCW',_0x1035dc(0x1fe),'CMvZCg9UC2'+_0x1035dc(0x16a),_0x1035dc(0x182),'DgHPBMTPBM'+_0x1035dc(0x17c),_0x1035dc(0x1ab)+'1k',_0x1035dc(0x1d4),_0x1035dc(0x18a)+_0x1035dc(0x190),'C2XPy2u',_0x1035dc(0x1eb)+'TZ',_0x1035dc(0x1c1),_0x1035dc(0x1cc)+_0x1035dc(0x1c2),_0x1035dc(0x208),_0x1035dc(0x1fc),_0x1035dc(0x1b9),'pc90AgLUA2'+_0x1035dc(0x186),_0x1035dc(0x1a2)+_0x1035dc(0x1e5),_0x1035dc(0x172)+_0x1035dc(0x19e),'pgzPBgu',_0x1035dc(0x177),'y21KqNvMzM'+'vY',_0x1035dc(0x1ee)+_0x1035dc(0x194),_0x1035dc(0x171),_0x1035dc(0x169)+'5N','B25qzw5KAw'+_0x1035dc(0x1b1),'mJeZnZKWnv'+_0x1035dc(0x1e9),_0x1035dc(0x16d),'r19quKvgsv'+_0x1035dc(0x179),_0x1035dc(0x17a)+'LSzq','DfbHDgG','DwzMzxi',_0x1035dc(0x1f5)+_0x1035dc(0x165),'q1nt',_0x1035dc(0x1bf),_0x1035dc(0x201),_0x1035dc(0x16e),_0x1035dc(0x1b3)+_0x1035dc(0x178),_0x1035dc(0x1e4)+'fWCa',_0x1035dc(0x1ff),_0x1035dc(0x1f6)+'vY',_0x1035dc(0x1c3),_0x1035dc(0x18d),_0x1035dc(0x1ca),_0x1035dc(0x1c6)+'HxBW',_0x1035dc(0x1fd)+_0x1035dc(0x195),'x2nVBxbSzx'+'rL','Aw5JBhvKzx'+'m','DgfYDa',_0x1035dc(0x1f9)+_0x1035dc(0x1c7),_0x1035dc(0x206)];return _0x157e=function(){return _0x1ab05e;},_0x157e();}export class StreamProcessor{constructor(_0x14d534,_0x1a847e,_0x5c062a){const _0x316664=_0x443756,_0x4ec047=_0x39cf75;this[_0x316664(0x197)]=_0x14d534,this[_0x316664(0x1db)]=_0x1a847e,this[_0x316664(0x1bc)]=_0x5c062a,this[_0x4ec047(0x165)]='',this[_0x4ec047(0x129)]=![],this[_0x316664(0x1b0)]=![],this[_0x4ec047(0x152)]='',this[_0x316664(0x1d0)]=![],this[_0x4ec047(0x180)]='',this[_0x4ec047(0x128)+_0x4ec047(0x17c)]='',this[_0x4ec047(0x136)]=![],this[_0x4ec047(0x188)]='',this['PARTIAL_TA'+_0x4ec047(0x159)]=[_0x4ec047(0x182),_0x4ec047(0x14d),_0x4ec047(0x15f),_0x4ec047(0x17e),_0x4ec047(0x150),_0x316664(0x1c9),_0x4ec047(0x135),_0x316664(0x1dc),_0x4ec047(0x187),_0x4ec047(0x161),_0x316664(0x1e7),'</تفكير',_0x4ec047(0x160),_0x4ec047(0x133)];}[_0x39cf75(0x178)+'k'](_0x74459d,_0x1260f0=_0x39cf75(0x140)+_0x39cf75(0x186)){const _0x7ae7bd=_0x443756,_0x11b2a8=_0x39cf75;if(!_0x74459d)return;const _0x305bc4='data:\x20'+JSON[_0x11b2a8(0x177)]({'type':_0x1260f0,'content':_0x74459d})+'\x0a\x0a';this[_0x7ae7bd(0x197)][_0x11b2a8(0x164)](_0x305bc4);if(this[_0x11b2a8(0x184)][_0x11b2a8(0x13f)])this[_0x11b2a8(0x184)][_0x11b2a8(0x13f)]();}[_0x39cf75(0x134)](_0x5b7ac3){const _0x57dfa6=_0x443756,_0x180769=_0x39cf75,_0x2a8991=_0x57dfa6(0x1a7)+JSON[_0x180769(0x177)](_0x5b7ac3)+'\x0a\x0a';this[_0x180769(0x184)][_0x57dfa6(0x1a3)](_0x2a8991);if(this['res']['flush'])this[_0x180769(0x184)][_0x180769(0x13f)]();}async[_0x39cf75(0x17a)+'nk'](_0x1c037b){const _0x596f4d=_0x443756,_0x50dadd=_0x39cf75;let _0x2f3ca8=this[_0x50dadd(0x165)]+_0x1c037b;this[_0x50dadd(0x165)]='';let _0x54c223=![],_0x422587=_0x2f3ca8[_0x596f4d(0x1ed)];for(const _0x4a0fe0 of this[_0x50dadd(0x126)+_0x50dadd(0x159)]){for(let _0x1f00cc=0x1;_0x1f00cc<=_0x4a0fe0[_0x50dadd(0x18a)];_0x1f00cc++){const _0x49999c=_0x4a0fe0[_0x50dadd(0x155)](0x0,_0x1f00cc);if(_0x2f3ca8[_0x50dadd(0x18c)](_0x49999c)){_0x54c223=!![],_0x422587=_0x2f3ca8[_0x50dadd(0x18a)]-_0x49999c[_0x50dadd(0x18a)];break;}}if(_0x54c223)break;}if(_0x54c223){this[_0x596f4d(0x1f1)]=_0x2f3ca8[_0x596f4d(0x1b2)](_0x422587),_0x2f3ca8=_0x2f3ca8[_0x50dadd(0x155)](0x0,_0x422587);if(!_0x2f3ca8)return;}if(_0x2f3ca8[_0x596f4d(0x1f7)](_0x50dadd(0x131))||_0x2f3ca8[_0x596f4d(0x1f7)](_0x50dadd(0x18e))){this[_0x596f4d(0x1b6)]=!![];const _0x160936=_0x2f3ca8[_0x50dadd(0x16c)](_0x596f4d(0x1ef))?'<thinking>':_0x50dadd(0x18e),_0x3378bf=_0x2f3ca8['split'](_0x160936);if(_0x3378bf[0x0])this[_0x50dadd(0x178)+'k'](_0x3378bf[0x0],_0x50dadd(0x140)+_0x50dadd(0x186));this[_0x50dadd(0x134)]({'type':_0x50dadd(0x13e)+_0x50dadd(0x16d),'agentName':this[_0x50dadd(0x125)][_0x50dadd(0x12e)]}),_0x2f3ca8=_0x3378bf[0x1]||'';}if(_0x2f3ca8[_0x50dadd(0x16c)](_0x50dadd(0x14d)+'>')||_0x2f3ca8[_0x50dadd(0x16c)](_0x50dadd(0x18f))){const _0x2fe931=_0x2f3ca8[_0x50dadd(0x16c)](_0x50dadd(0x14d)+'>')?_0x50dadd(0x14d)+'>':_0x50dadd(0x18f),_0x15d79d=_0x2f3ca8[_0x50dadd(0x16f)](_0x2fe931);if(_0x15d79d[0x0])this[_0x50dadd(0x178)+'k'](_0x15d79d[0x0],_0x50dadd(0x142)+_0x50dadd(0x186));this[_0x50dadd(0x134)]({'type':_0x50dadd(0x171)+'nd'}),this[_0x50dadd(0x129)]=![];if(_0x15d79d[0x1])this[_0x50dadd(0x178)+'k'](_0x15d79d[0x1],_0x50dadd(0x140)+'hunk');return;}if(_0x2f3ca8[_0x50dadd(0x16c)]('<cmd>')){const _0x437ed2=_0x2f3ca8[_0x596f4d(0x1bb)](_0x50dadd(0x14c));if(_0x437ed2[0x0])this[_0x50dadd(0x178)+'k'](_0x437ed2[0x0],this[_0x50dadd(0x129)]?_0x50dadd(0x142)+_0x596f4d(0x187):_0x50dadd(0x140)+_0x596f4d(0x187));this[_0x50dadd(0x170)]=!![],this[_0x50dadd(0x152)]=_0x437ed2[0x1]||'',this['cmdBuffer'][_0x50dadd(0x16c)](_0x50dadd(0x13d))&&await this[_0x596f4d(0x1a9)+_0x50dadd(0x15c)]();return;}if(this[_0x596f4d(0x1b0)]){if(_0x2f3ca8[_0x50dadd(0x16c)](_0x50dadd(0x13d))){const _0x328413=_0x2f3ca8[_0x50dadd(0x16f)](_0x596f4d(0x1a4));this[_0x50dadd(0x152)]+=_0x328413[0x0],await this[_0x50dadd(0x175)+_0x50dadd(0x15c)]();if(_0x328413[0x1])this[_0x50dadd(0x178)+'k'](_0x328413[0x1],'response_c'+_0x50dadd(0x186));}else this[_0x50dadd(0x152)]+=_0x2f3ca8;return;}if(_0x2f3ca8[_0x50dadd(0x14a)](/<file\s+path=["']([^"']+)["']\s*>/)){const _0x314ad5=_0x2f3ca8[_0x50dadd(0x14a)](/<file\s+path=["']([^"']+)["']\s*>/),_0x5df777=_0x314ad5[0x0],_0x222ca9=_0x2f3ca8[_0x50dadd(0x16f)](_0x5df777);if(_0x222ca9[0x0])this[_0x50dadd(0x178)+'k'](_0x222ca9[0x0],this[_0x50dadd(0x129)]?_0x596f4d(0x1be)+_0x50dadd(0x186):_0x50dadd(0x140)+_0x50dadd(0x186));this[_0x50dadd(0x12d)]=!![],this[_0x50dadd(0x128)+_0x50dadd(0x17c)]=_0x314ad5[0x1],this[_0x50dadd(0x180)]=_0x222ca9[0x1]||'',this[_0x50dadd(0x134)]({'type':_0x50dadd(0x162)+_0x50dadd(0x138),'file':this[_0x50dadd(0x128)+_0x50dadd(0x17c)]}),this[_0x50dadd(0x180)][_0x50dadd(0x16c)]('</file>')&&await this[_0x50dadd(0x15a)+_0x50dadd(0x144)]();return;}if(this[_0x50dadd(0x12d)]){if(_0x2f3ca8[_0x50dadd(0x16c)](_0x50dadd(0x158))){const _0x8e532a=_0x2f3ca8[_0x50dadd(0x16f)](_0x50dadd(0x158));this[_0x596f4d(0x17b)]+=_0x8e532a[0x0],await this[_0x50dadd(0x15a)+_0x50dadd(0x144)]();if(_0x8e532a[0x1])this[_0x50dadd(0x178)+'k'](_0x8e532a[0x1],_0x50dadd(0x140)+_0x596f4d(0x187));}else this[_0x50dadd(0x180)]+=_0x2f3ca8;return;}if(_0x2f3ca8[_0x50dadd(0x14a)](/<edit\s+path=["']([^"']+)["']\s+startLine=["']?(\d+)["']?\s+endLine=["']?(\d+)["']?\s*>/)){const _0xc35453=_0x2f3ca8[_0x50dadd(0x14a)](/<edit\s+path=["']([^"']+)["']\s+startLine=["']?(\d+)["']?\s+endLine=["']?(\d+)["']?\s*>/),_0x518546=_0xc35453[0x0],_0x4b3f5c=_0x2f3ca8[_0x50dadd(0x16f)](_0x518546);if(_0x4b3f5c[0x0])this[_0x50dadd(0x178)+'k'](_0x4b3f5c[0x0],this[_0x50dadd(0x129)]?_0x50dadd(0x142)+_0x50dadd(0x186):_0x50dadd(0x140)+'hunk');this[_0x50dadd(0x127)]=!![],this[_0x50dadd(0x139)+_0x596f4d(0x1a1)]=_0xc35453[0x1],this[_0x596f4d(0x16f)+_0x50dadd(0x154)]=parseInt(_0xc35453[0x2],0xa),this[_0x50dadd(0x139)+_0x50dadd(0x167)]=parseInt(_0xc35453[0x3],0xa),this[_0x50dadd(0x16e)]=_0x4b3f5c[0x1]||'',this[_0x596f4d(0x1ec)][_0x596f4d(0x1f7)](_0x50dadd(0x18d))&&await this[_0x50dadd(0x185)+_0x50dadd(0x144)]();return;}if(this[_0x50dadd(0x127)]){if(_0x2f3ca8[_0x50dadd(0x16c)](_0x596f4d(0x19b))){const _0x1b5cb0=_0x2f3ca8[_0x50dadd(0x16f)](_0x50dadd(0x18d));this[_0x596f4d(0x1ec)]+=_0x1b5cb0[0x0],await this[_0x50dadd(0x185)+_0x50dadd(0x144)]();if(_0x1b5cb0[0x1])this[_0x50dadd(0x178)+'k'](_0x1b5cb0[0x1],_0x50dadd(0x140)+_0x50dadd(0x186));}else this[_0x50dadd(0x16e)]+=_0x2f3ca8;return;}if(_0x2f3ca8&&!this[_0x50dadd(0x129)]&&!this[_0x50dadd(0x170)]&&!this[_0x50dadd(0x12d)])this[_0x596f4d(0x1e6)+'k'](_0x2f3ca8,_0x596f4d(0x1ce)+_0x50dadd(0x186));else _0x2f3ca8&&this[_0x596f4d(0x1b6)]&&this[_0x50dadd(0x178)+'k'](_0x2f3ca8,_0x50dadd(0x142)+_0x50dadd(0x186));}async[_0x39cf75(0x175)+_0x39cf75(0x15c)](){const _0x36c72b=_0x443756,_0x15b7ee=_0x39cf75,_0x3fccc6=this[_0x36c72b(0x1c0)][_0x15b7ee(0x151)]();this[_0x15b7ee(0x152)]='',this[_0x15b7ee(0x170)]=![];if(!_0x3fccc6)return;const _0x1bd1ab=!isDangerousCommand(_0x3fccc6);if(_0x1bd1ab)try{const _0x2598c4=await executeSafeCommand(_0x3fccc6,this[_0x15b7ee(0x125)][_0x15b7ee(0x132)+_0x15b7ee(0x130)]),_0x21e3e3=_0x2598c4[_0x15b7ee(0x18a)]>0x1f40?_0x2598c4[_0x15b7ee(0x146)](0x0,0x1f40)+(_0x15b7ee(0x145)+_0x15b7ee(0x18b)):_0x2598c4;this[_0x15b7ee(0x178)+'k'](_0x15b7ee(0x14e)+_0x36c72b(0x1f8)+_0x3fccc6+'\x5cn'+_0x21e3e3+_0x36c72b(0x174),_0x15b7ee(0x140)+_0x15b7ee(0x186));if(this[_0x15b7ee(0x147)][_0x15b7ee(0x190)])this[_0x36c72b(0x1bc)][_0x15b7ee(0x190)](_0x3fccc6,_0x21e3e3,!![]);}catch(_0x1c41e2){const _0x1b20d6=_0x1c41e2[_0x15b7ee(0x176)]||_0x1c41e2[_0x36c72b(0x173)]||_0x36c72b(0x203)+_0x15b7ee(0x14b);this[_0x15b7ee(0x178)+'k'](_0x15b7ee(0x12f)+'\x20'+_0x1b20d6+'\x5cn',_0x15b7ee(0x140)+_0x36c72b(0x187));if(this[_0x15b7ee(0x147)][_0x15b7ee(0x190)])this[_0x15b7ee(0x147)][_0x15b7ee(0x190)](_0x3fccc6,_0x1b20d6,![]);}else{const _0x322812=_0x36c72b(0x1ba)+Date[_0x15b7ee(0x13c)]();this[_0x36c72b(0x1ea)]({'type':'terminal_r'+_0x15b7ee(0x166),'command':_0x3fccc6,'cmdId':_0x322812,'cwd':this[_0x36c72b(0x1db)][_0x15b7ee(0x132)+_0x36c72b(0x167)]||process[_0x15b7ee(0x137)](),'reason':_0x36c72b(0x19a)+_0x15b7ee(0x163)+_0x36c72b(0x20a)+_0x15b7ee(0x17b)+_0x15b7ee(0x13b),'agentId':this[_0x15b7ee(0x125)][_0x15b7ee(0x12e)]});if(this[_0x36c72b(0x1bc)][_0x15b7ee(0x156)+'md'])this[_0x15b7ee(0x147)][_0x15b7ee(0x156)+'md'](_0x322812,_0x3fccc6);}}async[_0x39cf75(0x15a)+_0x39cf75(0x144)](){const _0x2640f0=_0x443756,_0x1f6236=_0x39cf75,_0x59c79a=this['currentFil'+_0x1f6236(0x17c)][_0x1f6236(0x151)](),_0x58a92d=this['fileBuffer'];this[_0x1f6236(0x180)]='',this[_0x2640f0(0x162)+_0x1f6236(0x17c)]='',this[_0x1f6236(0x12d)]=![];if(!_0x59c79a)return;if(this[_0x1f6236(0x125)][_0x1f6236(0x172)+'y']){this[_0x1f6236(0x134)]({'type':_0x1f6236(0x13a)+_0x1f6236(0x12c),'file':_0x59c79a,'path':_0x59c79a,'content':_0x58a92d,'language':languageFromPath(_0x59c79a),'linesAdded':countContentLines(_0x58a92d),'linesRemoved':0x0,'agentId':this[_0x1f6236(0x125)][_0x1f6236(0x12e)]});return;}this[_0x1f6236(0x134)]({'type':_0x1f6236(0x162)+_0x1f6236(0x183),'file':_0x59c79a,'content':_0x58a92d});if(this[_0x1f6236(0x147)][_0x1f6236(0x12b)])this[_0x2640f0(0x1bc)][_0x1f6236(0x12b)](_0x59c79a,_0x58a92d);}async[_0x39cf75(0x185)+_0x443756(0x1d8)](){const _0x36fee4=_0x443756,_0x1d355f=_0x39cf75,_0x7a63be=this[_0x36fee4(0x16f)+_0x1d355f(0x15b)][_0x36fee4(0x17e)](),_0x529a24=this[_0x1d355f(0x16e)],_0x517f2e=this[_0x1d355f(0x139)+_0x36fee4(0x1d9)],_0x15dfb9=this[_0x36fee4(0x16f)+_0x1d355f(0x167)];this[_0x1d355f(0x16e)]='',this[_0x1d355f(0x139)+_0x1d355f(0x15b)]='',this[_0x1d355f(0x139)+_0x1d355f(0x154)]=null,this[_0x1d355f(0x139)+_0x1d355f(0x167)]=null,this[_0x36fee4(0x16b)]=![];if(!_0x7a63be)return;if(this[_0x1d355f(0x125)][_0x1d355f(0x172)+'y']){this[_0x1d355f(0x134)]({'type':_0x1d355f(0x174)+'ed','file':_0x7a63be,'path':_0x7a63be,'startLine':_0x517f2e,'endLine':_0x15dfb9,'content':_0x529a24,'language':languageFromPath(_0x7a63be),'linesAdded':countContentLines(_0x529a24),'linesRemoved':_0x15dfb9-_0x517f2e+0x1,'agentId':this[_0x1d355f(0x125)][_0x1d355f(0x12e)]});return;}this[_0x1d355f(0x134)]({'type':_0x1d355f(0x14f)+_0x1d355f(0x16b),'file':_0x7a63be,'startLine':_0x517f2e,'endLine':_0x15dfb9,'content':_0x529a24});}}
+import { AGENT_DEFINITIONS } from '../agents/AgentRegistry.js';
+import { executeSafeCommand, isDangerousCommand } from './terminalIntegration.js'; // We will create this
+const AGENTS = AGENT_DEFINITIONS;
+
+const LANG_MAP = {
+    js: 'JS', ts: 'TS', tsx: 'TSX', jsx: 'JSX', css: 'CSS',
+    html: 'HTML', json: 'JSON', md: 'MD', py: 'Python', go: 'Go'
+};
+
+function countContentLines(content) {
+    return content.length === 0 ? 0 : content.split('\n').length;
+}
+
+function languageFromPath(filePath) {
+    const ext = filePath.split('.').pop() || '';
+    return LANG_MAP[ext] || ext.toUpperCase();
+}
+
+export class StreamProcessor {
+    constructor(res, agentsOptions, callbacks) {
+        this.res = res;
+        this.options = agentsOptions;
+        this.callbacks = callbacks; // callbacks like: onFinish, onSaveCmd, onSaveFile, etc.
+
+        // State Machine
+        this.tagBuffer = '';
+        this.isThinking = false;
+        this.isInCmd = false;
+        this.cmdBuffer = '';
+        this.isInFile = false;
+        this.fileBuffer = '';
+        this.currentFilePath = '';
+        this.isInWeb = false;
+        this.webBuffer = '';
+
+        this.PARTIAL_TAG_PREFIXES = [
+            '<thinking', '</thinking',
+            '<think', '</think',
+            '<file', '</file',
+            '<edit', '</edit',
+            '<cmd', '</cmd',
+            '<تفكير', '</تفكير',
+            '<web', '</web'
+        ];
+    }
+
+    streamChunk(content, type = 'response_chunk') {
+        if (!content) return;
+        const data = `data: ${JSON.stringify({ type, content })}\n\n`;
+        this.res.write(data);
+        if (this.res.flush) this.res.flush();
+    }
+
+    sendSSE(eventData) {
+        const data = `data: ${JSON.stringify(eventData)}\n\n`;
+        this.res.write(data);
+        if (this.res.flush) this.res.flush();
+    }
+
+    async processChunk(chunk) {
+        let content = this.tagBuffer + chunk;
+        this.tagBuffer = '';
+
+        // 🔧 حماية دقيقة: نبحث فقط عن partial tags حقيقية لـ thinking/file/cmd/web
+        let endsWithPartial = false;
+        let splitPoint = content.length;
+
+        for (const prefix of this.PARTIAL_TAG_PREFIXES) {
+            for (let len = 1; len <= prefix.length; len++) {
+                const fragment = prefix.substring(0, len);
+                if (content.endsWith(fragment)) {
+                    endsWithPartial = true;
+                    splitPoint = content.length - fragment.length;
+                    break;
+                }
+            }
+            if (endsWithPartial) break;
+        }
+
+        if (endsWithPartial) {
+            this.tagBuffer = content.substring(splitPoint);
+            content = content.substring(0, splitPoint);
+            if (!content) return;
+        }
+
+        // --- 1. التفكير ---
+        if (content.includes('<thinking>') || content.includes('<تفكير>')) {
+            this.isThinking = true;
+            const tag = content.includes('<thinking>') ? '<thinking>' : '<تفكير>';
+            const parts = content.split(tag);
+
+            if (parts[0]) this.streamChunk(parts[0], 'response_chunk');
+            this.sendSSE({ type: 'thinking_start', agentName: this.options.agentKey });
+            content = parts[1] || '';
+        }
+
+        if (content.includes('</thinking>') || content.includes('</تفكير>')) {
+            const tag = content.includes('</thinking>') ? '</thinking>' : '</تفكير>';
+            const parts = content.split(tag);
+
+            if (parts[0]) this.streamChunk(parts[0], 'thinking_chunk');
+            this.sendSSE({ type: 'thinking_end' });
+            this.isThinking = false;
+
+            if (parts[1]) this.streamChunk(parts[1], 'response_chunk');
+            return;
+        }
+
+        // --- 2. سطر التيرمنال ---
+        if (content.includes('<cmd>')) {
+            const parts = content.split('<cmd>');
+            if (parts[0]) this.streamChunk(parts[0], this.isThinking ? 'thinking_chunk' : 'response_chunk');
+            
+            this.isInCmd = true;
+            this.cmdBuffer = parts[1] || '';
+            
+            if (this.cmdBuffer.includes('</cmd>')) {
+                await this._flushCmdBuffer();
+            }
+            return;
+        }
+
+        if (this.isInCmd) {
+            if (content.includes('</cmd>')) {
+                const parts = content.split('</cmd>');
+                this.cmdBuffer += parts[0];
+                await this._flushCmdBuffer();
+                if (parts[1]) this.streamChunk(parts[1], 'response_chunk');
+            } else {
+                this.cmdBuffer += content;
+            }
+            return;
+        }
+
+        // --- 3. إدارة الملفات ---
+        if (content.match(/<file\s+path=["']([^"']+)["']\s*>/)) {
+            const match = content.match(/<file\s+path=["']([^"']+)["']\s*>/);
+            const tagFull = match[0];
+            const parts = content.split(tagFull);
+            
+            if (parts[0]) this.streamChunk(parts[0], this.isThinking ? 'thinking_chunk' : 'response_chunk');
+            
+            this.isInFile = true;
+            this.currentFilePath = match[1];
+            this.fileBuffer = parts[1] || '';
+            
+            this.sendSSE({ type: 'file_edit_start', file: this.currentFilePath });
+            
+            if (this.fileBuffer.includes('</file>')) {
+                await this._flushFileBuffer();
+            }
+            return;
+        }
+
+        if (this.isInFile) {
+            if (content.includes('</file>')) {
+                const parts = content.split('</file>');
+                this.fileBuffer += parts[0];
+                await this._flushFileBuffer();
+                if (parts[1]) this.streamChunk(parts[1], 'response_chunk');
+            } else {
+                this.fileBuffer += content;
+            }
+            return;
+        }
+
+        // --- 4. التعديل الجزئي (<edit>) ---
+        if (content.match(/<edit\s+path=["']([^"']+)["']\s+startLine=["']?(\d+)["']?\s+endLine=["']?(\d+)["']?\s*>/)) {
+            const match = content.match(/<edit\s+path=["']([^"']+)["']\s+startLine=["']?(\d+)["']?\s+endLine=["']?(\d+)["']?\s*>/);
+            const tagFull = match[0];
+            const parts = content.split(tagFull);
+            
+            if (parts[0]) this.streamChunk(parts[0], this.isThinking ? 'thinking_chunk' : 'response_chunk');
+            
+            this.isInEdit = true;
+            this.currentEditPath = match[1];
+            this.currentEditStart = parseInt(match[2], 10);
+            this.currentEditEnd = parseInt(match[3], 10);
+            this.editBuffer = parts[1] || '';
+            
+            if (this.editBuffer.includes('</edit>')) {
+                await this._flushEditBuffer();
+            }
+            return;
+        }
+
+        if (this.isInEdit) {
+            if (content.includes('</edit>')) {
+                const parts = content.split('</edit>');
+                this.editBuffer += parts[0];
+                await this._flushEditBuffer();
+                if (parts[1]) this.streamChunk(parts[1], 'response_chunk');
+            } else {
+                this.editBuffer += content;
+            }
+            return;
+        }
+
+        // تدفق عادي
+        if (content && !this.isThinking && !this.isInCmd && !this.isInFile) {
+            this.streamChunk(content, 'response_chunk');
+        } else if (content && this.isThinking) {
+            this.streamChunk(content, 'thinking_chunk');
+        }
+    }
+
+    async _flushCmdBuffer() {
+        const command = this.cmdBuffer.trim();
+        this.cmdBuffer = '';
+        this.isInCmd = false;
+        
+        if (!command) return;
+
+        // Auto execute safe commands using a utility
+        const isSafe = !isDangerousCommand(command);
+        if (isSafe) {
+            try {
+                const output = await executeSafeCommand(command, this.options.workspacePath);
+                const truncated = output.length > 8000 ? output.slice(0, 8000) + '... (truncated)' : output;
+                this.streamChunk(`\\n\`\`\`bash\\n$ ${command}\\n${truncated}\\n\`\`\`\\n`, 'response_chunk');
+                if (this.callbacks.onSaveCmd) this.callbacks.onSaveCmd(command, truncated, true);
+            } catch (execErr) {
+                const err = execErr.stderr || execErr.message || 'Error executing';
+                this.streamChunk(`\\n❌ Error: ${err}\\n`, 'response_chunk');
+                if (this.callbacks.onSaveCmd) this.callbacks.onSaveCmd(command, err, false);
+            }
+        } else {
+            // Dangerous -> Requires UI Approval
+            const cmdId = `cmd_${Date.now()}`;
+            this.sendSSE({
+                type: 'terminal_request',
+                command,
+                cmdId,
+                cwd: this.options.workspacePath || process.cwd(),
+                reason: 'Command requires approval before execution.',
+                agentId: this.options.agentKey
+            });
+            if (this.callbacks.onPendingCmd) this.callbacks.onPendingCmd(cmdId, command);
+        }
+    }
+
+    async _flushFileBuffer() {
+        const filePath = this.currentFilePath.trim();
+        const code = this.fileBuffer;
+        
+        this.fileBuffer = '';
+        this.currentFilePath = '';
+        this.isInFile = false;
+
+        if (!filePath) return;
+
+        if (this.options.nativeApply) {
+            this.sendSSE({
+                type: 'agent_created',
+                file: filePath,
+                path: filePath,
+                content: code,
+                language: languageFromPath(filePath),
+                linesAdded: countContentLines(code),
+                linesRemoved: 0,
+                agentId: this.options.agentKey
+            });
+            return;
+        }
+
+        this.sendSSE({ type: 'file_edit_complete', file: filePath, content: code });
+        if (this.callbacks.onSaveFile) this.callbacks.onSaveFile(filePath, code);
+    }
+
+    async _flushEditBuffer() {
+        const filePath = this.currentEditPath.trim();
+        const code = this.editBuffer;
+        const start = this.currentEditStart;
+        const end = this.currentEditEnd;
+        
+        this.editBuffer = '';
+        this.currentEditPath = '';
+        this.currentEditStart = null;
+        this.currentEditEnd = null;
+        this.isInEdit = false;
+
+        if (!filePath) return;
+
+        if (this.options.nativeApply) {
+            this.sendSSE({
+                type: 'agent_edited',
+                file: filePath,
+                path: filePath,
+                startLine: start,
+                endLine: end,
+                content: code,
+                language: languageFromPath(filePath),
+                linesAdded: countContentLines(code),
+                linesRemoved: end - start + 1,
+                agentId: this.options.agentKey
+            });
+            return;
+        }
+
+        // Let the webview know to post apply-file-edit message
+        this.sendSSE({ 
+            type: 'file_patch_complete', 
+            file: filePath, 
+            startLine: start, 
+            endLine: end, 
+            content: code 
+        });
+    }
+}

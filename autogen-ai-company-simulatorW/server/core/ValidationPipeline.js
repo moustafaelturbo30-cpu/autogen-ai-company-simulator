@@ -1,1 +1,342 @@
-const _0x3681cd=_0x408d;(function(_0x36a2cb,_0x5f4473){const _0x44f407=_0x408d,_0x1cd6cc=_0x36a2cb();while(!![]){try{const _0x3b1897=-parseInt(_0x44f407(0x10a))/0x1+-parseInt(_0x44f407(0x104))/0x2+parseInt(_0x44f407(0x103))/0x3+-parseInt(_0x44f407(0x10b))/0x4+parseInt(_0x44f407(0x11a))/0x5+parseInt(_0x44f407(0xb0))/0x6*(-parseInt(_0x44f407(0x112))/0x7)+parseInt(_0x44f407(0x13a))/0x8;if(_0x3b1897===_0x5f4473)break;else _0x1cd6cc['push'](_0x1cd6cc['shift']());}catch(_0x5adf49){_0x1cd6cc['push'](_0x1cd6cc['shift']());}}}(_0x4198,0x58b8f));const _0x224dbc=_0x1cca;(function(_0x3f0a11,_0x1ae368){const _0x3f9570=_0x408d,_0x468d6e=_0x1cca,_0x3a9bd1=_0x3f0a11();while(!![]){try{const _0xc28a0e=parseInt(_0x468d6e(0xe7))/0x1+parseInt(_0x468d6e(0xae))/0x2*(parseInt(_0x468d6e(0xce))/0x3)+-parseInt(_0x468d6e(0xbb))/0x4+-parseInt(_0x468d6e(0xda))/0x5*(-parseInt(_0x468d6e(0xa8))/0x6)+-parseInt(_0x468d6e(0xb5))/0x7*(parseInt(_0x468d6e(0x9d))/0x8)+parseInt(_0x468d6e(0xc2))/0x9+-parseInt(_0x468d6e(0xbf))/0xa;if(_0xc28a0e===_0x1ae368)break;else _0x3a9bd1[_0x3f9570(0x8b)](_0x3a9bd1['shift']());}catch(_0x354995){_0x3a9bd1[_0x3f9570(0x8b)](_0x3a9bd1[_0x3f9570(0x106)]());}}}(_0x373e,0xaaf30));import{parse as _0x1f4440}from'acorn';function _0x1cca(_0x51f9de,_0x576703){const _0x270a55=_0x408d;_0x51f9de=_0x51f9de-0x88;const _0x8616ab=_0x373e();let _0x5aefed=_0x8616ab[_0x51f9de];if(_0x1cca[_0x270a55(0xfe)]===undefined){var _0x579601=function(_0xe304d1){const _0x40a664=_0x270a55,_0x355b22=_0x40a664(0xe2)+_0x40a664(0x128)+_0x40a664(0x92)+_0x40a664(0x89)+_0x40a664(0x115)+_0x40a664(0xe9)+_0x40a664(0x125);let _0x4d83ed='',_0x21942e='';for(let _0x27dab4=0x0,_0x41ccd2,_0x70a9a7,_0x2a3dcb=0x0;_0x70a9a7=_0xe304d1[_0x40a664(0xbe)](_0x2a3dcb++);~_0x70a9a7&&(_0x41ccd2=_0x27dab4%0x4?_0x41ccd2*0x40+_0x70a9a7:_0x70a9a7,_0x27dab4++%0x4)?_0x4d83ed+=String[_0x40a664(0x88)+'de'](0xff&_0x41ccd2>>(-0x2*_0x27dab4&0x6)):0x0){_0x70a9a7=_0x355b22['indexOf'](_0x70a9a7);}for(let _0x170dd9=0x0,_0x65ee78=_0x4d83ed[_0x40a664(0xba)];_0x170dd9<_0x65ee78;_0x170dd9++){_0x21942e+='%'+('00'+_0x4d83ed[_0x40a664(0xc1)](_0x170dd9)[_0x40a664(0xe4)](0x10))[_0x40a664(0x114)](-0x2);}return decodeURIComponent(_0x21942e);};_0x1cca[_0x270a55(0xb6)]=_0x579601,_0x1cca['QFRHPZ']={},_0x1cca[_0x270a55(0xfe)]=!![];}const _0x5c65a5=_0x8616ab[0x0],_0x584386=_0x51f9de+_0x5c65a5,_0x2daffb=_0x1cca['QFRHPZ'][_0x584386];return!_0x2daffb?(_0x5aefed=_0x1cca[_0x270a55(0xb6)](_0x5aefed),_0x1cca[_0x270a55(0xb3)][_0x584386]=_0x5aefed):_0x5aefed=_0x2daffb,_0x5aefed;}function _0x373e(){const _0x5b4aad=_0x408d,_0x404ba8=[_0x5b4aad(0xb9)+_0x5b4aad(0x10f),_0x5b4aad(0x8c),_0x5b4aad(0x99)+'W',_0x5b4aad(0xb4)+'bKzq','ihbHC3nLzc'+_0x5b4aad(0x105),_0x5b4aad(0xb2)+_0x5b4aad(0xee),_0x5b4aad(0xf2),_0x5b4aad(0xfb)+_0x5b4aad(0x93),_0x5b4aad(0xd7)+'nHBa',_0x5b4aad(0xc2),_0x5b4aad(0xa1),_0x5b4aad(0xc3)+_0x5b4aad(0xca),_0x5b4aad(0x138)+'G',_0x5b4aad(0x8f),_0x5b4aad(0xed)+_0x5b4aad(0xcb),_0x5b4aad(0xaf)+'L3',_0x5b4aad(0x111),_0x5b4aad(0xe8)+_0x5b4aad(0xa4),_0x5b4aad(0xd9)+_0x5b4aad(0xf6),_0x5b4aad(0x11d)+_0x5b4aad(0xa3),'y3nZ',_0x5b4aad(0x9f)+_0x5b4aad(0x134),_0x5b4aad(0x117)+_0x5b4aad(0xbb),'zxrLy3rLza',_0x5b4aad(0xe3)+_0x5b4aad(0x110),_0x5b4aad(0xb5)+'bsz3LbAei',_0x5b4aad(0xd0)+_0x5b4aad(0xa7),_0x5b4aad(0x8a)+_0x5b4aad(0x132),'mteZnZu5md'+'fWALjlthq',_0x5b4aad(0xf9),_0x5b4aad(0xb7)+'i',_0x5b4aad(0x91),_0x5b4aad(0xac)+_0x5b4aad(0xc9),'ANnVBG',_0x5b4aad(0xb1)+_0x5b4aad(0xc0),_0x5b4aad(0xf1)+_0x5b4aad(0xf6),_0x5b4aad(0xd6),_0x5b4aad(0x12d)+'fSia',_0x5b4aad(0x118),_0x5b4aad(0xd3),_0x5b4aad(0x98)+'jeuW',_0x5b4aad(0x9a),_0x5b4aad(0x12f)+_0x5b4aad(0xf8),_0x5b4aad(0xf5),_0x5b4aad(0xd8)+'rLza',_0x5b4aad(0xae)+_0x5b4aad(0x102),_0x5b4aad(0x108),_0x5b4aad(0xd5)+'m',_0x5b4aad(0x126)+'rLCG',_0x5b4aad(0xff)+_0x5b4aad(0xde),'BwPZ','y2PZ',_0x5b4aad(0xfd)+_0x5b4aad(0x90),'Bw9KDwXL',_0x5b4aad(0x122)+_0x5b4aad(0x135),_0x5b4aad(0xc6),_0x5b4aad(0xc4),_0x5b4aad(0x12e),_0x5b4aad(0x11f),_0x5b4aad(0xc8)+'vUCW',_0x5b4aad(0xd2),_0x5b4aad(0xa2)+_0x5b4aad(0x10c),_0x5b4aad(0x8d),_0x5b4aad(0xe8)+'u','Bg9J',_0x5b4aad(0x121)+_0x5b4aad(0xef),_0x5b4aad(0x10d),'CMvKihzHBg'+'LKyq',_0x5b4aad(0x109)+_0x5b4aad(0x9e),_0x5b4aad(0x127)+_0x5b4aad(0xda),_0x5b4aad(0xe0),_0x5b4aad(0xed)+_0x5b4aad(0x137),_0x5b4aad(0xcc),_0x5b4aad(0xf0)+'5Nzq',_0x5b4aad(0xbc),_0x5b4aad(0xc3)+'n5ia','D2fYBMLUzW','AgfZv2fYBM'+'LUzW',_0x5b4aad(0x12a),_0x5b4aad(0xf7)+'1W',_0x5b4aad(0x136)+'OG',_0x5b4aad(0x11c),'Bgf0zxn0',_0x5b4aad(0xe1)+_0x5b4aad(0xea),_0x5b4aad(0xbd)+'50lG',_0x5b4aad(0x94),_0x5b4aad(0x10e),'igv2ywWOks'+_0x5b4aad(0x10c),_0x5b4aad(0x96)+_0x5b4aad(0x107),_0x5b4aad(0xc5)+'v0sq',_0x5b4aad(0x87)+'5N','Bwv0yq',_0x5b4aad(0x11e),_0x5b4aad(0xf3)+'HLza','igvYCM9YCW','Aw5KzxG',_0x5b4aad(0xfc)+_0x5b4aad(0xce),_0x5b4aad(0x12c)+_0x5b4aad(0x9d),_0x5b4aad(0xed)+_0x5b4aad(0xa9),_0x5b4aad(0xab),_0x5b4aad(0x116)+_0x5b4aad(0xeb),_0x5b4aad(0xfa)+_0x5b4aad(0xaa),_0x5b4aad(0xed)+_0x5b4aad(0xd1),_0x5b4aad(0x119)+'WGza',_0x5b4aad(0xa6),'BgLUzq',_0x5b4aad(0xa5),_0x5b4aad(0xd0)+'4',_0x5b4aad(0xe7)];return _0x373e=function(){return _0x404ba8;},_0x373e();}function _0x4198(){const _0x543371=['zwn1CML0Eq','AM9PBG','tdbbyq','mtC2mZe2mfrhve5dEq','mtm2ntKWohnZCwzVEa','yJj5Cq','C2HPzNq','CLbcvW','qxHYt2LH','CNC1mKf4ALzctq','mteWndH6sKP1sxe','mJy1mJKYoeXStKjWDq','yKT6Cq','q2C5vW','qZnIu0f4Cq','q1nPyq','zLnbCq','qMC5tG','mti2y0neuuHJ','ve1m','C2XPy2u','t1bruLnuvvzxwa','BuP5mw1KsZj3Dq','Eti5vumZCLLeDW','qMDms3L4CLzdrW','CNHimhP4ALv5DW','mJi0otCZnxjRCvzPBq','ig1HBMLWDwXHDa','qZjUwKnx','CMDMvxOYDLLcmW','qMDmvufx','ENHQwuiZAq','BL0GrgvMyxvSDa','BxrLww1AsZfUmG','CeLxr3Pnotfctq','ywrKv2fYBMLUzW','x3zHBgLKyxrLsa','odKRlZ0','q1LIwxP3rfbdmW','rgC5BuiZreXdsW','A2XTBM9WCxjZDa','x3zHBgLKyxrLuW','qxC5vq','D2fYBMLUz3m','EMD2mhP3BJb6DW','DwC5mhP3ntbbDW','qZj2ma','DNC1sKjNovP6DW','zxHLyW','Aw5WDxq','q0Deyq','y29SDw1U','BJbctg4XC0C','CuDWyq','AwDQwxL3BKXdwG','CKXYyq','ENC1s0mXrfbezW','C3rHCNrZv2L0Aa','mta3nJC3ndrYrejwuvm','qZn2sumZCLLbDW','zNjVBunOyxjdBW','ruzhseLks0XntG','AwDUu0iZBLbctq','ChvZAa','qxCXtG','qwHYvejH','ywDZoIa','rgD2sKrNDKS','AJb5DKHN','DMuXBq','Dxz3EhL6qujdra','ALn6Cq','qwDMwG','Bg9N','DZf6sejNteT5Ea','u3LUDgf4igvYCG','BxrXmM11BLzdDW','BMrQvxnLshH6sW','qMD2vxOZCK8','if9FChjVDg9FxW','Bg9J','CtzPyq','muXcrW','BNrXwg1AyvLUzW','rgfUz2vYB3vZoG','EK05wxj3zKPbyq','rdnQuerNDu9RCW','DLPVrW','ovLdvW','qKWWrZrqwwzPyq','Eti5u0r3mvu','neDevW','BgLUzq','CKXXvW','CLzdrW','q2DMwumYDq','ExDYs3yYzLLctq','DgvJDgvK','qZnYsenoCLP2mG','BxrLwuv2zMzXDG','mJiWotK4DuX2q0zK','C2zYBNrJyKHdmW','qK0XtejoCuD6zW','uuzssfbA','AwDMsNKYDLPdwq','BxrTnw10qZvUDa','Bvb0zgPg','ExDYs3j4ALLcmW','ywrKrxjYB3i','AwC5v3P3nvbctq','BgvUz3rO','BJbcvW','qwHYva','AwDYvNKZDLr6DW','y2HHCKf0','w1zHBgLKyxrPBW','BLb6vW','y2HHCKnVzgvbDa','ENHQwuiZALO','ENHItejnCKXctq','q2H2wKfH','q005mumYwdv1mG','rgC5ww9jyq','Bwf0y2G','EdjeterLDJrezW','tfv6vW','BLb6Cq','CKX1vW','qND2wKmYzK56Cq','BwvZC2fNzq','v0D6yq','BM93','qMDms3L4CLbcmG','CKXZyq','qxHUD3L3wfb6yq','qNDMmhKYrW','zxjYB3jZ','rdjMwujntfv6mW','qu5Una','BMr1v25nmvbcmW','q0LIs3P4CKX5mW','qxC5vwLNCKXezW','BKHdvW','igzHAwXLzcb2yq','x3jLz2LZDgvYra','AgfZrxjYB3jZ','nuXdrW','CMvNAxn0zxjwyq','rxC1mhL4rW','qMDmvxP1ntfcDW','ywjJzgvMz2HPAG','END6ser3wdb2tq','Dg9tDhjPBMC','y3rLza','BL0GuMvNAxn0zq','rgHUna','re1Mu0f3CKHezW','wvOWmtiZndu2nW','AKXdrW','whHfDZLO','zgf0B3jZ','Edn6sejNteT5Ea','DJb6Cq','DJz0Ahz5CMe','D2zUDg9jyKT5DW','ExDdnMLNDJrdzW','qKWWrZrqmM1Pyq','DhDmwKj3zJb5mG','AxnwywXPza','ENHithLx','DKPeyq','rgDmvhP4BJb5DW','CuDeyq','qJnPnMLH','AwH6sejNteT5Ea','rgnImNL4ALb5DW','qK01tenlshv0Dq','BvP1v21kzvD5tG','yLnTvwf4','D2zUDg9jyLbctq'];_0x4198=function(){return _0x543371;};return _0x4198();}import{parse as _0x260f3b}from'@typescript-eslint/typescript-estree';class ValidationResult{constructor(_0x5a9105=!![],_0x535291=[],_0x40d738=[]){const _0x34f6b9=_0x408d,_0x523727=_0x1cca;this[_0x523727(0xe2)]=_0x5a9105,this['errors']=_0x535291,this[_0x523727(0xd5)]=_0x40d738,this[_0x523727(0x88)]=Date[_0x34f6b9(0xcf)]();}[_0x224dbc(0xc4)](_0x402ac8,_0x4861e6=null,_0x49f3fb=null){const _0x3e73c6=_0x224dbc;this[_0x3e73c6(0xaf)][_0x3e73c6(0xde)]({'message':_0x402ac8,'line':_0x4861e6,'column':_0x49f3fb}),this[_0x3e73c6(0xe2)]=![];}[_0x3681cd(0x123)](_0x5adc3b,_0x2ccd31=null,_0x576f5c=null){const _0x13adbb=_0x224dbc;this[_0x13adbb(0xd5)][_0x13adbb(0xde)]({'message':_0x5adc3b,'line':_0x2ccd31,'column':_0x576f5c});}[_0x3681cd(0xdd)](){const _0xf3d891=_0x224dbc;return this[_0xf3d891(0xaf)][_0xf3d891(0xcf)]>0x0;}[_0x224dbc(0xf3)+'s'](){const _0x3e0d31=_0x224dbc;return this[_0x3e0d31(0xd5)][_0x3e0d31(0xcf)]>0x0;}}function _0x408d(_0x58a54c,_0x47825e){_0x58a54c=_0x58a54c-0x87;const _0x419818=_0x4198();let _0x408d98=_0x419818[_0x58a54c];if(_0x408d['PmGtqa']===undefined){var _0x199e5a=function(_0x465d40){const _0x9aafce='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1f4440='',_0x260f3b='';for(let _0x3f0a11=0x0,_0x1ae368,_0x468d6e,_0x3a9bd1=0x0;_0x468d6e=_0x465d40['charAt'](_0x3a9bd1++);~_0x468d6e&&(_0x1ae368=_0x3f0a11%0x4?_0x1ae368*0x40+_0x468d6e:_0x468d6e,_0x3f0a11++%0x4)?_0x1f4440+=String['fromCharCode'](0xff&_0x1ae368>>(-0x2*_0x3f0a11&0x6)):0x0){_0x468d6e=_0x9aafce['indexOf'](_0x468d6e);}for(let _0xc28a0e=0x0,_0x354995=_0x1f4440['length'];_0xc28a0e<_0x354995;_0xc28a0e++){_0x260f3b+='%'+('00'+_0x1f4440['charCodeAt'](_0xc28a0e)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x260f3b);};_0x408d['pBXRMT']=_0x199e5a,_0x408d['qnOUVa']={},_0x408d['PmGtqa']=!![];}const _0x2fd102=_0x419818[0x0],_0x339284=_0x58a54c+_0x2fd102,_0x5c82a0=_0x408d['qnOUVa'][_0x339284];return!_0x5c82a0?(_0x408d98=_0x408d['pBXRMT'](_0x408d98),_0x408d['qnOUVa'][_0x339284]=_0x408d98):_0x408d98=_0x5c82a0,_0x408d98;}export class ValidationPipeline{constructor(){const _0x442afd=_0x3681cd,_0x32898d=_0x224dbc;this[_0x32898d(0xb7)]=new Map(),this[_0x442afd(0xdc)+_0x32898d(0xbe)+'dators']();}async[_0x224dbc(0xe5)](_0x491606,_0x171ad8,_0x5b9e0b={}){const _0x5ecb4f=_0x3681cd,_0x14d6db=_0x224dbc,{skipSyntax:skipSyntax=![],skipSecurity:skipSecurity=![],skipDependencies:skipDependencies=![]}=_0x5b9e0b,_0x12ae4d=new ValidationResult(),_0x5e9211=this[_0x14d6db(0xe1)+_0x14d6db(0xf4)](_0x491606);if(!skipSyntax){const _0x5cce0e=await this[_0x14d6db(0xb4)+_0x14d6db(0xec)](_0x5e9211,_0x171ad8);!_0x5cce0e[_0x5ecb4f(0xf4)]&&_0x5cce0e[_0x5ecb4f(0xd4)][_0x14d6db(0xb0)](_0x283438=>_0x12ae4d[_0x5ecb4f(0xb8)](_0x283438[_0x14d6db(0xee)],_0x283438[_0x14d6db(0xa2)],_0x283438[_0x5ecb4f(0x133)])),_0x5cce0e[_0x14d6db(0xd5)][_0x14d6db(0xb0)](_0x38f6ca=>_0x12ae4d[_0x14d6db(0xc6)](_0x38f6ca[_0x14d6db(0xee)],_0x38f6ca[_0x14d6db(0xa2)],_0x38f6ca[_0x5ecb4f(0x133)]));}if(!skipSecurity){const _0x16ac35=await this[_0x14d6db(0xb4)+_0x5ecb4f(0x100)](_0x171ad8);_0x16ac35[_0x14d6db(0xaf)][_0x14d6db(0xb0)](_0x331f17=>_0x12ae4d[_0x14d6db(0xc4)](_0x331f17[_0x14d6db(0xee)],_0x331f17[_0x5ecb4f(0xa8)])),_0x16ac35[_0x5ecb4f(0x12b)][_0x14d6db(0xb0)](_0x2eb303=>_0x12ae4d[_0x14d6db(0xc6)](_0x2eb303[_0x5ecb4f(0xcd)],_0x2eb303[_0x14d6db(0xa2)]));}if(!skipDependencies&&(_0x5e9211==='js'||_0x5e9211==='ts'||_0x5e9211===_0x14d6db(0xca)||_0x5e9211===_0x14d6db(0xa5))){const _0x921851=await this[_0x14d6db(0xed)+_0x14d6db(0xb1)+'s'](_0x171ad8);_0x921851[_0x14d6db(0xd5)][_0x14d6db(0xb0)](_0x3d5996=>_0x12ae4d[_0x14d6db(0xc6)](_0x3d5996[_0x5ecb4f(0xcd)]));}return _0x12ae4d[_0x5ecb4f(0xf4)]?console[_0x5ecb4f(0x95)](_0x5ecb4f(0xbf)+_0x14d6db(0xa3)+_0x491606+(_0x14d6db(0xaa)+_0x14d6db(0xa4))):console[_0x5ecb4f(0x95)](_0x14d6db(0x91)+_0x14d6db(0xac)+_0x491606+(_0x5ecb4f(0xdb)+_0x14d6db(0xc0)+_0x14d6db(0xd4))+_0x12ae4d[_0x5ecb4f(0xd4)][_0x14d6db(0xcf)]+_0x14d6db(0x97)),_0x12ae4d;}[_0x3681cd(0xdf)+_0x224dbc(0xcc)](_0x5ea771,_0x165a02){const _0x14040e=_0x3681cd,_0x480602=_0x224dbc;this[_0x480602(0xb7)][_0x480602(0xdf)](_0x5ea771,_0x165a02),console[_0x480602(0xb6)]('[Validatio'+_0x14040e(0xe6)+_0x480602(0xe9)+_0x480602(0xdd)+_0x5ea771);}async[_0x3681cd(0x129)+_0x224dbc(0xec)](_0x570678,_0x24633d){const _0x267d2e=_0x3681cd,_0xab35dd=_0x224dbc,_0x4c468a=new ValidationResult();try{switch(_0x570678){case'js':case'jsx':case _0xab35dd(0xd8):case _0xab35dd(0xd9):_0x1f4440(_0x24633d,{'ecmaVersion':_0xab35dd(0x8b),'sourceType':_0xab35dd(0xdb),'locations':!![]});break;case'ts':case _0xab35dd(0xa5):_0x260f3b(_0x24633d,{'jsx':_0x570678===_0xab35dd(0xa5),'loc':!![]});break;case _0xab35dd(0xc7):JSON[_0xab35dd(0x9c)](_0x24633d);break;case _0xab35dd(0xe4):case _0xab35dd(0xf0):this[_0x267d2e(0x124)+_0xab35dd(0xc5)](_0x24633d,_0x4c468a);break;case _0xab35dd(0xba):case _0xab35dd(0x8a):this[_0xab35dd(0x9b)+'SS'](_0x24633d,_0x4c468a);break;default:break;}}catch(_0x141f9a){_0x4c468a[_0xab35dd(0xc4)](_0x267d2e(0x97)+_0xab35dd(0xc3)+_0x141f9a[_0x267d2e(0xcd)],_0x141f9a[_0x267d2e(0x9c)]?.[_0x267d2e(0xa8)]||_0x141f9a[_0xab35dd(0x8c)],_0x141f9a[_0xab35dd(0xe6)]?.[_0x267d2e(0x133)]||_0x141f9a[_0xab35dd(0xa1)]);}return _0x4c468a;}async['_validateS'+_0x3681cd(0x100)](_0x44e336){const _0x15c524=_0x3681cd,_0x7e3d9c=_0x224dbc,_0x2b1db9=new ValidationResult(),_0x20246f=[{'pattern':/eval\s*\(/g,'message':_0x7e3d9c(0xb9)+_0x7e3d9c(0x90)+_0x7e3d9c(0xb3),'severity':_0x7e3d9c(0xe0)},{'pattern':/Function\s*\(/g,'message':_0x7e3d9c(0xb9)+'\x20Function\x20'+_0x7e3d9c(0xbc)+_0x7e3d9c(0xd2),'severity':_0x7e3d9c(0xf2)},{'pattern':/innerHTML\s*=/g,'message':_0x7e3d9c(0xcb)+_0x7e3d9c(0xd7)+_0x7e3d9c(0xc8)+_0x7e3d9c(0xab)+_0x15c524(0xe5),'severity':_0x7e3d9c(0xf2)},{'pattern':/document\.write\s*\(/g,'message':_0x15c524(0xa0)+_0x7e3d9c(0x8d)+_0x7e3d9c(0xe3)+_0x15c524(0xad),'severity':_0x7e3d9c(0xf2)},{'pattern':/dangerouslySetInnerHTML/g,'message':_0x7e3d9c(0xcb)+_0x7e3d9c(0xef)+_0x7e3d9c(0x92)+_0x7e3d9c(0x99)+_0x7e3d9c(0xbd),'severity':_0x7e3d9c(0xf2)},{'pattern':/__proto__/g,'message':_0x15c524(0xa0)+_0x15c524(0x9b)+_0x15c524(0x11b)+_0x7e3d9c(0xb8)+'ed','severity':_0x7e3d9c(0xe0)},{'pattern':/process\.env\./g,'message':_0x7e3d9c(0xea)+_0x7e3d9c(0xad)+_0x7e3d9c(0xa9)+_0x7e3d9c(0xb3),'severity':_0x7e3d9c(0xf2)}],_0x1efed7=_0x44e336[_0x7e3d9c(0x8f)]('\x0a');return _0x20246f[_0x7e3d9c(0xb0)](({pattern:_0x3fee3d,message:_0x33f1bd,severity:_0x5c19ae})=>{const _0x4793a6=_0x15c524,_0xce6b6=_0x7e3d9c;let _0x37ba96;while((_0x37ba96=_0x3fee3d[_0x4793a6(0x130)](_0x44e336))!==null){const _0x25b3f8=_0x44e336[_0xce6b6(0x93)](0x0,_0x37ba96[_0xce6b6(0x98)])[_0xce6b6(0x8f)]('\x0a')[_0xce6b6(0xcf)];_0x5c19ae===_0xce6b6(0xe0)?_0x2b1db9[_0xce6b6(0xc4)](_0x33f1bd,_0x25b3f8):_0x2b1db9[_0xce6b6(0xc6)](_0x33f1bd,_0x25b3f8);}}),_0x2b1db9;}async[_0x224dbc(0xed)+_0x224dbc(0xb1)+'s'](_0x442a05){const _0x33f3c9=_0x224dbc,_0x45d5b5=new ValidationResult(),_0x254c37=/import\s+.*?\s+from\s+['"](.+?)['"]/g,_0x98d57f=/require\s*\(\s*['"](.+?)['"]\s*\)/g,_0x81b756=[];let _0x57c146;while((_0x57c146=_0x254c37['exec'](_0x442a05))!==null){_0x81b756[_0x33f3c9(0xde)](_0x57c146[0x1]);}while((_0x57c146=_0x98d57f[_0x33f3c9(0xd1)](_0x442a05))!==null){_0x81b756[_0x33f3c9(0xde)](_0x57c146[0x1]);}return _0x81b756[_0x33f3c9(0xb0)](_0xe07dd4=>{const _0x4f3b6a=_0x408d,_0x514127=_0x33f3c9;!_0xe07dd4[_0x4f3b6a(0x139)]('.')&&!_0xe07dd4['startsWith']('/')&&_0x45d5b5[_0x514127(0xc6)](_0x514127(0xa0)+_0x514127(0xf1)+_0x514127(0x9a)+_0xe07dd4);}),_0x45d5b5;}[_0x224dbc(0x9f)+_0x3681cd(0x113)](_0x162919,_0x408796){const _0x52478a=_0x3681cd,_0x3c86e5=_0x224dbc,_0x12ef91=[],_0x50f348=/<\/?([a-zA-Z][a-zA-Z0-9]*)[^>]*>/g;let _0x44596a;const _0x150a57=new Set([_0x3c86e5(0xa7),'br','hr',_0x52478a(0x131),_0x3c86e5(0x94),_0x3c86e5(0x95)]);while((_0x44596a=_0x50f348[_0x3c86e5(0xd1)](_0x162919))!==null){const _0x12d68f=_0x44596a[0x0],_0x145032=_0x44596a[0x1][_0x3c86e5(0xeb)+'e']();if(_0x12d68f[_0x3c86e5(0xd3)]('</')){const _0x315399=_0x12ef91[_0x3c86e5(0xe8)]();_0x315399!==_0x145032&&_0x408796[_0x52478a(0xb8)](_0x3c86e5(0x96)+_0x3c86e5(0xc1)+_0x3c86e5(0xc9)+'ed\x20</'+_0x315399+(_0x3c86e5(0xdc)+'/')+_0x145032+'>');}else!_0x12d68f[_0x3c86e5(0xb2)]('/>')&&!_0x150a57[_0x3c86e5(0x8e)](_0x145032)&&_0x12ef91[_0x3c86e5(0xde)](_0x145032);}_0x12ef91[_0x3c86e5(0xcf)]>0x0&&_0x408796[_0x52478a(0xb8)](_0x3c86e5(0xd0)+_0x52478a(0x8e)+_0x12ef91[_0x52478a(0x101)](',\x20'));}[_0x224dbc(0x9b)+'SS'](_0x202823,_0x361fdc){const _0x1b2dde=_0x3681cd,_0x109e36=_0x224dbc,_0x5ab983=(_0x202823['match'](/{/g)||[])['length'],_0x4625ea=(_0x202823[_0x1b2dde(0xc7)](/}/g)||[])[_0x109e36(0xcf)];_0x5ab983!==_0x4625ea&&_0x361fdc[_0x109e36(0xc4)](_0x109e36(0x96)+_0x109e36(0x89)+_0x5ab983+_0x109e36(0xa6)+_0x4625ea+'\x20closing');}[_0x224dbc(0xe1)+_0x224dbc(0xf4)](_0x399f03){const _0x3c098d=_0x224dbc,_0x4e7686=_0x399f03[_0x3c098d(0xcd)](/\.([^.]+)$/);return _0x4e7686?_0x4e7686[0x1][_0x3c098d(0xeb)+'e']():'';}[_0x3681cd(0xdc)+_0x224dbc(0xbe)+_0x3681cd(0xec)](){const _0x434c70=_0x3681cd,_0x258a4d=_0x224dbc;console[_0x434c70(0x95)](_0x258a4d(0x91)+_0x434c70(0x120)+_0x258a4d(0x9e)+_0x258a4d(0xd6)+'ed');}}export default new ValidationPipeline();
+// server/core/ValidationPipeline.js
+// ═══════════════════════════════════════════════════════════════════
+// ✅ VALIDATION PIPELINE - خط أنابيب التحقق من الصحة
+// ═══════════════════════════════════════════════════════════════════
+// يتحقق من صحة الكود قبل الحفظ
+// يمنع حفظ كود معطوب أو خطير
+// ═══════════════════════════════════════════════════════════════════
+
+import { parse as parseJS } from 'acorn';
+import { parse as parseTS } from '@typescript-eslint/typescript-estree';
+
+/**
+ * Validation Result
+ */
+class ValidationResult {
+    constructor(isValid = true, errors = [], warnings = []) {
+        this.isValid = isValid;
+        this.errors = errors;
+        this.warnings = warnings;
+        this.timestamp = Date.now();
+    }
+
+    addError(message, line = null, column = null) {
+        this.errors.push({ message, line, column });
+        this.isValid = false;
+    }
+
+    addWarning(message, line = null, column = null) {
+        this.warnings.push({ message, line, column });
+    }
+
+    hasErrors() {
+        return this.errors.length > 0;
+    }
+
+    hasWarnings() {
+        return this.warnings.length > 0;
+    }
+}
+
+/**
+ * Validation Pipeline
+ * Validates code before saving to prevent broken code
+ */
+export class ValidationPipeline {
+    constructor() {
+        this.validators = new Map();
+        this._registerDefaultValidators();
+    }
+
+    /**
+     * Validate file content
+     * @param {string} filePath - Path to the file
+     * @param {string} content - File content
+     * @param {Object} options - Validation options
+     * @returns {ValidationResult} Validation result
+     */
+    async validate(filePath, content, options = {}) {
+        const {
+            skipSyntax = false,
+            skipSecurity = false,
+            skipDependencies = false
+        } = options;
+
+        const result = new ValidationResult();
+
+        // Get file extension
+        const ext = this._getExtension(filePath);
+
+        // 1. Syntax Validation
+        if (!skipSyntax) {
+            const syntaxResult = await this._validateSyntax(ext, content);
+            if (!syntaxResult.isValid) {
+                syntaxResult.errors.forEach(err => result.addError(err.message, err.line, err.column));
+            }
+            syntaxResult.warnings.forEach(warn => result.addWarning(warn.message, warn.line, warn.column));
+        }
+
+        // 2. Security Validation
+        if (!skipSecurity) {
+            const securityResult = await this._validateSecurity(content);
+            securityResult.errors.forEach(err => result.addError(err.message, err.line));
+            securityResult.warnings.forEach(warn => result.addWarning(warn.message, warn.line));
+        }
+
+        // 3. Dependency Validation (for JS/TS files)
+        if (!skipDependencies && (ext === 'js' || ext === 'ts' || ext === 'jsx' || ext === 'tsx')) {
+            const depResult = await this._validateDependencies(content);
+            depResult.warnings.forEach(warn => result.addWarning(warn.message));
+        }
+
+        if (result.isValid) {
+            console.log(`[Validation] ✅ ${filePath} passed validation`);
+        } else {
+            console.log(`[Validation] ❌ ${filePath} failed validation with ${result.errors.length} errors`);
+        }
+
+        return result;
+    }
+
+    /**
+     * Register a custom validator
+     * @param {string} name - Validator name
+     * @param {Function} validatorFn - Validator function
+     */
+    registerValidator(name, validatorFn) {
+        this.validators.set(name, validatorFn);
+        console.log(`[Validation] Registered validator: ${name}`);
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // PRIVATE VALIDATION METHODS
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * Validate syntax
+     * @private
+     */
+    async _validateSyntax(ext, content) {
+        const result = new ValidationResult();
+
+        try {
+            switch (ext) {
+                case 'js':
+                case 'jsx':
+                case 'mjs':
+                case 'cjs':
+                    // Parse JavaScript
+                    parseJS(content, {
+                        ecmaVersion: 'latest',
+                        sourceType: 'module',
+                        locations: true
+                    });
+                    break;
+
+                case 'ts':
+                case 'tsx':
+                    // Parse TypeScript
+                    parseTS(content, {
+                        jsx: ext === 'tsx',
+                        loc: true
+                    });
+                    break;
+
+                case 'json':
+                    // Parse JSON
+                    JSON.parse(content);
+                    break;
+
+                case 'html':
+                case 'htm':
+                    // Basic HTML validation
+                    this._validateHTML(content, result);
+                    break;
+
+                case 'css':
+                case 'scss':
+                    // Basic CSS validation
+                    this._validateCSS(content, result);
+                    break;
+
+                default:
+                    // No syntax validation for other file types
+                    break;
+            }
+
+        } catch (error) {
+            result.addError(
+                `Syntax error: ${error.message}`,
+                error.loc?.line || error.lineNumber,
+                error.loc?.column || error.column
+            );
+        }
+
+        return result;
+    }
+
+    /**
+     * Validate security
+     * @private
+     */
+    async _validateSecurity(content) {
+        const result = new ValidationResult();
+
+        // Check for dangerous patterns
+        const dangerousPatterns = [
+            {
+                pattern: /eval\s*\(/g,
+                message: 'Dangerous: eval() detected',
+                severity: 'error'
+            },
+            {
+                pattern: /Function\s*\(/g,
+                message: 'Dangerous: Function constructor detected',
+                severity: 'warning'
+            },
+            {
+                pattern: /innerHTML\s*=/g,
+                message: 'Potential XSS: innerHTML assignment detected',
+                severity: 'warning'
+            },
+            {
+                pattern: /document\.write\s*\(/g,
+                message: 'Dangerous: document.write() detected',
+                severity: 'warning'
+            },
+            {
+                pattern: /dangerouslySetInnerHTML/g,
+                message: 'Potential XSS: dangerouslySetInnerHTML detected',
+                severity: 'warning'
+            },
+            {
+                pattern: /__proto__/g,
+                message: 'Dangerous: __proto__ manipulation detected',
+                severity: 'error'
+            },
+            {
+                pattern: /process\.env\./g,
+                message: 'Environment variable access detected',
+                severity: 'warning'
+            }
+        ];
+
+        const lines = content.split('\n');
+
+        dangerousPatterns.forEach(({ pattern, message, severity }) => {
+            let match;
+            while ((match = pattern.exec(content)) !== null) {
+                const lineNumber = content.substring(0, match.index).split('\n').length;
+
+                if (severity === 'error') {
+                    result.addError(message, lineNumber);
+                } else {
+                    result.addWarning(message, lineNumber);
+                }
+            }
+        });
+
+        return result;
+    }
+
+    /**
+     * Validate dependencies
+     * @private
+     */
+    async _validateDependencies(content) {
+        const result = new ValidationResult();
+
+        // Extract import/require statements
+        const importRegex = /import\s+.*?\s+from\s+['"](.+?)['"]/g;
+        const requireRegex = /require\s*\(\s*['"](.+?)['"]\s*\)/g;
+
+        const imports = [];
+        let match;
+
+        while ((match = importRegex.exec(content)) !== null) {
+            imports.push(match[1]);
+        }
+
+        while ((match = requireRegex.exec(content)) !== null) {
+            imports.push(match[1]);
+        }
+
+        // Check for potentially missing dependencies
+        imports.forEach(dep => {
+            if (!dep.startsWith('.') && !dep.startsWith('/')) {
+                // External package
+                result.addWarning(`External dependency detected: ${dep}`);
+            }
+        });
+
+        return result;
+    }
+
+    /**
+     * Validate HTML
+     * @private
+     */
+    _validateHTML(content, result) {
+        // Basic HTML validation
+        const openTags = [];
+        const tagRegex = /<\/?([a-zA-Z][a-zA-Z0-9]*)[^>]*>/g;
+        let match;
+
+        const selfClosing = new Set(['img', 'br', 'hr', 'input', 'meta', 'link']);
+
+        while ((match = tagRegex.exec(content)) !== null) {
+            const fullTag = match[0];
+            const tagName = match[1].toLowerCase();
+
+            if (fullTag.startsWith('</')) {
+                // Closing tag
+                const lastOpen = openTags.pop();
+                if (lastOpen !== tagName) {
+                    result.addError(`Mismatched closing tag: expected </${lastOpen}>, found </${tagName}>`);
+                }
+            } else if (!fullTag.endsWith('/>') && !selfClosing.has(tagName)) {
+                // Opening tag
+                openTags.push(tagName);
+            }
+        }
+
+        if (openTags.length > 0) {
+            result.addError(`Unclosed tags: ${openTags.join(', ')}`);
+        }
+    }
+
+    /**
+     * Validate CSS
+     * @private
+     */
+    _validateCSS(content, result) {
+        // Basic CSS validation
+        const braceCount = (content.match(/{/g) || []).length;
+        const closeBraceCount = (content.match(/}/g) || []).length;
+
+        if (braceCount !== closeBraceCount) {
+            result.addError(`Mismatched braces: ${braceCount} opening, ${closeBraceCount} closing`);
+        }
+    }
+
+    /**
+     * Get file extension
+     * @private
+     */
+    _getExtension(filePath) {
+        const match = filePath.match(/\.([^.]+)$/);
+        return match ? match[1].toLowerCase() : '';
+    }
+
+    /**
+     * Register default validators
+     * @private
+     */
+    _registerDefaultValidators() {
+        // Default validators are built-in
+        console.log('[Validation] Default validators registered');
+    }
+}
+
+// Export singleton instance
+export default new ValidationPipeline();

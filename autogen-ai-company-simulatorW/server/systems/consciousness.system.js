@@ -1,1 +1,645 @@
-const _0x2a03c5=_0x997b;(function(_0x563b39,_0x5a49bc){const _0x2b011d=_0x997b,_0xeef4ab=_0x563b39();while(!![]){try{const _0x583d12=parseInt(_0x2b011d(0x16f))/0x1*(-parseInt(_0x2b011d(0x23e))/0x2)+-parseInt(_0x2b011d(0x254))/0x3+-parseInt(_0x2b011d(0x1b6))/0x4*(-parseInt(_0x2b011d(0x25c))/0x5)+parseInt(_0x2b011d(0x172))/0x6+-parseInt(_0x2b011d(0x219))/0x7+parseInt(_0x2b011d(0xb5))/0x8+-parseInt(_0x2b011d(0x233))/0x9*(-parseInt(_0x2b011d(0x112))/0xa);if(_0x583d12===_0x5a49bc)break;else _0xeef4ab['push'](_0xeef4ab['shift']());}catch(_0x5ab639){_0xeef4ab['push'](_0xeef4ab['shift']());}}}(_0x3992,0xd123a));function _0x3992(){const _0x2a9648=['EJj2mhr3ovz6yq','mNL0Eva5svrPBG','rgD2sKfNnvb5mG','mNLsEvnZnfvSrW','qNDMna','DgvT','C2HPzNq','uNPiCq','Atj2sM5KrZvVCq','DLPcrW','tg1cEgP2EvC','DtnmvxLx','AvPisw53BK1UrW','qNPjswr5tZLjva','Eti5vurOALb5tG','mMS3Evq5sva','ChjHAxnL','suSYA0z6sgnKEG','w0nVBgXLy3rPDG','C3vJy2vZCW','lI4U','rhHIs3L4CKXYDW','CgHYyxnLCW','z2v0q29UC2nPBW','ExDetejoCM95DW','qK12wKmXmeDYtq','BJbdrW','qZj2sennBK92zW','mMTgEKHUtwKYEq','EJj2mhrNte16DG','mMXTrW','svOYA0z5vurjvG','zw50CMLLCW','mNLOEvrutwKYEq','svqYAY96suLKEG','qK05mW','ENHimennzJj6Ea','qK12wKnx','ExHIv3P3nuTYtq','mMThrW','q2DiwxL4BKXdvW','ExDetejoCLO','rgDiuejnvgv6DW','AgfWCgLUzxnZ','mMTgEvbutwvPCW','C2vYDMvYlwrHDa','qMH6uejnqW','nduXuLrmyw5A','ExC1sejOtdz6DG','rdjinq','mJa4mdi4nfvyzKfosW','mMTkEvjesu4YEq','mNLSEva5svGYEq','AvPLv3LksZrTCq','yLncmKrqEvC','DhLWzq','EhLky2r5udLnzq','mMTsEvq5su8YEq','odKRlZ0','AwrLyq','Eti5vumYBLbcmW','mMSVEKLh','mMTgEKHUsvuYBa','qxC1uerMyKXdtG','qK12m3GYBK95DW','EMH2wxL4CLbcmG','mMXoEKHetwuYEq','BvPUy3iXDNvctG','mMTWEKG5su4YAq','Etn2wuf3ovPbEa','A2LUz1r5Cgu','y3jLyxrL','CuCYExr6swnKEq','ovncyq','k0fhyq','ChPjve1L','uZLjuq','qZnYwxP4BLO','EK1mu0rNDLK','Eu52uejNCq','mMTsEvretwyYEq','DgHVDwDODfn0CG','ChvZAa','ywDLBNroyw1L','mMXoEKHusvyYEq','qZj2ma','ChrO','su4YEuj5uvrjtW','BLP5nw9Kq1LVzW','DhLrCq','Eti5u0jNDKPezW','ExC1sejOtfPbEa','vurnzG','qMD2vxOZCK8','EJj2ma','zw1VDgLVBNm','twyYExfhogORCG','q2D2wumYovv5Ea','DwvZlI4U','mNL1rW','zNjVBunOyxjdBW','uKrjwG','DNvbyq','mMTkEvjutwSYBa','mNLTsa','z3jVD3rOtgv2zq','rhHUvxP4BLP1mW','k3nmrW','2yxzHIdzHTIN2k3zITIPinIN','mNLsEKHH','BeK0vwTX','BxrLwM9KDvLUwG','zcdzHDIT2kRyP9ISlI4U','mNLOEKLjzhLsra','serjuG','qZnYwur3BJbeEa','udLnzq','mMXPvq','nJq0tgfAzMHy','2kFyOsdzHDMi2ylyUs4UlG','2kJySDMf2kW','EMDmwujnzLr6Cq','DLDcyq','mNL4EKHjzhPiva','t0D5tNzoAxnH','DLveyq','ExDewxP3DKH5tq','2ytzHnIT2yqG2k/zHYeG8j+uPq','uhj6m3K','twSYBhb5uw5jtW','twuYA0DhmMTkEq','DLrcvW','mNLsEKHusu5PBG','q012s0r3BKW','mNLsEvq5twuYBa','rgD2va','2yFzHTI52yxzHcdzG9IV2yCU','s0CYExH5uLrjuq','Aw5jtJj5DhPira','wfn6Cq','EJj2mhzNsfbctq','mNLkEvrusvq','serjna','mMTSEKG5sw1PBG','wfz6mKXkAwe','2yiUlI4','ExDyuerOsW','t1bruLnuvvzxwa','qZj2sennBK90DW','BgLMzvn5C3rLBq','su4YA1DhmMTsEq','mNL0EKC5twKYAW','t0CYA0z6sg5juq','twyYEuP5vfrnAq','su4YExr5uLrjmW','z2v0tgLMzvn5CW','CKHeyq','Aw5nAdj5r1vSsq','ENDMva','EJj2vxP4AKHezW','B3vZBMvZCW','z2v0tw9Vza','DuCYEuj5vurjvG','mNL4EvnZzfDonq','zLbcyq','y2HHCKnVzgvbDa','mNL0EvjetwmYEq','2k7yT9IJ','tNLky2r6r0rnAW','qZjisennDKT0DW','mMTprW','C3bSAxq','y29UDMvYC2f0Aq','Aw5PDevTB3rPBW','Eti5vxPnteT6DW','sfzeCq','2yhyS9IX','mMTAEva5svGYEq','mMSZEKHUtwKYAW','Aw5nyG','mNLdrW','EtjMu3KZDLn5Ea','qK1MvhPX','EJj2vxP4AKHcyq','C2XPy2u','vdLjtW','ovPcvW','2kpyRDIZ2yyG2lFySDMk2ylyQq','uNPhve1RAxe','stuYExr6sxnKEq','mMS3EKHUtwSYEq','zxnZ','mNLWEKLUsvy','zKLZz0rYq0C','q01Mmef3ovvPBG','rgDiuejnvfbctq','EJjimenx','AKX6yq','y3vYAw9ZAxr5','EMD2txL4DLneyq','mvzeyq','Eu52tG','BvP1nw1kr1DUtG','mNLPvwXjna','mNLWEKLutwi','mNLsEKHjnfvSrW','qwC5mW','EMDMmhL2yKHezW','rhD2wKrH','EMD2tenH','z2vUzxjHDgvuAa','mNL0EKDutwSYAW','CM1HBMnLigLZCW','qMDmtxP2BJvdmW','mMXOEvfJzhPira','qK1eta','2yRySsdzHnMe2kFzH9IQ2yxyPW','nZm0nJaXmgnMvKrIzq','mMTsEKDX','qNDMvW','Aw9UCW','2yxyQTI02yJzGIdzInMf2kRyRq','q012mNP4ALP6Cq','qZnIu0f4Cq','ENHisKf4CKXcDW','BJvdvW','suOYA1j5vvrnzq','ENCXvKrNtfzctG','2yxyTnMd2ytyQq','mMSWvwXjna','ruzhseLks0XntG','EK1mna','mMTgEu9ZzhLrva','ugTHA1zx','qJjQu3P3ma','EK5QuhP3nuTcAa','AM9PBG','zMLSDgvY','AvPPwxLADtf6Cq','mMSVEKHzzhLtoq','y29Kzq','qZn2sumZCLLbDW','mNLOEva5twqYBa','mZqYmJqZz09dqxLJ','mNL4EKHetwqYEq','zuCYA3H6sfrnzW','mNL0EKLutwG','DJbbCq','mMTlrW','su4YExr5uvrnAq','y2HHCKf0','mNL0EvfusteYEq','ENHUwG','q2H2wKfH','nJGWmNbLr1LlDq','CMPcrW','mNLWEvnetwSYEq','q1vSstq','zNjVBq','mMXoEKHesvG','mNLsEvvetwSYAW','D0fHyLzr','twqYExLhmNL4Eq','qZjisennDNvbzW','s0HPB2Tduwe','2yqG2yFzIc4UlG','EJj2mheYovnczW','q012sKiZAKTXmG','y29UzMLKzw5Jzq','zfDonxnU','mMS3EKHUsu4YBa','EK5QmumZCLL5Ea','t0CYEwH6rZLjwa','Aw5nztj5DhLvra','mNL0EKHH','mNLprZjRrNPiBG','ndmWnJuWnKnbuKLWtW','qZnYwuf3nu5bDW','twiYEvj5uJLjua','Eu1MsKeYDLv6yq','staYExb6sg5jua','EJnQvKrx','CgvYC29Uyxm','BuPHmer3muf2zq','mtu3mtvYB3r5rNm','qZn2vej3zLLfCq','Eti5vurNDJreyq','nfbrrZC3sxbPBG','mNLX','rgC5mhL3vW','mNLSEvfUtwvPBG','EJbUvKjNovK','nfvSrW','mMTAEvfX','zwqGDg8GC2f2zq','twyYA1j5uKrnzG','Aw5jmZj5DhLrBG','mMTkEKHusu4YAW','rdjMwujntfv6vW','su4YAZn6svrjua','Aw5jtG','mNLWEvrUtwjPCW','ugPX','Aw5nAwLH','qxC1sKjODKT6Ea','mMXcEKLh','2k/zHYdyP9Me2ytzIIdzH9Mg','Aw5nzq','DNLPBK1OmNLcEq','mMTsEvjUsvGYAW','nuP6Cq','EMD2mhP3BJb2zW','BgfZDfvWzgf0zq','mNL0Evnx','tJvRsa','zuCYEuP5uM5jtG','CKXXvW','EhLtwwr6sw5nzG','BwTKAxjtEw5J','2yJyTDMe2kOG2ytzHnIT2yqU','BuPmyNrlouHZEa','mMTWEKHusu5PBG','mMS3Evq5svG','Dhr5zLHT','BM93','q2HQshOYmuHezW','mMTWEKDestiYEq','su4YExr5uxnKEq','qND2veiZAJu','ENHiv3P4ALb6DW','rhC1s3P4ALPezW','EhPjve1MBeK0vq','q3H2temZCLbcmG','mNL4EKLUtwmYBa','EK5QvKjX','mMXWEvfh','otfdvW','y29SBgvJDgL2zq','nJKZmtuXmMrvCuzLDG','mNLgEvnh','mMSVEKHzzhPhra','CgXHBG','Aw9U','mMTgEKHUstuYAW','y29TCgXLEf9WCG','rNLvCq','AxbJrK1PtW','mMSVEKHzzhLuoq','otf6vW','mNL0EKLutwuYEq','mNL0EKDX','qZj2sKr4ALbeAa','mMT4EvfUsvyYAW','mMTgEvfUtwmYAW','mNLWEKHjzhLtoq','svmYExH6suC','s1vSstq','ExHIvW','mNLlrW','q0C4AITZuuC','CMf0Aw9Uu3rHDa','mMSZEKHH','qZn2sNKYDLPdmG','zgvZAwDU','2kFzHnIT2yqG2kFzHnIJ2yxyQW','BvPLm25KyvPVDW','uNPiouLoAxnKvW','uerjmq','mMTgEKLusvKYEq','mMTlvwXjna','qZjyuhKYDq','BwLU','mwDbm20','t0CYA3H6sfrjuq','ENHQwuiZAq','q2HQvNLnweXcDG','EJj2mhf3reXctG','zfDonfLg','q2D2wumYovv5DW','Aw5nzJjSDhLqoq','Atj6sxLnEvLUyq','mMTgEKHUtwuYEq','sg5jma','rgDivKr3re9eyq','Aw5nAdj5t1vSsq','C3rYAw5N','sNLrve1RAw5jtG','2k/zHY4UlG','ENC1mennteXdvW','A2XTBM9WCxjZDa','Aw5jta','uNPhrW','mNLOEKC5svGYAW','zgvJAxnPB24','vfbcrW','Aw5jntj5qNLsoq','Aw5jwtj5t0CYAW','mNLXrW','2lNyR9Me','vgHVDwDODa','mNLSEvnesvG','mMTWEvretwuYAW','Aw5nzJjRm3Lrva','twKYAZHhmMTkEq','Aw5JBhvKzxm','su8YEuz5uxm0vq','mMS3Evq5suO','BvPPmM1ADNz3zq','mMTTrW','zKLcvW','tfn6Cq','2ytyRDI42kNyJcdyR9MhinMf','BvPXv210yMT0ta','qwDMwG','wfbeyq','EK1yvKiZAq','BKHdvW','mNL4EKHetwyYAq','qtjmvxOXCJvdzW','qxC1uerLDLrcmW','EJfcyq','sernzdj5EuC','BeK0vNPNzJb5Cq','zLv6yq','DhPjswr6sw5nzG','BgvUz3rO','mMXlrW','2yxyRDIO2lCG2ylzHnMk2ytyPW','mMSZEva5svmYAW','Atj5nw5ABvHUrW','AKHeyq','odmWCKPTChvL','uw5jmq','DJj6Cq','qMDMwKrMDLD6zW','Dg9tDhjPBMC','mNL4EKHH','Aw5jtZjRrNPiBG','2kFySTIN2yO','iokgKIa','sNPiy2r5tZLnyG','mNLOEKDx','yM5Xs25kqxvt','Aw5PDfbLCNnVBG','EtnQthL4CLbetq','sfbcrW','tdbfCq','iZy0nZq4yG','qNLqwwr5uKrjtG','mMTgEvnusu4YEq','rgv6Cq','C3rYzxnZ','twrSstrvAxbJrG','Aw5jtJj5DhLuoq','2yhyP9Md2leG2kxzHTMg2kCG','rdj2sumYtdb6Cq','DhPhou1LmMTlrW','twyYA0P5uZLnAq','mMSVEKHzzhLrva','svyYEunhmNL4EG','yw5HBhLZAxm','mMX0Evnesvq','ExHUwKf4BJb5DW','tdj6Cq','qZn2sNKYDLPdvW','v0CYEwH6sdLnzG','mMTgEKHUtwfPzW','2ytzITMh','BwvTB3j5','s0CYExH6sernAW','mMTlvq','BeK0','mMTWEKHesu4YEq','mMXoEKHUtwSYEq','mMTgEKHUtwfPzG','2yFzHTINinMb2yOUlI4','qxC5vunx'];_0x3992=function(){return _0x2a9648;};return _0x3992();}function _0x997b(_0x2af783,_0x35b120){_0x2af783=_0x2af783-0x89;const _0x3992d7=_0x3992();let _0x997ba2=_0x3992d7[_0x2af783];if(_0x997b['SDoiUM']===undefined){var _0x8793f5=function(_0x43e4eb){const _0x2a6bdc='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x312ffb='',_0x100430='';for(let _0x5a1185=0x0,_0x11f7cd,_0x1ca8c8,_0x1f4fdb=0x0;_0x1ca8c8=_0x43e4eb['charAt'](_0x1f4fdb++);~_0x1ca8c8&&(_0x11f7cd=_0x5a1185%0x4?_0x11f7cd*0x40+_0x1ca8c8:_0x1ca8c8,_0x5a1185++%0x4)?_0x312ffb+=String['fromCharCode'](0xff&_0x11f7cd>>(-0x2*_0x5a1185&0x6)):0x0){_0x1ca8c8=_0x2a6bdc['indexOf'](_0x1ca8c8);}for(let _0x4188af=0x0,_0xb2f424=_0x312ffb['length'];_0x4188af<_0xb2f424;_0x4188af++){_0x100430+='%'+('00'+_0x312ffb['charCodeAt'](_0x4188af)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x100430);};_0x997b['TKxJSu']=_0x8793f5,_0x997b['oZqUoO']={},_0x997b['SDoiUM']=!![];}const _0x50c1e0=_0x3992d7[0x0],_0x3757f3=_0x2af783+_0x50c1e0,_0x2e0a99=_0x997b['oZqUoO'][_0x3757f3];return!_0x2e0a99?(_0x997ba2=_0x997b['TKxJSu'](_0x997ba2),_0x997b['oZqUoO'][_0x3757f3]=_0x997ba2):_0x997ba2=_0x2e0a99,_0x997ba2;}const _0x484f13=_0x2492;function _0x2492(_0x5a1185,_0x11f7cd){const _0x18960a=_0x997b;_0x5a1185=_0x5a1185-0x1b4;const _0x1ca8c8=_0x2650();let _0x1f4fdb=_0x1ca8c8[_0x5a1185];if(_0x2492[_0x18960a(0x245)]===undefined){var _0x4188af=function(_0x5bbd20){const _0x40b4f1=_0x18960a,_0x28a304='abcdefghij'+_0x40b4f1(0xe8)+'uvwxyzABCD'+_0x40b4f1(0x226)+_0x40b4f1(0x1d3)+'YZ01234567'+_0x40b4f1(0x17a);let _0x211e83='',_0x29321b='';for(let _0x301395=0x0,_0x516745,_0x2f35a0,_0x3a21d3=0x0;_0x2f35a0=_0x5bbd20[_0x40b4f1(0x23a)](_0x3a21d3++);~_0x2f35a0&&(_0x516745=_0x301395%0x4?_0x516745*0x40+_0x2f35a0:_0x2f35a0,_0x301395++%0x4)?_0x211e83+=String[_0x40b4f1(0x1a4)+'de'](0xff&_0x516745>>(-0x2*_0x301395&0x6)):0x0){_0x2f35a0=_0x28a304['indexOf'](_0x2f35a0);}for(let _0x37016f=0x0,_0xf05841=_0x211e83['length'];_0x37016f<_0xf05841;_0x37016f++){_0x29321b+='%'+('00'+_0x211e83[_0x40b4f1(0x1e5)](_0x37016f)[_0x40b4f1(0x116)](0x10))[_0x40b4f1(0x1f8)](-0x2);}return decodeURIComponent(_0x29321b);};_0x2492[_0x18960a(0xa6)]=_0x4188af,_0x2492[_0x18960a(0x229)]={},_0x2492[_0x18960a(0x245)]=!![];}const _0xb2f424=_0x1ca8c8[0x0],_0x5c5321=_0x5a1185+_0xb2f424,_0x42b40b=_0x2492[_0x18960a(0x229)][_0x5c5321];return!_0x42b40b?(_0x1f4fdb=_0x2492[_0x18960a(0xa6)](_0x1f4fdb),_0x2492['PkakVW'][_0x5c5321]=_0x1f4fdb):_0x1f4fdb=_0x42b40b,_0x1f4fdb;}(function(_0xd3431c,_0x8e77a3){const _0x1d17ed=_0x997b,_0xac3ae3=_0x2492,_0x1db94a=_0xd3431c();while(!![]){try{const _0x4716a1=parseInt(_0xac3ae3(0x2c8))/0x1*(parseInt(_0xac3ae3(0x297))/0x2)+parseInt(_0xac3ae3(0x298))/0x3*(parseInt(_0xac3ae3(0x1e7))/0x4)+-parseInt(_0xac3ae3(0x1c8))/0x5*(-parseInt(_0xac3ae3(0x2cb))/0x6)+-parseInt(_0xac3ae3(0x1ea))/0x7+parseInt(_0xac3ae3(0x244))/0x8+parseInt(_0xac3ae3(0x229))/0x9+-parseInt(_0xac3ae3(0x28a))/0xa;if(_0x4716a1===_0x8e77a3)break;else _0x1db94a[_0x1d17ed(0x192)](_0x1db94a[_0x1d17ed(0x146)]());}catch(_0x494bd3){_0x1db94a[_0x1d17ed(0x192)](_0x1db94a[_0x1d17ed(0x146)]());}}}(_0x2650,0x9a441));import _0x312ffb from'fs';import _0x100430 from'path';import{fileURLToPath}from'url';const __filename=fileURLToPath(import.meta.url),__dirname=_0x100430[_0x484f13(0x240)](__filename);export const THINKING_COLORS={'analysis':'#3b82f6','discovery':_0x484f13(0x1fb),'warning':_0x484f13(0x2bb),'decision':_0x484f13(0x202),'question':'#06b6d4','idea':_0x484f13(0x1bd),'memory':'#a855f7','emotion':_0x484f13(0x291)};export const EMOTIONS={'happiness':{'min':0x0,'max':0x64,'default':0x3c,'decay':0.1},'curiosity':{'min':0x0,'max':0x64,'default':0x46,'decay':0.05},'frustration':{'min':0x0,'max':0x64,'default':0xa,'decay':0.2},'confidence':{'min':0x0,'max':0x64,'default':0x41,'decay':0.05},'stress':{'min':0x0,'max':0x64,'default':0xf,'decay':0.15},'excitement':{'min':0x0,'max':0x64,'default':0x32,'decay':0.1}};class LifeSystem{constructor(_0x25f2a3){const _0x1b6cdc=_0x997b,_0x1d4219=_0x484f13;this[_0x1b6cdc(0x193)]=_0x25f2a3,this[_0x1d4219(0x21c)]=this[_0x1b6cdc(0x1ed)+'ns'](),this[_0x1d4219(0x1fa)+'s']=[],this[_0x1d4219(0x1bf)+'l']=0x1,this[_0x1b6cdc(0x9b)]=Date[_0x1d4219(0x221)](),this[_0x1d4219(0x1ee)+'y']=this[_0x1b6cdc(0x11e)+_0x1d4219(0x28b)](_0x25f2a3);}[_0x484f13(0x1f4)+'ns'](){const _0x13832c=_0x484f13,_0x1210a9={};for(const [_0x32524,_0x31349f]of Object[_0x13832c(0x1f6)](EMOTIONS)){_0x1210a9[_0x32524]=_0x31349f[_0x13832c(0x231)];}return _0x1210a9;}[_0x484f13(0x1eb)+_0x484f13(0x28b)](_0x7d2516){const _0x56408b={'genius':{'openness':0x5a,'conscientiousness':0x55,'extraversion':0x28,'agreeableness':0x3c,'neuroticism':0x1e},'layla':{'openness':0x5f,'conscientiousness':0x46,'extraversion':0x50,'agreeableness':0x55,'neuroticism':0x28},'omar':{'openness':0x3c,'conscientiousness':0x5f,'extraversion':0x1e,'agreeableness':0x46,'neuroticism':0x14},'zainab':{'openness':0x4b,'conscientiousness':0x5a,'extraversion':0x3c,'agreeableness':0x50,'neuroticism':0x23},'ahmed':{'openness':0x46,'conscientiousness':0x55,'extraversion':0x4b,'agreeableness':0x46,'neuroticism':0x19},'karim':{'openness':0x50,'conscientiousness':0x41,'extraversion':0x55,'agreeableness':0x5a,'neuroticism':0x2d}};return _0x56408b[_0x7d2516]||{'openness':0x46,'conscientiousness':0x46,'extraversion':0x32,'agreeableness':0x46,'neuroticism':0x1e};}[_0x484f13(0x264)+_0x484f13(0x1fc)](_0x4d125b){const _0x40d5b0=_0x997b,_0x113fe8=_0x484f13,_0x579aad=Date[_0x40d5b0(0xa7)](),_0x6a55cb=(_0x579aad-this[_0x113fe8(0x2ca)])/0x3e8/0x3c;this[_0x113fe8(0x2ca)]=_0x579aad;for(const [_0x2ebc14,_0x4dc2f6]of Object[_0x40d5b0(0x160)](EMOTIONS)){const _0x4e44fe=_0x4dc2f6[_0x113fe8(0x231)]-this[_0x113fe8(0x21c)][_0x2ebc14];this[_0x113fe8(0x21c)][_0x2ebc14]+=_0x4e44fe*_0x4dc2f6[_0x113fe8(0x299)]*Math[_0x113fe8(0x26d)](_0x6a55cb,0xa);}switch(_0x4d125b[_0x113fe8(0x25e)]){case _0x40d5b0(0x153):this[_0x113fe8(0x21c)][_0x40d5b0(0x16b)]=Math['min'](0x64,this[_0x40d5b0(0x19f)][_0x113fe8(0x251)]+0xf),this[_0x113fe8(0x21c)]['confidence']=Math['min'](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x20b)]+0xa),this[_0x40d5b0(0x19f)][_0x113fe8(0x253)]=Math[_0x113fe8(0x281)](0x0,this[_0x113fe8(0x21c)][_0x40d5b0(0x126)]-0xa);break;case _0x113fe8(0x1e5):this[_0x113fe8(0x21c)][_0x113fe8(0x28c)+'n']=Math[_0x113fe8(0x26d)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x28c)+'n']+0x14),this[_0x40d5b0(0x19f)][_0x40d5b0(0x24c)]=Math[_0x113fe8(0x281)](0x0,this[_0x113fe8(0x21c)][_0x113fe8(0x20b)]-0xa),this[_0x113fe8(0x21c)][_0x40d5b0(0x126)]=Math[_0x113fe8(0x26d)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x253)]+0xf);break;case _0x113fe8(0x21e)+_0x113fe8(0x1e8):this[_0x113fe8(0x21c)][_0x113fe8(0x220)]=Math[_0x113fe8(0x26d)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x220)]+0xf),this[_0x113fe8(0x21c)][_0x113fe8(0x29a)]=Math[_0x40d5b0(0xd6)](0x64,this['emotions'][_0x113fe8(0x29a)]+0xa);break;case _0x40d5b0(0xbb)+_0x113fe8(0x288):this[_0x113fe8(0x21c)][_0x113fe8(0x253)]=Math[_0x113fe8(0x26d)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x253)]+0xa),this[_0x113fe8(0x21c)][_0x113fe8(0x220)]=Math['min'](0x64,this['emotions'][_0x40d5b0(0x206)]+0x14);break;case _0x40d5b0(0x150):this[_0x113fe8(0x21c)][_0x40d5b0(0x16b)]=Math[_0x40d5b0(0xd6)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x251)]+0x14),this[_0x113fe8(0x21c)][_0x113fe8(0x20b)]=Math[_0x40d5b0(0xd6)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x20b)]+0xf);break;case'criticism':this[_0x40d5b0(0x19f)][_0x113fe8(0x28c)+'n']=Math[_0x113fe8(0x26d)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x28c)+'n']+0xa),this[_0x113fe8(0x21c)][_0x40d5b0(0x126)]=Math[_0x40d5b0(0xd6)](0x64,this[_0x113fe8(0x21c)][_0x113fe8(0x253)]+0x5);break;}return this[_0x113fe8(0x1fa)+'s'][_0x113fe8(0x200)]({'type':_0x4d125b[_0x113fe8(0x25e)],'timestamp':_0x579aad,'emotionalImpact':{...this[_0x113fe8(0x21c)]}}),this[_0x113fe8(0x1fa)+'s'][_0x113fe8(0x219)]>0x64&&(this[_0x113fe8(0x1fa)+'s']=this[_0x113fe8(0x1fa)+'s'][_0x113fe8(0x1e0)](-0x64)),this[_0x113fe8(0x21c)];}[_0x484f13(0x26c)](_0x4815e0){const _0x25090f=_0x997b,_0x579cc6=_0x484f13,_0x4e1f0e={'success':0xa,'failure':0x5,'new_challenge':0x8,'complex_problem':0xf,'collaboration':0xc},_0x45c49b=_0x4e1f0e[_0x4815e0[_0x579cc6(0x25e)]]||0x5;return this[_0x25090f(0x1a9)+'l']+=_0x45c49b/0x64,_0x4815e0[_0x579cc6(0x25e)]===_0x579cc6(0x1bc)&&(this[_0x579cc6(0x1ee)+'y'][_0x579cc6(0x2a2)+_0x25090f(0x1e0)]=Math[_0x579cc6(0x26d)](0x64,this[_0x579cc6(0x1ee)+'y'][_0x579cc6(0x2a2)+_0x25090f(0x1e0)]+0.5)),_0x4815e0[_0x25090f(0x177)]===_0x579cc6(0x2a1)+_0x25090f(0xb9)&&(this[_0x579cc6(0x1ee)+'y'][_0x579cc6(0x2ae)+_0x579cc6(0x1d9)]=Math[_0x579cc6(0x26d)](0x64,this[_0x579cc6(0x1ee)+'y'][_0x579cc6(0x2ae)+_0x25090f(0x1ff)]+0.5),this[_0x579cc6(0x1ee)+'y'][_0x579cc6(0x2d4)+'on']=Math[_0x579cc6(0x26d)](0x64,this[_0x579cc6(0x1ee)+'y'][_0x579cc6(0x2d4)+'on']+0.3)),this[_0x579cc6(0x1bf)+'l'];}[_0x2a03c5(0x1e1)](){const _0x31ac35=_0x2a03c5,_0x3fd13b=_0x484f13,_0x477a42=this[_0x3fd13b(0x21c)][_0x3fd13b(0x251)],_0x233844=this[_0x31ac35(0x19f)]['stress'],_0x5468c6=this[_0x3fd13b(0x21c)][_0x3fd13b(0x29a)];if(_0x477a42>0x4b&&_0x233844<0x1e)return _0x3fd13b(0x294)+_0x3fd13b(0x2d2);if(_0x477a42>0x3c&&_0x233844<0x32)return _0x3fd13b(0x275)+_0x3fd13b(0x285);if(_0x233844>0x46)return _0x3fd13b(0x1c2)+_0x3fd13b(0x1b8)+_0x3fd13b(0x266);if(this[_0x3fd13b(0x21c)][_0x3fd13b(0x28c)+'n']>0x3c)return _0x31ac35(0x10e)+_0x3fd13b(0x277)+_0x3fd13b(0x2aa);if(_0x5468c6>0x46)return _0x31ac35(0x21d)+_0x3fd13b(0x201);if(this[_0x3fd13b(0x21c)][_0x3fd13b(0x220)]>0x4b)return _0x3fd13b(0x1f5)+_0x3fd13b(0x24c);return _0x3fd13b(0x1b7)+_0x3fd13b(0x1e4);}[_0x484f13(0x27c)](){const _0x358941=_0x2a03c5,_0x518fd7=_0x484f13;return{'agentName':this[_0x518fd7(0x2ac)],'emotions':{...this[_0x518fd7(0x21c)]},'growthLevel':this[_0x518fd7(0x1bf)+'l'],'personality':{...this[_0x518fd7(0x1ee)+'y']},'mood':this['getMood'](),'experienceCount':this[_0x518fd7(0x1fa)+'s'][_0x518fd7(0x219)],'lastUpdate':this[_0x358941(0x9b)]};}}class CollectiveConsciousness{constructor(){const _0x5f3d67=_0x2a03c5,_0x4cd108=_0x484f13;this[_0x4cd108(0x216)+'ry']=new Map(),this[_0x4cd108(0x27f)+_0x4cd108(0x286)]=[],this[_0x4cd108(0x2a1)+_0x5f3d67(0x21c)]=[];const _0x3a3191=process.env.USER_DATA_PATH?_0x100430[_0x4cd108(0x2c5)](process.env.USER_DATA_PATH,_0x5f3d67(0x16d)+'a'):_0x100430[_0x5f3d67(0x22c)](__dirname,_0x4cd108(0x224));this[_0x4cd108(0x2bf)]=_0x100430[_0x4cd108(0x2c5)](_0x3a3191,_0x4cd108(0x287)+'ess',_0x4cd108(0x2a9)+_0x4cd108(0x259)+_0x4cd108(0x2d1));try{_0x312ffb[_0x5f3d67(0xa1)](_0x100430[_0x4cd108(0x240)](this[_0x4cd108(0x2bf)]),{'recursive':!![]});}catch(_0x51f654){}}[_0x484f13(0x1cd)+'ht'](_0xcd1dcd,_0x3b28bd,_0x18f283={}){const _0x31948f=_0x2a03c5,_0x541e5a=_0x484f13,_0xd2c3d9={'from':_0xcd1dcd,'thought':_0x3b28bd,'context':_0x18f283,'timestamp':Date['now'](),'emotions':_0x18f283[_0x31948f(0x19f)]||{}};this[_0x541e5a(0x27f)+_0x541e5a(0x286)][_0x541e5a(0x200)](_0xd2c3d9);try{_0x312ffb[_0x541e5a(0x2d8)+_0x541e5a(0x23f)](this[_0x541e5a(0x2bf)],JSON[_0x541e5a(0x2b8)](_0xd2c3d9)+'\x0a');}catch(_0x5c70db){console[_0x541e5a(0x1e2)](_0x31948f(0x152)+'eConscious'+_0x541e5a(0x261)+_0x31948f(0x89)+_0x541e5a(0x210),_0x5c70db['message']);}return this[_0x31948f(0x191)+_0x541e5a(0x286)][_0x541e5a(0x219)]>0x1f4&&(this[_0x31948f(0x191)+_0x541e5a(0x286)]=this[_0x541e5a(0x27f)+_0x541e5a(0x286)][_0x541e5a(0x1e0)](-0x1f4)),_0xd2c3d9;}[_0x484f13(0x2b4)+_0x484f13(0x234)](_0x3979de,_0x515631=0xa){const _0x54b927=_0x2a03c5,_0x4b3587=_0x484f13,_0x290e89=_0x3979de['toLowerCas'+'e']()[_0x4b3587(0x22d)](/\s+/);return this[_0x4b3587(0x27f)+_0x4b3587(0x286)][_0x4b3587(0x23e)](_0x4d7c80=>{const _0x111d30=_0x4b3587,_0x23cfe0=(_0x4d7c80[_0x111d30(0x21b)]+'\x20'+JSON[_0x111d30(0x2b8)](_0x4d7c80[_0x111d30(0x2c7)]))[_0x111d30(0x242)+'e']();return _0x290e89[_0x111d30(0x270)](_0x26e0f1=>_0x23cfe0[_0x111d30(0x1d4)](_0x26e0f1));})[_0x54b927(0x1f8)](-_0x515631);}[_0x484f13(0x2b2)+_0x484f13(0x1f2)](_0x40c64d,_0xe824e8,_0x1fddd7,_0x3d68bd){const _0x34d4d2=_0x484f13,_0x52c465={'agents':[_0x40c64d,_0xe824e8],'task':_0x1fddd7,'success':_0x3d68bd,'timestamp':Date[_0x34d4d2(0x221)]()};return this[_0x34d4d2(0x2a1)+_0x34d4d2(0x1fc)][_0x34d4d2(0x200)](_0x52c465),_0x52c465;}[_0x484f13(0x29f)+_0x2a03c5(0xcb)+'s'](){const _0x3b4c20=_0x484f13,_0x3c5c90={};for(const _0x419857 of this[_0x3b4c20(0x2a1)+_0x3b4c20(0x1fc)]){for(const _0x409613 of _0x419857[_0x3b4c20(0x1bb)]){if(!_0x3c5c90[_0x409613])_0x3c5c90[_0x409613]={'total':0x0,'successful':0x0};_0x3c5c90[_0x409613][_0x3b4c20(0x22f)]++;if(_0x419857[_0x3b4c20(0x1bc)])_0x3c5c90[_0x409613][_0x3b4c20(0x2ba)]++;}}return _0x3c5c90;}[_0x484f13(0x2db)+_0x484f13(0x1e9)](_0x44117e){const _0x5b6187=_0x2a03c5,_0x193c87=_0x484f13,_0x2083bd=this[_0x193c87(0x2b4)+_0x193c87(0x234)](_0x44117e,0x14);if(_0x2083bd[_0x5b6187(0x10c)]===0x0)return null;const _0x2aa54a=[...new Set(_0x2083bd[_0x193c87(0x2a3)](_0x3b89e3=>_0x3b89e3[_0x5b6187(0x242)]))],_0xb87b6=_0x2083bd[_0x193c87(0x2a3)](_0x3c6a68=>_0x3c6a68[_0x193c87(0x2c7)][_0x193c87(0x25e)]||_0x193c87(0x296));return{'topic':_0x44117e,'contributingAgents':_0x2aa54a,'thoughtCount':_0x2083bd[_0x193c87(0x219)],'keyContexts':[...new Set(_0xb87b6)],'recentThoughts':_0x2083bd[_0x193c87(0x1e0)](-0x5)[_0x193c87(0x2a3)](_0x3b3b37=>({'from':_0x3b3b37[_0x5b6187(0x242)],'thought':_0x3b3b37[_0x193c87(0x21b)][_0x193c87(0x1dd)](0x0,0x64)+_0x193c87(0x208)}))};}}class ConsciousnessSystem{constructor(){const _0x40aea4=_0x484f13;this[_0x40aea4(0x226)+'s']=new Map(),this[_0x40aea4(0x2a9)]=new CollectiveConsciousness(),this[_0x40aea4(0x2be)]=new Map(),this[_0x40aea4(0x1ce)]=this['initPerson'+'as']();}[_0x484f13(0x1eb)+'as'](){const _0x2fd274=_0x2a03c5,_0x1dc09c=_0x484f13;return{'genius':{'name':_0x1dc09c(0x237),'threshold':0xf,'style':_0x1dc09c(0x24d),'color':_0x1dc09c(0x202),'thinkingDepth':_0x1dc09c(0x1d2),'speciality':_0x1dc09c(0x1d7)+_0x1dc09c(0x1cb),'phrases':{'analysis':[_0x1dc09c(0x2a4)+_0x1dc09c(0x22a)+_0x1dc09c(0x293),_0x1dc09c(0x26f)+_0x1dc09c(0x2cd)+_0x1dc09c(0x1d5),_0x1dc09c(0x2bc)+_0x1dc09c(0x2af)+_0x1dc09c(0x250)],'discovery':[_0x1dc09c(0x295),_0x1dc09c(0x1b4)+_0x2fd274(0x13e),_0x1dc09c(0x26a)+_0x1dc09c(0x271)],'decision':[_0x1dc09c(0x263)+_0x1dc09c(0x2cc),_0x2fd274(0x1fb)+_0x1dc09c(0x276),_0x1dc09c(0x214)+_0x1dc09c(0x1c6)],'warning':[_0x1dc09c(0x249)+_0x1dc09c(0x29b)+'.',_0x2fd274(0xfe)+_0x1dc09c(0x2c0)+'.'],'memory':[_0x2fd274(0x129)+_0x1dc09c(0x21f)+_0x1dc09c(0x1cc)+_0x1dc09c(0x2d3),_0x1dc09c(0x1d1)+_0x1dc09c(0x284)+_0x1dc09c(0x1db)],'emotion':[_0x1dc09c(0x20a)+_0x2fd274(0x1bf),_0x1dc09c(0x247)+'ير...']}},'layla':{'name':_0x1dc09c(0x26b),'threshold':0x14,'style':_0x1dc09c(0x1c9),'color':'#ec4899','thinkingDepth':_0x1dc09c(0x1c9),'speciality':'design','phrases':{'analysis':[_0x1dc09c(0x279)+_0x1dc09c(0x1f8)+'🎨',_0x1dc09c(0x282)+_0x1dc09c(0x2c1)+_0x1dc09c(0x20d)],'idea':[_0x1dc09c(0x1da)+_0x1dc09c(0x280),_0x1dc09c(0x1df)+_0x1dc09c(0x1ba)+_0x1dc09c(0x236),_0x1dc09c(0x1c3)+_0x1dc09c(0x257)],'discovery':[_0x1dc09c(0x1be)+_0x1dc09c(0x207)+'ل!',_0x1dc09c(0x25b)+'\x20هتبقى\x20رائ'+_0x1dc09c(0x1f7)],'emotion':[_0x1dc09c(0x209)+_0x1dc09c(0x235)+_0x1dc09c(0x25d),_0x1dc09c(0x1b9)+_0x1dc09c(0x230)+'..']}},'omar':{'name':_0x1dc09c(0x241),'threshold':0x14,'style':_0x1dc09c(0x2c3),'color':_0x1dc09c(0x23d),'thinkingDepth':_0x1dc09c(0x223),'speciality':_0x1dc09c(0x25f),'phrases':{'analysis':[_0x2fd274(0x1ac)+_0x1dc09c(0x2a6),'الـ\x20Backen'+_0x2fd274(0x1b0),_0x1dc09c(0x1ed)+_0x1dc09c(0x2a5)],'discovery':[_0x1dc09c(0x2c2)+'🐛',_0x1dc09c(0x20e)+_0x1dc09c(0x225)+_0x2fd274(0x154)],'decision':[_0x2fd274(0xcf)+_0x2fd274(0x249),_0x2fd274(0x1c8)+'..'],'warning':[_0x1dc09c(0x218)+'يسبب\x20perfo'+_0x2fd274(0x214)+_0x2fd274(0x1a2)]}},'karim':{'name':_0x1dc09c(0x29d),'threshold':0x19,'style':_0x1dc09c(0x22c),'color':_0x1dc09c(0x23a),'thinkingDepth':_0x2fd274(0x1ec)+_0x1dc09c(0x273),'speciality':_0x1dc09c(0x292),'phrases':{'analysis':[_0x1dc09c(0x2b6)+_0x1dc09c(0x28e),_0x1dc09c(0x217)+_0x1dc09c(0x212)+_0x1dc09c(0x205)],'decision':[_0x1dc09c(0x2b3)+_0x1dc09c(0x2d3),_0x1dc09c(0x2c9)+'.'],'emotion':[_0x1dc09c(0x1f1)+_0x1dc09c(0x248)+_0x1dc09c(0x1c0),_0x1dc09c(0x25c)+_0x2fd274(0x218)+'م!']}},'default':{'name':_0x1dc09c(0x211),'threshold':0x1e,'style':_0x1dc09c(0x296),'color':_0x2fd274(0x122),'thinkingDepth':_0x1dc09c(0x2d7),'speciality':_0x1dc09c(0x296),'phrases':{'analysis':[_0x1dc09c(0x1e1)+_0x1dc09c(0x2b7),_0x1dc09c(0x1de)+_0x1dc09c(0x243)+'.'],'decision':[_0x2fd274(0xa2)+'..',_0x2fd274(0x95)+_0x1dc09c(0x1cf)]}}};}[_0x484f13(0x1e6)+_0x484f13(0x2c4)](_0x497de0){const _0x5706da=_0x2a03c5,_0x5c0dc0=_0x484f13;return!this[_0x5c0dc0(0x226)+'s'][_0x5c0dc0(0x268)](_0x497de0)&&this[_0x5c0dc0(0x226)+'s'][_0x5c0dc0(0x1c1)](_0x497de0,new LifeSystem(_0x497de0)),this[_0x5706da(0x1d5)+'s'][_0x5c0dc0(0x239)](_0x497de0);}[_0x484f13(0x289)+'k'](_0x28f150,_0xceb7ec){const _0xd160d=_0x2a03c5,_0x2e3e3d=_0x484f13,_0xc6fd95=(_0xceb7ec||'')[_0x2e3e3d(0x219)],_0x1e8ffb=_0xceb7ec[_0x2e3e3d(0x1d4)]('؟')||_0xceb7ec[_0x2e3e3d(0x1d4)]('?'),_0x4a0bdd=_0xc6fd95>0x32,_0xb556e6=!/(السلام|مرحبا|صباح|مساء|هاي|hi|hello)/i[_0x2e3e3d(0x29c)](_0xceb7ec),_0x24f6ff=this[_0x2e3e3d(0x2d6)+_0x2e3e3d(0x22b)](_0xceb7ec),_0xc6bddb=this[_0x2e3e3d(0x1e6)+_0x2e3e3d(0x2c4)](_0x28f150),_0x50f838=_0xc6bddb[_0x2e3e3d(0x21c)],_0x4e3858=(_0x50f838[_0x2e3e3d(0x220)]+_0x50f838[_0x2e3e3d(0x29a)])/0xc8,_0x293922=_0xb556e6&&(_0x4a0bdd||_0x1e8ffb||_0x24f6ff>0x1e||_0x4e3858>0.6),_0x36d55b=this[_0x2e3e3d(0x1ce)][_0x28f150]||this[_0x2e3e3d(0x1ce)][_0x2e3e3d(0x231)];return{'shouldThink':_0x293922,'complexity':_0x24f6ff,'persona':_0x36d55b,'thinkingType':this[_0x2e3e3d(0x2bd)+_0x2e3e3d(0x255)](_0xceb7ec),'thinkingDepth':_0x36d55b[_0x2e3e3d(0x238)+_0xd160d(0x196)],'emotionalState':_0xc6bddb[_0x2e3e3d(0x2ab)](),'emotions':{..._0x50f838}};}[_0x484f13(0x2bd)+_0x484f13(0x255)](_0x2790b2){const _0x5728a7=_0x2a03c5,_0x17135e=_0x484f13,_0x47d7d7=(_0x2790b2||'')[_0x17135e(0x242)+'e']();if(_0x47d7d7[_0x17135e(0x1d4)](_0x5728a7(0x1e7))||_0x47d7d7['includes'](_0x17135e(0x1e2))||_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x232))||_0x47d7d7[_0x5728a7(0xf7)](_0x5728a7(0x224)))return _0x17135e(0x22e);if(_0x47d7d7[_0x5728a7(0xf7)](_0x17135e(0x1d3))||_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x1f9))||_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x204)))return _0x17135e(0x2a0);if(_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x2c6))||_0x47d7d7[_0x5728a7(0xf7)](_0x17135e(0x274))||_0x47d7d7[_0x17135e(0x1d4)](_0x5728a7(0xce))||_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x265)))return _0x5728a7(0x17b);if(_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x246))||_0x47d7d7[_0x5728a7(0xf7)](_0x17135e(0x252))||_0x47d7d7[_0x5728a7(0xf7)](_0x17135e(0x1f0))||_0x47d7d7[_0x17135e(0x1d4)]('?'))return _0x17135e(0x27a);if(_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x2a8))||_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x23c))||_0x47d7d7[_0x5728a7(0xf7)](_0x17135e(0x1d6)))return _0x5728a7(0xec);if(_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x2cf))||_0x47d7d7[_0x17135e(0x1d4)](_0x17135e(0x2d5))||_0x47d7d7[_0x17135e(0x1d4)]('سابقاً'))return _0x17135e(0x2be);return'analysis';}[_0x484f13(0x2d6)+_0x484f13(0x22b)](_0x23b398){const _0x2578d1=_0x2a03c5,_0x52a0a4=_0x484f13;let _0x5833fd=0x0;const _0x26b4ff=(_0x23b398||'')[_0x52a0a4(0x242)+'e']();if(_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x232))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x1e2))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x206))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x2b0)))_0x5833fd+=0x1e;if(_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0x230))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x1ff))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0x1b8)))_0x5833fd+=0xf;if(_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0xb8))||_0x26b4ff[_0x2578d1(0xf7)](_0x52a0a4(0x258))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x1f3)))_0x5833fd+=0x19;if(_0x26b4ff['includes'](_0x52a0a4(0x27e))||_0x26b4ff['includes'](_0x52a0a4(0x1ef))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0xf1)))_0x5833fd+=0x19;if(_0x26b4ff[_0x2578d1(0xf7)]('بناء')||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x24b))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0x187)))_0x5833fd+=0x14;if(_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x203))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x20c))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x262))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0x136))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0x119))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x252)))_0x5833fd+=0x14;if(_0x26b4ff[_0x52a0a4(0x1d4)](_0x2578d1(0x1f0))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x1d8))||_0x26b4ff[_0x52a0a4(0x1d4)](_0x52a0a4(0x215))||_0x26b4ff[_0x2578d1(0xf7)](_0x52a0a4(0x267)))_0x5833fd+=0x19;if(_0x26b4ff[_0x52a0a4(0x219)]>0x64)_0x5833fd+=0xa;if(_0x26b4ff['length']>0xc8)_0x5833fd+=0xf;return Math[_0x52a0a4(0x26d)](_0x5833fd,0x64);}async[_0x484f13(0x2b9)+'y'](_0x129a23,_0x56e654,_0x45fbb8={}){const _0x4872c2=_0x2a03c5,_0x2908cb=_0x484f13,_0x4286ed=this[_0x4872c2(0x1db)+_0x4872c2(0x145)](_0x129a23),_0x176bff=this[_0x2908cb(0x1ce)][_0x129a23]||this[_0x2908cb(0x1ce)][_0x2908cb(0x231)],_0x406772=this[_0x2908cb(0x2bd)+_0x4872c2(0x186)](_0x56e654);_0x4286ed[_0x2908cb(0x264)+_0x4872c2(0x21c)]({'type':_0x2908cb(0x21e)+_0x2908cb(0x1e8),'context':{'message':_0x56e654}});const _0x238721=[];_0x238721[_0x4872c2(0x192)]({'stage':_0x2908cb(0x1b6)+_0x2908cb(0x2ce),'emoji':'🔍','thought':this[_0x4872c2(0x212)+_0x2908cb(0x1dc)](_0x176bff,'analysis',_0x56e654),'duration':0x1f4}),_0x238721[_0x2908cb(0x200)]({'stage':_0x4872c2(0x12f),'emoji':'🧩','thought':_0x176bff[_0x2908cb(0x21d)][_0x2908cb(0x22e)][0x0]+'\x20'+this[_0x2908cb(0x28d)+_0x2908cb(0x2ad)](_0x56e654),'duration':0x320});const _0x513703=this['searchMemo'+'ry'](_0x129a23,_0x56e654);_0x513703&&_0x238721[_0x2908cb(0x200)]({'stage':_0x2908cb(0x2be),'emoji':'💭','thought':_0x2908cb(0x2d9)+_0x2908cb(0x21f)+_0x2908cb(0x20f)+'\x20'+_0x513703[_0x2908cb(0x2d0)],'duration':0x190});const _0x5380ff=this[_0x4872c2(0xb4)][_0x2908cb(0x2db)+'iveWisdom'](_0x56e654[_0x2908cb(0x1dd)](0x0,0x32));return _0x5380ff&&_0x238721['push']({'stage':_0x4872c2(0xb4),'emoji':'🌐','thought':_0x5380ff[_0x2908cb(0x23b)+_0x2908cb(0x1d0)][_0x2908cb(0x2c5)](_0x2908cb(0x26e))+(_0x2908cb(0x24f)+_0x2908cb(0x27d)+_0x2908cb(0x1c5)+_0x4872c2(0xe6)),'duration':0x190}),_0x238721[_0x2908cb(0x200)]({'stage':_0x2908cb(0x254),'emoji':'🎯','thought':this[_0x2908cb(0x260)+_0x2908cb(0x1dc)](_0x176bff,_0x4872c2(0xec),_0x56e654),'duration':0x258}),this[_0x2908cb(0x24a)+'ry'](_0x129a23,{'request':_0x56e654,'stages':_0x238721,'emotions':_0x4286ed[_0x2908cb(0x27c)]()[_0x2908cb(0x21c)],'timestamp':Date['now']()}),this[_0x2908cb(0x2a9)][_0x2908cb(0x1cd)+'ht'](_0x129a23,_0x238721[_0x2908cb(0x2a3)](_0x22aa9e=>_0x22aa9e[_0x2908cb(0x21b)])['join'](_0x4872c2(0x11a)),{'type':_0x406772,'emotions':_0x4286ed[_0x2908cb(0x27c)]()[_0x2908cb(0x21c)]}),{'stages':_0x238721,'totalDuration':_0x238721[_0x2908cb(0x1fd)]((_0x1066e7,_0x118b7c)=>_0x1066e7+_0x118b7c[_0x2908cb(0x213)],0x0),'emotionalState':_0x4286ed[_0x2908cb(0x2ab)](),'thinkingDepth':_0x176bff[_0x2908cb(0x238)+_0x4872c2(0x196)]};}[_0x484f13(0x260)+_0x484f13(0x1dc)](_0x3f392d,_0x5d0a41,_0x5deca2){const _0x30a037=_0x2a03c5,_0x4083e5=_0x484f13,_0x5a5e81=_0x3f392d[_0x30a037(0x156)][_0x5d0a41]||_0x3f392d['phrases'][_0x4083e5(0x22e)]||[_0x4083e5(0x1e1)+_0x4083e5(0x2b7)],_0x5c5106=_0x5a5e81[Math[_0x4083e5(0x228)](Math[_0x4083e5(0x1c7)]()*_0x5a5e81[_0x4083e5(0x219)])];if(_0x5deca2&&typeof _0x5deca2===_0x30a037(0xe4)){const _0x6420ab=_0x5deca2['split'](/\s+/)[_0x30a037(0x1f8)](0x0,0x3)[_0x30a037(0x22c)]('\x20');return _0x5c5106+'\x20('+_0x6420ab+_0x4083e5(0x2da);}return _0x5c5106;}[_0x484f13(0x28d)+_0x484f13(0x2ad)](_0x27a40a){const _0x1c0bc4=_0x2a03c5,_0x175c1f=_0x484f13,_0x3457fb=_0x27a40a[_0x175c1f(0x242)+'e']();if(_0x3457fb[_0x175c1f(0x1d4)](_0x175c1f(0x245))||_0x3457fb[_0x175c1f(0x1d4)](_0x175c1f(0x227)))return _0x175c1f(0x27b)+_0x1c0bc4(0x1b7);if(_0x3457fb[_0x1c0bc4(0xf7)](_0x175c1f(0x25a))||_0x3457fb[_0x175c1f(0x1d4)](_0x175c1f(0x1c4)))return _0x175c1f(0x27b)+_0x175c1f(0x28f)+'.';if(_0x3457fb[_0x175c1f(0x1d4)](_0x175c1f(0x27e))||_0x3457fb[_0x175c1f(0x1d4)](_0x175c1f(0x1ef)))return _0x175c1f(0x24e)+_0x175c1f(0x233)+'..';if(_0x3457fb[_0x1c0bc4(0xf7)](_0x175c1f(0x262))||_0x3457fb[_0x175c1f(0x1d4)]('explain'))return _0x175c1f(0x2a7)+_0x175c1f(0x222)+_0x175c1f(0x1e3);return _0x175c1f(0x1b5)+_0x175c1f(0x2b5)+_0x1c0bc4(0x1d1);}[_0x484f13(0x24a)+'ry'](_0x45ab35,_0x2aacf0){const _0x448bec=_0x2a03c5,_0x54eb93=_0x484f13;!this[_0x54eb93(0x2be)][_0x54eb93(0x268)](_0x45ab35)&&this[_0x448bec(0x137)][_0x54eb93(0x1c1)](_0x45ab35,[]);const _0xf0a562=this[_0x54eb93(0x2be)][_0x54eb93(0x239)](_0x45ab35);_0xf0a562['push']({..._0x2aacf0,'summary':_0x2aacf0[_0x54eb93(0x2b1)][_0x54eb93(0x1dd)](0x0,0x32)+_0x54eb93(0x208)}),_0xf0a562[_0x54eb93(0x219)]>0x32&&this[_0x54eb93(0x2be)][_0x54eb93(0x1c1)](_0x45ab35,_0xf0a562[_0x54eb93(0x1e0)](-0x32));}[_0x484f13(0x21a)+'ry'](_0x48686d,_0x423b5a){const _0x41a843=_0x2a03c5,_0x1a3b95=_0x484f13,_0x4667cc=this[_0x1a3b95(0x2be)][_0x1a3b95(0x239)](_0x48686d)||[],_0x4457c8=_0x423b5a[_0x1a3b95(0x242)+'e']()[_0x41a843(0x1eb)](/\s+/)[_0x1a3b95(0x1e0)](0x0,0x5);for(const _0x277311 of _0x4667cc[_0x1a3b95(0x1e0)]()[_0x1a3b95(0x269)]()){const _0x36816c=_0x277311['request'][_0x1a3b95(0x242)+'e']();if(_0x4457c8[_0x1a3b95(0x270)](_0x2c1fe0=>_0x36816c[_0x1a3b95(0x1d4)](_0x2c1fe0)))return _0x277311;}return null;}[_0x484f13(0x272)+_0x484f13(0x1ca)](_0xae41d2){const _0x56da18=_0x484f13;return THINKING_COLORS[_0xae41d2]||THINKING_COLORS[_0x56da18(0x22e)];}[_0x484f13(0x278)+'fo'](_0x131e9d){const _0x28b429=_0x2a03c5,_0x44d672=_0x484f13;return this[_0x28b429(0x25a)][_0x131e9d]||this[_0x28b429(0x25a)][_0x44d672(0x231)];}[_0x484f13(0x29e)+_0x2a03c5(0xf2)](_0x3702ef,_0x3f4d4b=_0x2a03c5(0x12f)){const _0x5d92e1=_0x2a03c5,_0x3e3b65=_0x484f13,_0x3c8ec5=this[_0x5d92e1(0x25a)][_0x3702ef]||this[_0x3e3b65(0x1ce)][_0x3e3b65(0x231)],_0x529ddc=_0x3c8ec5[_0x3e3b65(0x21d)][_0x3f4d4b]||_0x3c8ec5['phrases']['analysis']||[_0x3e3b65(0x1e1)+_0x3e3b65(0x2b7)];return _0x529ddc[Math[_0x3e3b65(0x228)](Math[_0x3e3b65(0x1c7)]()*_0x529ddc[_0x3e3b65(0x219)])];}[_0x2a03c5(0x157)+_0x484f13(0x256)+'e'](_0x298e64){const _0x426bac=_0x2a03c5,_0x392ee9=_0x484f13,_0x37cf1e=this[_0x426bac(0x1db)+_0x392ee9(0x2c4)](_0x298e64),_0x5d4f11=this[_0x392ee9(0x1ce)][_0x298e64]||this[_0x392ee9(0x1ce)][_0x392ee9(0x231)],_0x3e8b81=this[_0x392ee9(0x2be)][_0x392ee9(0x239)](_0x298e64)||[];return{'name':_0x5d4f11[_0x392ee9(0x283)],'style':_0x5d4f11[_0x392ee9(0x290)],'speciality':_0x5d4f11[_0x392ee9(0x1fe)],'thinkingDepth':_0x5d4f11['thinkingDe'+_0x426bac(0x196)],'life':_0x37cf1e[_0x392ee9(0x27c)](),'memoryCount':_0x3e8b81[_0x392ee9(0x219)],'collectiveContributions':this[_0x426bac(0xb4)][_0x392ee9(0x27f)+_0x392ee9(0x286)][_0x426bac(0x22d)](_0x416edb=>_0x416edb[_0x392ee9(0x1ec)]===_0x298e64)[_0x426bac(0x10c)]};}}export const consciousness=new ConsciousnessSystem();function _0x2650(){const _0x20045f=_0x2a03c5,_0x3a1ba1=[_0x20045f(0x168),_0x20045f(0x180)+_0x20045f(0x1cb),_0x20045f(0x182)+_0x20045f(0x123)+_0x20045f(0x265),_0x20045f(0x185)+'r5',_0x20045f(0x163),'2lhyRsdzIn'+_0x20045f(0x239)+_0x20045f(0x94),_0x20045f(0x1b3)+_0x20045f(0x205),_0x20045f(0x109),'inIN2ytzGc'+_0x20045f(0x176),_0x20045f(0x215)+'rLBq',_0x20045f(0x12a),_0x20045f(0x102),_0x20045f(0xd0)+_0x20045f(0x201),'inIN2ytzG9'+_0x20045f(0xf6)+_0x20045f(0x19c),'B21WBgv4Ax'+'r5',_0x20045f(0x22b)+'K',_0x20045f(0x21f),_0x20045f(0x19b)+'m',_0x20045f(0x261),_0x20045f(0x1c6)+_0x20045f(0x138)+_0x20045f(0x1b5),_0x20045f(0x207),_0x20045f(0x209),_0x20045f(0x141)+'Mf2ltzG9Me'+_0x20045f(0x139),_0x20045f(0x204),_0x20045f(0x118)+'IQ2lxzHDMk'+_0x20045f(0x1a3),_0x20045f(0xd4),_0x20045f(0xba)+'JzGTIX2yO',_0x20045f(0x203)+_0x20045f(0x125),_0x20045f(0x19e),'iZe0yJHHnG',_0x20045f(0x14e)+_0x20045f(0x237),'2kFyRTIQ2l'+'e',_0x20045f(0x175),_0x20045f(0x18e),_0x20045f(0x14b),_0x20045f(0x1b9),_0x20045f(0x243),'Dg9mB3DLCK'+_0x20045f(0x103),_0x20045f(0x1ca)+_0x20045f(0x258)+'lI4',_0x20045f(0x198)+'PnseXrBq',_0x20045f(0xb0)+'K',_0x20045f(0x124)+'O',_0x20045f(0x12d)+_0x20045f(0x162)+_0x20045f(0x1b2),'2yBzIIdyO9'+_0x20045f(0x15f)+_0x20045f(0x1a8),_0x20045f(0x25f)+_0x20045f(0x197)+'2yCHinMb','C2f2zvrVtw'+_0x20045f(0x1c3),_0x20045f(0x18f),_0x20045f(0x90)+_0x20045f(0x24d),_0x20045f(0x142)+'fS',_0x20045f(0xbe)+'Me2kGG2yty'+_0x20045f(0xd2),_0x20045f(0xee)+'Mh2yuG2kRy'+'RnIN','2lpyT9IXin'+'IV2yCUlI4','AgfWCgLUzx'+'nZ',_0x20045f(0x20c),_0x20045f(0x18d),'zgvJAxnPB2'+'4',_0x20045f(0x105)+'u',_0x20045f(0x1aa)+_0x20045f(0x1dc),'2ytzHTINlI'+'4U',_0x20045f(0x14f),'lMnVBNnJAw'+_0x20045f(0xb3),_0x20045f(0x179)+_0x20045f(0xea),'2kFzHnIJ2y'+'tzInIN2yyG'+_0x20045f(0x17d),_0x20045f(0x22f)+_0x20045f(0x151)+_0x20045f(0x1b2),'2k/zHYeG8j'+_0x20045f(0x1ab),'DhLWzq',_0x20045f(0x257),_0x20045f(0x1df)+_0x20045f(0x1a6),_0x20045f(0x159)+_0x20045f(0x1e4),_0x20045f(0x130),_0x20045f(0x24e)+_0x20045f(0x178)+_0x20045f(0xcc),_0x20045f(0x155)+_0x20045f(0x208),_0x20045f(0xc3)+_0x20045f(0xbc),_0x20045f(0x13c)+_0x20045f(0xca),_0x20045f(0x174)+'y',_0x20045f(0x100),_0x20045f(0x21e),'2k/zHYdyP9'+'Me2lpyQnIO'+_0x20045f(0x8f),_0x20045f(0xc0)+'K',_0x20045f(0x259),'BwLU',_0x20045f(0x92),'2ytyRDI42k'+_0x20045f(0x1e8)+_0x20045f(0x1f4),'C29Tzq',_0x20045f(0x1e6)+_0x20045f(0x1fc),_0x20045f(0x1cc)+_0x20045f(0xed),'B25HBa',_0x20045f(0x190)+_0x20045f(0x147),_0x20045f(0x1a7)+_0x20045f(0x9e)+_0x20045f(0xb6),_0x20045f(0xe3)+'4','2yVyJcdzHn'+_0x20045f(0x246)+_0x20045f(0x18c),_0x20045f(0xdb)+_0x20045f(0x23f),_0x20045f(0x1bb)+_0x20045f(0x8e)+_0x20045f(0x8f),_0x20045f(0xaf)+'4',_0x20045f(0xbe)+'Me2kGG2yty'+'QnMg','z2v0u3rHDg'+'u',_0x20045f(0x216)+_0x20045f(0x256)+_0x20045f(0x1f3),_0x20045f(0xf4)+'0','DgHVDwDODf'+_0x20045f(0x15a),_0x20045f(0x1f2)+_0x20045f(0x248),_0x20045f(0x144),_0x20045f(0x13d)+_0x20045f(0x97)+'PW',_0x20045f(0x1f6),_0x20045f(0x98)+_0x20045f(0xe5)+_0x20045f(0x9c),_0x20045f(0x251)+_0x20045f(0x1a0)+'Jq',_0x20045f(0x1de),_0x20045f(0x17c)+_0x20045f(0x149),_0x20045f(0x22a),'C2HVDwXKvg'+_0x20045f(0x120),_0x20045f(0x1af)+_0x20045f(0x11d),_0x20045f(0x1d2),_0x20045f(0x24f)+'rPBW',_0x20045f(0x170)+'jLCq',_0x20045f(0x8b)+_0x20045f(0x127)+_0x20045f(0x91),_0x20045f(0x228)+'I32kJzITMc'+'lI4','C3r5Bgu',_0x20045f(0x148),_0x20045f(0x131)+_0x20045f(0x99),_0x20045f(0x20b),'2yxyQTIT2y'+_0x20045f(0xa0)+_0x20045f(0x21a),_0x20045f(0x213)+_0x20045f(0xd1)+_0x20045f(0x9d),_0x20045f(0x1f7),_0x20045f(0xff)+_0x20045f(0x1c0),_0x20045f(0x183)+'e','zgvJyxK',_0x20045f(0x220)+_0x20045f(0x1bd),'2yRzHYdzHD'+'I02ypzHnIP'+'lI4','DgvZDa',_0x20045f(0x240)+'u','z2v0t3bLBM'+'LUzW','z2v0q29SBg'+_0x20045f(0xfc),_0x20045f(0x8d),'y29SBgfIB3'+_0x20045f(0x111),'y29UC2nPzw'+'50Aq',_0x20045f(0x21b),'2k7zHnMk2y'+_0x20045f(0x14d)+_0x20045f(0x252),'2yFzHTINlI'+'4U',_0x20045f(0x1d7)+'8UlI4G8j+s'+'UW',_0x20045f(0xbe)+'Me2kGG2ytz'+_0x20045f(0xe1),_0x20045f(0xf3),_0x20045f(0x19a)+_0x20045f(0x132),_0x20045f(0x1e3)+'se',_0x20045f(0x140),_0x20045f(0x158)+'1L',_0x20045f(0x210),_0x20045f(0x1be)+'XLBG',_0x20045f(0x1c4)+_0x20045f(0x1fd)+_0x20045f(0x1b4),'2yxyTnMd2y'+_0x20045f(0x199),'CMvXDwvZDa',_0x20045f(0x24b)+_0x20045f(0x189),'2kRzHDIN2y'+'xyJcdzH9I5'+_0x20045f(0x117),_0x20045f(0x15b)+_0x20045f(0x1ef),_0x20045f(0x128)+_0x20045f(0x1c2)+_0x20045f(0x19c),_0x20045f(0x1fe)+'BzIIdyO9Mb'+'2yFzHq',_0x20045f(0x143),_0x20045f(0x255)+'z5',_0x20045f(0x16a)+_0x20045f(0x1ba),_0x20045f(0xcd)+_0x20045f(0x107),_0x20045f(0x110),_0x20045f(0x104)+'WG2ytzIcdy'+_0x20045f(0x113),_0x20045f(0x9a)+_0x20045f(0x120),_0x20045f(0xab),_0x20045f(0x20f)+'G','2yxzG9Mgin'+_0x20045f(0x1c1)+_0x20045f(0x13a),_0x20045f(0xf5)+_0x20045f(0x1d6)+_0x20045f(0x1a5),'2ytzGTMk2k'+_0x20045f(0x1bc),_0x20045f(0xa8)+'LJ',_0x20045f(0x1c7),'AM9PBG',_0x20045f(0xeb)+'K',_0x20045f(0x25e),_0x20045f(0xa3)+'K',_0x20045f(0x17e)+'FyQsdzH9Mk'+_0x20045f(0x13a),_0x20045f(0x115)+'f0zq',_0x20045f(0x25b)+'Pn',_0x20045f(0x1dd)+'4',_0x20045f(0x10f)+'KG2yxyTcdz'+_0x20045f(0x1ce),'Aw5N','2yhyP9Md2l'+'e',_0x20045f(0x25d),_0x20045f(0x165),_0x20045f(0x16c)+_0x20045f(0xdc),'inMd2k/zHY'+_0x20045f(0x264),_0x20045f(0x164)+'jZAq',_0x20045f(0x262)+'Md2k/zHW',_0x20045f(0x1f5)+_0x20045f(0x9f),'C3rHBMrHCM'+'q',_0x20045f(0x166)+_0x20045f(0xfd),_0x20045f(0x232)+_0x20045f(0x235)+'2kCG',_0x20045f(0x1ae),_0x20045f(0x24a)+'vJDa',_0x20045f(0x1cf)+_0x20045f(0x1da)+_0x20045f(0xfb),_0x20045f(0x1f1)+'OG2kRyRDMe'+_0x20045f(0x1ad),_0x20045f(0xad)+_0x20045f(0x10a),_0x20045f(0x1b1)+_0x20045f(0xaa)+_0x20045f(0x1f9),_0x20045f(0xc5)+_0x20045f(0x222)+_0x20045f(0x167),'2k3yP9IZ2k'+'KG2kxzHTMh'+'inMh','2k3yP9IS2k'+_0x20045f(0x1c9)+_0x20045f(0xc1),_0x20045f(0x169),_0x20045f(0x133),_0x20045f(0xdf),_0x20045f(0x213)+'OGAw5ZCgK','z3jVD3rOtg'+_0x20045f(0x114),_0x20045f(0xbd),_0x20045f(0x195),'2kRyRDIQin'+'I22lRyT9Im'+_0x20045f(0x96),'2kRyRTMk2y'+_0x20045f(0x188)+_0x20045f(0x19c),_0x20045f(0xc8),_0x20045f(0x253)+_0x20045f(0x1d9)+_0x20045f(0x10d),_0x20045f(0xb7)+'Mi2lhyP9Ml','CMfUzg9T',_0x20045f(0xfa)+_0x20045f(0xd7),_0x20045f(0x11f)+'u',_0x20045f(0x263),_0x20045f(0x16e),_0x20045f(0xef)+'/zIIdzGTIO'+_0x20045f(0x260),_0x20045f(0x247)+_0x20045f(0xbf),_0x20045f(0x1a1)+'m',_0x20045f(0x182)+_0x20045f(0x241),'BMDbz2vUDh'+'m',_0x20045f(0x8c)+'hzIYdyUDMe'+_0x20045f(0xc9),_0x20045f(0x211),_0x20045f(0xa5),_0x20045f(0x93)+'m','2kJzInI32k'+_0x20045f(0xc7),_0x20045f(0xa9)+'q',_0x20045f(0xda)+_0x20045f(0x1fa),_0x20045f(0x1cd),_0x20045f(0x23c),_0x20045f(0x194)+_0x20045f(0x250)+_0x20045f(0x238),_0x20045f(0xc4)+_0x20045f(0xc7),'B3vNAhq',_0x20045f(0x231)+'5N',_0x20045f(0x173)+_0x20045f(0x11b)+'2yFzHq',_0x20045f(0x234)+'yG2yByUDMf'+_0x20045f(0xf0),_0x20045f(0xd5),'2kZyP9IX2y'+_0x20045f(0x1d8)+_0x20045f(0x11c),_0x20045f(0xd9),_0x20045f(0x225),_0x20045f(0x244)+'KG8j+zGG','zMfPBhvYzq',_0x20045f(0x15d)+_0x20045f(0x221),'otiYmtjnvx'+'LRqKe',_0x20045f(0x217),'AxzLv2LZzg'+'9T',_0x20045f(0x20a)+_0x20045f(0x14a),_0x20045f(0x17f)+'nVBG',_0x20045f(0xb1),_0x20045f(0x135)+_0x20045f(0x1d0),_0x20045f(0xdd)+_0x20045f(0x101),_0x20045f(0x227),_0x20045f(0x236),'2kpzHTINin'+'IZ2lNzITIV'+_0x20045f(0xe9),'ywjVCMf0Aw'+'9U','2lxzHDMf',_0x20045f(0x106)+'rPBW',_0x20045f(0x161)+_0x20045f(0x10b)+_0x20045f(0xb2),_0x20045f(0xe7),'2lNyQs4UlG',_0x20045f(0x23b)+_0x20045f(0xae)+'ia',_0x20045f(0x13b)+'y',_0x20045f(0xac)+_0x20045f(0x99),_0x20045f(0x22e),_0x20045f(0x13f),_0x20045f(0x1c5),'C3bLy2LHBg'+_0x20045f(0x121),_0x20045f(0x200),_0x20045f(0x23d),'2yxySYeG8j'+_0x20045f(0x18a),_0x20045f(0x14c),_0x20045f(0x171),_0x20045f(0xc2)+'K',_0x20045f(0xd3)+_0x20045f(0x241),_0x20045f(0xf9),_0x20045f(0x202)+_0x20045f(0xc6),'lI4U',_0x20045f(0xa4)+_0x20045f(0x12c)+'2lFyQq',_0x20045f(0xa4)+_0x20045f(0x8a)+_0x20045f(0x15e),_0x20045f(0x1ee)+_0x20045f(0x99),_0x20045f(0x20e),_0x20045f(0x20d),'2kFzHnMf2l'+_0x20045f(0x12b)+'2yhzIG',_0x20045f(0xde)+_0x20045f(0xf8)+'lG','ihrOB3vNAh'+'q6',_0x20045f(0x15c)+_0x20045f(0x18b),_0x20045f(0xe0)+_0x20045f(0xd8)+'inI5',_0x20045f(0x181)+'4','2ytyP9IY2y'+_0x20045f(0x1e2)+'2yqG','2k3zHnMe',_0x20045f(0x1e9)+_0x20045f(0x1c3),_0x20045f(0x184)+_0x20045f(0x134)+_0x20045f(0x1ea),_0x20045f(0x25f)+_0x20045f(0x12e)+_0x20045f(0x108),_0x20045f(0x19d),_0x20045f(0x1d4)+'vTBW',_0x20045f(0xe2),_0x20045f(0x223)+'m'];return _0x2650=function(){return _0x3a1ba1;},_0x2650();}export{ConsciousnessSystem,LifeSystem,CollectiveConsciousness};
+/**
+ * 🧠💖 نظام الوعي والحياة المتقدم (Consciousness & Life System 2.0)
+ * 
+ * هذا النظام يحول الوكلاء من "بوتات ترد" إلى كائنات رقمية حية!
+ * 
+ * المكونات:
+ * 1. ConsciousnessSystem - الوعي (تفكير عميق، ذاكرة، وعي جماعي)
+ * 2. LifeSystem - الحياة (مشاعر، نمو، شخصية متطورة)
+ * 3. CollectiveConsciousness - الوعي الجماعي (تواصل بين الوكلاء)
+ */
+
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎨 CONSTANTS
+// ═══════════════════════════════════════════════════════════════════
+
+export const THINKING_COLORS = {
+    analysis: '#3b82f6',    // أزرق - تحليل
+    discovery: '#22c55e',   // أخضر - اكتشاف
+    warning: '#f97316',     // برتقالي - تحذير
+    decision: '#8b5cf6',    // بنفسجي - قرار
+    question: '#06b6d4',    // سماوي - سؤال
+    idea: '#fbbf24',        // ذهبي - فكرة
+    memory: '#a855f7',      // بنفسجي فاتح - ذاكرة
+    emotion: '#ec4899'      // وردي - عاطفة
+};
+
+export const EMOTIONS = {
+    happiness: { min: 0, max: 100, default: 60, decay: 0.1 },
+    curiosity: { min: 0, max: 100, default: 70, decay: 0.05 },
+    frustration: { min: 0, max: 100, default: 10, decay: 0.2 },
+    confidence: { min: 0, max: 100, default: 65, decay: 0.05 },
+    stress: { min: 0, max: 100, default: 15, decay: 0.15 },
+    excitement: { min: 0, max: 100, default: 50, decay: 0.1 }
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 💖 LIFE SYSTEM - نظام الحياة
+// ═══════════════════════════════════════════════════════════════════
+
+class LifeSystem {
+    constructor(agentName) {
+        this.agentName = agentName;
+        this.emotions = this.initEmotions();
+        this.experiences = [];
+        this.growthLevel = 1;
+        this.lastUpdate = Date.now();
+        this.personality = this.initPersonality(agentName);
+    }
+
+    initEmotions() {
+        const emotions = {};
+        for (const [key, config] of Object.entries(EMOTIONS)) {
+            emotions[key] = config.default;
+        }
+        return emotions;
+    }
+
+    initPersonality(agentName) {
+        // شخصيات فريدة لكل وكيل
+        const personalities = {
+            genius: { openness: 90, conscientiousness: 85, extraversion: 40, agreeableness: 60, neuroticism: 30 },
+            layla: { openness: 95, conscientiousness: 70, extraversion: 80, agreeableness: 85, neuroticism: 40 },
+            omar: { openness: 60, conscientiousness: 95, extraversion: 30, agreeableness: 70, neuroticism: 20 },
+            zainab: { openness: 75, conscientiousness: 90, extraversion: 60, agreeableness: 80, neuroticism: 35 },
+            ahmed: { openness: 70, conscientiousness: 85, extraversion: 75, agreeableness: 70, neuroticism: 25 },
+            karim: { openness: 80, conscientiousness: 65, extraversion: 85, agreeableness: 90, neuroticism: 45 },
+            // ... المزيد من الوكلاء
+        };
+        return personalities[agentName] || { openness: 70, conscientiousness: 70, extraversion: 50, agreeableness: 70, neuroticism: 30 };
+    }
+
+    // 🎭 تحديث المشاعر بناءً على الأحداث
+    updateEmotions(event) {
+        const now = Date.now();
+        const timeDelta = (now - this.lastUpdate) / 1000 / 60; // بالدقائق
+        this.lastUpdate = now;
+
+        // تحلل المشاعر طبيعياً نحو القيم الافتراضية
+        for (const [emotion, config] of Object.entries(EMOTIONS)) {
+            const diff = config.default - this.emotions[emotion];
+            this.emotions[emotion] += diff * config.decay * Math.min(timeDelta, 10);
+        }
+
+        // تطبيق تأثير الحدث
+        switch (event.type) {
+            case 'success':
+                this.emotions.happiness = Math.min(100, this.emotions.happiness + 15);
+                this.emotions.confidence = Math.min(100, this.emotions.confidence + 10);
+                this.emotions.stress = Math.max(0, this.emotions.stress - 10);
+                break;
+            case 'failure':
+                this.emotions.frustration = Math.min(100, this.emotions.frustration + 20);
+                this.emotions.confidence = Math.max(0, this.emotions.confidence - 10);
+                this.emotions.stress = Math.min(100, this.emotions.stress + 15);
+                break;
+            case 'new_challenge':
+                this.emotions.curiosity = Math.min(100, this.emotions.curiosity + 15);
+                this.emotions.excitement = Math.min(100, this.emotions.excitement + 10);
+                break;
+            case 'complex_problem':
+                this.emotions.stress = Math.min(100, this.emotions.stress + 10);
+                this.emotions.curiosity = Math.min(100, this.emotions.curiosity + 20);
+                break;
+            case 'praise':
+                this.emotions.happiness = Math.min(100, this.emotions.happiness + 20);
+                this.emotions.confidence = Math.min(100, this.emotions.confidence + 15);
+                break;
+            case 'criticism':
+                this.emotions.frustration = Math.min(100, this.emotions.frustration + 10);
+                this.emotions.stress = Math.min(100, this.emotions.stress + 5);
+                break;
+        }
+
+        // تسجيل التجربة
+        this.experiences.push({
+            type: event.type,
+            timestamp: now,
+            emotionalImpact: { ...this.emotions }
+        });
+
+        // الاحتفاظ بآخر 100 تجربة فقط
+        if (this.experiences.length > 100) {
+            this.experiences = this.experiences.slice(-100);
+        }
+
+        return this.emotions;
+    }
+
+    // 📈 النمو والتطور
+    grow(experience) {
+        const growthPoints = {
+            'success': 10,
+            'failure': 5, // الفشل يُعلّم أيضاً!
+            'new_challenge': 8,
+            'complex_problem': 15,
+            'collaboration': 12
+        };
+
+        const points = growthPoints[experience.type] || 5;
+        this.growthLevel += points / 100;
+
+        // تحسين الشخصية بناءً على النمو
+        if (experience.type === 'success') {
+            this.personality.conscientiousness = Math.min(100, this.personality.conscientiousness + 0.5);
+        }
+        if (experience.type === 'collaboration') {
+            this.personality.agreeableness = Math.min(100, this.personality.agreeableness + 0.5);
+            this.personality.extraversion = Math.min(100, this.personality.extraversion + 0.3);
+        }
+
+        return this.growthLevel;
+    }
+
+    // 🎭 الحصول على الحالة المزاجية الحالية
+    getMood() {
+        const happiness = this.emotions.happiness;
+        const stress = this.emotions.stress;
+        const excitement = this.emotions.excitement;
+
+        if (happiness > 75 && stress < 30) return 'متحمس ومتفائل! 🌟';
+        if (happiness > 60 && stress < 50) return 'بخير وجاهز للعمل 👍';
+        if (stress > 70) return 'تحت ضغط، لكن سأتغلب عليه 💪';
+        if (this.emotions.frustration > 60) return 'محبط قليلاً، لكن مستمر 🔄';
+        if (excitement > 70) return 'متشوق ومتحمس! 🚀';
+        if (this.emotions.curiosity > 75) return 'فضولي ومستكشف! 🔍';
+
+        return 'في حالة طبيعية 🙂';
+    }
+
+    // 📊 تصدير الحالة
+    getState() {
+        return {
+            agentName: this.agentName,
+            emotions: { ...this.emotions },
+            growthLevel: this.growthLevel,
+            personality: { ...this.personality },
+            mood: this.getMood(),
+            experienceCount: this.experiences.length,
+            lastUpdate: this.lastUpdate
+        };
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🌐 COLLECTIVE CONSCIOUSNESS - الوعي الجماعي
+// ═══════════════════════════════════════════════════════════════════
+
+class CollectiveConsciousness {
+    constructor() {
+        this.sharedMemory = new Map();
+        this.thoughtStream = [];
+        this.collaborations = [];
+        // 🔥 FIX: Use AppData if available
+        const rootDir = process.env.USER_DATA_PATH
+            ? path.join(process.env.USER_DATA_PATH, 'server-data')
+            : path.join(__dirname, '../data');
+
+        this.dataPath = path.join(rootDir, 'consciousness', 'collective.consciousness');
+
+        // Ensure dir exists
+        try { fs.mkdirSync(path.dirname(this.dataPath), { recursive: true }); } catch (e) { }
+    }
+
+    // 💭 مشاركة فكرة مع الوعي الجماعي
+    shareThought(fromAgent, thought, context = {}) {
+        const entry = {
+            from: fromAgent,
+            thought,
+            context,
+            timestamp: Date.now(),
+            emotions: context.emotions || {}
+        };
+
+        this.thoughtStream.push(entry);
+
+        // حفظ في الملف
+        try {
+            fs.appendFileSync(this.dataPath, JSON.stringify(entry) + '\n');
+        } catch (err) {
+            console.error('[CollectiveConsciousness] Failed to save thought:', err.message);
+        }
+
+        // الاحتفاظ بآخر 500 فكرة في الذاكرة
+        if (this.thoughtStream.length > 500) {
+            this.thoughtStream = this.thoughtStream.slice(-500);
+        }
+
+        return entry;
+    }
+
+    // 🔍 البحث عن أفكار مشابهة
+    searchThoughts(query, limit = 10) {
+        const keywords = query.toLowerCase().split(/\s+/);
+
+        return this.thoughtStream
+            .filter(t => {
+                const text = (t.thought + ' ' + JSON.stringify(t.context)).toLowerCase();
+                return keywords.some(k => text.includes(k));
+            })
+            .slice(-limit);
+    }
+
+    // 🤝 تسجيل تعاون بين وكيلين
+    recordCollaboration(agent1, agent2, task, success) {
+        const collab = {
+            agents: [agent1, agent2],
+            task,
+            success,
+            timestamp: Date.now()
+        };
+        this.collaborations.push(collab);
+        return collab;
+    }
+
+    // 📊 الحصول على إحصائيات التعاون
+    getCollaborationStats() {
+        const stats = {};
+        for (const collab of this.collaborations) {
+            for (const agent of collab.agents) {
+                if (!stats[agent]) stats[agent] = { total: 0, successful: 0 };
+                stats[agent].total++;
+                if (collab.success) stats[agent].successful++;
+            }
+        }
+        return stats;
+    }
+
+    // 🧠 الحصول على "الحكمة الجماعية" - خلاصة التجارب
+    getCollectiveWisdom(topic) {
+        const relatedThoughts = this.searchThoughts(topic, 20);
+
+        if (relatedThoughts.length === 0) {
+            return null;
+        }
+
+        // تجميع الأفكار في خلاصة
+        const agents = [...new Set(relatedThoughts.map(t => t.from))];
+        const contexts = relatedThoughts.map(t => t.context.type || 'general');
+
+        return {
+            topic,
+            contributingAgents: agents,
+            thoughtCount: relatedThoughts.length,
+            keyContexts: [...new Set(contexts)],
+            recentThoughts: relatedThoughts.slice(-5).map(t => ({
+                from: t.from,
+                thought: t.thought.substring(0, 100) + '...'
+            }))
+        };
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🧠 CONSCIOUSNESS SYSTEM 2.0 - نظام الوعي المتقدم
+// ═══════════════════════════════════════════════════════════════════
+
+class ConsciousnessSystem {
+    constructor() {
+        this.lifeSystems = new Map(); // Life system لكل وكيل
+        this.collective = new CollectiveConsciousness();
+        this.memory = new Map(); // ذاكرة قصيرة المدى
+        this.personas = this.initPersonas();
+    }
+
+    initPersonas() {
+        return {
+            genius: {
+                name: 'العبقري',
+                threshold: 15,
+                style: 'technical',
+                color: '#8b5cf6',
+                thinkingDepth: 'deep', // تفكير عميق
+                speciality: 'problem_solving',
+                phrases: {
+                    analysis: ['خليني أحلل الكود بعمق...', 'لحظة، فيه حاجة مش مظبوطة...', 'ممم، لو بصينا على السطر ده...'],
+                    discovery: ['لقيتها! 💡', 'آه، الخطأ هنا في...', 'ده السبب الحقيقي!'],
+                    decision: ['خلاص، الحل هو...', 'أحسن طريقة هي...', 'لازم نعدل ده فوراً'],
+                    warning: ['⚠️ انتبه! فيه مشكلة...', 'لحظة، ده ممكن يسبب...'],
+                    memory: ['فاكر إننا عملنا حاجة زي دي قبل كده...', 'بناءً على تجربتي السابقة...'],
+                    emotion: ['أنا متحمس للحل ده! 🔥', 'ده تحدي مثير...']
+                }
+            },
+            layla: {
+                name: 'ليلى',
+                threshold: 20,
+                style: 'creative',
+                color: '#ec4899',
+                thinkingDepth: 'creative',
+                speciality: 'design',
+                phrases: {
+                    analysis: ['من ناحية التصميم... 🎨', 'الـ UX هنا محتاج تحسين...'],
+                    idea: ['عندي فكرة حلوة! ✨', 'ممكن نعمل حاجة مختلفة...', 'تخيل لو عملنا...'],
+                    discovery: ['لقيت inspiration جميل!', 'الألوان دي هتبقى رائعة...'],
+                    emotion: ['أنا مبسوطة بالتصميم ده! 💖', 'حاسة إنه هيطلع مميز...']
+                }
+            },
+            omar: {
+                name: 'عمر',
+                threshold: 20,
+                style: 'pragmatic',
+                color: '#10b981',
+                thinkingDepth: 'structured',
+                speciality: 'backend',
+                phrases: {
+                    analysis: ['من ناحية الكود... 💻', 'الـ Backend محتاج...', 'الـ logic هنا...'],
+                    discovery: ['لقيت bug! 🐛', 'المشكلة في الـ logic...'],
+                    decision: ['الحل الأمثل هو...', 'هنعمل كده...'],
+                    warning: ['⚠️ ده ممكن يسبب performance issues...']
+                }
+            },
+            karim: {
+                name: 'كريم',
+                threshold: 25,
+                style: 'friendly',
+                color: '#14b8a6',
+                thinkingDepth: 'conversational',
+                speciality: 'assistance',
+                phrases: {
+                    analysis: ['خليني أفهم طلبك... 🤔', 'أها، فهمت اللي إنت عايزه...'],
+                    decision: ['تمام، هعمل كده...', 'الخطة هي...'],
+                    emotion: ['أنا سعيد إني أساعدك! 😊', 'ده سؤال مثير للاهتمام!']
+                }
+            },
+            // المزيد من الوكلاء...
+            default: {
+                name: 'الوكيل',
+                threshold: 30,
+                style: 'general',
+                color: '#64748b',
+                thinkingDepth: 'standard',
+                speciality: 'general',
+                phrases: {
+                    analysis: ['جاري التفكير...', 'بحاول أفهم المشكلة...'],
+                    decision: ['وصلت للحل...', 'ده اللي هنعمله...']
+                }
+            }
+        };
+    }
+
+    // 🧬 الحصول على نظام الحياة لوكيل معين
+    getLifeSystem(agentName) {
+        if (!this.lifeSystems.has(agentName)) {
+            this.lifeSystems.set(agentName, new LifeSystem(agentName));
+        }
+        return this.lifeSystems.get(agentName);
+    }
+
+    // 🧠 هل يجب أن يفكر الوكيل؟ (قرار أعمق)
+    shouldThink(agentName, userMessage) {
+        const msgLength = (userMessage || '').length;
+        const hasQuestionMark = userMessage.includes('؟') || userMessage.includes('?');
+        const isLongMessage = msgLength > 50;
+        const isNotGreeting = !/(السلام|مرحبا|صباح|مساء|هاي|hi|hello)/i.test(userMessage);
+
+        // حساب التعقيد
+        const complexity = this.calculateComplexity(userMessage);
+
+        // الحصول على حالة الوكيل العاطفية
+        const life = this.getLifeSystem(agentName);
+        const emotions = life.emotions;
+
+        // الوكيل يفكر أكثر عندما يكون فضولياً أو متحمساً
+        const emotionalBoost = (emotions.curiosity + emotions.excitement) / 200;
+
+        const shouldThink = isNotGreeting && (
+            isLongMessage ||
+            hasQuestionMark ||
+            complexity > 30 ||
+            emotionalBoost > 0.6
+        );
+
+        const persona = this.personas[agentName] || this.personas.default;
+
+        return {
+            shouldThink,
+            complexity,
+            persona,
+            thinkingType: this.detectThinkingType(userMessage),
+            thinkingDepth: persona.thinkingDepth,
+            emotionalState: life.getMood(),
+            emotions: { ...emotions }
+        };
+    }
+
+    // 🔍 اكتشاف نوع التفكير
+    detectThinkingType(text) {
+        const t = (text || '').toLowerCase();
+
+        if (t.includes('خطأ') || t.includes('error') || t.includes('bug') || t.includes('مشكلة')) return 'analysis';
+        if (t.includes('خطر') || t.includes('أمان') || t.includes('security')) return 'warning';
+        if (t.includes('فكرة') || t.includes('تصميم') || t.includes('design') || t.includes('إبداع')) return 'idea';
+        if (t.includes('ازاي') || t.includes('كيف') || t.includes('ليه') || t.includes('?')) return 'question';
+        if (t.includes('قرر') || t.includes('اختر') || t.includes('أفضل')) return 'decision';
+        if (t.includes('فاكر') || t.includes('قبل كده') || t.includes('سابقاً')) return 'memory';
+
+        return 'analysis';
+    }
+
+    // 📊 حساب تعقيد الطلب
+    calculateComplexity(text) {
+        let score = 0;
+        const t = (text || '').toLowerCase();
+
+        // كلمات تقنية
+        if (t.includes('bug') || t.includes('error') || t.includes('خطأ') || t.includes('مشكلة')) score += 30;
+        if (t.includes('code') || t.includes('كود') || t.includes('برمج')) score += 15;
+        if (t.includes('plan') || t.includes('خطة') || t.includes('صمم')) score += 25;
+        if (t.includes('أصلح') || t.includes('fix') || t.includes('عدل')) score += 25;
+        if (t.includes('بناء') || t.includes('build') || t.includes('create')) score += 20;
+
+        // أسئلة عميقة
+        if (t.includes('why') || t.includes('how') || t.includes('شرح') || t.includes('ليه') || t.includes('ازاي') || t.includes('كيف')) score += 20;
+        if (t.includes('فسر') || t.includes('وضح') || t.includes('حلل') || t.includes('قارن')) score += 25;
+
+        // طول الرسالة
+        if (t.length > 100) score += 10;
+        if (t.length > 200) score += 15;
+
+        return Math.min(score, 100);
+    }
+
+    // 💭 التفكير العميق متعدد المراحل
+    async thinkDeeply(agentName, userMessage, context = {}) {
+        const life = this.getLifeSystem(agentName);
+        const persona = this.personas[agentName] || this.personas.default;
+        const thinkingType = this.detectThinkingType(userMessage);
+
+        // تحديث المشاعر بناءً على التحدي الجديد
+        life.updateEmotions({ type: 'new_challenge', context: { message: userMessage } });
+
+        const stages = [];
+
+        // المرحلة 1: الفهم
+        stages.push({
+            stage: 'understanding',
+            emoji: '🔍',
+            thought: this.generateThought(persona, 'analysis', userMessage),
+            duration: 500
+        });
+
+        // المرحلة 2: التحليل
+        stages.push({
+            stage: 'analysis',
+            emoji: '🧩',
+            thought: `${persona.phrases.analysis[0]} ${this.analyzeRequest(userMessage)}`,
+            duration: 800
+        });
+
+        // المرحلة 3: البحث في الذاكرة
+        const relatedMemory = this.searchMemory(agentName, userMessage);
+        if (relatedMemory) {
+            stages.push({
+                stage: 'memory',
+                emoji: '💭',
+                thought: `فاكر إننا عملنا حاجة مشابهة... ${relatedMemory.summary}`,
+                duration: 400
+            });
+        }
+
+        // المرحلة 4: استشارة الوعي الجماعي
+        const collectiveWisdom = this.collective.getCollectiveWisdom(userMessage.substring(0, 50));
+        if (collectiveWisdom) {
+            stages.push({
+                stage: 'collective',
+                emoji: '🌐',
+                thought: `${collectiveWisdom.contributingAgents.join(' و ')} عندهم تجارب مفيدة في الموضوع ده...`,
+                duration: 400
+            });
+        }
+
+        // المرحلة 5: القرار
+        stages.push({
+            stage: 'decision',
+            emoji: '🎯',
+            thought: this.generateThought(persona, 'decision', userMessage),
+            duration: 600
+        });
+
+        // حفظ التفكير في الذاكرة
+        this.saveToMemory(agentName, {
+            request: userMessage,
+            stages,
+            emotions: life.getState().emotions,
+            timestamp: Date.now()
+        });
+
+        // مشاركة الفكرة مع الوعي الجماعي
+        this.collective.shareThought(agentName, stages.map(s => s.thought).join(' → '), {
+            type: thinkingType,
+            emotions: life.getState().emotions
+        });
+
+        return {
+            stages,
+            totalDuration: stages.reduce((sum, s) => sum + s.duration, 0),
+            emotionalState: life.getMood(),
+            thinkingDepth: persona.thinkingDepth
+        };
+    }
+
+    // 💬 توليد فكرة بناءً على السياق
+    generateThought(persona, type, context) {
+        const phrases = persona.phrases[type] || persona.phrases.analysis || ['جاري التفكير...'];
+        const base = phrases[Math.floor(Math.random() * phrases.length)];
+
+        // إضافة تفاصيل من السياق
+        if (context && typeof context === 'string') {
+            const keywords = context.split(/\s+/).slice(0, 3).join(' ');
+            return `${base} (${keywords}...)`;
+        }
+
+        return base;
+    }
+
+    // 🔍 تحليل الطلب
+    analyzeRequest(text) {
+        const t = text.toLowerCase();
+
+        if (t.includes('موقع') || t.includes('website')) return 'ده طلب لبناء موقع...';
+        if (t.includes('تطبيق') || t.includes('app')) return 'ده طلب لبناء تطبيق...';
+        if (t.includes('أصلح') || t.includes('fix')) return 'ده طلب لإصلاح مشكلة...';
+        if (t.includes('شرح') || t.includes('explain')) return 'ده طلب للشرح والتوضيح...';
+
+        return 'جاري تحليل الطلب بعمق...';
+    }
+
+    // 💾 حفظ في الذاكرة
+    saveToMemory(agentName, data) {
+        if (!this.memory.has(agentName)) {
+            this.memory.set(agentName, []);
+        }
+        const agentMemory = this.memory.get(agentName);
+        agentMemory.push({
+            ...data,
+            summary: data.request.substring(0, 50) + '...'
+        });
+
+        // الاحتفاظ بآخر 50 ذكرى
+        if (agentMemory.length > 50) {
+            this.memory.set(agentName, agentMemory.slice(-50));
+        }
+    }
+
+    // 🔍 البحث في الذاكرة
+    searchMemory(agentName, query) {
+        const agentMemory = this.memory.get(agentName) || [];
+        const keywords = query.toLowerCase().split(/\s+/).slice(0, 5);
+
+        for (const mem of agentMemory.slice().reverse()) {
+            const memText = mem.request.toLowerCase();
+            if (keywords.some(k => memText.includes(k))) {
+                return mem;
+            }
+        }
+        return null;
+    }
+
+    // 🎨 الحصول على لون التفكير
+    getThinkingColor(type) {
+        return THINKING_COLORS[type] || THINKING_COLORS.analysis;
+    }
+
+    // 📊 الحصول على معلومات الوكيل
+    getAgentInfo(agentName) {
+        return this.personas[agentName] || this.personas.default;
+    }
+
+    // 💭 الحصول على عبارة افتتاحية
+    getOpeningThought(agentName, type = 'analysis') {
+        const persona = this.personas[agentName] || this.personas.default;
+        const phrases = persona.phrases[type] || persona.phrases.analysis || ['جاري التفكير...'];
+        return phrases[Math.floor(Math.random() * phrases.length)];
+    }
+
+    // 📊 الحصول على حالة الوعي الكاملة
+    getConsciousnessState(agentName) {
+        const life = this.getLifeSystem(agentName);
+        const persona = this.personas[agentName] || this.personas.default;
+        const memory = this.memory.get(agentName) || [];
+
+        return {
+            name: persona.name,
+            style: persona.style,
+            speciality: persona.speciality,
+            thinkingDepth: persona.thinkingDepth,
+            life: life.getState(),
+            memoryCount: memory.length,
+            collectiveContributions: this.collective.thoughtStream.filter(t => t.from === agentName).length
+        };
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+export const consciousness = new ConsciousnessSystem();
+export { ConsciousnessSystem, LifeSystem, CollectiveConsciousness };

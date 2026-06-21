@@ -1,1 +1,210 @@
-const _0x5b36b5=_0x4848;(function(_0x461e75,_0xee9c2f){const _0xdbb15b=_0x4848,_0x3a8963=_0x461e75();while(!![]){try{const _0x522a65=parseInt(_0xdbb15b(0xfc))/0x1+parseInt(_0xdbb15b(0xb5))/0x2*(-parseInt(_0xdbb15b(0x131))/0x3)+-parseInt(_0xdbb15b(0x75))/0x4*(parseInt(_0xdbb15b(0x8d))/0x5)+-parseInt(_0xdbb15b(0x73))/0x6*(-parseInt(_0xdbb15b(0x11b))/0x7)+-parseInt(_0xdbb15b(0x80))/0x8+parseInt(_0xdbb15b(0xba))/0x9+parseInt(_0xdbb15b(0xf2))/0xa*(parseInt(_0xdbb15b(0x87))/0xb);if(_0x522a65===_0xee9c2f)break;else _0x3a8963['push'](_0x3a8963['shift']());}catch(_0x32de62){_0x3a8963['push'](_0x3a8963['shift']());}}}(_0x2af5,0xa0bc9));const _0x2e9360=_0x514b;function _0x4848(_0x665d13,_0xbeae27){_0x665d13=_0x665d13-0x72;const _0x2af549=_0x2af5();let _0x484875=_0x2af549[_0x665d13];if(_0x4848['FMKSSP']===undefined){var _0x5cfdf1=function(_0x1aba00){const _0x539f2e='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x2d359c='',_0x345c6e='';for(let _0x4d31f8=0x0,_0x3d5b49,_0x393d28,_0x34c70b=0x0;_0x393d28=_0x1aba00['charAt'](_0x34c70b++);~_0x393d28&&(_0x3d5b49=_0x4d31f8%0x4?_0x3d5b49*0x40+_0x393d28:_0x393d28,_0x4d31f8++%0x4)?_0x2d359c+=String['fromCharCode'](0xff&_0x3d5b49>>(-0x2*_0x4d31f8&0x6)):0x0){_0x393d28=_0x539f2e['indexOf'](_0x393d28);}for(let _0x3f4bfd=0x0,_0x7c88a6=_0x2d359c['length'];_0x3f4bfd<_0x7c88a6;_0x3f4bfd++){_0x345c6e+='%'+('00'+_0x2d359c['charCodeAt'](_0x3f4bfd)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x345c6e);};_0x4848['gfdpaR']=_0x5cfdf1,_0x4848['kkmida']={},_0x4848['FMKSSP']=!![];}const _0x54a894=_0x2af549[0x0],_0x12d349=_0x665d13+_0x54a894,_0x43dee2=_0x4848['kkmida'][_0x12d349];return!_0x43dee2?(_0x484875=_0x4848['gfdpaR'](_0x484875),_0x4848['kkmida'][_0x12d349]=_0x484875):_0x484875=_0x43dee2,_0x484875;}(function(_0x2d359c,_0x345c6e){const _0x87766e=_0x4848,_0x4d31f8=_0x514b,_0x3d5b49=_0x2d359c();while(!![]){try{const _0x393d28=parseInt(_0x4d31f8(0xac))/0x1*(parseInt(_0x4d31f8(0xfc))/0x2)+parseInt(_0x4d31f8(0xe0))/0x3+parseInt(_0x4d31f8(0xce))/0x4*(parseInt(_0x4d31f8(0xf4))/0x5)+-parseInt(_0x4d31f8(0xda))/0x6*(parseInt(_0x4d31f8(0xaf))/0x7)+-parseInt(_0x4d31f8(0xb3))/0x8*(parseInt(_0x4d31f8(0xea))/0x9)+-parseInt(_0x4d31f8(0xef))/0xa*(parseInt(_0x4d31f8(0x103))/0xb)+parseInt(_0x4d31f8(0xf7))/0xc;if(_0x393d28===_0x345c6e)break;else _0x3d5b49['push'](_0x3d5b49[_0x87766e(0xe5)]());}catch(_0x34c70b){_0x3d5b49[_0x87766e(0xe0)](_0x3d5b49[_0x87766e(0xe5)]());}}}(_0x3cac,0x57e56));import{agentRegistry}from'../agents/AgentRegistry.js';function _0x2af5(){const _0x13cf13=['EMDmwNKZDLPdmq','ywjJzgvMz2HPAG','mMXKEKHzzhLqoq','mMTgEKHUtwSYAW','DhvYBNm','qJiXsenh','BvPdwg1kDtjTzW','mMTgEKHUsu4YAW','qNPjswr5tZLnAq','DKHbvW','ENDXnMLJAq','AhvKyq','rgD1mJa','tfvbvW','y29UC2vUC3vZ','qZnmwKrNDLq','mNLOEKDusvfPBG','Aw5JBhvKzxm','m21Zzw1VEG','A3m0AZj5ChPisq','inIQ2k7yTDI12ymGka','EMD2wKf3rfu','Aw5jtZjRChLsoq','svuYA1j6sg5nyG','mtjSzgnLBeK','ExDUmef4EKXYzW','mtK4og1RCwfhrG','2yy6cG','zhLqou1LmMXWEq','BvPXmKroBLrfAa','ENHQwuiZAq','qJnItejntfv6vW','mMT1','BJbeCq','C2XPy2u','2ytyRDIN2ytzIJOk','qKWWrZHQk29nrq','ndC2nJi1nLvtD2vMyG','zhLrBK1NmMTgEq','y2HHCKf0','qK1MvhPX','ExDetejoCM95DW','Eti5vurOALb5tG','suGYEvnhmMXoEG','mZnZtw9RCue','Aw5jtG','DZbYuemYBJfdmW','BeK0vq','q012shKZCq','DxnZAw9UCW','mtiZndbwB0f6ufq','tefYtM5Nqwe','AuK0AZjSDhLqoq','Eti5vurNDLveyq','rhHUwKf3ovvdvW','BMfTzq','qZnIthKYteHcAa','AM9PBG','su4YExr6sernzW','ExDetejoCNrdzW','2yVyJcdzInIL2ldyPYdzInIN','twSYAY95uxm0rW','mNL0EvjustmYEq','BM93','rgD2wKrH','BuPTmg94yNP2mW','qxC1sKjODKT6Ea','su9PBKLrmMXsEq','Eti5s3PX','qZjMvefX','iI4G2yJyP9IZ2kRyRTIX2kW','mMXOEvbutwSYBa','q005u3PX','C3LZDgvTuhjVBq','kZrkwwe','BKP5m210DMXZDq','rgC5v0f3Bq','DJbbCq','B3bLBMLUzW','qZnYwuf3nu5bDW','Eu5myKjM','2ltyQsdyRDIQ2yKG2kFzHnII','BwfW','yMfJA2vUza','rgH2wujoBq','ChPjveLqAw5jtG','mMTlrZjRm3PjBG','su4YExr6sernAa','Bxr5ww9KrZf5mq','qxC5vxvnotfctq','mtK1mdyZmfLrDNnXAq','zNjVBunOyxjdBW','ExHQsKfNtdb6DW','sveYAY96svrjwa','ruzhseLks0XntG','mta3ntCZndLAB2z3she','ktOG','BhLuze9h','rhC1wKfNte1eyq','y29Uy2X1C2LVBG','uw5jtW','ExDivhP3Cq','EMDmwNKZDLPdmG','odKRlZ0','BLbcvW','qK05munh','BNfYDZvYDvC','t1bruLnuvvzxwa','mMTd','BJnYA3PmreTYyq','mMTWEKHusvfPBG','twTPBK1OmMXKEG','su4YExr5u1rnzG','mNLcEKLh','qZnYsenoCMvbEa','Eti5venNweXezW','mNLsEKHzzhPhra','twyYA0nhmMTsEG','yKHdrW','z2v0','ExDYsW','stiYEwvhmNLSEG','mNLprZj5uNLsBG','BuPHmg1kyvLTtq','mNL0Evfh','CLb6Cq','qZn2tNOYDLPezG','CNvUrgLZy3vZCW','su9SrW','shnH','2ylyTnIPlG','Bxrlm25KsZvdzq','mNL0Evbx','ChvZAa','tdzdrW','Aw5KzxHpzG','BLP1wg1ACtn2DG','uhf5Egjr','C2HPzNq','twuYExH6sfrjtG','rNLuy2r6sw5jva','qZj2ma','zxjYB3i','q2DMwurNtePbEa','Bgf5Bge','mNLSEvrH','qK05mW','qND2wKmYzK56Cq','EtjyvKmYtfv6vW','mMTOEuPJzhLpoq','qNC5s3P3vW','mJq4mJuZmgfcr0DRvq','mMXKEvbzzhLqoq','q2H2wKfH','sfLH','yNvN','EK5QvKjoCKXctq','BLr1z25o','y2HHCKnVzgvbDa','BM91CG','ywn0AxzLrgLZyW','ntuXnZG0rM5ctK9y','qNLqou1JmMX0Eq','qKWWrZHQk3HpkW','ywrK','Eti5vxKYwdfdmG','svGYEw1hmMTkEq','DLLdttLz','BgvUz3rO','sg5nAG','ru1MuejnzKK','Dg9WAwm','uNPhreLomNLPrW','mMSVEvjx','BMvQDev1ug5YvW','BL0G4PYfienVBxbS','EJj2mhf3reXctG','inIN2ytzHTMc2kFyTYdyP9Me','y29SB3i','qZnUueiYna','kZrkwwj0rgDMwq','Dg9tDhjPBMC','ANf2DvHo','qZn2sumZCLLbDW','mMTlrZjRwNLsoq','Aw5nAa','y2L6y0Xu','yNfjDxrI','C2v0swrSzq','mMXoEKHH','rgDmsKf4yKHctG','qtjisejNteS','mZm3ndKZmxfjDMfXvG','Eti5vurNDJreyq','CM9Szq','qMD2vxOZCK8'];_0x2af5=function(){return _0x13cf13;};return _0x2af5();}import{chatWithModel}from'../core/llm.js';import{log}from'../utils/logging.js';class AgentDiscussionSystem{constructor(){const _0x3f4bfd=_0x514b;this[_0x3f4bfd(0xc6)+_0x3f4bfd(0xb2)]=new Map(),this[_0x3f4bfd(0xb1)+'History']=[];}async[_0x2e9360(0xec)+_0x2e9360(0xd0)](_0x7c88a6,_0x4b8c8b={},_0x2ab5cf=[],_0x1d9a51=_0x5b36b5(0x12d)){const _0x33f660=_0x5b36b5,_0x1d363d=_0x2e9360,_0x32592a=_0x1d363d(0xb9)+Date[_0x1d363d(0xe2)]();(!_0x2ab5cf||_0x2ab5cf[_0x1d363d(0xf2)]===0x0)&&(_0x2ab5cf=this[_0x1d363d(0xe8)+_0x1d363d(0x10b)](_0x7c88a6)),!_0x2ab5cf[_0x1d363d(0xca)](_0x1d363d(0xfb))&&!_0x2ab5cf[_0x1d363d(0xca)](_0x1d363d(0xb0))&&_0x2ab5cf[_0x1d363d(0x110)](_0x1d363d(0xfb));const _0x562548={'id':_0x32592a,'topic':_0x7c88a6,'context':_0x4b8c8b,'participants':_0x2ab5cf,'goalType':_0x1d9a51,'status':_0x1d363d(0xd3),'turns':[],'conclusion':null,'startTime':Date[_0x1d363d(0xe2)]()};return this[_0x1d363d(0xc6)+_0x1d363d(0xb2)][_0x1d363d(0xc9)](_0x32592a,_0x562548),log('[Discussio'+_0x1d363d(0xde)+_0x1d363d(0xc2)+_0x7c88a6+_0x1d363d(0xcb)+_0x2ab5cf[_0x33f660(0x94)](',\x20')+']'),await this[_0x33f660(0xda)+_0x1d363d(0xd9)](_0x32592a),_0x562548;}async[_0x5b36b5(0xda)+_0x2e9360(0xd9)](_0xb3e956){const _0x62448d=_0x5b36b5,_0x1f5602=_0x2e9360,_0x4bd825=this[_0x1f5602(0xc6)+_0x1f5602(0xb2)][_0x1f5602(0xab)](_0xb3e956);if(!_0x4bd825||_0x4bd825[_0x1f5602(0x100)]!==_0x1f5602(0xd3))return;const _0x1255ea=_0x4bd825[_0x1f5602(0xbe)+'ts'][_0x1f5602(0xf2)]*0x2;try{const _0xb19c60=agentRegistry[_0x1f5602(0xcf)](_0x4bd825['participan'+'ts'][0x0]);await this[_0x1f5602(0xe9)](_0xb3e956,_0xb19c60['id'],_0x62448d(0xa9));for(const _0x4b54ea of _0x4bd825[_0x1f5602(0xbe)+'ts']){if(_0x4b54ea===_0xb19c60['id'])continue;if(_0x4bd825[_0x1f5602(0xad)]||_0x4bd825[_0x1f5602(0xd8)][_0x1f5602(0xf2)]>=_0x1255ea)break;await this[_0x1f5602(0xe9)](_0xb3e956,_0x4b54ea,_0x1f5602(0xf8)+'on');}!_0x4bd825[_0x1f5602(0xad)]&&await this[_0x1f5602(0xe9)](_0xb3e956,_0xb19c60['id'],_0x1f5602(0xcd)),_0x4bd825['status']=_0x1f5602(0xf9),_0x4bd825[_0x1f5602(0xc4)]=Date[_0x62448d(0x9a)](),this[_0x1f5602(0xb1)+'History'][_0x62448d(0xe0)](_0x4bd825),this[_0x1f5602(0xc6)+_0x1f5602(0xb2)][_0x1f5602(0xb5)](_0xb3e956),log(_0x1f5602(0x102)+_0x62448d(0x10a)+'eted:\x20'+_0xb3e956);}catch(_0x496acd){log(_0x1f5602(0x102)+_0x1f5602(0x106)+':\x20'+_0x496acd[_0x1f5602(0xd7)]),_0x4bd825[_0x1f5602(0x100)]=_0x62448d(0xe9),_0x4bd825[_0x1f5602(0xf5)]=_0x496acd[_0x1f5602(0xd7)];}}async[_0x2e9360(0xe9)](_0xb2341a,_0xeac74e,_0x2bd893){const _0x3a9993=_0x5b36b5,_0x482dd2=_0x2e9360,_0xc921de=this[_0x3a9993(0xfb)+_0x3a9993(0x8c)][_0x3a9993(0xd2)](_0xb2341a),_0x46b22a=agentRegistry[_0x482dd2(0xcf)](_0xeac74e),_0x1c2045=_0xc921de[_0x3a9993(0x123)][_0x3a9993(0xad)](_0x3428f8=>_0x3428f8[_0x482dd2(0xe3)]+'\x20('+_0x3428f8[_0x3a9993(0x11d)]+_0x3a9993(0xbb)+_0x3428f8[_0x482dd2(0x108)])[_0x482dd2(0xf6)]('\x0a\x0a');let _0x99d208='';switch(_0x2bd893){case _0x482dd2(0xe4):_0x99d208=_0x482dd2(0xa9)+_0x482dd2(0x10c)+_0x482dd2(0xf3)+_0xc921de[_0x482dd2(0xc0)]+(_0x482dd2(0x115)+_0x482dd2(0xee)+_0x3a9993(0x10c)+_0x482dd2(0xd4)+_0x482dd2(0x113)+_0x482dd2(0xdc));break;case _0x482dd2(0xf8)+'on':_0x99d208=_0x482dd2(0xe7)+'ارية\x20حول\x20\x22'+_0xc921de[_0x482dd2(0xc0)]+(_0x482dd2(0xc5)+_0x482dd2(0xbf)+_0x482dd2(0xff)+_0x3a9993(0x133))+_0x46b22a[_0x482dd2(0xeb)+'s'][_0x482dd2(0xf6)](',\x20')+(_0x482dd2(0x10d)+_0x3a9993(0x97)+_0x482dd2(0x101)+_0x482dd2(0xe1)+_0x482dd2(0xcc)+_0x482dd2(0xfd)+_0x482dd2(0x107)+_0x482dd2(0xf0));break;case _0x482dd2(0xcd):_0x99d208=_0x482dd2(0xbc)+_0x482dd2(0x116)+_0x482dd2(0xe6)+'المناقشة\x20ح'+'ول\x20\x22'+_0xc921de[_0x482dd2(0xc0)]+(_0x3a9993(0xa1)+'\x20القرار\x20ال'+_0x482dd2(0x10f)+_0x482dd2(0xb7)+_0x482dd2(0x104));break;}const _0x5efec7=[{'role':_0x482dd2(0xf1),'content':_0x46b22a[_0x3a9993(0xa4)+'pt']+'\x0a\x0a'+_0x99d208+(_0x482dd2(0x114)+_0x3a9993(0x7e))+JSON[_0x482dd2(0xc3)](_0xc921de[_0x482dd2(0xdd)])},{'role':_0x482dd2(0xb6),'content':_0x1c2045?_0x482dd2(0xc1)+_0x3a9993(0xac)+_0x3a9993(0x76)+_0x1c2045:'ابدأ\x20المنا'+_0x3a9993(0xdd)}];agentRegistry[_0x482dd2(0xdf)+'ing'](_0xeac74e,_0x482dd2(0xae)+_0xc921de[_0x3a9993(0x106)]);const _0x8f023d=await chatWithModel(_0x46b22a[_0x482dd2(0xe5)],_0x5efec7,{'temperature':0.7,'timeout':0xea60}),_0x4f8624={'agentId':_0xeac74e,'agentName':_0x46b22a[_0x482dd2(0xed)],'role':_0x46b22a[_0x482dd2(0xd5)],'content':_0x8f023d,'timestamp':Date[_0x482dd2(0xe2)](),'phase':_0x2bd893};_0xc921de[_0x482dd2(0xd8)][_0x482dd2(0xfa)](_0x4f8624),log(_0x482dd2(0x102)+_0x482dd2(0xd6)+_0x46b22a[_0x3a9993(0x92)]+':\x20'+_0x8f023d[_0x482dd2(0x10e)](0x0,0x32)+_0x482dd2(0x10a)),_0x2bd893===_0x482dd2(0xcd)&&(_0xc921de[_0x3a9993(0xbe)]=_0x8f023d),agentRegistry[_0x3a9993(0x117)](_0xeac74e);}[_0x2e9360(0xe8)+_0x2e9360(0x10b)](_0x12cf0f){const _0x4ac908=_0x5b36b5,_0x488e18=_0x2e9360,_0x2b1b25=new Set([_0x4ac908(0xfa)]),_0xf9f196=_0x12cf0f[_0x488e18(0xaa)+'e']();return(_0xf9f196[_0x488e18(0xca)](_0x488e18(0xc8))||_0xf9f196[_0x488e18(0xca)]('ui')||_0xf9f196[_0x488e18(0xca)](_0x4ac908(0x10d)))&&(_0x2b1b25[_0x4ac908(0xff)](_0x4ac908(0xeb)),_0x2b1b25[_0x488e18(0xb4)](_0x488e18(0x111))),(_0xf9f196[_0x488e18(0xca)](_0x488e18(0xfe))||_0xf9f196[_0x488e18(0xca)](_0x4ac908(0xae))||_0xf9f196[_0x488e18(0xca)](_0x488e18(0xd2)))&&(_0x2b1b25[_0x488e18(0xb4)]('genius'),_0x2b1b25[_0x488e18(0xb4)](_0x488e18(0xdb))),(_0xf9f196[_0x488e18(0xca)](_0x488e18(0x112))||_0xf9f196[_0x488e18(0xca)](_0x488e18(0x105))||_0xf9f196[_0x488e18(0xca)]('css'))&&(_0x2b1b25[_0x488e18(0xb4)](_0x488e18(0xbb)),_0x2b1b25[_0x4ac908(0xff)](_0x488e18(0x109))),(_0xf9f196[_0x488e18(0xca)](_0x488e18(0xbd))||_0xf9f196[_0x488e18(0xca)](_0x4ac908(0xf6))||_0xf9f196[_0x488e18(0xca)]('quality'))&&(_0x2b1b25[_0x488e18(0xb4)](_0x488e18(0xba)),_0x2b1b25[_0x488e18(0xb4)](_0x4ac908(0x12a))),(_0xf9f196[_0x4ac908(0x130)]('plan')||_0xf9f196[_0x488e18(0xca)](_0x488e18(0xb8)+'re')||_0xf9f196[_0x488e18(0xca)](_0x488e18(0xd1)))&&(_0x2b1b25[_0x4ac908(0xff)](_0x488e18(0xb0)),_0x2b1b25[_0x488e18(0xb4)](_0x488e18(0xc7))),Array['from'](_0x2b1b25);}}export const discussionSystem=new AgentDiscussionSystem();function _0x514b(_0x8d1aa,_0x2fb9b4){const _0x4f4d86=_0x5b36b5;_0x8d1aa=_0x8d1aa-0xa9;const _0xd91ce3=_0x3cac();let _0x44744d=_0xd91ce3[_0x8d1aa];if(_0x514b[_0x4f4d86(0x115)]===undefined){var _0x397deb=function(_0x43bc4b){const _0x250bd5=_0x4f4d86,_0x279843=_0x250bd5(0x120)+'klmnopqrst'+'uvwxyzABCD'+_0x250bd5(0xb9)+_0x250bd5(0xc6)+'YZ01234567'+_0x250bd5(0xc2);let _0x2fe634='',_0x3f9f1b='';for(let _0x25b9fd=0x0,_0x18a55c,_0x1b42fa,_0xfa4c8f=0x0;_0x1b42fa=_0x43bc4b[_0x250bd5(0x82)](_0xfa4c8f++);~_0x1b42fa&&(_0x18a55c=_0x25b9fd%0x4?_0x18a55c*0x40+_0x1b42fa:_0x1b42fa,_0x25b9fd++%0x4)?_0x2fe634+=String[_0x250bd5(0xb6)+'de'](0xff&_0x18a55c>>(-0x2*_0x25b9fd&0x6)):0x0){_0x1b42fa=_0x279843[_0x250bd5(0xe2)](_0x1b42fa);}for(let _0x2af48d=0x0,_0x1d05e6=_0x2fe634[_0x250bd5(0x103)];_0x2af48d<_0x1d05e6;_0x2af48d++){_0x3f9f1b+='%'+('00'+_0x2fe634[_0x250bd5(0xf9)](_0x2af48d)[_0x250bd5(0x110)](0x10))[_0x250bd5(0x7d)](-0x2);}return decodeURIComponent(_0x3f9f1b);};_0x514b[_0x4f4d86(0x116)]=_0x397deb,_0x514b[_0x4f4d86(0xab)]={},_0x514b[_0x4f4d86(0x115)]=!![];}const _0x50a717=_0xd91ce3[0x0],_0x178486=_0x8d1aa+_0x50a717,_0x19bef5=_0x514b['yNLbBf'][_0x178486];return!_0x19bef5?(_0x44744d=_0x514b['bqIutb'](_0x44744d),_0x514b[_0x4f4d86(0xab)][_0x178486]=_0x44744d):_0x44744d=_0x19bef5,_0x44744d;}function _0x3cac(){const _0x39c781=_0x5b36b5,_0x52d049=[_0x39c781(0xe3)+_0x39c781(0xf8),_0x39c781(0x93)+_0x39c781(0xd8),_0x39c781(0xcd)+'nJDq',_0x39c781(0x83),'2ytzHTMc2k'+_0x39c781(0xe7)+_0x39c781(0x108),'ntbfrwXYCu'+'8',_0x39c781(0x135)+_0x39c781(0xdb),_0x39c781(0x12e),_0x39c781(0x11e),_0x39c781(0xb1)+'Meici',_0x39c781(0xb3)+_0x39c781(0xe4),_0x39c781(0x79),'AM9PBG',_0x39c781(0x125)+_0x39c781(0x8e),_0x39c781(0x85)+_0x39c781(0xa8),_0x39c781(0xce)+'vK',_0x39c781(0xf4),_0x39c781(0xc4),_0x39c781(0x78)+'bq',_0x39c781(0xf3)+_0x39c781(0x72)+'2kRyJa',_0x39c781(0x9f),'inIO2yByP9'+_0x39c781(0x86)+_0x39c781(0x104),'C3rHDhvZ',_0x39c781(0x12f)+_0x39c781(0xcb)+_0x39c781(0xdf),_0x39c781(0x89)+_0x39c781(0xc3),_0x39c781(0xa6)+_0x39c781(0x12b),_0x39c781(0x122)+'KU',_0x39c781(0x8b),'BL0G4P2mie'+_0x39c781(0x102),'inMi2lByRs'+_0x39c781(0x77)+_0x39c781(0xbf),_0x39c781(0x90),'Bgf5Bge',_0x39c781(0x8a),_0x39c781(0x119)+'rZ',_0x39c781(0x121)+_0x39c781(0xe6)+_0x39c781(0xec),_0x39c781(0x132)+_0x39c781(0x81)+'Oq',_0x39c781(0x112)+'5N','2yBzH9IN2k'+_0x39c781(0x127)+_0x39c781(0x88),_0x39c781(0xbd),_0x39c781(0xa0),_0x39c781(0xf7)+'q',_0x39c781(0xd5)+_0x39c781(0x9e)+'T9Mk','cGRyP9Me2l'+'pzITIN2yiG'+_0x39c781(0xc7),'iI4G2kFzGD'+'IQ2kRyRsdy'+'PW',_0x39c781(0x126)+_0x39c781(0x107)+_0x39c781(0x118),_0x39c781(0xc9)+_0x39c781(0xb8)+_0x39c781(0x114),'Dg9mB3DLCK'+'nHCW','z2v0',_0x39c781(0x9c)+_0x39c781(0xe1),_0x39c781(0x100)+'LVBG','2yRzHTIN2y'+_0x39c781(0xbc),_0x39c781(0xc8),_0x39c781(0xc0),_0x39c781(0xc1)+'LVBG',_0x39c781(0x91),'ofvKtLP3yG',_0x39c781(0xd3),'zgvSzxrL','DxnLCG',_0x39c781(0x99)+'JyP9IQinIN'+_0x39c781(0xd7),_0x39c781(0xb7)+_0x39c781(0x7c),_0x39c781(0x11f)+'8','EwfZC2vY',_0x39c781(0x105),'2ytyRTI1in'+_0x39c781(0xd0)+_0x39c781(0xdc),_0x39c781(0x9b),_0x39c781(0xea)+'bHBG','2kpzITMdin'+_0x39c781(0xb2)+_0x39c781(0xcc),_0x39c781(0xa7),'2lpyRnMein'+_0x39c781(0x95)+'2kFzGG',_0x39c781(0x129),_0x39c781(0xaa)+'z5','zw5KvgLTzq',_0x39c781(0x8f)+_0x39c781(0x101)+'Sq',_0x39c781(0x74)+'LZyW',_0x39c781(0x11a),_0x39c781(0x134),_0x39c781(0xe8),_0x39c781(0x9d)+'m','iIb3AxrOif'+'S',_0x39c781(0x113)+_0x39c781(0x98)+_0x39c781(0x7b),_0x39c781(0xef),_0x39c781(0x109),_0x39c781(0x10b)+'q',_0x39c781(0x10e),'C3rYDwn0Dx'+'jL','yxbP','ywn0AxzL',_0x39c781(0xa2)+_0x39c781(0xb0)+'2ytyQG',_0x39c781(0xa3),_0x39c781(0xfe)+_0x39c781(0xa5),_0x39c781(0xee),_0x39c781(0xaf),_0x39c781(0xb4)+'q',_0x39c781(0xd6)+_0x39c781(0xc5),_0x39c781(0x124),'2kRzH9INlG',_0x39c781(0x11c),_0x39c781(0x7f)+_0x39c781(0x10f)+'Da','C3rHCNruAg'+_0x39c781(0x12c),_0x39c781(0xde)+_0x39c781(0x111),_0x39c781(0xf0)+_0x39c781(0xd4)+'ITMf',_0x39c781(0xed),_0x39c781(0x84)+'1L',_0x39c781(0x7a),_0x39c781(0xf1),_0x39c781(0xcf)+_0x39c781(0xca)+_0x39c781(0xf5),'2kFzHnMf2y'+_0x39c781(0xfd)+'QsdyRa',_0x39c781(0xd9)+_0x39c781(0xd1),_0x39c781(0x96)+_0x39c781(0x128)];return _0x3cac=function(){return _0x52d049;},_0x3cac();}export default discussionSystem;
+// server/systems/agent-discussion.system.js
+// ═══════════════════════════════════════════════════════════════════
+// 🗣️ AGENT DISCUSSION SYSTEM v1.0
+// ═══════════════════════════════════════════════════════════════════
+
+import { agentRegistry } from '../agents/AgentRegistry.js';
+import { chatWithModel } from '../core/llm.js';
+import { log } from '../utils/logging.js';
+
+class AgentDiscussionSystem {
+    constructor() {
+        this.activeDiscussions = new Map();
+        this.discussionHistory = [];
+    }
+
+    /**
+     * بدء مناقشة جديدة
+     * @param {string} topic - موضوع المناقشة
+     * @param {Object} context - سياق المناقشة
+     * @param {string[]} participants - معرفات الوكلاء المشاركين
+     * @param {string} goalType - نوع الهدف (consensus, brainstorming, debate)
+     */
+    async startDiscussion(topic, context = {}, participants = [], goalType = 'consensus') {
+        const discussionId = `discuss_${Date.now()}`;
+
+        // إذا لم يتم تحديد مشاركين، اختر الأنسب بناءً على الموضوع
+        if (!participants || participants.length === 0) {
+            participants = this.suggestParticipants(topic);
+        }
+
+        // التأكد من وجود مدير للمناقشة (عادة نور أو أحمد)
+        if (!participants.includes('nour') && !participants.includes('ahmed')) {
+            participants.unshift('nour');
+        }
+
+        const discussion = {
+            id: discussionId,
+            topic,
+            context,
+            participants,
+            goalType,
+            status: 'active',
+            turns: [],
+            conclusion: null,
+            startTime: Date.now()
+        };
+
+        this.activeDiscussions.set(discussionId, discussion);
+        log(`[Discussion] 🎙️ Started: "${topic}" with [${participants.join(', ')}]`);
+
+        // بدء الجولة الأولى
+        await this.runDiscussionRound(discussionId);
+
+        return discussion;
+    }
+
+    /**
+     * تشغيل جولة مناقشة
+     */
+    async runDiscussionRound(discussionId) {
+        const discussion = this.activeDiscussions.get(discussionId);
+        if (!discussion || discussion.status !== 'active') return;
+
+        // الحد الأقصى للجولات لمنع الحلقات اللانهائية
+        const MAX_TURNS = discussion.participants.length * 2;
+
+        try {
+            // المدير يفتتح النقاش
+            const moderator = agentRegistry.getAgent(discussion.participants[0]);
+            await this.agentSpeak(discussionId, moderator.id, 'opening');
+
+            // باقي المشاركين يتحدثون
+            for (const agentId of discussion.participants) {
+                if (agentId === moderator.id) continue;
+
+                // التحقق مما إذا وصلنا لنتيجة
+                if (discussion.conclusion || discussion.turns.length >= MAX_TURNS) break;
+
+                await this.agentSpeak(discussionId, agentId, 'contribution');
+            }
+
+            // المدير يلخص أو ينهي
+            if (!discussion.conclusion) {
+                await this.agentSpeak(discussionId, moderator.id, 'closing');
+            }
+
+            discussion.status = 'completed';
+            discussion.endTime = Date.now();
+
+            // حفظ في التاريخ
+            this.discussionHistory.push(discussion);
+            this.activeDiscussions.delete(discussionId);
+
+            log(`[Discussion] ✅ Completed: ${discussionId}`);
+
+        } catch (error) {
+            log(`[Discussion] ❌ Error: ${error.message}`);
+            discussion.status = 'error';
+            discussion.error = error.message;
+        }
+    }
+
+    /**
+     * جعل وكيل يتحدث
+     */
+    async agentSpeak(discussionId, agentId, phase) {
+        const discussion = this.activeDiscussions.get(discussionId);
+        const agent = agentRegistry.getAgent(agentId);
+
+        // بناء سياق المحادثة السابقة
+        const conversationSoFar = discussion.turns.map(t =>
+            `${t.agentName} (${t.role}): ${t.content}`
+        ).join('\n\n');
+
+        // توجيه الوكيل بناءً على المرحلة
+        let instruction = '';
+        switch (phase) {
+            case 'opening':
+                instruction = `أنت تدير هذه المناقشة حول "${discussion.topic}". افتتح النقاش وحدد النقاط الرئيسية التي يجب تغطيتها.`;
+                break;
+            case 'contribution':
+                instruction = `المناقشة جارية حول "${discussion.topic}".
+شارك برأيك المهني بناءً على تخصصك (${agent.specialties.join(', ')}).
+كن بناءً، وإذا وافقت الزملاء، أضف قيمة جديدة. إذا اختلفت، وضح السبب بأدب.`;
+                break;
+            case 'closing':
+                instruction = `لخص ما تم الاتفاق عليه في هذه المناقشة حول "${discussion.topic}". واستخرج القرار النهائي أو الخطوات التالية.`;
+                break;
+        }
+
+        const messages = [
+            {
+                role: 'system',
+                content: `${agent.systemPrompt}\n\n${instruction}\n\nالسياق الحالي:\n${JSON.stringify(discussion.context)}`
+            },
+            {
+                role: 'user',
+                content: conversationSoFar ? `سجل المناقشة حتى الآن:\n${conversationSoFar}` : `ابدأ المناقشة.`
+            }
+        ];
+
+        // حالة الوكيل
+        agentRegistry.startThinking(agentId, `يناقش: ${discussion.topic}`);
+
+        // استدعاء النموذج
+        const response = await chatWithModel(agent.model, messages, {
+            temperature: 0.7,
+            timeout: 60000
+        });
+
+        // تسجيل المشاركة
+        const turn = {
+            agentId,
+            agentName: agent.name,
+            role: agent.role,
+            content: response,
+            timestamp: Date.now(),
+            phase
+        };
+
+        discussion.turns.push(turn);
+        log(`[Discussion] 🗣️ ${agent.name}: ${response.substring(0, 50)}...`);
+
+        // إذا كان هذا تلخيص ختامي، نعتبره النتيجة
+        if (phase === 'closing') {
+            discussion.conclusion = response;
+        }
+
+        agentRegistry.setIdle(agentId);
+    }
+
+    /**
+     * اقتراح مشاركين بناءً على الموضوع
+     */
+    suggestParticipants(topic) {
+        const participants = new Set(['nour']); // المدير دائماً موجود
+        const topicLower = topic.toLowerCase();
+
+        if (topicLower.includes('design') || topicLower.includes('ui') || topicLower.includes('color')) {
+            participants.add('layla');
+            participants.add('sami');
+        }
+
+        if (topicLower.includes('code') || topicLower.includes('backend') || topicLower.includes('api')) {
+            participants.add('genius');
+            participants.add('omar');
+        }
+
+        if (topicLower.includes('frontend') || topicLower.includes('react') || topicLower.includes('css')) {
+            participants.add('zainab');
+            participants.add('layla');
+        }
+
+        if (topicLower.includes('test') || topicLower.includes('bug') || topicLower.includes('quality')) {
+            participants.add('yasser');
+            participants.add('huda');
+        }
+
+        if (topicLower.includes('plan') || topicLower.includes('architecture') || topicLower.includes('structure')) {
+            participants.add('ahmed');
+            participants.add('khalid');
+        }
+
+        return Array.from(participants);
+    }
+}
+
+// تصدير Singleton
+export const discussionSystem = new AgentDiscussionSystem();
+export default discussionSystem;

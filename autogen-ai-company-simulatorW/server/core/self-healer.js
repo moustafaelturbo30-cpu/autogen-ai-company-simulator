@@ -1,1 +1,514 @@
-(function(_0xcfd8b7,_0x1241bf){const _0x53baaf=_0x5acd,_0x491d62=_0xcfd8b7();while(!![]){try{const _0x43607f=parseInt(_0x53baaf(0x270))/0x1*(-parseInt(_0x53baaf(0x24d))/0x2)+-parseInt(_0x53baaf(0x24e))/0x3+-parseInt(_0x53baaf(0x207))/0x4+-parseInt(_0x53baaf(0x180))/0x5+-parseInt(_0x53baaf(0x209))/0x6*(parseInt(_0x53baaf(0x235))/0x7)+-parseInt(_0x53baaf(0x1c6))/0x8*(parseInt(_0x53baaf(0x261))/0x9)+parseInt(_0x53baaf(0x225))/0xa;if(_0x43607f===_0x1241bf)break;else _0x491d62['push'](_0x491d62['shift']());}catch(_0x29e8ba){_0x491d62['push'](_0x491d62['shift']());}}}(_0x519e,0xd1223),function(_0x255e21,_0x32ff46){const _0x27217a=_0x5acd,_0x59c8c7=_0x225c,_0x64cf5d=_0x255e21();while(!![]){try{const _0x7a8ab4=parseInt(_0x59c8c7(0x261))/0x1+parseInt(_0x59c8c7(0x1d1))/0x2*(parseInt(_0x59c8c7(0x210))/0x3)+-parseInt(_0x59c8c7(0x259))/0x4+-parseInt(_0x59c8c7(0x202))/0x5*(parseInt(_0x59c8c7(0x25b))/0x6)+-parseInt(_0x59c8c7(0x248))/0x7*(parseInt(_0x59c8c7(0x26e))/0x8)+-parseInt(_0x59c8c7(0x23d))/0x9+-parseInt(_0x59c8c7(0x1df))/0xa*(-parseInt(_0x59c8c7(0x1c6))/0xb);if(_0x7a8ab4===_0x32ff46)break;else _0x64cf5d[_0x27217a(0x268)](_0x64cf5d[_0x27217a(0x244)]());}catch(_0x599b6e){_0x64cf5d['push'](_0x64cf5d[_0x27217a(0x244)]());}}}(_0x183e,0x5407b));import{log}from'../utils/logging.js';export function analyzeHTML(_0x44e382){const _0x113d10=_0x5acd,_0x19fd51=_0x225c,_0x1a696f=[],_0x50e3d9=[];if(!_0x44e382||typeof _0x44e382!==_0x113d10(0x241))return{'issues':[{'type':_0x19fd51(0x20a),'message':_0x19fd51(0x255)+_0x19fd51(0x25f)+'ح'}],'fixes':[]};!_0x44e382[_0x19fd51(0x1da)](_0x19fd51(0x1fe)+_0x19fd51(0x24e))&&!_0x44e382[_0x19fd51(0x1da)](_0x19fd51(0x1e0)+_0x19fd51(0x24e))&&(_0x1a696f[_0x19fd51(0x211)]({'type':_0x19fd51(0x1fa),'message':_0x19fd51(0x1d7)+_0x19fd51(0x240)}),_0x50e3d9[_0x19fd51(0x211)]({'action':_0x19fd51(0x20f),'content':'<!DOCTYPE\x20'+_0x19fd51(0x1fc)})),!/<html[^>]*>/[_0x113d10(0x179)](_0x44e382)&&_0x1a696f[_0x113d10(0x268)]({'type':_0x19fd51(0x1fa),'message':_0x19fd51(0x235)+_0x19fd51(0x205)}),/<html[^>]*>/[_0x19fd51(0x229)](_0x44e382)&&!/<html[^>]*lang=/[_0x19fd51(0x229)](_0x44e382)&&(_0x1a696f[_0x19fd51(0x211)]({'type':_0x113d10(0x23e),'message':_0x19fd51(0x1dd)+_0x19fd51(0x1e4)}),_0x50e3d9[_0x19fd51(0x211)]({'action':_0x19fd51(0x1d3),'find':/<html([^>]*)>/i,'replace':_0x19fd51(0x1f9)+_0x19fd51(0x22b)+_0x113d10(0x1ec)})),!/<head[^>]*>/[_0x19fd51(0x229)](_0x44e382)&&_0x1a696f[_0x19fd51(0x211)]({'type':_0x19fd51(0x1fa),'message':_0x19fd51(0x22d)+'ود'}),!/<body[^>]*>/[_0x19fd51(0x229)](_0x44e382)&&_0x1a696f[_0x19fd51(0x211)]({'type':_0x19fd51(0x1fa),'message':_0x19fd51(0x1d0)+'ود'}),!/<meta[^>]*charset/i[_0x19fd51(0x229)](_0x44e382)&&(_0x1a696f[_0x19fd51(0x211)]({'type':'warning','message':_0x19fd51(0x22a)+_0x19fd51(0x20d)}),_0x50e3d9[_0x19fd51(0x211)]({'action':_0x113d10(0x21a)+'er','find':_0x19fd51(0x1db),'content':_0x19fd51(0x221)+_0x19fd51(0x250)+_0x19fd51(0x1e5)})),!/<meta[^>]*viewport/i['test'](_0x44e382)&&(_0x1a696f[_0x19fd51(0x211)]({'type':_0x19fd51(0x201),'message':_0x113d10(0x1d4)+_0x19fd51(0x1f0)}),_0x50e3d9['push']({'action':_0x19fd51(0x24d)+'er','find':_0x19fd51(0x1db),'content':_0x19fd51(0x1c2)+_0x19fd51(0x1f8)+_0x113d10(0x16f)+_0x19fd51(0x1c0)+_0x19fd51(0x26b)+_0x19fd51(0x266)+_0x113d10(0x27e)+_0x19fd51(0x273)})),!/<title[^>]*>/[_0x19fd51(0x229)](_0x44e382)&&_0x1a696f[_0x19fd51(0x211)]({'type':_0x19fd51(0x201),'message':_0x19fd51(0x1d2)+_0x113d10(0x204)});const _0x51d7fb=['br','hr',_0x19fd51(0x222),_0x19fd51(0x239),_0x113d10(0x17f),_0x19fd51(0x242),_0x19fd51(0x244),_0x19fd51(0x1ca),_0x113d10(0x24a),_0x19fd51(0x230),_0x19fd51(0x26a),_0x19fd51(0x216),_0x19fd51(0x223)],_0x4fcc80=/<(\w+)[^>]*(?<!\/)\>/g,_0x34c796=/<\/(\w+)>/g,_0x4ef561=new Map(),_0x222869=new Map();let _0x1ff492;while((_0x1ff492=_0x4fcc80[_0x19fd51(0x1ba)](_0x44e382))!==null){const _0x3c9dbb=_0x1ff492[0x1][_0x19fd51(0x26c)+'e']();!_0x51d7fb['includes'](_0x3c9dbb)&&_0x4ef561[_0x19fd51(0x209)](_0x3c9dbb,(_0x4ef561[_0x113d10(0x1ea)](_0x3c9dbb)||0x0)+0x1);}while((_0x1ff492=_0x34c796[_0x19fd51(0x1ba)](_0x44e382))!==null){const _0x34b213=_0x1ff492[0x1][_0x19fd51(0x26c)+'e']();_0x222869[_0x19fd51(0x209)](_0x34b213,(_0x222869[_0x19fd51(0x1e3)](_0x34b213)||0x0)+0x1);}_0x4ef561['forEach']((_0x3a03e0,_0x3992e4)=>{const _0x4cd30=_0x19fd51,_0x2b4e6f=_0x222869[_0x4cd30(0x1e3)](_0x3992e4)||0x0;_0x3a03e0>_0x2b4e6f&&_0x1a696f[_0x4cd30(0x211)]({'type':_0x4cd30(0x1fa),'message':'<'+_0x3992e4+(_0x4cd30(0x1f4)+'\x20(')+(_0x3a03e0-_0x2b4e6f)+_0x4cd30(0x238)});});const _0x3b9d83=_0x44e382[_0x19fd51(0x22e)](/<img(?![^>]*alt=)[^>]*>/gi)||[];_0x3b9d83[_0x19fd51(0x246)]>0x0&&_0x1a696f[_0x19fd51(0x211)]({'type':_0x19fd51(0x22f)+_0x19fd51(0x1de),'message':_0x3b9d83[_0x19fd51(0x246)]+(_0x19fd51(0x1fd)+_0x19fd51(0x1c9))});const _0x16264d=_0x44e382[_0x19fd51(0x22e)](/<a[^>]*href=["']?#?["']?[^>]*>/gi)||[];return _0x16264d[_0x19fd51(0x246)]>0x3&&_0x1a696f[_0x19fd51(0x211)]({'type':_0x19fd51(0x201),'message':_0x16264d[_0x19fd51(0x246)]+(_0x113d10(0x228)+'غة')}),{'issues':_0x1a696f,'fixes':_0x50e3d9};}export function analyzeCSS(_0x406e05){const _0x4292d5=_0x5acd,_0x2f22ae=_0x225c,_0x279fe7=[],_0x25a938=[];if(!_0x406e05||typeof _0x406e05!==_0x2f22ae(0x217))return{'issues':[{'type':_0x2f22ae(0x20a),'message':_0x2f22ae(0x233)+_0x2f22ae(0x26f)}],'fixes':[]};const _0x43f8d7=(_0x406e05[_0x4292d5(0x171)](/{/g)||[])[_0x2f22ae(0x246)],_0x12f1d0=(_0x406e05[_0x2f22ae(0x22e)](/}/g)||[])[_0x2f22ae(0x246)];_0x43f8d7!==_0x12f1d0&&_0x279fe7[_0x2f22ae(0x211)]({'type':_0x4292d5(0x196),'message':_0x2f22ae(0x1bb)+_0x2f22ae(0x1f7)+_0x43f8d7+_0x2f22ae(0x1f1)+_0x12f1d0+_0x2f22ae(0x23f)});const _0x2f3ff1=(_0x406e05[_0x2f22ae(0x22e)](/!important/gi)||[])[_0x2f22ae(0x246)];_0x2f3ff1>0xa&&_0x279fe7[_0x4292d5(0x268)]({'type':_0x2f22ae(0x201),'message':_0x2f22ae(0x237)+_0x4292d5(0x17c)+_0x2f22ae(0x26d)+_0x2f3ff1+'\x20مرة)'});const _0x4ea4b6=_0x406e05[_0x2f22ae(0x22e)](/[^{]*\.[0-9][^{]*/g)||[];_0x4ea4b6[_0x2f22ae(0x246)]>0x0&&_0x279fe7[_0x2f22ae(0x211)]({'type':_0x2f22ae(0x1fa),'message':_0x2f22ae(0x25c)+_0x2f22ae(0x25e)+'م'});const _0x1f5bf6=(_0x406e05[_0x2f22ae(0x22e)](/#[0-9a-f]{3,6}/gi)||[])[_0x2f22ae(0x246)],_0x225d27=_0x406e05[_0x2f22ae(0x1da)]('--');_0x1f5bf6>0x14&&!_0x225d27&&_0x279fe7[_0x2f22ae(0x211)]({'type':_0x4292d5(0x1b3),'message':_0x4292d5(0x1fc)+_0x2f22ae(0x1dc)+_0x2f22ae(0x23a)}),_0x406e05[_0x2f22ae(0x1da)](_0x2f22ae(0x1bd)+_0x2f22ae(0x253))&&!_0x406e05[_0x4292d5(0x26c)](_0x2f22ae(0x20e)+_0x2f22ae(0x24a)+_0x2f22ae(0x1cf))&&(_0x279fe7[_0x2f22ae(0x211)]({'type':'compatibil'+_0x2f22ae(0x1de),'message':_0x2f22ae(0x20e)+_0x2f22ae(0x24a)+_0x4292d5(0x1cd)}),_0x25a938[_0x4292d5(0x268)]({'action':_0x4292d5(0x215),'find':/backdrop-filter:\s*([^;]+);/g,'replace':_0x4292d5(0x1f3)+_0x2f22ae(0x24a)+_0x4292d5(0x287)+_0x2f22ae(0x25a)+_0x2f22ae(0x21b)}));const _0x162f7b=(_0x406e05[_0x2f22ae(0x22e)](/@media/g)||[])[_0x2f22ae(0x246)];_0x162f7b===0x0&&_0x406e05[_0x2f22ae(0x246)]>0x1f4&&_0x279fe7[_0x2f22ae(0x211)]({'type':_0x2f22ae(0x201),'message':_0x2f22ae(0x272)+_0x2f22ae(0x21f)+_0x2f22ae(0x1cd)});const _0x5179ec=_0x406e05[_0x2f22ae(0x22e)](/font-family:\s*([^;]+)/g)||[];return _0x5179ec[_0x2f22ae(0x1c7)](_0x2206f1=>{const _0x54bc6b=_0x2f22ae;!_0x2206f1[_0x54bc6b(0x1da)](',')&&!_0x2206f1['includes'](_0x54bc6b(0x270))&&!_0x2206f1[_0x54bc6b(0x1da)](_0x54bc6b(0x264))&&_0x279fe7[_0x54bc6b(0x211)]({'type':'warning','message':_0x54bc6b(0x24f)+_0x54bc6b(0x23b)});}),{'issues':_0x279fe7,'fixes':_0x25a938};}export function analyzeJavaScript(_0x2f7077){const _0x5f3e9c=_0x5acd,_0x36b491=_0x225c,_0x5ad6a8=[],_0x284198=[];if(!_0x2f7077||typeof _0x2f7077!==_0x36b491(0x217))return{'issues':[{'type':_0x36b491(0x20a),'message':_0x36b491(0x1eb)+_0x36b491(0x220)+_0x36b491(0x1ea)}],'fixes':[]};const _0x414ff3=(_0x2f7077[_0x5f3e9c(0x171)](/\bvar\s+/g)||[])[_0x36b491(0x246)];_0x414ff3>0x0&&(_0x5ad6a8[_0x36b491(0x211)]({'type':_0x36b491(0x262),'message':_0x36b491(0x243)+_0x36b491(0x251)+_0x36b491(0x1be)+_0x414ff3+_0x36b491(0x1bf)}),_0x284198[_0x36b491(0x211)]({'action':'replace','find':/\bvar\s+/g,'replace':_0x36b491(0x1ec)}));const _0x6c0745=(_0x2f7077[_0x36b491(0x22e)](/console\.log/g)||[])[_0x36b491(0x246)];_0x6c0745>0x5&&_0x5ad6a8[_0x36b491(0x211)]({'type':_0x5f3e9c(0x1b0),'message':_0x6c0745+(_0x36b491(0x20c)+_0x5f3e9c(0x216))});const _0x1a4de7=/async\s+(function|\()/[_0x36b491(0x229)](_0x2f7077),_0x262f3d=/try\s*{/[_0x36b491(0x229)](_0x2f7077);_0x1a4de7&&!_0x262f3d&&_0x5ad6a8[_0x36b491(0x211)]({'type':_0x5f3e9c(0x1ef)+_0x36b491(0x1e6),'message':_0x36b491(0x207)+_0x36b491(0x1f3)});const _0x26b11c=(_0x2f7077[_0x36b491(0x22e)](/\(/g)||[])[_0x36b491(0x246)],_0x20187f=(_0x2f7077[_0x36b491(0x22e)](/\)/g)||[])[_0x5f3e9c(0x197)];_0x26b11c!==_0x20187f&&_0x5ad6a8[_0x36b491(0x211)]({'type':_0x36b491(0x208),'message':_0x36b491(0x1bc)+_0x5f3e9c(0x273)});const _0x106a61=(_0x2f7077[_0x5f3e9c(0x171)](/{/g)||[])[_0x36b491(0x246)],_0xca413d=(_0x2f7077[_0x5f3e9c(0x171)](/}/g)||[])[_0x36b491(0x246)];_0x106a61!==_0xca413d&&_0x5ad6a8[_0x36b491(0x211)]({'type':_0x36b491(0x208),'message':_0x36b491(0x1e7)+_0x36b491(0x215)});const _0x1bc0fd=(_0x2f7077[_0x36b491(0x22e)](/\[/g)||[])[_0x36b491(0x246)],_0x279646=(_0x2f7077[_0x36b491(0x22e)](/\]/g)||[])[_0x36b491(0x246)];_0x1bc0fd!==_0x279646&&_0x5ad6a8[_0x36b491(0x211)]({'type':_0x36b491(0x208),'message':_0x36b491(0x234)+_0x36b491(0x215)});const _0x558120=_0x2f7077[_0x36b491(0x22e)](/function\s+(\w+)/g)||[];_0x558120[_0x36b491(0x1c7)](_0x1e592e=>{const _0x5c078a=_0x5f3e9c,_0x21046b=_0x36b491,_0x45a9d1=_0x1e592e[_0x21046b(0x1d3)](_0x21046b(0x249),''),_0x261bf5=(_0x2f7077[_0x21046b(0x22e)](new RegExp('\x5cb'+_0x45a9d1+_0x5c078a(0x280),'g'))||[])[_0x5c078a(0x197)];_0x261bf5===0x1&&_0x5ad6a8[_0x5c078a(0x268)]({'type':'cleanup','message':_0x45a9d1+(_0x21046b(0x1cb)+_0x5c078a(0x237)+'مة')});}),_0x2f7077[_0x36b491(0x1da)](_0x36b491(0x247)+_0x36b491(0x1ef))&&!_0x2f7077[_0x36b491(0x1da)](_0x36b491(0x23e)+_0x36b491(0x203))&&(_0x2f7077[_0x5f3e9c(0x197)]>0x1f4&&_0x5ad6a8[_0x36b491(0x211)]({'type':_0x36b491(0x1f5),'message':_0x36b491(0x247)+_0x36b491(0x1d9)+_0x36b491(0x1b9)+_0x36b491(0x219)+'r'}));const _0xc6325d=(_0x2f7077[_0x36b491(0x22e)](/[^=!]==[^=]/g)||[])[_0x36b491(0x246)];return _0xc6325d>0x3&&_0x5ad6a8[_0x36b491(0x211)]({'type':_0x36b491(0x1e9)+_0x36b491(0x1f2),'message':_0x36b491(0x1e2)+'\x20بدل\x20==\x20('+_0xc6325d+_0x36b491(0x1bf)}),{'issues':_0x5ad6a8,'fixes':_0x284198};}export function applyFixes(_0x11d727,_0x3babfb){const _0x4ca116=_0x5acd,_0x5304eb=_0x225c;let _0x75b9bd=_0x11d727;for(const _0x1d1a14 of _0x3babfb){try{switch(_0x1d1a14['action']){case _0x5304eb(0x20f):_0x75b9bd=_0x1d1a14[_0x5304eb(0x258)]+_0x75b9bd;break;case _0x5304eb(0x213):_0x75b9bd=_0x75b9bd+_0x1d1a14[_0x5304eb(0x258)];break;case _0x5304eb(0x1d3):_0x1d1a14[_0x5304eb(0x21e)]instanceof RegExp?_0x75b9bd=_0x75b9bd[_0x5304eb(0x1d3)](_0x1d1a14[_0x5304eb(0x21e)],_0x1d1a14[_0x5304eb(0x1d3)]):_0x75b9bd=_0x75b9bd[_0x5304eb(0x1c4)](_0x1d1a14['find'])[_0x5304eb(0x21a)](_0x1d1a14[_0x5304eb(0x1d3)]);break;case _0x5304eb(0x24d)+'er':_0x75b9bd=_0x75b9bd[_0x5304eb(0x1d3)](_0x1d1a14[_0x5304eb(0x21e)],_0x1d1a14[_0x5304eb(0x21e)]+_0x1d1a14[_0x4ca116(0x172)]);break;case _0x5304eb(0x1c3)+_0x5304eb(0x24b):_0x75b9bd=_0x75b9bd[_0x5304eb(0x1d3)](_0x1d1a14[_0x5304eb(0x21e)],_0x1d1a14[_0x5304eb(0x258)]+_0x1d1a14[_0x5304eb(0x21e)]);break;case _0x5304eb(0x226):_0x1d1a14[_0x4ca116(0x1eb)]instanceof RegExp?_0x75b9bd=_0x75b9bd[_0x5304eb(0x1d3)](_0x1d1a14[_0x5304eb(0x21e)],''):_0x75b9bd=_0x75b9bd[_0x5304eb(0x1c4)](_0x1d1a14[_0x5304eb(0x21e)])[_0x5304eb(0x21a)]('');break;}}catch(_0x390cb9){log(_0x5304eb(0x22c)+_0x5304eb(0x1fb)+_0x5304eb(0x1d4)+_0x390cb9[_0x5304eb(0x1d5)]);}}return _0x75b9bd;}export function healHTML(_0x2a07cc){const _0x88c40d=_0x5acd,_0x47b6c6=_0x225c,{issues:_0x6cd93,fixes:_0x26715a}=analyzeHTML(_0x2a07cc),_0x23c9f6=applyFixes(_0x2a07cc,_0x26715a);return log(_0x47b6c6(0x22c)+_0x47b6c6(0x25d)+'\x20'+_0x6cd93[_0x88c40d(0x197)]+_0x47b6c6(0x21c)+_0x26715a[_0x47b6c6(0x246)]+_0x47b6c6(0x24c)),{'original':_0x2a07cc,'healed':_0x23c9f6,'issues':_0x6cd93,'fixesApplied':_0x26715a[_0x47b6c6(0x246)]};}function _0x5acd(_0x3d4116,_0x5e59c2){_0x3d4116=_0x3d4116-0x16b;const _0x519e49=_0x519e();let _0x5acdbd=_0x519e49[_0x3d4116];if(_0x5acd['lsNKEV']===undefined){var _0x27d532=function(_0x495fed){const _0x28d40e='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x255e21='',_0x32ff46='';for(let _0x59c8c7=0x0,_0x64cf5d,_0x7a8ab4,_0x599b6e=0x0;_0x7a8ab4=_0x495fed['charAt'](_0x599b6e++);~_0x7a8ab4&&(_0x64cf5d=_0x59c8c7%0x4?_0x64cf5d*0x40+_0x7a8ab4:_0x7a8ab4,_0x59c8c7++%0x4)?_0x255e21+=String['fromCharCode'](0xff&_0x64cf5d>>(-0x2*_0x59c8c7&0x6)):0x0){_0x7a8ab4=_0x28d40e['indexOf'](_0x7a8ab4);}for(let _0x44e382=0x0,_0x19fd51=_0x255e21['length'];_0x44e382<_0x19fd51;_0x44e382++){_0x32ff46+='%'+('00'+_0x255e21['charCodeAt'](_0x44e382)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x32ff46);};_0x5acd['TBTxzP']=_0x27d532,_0x5acd['HEdvDr']={},_0x5acd['lsNKEV']=!![];}const _0x7bba62=_0x519e49[0x0],_0x14f56f=_0x3d4116+_0x7bba62,_0x537afd=_0x5acd['HEdvDr'][_0x14f56f];return!_0x537afd?(_0x5acdbd=_0x5acd['TBTxzP'](_0x5acdbd),_0x5acd['HEdvDr'][_0x14f56f]=_0x5acdbd):_0x5acdbd=_0x537afd,_0x5acdbd;}export function healCSS(_0x589715){const _0x46358f=_0x225c,{issues:_0x5a4c0c,fixes:_0x3ef384}=analyzeCSS(_0x589715);let _0x226d01=applyFixes(_0x589715,_0x3ef384);return _0x226d01=addVendorPrefixes(_0x226d01),log(_0x46358f(0x22c)+_0x46358f(0x1ff)+_0x5a4c0c[_0x46358f(0x246)]+_0x46358f(0x21c)+_0x3ef384[_0x46358f(0x246)]+_0x46358f(0x24c)),{'original':_0x589715,'healed':_0x226d01,'issues':_0x5a4c0c,'fixesApplied':_0x3ef384[_0x46358f(0x246)]};}function _0x519e(){const _0x1850f8=['Eu1MwNPX','B0LHs210u0C','su4YEwK','CtfUDgLUtwiYAW','EKXcrW','Eu1MsKeYrfLcmW','yKTbCq','Bc1Zy2fSzt0XlG','yML2ztfTB0C','xhmQxcG','q2H2wKfH','CKH6vW','vfDiy0Dv','ALjbCq','Aw5jtdjSuNPiBG','qxC1wNP4AJb4mG','DgvYoIaKmtSGyG','EK1mvxPH','qZnIvKjoBLbetq','q012veiZEKXYEa','DMr0tvHq','mtfdvW','B3j0iIbJB250zq','EtnQuerNteP5DW','Bwf0y2G','y29UDgvUDa','AKX6rW','AwHYwuvZmuP5Ea','EMD2mKf3BKXSEa','twSYBgvhmMX4Eq','BhrLv29jyq','qMD2mgLH','DgvZDa','y0LHr3bNmuXezW','ALb6rW','2lhyTYdzHnMaicfPBxa','svfRCq','inMf2ltzG9Me2kK','Bwv0yq','mta5otm0mfLYvgnZsW','rgDhu2LNtfvbEa','rNLtwwjcEhnKEq','rgmWua','Eu1MsKeYCLLcmW','qND2wKmYzK56Cq','ExCXthbZAJjbDW','q2HQthPntdq','t1bruLnuvvzxwa','DZfUtejNEML6DW','qND2veiZAJu','tfDeyq','qZnIu0f4Cq','twuYA0S','zuD5vW','Aw5nzJj5AhPhva','C01MmNL2BKPdtq','BKPdww1KAK1Zta','CgDimej3v0TTCW','Aw5nzJjSDhPhoq','twKYA1P5uLLIwq','Etjus0nnovDSDW','zxjYB3i','BgvUz3rO','mMTgEvm5sveYAW','qZnYtejnDLLPBG','rZLnzW','ENCXsxP3Cq','qxHYnq','BwvZC2fNzq','twyYEwH6r0C','sg5jva','sw1Pyq','twmYEuP5uLC','qMDmvW','CgnMzxqWBNv3DG','q2HQvKnNDLLeAa','ENHXrZj5EhPhra','CeLKEvvutwSYBa','yMT5EhPiDvC','n3Lsou1MAwDUvG','qZj2wuf3Eq','sw5nzW','EtjutKnnotfctq','zNjVBunOyxjdBW','EJj2ma','BvPXng1kEtvbma','q012v0jNzKP6Cq','y2XLyw51Ca','B0LHs210uW','mMX0EvnX','C3vNz2vZDgLVBG','rfb6yq','qu1MmNL4BKPdtq','wvOWmtiZndu2nW','qZj2ma','y29TCgf0AwjPBa','qu05uejh','C2XPy2u','qK5XowLorfb6Aa','CLb5Cq','DLv6Cq','C0XTnMLH','qMC5wq','q0WWrZHQk3bqCW','zLn6Cq','twuYEuP5udLnzW','rwHXvhPntfncyW','AhrTBa','qZn2vej3zLLfCq','mteYzMvYBgPv','mNLhrZjSuNPjva','EtjysemZBuDctq','AJn2wNPZyLPeAa','BvPhv25Aytr2tq','qxDUta','Aw5nzJjSAhLqoq','DgvYinMf2yhzGTMi2k8','Cvr5vW','ENHithLx','nuP6Cq','A2XTBM9WCxjZDa','twiYA0ThmNL0EG','ExHIv3P3zLL5DW','DMLLD3bVCNqGBq','rdjQwq','EK05wxj3zKPbyq','C2zYBNrJzhPhra','yLnbCq','BJf6Cq','DK1fs2zkqMe','q012veiZEKW','CKKWngLkna','qZnmvurNzJq','DJndyq','qMDmvxPx','ENC1mhrNtfPezW','rNLtwwi3rNnKEq','Aw5nztj5DhLpoq','seXdvW','muPcvW','sNLsou1PmNL5','qK1dowLnzLLPsq','mMTWEKDutwKYAW','iNvZzsbZDhjPyW','Bhr1nMLH','z2v0','zMLUza','CJ0ICNrSiJ4','CM1bCq','zKLXA2fA','zxjYB3jFAgfUza','BvPPmw5kAvLUzW','Aw5nyJjRuNLsra','AwH6senjyu8','lxDLyMTPDc1Iyq','rNLtwwfpA3nKEq','Aw5KzxHpzG','yMn5s0m','CgDQvNPOsYTPBG','qNC5s3P4ALvbEa','yMzPyq','su4YExr5uNe','vdjcAgPv','2kFyS9IQ2k7yR9MfientuW','qMDMvxPzyKHeAa','ALbcyq','qwHYvejH','qMD2vxOZCK8','DLv6yq','C3vTBwfYEq','ExHQthLX','2ylzInIV','mMTWEKLJzhLvva','rgndn2nhtW','nJqZntaZnLH1BvjODa','ExHUnujnBuCYAW','nMnADwTMCG','ExDUuNPOALzdyW','Aw5nzJjStNLtra','ELbcyq','CgHYuerNweXWsq','BuPMD0jnEMrcDW','zK1eyq','qxCXtG','CgDithL3CsTPBG','AwH6sennteH5tq','ENHUuhOYna','AMH0merzCxe','CMvWBgfJzq','B2CG2ytzHnIT2ldzGq','Aw5nzJjSAhLrCW','l3Lpwwr5uw5jwa','ExDUuMLUtwyYEq','Aw5Zzxj0x2fMDa','su4YExb5uvrnzG','CtfUDg9jyq','B0XywMTjsej4sG','CK9WCq','BvPLwg5kytvUmW','rgC5mhL3wgDbEa','rgD2wq','meCYA0z6sg5nzG','rgC5mhL3wgPdmW','AxnZDwvZ','odq1odCWntbftK1VswO','BNzYmen4thDYvW','lxDLyMTPDc10zq','inIX2yJyP9IO2lCG2yhyP9IX','rgHQshKYuW','qZnYtejnDLK','DuD6yq','rNLtreK2Aw5jsG','qxC1v0r4Cq','Axr5','mMT1','Aw5nyJjRrNLtra','mNLP','ExDYs3j4EKXctG','BhHethLnvfbeyW','CMu5zhzMthfYCW','mta3mJuWmdfszfrJAMC','wfnSCq','inI62yRySsdzHDIZ2kRyRTIV','stzPBKLkmNLhrW','mMXp','q2HQtenNDLv6yq','zuDcrW','muL5Cq','qwHYvejKna','D2fYBMLUzW','AMf2yxnJCMLWDa','rgvyuemZCKXctq','C3rYAw5N','lwnSAxa','t1HUzhf6','C2HPzNq','mNL4EvfutwKYAW','Dvvcyq','yMr1mw02Awe','rhHUtenjmvP6DW','qwDMwumYDJbWCW','y29S','q0WWrZrqwwzPBG','zLr6Cq','mJHyzuftBMi','ndq2mdGWoenmvvPTCW','verRvW','BxrHnw9KytjTAa','CgnMs0iYBJbfEa','rdjMwujntfv6vW','mMX4EKHUsu4YAW','ExDUsNP4BLPbDW','qMHYtenkt0DQza','Eti5u0iZAq','Eu12wKrMovDdtq','mNL0EvbzzhPjva','CLLbCq','rNLtve1NmMTlnG','BKHdvW','rgC5BuiZreXdsW','q0WWrZrquuC3nW','rgHmv3PX','AhPhve1PmMS4','qxC1sKjODKT6Ea','nZKWmdaYsfzlvuDM','mNLsEvnZzhPira','qxDymhP4Aq','mNLSEKLUsvy','su8YAY96swe','zuCYExH5vvrnzq','qND2mhLZyKPbzW','ChvZAa','EtnUwG','zhLrBKLwmMTLrW','qJnQta','Aw5JBhvKzxm','Dg90ywXgAxHLCW','Eu52mhPZzhPira','sfrntdOG','mta4oty0Dhnmy3Pr','zhPire1I','svHPBKKXmMTgEG','2yRySsdzHDIQ2yJyP9IY2yByQq','mNLkEvvZnfvSrW','svbPBKLpmMSVEG','mNL5r0nnDLrcmW'];_0x519e=function(){return _0x1850f8;};return _0x519e();}function _0x225c(_0x4ecc5a,_0x367b11){const _0x25d3bb=_0x5acd;_0x4ecc5a=_0x4ecc5a-0x1b8;const _0x143af6=_0x183e();let _0x3b2c6a=_0x143af6[_0x4ecc5a];if(_0x225c[_0x25d3bb(0x1ee)]===undefined){var _0x28c224=function(_0x505246){const _0x425d23=_0x25d3bb,_0x5bb4='abcdefghij'+_0x425d23(0x1d1)+'uvwxyzABCD'+'EFGHIJKLMN'+_0x425d23(0x188)+_0x425d23(0x1b6)+'89+/=';let _0x1e04b2='',_0x1cb730='';for(let _0x3f0164=0x0,_0x3df1aa,_0x3867ef,_0x15c067=0x0;_0x3867ef=_0x505246['charAt'](_0x15c067++);~_0x3867ef&&(_0x3df1aa=_0x3f0164%0x4?_0x3df1aa*0x40+_0x3867ef:_0x3867ef,_0x3f0164++%0x4)?_0x1e04b2+=String[_0x425d23(0x1ac)+'de'](0xff&_0x3df1aa>>(-0x2*_0x3f0164&0x6)):0x0){_0x3867ef=_0x5bb4[_0x425d23(0x1f5)](_0x3867ef);}for(let _0x20eeeb=0x0,_0x326069=_0x1e04b2[_0x425d23(0x197)];_0x20eeeb<_0x326069;_0x20eeeb++){_0x1cb730+='%'+('00'+_0x1e04b2['charCodeAt'](_0x20eeeb)['toString'](0x10))[_0x425d23(0x1ba)](-0x2);}return decodeURIComponent(_0x1cb730);};_0x225c[_0x25d3bb(0x283)]=_0x28c224,_0x225c[_0x25d3bb(0x243)]={},_0x225c[_0x25d3bb(0x1ee)]=!![];}const _0x3ec837=_0x143af6[0x0],_0x59c090=_0x4ecc5a+_0x3ec837,_0x490867=_0x225c[_0x25d3bb(0x243)][_0x59c090];return!_0x490867?(_0x3b2c6a=_0x225c[_0x25d3bb(0x283)](_0x3b2c6a),_0x225c[_0x25d3bb(0x243)][_0x59c090]=_0x3b2c6a):_0x3b2c6a=_0x490867,_0x3b2c6a;}function _0x183e(){const _0x31292a=_0x5acd,_0x3c3b8a=['y3jPChq6ia',_0x31292a(0x263),_0x31292a(0x248)+'XLyW',_0x31292a(0x1d7)+'IN2lhyUIa',_0x31292a(0x183),_0x31292a(0x1a2),'y29UDgvUDa',_0x31292a(0x1ca)+'zArxbe',_0x31292a(0x20a)+'1MAq',_0x31292a(0x1f0)+'5Oz2TbBa',_0x31292a(0x1c8)+_0x31292a(0x24c),'CL0G8j+pPs'+_0x31292a(0x27f),'CYdyQTIO2k'+_0x31292a(0x218)+_0x31292a(0x231),_0x31292a(0x205)+_0x31292a(0x176)+'P9Me',_0x31292a(0x278),_0x31292a(0x1ae)+_0x31292a(0x1fb),_0x31292a(0x1f8)+'PL',_0x31292a(0x1c3)+_0x31292a(0x1e4),_0x31292a(0x1a9),_0x31292a(0x253)+_0x31292a(0x222)+_0x31292a(0x1b2),_0x31292a(0x181)+_0x31292a(0x1bc),_0x31292a(0x24b)+_0x31292a(0x21b)+'2yq',_0x31292a(0x27c)+_0x31292a(0x201),_0x31292a(0x223)+_0x31292a(0x1d9),'C291CMnL',_0x31292a(0x175)+_0x31292a(0x1b4),_0x31292a(0x25c)+_0x31292a(0x25b),'B3j0yw50ic'+'G','nda0mZq0Bx'+_0x31292a(0x16d),_0x31292a(0x1c7)+_0x31292a(0x272)+_0x31292a(0x19f),'C2fUCY1Zzx'+_0x31292a(0x17b),_0x31292a(0x193)+_0x31292a(0x18d),_0x31292a(0x258)+_0x31292a(0x194)+'zq','mci+','Dgv4Dc1MAw'+_0x31292a(0x236),_0x31292a(0x276)+'zLrxy',_0x31292a(0x1cf),_0x31292a(0x1e7)+'FySYdyUTMk'+'2leG',_0x31292a(0x1e7)+_0x31292a(0x1f4)+'UG',_0x31292a(0x184)+'aTzG',_0x31292a(0x1f2),_0x31292a(0x217)+'K',_0x31292a(0x1bb)+_0x31292a(0x21e),_0x31292a(0x256),'cIaGpg1LDg'+_0x31292a(0x23b),_0x31292a(0x286)+_0x31292a(0x173),_0x31292a(0x18c),_0x31292a(0x25e),'mteWuvHtu3'+'jZ',_0x31292a(0x1d6),_0x31292a(0x1bf),'igfSDa',_0x31292a(0x277),_0x31292a(0x20b)+_0x31292a(0x1d2)+_0x31292a(0x19a),_0x31292a(0x1e9),_0x31292a(0x213),_0x31292a(0x1c9)+'jPyW',_0x31292a(0x221),_0x31292a(0x1f7)+_0x31292a(0x19e),_0x31292a(0x191)+_0x31292a(0x1f6),_0x31292a(0x20d)+_0x31292a(0x271),_0x31292a(0x1af),'ywLSzwq6ia',_0x31292a(0x185),'lxDLyMTPDc'+_0x31292a(0x16e),_0x31292a(0x234)+_0x31292a(0x271),'kd88is13zw'+_0x31292a(0x284),_0x31292a(0x199)+_0x31292a(0x265),_0x31292a(0x260)+'m','pgHLywq+',_0x31292a(0x212)+'XLCW',_0x31292a(0x1fd)+_0x31292a(0x259),_0x31292a(0x19c),_0x31292a(0x250)+_0x31292a(0x214),_0x31292a(0x251)+'bLia',_0x31292a(0x177),'2kFyS9IQ2k'+'7yR9Mfid09'+'pq',_0x31292a(0x1ad),_0x31292a(0x26e)+'Mb2ylzInIV',_0x31292a(0x1dc),_0x31292a(0x1df),_0x31292a(0x1e7)+_0x31292a(0x1e1)+'UG','zML4zxnbCh'+_0x31292a(0x1d8),_0x31292a(0x257)+'fJDa','2yRySsdyTD'+_0x31292a(0x1fa),_0x31292a(0x190)+_0x31292a(0x18b),_0x31292a(0x178),_0x31292a(0x1d3)+_0x31292a(0x1d0),'CgvHCMfUy2'+'u',_0x31292a(0x22a),'zxrHinMf2y'+'hzGTMi2k8',_0x31292a(0x1f1)+_0x31292a(0x1a0),_0x31292a(0x1cb),_0x31292a(0x174)+'rJAa',_0x31292a(0x1a6)+_0x31292a(0x266)+_0x31292a(0x231),_0x31292a(0x18a),'zxiTC2vSzw'+'n0',_0x31292a(0x245)+_0x31292a(0x25a)+'ia',_0x31292a(0x186)+_0x31292a(0x1de),_0x31292a(0x192)+'bSyq','zxjYB3i',_0x31292a(0x25d)+'IpiezPEcbM','AhrTBd4k','inI12yJySD'+_0x31292a(0x275)+_0x31292a(0x1aa),_0x31292a(0x1a3)+_0x31292a(0x1f9),_0x31292a(0x1c0)+_0x31292a(0x247),_0x31292a(0x269),_0x31292a(0x252),_0x31292a(0x226),_0x31292a(0x240)+'vY','AxnZDwvZ',_0x31292a(0x18f)+'Mi2k8',_0x31292a(0x1c5),_0x31292a(0x208)+_0x31292a(0x1e5),_0x31292a(0x1dd),_0x31292a(0x1b7),_0x31292a(0x170)+'W',_0x31292a(0x1ff),'ignVBNnVBg'+_0x31292a(0x246),_0x31292a(0x1a5)+_0x31292a(0x1a1),_0x31292a(0x233)+_0x31292a(0x23c),_0x31292a(0x23a),'m3HOrLb4sW',_0x31292a(0x281),'CL0G8j+pPs'+_0x31292a(0x1a7),'yxbWzw5K',_0x31292a(0x21c),_0x31292a(0x262)+'IQ2yJyP9IY'+'2yByQq',_0x31292a(0x229),'C3rYAw5N',_0x31292a(0x206),_0x31292a(0x1e0)+_0x31292a(0x1bd),_0x31292a(0x1b9),_0x31292a(0x255)+'e7',_0x31292a(0x193)+'Me2kNyJca',_0x31292a(0x1c0)+_0x31292a(0x26a)+_0x31292a(0x22f),_0x31292a(0x288),_0x31292a(0x16b)+_0x31292a(0x22b),_0x31292a(0x230)+_0x31292a(0x238)+_0x31292a(0x239),_0x31292a(0x17a)+_0x31292a(0x18e),_0x31292a(0x210),_0x31292a(0x1d5),'C3vNz2vZDg'+'LVBG',_0x31292a(0x1b1),_0x31292a(0x1db),_0x31292a(0x1ab)+_0x31292a(0x1ce),_0x31292a(0x220)+_0x31292a(0x1e3),'DgvZDa',_0x31292a(0x267)+'fYCW',_0x31292a(0x1e6)+_0x31292a(0x27d),_0x31292a(0x189)+_0x31292a(0x1c1),_0x31292a(0x211)+_0x31292a(0x19e),'Bwf0y2G',_0x31292a(0x254)+_0x31292a(0x1fe),_0x31292a(0x19b),_0x31292a(0x1be),_0x31292a(0x1a4)+'K',_0x31292a(0x27a)+_0x31292a(0x22c),_0x31292a(0x1e7)+_0x31292a(0x182)+'UG','pgH0BwW+ih'+_0x31292a(0x282),_0x31292a(0x187),_0x31292a(0x198)+'7yR9IN2yuG'+'2yxzGq',_0x31292a(0x1cc)+_0x31292a(0x17d),_0x31292a(0x22d),_0x31292a(0x1e2)+_0x31292a(0x1c2),_0x31292a(0x219)+_0x31292a(0x25f),_0x31292a(0x21d)+_0x31292a(0x24f),_0x31292a(0x21f)+_0x31292a(0x1da),_0x31292a(0x16c)+_0x31292a(0x27b),_0x31292a(0x285)+_0x31292a(0x279),_0x31292a(0x264),_0x31292a(0x274),'BgLUAW',_0x31292a(0x198)+_0x31292a(0x1a8)+'BG',_0x31292a(0x203),_0x31292a(0x1b5)+_0x31292a(0x18b),_0x31292a(0x200),_0x31292a(0x232)+_0x31292a(0x1ed),_0x31292a(0x20e)+'G','zNvUy3rPB2'+'4G',_0x31292a(0x195)+_0x31292a(0x20c),_0x31292a(0x26b),'inIL2lxzHn'+'IN2k0',_0x31292a(0x286)+_0x31292a(0x20f),_0x31292a(0x23d),'zM9UDcbMyw'+'XSyG',_0x31292a(0x249)+'jvva','C3qVBgv0in'+'IO2k/zHa'];return _0x183e=function(){return _0x3c3b8a;},_0x183e();}export function healJavaScript(_0x572678){const _0x1bb8b6=_0x5acd,_0x1a7352=_0x225c,{issues:_0x325e07,fixes:_0x5dd31b}=analyzeJavaScript(_0x572678);let _0x407c50=applyFixes(_0x572678,_0x5dd31b);return!_0x407c50[_0x1bb8b6(0x26c)](_0x1a7352(0x1ce)+'t\x27')&&!_0x407c50[_0x1a7352(0x1da)](_0x1bb8b6(0x1e8)+'t\x22')&&(_0x407c50=_0x1a7352(0x1ce)+_0x1a7352(0x218)+_0x407c50),log(_0x1a7352(0x22c)+_0x1a7352(0x212)+_0x1a7352(0x252)+_0x325e07[_0x1bb8b6(0x197)]+_0x1a7352(0x21c)+_0x5dd31b[_0x1a7352(0x246)]+_0x1a7352(0x24c)),{'original':_0x572678,'healed':_0x407c50,'issues':_0x325e07,'fixesApplied':_0x5dd31b[_0x1bb8b6(0x197)]};}function addVendorPrefixes(_0x1da85f){const _0x56e5ae=_0x5acd,_0x2de11f=_0x225c,_0x538891=[{'property':_0x2de11f(0x1bd)+'ilter','prefix':_0x56e5ae(0x1f3)+_0x2de11f(0x24a)+_0x2de11f(0x1cf)},{'property':_0x2de11f(0x268)+_0x56e5ae(0x242),'prefix':_0x2de11f(0x20e)+_0x2de11f(0x227)+_0x2de11f(0x257)},{'property':_0x2de11f(0x1b8)+_0x2de11f(0x1c1),'prefix':_0x56e5ae(0x227)+_0x2de11f(0x263)+_0x2de11f(0x1c8)},{'property':_0x2de11f(0x254)+'t','prefix':_0x2de11f(0x1d6)+_0x2de11f(0x1f6)},{'property':_0x2de11f(0x1ed),'prefix':'-webkit-ap'+_0x2de11f(0x1ee)}];let _0x17fd6c=_0x1da85f;for(const _0x57f5f8 of _0x538891){const _0x42e5b0=new RegExp(_0x2de11f(0x1d8)+_0x2de11f(0x256)+_0x57f5f8[_0x2de11f(0x232)]+(_0x2de11f(0x23c)+');'),'g');_0x17fd6c=_0x17fd6c[_0x56e5ae(0x215)](_0x42e5b0,_0x57f5f8[_0x2de11f(0x236)]+_0x2de11f(0x260)+_0x57f5f8[_0x2de11f(0x232)]+_0x2de11f(0x225));}return _0x17fd6c;}export function healProject(_0x5ee56b){const _0xf2084e=_0x5acd,_0x6136ce=_0x225c;log(_0x6136ce(0x22c)+_0x6136ce(0x21d)+_0x6136ce(0x265)+_0x6136ce(0x241));const _0x15fd27={'html':null,'css':null,'javascript':null,'totalIssues':0x0,'totalFixes':0x0,'summary':[]};return _0x5ee56b[_0x6136ce(0x20b)]&&(_0x15fd27[_0x6136ce(0x20b)]=healHTML(_0x5ee56b[_0x6136ce(0x20b)]),_0x15fd27[_0x6136ce(0x269)+'s']+=_0x15fd27[_0x6136ce(0x20b)][_0xf2084e(0x224)][_0x6136ce(0x246)],_0x15fd27[_0x6136ce(0x228)]+=_0x15fd27[_0x6136ce(0x20b)][_0x6136ce(0x1e8)+'ed'],_0x15fd27[_0x6136ce(0x20b)][_0xf2084e(0x224)][_0x6136ce(0x246)]>0x0&&_0x15fd27[_0x6136ce(0x206)][_0x6136ce(0x211)](_0xf2084e(0x26f)+_0x15fd27[_0xf2084e(0x1c4)][_0x6136ce(0x204)][_0x6136ce(0x246)]+_0x6136ce(0x271))),_0x5ee56b[_0x6136ce(0x200)]&&(_0x15fd27[_0x6136ce(0x200)]=healCSS(_0x5ee56b[_0x6136ce(0x200)]),_0x15fd27[_0x6136ce(0x269)+'s']+=_0x15fd27[_0x6136ce(0x200)][_0x6136ce(0x204)][_0x6136ce(0x246)],_0x15fd27[_0xf2084e(0x26d)]+=_0x15fd27[_0x6136ce(0x200)][_0x6136ce(0x1e8)+'ed'],_0x15fd27[_0x6136ce(0x200)][_0x6136ce(0x204)][_0x6136ce(0x246)]>0x0&&_0x15fd27[_0x6136ce(0x206)][_0xf2084e(0x268)](_0x6136ce(0x214)+_0x15fd27[_0x6136ce(0x200)][_0x6136ce(0x204)][_0xf2084e(0x197)]+_0x6136ce(0x271))),_0x5ee56b[_0x6136ce(0x245)]&&(_0x15fd27[_0x6136ce(0x245)]=healJavaScript(_0x5ee56b[_0xf2084e(0x23f)]),_0x15fd27[_0x6136ce(0x269)+'s']+=_0x15fd27[_0xf2084e(0x23f)][_0xf2084e(0x224)][_0x6136ce(0x246)],_0x15fd27[_0x6136ce(0x228)]+=_0x15fd27[_0x6136ce(0x245)][_0x6136ce(0x1e8)+'ed'],_0x15fd27[_0x6136ce(0x245)]['issues'][_0xf2084e(0x197)]>0x0&&_0x15fd27[_0xf2084e(0x202)][_0xf2084e(0x268)](_0x6136ce(0x231)+_0x15fd27[_0x6136ce(0x245)][_0x6136ce(0x204)][_0x6136ce(0x246)]+_0xf2084e(0x17e))),log(_0x6136ce(0x22c)+_0x6136ce(0x267)+':\x20'+_0x15fd27[_0x6136ce(0x269)+'s']+_0x6136ce(0x21c)+_0x15fd27[_0x6136ce(0x228)]+_0x6136ce(0x24c)),_0x15fd27;}export function getHealthScore(_0x3f1fc2){const _0x547d5b=_0x5acd,_0x4b7c90=_0x225c;let _0x56247d=0x64;const _0x531cbd=[],_0x4dbdfd=_0x3f1fc2[_0x4b7c90(0x20b)]?analyzeHTML(_0x3f1fc2[_0x4b7c90(0x20b)]):{'issues':[]},_0x36f3a3=_0x3f1fc2[_0x4b7c90(0x200)]?analyzeCSS(_0x3f1fc2[_0x4b7c90(0x200)]):{'issues':[]},_0x282016=_0x3f1fc2[_0x4b7c90(0x245)]?analyzeJavaScript(_0x3f1fc2[_0x547d5b(0x23f)]):{'issues':[]},_0x2fffd0=[..._0x4dbdfd[_0x4b7c90(0x204)],..._0x36f3a3[_0x547d5b(0x224)],..._0x282016[_0x4b7c90(0x204)]];return _0x2fffd0[_0x4b7c90(0x1c7)](_0x1d36a1=>{const _0x21a412=_0x547d5b,_0x31b4c1=_0x4b7c90;switch(_0x1d36a1[_0x31b4c1(0x1c5)]){case _0x31b4c1(0x20a):case'error':case _0x31b4c1(0x208):_0x56247d-=0xa,_0x531cbd[_0x31b4c1(0x211)](_0x31b4c1(0x1e1)+_0x1d36a1[_0x31b4c1(0x1d5)]);break;case _0x31b4c1(0x201):case _0x31b4c1(0x22f)+_0x21a412(0x22e):case _0x21a412(0x1b8)+_0x21a412(0x22e):_0x56247d-=0x5,_0x531cbd[_0x31b4c1(0x211)](_0x31b4c1(0x1cc)+_0x1d36a1[_0x21a412(0x19d)]);break;case _0x31b4c1(0x224):case _0x21a412(0x1b0):case _0x31b4c1(0x1e9)+_0x31b4c1(0x1f2):_0x56247d-=0x2,_0x531cbd[_0x31b4c1(0x211)]('-2:\x20'+_0x1d36a1['message']);break;}}),{'score':Math['max'](0x0,_0x56247d),'grade':_0x56247d>=0x5a?'A':_0x56247d>=0x50?'B':_0x56247d>=0x46?'C':_0x56247d>=0x3c?'D':'F','penalties':_0x531cbd,'issueCount':_0x2fffd0[_0x4b7c90(0x246)]};}export default{'analyzeHTML':analyzeHTML,'analyzeCSS':analyzeCSS,'analyzeJavaScript':analyzeJavaScript,'applyFixes':applyFixes,'healHTML':healHTML,'healCSS':healCSS,'healJavaScript':healJavaScript,'healProject':healProject,'getHealthScore':getHealthScore};
+// server/core/self-healer.js
+// ═══════════════════════════════════════════════════════════════════════════
+// 🔧 SELF-HEALER - نظام الإصلاح الذاتي للكود
+// ═══════════════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 🔍 CODE ANALYZERS
+// ═══════════════════════════════════════════════════════════════════════════
+
+/**
+ * تحليل HTML للأخطاء
+ */
+export function analyzeHTML(html) {
+    const issues = [];
+    const fixes = [];
+
+    if (!html || typeof html !== 'string') {
+        return { issues: [{ type: 'critical', message: 'HTML فارغ أو غير صالح' }], fixes: [] };
+    }
+
+    // فحص DOCTYPE
+    if (!html.includes('<!DOCTYPE html>') && !html.includes('<!doctype html>')) {
+        issues.push({ type: 'error', message: 'DOCTYPE مفقود' });
+        fixes.push({ action: 'prepend', content: '<!DOCTYPE html>\n' });
+    }
+
+    // فحص html tag
+    if (!/<html[^>]*>/.test(html)) {
+        issues.push({ type: 'error', message: '<html> tag مفقود' });
+    }
+
+    // فحص lang attribute
+    if (/<html[^>]*>/.test(html) && !/<html[^>]*lang=/.test(html)) {
+        issues.push({ type: 'warning', message: 'lang attribute مفقود' });
+        fixes.push({
+            action: 'replace',
+            find: /<html([^>]*)>/i,
+            replace: '<html$1 lang="ar" dir="rtl">'
+        });
+    }
+
+    // فحص head و body
+    if (!/<head[^>]*>/.test(html)) {
+        issues.push({ type: 'error', message: '<head> مفقود' });
+    }
+    if (!/<body[^>]*>/.test(html)) {
+        issues.push({ type: 'error', message: '<body> مفقود' });
+    }
+
+    // فحص meta charset
+    if (!/<meta[^>]*charset/i.test(html)) {
+        issues.push({ type: 'warning', message: 'meta charset مفقود' });
+        fixes.push({
+            action: 'insert_after',
+            find: '<head>',
+            content: '\n  <meta charset="UTF-8">'
+        });
+    }
+
+    // فحص viewport
+    if (!/<meta[^>]*viewport/i.test(html)) {
+        issues.push({ type: 'warning', message: 'viewport meta مفقود' });
+        fixes.push({
+            action: 'insert_after',
+            find: '<head>',
+            content: '\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">'
+        });
+    }
+
+    // فحص title
+    if (!/<title[^>]*>/.test(html)) {
+        issues.push({ type: 'warning', message: '<title> مفقود' });
+    }
+
+    // فحص الـ tags غير المغلقة
+    const selfClosing = ['br', 'hr', 'img', 'input', 'meta', 'link', 'area', 'base', 'col', 'embed', 'source', 'track', 'wbr'];
+    const tagPattern = /<(\w+)[^>]*(?<!\/)\>/g;
+    const closingPattern = /<\/(\w+)>/g;
+
+    const openTags = new Map();
+    const closedTags = new Map();
+
+    let match;
+    while ((match = tagPattern.exec(html)) !== null) {
+        const tag = match[1].toLowerCase();
+        if (!selfClosing.includes(tag)) {
+            openTags.set(tag, (openTags.get(tag) || 0) + 1);
+        }
+    }
+
+    while ((match = closingPattern.exec(html)) !== null) {
+        const tag = match[1].toLowerCase();
+        closedTags.set(tag, (closedTags.get(tag) || 0) + 1);
+    }
+
+    openTags.forEach((count, tag) => {
+        const closed = closedTags.get(tag) || 0;
+        if (count > closed) {
+            issues.push({ type: 'error', message: `<${tag}> غير مغلق (${count - closed} مرات)` });
+        }
+    });
+
+    // فحص alt للصور
+    const imgsWithoutAlt = html.match(/<img(?![^>]*alt=)[^>]*>/gi) || [];
+    if (imgsWithoutAlt.length > 0) {
+        issues.push({ type: 'accessibility', message: `${imgsWithoutAlt.length} صورة بدون alt` });
+    }
+
+    // فحص الروابط الفارغة
+    const emptyLinks = html.match(/<a[^>]*href=["']?#?["']?[^>]*>/gi) || [];
+    if (emptyLinks.length > 3) {
+        issues.push({ type: 'warning', message: `${emptyLinks.length} روابط فارغة` });
+    }
+
+    return { issues, fixes };
+}
+
+/**
+ * تحليل CSS للأخطاء
+ */
+export function analyzeCSS(css) {
+    const issues = [];
+    const fixes = [];
+
+    if (!css || typeof css !== 'string') {
+        return { issues: [{ type: 'critical', message: 'CSS فارغ أو غير صالح' }], fixes: [] };
+    }
+
+    // فحص الأقواس
+    const openBraces = (css.match(/{/g) || []).length;
+    const closeBraces = (css.match(/}/g) || []).length;
+    if (openBraces !== closeBraces) {
+        issues.push({
+            type: 'error',
+            message: `أقواس غير متوازنة: ${openBraces} فتح، ${closeBraces} إغلاق`
+        });
+    }
+
+    // فحص !important المفرط
+    const importantCount = (css.match(/!important/gi) || []).length;
+    if (importantCount > 10) {
+        issues.push({
+            type: 'warning',
+            message: `استخدام مفرط لـ !important (${importantCount} مرة)`
+        });
+    }
+
+    // فحص selectors غير صالحة
+    const invalidSelectors = css.match(/[^{]*\.[0-9][^{]*/g) || [];
+    if (invalidSelectors.length > 0) {
+        issues.push({ type: 'error', message: 'class names تبدأ برقم' });
+    }
+
+    // فحص الألوان الصلبة
+    const hardcodedColors = (css.match(/#[0-9a-f]{3,6}/gi) || []).length;
+    const hasVariables = css.includes('--');
+    if (hardcodedColors > 20 && !hasVariables) {
+        issues.push({
+            type: 'suggestion',
+            message: 'استخدم CSS variables للألوان'
+        });
+    }
+
+    // فحص vendor prefixes مفقودة
+    if (css.includes('backdrop-filter') && !css.includes('-webkit-backdrop-filter')) {
+        issues.push({ type: 'compatibility', message: '-webkit-backdrop-filter مفقود' });
+        fixes.push({
+            action: 'replace',
+            find: /backdrop-filter:\s*([^;]+);/g,
+            replace: '-webkit-backdrop-filter: $1; backdrop-filter: $1;'
+        });
+    }
+
+    // فحص media queries
+    const mediaQueries = (css.match(/@media/g) || []).length;
+    if (mediaQueries === 0 && css.length > 500) {
+        issues.push({ type: 'warning', message: 'لا يوجد responsive design' });
+    }
+
+    // فحص font-family fallbacks
+    const fontFamilies = css.match(/font-family:\s*([^;]+)/g) || [];
+    fontFamilies.forEach(ff => {
+        if (!ff.includes(',') && !ff.includes('sans-serif') && !ff.includes('serif')) {
+            issues.push({ type: 'warning', message: 'font fallback مفقود' });
+        }
+    });
+
+    return { issues, fixes };
+}
+
+/**
+ * تحليل JavaScript للأخطاء
+ */
+export function analyzeJavaScript(js) {
+    const issues = [];
+    const fixes = [];
+
+    if (!js || typeof js !== 'string') {
+        return { issues: [{ type: 'critical', message: 'JavaScript فارغ أو غير صالح' }], fixes: [] };
+    }
+
+    // فحص var (يفضل const/let)
+    const varUsage = (js.match(/\bvar\s+/g) || []).length;
+    if (varUsage > 0) {
+        issues.push({
+            type: 'modernize',
+            message: `استخدم const/let بدل var (${varUsage} مرة)`
+        });
+        fixes.push({
+            action: 'replace',
+            find: /\bvar\s+/g,
+            replace: 'let '
+        });
+    }
+
+    // فحص console.log
+    const consoleLogs = (js.match(/console\.log/g) || []).length;
+    if (consoleLogs > 5) {
+        issues.push({ type: 'cleanup', message: `${consoleLogs} console.log للحذف` });
+    }
+
+    // فحص try-catch
+    const hasAsync = /async\s+(function|\()/.test(js);
+    const hasTryCatch = /try\s*{/.test(js);
+    if (hasAsync && !hasTryCatch) {
+        issues.push({ type: 'error_handling', message: 'async بدون try-catch' });
+    }
+
+    // فحص الأقواس
+    const openParens = (js.match(/\(/g) || []).length;
+    const closeParens = (js.match(/\)/g) || []).length;
+    if (openParens !== closeParens) {
+        issues.push({ type: 'syntax', message: 'أقواس () غير متوازنة' });
+    }
+
+    const openBraces = (js.match(/{/g) || []).length;
+    const closeBraces = (js.match(/}/g) || []).length;
+    if (openBraces !== closeBraces) {
+        issues.push({ type: 'syntax', message: 'أقواس {} غير متوازنة' });
+    }
+
+    const openBrackets = (js.match(/\[/g) || []).length;
+    const closeBrackets = (js.match(/\]/g) || []).length;
+    if (openBrackets !== closeBrackets) {
+        issues.push({ type: 'syntax', message: 'أقواس [] غير متوازنة' });
+    }
+
+    // فحص الدوال المعرفة لكن غير مستخدمة
+    const definedFunctions = js.match(/function\s+(\w+)/g) || [];
+    definedFunctions.forEach(def => {
+        const funcName = def.replace('function ', '');
+        const usageCount = (js.match(new RegExp(`\\b${funcName}\\s*\\(`, 'g')) || []).length;
+        if (usageCount === 1) { // مرة واحدة = التعريف فقط
+            issues.push({ type: 'cleanup', message: `${funcName} معرفة لكن غير مستخدمة` });
+        }
+    });
+
+    // فحص event listeners بدون cleanup
+    if (js.includes('addEventListener') && !js.includes('removeEventListener')) {
+        if (js.length > 500) {
+            issues.push({ type: 'memory', message: 'addEventListener بدون removeEventListener' });
+        }
+    }
+
+    // فحص == بدل ===
+    const looseEquality = (js.match(/[^=!]==[^=]/g) || []).length;
+    if (looseEquality > 3) {
+        issues.push({ type: 'best_practice', message: `استخدم === بدل == (${looseEquality} مرة)` });
+    }
+
+    return { issues, fixes };
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 🔧 AUTO-FIXERS
+// ═══════════════════════════════════════════════════════════════════════════
+
+/**
+ * تطبيق الإصلاحات تلقائياً
+ */
+export function applyFixes(code, fixes) {
+    let fixed = code;
+
+    for (const fix of fixes) {
+        try {
+            switch (fix.action) {
+                case 'prepend':
+                    fixed = fix.content + fixed;
+                    break;
+                case 'append':
+                    fixed = fixed + fix.content;
+                    break;
+                case 'replace':
+                    if (fix.find instanceof RegExp) {
+                        fixed = fixed.replace(fix.find, fix.replace);
+                    } else {
+                        fixed = fixed.split(fix.find).join(fix.replace);
+                    }
+                    break;
+                case 'insert_after':
+                    fixed = fixed.replace(fix.find, fix.find + fix.content);
+                    break;
+                case 'insert_before':
+                    fixed = fixed.replace(fix.find, fix.content + fix.find);
+                    break;
+                case 'remove':
+                    if (fix.find instanceof RegExp) {
+                        fixed = fixed.replace(fix.find, '');
+                    } else {
+                        fixed = fixed.split(fix.find).join('');
+                    }
+                    break;
+            }
+        } catch (err) {
+            log(`[SelfHealer] ⚠️ Fix failed: ${err.message}`);
+        }
+    }
+
+    return fixed;
+}
+
+/**
+ * إصلاح HTML تلقائياً
+ */
+export function healHTML(html) {
+    const { issues, fixes } = analyzeHTML(html);
+    const healed = applyFixes(html, fixes);
+
+    log(`[SelfHealer] 🏥 HTML: ${issues.length} مشكلة، ${fixes.length} إصلاح`);
+
+    return {
+        original: html,
+        healed,
+        issues,
+        fixesApplied: fixes.length
+    };
+}
+
+/**
+ * إصلاح CSS تلقائياً
+ */
+export function healCSS(css) {
+    const { issues, fixes } = analyzeCSS(css);
+    let healed = applyFixes(css, fixes);
+
+    // إضافة vendor prefixes إضافية
+    healed = addVendorPrefixes(healed);
+
+    log(`[SelfHealer] 🏥 CSS: ${issues.length} مشكلة، ${fixes.length} إصلاح`);
+
+    return {
+        original: css,
+        healed,
+        issues,
+        fixesApplied: fixes.length
+    };
+}
+
+/**
+ * إصلاح JavaScript تلقائياً
+ */
+export function healJavaScript(js) {
+    const { issues, fixes } = analyzeJavaScript(js);
+    let healed = applyFixes(js, fixes);
+
+    // إضافة 'use strict' إذا غير موجود
+    if (!healed.includes("'use strict'") && !healed.includes('"use strict"')) {
+        healed = "'use strict';\n\n" + healed;
+    }
+
+    log(`[SelfHealer] 🏥 JavaScript: ${issues.length} مشكلة، ${fixes.length} إصلاح`);
+
+    return {
+        original: js,
+        healed,
+        issues,
+        fixesApplied: fixes.length
+    };
+}
+
+/**
+ * إضافة vendor prefixes
+ */
+function addVendorPrefixes(css) {
+    const prefixRules = [
+        { property: 'backdrop-filter', prefix: '-webkit-backdrop-filter' },
+        { property: 'background-clip', prefix: '-webkit-background-clip' },
+        { property: 'text-fill-color', prefix: '-webkit-text-fill-color' },
+        { property: 'user-select', prefix: '-webkit-user-select' },
+        { property: 'appearance', prefix: '-webkit-appearance' }
+    ];
+
+    let prefixed = css;
+
+    for (const rule of prefixRules) {
+        const regex = new RegExp(`(?<!-webkit-)${rule.property}:\\s*([^;]+);`, 'g');
+        prefixed = prefixed.replace(regex, `${rule.prefix}: $1; ${rule.property}: $1;`);
+    }
+
+    return prefixed;
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 🏥 FULL HEAL
+// ═══════════════════════════════════════════════════════════════════════════
+
+/**
+ * إصلاح مشروع كامل
+ */
+export function healProject(code) {
+    log('[SelfHealer] 🏥 بدء إصلاح المشروع...');
+
+    const results = {
+        html: null,
+        css: null,
+        javascript: null,
+        totalIssues: 0,
+        totalFixes: 0,
+        summary: []
+    };
+
+    if (code.html) {
+        results.html = healHTML(code.html);
+        results.totalIssues += results.html.issues.length;
+        results.totalFixes += results.html.fixesApplied;
+        if (results.html.issues.length > 0) {
+            results.summary.push(`HTML: ${results.html.issues.length} مشكلة`);
+        }
+    }
+
+    if (code.css) {
+        results.css = healCSS(code.css);
+        results.totalIssues += results.css.issues.length;
+        results.totalFixes += results.css.fixesApplied;
+        if (results.css.issues.length > 0) {
+            results.summary.push(`CSS: ${results.css.issues.length} مشكلة`);
+        }
+    }
+
+    if (code.javascript) {
+        results.javascript = healJavaScript(code.javascript);
+        results.totalIssues += results.javascript.issues.length;
+        results.totalFixes += results.javascript.fixesApplied;
+        if (results.javascript.issues.length > 0) {
+            results.summary.push(`JS: ${results.javascript.issues.length} مشكلة`);
+        }
+    }
+
+    log(`[SelfHealer] ✅ اكتمل: ${results.totalIssues} مشكلة، ${results.totalFixes} إصلاح`);
+
+    return results;
+}
+
+/**
+ * تقييم صحة الكود
+ */
+export function getHealthScore(code) {
+    let score = 100;
+    const penalties = [];
+
+    const htmlResult = code.html ? analyzeHTML(code.html) : { issues: [] };
+    const cssResult = code.css ? analyzeCSS(code.css) : { issues: [] };
+    const jsResult = code.javascript ? analyzeJavaScript(code.javascript) : { issues: [] };
+
+    const allIssues = [
+        ...htmlResult.issues,
+        ...cssResult.issues,
+        ...jsResult.issues
+    ];
+
+    allIssues.forEach(issue => {
+        switch (issue.type) {
+            case 'critical':
+            case 'error':
+            case 'syntax':
+                score -= 10;
+                penalties.push(`-10: ${issue.message}`);
+                break;
+            case 'warning':
+            case 'accessibility':
+            case 'compatibility':
+                score -= 5;
+                penalties.push(`-5: ${issue.message}`);
+                break;
+            case 'suggestion':
+            case 'cleanup':
+            case 'best_practice':
+                score -= 2;
+                penalties.push(`-2: ${issue.message}`);
+                break;
+        }
+    });
+
+    return {
+        score: Math.max(0, score),
+        grade: score >= 90 ? 'A' : score >= 80 ? 'B' : score >= 70 ? 'C' : score >= 60 ? 'D' : 'F',
+        penalties,
+        issueCount: allIssues.length
+    };
+}
+
+export default {
+    analyzeHTML,
+    analyzeCSS,
+    analyzeJavaScript,
+    applyFixes,
+    healHTML,
+    healCSS,
+    healJavaScript,
+    healProject,
+    getHealthScore
+};

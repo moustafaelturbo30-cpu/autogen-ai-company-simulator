@@ -1,1 +1,238 @@
-function _0x3f40(_0x4ae85f,_0x5d1e2e){_0x4ae85f=_0x4ae85f-0x91;const _0x21ab03=_0x21ab();let _0x3f40f7=_0x21ab03[_0x4ae85f];if(_0x3f40['xzirXA']===undefined){var _0x5480bb=function(_0x55064a){const _0x569c9c='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x2583bd='',_0x26916d='';for(let _0x19910c=0x0,_0x287b29,_0x33db1b,_0x1f48ee=0x0;_0x33db1b=_0x55064a['charAt'](_0x1f48ee++);~_0x33db1b&&(_0x287b29=_0x19910c%0x4?_0x287b29*0x40+_0x33db1b:_0x33db1b,_0x19910c++%0x4)?_0x2583bd+=String['fromCharCode'](0xff&_0x287b29>>(-0x2*_0x19910c&0x6)):0x0){_0x33db1b=_0x569c9c['indexOf'](_0x33db1b);}for(let _0x9850ab=0x0,_0x3507c2=_0x2583bd['length'];_0x9850ab<_0x3507c2;_0x9850ab++){_0x26916d+='%'+('00'+_0x2583bd['charCodeAt'](_0x9850ab)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x26916d);};_0x3f40['ENwgfA']=_0x5480bb,_0x3f40['rrLEbZ']={},_0x3f40['xzirXA']=!![];}const _0x3a81bf=_0x21ab03[0x0],_0x3f5d67=_0x4ae85f+_0x3a81bf,_0x14e92c=_0x3f40['rrLEbZ'][_0x3f5d67];return!_0x14e92c?(_0x3f40f7=_0x3f40['ENwgfA'](_0x3f40f7),_0x3f40['rrLEbZ'][_0x3f5d67]=_0x3f40f7):_0x3f40f7=_0x14e92c,_0x3f40f7;}(function(_0x5073f2,_0x5d9f7b){const _0x55c602=_0x3f40,_0x493e3f=_0x5073f2();while(!![]){try{const _0x4f1ed8=parseInt(_0x55c602(0xf9))/0x1*(parseInt(_0x55c602(0xa3))/0x2)+-parseInt(_0x55c602(0x131))/0x3+parseInt(_0x55c602(0x10c))/0x4*(-parseInt(_0x55c602(0x12b))/0x5)+-parseInt(_0x55c602(0x136))/0x6+-parseInt(_0x55c602(0xfd))/0x7+-parseInt(_0x55c602(0x112))/0x8*(parseInt(_0x55c602(0xac))/0x9)+parseInt(_0x55c602(0x10d))/0xa*(parseInt(_0x55c602(0xc9))/0xb);if(_0x4f1ed8===_0x5d9f7b)break;else _0x493e3f['push'](_0x493e3f['shift']());}catch(_0x4eb6de){_0x493e3f['push'](_0x493e3f['shift']());}}}(_0x21ab,0x32fb0));const _0x434cea=_0x20d6;function _0x21ab(){const _0x423ae9=['BgvUz3rO','BtzJrW','ntbXvW','AwmWww1Kyq','CK9bCq','AwmWvhPnovLcDW','yxv0Ag9Yia','CMrcvW','BuP1ng9KAtbTmq','EJjmmgLNCLb6tq','B3rXng1Nrhrema','DKH6yq','ALr5Cq','Dxz3EhL6qujdra','wvOWmtiZndu2nW','odHNu1fcDxC','ogOREeTfkZrkwq','ihvUy29TBwL0Da','BhvxrW','BKX1yq','zLv5mKC2Awe','zJbWCq','zNjVBunOyxjdBW','nvbez0XiqMe','nfbzCdC3sxbPzq','qK5YtevOCq','EvzcrW','DhjPBq','meDPrW','BNzYwheZCNL2vW','x2nHy2HL','qZjmvxKYDtLPrW','rMn2senjAq','yxrO','D29YA3nWywnLua','yYb8ihnVCNqGlq','Cgm5tKf4CKz5mG','nfaYDgLMDLveAa','zMLSDgvY','qZnYserODLO','C2XPy2u','BvbJrW','t1bruLnuvvzxwa','qZnIu0f4Cq','yNjHBMnO','BLzdrW','BwfW','AwmWvgLJAq','EdjUshKYseW','BuP5ww5lwdjdma','rdi5wueZBLD5DW','tdz6Cq','AxbJrKXPyuDZDW','DLLdtxzvrge','ExH2mefNovLPyq','qZnYsenoCLP2mG','EJj2mhfoAKHctq','EJj2mhnNotbYtq','qJi1tejNtfv6CW','DKP6DZuWAwe','C3rHDhvZ','qwC5mhjntfn6Ea','yMv6D1HmrgD2sW','nZa3our0y3LHwq','qZi5wurH','qMHlr2XZmu1cmW','z2L0igrPzMyGlq','nZy2mdu5yK1OtgL0','CYb3zwvRktOk','reXdvW','C3rKB3v0','EJj2mhvnDKP6DW','EdjUshKYseX2zG','ENHTr2TNmvzdmW','zw50CMLLCW','DLveyq','DMv5Cq','Eu52uejNCMHbEa','ExDyuW','qK16vG','EtjMmhKYrW','w0DPDeLUDgvSxq','nduZnKnRwhPZBG','mtiYmdi5mgPQyuvJrq','tfn6Cq','Dcb8ihvUAxeGlq','qxC1uerNteHczW','yvrcrW','oePqDuvpuq','sfbdvW','EJj2mheZDLLdtq','rMn2senjAuDSCW','qK05mW','AwmWvejnzLr6CW','rwHXk2nh','BxrHmw5kEvPVDa','mvzcrW','AuL2AuzJDLPgyW','qZnYs0iZDJa','rgqWswLjyJHPAa','ANzdm2PY','zMLSzq','zKTPyq','AuLHwxbjouT6Ea','otbPz3PqqMe','qMDmvxP1BLzeDW','AKH5mLrm','odKRlZ0','EJjmmgLNALL5DW','ENnHvejjyq','z2L0ihn0yxr1CW','ovveyq','AwnKsuDRAuC','ody1v3Pxyufn','shP5s2PNDwe','A2XTBM9WCxjZDa','ExH2mefNovK','uu5TBLLJ','qZjyuhKYDq','nti2mZuWyxfiEvzq','ENHimhbh','q000r0zJyK96DW','C2HPzNq','muPeCq','mtG2otC2mLnrtvHrua','CNjLBNq','qJiXvef4CLO','EtjisejnreX6zq','z2L0igXVzYaTlq','ogORDuDJyMndtq','y1zJrKXRDuDZzW','t1vMqKrS','Dg9tDhjPBMC','y2HHCKnVzgvbDa','BM8TzgvJB3jHDa','ChvZAa','Eti5vej3tdbdwG','qZn2sumZCLLbDW','BvPlm29LEK5ZAa','weHbCq','mvH1Cq','z2v0sg90rMLSzq','tfL1zu9u','odjNvwfRBKK','AwDUt3L3nu56Ea','EtjisejnreXdvW','ruzhseLks0XntG','yNfdzvbtDLC','y1zJrKS0t0DXmW','y291BNq','ExHYtW','y2fJAgvuAw1L','mJm4ndyZmvPVuKDbwG','DMXZyq','DLn5Cq','B3rXng90DvLcmq','z2L0igjSyw1Lia','EJj2ma','EJjmmgLNwfz6wq','EtjMsKfNDNvbDW','yvrSCq','CMDmtxPh','ENDXr3KYseHctq','BuPXwKrlvgXbmG','C3bSAxq','rgHQuejX'];_0x21ab=function(){return _0x423ae9;};return _0x21ab();}(function(_0x2583bd,_0x26916d){const _0xe9fa45=_0x3f40,_0x19910c=_0x20d6,_0x287b29=_0x2583bd();while(!![]){try{const _0x33db1b=-parseInt(_0x19910c(0x1d6))/0x1*(parseInt(_0x19910c(0x1a4))/0x2)+-parseInt(_0x19910c(0x1a3))/0x3+parseInt(_0x19910c(0x1c8))/0x4*(parseInt(_0x19910c(0x1b1))/0x5)+parseInt(_0x19910c(0x1b4))/0x6*(parseInt(_0x19910c(0x18a))/0x7)+-parseInt(_0x19910c(0x1b3))/0x8+parseInt(_0x19910c(0x179))/0x9*(-parseInt(_0x19910c(0x195))/0xa)+parseInt(_0x19910c(0x19c))/0xb;if(_0x33db1b===_0x26916d)break;else _0x287b29[_0xe9fa45(0x9b)](_0x287b29[_0xe9fa45(0x134)]());}catch(_0x1f48ee){_0x287b29['push'](_0x287b29[_0xe9fa45(0x134)]());}}}(_0x4022,0x537d0));import{exec}from'child_process';import{promisify}from'util';const execAsync=promisify(exec);function _0x20d6(_0x9850ab,_0x3507c2){const _0x533338=_0x3f40;_0x9850ab=_0x9850ab-0x176;const _0x5c13da=_0x4022();let _0x1ea370=_0x5c13da[_0x9850ab];if(_0x20d6[_0x533338(0x12f)]===undefined){var _0x3f9f24=function(_0xa9633e){const _0x335b14=_0x533338,_0x41edbc='abcdefghij'+_0x335b14(0x12d)+_0x335b14(0xc7)+_0x335b14(0xa6)+_0x335b14(0xe4)+_0x335b14(0xc8)+_0x335b14(0x125);let _0x232dfe='',_0x454997='';for(let _0x5d6a13=0x0,_0x11ad55,_0x536375,_0x490777=0x0;_0x536375=_0xa9633e['charAt'](_0x490777++);~_0x536375&&(_0x11ad55=_0x5d6a13%0x4?_0x11ad55*0x40+_0x536375:_0x536375,_0x5d6a13++%0x4)?_0x232dfe+=String[_0x335b14(0xd0)+'de'](0xff&_0x11ad55>>(-0x2*_0x5d6a13&0x6)):0x0){_0x536375=_0x41edbc['indexOf'](_0x536375);}for(let _0x28f867=0x0,_0x1215fd=_0x232dfe[_0x335b14(0xba)];_0x28f867<_0x1215fd;_0x28f867++){_0x454997+='%'+('00'+_0x232dfe[_0x335b14(0x99)](_0x28f867)[_0x335b14(0x98)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x454997);};_0x20d6[_0x533338(0xa2)]=_0x3f9f24,_0x20d6[_0x533338(0x97)]={},_0x20d6[_0x533338(0x12f)]=!![];}const _0x52a7ad=_0x5c13da[0x0],_0x4c8176=_0x9850ab+_0x52a7ad,_0x52207c=_0x20d6[_0x533338(0x97)][_0x4c8176];return!_0x52207c?(_0x1ea370=_0x20d6['LYueOT'](_0x1ea370),_0x20d6[_0x533338(0x97)][_0x4c8176]=_0x1ea370):_0x1ea370=_0x52207c,_0x1ea370;}class GitIntelligence{constructor(){const _0x454ef8=_0x20d6;this[_0x454ef8(0x197)+'ath']=null,this[_0x454ef8(0x189)]={'recentCommits':null,'hotFiles':null,'cacheTime':0x0},this['_cacheTTL']=0xea60;}[_0x434cea(0x1c1)](_0x491a46){const _0xe13239=_0x3f40,_0x355e08=_0x434cea;this[_0x355e08(0x197)+_0x355e08(0x1b7)]=_0x491a46,this[_0x355e08(0x189)][_0xe13239(0xab)]=0x0,console[_0x355e08(0x178)](_0xe13239(0x10b)+_0x355e08(0x17b)+'ized\x20for:\x20'+_0x491a46);}async[_0x434cea(0x1bb)+_0x434cea(0x19f)](_0x2cf9ca=0x14){const _0x5060fc=_0x3f40,_0x4029df=_0x434cea;if(!this[_0x4029df(0x197)+_0x4029df(0x1b7)])return[];try{const {stdout:_0x3e1bd4}=await execAsync(_0x4029df(0x1be)+'oneline\x20--'+_0x5060fc(0x9a)+_0x4029df(0x1ae)+_0x2cf9ca+(_0x4029df(0x182)+_0x4029df(0x1b6)+_0x4029df(0x1cb)),{'cwd':this[_0x5060fc(0xdc)+'ath'],'timeout':0x2710});return _0x3e1bd4[_0x4029df(0x1c9)]()[_0x4029df(0x17e)]('\x0a')[_0x4029df(0x1c7)](Boolean)[_0x4029df(0x1ad)](_0x306d93=>{const _0x30f526=_0x4029df,[_0x534811,_0x511750,_0x24b121,_0x1e408b]=_0x306d93[_0x30f526(0x17e)]('|');return{'hash':_0x534811,'message':_0x511750,'author':_0x24b121,'relativeDate':_0x1e408b};});}catch(_0x7c8f0){return[];}}async[_0x434cea(0x18c)+'s'](_0x11636a=0xe,_0x4c2f50=0xf){const _0xbd0193=_0x3f40,_0x56867b=_0x434cea;if(!this[_0x56867b(0x197)+_0x56867b(0x1b7)])return[];const _0x4e90ad=Date[_0x56867b(0x1c5)]();if(this[_0x56867b(0x189)][_0x56867b(0x1c3)]&&_0x4e90ad-this[_0x56867b(0x189)][_0xbd0193(0xab)]<this[_0x56867b(0x1a2)])return this[_0xbd0193(0xd8)][_0x56867b(0x1c3)];try{const {stdout:_0x17d6d1}=await execAsync(_0x56867b(0x1be)+_0x56867b(0x18e)+_0x11636a+('\x20days\x20ago\x22'+_0x56867b(0x177)+_0x56867b(0x1a6)+_0x56867b(0x19a)+_0xbd0193(0x10f)+_0xbd0193(0xdd)+_0x56867b(0x191)+'-')+_0x4c2f50,{'cwd':this[_0xbd0193(0xdc)+_0x56867b(0x1b7)],'timeout':0x3a98}),_0x487738=_0x17d6d1[_0xbd0193(0xd5)]()[_0x56867b(0x17e)]('\x0a')['filter'](Boolean)['map'](_0x3c2b77=>{const _0x5b120e=_0x56867b,_0x25f78f=_0x3c2b77[_0x5b120e(0x1c9)]()['match'](/^\s*(\d+)\s+(.+)$/);if(_0x25f78f)return{'count':parseInt(_0x25f78f[0x1]),'file':_0x25f78f[0x2]};return null;})[_0x56867b(0x1c7)](Boolean);return this[_0xbd0193(0xd8)][_0x56867b(0x1c3)]=_0x487738,this[_0x56867b(0x189)][_0x56867b(0x181)]=_0x4e90ad,_0x487738;}catch(_0x1f2528){return[];}}async[_0x434cea(0x1aa)](_0x355c73,_0x2414e2=0x1,_0xa2d718=null){const _0x2c9daf=_0x3f40,_0x426937=_0x434cea;if(!this[_0x426937(0x197)+_0x426937(0x1b7)])return null;try{const _0x270883=_0xa2d718?_0x426937(0x188)+_0x2414e2+','+_0xa2d718:'',{stdout:_0x17a5c5}=await execAsync(_0x2c9daf(0xb0)+_0x426937(0x1a8)+'n\x20'+_0x270883+_0x426937(0x1cf)+_0x355c73+(_0x426937(0x19d)+_0x426937(0x1c4)+_0x426937(0x1cc)),{'cwd':this[_0x426937(0x197)+_0x426937(0x1b7)],'timeout':0x2710}),_0x513848=new Map(),_0x330063=_0x17a5c5[_0x2c9daf(0xb8)]('\x0a');for(const _0x393626 of _0x330063){if(_0x393626[_0x426937(0x1a7)](_0x2c9daf(0xc0))){const _0x58d066=_0x393626['replace'](_0x426937(0x186),'');_0x513848[_0x426937(0x190)](_0x58d066,(_0x513848[_0x426937(0x1ce)](_0x58d066)||0x0)+0x1);}}return{'file':_0x355c73,'authors':[..._0x513848[_0x2c9daf(0x104)]()]['map'](([_0xe92583,_0xecccb4])=>({'name':_0xe92583,'lineCount':_0xecccb4}))[_0x426937(0x19e)]((_0x5a3581,_0x1af8b2)=>_0x1af8b2[_0x426937(0x1b8)]-_0x5a3581[_0x426937(0x1b8)])};}catch(_0x1c723f){return null;}}async[_0x434cea(0x1d2)+'tory'](_0x387fa4,_0xbb575c=0xa){const _0x2f55d5=_0x3f40,_0x56ccf3=_0x434cea;if(!this[_0x56ccf3(0x197)+_0x56ccf3(0x1b7)])return[];try{const {stdout:_0x3e5f60}=await execAsync(_0x2f55d5(0x94)+_0x56ccf3(0x1d1)+'\x20'+_0xbb575c+(_0x56ccf3(0x182)+_0x56ccf3(0x1b6)+_0x56ccf3(0x17a))+_0x387fa4+'\x22',{'cwd':this[_0x2f55d5(0xdc)+_0x56ccf3(0x1b7)],'timeout':0x2710});return _0x3e5f60[_0x56ccf3(0x1c9)]()[_0x2f55d5(0xb8)]('\x0a')[_0x56ccf3(0x1c7)](Boolean)[_0x2f55d5(0xe8)](_0x22f9e9=>{const _0x92e0c2=_0x56ccf3,[_0x587a3d,_0x36f974,_0x2af223,_0x364166]=_0x22f9e9[_0x92e0c2(0x17e)]('|');return{'hash':_0x587a3d,'message':_0x36f974,'author':_0x2af223,'relativeDate':_0x364166};});}catch(_0x3906a5){return[];}}async[_0x434cea(0x17f)+_0x434cea(0x18f)](){const _0xcb42df=_0x3f40,_0x3bb107=_0x434cea;if(!this[_0x3bb107(0x197)+'ath'])return{'staged':'','unstaged':''};try{const [_0x1a2b41,_0x526823]=await Promise[_0x3bb107(0x1bf)]([execAsync(_0xcb42df(0xfc)+_0x3bb107(0x1ba)+_0x3bb107(0x1d3),{'cwd':this[_0x3bb107(0x197)+_0x3bb107(0x1b7)],'timeout':0x2710})[_0x3bb107(0x176)](()=>({'stdout':''})),execAsync(_0x3bb107(0x1a0)+_0x3bb107(0x17c),{'cwd':this[_0x3bb107(0x197)+_0x3bb107(0x1b7)],'timeout':0x2710})[_0x3bb107(0x176)](()=>({'stdout':''}))]);return{'staged':_0x1a2b41[_0x3bb107(0x1b5)][_0x3bb107(0x1c9)](),'unstaged':_0x526823[_0xcb42df(0x100)]['trim']()};}catch(_0x2e96df){return{'staged':'','unstaged':''};}}async[_0x434cea(0x1b9)+_0x434cea(0x1d0)](){const _0x42beba=_0x3f40,_0x145dcb=_0x434cea;if(!this[_0x145dcb(0x197)+_0x145dcb(0x1b7)])return null;try{const [_0x5961b8,_0x2bd1ab]=await Promise[_0x145dcb(0x1bf)]([execAsync(_0x145dcb(0x185)+_0x145dcb(0x18d)+_0x42beba(0x91),{'cwd':this[_0x145dcb(0x197)+_0x42beba(0xdb)],'timeout':0x1388}),execAsync(_0x42beba(0x128)+_0x145dcb(0x1d4)+'in',{'cwd':this[_0x42beba(0xdc)+_0x145dcb(0x1b7)],'timeout':0x1388})]),_0x495c16=_0x2bd1ab[_0x145dcb(0x1b5)][_0x145dcb(0x1c9)]()[_0x42beba(0xb8)]('\x0a')[_0x42beba(0xe0)](Boolean);return{'branch':_0x5961b8[_0x145dcb(0x1b5)][_0x42beba(0xd5)](),'changedFiles':_0x495c16[_0x145dcb(0x19b)],'changes':_0x495c16[_0x42beba(0xe2)](0x0,0x14)[_0x42beba(0xe8)](_0x249a20=>({'status':_0x249a20[_0x145dcb(0x1a1)](0x0,0x2)[_0x145dcb(0x1c9)](),'file':_0x249a20[_0x145dcb(0x1a1)](0x3)}))};}catch(_0x10b5e4){return null;}}async[_0x434cea(0x198)+_0x434cea(0x1d5)](){const _0x1f3fa6=_0x3f40,_0x390a1b=_0x434cea;if(!this[_0x1f3fa6(0xdc)+_0x390a1b(0x1b7)])return'';try{const [_0x162eae,_0x59d23d,_0x2d10e1]=await Promise[_0x390a1b(0x1bf)]([this[_0x390a1b(0x1b9)+_0x390a1b(0x1d0)](),this[_0x1f3fa6(0xa1)+'s'](0x7,0x8),this[_0x390a1b(0x1bb)+'ommits'](0x5)]);if(!_0x162eae)return'';let _0x2356d1=_0x390a1b(0x1b2)+_0x390a1b(0x1af);_0x2356d1+=_0x390a1b(0x196)+_0x162eae[_0x1f3fa6(0xe6)]+'\x20('+_0x162eae[_0x390a1b(0x18b)+'es']+(_0x1f3fa6(0xcb)+_0x390a1b(0x187)+')\x0a');if(_0x2d10e1[_0x390a1b(0x19b)]>0x0){_0x2356d1+=_0x390a1b(0x194)+_0x390a1b(0x183);for(const _0x44aaa0 of _0x2d10e1){_0x2356d1+='\x20\x20•\x20'+_0x44aaa0[_0x390a1b(0x199)]+'\x20('+_0x44aaa0[_0x390a1b(0x1cd)]+',\x20'+_0x44aaa0[_0x390a1b(0x1ca)+'te']+')\x0a';}}if(_0x59d23d[_0x390a1b(0x19b)]>0x0){_0x2356d1+=_0x390a1b(0x1c2)+_0x390a1b(0x1ab)+_0x390a1b(0x1ac)+_0x1f3fa6(0xfe);for(const _0x689d69 of _0x59d23d[_0x390a1b(0x1bc)](0x0,0x5)){_0x2356d1+=_0x390a1b(0x180)+_0x689d69[_0x1f3fa6(0x11f)]+'\x20('+_0x689d69[_0x1f3fa6(0xa9)]+_0x390a1b(0x1a5);}}if(_0x162eae[_0x390a1b(0x1c0)][_0x390a1b(0x19b)]>0x0){_0x2356d1+=_0x390a1b(0x1bd)+_0x390a1b(0x1c6);for(const _0x45a555 of _0x162eae[_0x390a1b(0x1c0)][_0x1f3fa6(0xe2)](0x0,0xa)){const _0x408fbf={'M':_0x390a1b(0x184),'A':'➕\x20Added','D':_0x390a1b(0x17d),'?':_0x390a1b(0x1b0)+'d'};_0x2356d1+='\x20\x20'+(_0x408fbf[_0x45a555[_0x1f3fa6(0xf6)]]||_0x45a555[_0x390a1b(0x192)])+'\x20'+_0x45a555[_0x1f3fa6(0x11f)]+'\x0a';}}return _0x2356d1+=_0x390a1b(0x1a9)+_0x390a1b(0x193),_0x2356d1;}catch(_0x5d19cd){return'';}}}function _0x4022(){const _0x42e9e7=_0x3f40,_0x3671b6=[_0x42e9e7(0x11b)+'vHBG',_0x42e9e7(0xaa),_0x42e9e7(0x123)+'50',_0x42e9e7(0xf2)+'nOsq','lwnHy2HLzc'+_0x42e9e7(0xb4),_0x42e9e7(0x101)+_0x42e9e7(0xbc),_0x42e9e7(0x130),_0x42e9e7(0xa8)+_0x42e9e7(0xef),_0x42e9e7(0xb2)+'aTlq',_0x42e9e7(0x108),_0x42e9e7(0xa5),_0x42e9e7(0x110)+_0x42e9e7(0xed),_0x42e9e7(0x96)+_0x42e9e7(0x122),_0x42e9e7(0xf7)+'m','DwXSihWGAg'+_0x42e9e7(0xc5),_0x42e9e7(0x116),_0x42e9e7(0xa4)+_0x42e9e7(0xbb),'zMLSDgvY',_0x42e9e7(0xaf)+_0x42e9e7(0x11e),_0x42e9e7(0xb9),'CMvSyxrPDM'+_0x42e9e7(0x106),_0x42e9e7(0xda),_0x42e9e7(0xbd),_0x42e9e7(0x12e),_0x42e9e7(0xb1),_0x42e9e7(0xe9),_0x42e9e7(0x109),_0x42e9e7(0xf4)+_0x42e9e7(0x111),'z2v0rMLSzu'+_0x42e9e7(0x113),'C3rHDa','ic0TCg9Yy2'+_0x42e9e7(0xae),_0x42e9e7(0xd3),_0x42e9e7(0xb7)+'fI',_0x42e9e7(0x10a),_0x42e9e7(0x117)+_0x42e9e7(0x11a),'Bg9N',_0x42e9e7(0x9e)+_0x42e9e7(0xad),_0x42e9e7(0x115)+_0x42e9e7(0xd6),_0x42e9e7(0xee)+_0x42e9e7(0xd1),'lxn0yxq',_0x42e9e7(0xca)+_0x42e9e7(0xf8),_0x42e9e7(0xe5),_0x42e9e7(0x114)+_0x42e9e7(0x105),_0x42e9e7(0x12a),_0x42e9e7(0xb3)+'1L',_0x42e9e7(0xbf)+_0x42e9e7(0xcf),_0x42e9e7(0x9c)+'Ok',_0x42e9e7(0xd2)+'1VzgLMAwvK',_0x42e9e7(0x126)+'5JAa',_0x42e9e7(0xf0),_0x42e9e7(0xb6)+_0x42e9e7(0xff),_0x42e9e7(0xcc),_0x42e9e7(0xea),_0x42e9e7(0xc2)+_0x42e9e7(0xa7),_0x42e9e7(0x93)+'zPBa',_0x42e9e7(0xf3)+_0x42e9e7(0x10e),'ic0TC2HVDY'+_0x42e9e7(0x135),_0x42e9e7(0xd9),_0x42e9e7(0xb5),'C2v0',_0x42e9e7(0x133)+_0x42e9e7(0x120),_0x42e9e7(0xe1),_0x42e9e7(0x132),'cVcFK50GuM'+_0x42e9e7(0xf5),_0x42e9e7(0xc4)+'PLCq',_0x42e9e7(0x95)+_0x42e9e7(0xce),_0x42e9e7(0xec)+_0x42e9e7(0xcd),_0x42e9e7(0x107)+_0x42e9e7(0xc1),'BwvZC2fNzq',_0x42e9e7(0x11d)+_0x42e9e7(0xe7),'BgvUz3rO',_0x42e9e7(0x119)+'fPqujQrLa',_0x42e9e7(0x121)+_0x42e9e7(0xd4),_0x42e9e7(0xfa),_0x42e9e7(0x92),_0x42e9e7(0xc3)+'yGlq',_0x42e9e7(0x9d)+'5N',_0x42e9e7(0x102)+'rm','otG2otGYyu'+'flzwro',_0x42e9e7(0xeb)+_0x42e9e7(0xa0),'ignOyw5Nzx'+_0x42e9e7(0xe3),_0x42e9e7(0xfb)+_0x42e9e7(0xc6),_0x42e9e7(0xf1)+'L0Aa','ls1WB3jJzw'+_0x42e9e7(0x9f),_0x42e9e7(0xde)+_0x42e9e7(0x129),'z2v0qMXHBw'+'u',_0x42e9e7(0x103)+'qGyW','AgfUz2vKih'+_0x42e9e7(0xbe),'BwfW',_0x42e9e7(0x127),_0x42e9e7(0x118),_0x42e9e7(0xdf)+_0x42e9e7(0x124),_0x42e9e7(0xd7),'pgDPDf9JB2'+'50zq','mti2odi0of'+_0x42e9e7(0x12c),'nKPdtKHWyG',_0x42e9e7(0x11c)];return _0x4022=function(){return _0x3671b6;},_0x4022();}export const gitIntelligence=new GitIntelligence();export default gitIntelligence;
+// codebase-indexer/git-intelligence.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔀 Phase G: Git History Intelligence
+// Extracts insights from git log, blame, and diff for smarter context
+// ═══════════════════════════════════════════════════════════════════
+
+import { exec } from 'child_process';
+import { promisify } from 'util';
+
+const execAsync = promisify(exec);
+
+class GitIntelligence {
+	constructor() {
+		this.workspacePath = null;
+		this._cache = {
+			recentCommits: null,
+			hotFiles: null,
+			cacheTime: 0
+		};
+		this._cacheTTL = 60000; // 1 minute cache
+	}
+
+	/**
+	 * 🚀 Initialize with workspace
+	 */
+	initialize(workspacePath) {
+		this.workspacePath = workspacePath;
+		this._cache.cacheTime = 0; // invalidate
+		console.log(`[GitIntel] 🔀 Initialized for: ${workspacePath}`);
+	}
+
+	/**
+	 * 📝 Get recent commits (last N)
+	 */
+	async getRecentCommits(count = 20) {
+		if (!this.workspacePath) { return []; }
+
+		try {
+			const { stdout } = await execAsync(
+				`git log --oneline --no-decorate -n ${count} --format="%H|%s|%an|%ar"`,
+				{ cwd: this.workspacePath, timeout: 10000 }
+			);
+
+			return stdout.trim().split('\n').filter(Boolean).map(line => {
+				const [hash, message, author, relativeDate] = line.split('|');
+				return { hash, message, author, relativeDate };
+			});
+		} catch (e) {
+			return [];
+		}
+	}
+
+	/**
+	 * 🔥 Get hot files (most frequently changed recently)
+	 */
+	async getHotFiles(days = 14, topK = 15) {
+		if (!this.workspacePath) { return []; }
+
+		// Use cache
+		const now = Date.now();
+		if (this._cache.hotFiles && (now - this._cache.cacheTime) < this._cacheTTL) {
+			return this._cache.hotFiles;
+		}
+
+		try {
+			const { stdout } = await execAsync(
+				`git log --since="${days} days ago" --name-only --format="" | sort | uniq -c | sort -rn | head -${topK}`,
+				{ cwd: this.workspacePath, timeout: 15000 }
+			);
+
+			const hotFiles = stdout.trim().split('\n').filter(Boolean).map(line => {
+				const match = line.trim().match(/^\s*(\d+)\s+(.+)$/);
+				if (match) {
+					return { count: parseInt(match[1]), file: match[2] };
+				}
+				return null;
+			}).filter(Boolean);
+
+			this._cache.hotFiles = hotFiles;
+			this._cache.cacheTime = now;
+			return hotFiles;
+		} catch (e) {
+			return [];
+		}
+	}
+
+	/**
+	 * 🔍 Get git blame for a file (who wrote which lines)
+	 */
+	async getBlame(filePath, startLine = 1, endLine = null) {
+		if (!this.workspacePath) { return null; }
+
+		try {
+			const lineRange = endLine ? `-L ${startLine},${endLine}` : '';
+			const { stdout } = await execAsync(
+				`git blame --porcelain ${lineRange} -- "${filePath}" 2>/dev/null | head -200`,
+				{ cwd: this.workspacePath, timeout: 10000 }
+			);
+
+			// Parse blame output
+			const authors = new Map();
+			const lines = stdout.split('\n');
+			for (const line of lines) {
+				if (line.startsWith('author ')) {
+					const author = line.replace('author ', '');
+					authors.set(author, (authors.get(author) || 0) + 1);
+				}
+			}
+
+			return {
+				file: filePath,
+				authors: [...authors.entries()].map(([name, lineCount]) => ({ name, lineCount }))
+					.sort((a, b) => b.lineCount - a.lineCount)
+			};
+		} catch (e) {
+			return null;
+		}
+	}
+
+	/**
+	 * 📊 Get file change history
+	 */
+	async getFileHistory(filePath, count = 10) {
+		if (!this.workspacePath) { return []; }
+
+		try {
+			const { stdout } = await execAsync(
+				`git log --oneline -n ${count} --format="%H|%s|%an|%ar" -- "${filePath}"`,
+				{ cwd: this.workspacePath, timeout: 10000 }
+			);
+
+			return stdout.trim().split('\n').filter(Boolean).map(line => {
+				const [hash, message, author, relativeDate] = line.split('|');
+				return { hash, message, author, relativeDate };
+			});
+		} catch (e) {
+			return [];
+		}
+	}
+
+	/**
+	 * 🔀 Get current diff (staged + unstaged)
+	 */
+	async getCurrentDiff() {
+		if (!this.workspacePath) { return { staged: '', unstaged: '' }; }
+
+		try {
+			const [stagedResult, unstagedResult] = await Promise.all([
+				execAsync('git diff --cached --stat', { cwd: this.workspacePath, timeout: 10000 }).catch(() => ({ stdout: '' })),
+				execAsync('git diff --stat', { cwd: this.workspacePath, timeout: 10000 }).catch(() => ({ stdout: '' }))
+			]);
+
+			return {
+				staged: stagedResult.stdout.trim(),
+				unstaged: unstagedResult.stdout.trim()
+			};
+		} catch (e) {
+			return { staged: '', unstaged: '' };
+		}
+	}
+
+	/**
+	 * 📋 Get current branch info
+	 */
+	async getBranchInfo() {
+		if (!this.workspacePath) { return null; }
+
+		try {
+			const [branchResult, statusResult] = await Promise.all([
+				execAsync('git branch --show-current', { cwd: this.workspacePath, timeout: 5000 }),
+				execAsync('git status --porcelain', { cwd: this.workspacePath, timeout: 5000 })
+			]);
+
+			const changes = statusResult.stdout.trim().split('\n').filter(Boolean);
+			return {
+				branch: branchResult.stdout.trim(),
+				changedFiles: changes.length,
+				changes: changes.slice(0, 20).map(line => ({
+					status: line.substring(0, 2).trim(),
+					file: line.substring(3)
+				}))
+			};
+		} catch (e) {
+			return null;
+		}
+	}
+
+	/**
+	 * 🧠 Build git context string for agent prompts
+	 */
+	async buildGitContext() {
+		if (!this.workspacePath) { return ''; }
+
+		try {
+			const [branchInfo, hotFiles, recentCommits] = await Promise.all([
+				this.getBranchInfo(),
+				this.getHotFiles(7, 8),
+				this.getRecentCommits(5)
+			]);
+
+			if (!branchInfo) { return ''; }
+
+			let context = '<git_context>\n';
+			context += `🔀 Branch: ${branchInfo.branch} (${branchInfo.changedFiles} uncommitted changes)\n`;
+
+			if (recentCommits.length > 0) {
+				context += '\n📝 Recent commits:\n';
+				for (const c of recentCommits) {
+					context += `  • ${c.message} (${c.author}, ${c.relativeDate})\n`;
+				}
+			}
+
+			if (hotFiles.length > 0) {
+				context += '\n🔥 Hot files (most changed this week):\n';
+				for (const f of hotFiles.slice(0, 5)) {
+					context += `  • ${f.file} (${f.count} changes)\n`;
+				}
+			}
+
+			if (branchInfo.changes.length > 0) {
+				context += '\n📊 Current changes:\n';
+				for (const c of branchInfo.changes.slice(0, 10)) {
+					const statusMap = { 'M': '✏️ Modified', 'A': '➕ Added', 'D': '🗑️ Deleted', '?': '❓ Untracked' };
+					context += `  ${statusMap[c.status] || c.status} ${c.file}\n`;
+				}
+			}
+
+			context += '</git_context>';
+			return context;
+		} catch (e) {
+			return '';
+		}
+	}
+}
+
+// Singleton
+export const gitIntelligence = new GitIntelligence();
+export default gitIntelligence;

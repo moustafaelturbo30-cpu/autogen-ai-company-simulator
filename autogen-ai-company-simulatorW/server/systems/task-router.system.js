@@ -1,1 +1,567 @@
-const _0x48c027=_0x1ee7;(function(_0x167d05,_0x493055){const _0xc3d4a4=_0x1ee7,_0x2b2ce3=_0x167d05();while(!![]){try{const _0x56590c=parseInt(_0xc3d4a4(0x20e))/0x1+-parseInt(_0xc3d4a4(0x204))/0x2*(parseInt(_0xc3d4a4(0x1bc))/0x3)+parseInt(_0xc3d4a4(0x294))/0x4+parseInt(_0xc3d4a4(0x266))/0x5*(-parseInt(_0xc3d4a4(0x26a))/0x6)+parseInt(_0xc3d4a4(0x1b1))/0x7*(parseInt(_0xc3d4a4(0x21f))/0x8)+-parseInt(_0xc3d4a4(0x283))/0x9*(parseInt(_0xc3d4a4(0x2a6))/0xa)+-parseInt(_0xc3d4a4(0x202))/0xb;if(_0x56590c===_0x493055)break;else _0x2b2ce3['push'](_0x2b2ce3['shift']());}catch(_0x1d409f){_0x2b2ce3['push'](_0x2b2ce3['shift']());}}}(_0x5405,0xbf470));function _0x945c(){const _0xbd93f=_0x1ee7,_0x34baf9=[_0xbd93f(0x264)+_0xbd93f(0x27e),_0xbd93f(0x2eb)+'DU',_0xbd93f(0x273)+_0xbd93f(0x30a),_0xbd93f(0x2c3),'2kFzHnMe2y'+_0xbd93f(0x1e7)+_0xbd93f(0x305),_0xbd93f(0x26b)+_0xbd93f(0x21d),_0xbd93f(0x1cb)+_0xbd93f(0x2fc)+_0xbd93f(0x232),'z2v0',_0xbd93f(0x1de)+_0xbd93f(0x2dc),'zgf0ywjHC2'+_0xbd93f(0x24b),'DMLZDwfSx2'+_0xbd93f(0x1b5),_0xbd93f(0x250),_0xbd93f(0x29e),_0xbd93f(0x30f),_0xbd93f(0x312),'zgf0ywjHC2'+'u','2kRyTDMf2y'+'RzHq','zgvJAxnPB2'+'5FBq',_0xbd93f(0x2b3)+_0xbd93f(0x1b6),_0xbd93f(0x290)+_0xbd93f(0x276),_0xbd93f(0x299),_0xbd93f(0x24d)+_0xbd93f(0x269)+'2kRyUq','C3rYDwn0Dx'+'jL',_0xbd93f(0x210),'BwvYz2LUzW',_0xbd93f(0x249),'Dg9YEq','CxvHBgL0Eq','ywvZDgHLDg'+_0xbd93f(0x2f4),_0xbd93f(0x1ff),_0xbd93f(0x2b1),'zMLUzf9IDw'+'DZ',_0xbd93f(0x2cb),'C3bLy2LHBh'+'rPzq','C3rYAw5N',_0xbd93f(0x1d2)+'q',_0xbd93f(0x207)+_0xbd93f(0x223)+'ia',_0xbd93f(0x292),_0xbd93f(0x1f2),_0xbd93f(0x1ce),_0xbd93f(0x208)+_0xbd93f(0x2bb),'y2fSy3vSyx'+_0xbd93f(0x2b7),'zgvWBg95',_0xbd93f(0x236),_0xbd93f(0x282),_0xbd93f(0x1cc),'Cgf0DgvYBN'+'m',_0xbd93f(0x1dd)+_0xbd93f(0x1df),'Bg9NAwm',_0xbd93f(0x2bc)+'vZ',_0xbd93f(0x212)+'u',_0xbd93f(0x304)+'rZ',_0xbd93f(0x254),_0xbd93f(0x2dd)+_0xbd93f(0x2d3),_0xbd93f(0x1c0),_0xbd93f(0x2ca)+'C',_0xbd93f(0x1ae),'yw5Jzq',_0xbd93f(0x1e2)+'K',_0xbd93f(0x1d1),'y29UzMLKzw'+_0xbd93f(0x1ba),_0xbd93f(0x2b9)+'RzHsdzHTI4'+_0xbd93f(0x293),_0xbd93f(0x2e1)+_0xbd93f(0x268),_0xbd93f(0x2d4),_0xbd93f(0x1e5)+_0xbd93f(0x2ef),_0xbd93f(0x1d3),'DhLWB2DYyx'+_0xbd93f(0x231),_0xbd93f(0x244),_0xbd93f(0x1d9),_0xbd93f(0x291)+_0xbd93f(0x2de)+_0xbd93f(0x252),_0xbd93f(0x1eb)+'9PBq','2yRyPTIPin'+_0xbd93f(0x224)+_0xbd93f(0x2ce),_0xbd93f(0x1f8)+_0xbd93f(0x288),_0xbd93f(0x2d7)+_0xbd93f(0x2b4)+_0xbd93f(0x2e4),_0xbd93f(0x1cf),_0xbd93f(0x2db)+'vZ',_0xbd93f(0x1c1)+_0xbd93f(0x30c),'yMvHDxrPzN'+'K',_0xbd93f(0x262)+_0xbd93f(0x2c0),'2kRyRnMf2y'+_0xbd93f(0x2bb),_0xbd93f(0x2a1),_0xbd93f(0x29f)+_0xbd93f(0x2ae),_0xbd93f(0x1c4),'C2v0',_0xbd93f(0x2f2),_0xbd93f(0x284),'AwnVBNm','A2v5D29Yzh'+'m',_0xbd93f(0x1fa)+_0xbd93f(0x245),_0xbd93f(0x237),_0xbd93f(0x1ab)+'O',_0xbd93f(0x23a)+_0xbd93f(0x1d5),_0xbd93f(0x2e3)+_0xbd93f(0x1e9),_0xbd93f(0x233),_0xbd93f(0x2f3)+_0xbd93f(0x28e),_0xbd93f(0x1be)+_0xbd93f(0x25f),_0xbd93f(0x316)+_0xbd93f(0x253),_0xbd93f(0x313),_0xbd93f(0x1c8)+'zNwgrxzW','AhvKyq','zw1PDa',_0xbd93f(0x2f8)+_0xbd93f(0x1db),_0xbd93f(0x221)+_0xbd93f(0x2a3),_0xbd93f(0x1d2)+'rHDa',_0xbd93f(0x2f9),_0xbd93f(0x2ba)+_0xbd93f(0x2b6),_0xbd93f(0x2a0),'C3r5Bgu',_0xbd93f(0x1ee)+'5N','BwLU',_0xbd93f(0x30b),'2kpyRDMf2k'+'8','2k7yP9Me2k'+'8',_0xbd93f(0x2d1)+_0xbd93f(0x279),_0xbd93f(0x1e4),_0xbd93f(0x24a),_0xbd93f(0x1b8),_0xbd93f(0x1d7)+_0xbd93f(0x2c7),_0xbd93f(0x22c)+'vZDa',_0xbd93f(0x1ad)+'9UCW',_0xbd93f(0x307),_0xbd93f(0x1f9)+'e',_0xbd93f(0x243)+_0xbd93f(0x206),_0xbd93f(0x2c2)+_0xbd93f(0x235),_0xbd93f(0x1bb),_0xbd93f(0x251),_0xbd93f(0x319),_0xbd93f(0x28c)+'i','z2v0t3jNyw'+'5ZqG',_0xbd93f(0x222),_0xbd93f(0x1ef)+'K',_0xbd93f(0x26d)+_0xbd93f(0x217),_0xbd93f(0x301)+'5N',_0xbd93f(0x23d)+'Maici','y29Kzv9JB2'+'1WBa',_0xbd93f(0x216)+'HT',_0xbd93f(0x26c)+'IU2kRzITIN'+_0xbd93f(0x230),'zgvIDwC',_0xbd93f(0x270),_0xbd93f(0x1b9),_0xbd93f(0x246)+'rLra',_0xbd93f(0x2fb)+'rPBW',_0xbd93f(0x30d)+'L4',_0xbd93f(0x26e),_0xbd93f(0x209)+'rL',_0xbd93f(0x31b),_0xbd93f(0x2a2)+_0xbd93f(0x1af),'C2TPBG',_0xbd93f(0x1da),_0xbd93f(0x260)+'e',_0xbd93f(0x1e0),_0xbd93f(0x242),_0xbd93f(0x2a9)+_0xbd93f(0x1fc)+_0xbd93f(0x23b),'2yJyP9IS2y'+_0xbd93f(0x214),_0xbd93f(0x2ea)+'m',_0xbd93f(0x2cd)+_0xbd93f(0x2ac),_0xbd93f(0x238),_0xbd93f(0x1d6),'Bwf4',_0xbd93f(0x2ab),_0xbd93f(0x1e6),_0xbd93f(0x309),'BMzSAwn0CW',_0xbd93f(0x29c),_0xbd93f(0x2e8),_0xbd93f(0x216)+'HTCW',_0xbd93f(0x303)+_0xbd93f(0x2bf),_0xbd93f(0x228),_0xbd93f(0x274)+_0xbd93f(0x2e5),_0xbd93f(0x1b4)+'K','B3b0Aw1PEM'+'u','BgvUz3rO','yxnZAwDUzw'+'q',_0xbd93f(0x29d),_0xbd93f(0x2e7),_0xbd93f(0x215),_0xbd93f(0x317),_0xbd93f(0x22f)+'K','CMv2Awv3',_0xbd93f(0x261),_0xbd93f(0x239)+'NyQq',_0xbd93f(0x20f)+_0xbd93f(0x2cf),_0xbd93f(0x2e2)+_0xbd93f(0x2c8),_0xbd93f(0x1fd)+_0xbd93f(0x318)+_0xbd93f(0x1f5),'2k7yT9Mk2l'+'C','yxrL',_0xbd93f(0x2c4),_0xbd93f(0x2b5),'DwLYzw1LBN'+'rZ','2yxyUDMc2k'+'8','BwvYz2u',_0xbd93f(0x2e6)+'XL',_0xbd93f(0x1e1),'z2v0t3jNyw'+_0xbd93f(0x2a4),_0xbd93f(0x25a)+_0xbd93f(0x1ea),_0xbd93f(0x281)+'5K',_0xbd93f(0x302)+_0xbd93f(0x1db),_0xbd93f(0x1d8)+'K',_0xbd93f(0x27b),_0xbd93f(0x213)+'RzG9Me2kKG'+_0xbd93f(0x27a),_0xbd93f(0x28f),_0xbd93f(0x26f)+_0xbd93f(0x2e0),'yMfJA2vUza','ChjVyMXLBv'+'9ZBW',_0xbd93f(0x1f1),_0xbd93f(0x1e3)+_0xbd93f(0x2af),_0xbd93f(0x1ec)+'zf',_0xbd93f(0x2ad),_0xbd93f(0x1f0)+_0xbd93f(0x29b),_0xbd93f(0x289),_0xbd93f(0x1f7)+_0xbd93f(0x1f4),_0xbd93f(0x2a5)+'Tt','y29SB3jZ',_0xbd93f(0x298)+_0xbd93f(0x1c9),'CMvMywn0B3'+'i',_0xbd93f(0x1c5),_0xbd93f(0x275)+'rLza','B3b0Aw1PEM'+'f0Aq',_0xbd93f(0x296),_0xbd93f(0x21a)+_0xbd93f(0x276),'ndK1nJm1vK'+'jLuuPY',_0xbd93f(0x306)+'BzIG','z2v0t3jNyw'+_0xbd93f(0x24e),_0xbd93f(0x28b)+_0xbd93f(0x24c),_0xbd93f(0x30e)+_0xbd93f(0x1ed),'z2LJ',_0xbd93f(0x2c5)+_0xbd93f(0x297),'2kFzHnIQ2y'+_0xbd93f(0x227),'t3jNyw4',_0xbd93f(0x1c3),_0xbd93f(0x285),'EwfZC2vY',_0xbd93f(0x1c2),_0xbd93f(0x248)+'brBwv4rW',_0xbd93f(0x211),_0xbd93f(0x314),_0xbd93f(0x2d5)+'K',_0xbd93f(0x1cd),'yxjJAgL0zw'+'n0',_0xbd93f(0x257)+_0xbd93f(0x24f)];return _0x945c=function(){return _0x34baf9;},_0x945c();}const _0x3c4dd8=_0x4091;function _0x5405(){const _0x364736=['qMDMnuiZDJa','EMD2sKf3CKW','mMXOEva5svmYBa','Eu12wKrMovDdtq','mNL0EKHX','t1bruLnuvvzxwa','mNL0EKDjzhLrBG','DxrPBgL0Eq','zw5MB3jJzv9ZDa','Bgf5Bge','zxnPz24','qxDevq','qZj2wurnDLL4mG','q2H2wKfH','rNPirW','EtjMu3KZDLn5Ea','ChvZAa','BvPPv290zvDUtG','qMC5tG','mMS3Evq5suO','DKz6yq','sNPhveLymNLp','mMTgEKHUtwyYEq','nxreyq','CKXdvW','ENCXvKfnsW','ENC1tennrdu','mNL0Evfh','zLLfCq','rgD2wG','yxnVBMLUzW','A2fYAw0','EtjMvxPNteT5Ea','DgvZDgLUzW','ELPHEezL','EMD2tuf3nuX4mW','C2nHBgfIAwXPDa','2yJyP9IS2yFyQq','y2HHCKnVzgvbDa','2lpzITIX2yhySq','vez2rW','mMX4EvvutwSYBa','qxDYu3PX','EMD2v0jNotvcDW','z2v0t3jNyw5tDa','DhvmDhzMAMj0zG','BLn0yxrZ','mtu5nZyZmgfpD0XzAa','B25MAwrLBMnL','nwPcrW','rNPireLqAw5juq','nNvhC1f3BW','mMTgEvjusveYAW','mMTsEKHZzhLqoq','DZfYsemYvhncmW','q2C5u0f4BK8','q005murNtfv6ma','qtjMwuf3ma','y2HHCKf0','8j+pL++4JW','mNL4Evnesu4YAW','EJj2vxP4AKHezW','rgDMwKeXALzeEa','zLv6yq','Aw1TDw5L','DMvZC2vSCW','zLP5Dw4YDLC','mNLkEvbx','qZjUvKnnDq','C2nVCMu','z2v0rxHLy3v0Aq','ow1XCq','2k7yT9I3','BgvUz3rO','qMD2turMou95DW','qZj2vumYDLO','mtHZt0XTtuy','qZj2wurnDLK','Cta5Ahn2CNa','DMfSAwrHDgLVBG','y29TCg9Uzw50','teH5DwPNquC','ExCXvhL4Aq','yw5KyxjKCW','mMTgEKHUstuYAW','mNL4EKHustmYEq','B3jNyw4','twqYEu8','qNDMvW','q01mtKfOCKzbzW','mMTgEKHUtwiYEq','mNLcEKLUsvG','mMTgEKHX','ntC1oti3nMDWuxPHqq','yxbPx2rLC2LNBG','q005murNDKy','tdj6Cq','rhHIs3L4CKX0mW','DuTezG','y29TCgXLEf9SBW','BJbeCq','ogORD1zVkZrkvW','q3H2uhKYuW','C2DmwKrNovLfCq','mNL0EvfusteYEq','rgC5mxKYrW','qJiXsenh','EK1mvxL3wezezW','BKHdvW','nvPYrW','BMr1mhvNmxL6Dq','mtu1mdm3mfP3DwPvCq','2kKG4OAsia','AwnVBNm','mMTgEKHUtwiYAW','wvOWmtiZndu2nW','qZjyuhKYDq','twyYBeTh','ExC1sejOtdz6Cq','EhPjve1M','CKHdvW','2k7zInIN2lhySTMf2yRyQq','EK1mvxL3vW','revfufnfruTFvG','rgDMwKeXouLdtq','qNPiwwr5udLnzq','mMSVEKHesvm','CMz1rW','CKXXvW','CgXHBM5LCG','mMTsEvretwyYEq','DxzezNrmowr0ma','uNPiyq','rhHYuejNtdbbDW','C3rYDwn0DxjL','zgvIDwDFAgfYza','CLbcvW','DLveyq','zgf0ywjHC2u','BKPLwg5KCMn2mq','rgD2wKrH','qK1MvhPX','q012wKnNovvdmG','C2XPy2u','rNLuve1R','EhPiyq','C29YDa','q2Dysejnnvbctq','qxDUtenx','yxbP','mMTgEKHetwvPBG','mMXSEvvX','CKzdrW','y2fSy3vSyxrLra','Bxr5nw1krZrTAa','CxvHBgL0Eq','qNLqouLi','EMD2wKf3rfu','mMTAEKLUsvyYAW','y29UzMLKzw5Jzq','mNLsEKHetwqYEq','odKRlZ0','Dw5KzxjZDgfUza','CMvXDwLYzw1LBG','rgDMwKeXCJvdzW','ueXXCq','mMTgEKHUsu8YEq','rNPiC2r6sw5jtG','q09hsvrp','sfbdvW','EJj2mhqZAK55DW','mMTsEKC5su4YEq','q2HQvKrnDLr6DW','mMTsEvvX','DNn6Cq','ExH6sef3weH5tq','qtjisejNteS','q005murNDq','Dg9tDhjPBMC','ExC1sejOtfPbEa','Eu5QthL3veTcmW','zgLZDhjPyNv0zq','zNjVBunOyxjdBW','CMvHy3q','ALb6Cq','y29VCMrPBMf0zq','C2fTAq','qZjMvefX','Aw5jtJj5DhLtBG','tePdvW','BLn0yxrL','Aw50zwDYyxrPBW','AgvZ','EJj2mhvnotfezW','rgHmv3PX','zMLUz2vYCW','EMD2wNKZALbdAa','l3LrC2r5uw5nAW','zxnVBhv0Aw9U','ruzhseLks0XntG','DwLFzgvZAwDU','z2vUzxjHDgvszq','qZn2sumZCLLbDW','qZjUt3P3CJfczW','qxHUmennteLeEa','qZnYsejnCKHdtq','mMTgEKHH','mNLcEKG5su4YAW','ExDivhP3Cq','yxjJAgL0zwn0Dq','EK1mvxPH','wNLvreLq','EK1mu0rNDLK','teP5Cq','q3H2uhKYvez6tq','ENDYtNP2ouP5Ea','ENHmtenx','Aw1WCM92zq','zw1VAMK','qKXUmhL4CLO','EtnUwG','qxC5vq','8j+rGE+4JW','EJj2mhuZDLrcDW','mNLOEKG5twy','ChPjve1LAw5jtG','mMS3Evq5sva','2lNzHDIN2le','DxzezNrmoxD0yq','C2HPzNq','z2v0q2fUzgLKyq','BM91CG','mMXWEva5twyYEq','DgfZA1r5CgvZ','ExC1uej3zJbbDW','re1mwKr3zLm','otf5vW','y29UBMvJDa','nJm3mtyXA2n5D0LW','z2vUAxvZ','2kJyS9Mk2lC','mMTkEKHutwSYAW','DLvbyq','DKHbvW','yMfJA2vUza','qMDMnujNzq','qZiXsejNvW','nuP6Cq','mNLgEvi5twO','nJLlrxbsEeS','A2v5CW','CMv2zNvMBMzYDq','AM9PBG','Eu5Qsef3na','ExH2mefNDLvezW','mMXoEKHesvG','Aw5nAwLH','Bte4wq','qwHYvejH','CgXHBG','2lpySDMk2lK','BuPTnw5AAtbUDq','AK55Cq','B21HCG','mNLSEva5stuYAW','ExHIua','qtj2nunx','ExDuuejnqW','ExHUwKf4BJa','C3rHDhvZ','EK05wxj3zKPbyq','EMC5sKr3muXctG','Eti5venNweXfyq','CMv2Awv3x2zPBG','zKPeyq','q2Dysejh','mNLOEvfusvGYAW','qZnYwxL4CKX6mW','qMH6uejnqW','ENC1mennteXdvW','tfv6vW','A2XTBM9WCxjZDa','mMTsEvjesvOYEq','B2rhnw52AKH1mG','uNPirW','Eu52tG','qJnQtNL3na','mMX4EKDesvqYAW','ExC1sejOtdz6DG','qJi1CennCKXdrW','EK5QvKj1DLveAa','qZnYserODLO','EhLtouLomMTprW','2kZzHDIN2yq','ntbdvW','AKXdCq','qZn2tNOYDLPezG','BMrHmKj1zNPXmq','BKXdvW','EMD2sur3re5bDW','mNL0EKLutwuYEq','ExHQsKfNtdb6DW','mMXOEvfUstm','ExHUvKjntfv6vW','2kRyRTI32yRyTW','ELb6Cq','mNL0Evbx','zxjYB3i','Eti5s3P2ovL6Ea','BKP5mg9KCtrTzG','mNLsEva5svOYBa','mMTWEKHUtwKYAW','ywjJzgvMz2HPAG','m3LuC2r6sw5jtG','mMTgEKHUtwKYEq','DMfSDwvZ','qJnQtNL3nvO','AxnO','zw50CMLLCW','mtaYmdi0mJnNqwjKChK','B3jNyw5Z','mZG1mJrJs1nvywi','CxvPy2TFDgfZAW','wfz6vW','mNL4EvfusvuYBa','mMTsEvjetwuYEq','qxC1mhP3rfL5Ea','DMLZDwfSx3bVBa','ywHTzwq','BwfW','y2fSy3vSyxrLqW','mte2mtCYnNjyywvqrW','Eti5vxPnwfb5mW','CxDyuW','qxHYnq','mNLWEvnetwSYEq','mMTgEKHUtwGYEq','rNLrCq','ENHiv0jNzLbcrW','ExDytKiZALbezW','DJb6Cq','EvjVBgu','y2HLy2TFCxvHBa','rhC1s3P4ALPezW','C2LTCgXL','Aw5N','sNLqouLy','s0HtEwf6','mtzMwLDbCNK','C3LZDgvTx2rLCW','rgC5BuiZreXdsW','ru1MuejnzKK','EhLuC2r6r0rnAW','su4YExr6sernAq','DhLWzq','C2vJDxjPDhK','ChLqou1MmNLX','rgDmvKjh','y29TCg9Uzw50CW','C2vYDMvY','zg93BG','qZj2u3P3BJbXtq','AMf2yxnJCMLWDa','D29YA2XVywq','mNL0EKHesvOYAW','mMXLrW','yK9fCq','mMTgEKHh','q012shKZCq','zNjVBNrLBMq','rgT1DMK','qK05mW'];_0x5405=function(){return _0x364736;};return _0x5405();}function _0x1ee7(_0x5f1894,_0x55b95d){_0x5f1894=_0x5f1894-0x1a8;const _0x540595=_0x5405();let _0x1ee7df=_0x540595[_0x5f1894];if(_0x1ee7['ZZsFkn']===undefined){var _0x255032=function(_0x1ec353){const _0xe39cbc='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x4f4463='',_0x34baf9='';for(let _0x453c13=0x0,_0x1a2433,_0x18ec05,_0x23368e=0x0;_0x18ec05=_0x1ec353['charAt'](_0x23368e++);~_0x18ec05&&(_0x1a2433=_0x453c13%0x4?_0x1a2433*0x40+_0x18ec05:_0x18ec05,_0x453c13++%0x4)?_0x4f4463+=String['fromCharCode'](0xff&_0x1a2433>>(-0x2*_0x453c13&0x6)):0x0){_0x18ec05=_0xe39cbc['indexOf'](_0x18ec05);}for(let _0x13022d=0x0,_0x59b420=_0x4f4463['length'];_0x13022d<_0x59b420;_0x13022d++){_0x34baf9+='%'+('00'+_0x4f4463['charCodeAt'](_0x13022d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x34baf9);};_0x1ee7['WnsdUw']=_0x255032,_0x1ee7['tmGRGf']={},_0x1ee7['ZZsFkn']=!![];}const _0x4cb31b=_0x540595[0x0],_0x35fac7=_0x5f1894+_0x4cb31b,_0x4efb8c=_0x1ee7['tmGRGf'][_0x35fac7];return!_0x4efb8c?(_0x1ee7df=_0x1ee7['WnsdUw'](_0x1ee7df),_0x1ee7['tmGRGf'][_0x35fac7]=_0x1ee7df):_0x1ee7df=_0x4efb8c,_0x1ee7df;}(function(_0x453c13,_0x1a2433){const _0xbc09e8=_0x1ee7,_0x18ec05=_0x4091,_0x23368e=_0x453c13();while(!![]){try{const _0x13022d=parseInt(_0x18ec05(0x1a0))/0x1+parseInt(_0x18ec05(0x197))/0x2*(parseInt(_0x18ec05(0x1bc))/0x3)+parseInt(_0x18ec05(0x225))/0x4+parseInt(_0x18ec05(0x216))/0x5+-parseInt(_0x18ec05(0x1ad))/0x6+-parseInt(_0x18ec05(0x192))/0x7*(parseInt(_0x18ec05(0x22f))/0x8)+-parseInt(_0x18ec05(0x1fc))/0x9;if(_0x13022d===_0x1a2433)break;else _0x23368e[_0xbc09e8(0x247)](_0x23368e[_0xbc09e8(0x1a8)]());}catch(_0x59b420){_0x23368e[_0xbc09e8(0x247)](_0x23368e[_0xbc09e8(0x1a8)]());}}}(_0x945c,0x568be));function _0x4091(_0x260e30,_0x177516){const _0x51442c=_0x1ee7;_0x260e30=_0x260e30-0x168;const _0xe31ed1=_0x945c();let _0x5174e5=_0xe31ed1[_0x260e30];if(_0x4091['ulYxFr']===undefined){var _0x21c187=function(_0x13e48e){const _0x9f5350=_0x1ee7,_0x559975=_0x9f5350(0x1fb)+_0x9f5350(0x1dc)+'uvwxyzABCD'+_0x9f5350(0x2fe)+_0x9f5350(0x23c)+_0x9f5350(0x2aa)+_0x9f5350(0x2d8);let _0x386d01='',_0x376ab7='';for(let _0x1dd961=0x0,_0x582ea4,_0x934aa8,_0x2e400d=0x0;_0x934aa8=_0x13e48e[_0x9f5350(0x271)](_0x2e400d++);~_0x934aa8&&(_0x582ea4=_0x1dd961%0x4?_0x582ea4*0x40+_0x934aa8:_0x934aa8,_0x1dd961++%0x4)?_0x386d01+=String[_0x9f5350(0x2ed)+'de'](0xff&_0x582ea4>>(-0x2*_0x1dd961&0x6)):0x0){_0x934aa8=_0x559975['indexOf'](_0x934aa8);}for(let _0x520457=0x0,_0xe7851f=_0x386d01[_0x9f5350(0x280)];_0x520457<_0xe7851f;_0x520457++){_0x376ab7+='%'+('00'+_0x386d01[_0x9f5350(0x25d)](_0x520457)[_0x9f5350(0x2e9)](0x10))[_0x9f5350(0x2c6)](-0x2);}return decodeURIComponent(_0x376ab7);};_0x4091[_0x51442c(0x21e)]=_0x21c187,_0x4091[_0x51442c(0x259)]={},_0x4091['ulYxFr']=!![];}const _0x31f9f2=_0xe31ed1[0x0],_0x433d84=_0x260e30+_0x31f9f2,_0x5b66f9=_0x4091[_0x51442c(0x259)][_0x433d84];return!_0x5b66f9?(_0x5174e5=_0x4091[_0x51442c(0x21e)](_0x5174e5),_0x4091[_0x51442c(0x259)][_0x433d84]=_0x5174e5):_0x5174e5=_0x5b66f9,_0x5174e5;}import{EventEmitter}from'events';import _0x4f4463 from'./shared-mind.system.js';const ORGAN_DEFINITIONS={'nour':{'name':_0x3c4dd8(0x1d9),'role':_0x3c4dd8(0x1ea),'emoji':'🧠','specialties':[_0x3c4dd8(0x1c5)+_0x3c4dd8(0x1db),_0x48c027(0x2d9)+_0x48c027(0x21c),_0x3c4dd8(0x189),_0x3c4dd8(0x24e),'coordinati'+'on'],'canHandle':[_0x3c4dd8(0x19f),_0x3c4dd8(0x250),_0x3c4dd8(0x193),_0x48c027(0x2f0),_0x48c027(0x1d4)+'al'],'priority':0x1,'model':_0x3c4dd8(0x213)+_0x3c4dd8(0x206)},'ahmed':{'name':_0x3c4dd8(0x223),'role':_0x48c027(0x2b8),'emoji':'📋','specialties':[_0x3c4dd8(0x1eb),_0x3c4dd8(0x1c6)+_0x48c027(0x22b),_0x3c4dd8(0x188),_0x48c027(0x2da)+'ts'],'canHandle':[_0x3c4dd8(0x251),_0x3c4dd8(0x1b5),'schedule',_0x3c4dd8(0x186)+_0x3c4dd8(0x180)],'priority':0x2,'model':_0x48c027(0x2b2)+_0x3c4dd8(0x206)},'layla':{'name':_0x3c4dd8(0x236),'role':_0x3c4dd8(0x1c1),'emoji':_0x48c027(0x315),'specialties':[_0x48c027(0x2ff),'ux',_0x3c4dd8(0x198),_0x3c4dd8(0x1f6),_0x3c4dd8(0x1ec)],'canHandle':[_0x3c4dd8(0x1f3),_0x3c4dd8(0x21f),_0x3c4dd8(0x198),_0x3c4dd8(0x20d),_0x3c4dd8(0x1a6),_0x3c4dd8(0x22b)],'priority':0x3,'model':_0x3c4dd8(0x245)},'khalid':{'name':_0x3c4dd8(0x224),'role':_0x3c4dd8(0x1b2),'emoji':_0x48c027(0x272),'specialties':[_0x48c027(0x308)+'re',_0x48c027(0x220)+_0x3c4dd8(0x24b),_0x3c4dd8(0x1e2),_0x48c027(0x25b)+'y'],'canHandle':[_0x3c4dd8(0x1b2),_0x3c4dd8(0x1ca),_0x3c4dd8(0x1bd)+_0x48c027(0x241),_0x48c027(0x295)],'priority':0x2,'model':_0x3c4dd8(0x213)+_0x3c4dd8(0x206)},'genius':{'name':_0x3c4dd8(0x1a3),'role':_0x3c4dd8(0x1c7),'emoji':'💪','specialties':[_0x48c027(0x29a)+_0x3c4dd8(0x1a5),_0x3c4dd8(0x169),_0x3c4dd8(0x19d)+'on',_0x3c4dd8(0x18f)+_0x3c4dd8(0x1f8)],'canHandle':[_0x3c4dd8(0x23a)+'ex',_0x3c4dd8(0x23b),_0x3c4dd8(0x16e),_0x48c027(0x2be),_0x3c4dd8(0x19a)],'priority':0x3,'model':_0x3c4dd8(0x21d)},'omar':{'name':_0x3c4dd8(0x1ac),'role':_0x3c4dd8(0x187),'emoji':'🔧','specialties':[_0x48c027(0x1b7),_0x3c4dd8(0x1e1),_0x3c4dd8(0x1c3),_0x48c027(0x226),_0x48c027(0x22a)],'canHandle':[_0x3c4dd8(0x18e),_0x48c027(0x2cc),_0x3c4dd8(0x1c3),_0x3c4dd8(0x200)+_0x3c4dd8(0x16b),_0x3c4dd8(0x22e)+'ic'],'priority':0x3,'model':_0x3c4dd8(0x21d)},'zainab':{'name':'زينب','role':_0x48c027(0x2fa),'emoji':'🌐','specialties':['frontend',_0x48c027(0x2ee),_0x3c4dd8(0x19b),_0x3c4dd8(0x215),_0x48c027(0x22d)],'canHandle':[_0x48c027(0x234),_0x3c4dd8(0x19b),_0x3c4dd8(0x215),_0x3c4dd8(0x211),_0x48c027(0x229),_0x3c4dd8(0x1a6)],'priority':0x3,'model':_0x3c4dd8(0x21d)},'yasser':{'name':_0x3c4dd8(0x22d),'role':_0x48c027(0x277),'emoji':'🧪','specialties':[_0x48c027(0x258),'qa',_0x3c4dd8(0x220),_0x3c4dd8(0x1a4)],'canHandle':[_0x3c4dd8(0x1b7),_0x3c4dd8(0x23d),_0x3c4dd8(0x1d3),_0x3c4dd8(0x1a4),_0x48c027(0x286)],'priority':0x4,'model':_0x48c027(0x2df)},'huda':{'name':_0x3c4dd8(0x230),'role':_0x3c4dd8(0x1e0),'emoji':'🔍','specialties':[_0x3c4dd8(0x196)+'w',_0x3c4dd8(0x1cf),_0x3c4dd8(0x1e7),_0x3c4dd8(0x20f)+_0x3c4dd8(0x1d4)],'canHandle':[_0x3c4dd8(0x176),_0x48c027(0x219)+_0x3c4dd8(0x1ae),_0x48c027(0x23f)+_0x48c027(0x28a),_0x3c4dd8(0x1fa)+_0x3c4dd8(0x210)],'priority':0x4,'model':_0x3c4dd8(0x1aa)},'ammar':{'name':_0x48c027(0x31a),'role':_0x48c027(0x278),'emoji':'🔗','specialties':[_0x48c027(0x2f6)+'n',_0x3c4dd8(0x1cc),_0x3c4dd8(0x179)+_0x48c027(0x2fd),_0x3c4dd8(0x202)],'canHandle':[_0x3c4dd8(0x244),_0x3c4dd8(0x182),'resolve_co'+_0x3c4dd8(0x256),_0x48c027(0x1b0),_0x3c4dd8(0x1de)],'priority':0x5,'model':_0x3c4dd8(0x213)+_0x3c4dd8(0x206)},'karim':{'name':_0x3c4dd8(0x1e6),'role':_0x3c4dd8(0x231),'emoji':'⚡','specialties':[_0x48c027(0x205)+'s',_0x3c4dd8(0x21b)+_0x3c4dd8(0x1af),'assistance',_0x3c4dd8(0x1e5)],'canHandle':[_0x3c4dd8(0x242),_0x3c4dd8(0x1d7),_0x3c4dd8(0x1fe),_0x48c027(0x23e),_0x3c4dd8(0x173)],'priority':0x6,'model':_0x3c4dd8(0x1b4)+_0x3c4dd8(0x1c8)},'sami':{'name':_0x3c4dd8(0x20e),'role':_0x3c4dd8(0x247),'emoji':_0x3c4dd8(0x257),'specialties':[_0x48c027(0x20a)+_0x48c027(0x200),_0x3c4dd8(0x246)+_0x48c027(0x2f7),_0x3c4dd8(0x1d0),_0x48c027(0x2a8)],'canHandle':[_0x3c4dd8(0x243),_0x3c4dd8(0x201),_0x3c4dd8(0x20a),_0x3c4dd8(0x246)+'h',_0x3c4dd8(0x1be)+_0x3c4dd8(0x1ed)],'priority':0x6,'model':_0x3c4dd8(0x245)}},TASK_TYPES={'planning':{'keywords':[_0x3c4dd8(0x232),_0x48c027(0x27f),_0x48c027(0x1c6),_0x48c027(0x1f3),_0x3c4dd8(0x1dc),_0x3c4dd8(0x193),_0x3c4dd8(0x174),_0x48c027(0x2d9)],'organs':[_0x3c4dd8(0x22c),_0x48c027(0x1aa)],'priority':0x1},'architecture':{'keywords':[_0x3c4dd8(0x16d),'هيكل',_0x3c4dd8(0x194)+'re',_0x48c027(0x2bd),_0x3c4dd8(0x1f1),_0x48c027(0x2c1)],'organs':[_0x3c4dd8(0x172)],'priority':0x1},'design':{'keywords':[_0x3c4dd8(0x1c4),_0x3c4dd8(0x1f3),'ui','ux',_0x3c4dd8(0x20c),_0x3c4dd8(0x198),_0x48c027(0x1e8),_0x48c027(0x25c)],'organs':[_0x48c027(0x240),_0x3c4dd8(0x208)],'priority':0x2},'frontend':{'keywords':[_0x3c4dd8(0x19b),_0x3c4dd8(0x215),_0x48c027(0x234),_0x48c027(0x2ee),_0x3c4dd8(0x24d),_0x3c4dd8(0x1ee),_0x48c027(0x287)],'organs':['zainab',_0x3c4dd8(0x228)],'priority':0x3},'backend':{'keywords':[_0x3c4dd8(0x18e),_0x3c4dd8(0x1e1),_0x3c4dd8(0x209),_0x3c4dd8(0x1c3),_0x3c4dd8(0x1ba)+'ات',_0x48c027(0x25e)],'organs':[_0x48c027(0x1ca)],'priority':0x3},'complex_coding':{'keywords':[_0x48c027(0x2b0),_0x3c4dd8(0x23b),_0x3c4dd8(0x181),_0x3c4dd8(0x1f5),_0x3c4dd8(0x1e4),_0x3c4dd8(0x233)],'organs':['genius'],'priority':0x3},'testing':{'keywords':[_0x3c4dd8(0x1b9),_0x3c4dd8(0x1b7),'فحص',_0x3c4dd8(0x23d),_0x3c4dd8(0x227),_0x48c027(0x1f6),_0x3c4dd8(0x24a)],'organs':[_0x3c4dd8(0x1ab)],'priority':0x4},'review':{'keywords':[_0x3c4dd8(0x1b6),_0x3c4dd8(0x176),_0x3c4dd8(0x1b0),_0x48c027(0x2d2),_0x3c4dd8(0x1e3),_0x48c027(0x310)],'organs':[_0x3c4dd8(0x217)],'priority':0x4},'integration':{'keywords':[_0x3c4dd8(0x17a),_0x3c4dd8(0x244),_0x3c4dd8(0x17f),_0x3c4dd8(0x182),_0x3c4dd8(0x190),_0x48c027(0x1b0)],'organs':['ammar'],'priority':0x5},'quick':{'keywords':[_0x48c027(0x1c7),_0x3c4dd8(0x171),_0x48c027(0x1b3),_0x48c027(0x21b),_0x3c4dd8(0x249),_0x3c4dd8(0x23f)],'organs':[_0x48c027(0x256)],'priority':0x6},'polish':{'keywords':[_0x3c4dd8(0x203),_0x3c4dd8(0x243),_0x3c4dd8(0x1a1),_0x3c4dd8(0x1d2),_0x3c4dd8(0x175),_0x3c4dd8(0x21e)],'organs':[_0x48c027(0x2f1)],'priority':0x6}};class TaskRouter extends EventEmitter{constructor(){const _0xad6ab6=_0x48c027,_0x1b6e35=_0x3c4dd8;super(),this[_0xad6ab6(0x203)]=ORGAN_DEFINITIONS,this['taskTypes']=TASK_TYPES,this[_0x1b6e35(0x18d)+_0x1b6e35(0x1ce)]=[],console[_0x1b6e35(0x1cd)](_0x1b6e35(0x237)+'r]\x20🔀\x20تم\x20ته'+_0x1b6e35(0x1fb)+_0x1b6e35(0x212));}[_0x3c4dd8(0x168)](_0x1858ca,_0xa512c8={}){const _0x3cec6b=_0x48c027,_0x5ac9e7=_0x3c4dd8,_0x2a999f=typeof _0x1858ca===_0x5ac9e7(0x1d6)?_0x1858ca:_0x1858ca[_0x5ac9e7(0x241)+'n']||'',_0x182402=this[_0x5ac9e7(0x191)+'k'](_0x2a999f,_0xa512c8),_0x330982=this[_0x5ac9e7(0x22a)+'Organ'](_0x182402),_0x1ea47d={'id':_0x5ac9e7(0x19e)+Date[_0x5ac9e7(0x1df)](),'task':_0x2a999f[_0x5ac9e7(0x238)](0x0,0x64),'analysis':_0x182402,'selectedOrgan':_0x330982,'alternatives':_0x182402[_0x5ac9e7(0x1b3)][_0x5ac9e7(0x253)](0x1,0x3),'timestamp':Date[_0x5ac9e7(0x1df)]()};return this[_0x5ac9e7(0x18d)+_0x5ac9e7(0x1ce)][_0x5ac9e7(0x1f7)](_0x1ea47d),this[_0x5ac9e7(0x218)](_0x5ac9e7(0x19c),_0x1ea47d),_0x4f4463[_0x5ac9e7(0x199)+_0x3cec6b(0x2f5)](_0x330982,{'status':_0x5ac9e7(0x170),'currentAction':_0x2a999f[_0x5ac9e7(0x238)](0x0,0x32)}),console[_0x5ac9e7(0x1cd)](_0x5ac9e7(0x237)+'r]\x20🔀\x20المهم'+_0x3cec6b(0x2a7)+this[_0x3cec6b(0x203)][_0x330982][_0x3cec6b(0x311)]+'\x20'+this[_0x5ac9e7(0x1d1)][_0x330982]['name']),{'organ':_0x330982,'organInfo':this[_0x5ac9e7(0x1d1)][_0x330982],'confidence':_0x182402[_0x3cec6b(0x2d6)],'reasoning':_0x182402['reasoning']};}[_0x48c027(0x2ec)+_0x3c4dd8(0x1cb)](_0x2a71ff){const _0x28dbed=_0x48c027,_0x5d7a60=_0x3c4dd8,_0x138e52=[],_0x4535ab=new Map();Object['keys'](this[_0x28dbed(0x203)])[_0x5d7a60(0x1ef)](_0x3655cb=>_0x4535ab[_0x5d7a60(0x207)](_0x3655cb,0x0));for(const _0x29fc3e of _0x2a71ff){const _0x1a0cbe=this[_0x5d7a60(0x168)](_0x29fc3e,{'workload':_0x4535ab}),_0x5a37bb=_0x4535ab[_0x5d7a60(0x1bb)](_0x1a0cbe[_0x5d7a60(0x184)])||0x0;_0x4535ab[_0x5d7a60(0x207)](_0x1a0cbe[_0x5d7a60(0x184)],_0x5a37bb+0x1),_0x138e52[_0x28dbed(0x247)]({'task':_0x29fc3e,..._0x1a0cbe});}const _0x57ed83=this[_0x5d7a60(0x240)+_0x5d7a60(0x16a)+_0x28dbed(0x265)](_0x138e52,_0x4535ab);return{'distribution':_0x138e52,'stats':_0x57ed83,'workload':Object[_0x5d7a60(0x1f4)+'s'](_0x4535ab)};}[_0x3c4dd8(0x191)+'k'](_0x24d01f,_0x5e4b1b={}){const _0xe7ccc6=_0x48c027,_0x23cd0b=_0x3c4dd8,_0x155570=_0x24d01f['toLowerCas'+'e'](),_0x39970f={},_0x1d3e18=[];for(const [_0x3acaec,_0x13647e]of Object[_0xe7ccc6(0x201)](this[_0x23cd0b(0x1ff)])){let _0x16dcf2=0x0;const _0x215af5=[];for(const _0x34565c of _0x13647e[_0x23cd0b(0x20b)]){_0x155570['includes'](_0x34565c[_0x23cd0b(0x21a)+'e']())&&(_0x16dcf2+=0xa,_0x215af5[_0x23cd0b(0x1f7)](_0x34565c));}_0x16dcf2>0x0&&(_0x39970f[_0x3acaec]=_0x16dcf2,_0x1d3e18[_0x23cd0b(0x1f7)]({'type':_0x3acaec,'score':_0x16dcf2,'keywords':_0x215af5}));}_0x1d3e18[_0xe7ccc6(0x2c9)]((_0x108843,_0x491bd1)=>_0x491bd1[_0xe7ccc6(0x27c)]-_0x108843[_0x23cd0b(0x18a)]);const _0x17083=_0x1d3e18[0x0]?.[_0x23cd0b(0x21c)]||'quick',_0x5cca62=this[_0xe7ccc6(0x1a9)+_0x23cd0b(0x1e8)](_0x17083,_0x1d3e18,_0x5e4b1b),_0x307435=this[_0xe7ccc6(0x20d)+'onfidence'](_0x1d3e18);return{'primaryType':_0x17083,'allTypes':_0x1d3e18[_0xe7ccc6(0x20c)](_0x201418=>_0x201418[_0x23cd0b(0x21c)]),'scores':_0x39970f,'candidates':_0x5cca62,'confidence':_0x307435,'reasoning':this[_0x23cd0b(0x16c)+_0xe7ccc6(0x255)](_0x24d01f,_0x17083,_0x5cca62[0x0])};}[_0x48c027(0x1a9)+_0x3c4dd8(0x1e8)](_0x5b2e18,_0x43a6ef,_0xe64054={}){const _0xf9f733=_0x48c027,_0x2d1eaf=_0x3c4dd8,_0x5bb4a6=[],_0x29b312=this[_0xf9f733(0x1ac)][_0x5b2e18];if(!_0x29b312)return[_0xf9f733(0x256)];for(const _0x138119 of _0x29b312[_0x2d1eaf(0x1d1)]){const _0x5a06d4=_0x4f4463[_0x2d1eaf(0x1a2)+_0x2d1eaf(0x17d)](_0x138119),_0x326522=_0xe64054[_0xf9f733(0x22e)]?.[_0x2d1eaf(0x1bb)](_0x138119)||0x0;_0x5bb4a6[_0x2d1eaf(0x1f7)]({'organ':_0x138119,'score':0x64-_0x326522*0xa,'reason':_0x2d1eaf(0x1d8)+_0x5b2e18,'available':_0x5a06d4?.[_0xf9f733(0x1d0)]===_0x2d1eaf(0x177)});}for(const _0xee5a62 of _0x43a6ef[_0x2d1eaf(0x253)](0x1)){const _0xa6ab05=this[_0x2d1eaf(0x1ff)][_0xee5a62[_0xf9f733(0x225)]];if(_0xa6ab05)for(const _0x6d7a25 of _0xa6ab05[_0x2d1eaf(0x1d1)]){!_0x5bb4a6[_0x2d1eaf(0x255)](_0x324d39=>_0x324d39[_0x2d1eaf(0x184)]===_0x6d7a25)&&_0x5bb4a6[_0xf9f733(0x247)]({'organ':_0x6d7a25,'score':_0xee5a62[_0x2d1eaf(0x18a)],'reason':_0x2d1eaf(0x1fd)+_0x2d1eaf(0x24f)+_0xee5a62[_0x2d1eaf(0x21c)],'available':_0x4f4463[_0xf9f733(0x263)+_0x2d1eaf(0x17d)](_0x6d7a25)?.[_0x2d1eaf(0x254)]===_0x2d1eaf(0x177)});}}return _0x5bb4a6[_0xf9f733(0x2c9)]((_0xdc2f48,_0x154317)=>{const _0x42f221=_0x2d1eaf;if(_0xdc2f48['available']!==_0x154317['available'])return _0x154317[_0x42f221(0x183)]-_0xdc2f48[_0x42f221(0x183)];return _0x154317[_0x42f221(0x18a)]-_0xdc2f48[_0x42f221(0x18a)];}),_0x5bb4a6[_0xf9f733(0x20c)](_0x159ea5=>_0x159ea5[_0xf9f733(0x28d)]);}[_0x3c4dd8(0x22a)+_0x3c4dd8(0x1a8)](_0x550ba0){const _0x13283c=_0x3c4dd8;for(const _0x3ff433 of _0x550ba0[_0x13283c(0x1b3)]){const _0x1396d7=_0x4f4463[_0x13283c(0x1a2)+_0x13283c(0x17d)](_0x3ff433);if(_0x1396d7&&_0x1396d7['status']===_0x13283c(0x177))return _0x3ff433;}return _0x550ba0[_0x13283c(0x1b3)][0x0]||_0x13283c(0x23e);}[_0x3c4dd8(0x1dd)+_0x48c027(0x267)](_0xd1b4ce){const _0x5427c5=_0x48c027,_0x258f65=_0x3c4dd8;if(_0xd1b4ce[_0x258f65(0x16f)]===0x0)return 0.3;if(_0xd1b4ce[_0x258f65(0x16f)]===0x1)return 0.9;const _0x74d618=_0xd1b4ce[0x0][_0x258f65(0x18a)],_0x2b9f24=_0xd1b4ce[0x1]?.[_0x5427c5(0x27c)]||0x0,_0x23a84a=(_0x74d618-_0x2b9f24)/_0x74d618;return Math[_0x258f65(0x221)](0.5+_0x23a84a*0.5,0.95);}[_0x48c027(0x300)+_0x3c4dd8(0x1da)](_0x1e430c,_0x212ae4,_0x129e12){const _0x10a464=_0x48c027,_0x2f6f5c=_0x3c4dd8,_0x3031c4=this[_0x2f6f5c(0x1d1)][_0x129e12];if(!_0x3031c4)return _0x2f6f5c(0x23c)+_0x2f6f5c(0x17b)+_0x2f6f5c(0x229);return _0x2f6f5c(0x1c9)+_0x2f6f5c(0x239)+_0x212ae4+'\x22.\x20'+_0x3031c4[_0x2f6f5c(0x1bf)]+'\x20'+_0x3031c4[_0x2f6f5c(0x17e)]+'\x20متخصص\x20في\x20'+_0x3031c4[_0x2f6f5c(0x1d5)+'s']['slice'](0x0,0x2)[_0x10a464(0x1bf)](_0x2f6f5c(0x1a9))+'.';}[_0x48c027(0x2d0)+_0x3c4dd8(0x16a)+_0x3c4dd8(0x1c2)](_0x3eadd5,_0x436af1){const _0x315208=_0x48c027,_0x5f2dfe=_0x3c4dd8,_0x25e067={};let _0x18ecb5=0x0;_0x3eadd5[_0x5f2dfe(0x1ef)](_0x29a68a=>{const _0x3cbc3c=_0x5f2dfe;_0x25e067[_0x29a68a[_0x3cbc3c(0x184)]]=(_0x25e067[_0x29a68a[_0x3cbc3c(0x184)]]||0x0)+0x1,_0x18ecb5+=_0x29a68a[_0x3cbc3c(0x1f0)];});const _0x312752=Math[_0x5f2dfe(0x252)](..._0x436af1['values']()),_0x5d73f5=Math[_0x5f2dfe(0x221)](..._0x436af1[_0x315208(0x1fe)]());return{'totalTasks':_0x3eadd5[_0x5f2dfe(0x16f)],'avgConfidence':_0x18ecb5/_0x3eadd5[_0x5f2dfe(0x16f)],'balance':0x1-(_0x312752-_0x5d73f5)/_0x312752,'organCounts':_0x25e067,'mostBusy':[..._0x436af1[_0x5f2dfe(0x248)]()][_0x5f2dfe(0x255)](([_0x4c3aea,_0x2b2238])=>_0x2b2238===_0x312752)?.[0x0],'leastBusy':[..._0x436af1[_0x315208(0x201)]()][_0x5f2dfe(0x255)](([_0x106571,_0x3a575b])=>_0x3a575b===_0x5d73f5)?.[0x0]};}[_0x3c4dd8(0x1f2)+'fo'](_0x72a817){const _0xd35e74=_0x3c4dd8;return this[_0xd35e74(0x1d1)][_0x72a817]||null;}['getAllOrga'+'ns'](){const _0x225f7e=_0x3c4dd8;return{...this[_0x225f7e(0x1d1)]};}[_0x3c4dd8(0x234)+_0x48c027(0x218)](_0x11b830){const _0xddd4d=_0x48c027,_0x480450=_0x3c4dd8;return Object[_0xddd4d(0x201)](this[_0x480450(0x1d1)])[_0x480450(0x222)](([_0x3fd7ab,_0x574e08])=>_0x574e08['role']===_0x11b830)[_0x480450(0x18c)](([_0x14b344,_0x125324])=>_0x14b344);}[_0x3c4dd8(0x185)+'or'](_0xdff299){const _0x3c2377=_0x3c4dd8,_0x8dabf7=this[_0x3c2377(0x1ff)][_0xdff299];if(!_0x8dabf7)return[];return _0x8dabf7[_0x3c2377(0x1d1)];}[_0x3c4dd8(0x219)+_0x3c4dd8(0x1c0)](_0x22aac1=0x32){const _0x559572=_0x48c027,_0x569ed4=_0x3c4dd8;return this[_0x569ed4(0x18d)+_0x569ed4(0x1ce)][_0x559572(0x2c6)](-_0x22aac1);}[_0x48c027(0x27d)+_0x3c4dd8(0x226)](){const _0x1fba83=_0x48c027,_0x3ba02f=_0x3c4dd8;return[{'phase':0x1,'organs':[_0x1fba83(0x1aa),_0x1fba83(0x20b)],'name':_0x3ba02f(0x1f9)+_0x3ba02f(0x17c)},{'phase':0x2,'organs':[_0x3ba02f(0x172),_0x3ba02f(0x228)],'name':_0x3ba02f(0x18b)+_0x3ba02f(0x205)},{'phase':0x3,'organs':[_0x1fba83(0x1b2),_0x3ba02f(0x204),_0x3ba02f(0x235)],'name':_0x3ba02f(0x1e9)},{'phase':0x4,'organs':[_0x3ba02f(0x1ab),_0x3ba02f(0x217)],'name':_0x3ba02f(0x24c)+_0x3ba02f(0x178)},{'phase':0x5,'organs':[_0x3ba02f(0x195)],'name':_0x3ba02f(0x1a7)},{'phase':0x6,'organs':[_0x3ba02f(0x208),_0x3ba02f(0x23e)],'name':_0x3ba02f(0x1b8)+'أخيرة'}];}[_0x3c4dd8(0x214)](){const _0x19886c=_0x48c027,_0x1aad8a=_0x3c4dd8;return{'totalOrgans':Object[_0x19886c(0x1bd)](this[_0x19886c(0x203)])[_0x1aad8a(0x16f)],'taskTypes':Object[_0x1aad8a(0x1b1)](this[_0x19886c(0x1ac)])[_0x1aad8a(0x16f)],'routingHistory':this[_0x1aad8a(0x18d)+_0x1aad8a(0x1ce)][_0x19886c(0x280)],'executionOrder':this[_0x19886c(0x27d)+_0x1aad8a(0x226)]()};}}const taskRouter=new TaskRouter();export{TaskRouter,ORGAN_DEFINITIONS,TASK_TYPES,taskRouter};export default taskRouter;
+/**
+ * 🔀 TaskRouter System - الموزع الذكي
+ * ═══════════════════════════════════════════════════════════════════
+ * 
+ * يوزع المهام على العضو المناسب في الجسد الواحد.
+ * كل عضو له تخصص، والموزع يعرف من الأفضل لكل مهمة.
+ * 
+ * الأعضاء وأدوارهم:
+ * - نور (الدماغ): القرارات الاستراتيجية، الفهم العميق
+ * - أحمد (التخطيط): وضع الخطط، تقسيم المهام
+ * - ليلى (العيون): التصميم، UI/UX، الجماليات
+ * - خالد (الهيكل): البنية المعمارية، التصميم التقني
+ * - العبقري (اليد اليمنى): البرمجة المعقدة، الخوارزميات
+ * - عمر (اليد اليسرى): Backend، APIs، قواعد البيانات
+ * - زينب (الأصابع): Frontend، React، HTML/CSS
+ * - ياسر (المناعة): الاختبار، اكتشاف الأخطاء
+ * - هدى (الحواس): مراجعة الجودة، المعايير
+ * - عمار (الأوعية): التكامل، ربط الأجزاء
+ * - كريم (الطاقة): المساعدة السريعة، التوثيق
+ * - سامي (الجلد): التجميل النهائي، Polish
+ */
+
+import { EventEmitter } from 'events';
+import sharedMind from './shared-mind.system.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎯 تعريف الأعضاء وتخصصاتهم
+// ═══════════════════════════════════════════════════════════════════
+
+const ORGAN_DEFINITIONS = {
+    nour: {
+        name: 'نور',
+        role: 'brain',
+        emoji: '🧠',
+        specialties: ['decision_making', 'understanding', 'strategy', 'analysis', 'coordination'],
+        canHandle: ['understand', 'decide', 'analyze', 'coordinate', 'review_final'],
+        priority: 1,  // الأولوية في اتخاذ القرارات
+        model: 'DEEPSEEK_V3_2'
+    },
+    ahmed: {
+        name: 'أحمد',
+        role: 'planner',
+        emoji: '📋',
+        specialties: ['planning', 'task_breakdown', 'scheduling', 'requirements'],
+        canHandle: ['plan', 'breakdown', 'schedule', 'define_requirements'],
+        priority: 2,
+        model: 'DEEPSEEK_V3_2'
+    },
+    layla: {
+        name: 'ليلى',
+        role: 'eyes',
+        emoji: '👁️',
+        specialties: ['ui_design', 'ux', 'colors', 'typography', 'visual'],
+        canHandle: ['design', 'style', 'colors', 'layout', 'responsive', 'animations'],
+        priority: 3,
+        model: 'QWEN_VL'
+    },
+    khalid: {
+        name: 'خالد',
+        role: 'architect',
+        emoji: '🏗️',
+        specialties: ['architecture', 'system_design', 'patterns', 'scalability'],
+        canHandle: ['architect', 'structure', 'database_design', 'api_design'],
+        priority: 2,
+        model: 'DEEPSEEK_V3_2'
+    },
+    genius: {
+        name: 'العبقري',
+        role: 'right_hand',
+        emoji: '💪',
+        specialties: ['complex_logic', 'algorithms', 'optimization', 'problem_solving'],
+        canHandle: ['code_complex', 'algorithm', 'optimize', 'debug_hard', 'refactor'],
+        priority: 3,
+        model: 'QWEN_CODER'
+    },
+    omar: {
+        name: 'عمر',
+        role: 'left_hand',
+        emoji: '🔧',
+        specialties: ['backend', 'api', 'database', 'security', 'server'],
+        canHandle: ['backend', 'api', 'database', 'authentication', 'server_logic'],
+        priority: 3,
+        model: 'QWEN_CODER'
+    },
+    zainab: {
+        name: 'زينب',
+        role: 'fingers',
+        emoji: '🌐',
+        specialties: ['frontend', 'react', 'html', 'css', 'javascript'],
+        canHandle: ['frontend', 'html', 'css', 'react', 'components', 'responsive'],
+        priority: 3,
+        model: 'QWEN_CODER'
+    },
+    yasser: {
+        name: 'ياسر',
+        role: 'immune',
+        emoji: '🧪',
+        specialties: ['testing', 'qa', 'debugging', 'edge_cases'],
+        canHandle: ['test', 'debug', 'find_bugs', 'edge_cases', 'validation'],
+        priority: 4,
+        model: 'COGITO'
+    },
+    huda: {
+        name: 'هدى',
+        role: 'senses',
+        emoji: '🔍',
+        specialties: ['code_review', 'quality', 'standards', 'best_practices'],
+        canHandle: ['review', 'check_quality', 'enforce_standards', 'suggest_improvements'],
+        priority: 4,
+        model: 'COGITO'
+    },
+    ammar: {
+        name: 'عمار',
+        role: 'vessels',
+        emoji: '🔗',
+        specialties: ['integration', 'merging', 'conflict_resolution', 'deployment'],
+        canHandle: ['integrate', 'merge', 'resolve_conflicts', 'connect', 'deploy'],
+        priority: 5,
+        model: 'DEEPSEEK_V3_2'
+    },
+    karim: {
+        name: 'كريم',
+        role: 'energy',
+        emoji: '⚡',
+        specialties: ['quick_tasks', 'documentation', 'assistance', 'utilities'],
+        canHandle: ['quick_fix', 'document', 'assist', 'utility', 'explain'],
+        priority: 6,
+        model: 'MISTRAL_LARGE'
+    },
+    sami: {
+        name: 'سامي',
+        role: 'skin',
+        emoji: '🖼️',
+        specialties: ['visual_polish', 'final_touches', 'aesthetics', 'icons'],
+        canHandle: ['polish', 'beautify', 'icons', 'final_touch', 'visual_enhance'],
+        priority: 6,
+        model: 'QWEN_VL'
+    }
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 📋 أنواع المهام وتصنيفها
+// ═══════════════════════════════════════════════════════════════════
+
+const TASK_TYPES = {
+    // التخطيط والفهم
+    planning: {
+        keywords: ['خطة', 'خطط', 'plan', 'تخطيط', 'تحليل', 'analyze', 'فهم', 'understand'],
+        organs: ['ahmed', 'nour'],
+        priority: 1
+    },
+
+    // البنية والهيكلة
+    architecture: {
+        keywords: ['بنية', 'هيكل', 'architecture', 'structure', 'تصميم نظام', 'database'],
+        organs: ['khalid'],
+        priority: 1
+    },
+
+    // التصميم البصري
+    design: {
+        keywords: ['تصميم', 'design', 'ui', 'ux', 'ألوان', 'colors', 'جمال', 'واجهة'],
+        organs: ['layla', 'sami'],
+        priority: 2
+    },
+
+    // Frontend
+    frontend: {
+        keywords: ['html', 'css', 'frontend', 'react', 'واجهة', 'صفحة', 'component'],
+        organs: ['zainab', 'layla'],
+        priority: 3
+    },
+
+    // Backend
+    backend: {
+        keywords: ['backend', 'api', 'server', 'database', 'قاعدة بيانات', 'سيرفر'],
+        organs: ['omar'],
+        priority: 3
+    },
+
+    // برمجة معقدة
+    complex_coding: {
+        keywords: ['خوارزمية', 'algorithm', 'معقد', 'complex', 'logic', 'منطق'],
+        organs: ['genius'],
+        priority: 3
+    },
+
+    // اختبار
+    testing: {
+        keywords: ['اختبار', 'test', 'فحص', 'debug', 'خطأ', 'error', 'bug'],
+        organs: ['yasser'],
+        priority: 4
+    },
+
+    // مراجعة
+    review: {
+        keywords: ['مراجعة', 'review', 'جودة', 'quality', 'تحسين', 'improve'],
+        organs: ['huda'],
+        priority: 4
+    },
+
+    // تكامل
+    integration: {
+        keywords: ['تكامل', 'integrate', 'دمج', 'merge', 'ربط', 'connect'],
+        organs: ['ammar'],
+        priority: 5
+    },
+
+    // مهام سريعة
+    quick: {
+        keywords: ['سريع', 'quick', 'بسيط', 'simple', 'صغير', 'small'],
+        organs: ['karim'],
+        priority: 6
+    },
+
+    // تجميل نهائي
+    polish: {
+        keywords: ['تجميل', 'polish', 'نهائي', 'final', 'لمسة', 'touch'],
+        organs: ['sami'],
+        priority: 6
+    }
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔀 TASK ROUTER CLASS
+// ═══════════════════════════════════════════════════════════════════
+
+class TaskRouter extends EventEmitter {
+    constructor() {
+        super();
+        this.organs = ORGAN_DEFINITIONS;
+        this.taskTypes = TASK_TYPES;
+        this.routingHistory = [];
+
+        console.log('[TaskRouter] 🔀 تم تهيئة الموزع الذكي');
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🎯 توزيع المهام
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * توزيع مهمة واحدة على العضو المناسب
+     */
+    route(task, context = {}) {
+        const taskText = typeof task === 'string' ? task : task.description || '';
+
+        // تحليل المهمة
+        const analysis = this.analyzeTask(taskText, context);
+
+        // اختيار أفضل عضو
+        const bestOrgan = this.selectBestOrgan(analysis);
+
+        // تسجيل التوزيع
+        const routing = {
+            id: `route_${Date.now()}`,
+            task: taskText.substring(0, 100),
+            analysis,
+            selectedOrgan: bestOrgan,
+            alternatives: analysis.candidates.slice(1, 3),
+            timestamp: Date.now()
+        };
+
+        this.routingHistory.push(routing);
+        this.emit('taskRouted', routing);
+
+        // تحديث SharedMind
+        sharedMind.updateOrganState(bestOrgan, {
+            status: 'assigned',
+            currentAction: taskText.substring(0, 50)
+        });
+
+        console.log(`[TaskRouter] 🔀 المهمة → ${this.organs[bestOrgan].emoji} ${this.organs[bestOrgan].name}`);
+
+        return {
+            organ: bestOrgan,
+            organInfo: this.organs[bestOrgan],
+            confidence: analysis.confidence,
+            reasoning: analysis.reasoning
+        };
+    }
+
+    /**
+     * توزيع مجموعة مهام (خطة كاملة)
+     */
+    distributeAll(tasks) {
+        const distribution = [];
+        const organWorkload = new Map();
+
+        // تهيئة الأحمال
+        Object.keys(this.organs).forEach(o => organWorkload.set(o, 0));
+
+        for (const task of tasks) {
+            // تحليل مع مراعاة الحمل الحالي
+            const result = this.route(task, { workload: organWorkload });
+
+            // تحديث الحمل
+            const currentLoad = organWorkload.get(result.organ) || 0;
+            organWorkload.set(result.organ, currentLoad + 1);
+
+            distribution.push({
+                task,
+                ...result
+            });
+        }
+
+        // إحصائيات التوزيع
+        const stats = this.calculateDistributionStats(distribution, organWorkload);
+
+        return {
+            distribution,
+            stats,
+            workload: Object.fromEntries(organWorkload)
+        };
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔍 تحليل المهمة
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تحليل المهمة لتحديد نوعها
+     */
+    analyzeTask(taskText, context = {}) {
+        const lower = taskText.toLowerCase();
+        const scores = {};
+        const matches = [];
+
+        // فحص كل نوع مهمة
+        for (const [type, config] of Object.entries(this.taskTypes)) {
+            let score = 0;
+            const matchedKeywords = [];
+
+            for (const keyword of config.keywords) {
+                if (lower.includes(keyword.toLowerCase())) {
+                    score += 10;
+                    matchedKeywords.push(keyword);
+                }
+            }
+
+            if (score > 0) {
+                scores[type] = score;
+                matches.push({ type, score, keywords: matchedKeywords });
+            }
+        }
+
+        // ترتيب حسب النتيجة
+        matches.sort((a, b) => b.score - a.score);
+
+        // تحديد النوع الرئيسي
+        const primaryType = matches[0]?.type || 'quick';
+
+        // جمع المرشحين
+        const candidates = this.getCandidates(primaryType, matches, context);
+
+        // حساب الثقة
+        const confidence = this.calculateConfidence(matches);
+
+        return {
+            primaryType,
+            allTypes: matches.map(m => m.type),
+            scores,
+            candidates,
+            confidence,
+            reasoning: this.generateReasoning(taskText, primaryType, candidates[0])
+        };
+    }
+
+    /**
+     * الحصول على المرشحين لتنفيذ المهمة
+     */
+    getCandidates(primaryType, matches, context = {}) {
+        const candidates = [];
+        const typeConfig = this.taskTypes[primaryType];
+
+        if (!typeConfig) {
+            // افتراضي: كريم للمهام غير المصنفة
+            return ['karim'];
+        }
+
+        // الأعضاء الأساسيون للنوع
+        for (const organ of typeConfig.organs) {
+            const organState = sharedMind.getOrganState(organ);
+            const workload = context.workload?.get(organ) || 0;
+
+            candidates.push({
+                organ,
+                score: 100 - workload * 10,
+                reason: `متخصص في ${primaryType}`,
+                available: organState?.status === 'idle'
+            });
+        }
+
+        // إضافة بدائل من الأنواع الثانوية
+        for (const match of matches.slice(1)) {
+            const altConfig = this.taskTypes[match.type];
+            if (altConfig) {
+                for (const organ of altConfig.organs) {
+                    if (!candidates.find(c => c.organ === organ)) {
+                        candidates.push({
+                            organ,
+                            score: match.score,
+                            reason: `يمكنه التعامل مع ${match.type}`,
+                            available: sharedMind.getOrganState(organ)?.status === 'idle'
+                        });
+                    }
+                }
+            }
+        }
+
+        // ترتيب: المتاحون أولاً، ثم حسب النتيجة
+        candidates.sort((a, b) => {
+            if (a.available !== b.available) return b.available - a.available;
+            return b.score - a.score;
+        });
+
+        return candidates.map(c => c.organ);
+    }
+
+    /**
+     * اختيار أفضل عضو
+     */
+    selectBestOrgan(analysis) {
+        // التحقق من توفر المرشح الأول
+        for (const organ of analysis.candidates) {
+            const state = sharedMind.getOrganState(organ);
+            if (state && state.status === 'idle') {
+                return organ;
+            }
+        }
+
+        // إذا كل المتخصصين مشغولين، أعد الأول
+        return analysis.candidates[0] || 'karim';
+    }
+
+    /**
+     * حساب الثقة في التصنيف
+     */
+    calculateConfidence(matches) {
+        if (matches.length === 0) return 0.3;
+        if (matches.length === 1) return 0.9;
+
+        const top = matches[0].score;
+        const second = matches[1]?.score || 0;
+
+        // الفرق الكبير = ثقة عالية
+        const gap = (top - second) / top;
+        return Math.min(0.5 + gap * 0.5, 0.95);
+    }
+
+    /**
+     * توليد تبرير التوزيع
+     */
+    generateReasoning(task, type, organ) {
+        const organInfo = this.organs[organ];
+        if (!organInfo) return 'تم اختيار الوكيل الافتراضي';
+
+        return `المهمة تتعلق بـ "${type}". ${organInfo.emoji} ${organInfo.name} متخصص في ${organInfo.specialties.slice(0, 2).join(' و ')}.`;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📊 الإحصائيات
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * حساب إحصائيات التوزيع
+     */
+    calculateDistributionStats(distribution, workload) {
+        const organCounts = {};
+        let totalConfidence = 0;
+
+        distribution.forEach(d => {
+            organCounts[d.organ] = (organCounts[d.organ] || 0) + 1;
+            totalConfidence += d.confidence;
+        });
+
+        const maxLoad = Math.max(...workload.values());
+        const minLoad = Math.min(...workload.values());
+
+        return {
+            totalTasks: distribution.length,
+            avgConfidence: totalConfidence / distribution.length,
+            balance: 1 - (maxLoad - minLoad) / maxLoad, // 1 = متوازن تماماً
+            organCounts,
+            mostBusy: [...workload.entries()].find(([_, v]) => v === maxLoad)?.[0],
+            leastBusy: [...workload.entries()].find(([_, v]) => v === minLoad)?.[0]
+        };
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔧 أدوات مساعدة
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * الحصول على معلومات عضو
+     */
+    getOrganInfo(organ) {
+        return this.organs[organ] || null;
+    }
+
+    /**
+     * الحصول على كل الأعضاء
+     */
+    getAllOrgans() {
+        return { ...this.organs };
+    }
+
+    /**
+     * الحصول على الأعضاء حسب الدور
+     */
+    getOrgansByRole(role) {
+        return Object.entries(this.organs)
+            .filter(([_, info]) => info.role === role)
+            .map(([key, _]) => key);
+    }
+
+    /**
+     * الحصول على أعضاء يمكنهم تنفيذ مهمة معينة
+     */
+    getOrgansFor(taskType) {
+        const typeConfig = this.taskTypes[taskType];
+        if (!typeConfig) return [];
+        return typeConfig.organs;
+    }
+
+    /**
+     * الحصول على سجل التوزيع
+     */
+    getRoutingHistory(limit = 50) {
+        return this.routingHistory.slice(-limit);
+    }
+
+    /**
+     * التسلسل الهرمي للتنفيذ (من يعمل قبل من)
+     */
+    getExecutionOrder() {
+        return [
+            { phase: 1, organs: ['nour', 'ahmed'], name: 'الفهم والتخطيط' },
+            { phase: 2, organs: ['khalid', 'layla'], name: 'الهيكلة والتصميم' },
+            { phase: 3, organs: ['genius', 'omar', 'zainab'], name: 'البناء' },
+            { phase: 4, organs: ['yasser', 'huda'], name: 'الفحص والمراجعة' },
+            { phase: 5, organs: ['ammar'], name: 'التكامل' },
+            { phase: 6, organs: ['sami', 'karim'], name: 'اللمسات الأخيرة' }
+        ];
+    }
+
+    /**
+     * الحصول على ملخص الموزع
+     */
+    getSummary() {
+        return {
+            totalOrgans: Object.keys(this.organs).length,
+            taskTypes: Object.keys(this.taskTypes).length,
+            routingHistory: this.routingHistory.length,
+            executionOrder: this.getExecutionOrder()
+        };
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+const taskRouter = new TaskRouter();
+
+export { TaskRouter, ORGAN_DEFINITIONS, TASK_TYPES, taskRouter };
+export default taskRouter;

@@ -1,1 +1,251 @@
-const _0x326ad6=_0x2cdc;(function(_0x310a76,_0x32b7b2){const _0x5e3b02=_0x2cdc,_0x1dcfc9=_0x310a76();while(!![]){try{const _0x39c7fb=-parseInt(_0x5e3b02(0x1a5))/0x1*(parseInt(_0x5e3b02(0x258))/0x2)+parseInt(_0x5e3b02(0x220))/0x3+parseInt(_0x5e3b02(0x231))/0x4+-parseInt(_0x5e3b02(0x1ce))/0x5*(parseInt(_0x5e3b02(0x1fa))/0x6)+parseInt(_0x5e3b02(0x271))/0x7*(-parseInt(_0x5e3b02(0x1a6))/0x8)+-parseInt(_0x5e3b02(0x158))/0x9+parseInt(_0x5e3b02(0x1a9))/0xa*(parseInt(_0x5e3b02(0x155))/0xb);if(_0x39c7fb===_0x32b7b2)break;else _0x1dcfc9['push'](_0x1dcfc9['shift']());}catch(_0x3c380a){_0x1dcfc9['push'](_0x1dcfc9['shift']());}}}(_0x3bed,0xdfa82));function _0x2cdc(_0x303e6b,_0x47ee4b){_0x303e6b=_0x303e6b-0x144;const _0x3bed7d=_0x3bed();let _0x2cdceb=_0x3bed7d[_0x303e6b];if(_0x2cdc['RFJSGL']===undefined){var _0xada398=function(_0x2491a3){const _0x40a549='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3af559='',_0x263574='';for(let _0x37783d=0x0,_0x599bc8,_0x1ee247,_0x538ebf=0x0;_0x1ee247=_0x2491a3['charAt'](_0x538ebf++);~_0x1ee247&&(_0x599bc8=_0x37783d%0x4?_0x599bc8*0x40+_0x1ee247:_0x1ee247,_0x37783d++%0x4)?_0x3af559+=String['fromCharCode'](0xff&_0x599bc8>>(-0x2*_0x37783d&0x6)):0x0){_0x1ee247=_0x40a549['indexOf'](_0x1ee247);}for(let _0x295f84=0x0,_0x104f85=_0x3af559['length'];_0x295f84<_0x104f85;_0x295f84++){_0x263574+='%'+('00'+_0x3af559['charCodeAt'](_0x295f84)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x263574);};_0x2cdc['eHaoLp']=_0xada398,_0x2cdc['xQnYTZ']={},_0x2cdc['RFJSGL']=!![];}const _0x6e9de7=_0x3bed7d[0x0],_0x54d609=_0x303e6b+_0x6e9de7,_0x21b4cd=_0x2cdc['xQnYTZ'][_0x54d609];return!_0x21b4cd?(_0x2cdceb=_0x2cdc['eHaoLp'](_0x2cdceb),_0x2cdc['xQnYTZ'][_0x54d609]=_0x2cdceb):_0x2cdceb=_0x21b4cd,_0x2cdceb;}function _0x2fc3(_0x3af559,_0x263574){const _0x1b45ae=_0x2cdc;_0x3af559=_0x3af559-0x15f;const _0x37783d=_0x4125();let _0x599bc8=_0x37783d[_0x3af559];if(_0x2fc3[_0x1b45ae(0x22e)]===undefined){var _0x1ee247=function(_0x3f5f5d){const _0x185731=_0x1b45ae,_0x1cfaba=_0x185731(0x2a7)+_0x185731(0x251)+_0x185731(0x17f)+_0x185731(0x291)+'OPQRSTUVWX'+_0x185731(0x193)+_0x185731(0x164);let _0x902876='',_0x152e91='';for(let _0x28fa20=0x0,_0xee5a87,_0x1ccff6,_0x1ca66f=0x0;_0x1ccff6=_0x3f5f5d[_0x185731(0x18f)](_0x1ca66f++);~_0x1ccff6&&(_0xee5a87=_0x28fa20%0x4?_0xee5a87*0x40+_0x1ccff6:_0x1ccff6,_0x28fa20++%0x4)?_0x902876+=String[_0x185731(0x260)+'de'](0xff&_0xee5a87>>(-0x2*_0x28fa20&0x6)):0x0){_0x1ccff6=_0x1cfaba[_0x185731(0x276)](_0x1ccff6);}for(let _0x5bb460=0x0,_0x5f75e4=_0x902876['length'];_0x5bb460<_0x5f75e4;_0x5bb460++){_0x152e91+='%'+('00'+_0x902876['charCodeAt'](_0x5bb460)[_0x185731(0x147)](0x10))[_0x185731(0x190)](-0x2);}return decodeURIComponent(_0x152e91);};_0x2fc3[_0x1b45ae(0x2a4)]=_0x1ee247,_0x2fc3['aJnidY']={},_0x2fc3[_0x1b45ae(0x22e)]=!![];}const _0x538ebf=_0x37783d[0x0],_0x295f84=_0x3af559+_0x538ebf,_0x104f85=_0x2fc3[_0x1b45ae(0x184)][_0x295f84];return!_0x104f85?(_0x599bc8=_0x2fc3['aoyarA'](_0x599bc8),_0x2fc3[_0x1b45ae(0x184)][_0x295f84]=_0x599bc8):_0x599bc8=_0x104f85,_0x599bc8;}const _0xb98267=_0x2fc3;function _0x3bed(){const _0x3b483b=['yLP5vW','DgvYBwLUywW','yM9VBgvHBG','ENHQwuiZALO','qZnYwur3BJbbEa','yLzdrW','EK1mu3PZyLbctG','Cti5vej3zLv6yW','AwnKsuDRAuD0zW','qZnYthL3Cvu','lwnOyxjHy3rLCG','iIb0BYbTB25PDa','yu96Cq','DKHdtvG1AwC4','qZn2sNKYDLPdvW','tdbPzZLx','yvzPyq','x3j1BKjHy2TNCG','qJn2menODJa','AJfcrW','DKTbCq','y29TBwfUza','x3j1BLn5BMm','ovLPyq','yKHcrW','otj5Cq','DuD5vW','yLL6Cq','tfv5mKHz','rgD2shPJna','CLzPyq','yLDbCq','zMLUAxnOzwqGAq','yKPcvW','zMr6Aem','zKPbvW','ignOyxjHy3rLCG','mZq0mtm5CKjLv2DI','C3rHCNrqCM9Jzq','ExHYtejOs0D5DW','DhDmwKmYtfv6wq','qNnIv0v4CKXdmW','AwC5wwLNzKTcDW','DLnfCq','qxHTr0nnDJbeEa','rgHQuejX','DwHQthPnDLLPAa','qK1YrKmZCKHeAa','D29YA3nWywnLua','EJnQvKr3nuTPAa','DxrLicHLlMCUia','qKTQBhzb','qZjUwuf4yJbJrW','EKXSyq','nZiZmty3nKvXA2XPAq','BgvZicaGicaG4OAs','swqGoIa','qK1Tr2TMAJfcsW','yJncvW','ihvZzsbNCMvWxW','ENHUmenzoeLSyW','ALzeCq','BLD6Cq','AwnHr2LOBJbdtq','AwDMv0nOALzetq','EMnIuej3muX6zW','AwDUvKj3muHctq','Etn2mef3ovvSrW','x2vYCM9Y','neD1vW','qMD2vxOZCK8','zLPfCq','qNCXsejnCu5SrW','ExDetejoCMP6yq','B3v0Chv0lIa','EMnHm25Aq1bPzW','Edj2vef4CMj5mW','qKPTr0mYBLLbEa','ENHiuerLBLz6zW','yJbbyq','BvPLwM5KAvPUsW','AwC1sej3DtLPtG','BJb6Cq','tfPez0Xv','DJr6Cq','zJb5vW','A2XTBM9WCxjZDa','seX5vW','ndzJrW','EdnQmujlAKH5mG','ENDynwXjyNfcmG','ifvZzsbJB21Tyq','q3H2uennDuDeEa','mZjuA0PKBfm','nfbZytrqC2fPzq','yLbcCq','AKX6rW','twf4Aw11BsbSzq','CM91z2GGysb1CW','CMTZCgfJzs4','CgHYvKiYwez5mG','zNjVBunOyxjdBW','y2LHBgLZzwqGDa','q0LIuejjyJbbzW','qNCXthPNteHezW','DLP6Cq','Dtj2sennBK9bDW','EtjithPJyLbcsq','ug92ztfr','Eti5vxPntfLcEa','ExDetejoCKz5DW','AwDQthPnovL6CW','BKXdrW','4OAsigDPDa','AwnHr3uZCKHeAa','ig5HBwu9iNj1BG','q005tKnnDLPdwq','ENnHv2TZna','mZa0ndC4m3fRBwncsa','qK1emefKt0C','AKHeyq','DLPVrW','EKHcyq','Aw5KzxHpzG','ANfdDKr2qwe','ExnIwKnNDKPbDW','lY8Gsw5ZDgfSBa','zYbKAxjZicaGia','Awv3iokuGokuGa','AwHUmhL4AJb6DW','ExH2u0rJs0C0tW','qJi5u3GYBKHczW','y2vLzhmGDgHLia','EMnPnMLJALvdzW','qu05uejh','C2vKihrVB2WU','ENHUmgLjyJLPza','BMqGChjVy2vZCW','zci6icjUCg0GAq','Eu1MsKeYrfLcmW','EtnesW','AxmGCgf1C2vKlG','qJn2vxPH','Du52vxf4BJvctq','q005mNL3vW','EtjythL3ntfdyq','AwnHr2LNtfrcDW','CJjmmgLNovD6Ea','yuDPyq','B29SCYbVDMvYia','ruzhseLks0XntG','ENnIsKiYmvr5DW','qK1Xr0f4BuDczW','qJi1vKr4BuDRzW','B3vUza','rxHLy3v0Aw9Uia','CKXdrW','ExCXterNDLLPyW','zLnbCq','BxrPmg90BvPVDW','BMvqyKflEMzfCq','mvr5Cq','AwnKsuDRAuDYmG','BuDPyq','qK5UuhPNDuDezW','CYaGicaGicaG4OAs','Du12shPNtfv6wq','qxHXr0rNovzcyW','BfK4r3uZCKHdtG','yw95yxjb','AwH2wNPZyLnbEa','4PYfifbYB2nLC3mG','ywjJzgvMz2HPAG','rgC4r0rOAKH5mG','AuLlvwLH','BJbbCq','zxjYB3i6ia','AJbdwwiW','BuDevW','wez5vW','rgC5vKjMouP5DW','muHcrW','Dg9tDhjPBMC','ogORDuHJyMn5DW','ig9YigfKBwLUAq','qND2wKmYzK56Cq','qxDys2LJoeDezW','AwD2nef4CKX6yW','rez6tuXt','ENHithKZDJbbDW','BK9Pyq','q012mer4ALvdwq','BKPLnw5kCvPTtG','DLncyq','CKX6rW','y3vPAeri','mJi4nZG5sLHVEM5T','Cu1MsKeYrfLcmW','BMm6ihrYDwuPia','mtiZmZe3mtLkq3jrv2y','mvL6rW','AgvSBcbJB21Tyq','qK1Xr0rNoeD6Ea','AwHYt3PZyKPcmG','yw5KCYb3AgvYzq','EMvms2LJAq','CKXJrW','meDeyq','qND2s0f3zJb6DW','qJiXvhL3nuTdwq','Eu1MwKfJyLPbzW','odKRlZ0','ne9bC2LNwfbdmW','BuLVrW','yJbdvW','q05Tr0iZAuDemG','tfvbCq','4PQG77IpicbqCM9JzxnZ','DML0Eq','rgC4r3PntfvbEa','ihSGiMnVBw1HBG','rhDmu3PJAvnPyq','Du52vujntfv6wq','AwnHr3eYovrcDW','rgD2nerJyLbcsq','EMnItevNtdbPzW','EMC5vxPX','qK5YtejoCLPPyW','qZn2sumZCLLbDW','icHLEgL0ignVza','yuC0t0fZ','Dg9VBf9JywXSpG','teHeyq','u3rHCNrPBMCGCa','4Psa4Psaihn0zg91Dca','DJn4vW','wdvPyq','Eu12tuiZAKXPzW','Dxz3EhL6qujdra','DMHevMLNDJr6DW','Be1dvwLOALrPyW','v0DPrW','AxrZigzVCIb0Aa','yuPUAwrz','ExDetejoCM95DW','qZj2sennBK9PzW','AwC5murOyJfeyW','ENHUmgLOBJfbEa','yKLeCq','Du1Mvw9jyq','zxmGC3vJAcbHCW','igrLDIbZzxj2zq','EKXPyq','y2XLyw51Ca','y2HHCKf0','C2XPy2u','yK1bCq','qxC5vwLNmvz6zW','wvOWmtiZndu2nW','meDdrW','ALzcrW','C2HPzNq','DKHcCq','ENHQwKf4BJb6DW','C3rHDhvZ','icdIGkiGuMvHzgLU','CgXPDcbPDcbPBG','qxHYt2LNBLzcDW','zLv6yq','ywXSpG','igeGuhL0Ag9Uia','q012sKrNovLfCW','qxC1wKrNzLncyW','weXVrW','q1LImefNDuD6tG','kgDVDca','mteXndy3CvzIy1D0','mtzYre5gB1e','q01mv0rOBuDRzW','nu5Pyq','mtGYmhryrwLOra','AwnKsuDRAuDXtq','zJfcrW','BNn0ywXSigv4Ca','nuTPyq','ne9bC2LNrfL6Ea','ne9bC2LOELb6Ea','teTSrW','CuDeyq','BuPlnw10EvHXma','q01UtW','qZn2s0jzv0D5mG','AwnHr2LJyuDPyW','x2nVBw1HBMqIpG','DLv6yq','BxrQsND1oxjZzG','BMm6ihrYDwuU','rxHLy3v0zsbHia','AwDyuej3tdbPyq','AM9PBG','tgLZDgLUzYbKAq','q012wKnzAuDgCW','DNC1wNL3EKXSyW','ig91Dhb1DcbVCG','yw5K','neD5rW','AKXdvW','wfnPyq','qZjyuhKYDq','EJj2mhuZCKHeAa','AwnHr29jyq','yLbeyq','EdjUvKj3muHctq','q3H2uennDKTPAa','BxbSzxrPB24GBa','DLLPyq','DLPPyq','mti4mdu4nwTIshfvyW','B3vUzcaViefZEq','v2HLBIb0CNvLla','qxHYnq','DgfZAYbUB3qGyW','qZj2vxPMBNrYCq','yKHdrW','Au01v0jZyLLeDW','nvDcCq','CLberW','ChvZAa','CgvUzgLUz0fWCa','Axr5','yKT6Cq','C2HLBgWGy29TBq','wfnWrW','ne9JDwLOBJb5Ea','rhC0r3PNDJjPsq','sg51zZf1DMe','DLveyq','lY8GrxHLy3v0zq','rdjmmefJyKPcmG','v1zeyq','AwHQterOALb6Ea','qJnPr0nOALz6mW','AxrOifj1BKfZEq','zci6icjWExrOBW','qMD1r3KYovvezW','ENHPvhL4yLDdtq','ovvSrW','Edj2wunnovK','ELLItuf3weXdwq','qJnQta','ytHSvW','sfrcvW','CxC1nwLOBK96DW','CuD5Cq','AwnKsuDRAuD2zW','qwD1r3KYovrcDW','B3v0Chv0','s0LPyq','ExHYtenjna','Bg9UzY1YDw5UAq','lY8GuNvUigeGDa','mtHrsKvfA3m'];_0x3bed=function(){return _0x3b483b;};return _0x3bed();}(function(_0x46c1a0,_0x5b8ed3){const _0x316df4=_0x2cdc,_0x41518a=_0x2fc3,_0x4b095e=_0x46c1a0();while(!![]){try{const _0x410df7=-parseInt(_0x41518a(0x21f))/0x1+parseInt(_0x41518a(0x1da))/0x2*(parseInt(_0x41518a(0x21d))/0x3)+-parseInt(_0x41518a(0x1bf))/0x4+-parseInt(_0x41518a(0x1d3))/0x5*(-parseInt(_0x41518a(0x168))/0x6)+-parseInt(_0x41518a(0x180))/0x7+-parseInt(_0x41518a(0x1d8))/0x8+parseInt(_0x41518a(0x19a))/0x9;if(_0x410df7===_0x5b8ed3)break;else _0x4b095e[_0x316df4(0x1d8)](_0x4b095e[_0x316df4(0x196)]());}catch(_0x33f28d){_0x4b095e['push'](_0x4b095e[_0x316df4(0x196)]());}}}(_0x4125,0x6a0f5));import{BaseTool}from'../BaseTool.js';function _0x4125(){const _0x2e20f4=_0x2cdc,_0x5b7576=[_0x2e20f4(0x2a2)+'bPBG','Dg8GC21HBg'+'XLCG',_0x2e20f4(0x186)+'LUCW',_0x2e20f4(0x218),'B25SEsbHzN'+_0x2e20f4(0x297),_0x2e20f4(0x1f4)+_0x2e20f4(0x19d),_0x2e20f4(0x28a)+'m','rMfPBgvKih'+_0x2e20f4(0x219),_0x2e20f4(0x22c)+'bYBW',_0x2e20f4(0x249)+'u',_0x2e20f4(0x265)+_0x2e20f4(0x1a8),_0x2e20f4(0x241),'igrLDgvJDc'+_0x2e20f4(0x21c),_0x2e20f4(0x28a)+_0x2e20f4(0x166),'ywqU',_0x2e20f4(0x1b4)+_0x2e20f4(0x1f0),_0x2e20f4(0x1ff)+_0x2e20f4(0x230),_0x2e20f4(0x1d5)+_0x2e20f4(0x1c2),'C3rHDhvZ','ic8GBgLUDc'+_0x2e20f4(0x20b),_0x2e20f4(0x286)+'vUza',_0x2e20f4(0x29d)+_0x2e20f4(0x20a),_0x2e20f4(0x23c)+_0x2e20f4(0x179),_0x2e20f4(0x23b)+'fSia','C3rYyxrPDM'+_0x2e20f4(0x215),'ignHBIbYDw'+_0x2e20f4(0x253),_0x2e20f4(0x203)+_0x2e20f4(0x24e),'yxrO',_0x2e20f4(0x2a5)+'n0xW',_0x2e20f4(0x161)+_0x2e20f4(0x17d),_0x2e20f4(0x29f)+'HLia','zxjHDgLVBN'+_0x2e20f4(0x29e),_0x2e20f4(0x293)+_0x2e20f4(0x1ab),'odu2ndDJsL'+_0x2e20f4(0x21d),_0x2e20f4(0x1f1)+_0x2e20f4(0x1c4),_0x2e20f4(0x1b2)+_0x2e20f4(0x267),_0x2e20f4(0x1a3)+_0x2e20f4(0x152),_0x2e20f4(0x1c6)+'vZ',_0x2e20f4(0x283)+_0x2e20f4(0x1e4),_0x2e20f4(0x262)+'uGyG',_0x2e20f4(0x225)+_0x2e20f4(0x169),'y29TCgXLDg'+'vK',_0x2e20f4(0x1bf)+_0x2e20f4(0x1db),_0x2e20f4(0x23a)+_0x2e20f4(0x197),_0x2e20f4(0x1de)+_0x2e20f4(0x2ac),_0x2e20f4(0x187)+_0x2e20f4(0x213),'4Psa4Psaih'+'n0zgvYCIa',_0x2e20f4(0x1e3)+'1Tyq',_0x2e20f4(0x255)+_0x2e20f4(0x1c4),_0x2e20f4(0x2a3)+_0x2e20f4(0x1f2),_0x2e20f4(0x15e),_0x2e20f4(0x172)+'nVza','B2jQzwn0',_0x2e20f4(0x289),'ihvZzsb2Aw'+_0x2e20f4(0x17c),'vgHLigz1Bg'+'WGCW','B21Tyw5KCY'+_0x2e20f4(0x207),'zxHLy3v0zq','ihnLCNzLCN'+_0x2e20f4(0x2ad),_0x2e20f4(0x15c)+_0x2e20f4(0x29c),'ihbVC3nPyM'+_0x2e20f4(0x1a2),_0x2e20f4(0x28c),_0x2e20f4(0x174)+_0x2e20f4(0x177),_0x2e20f4(0x192)+_0x2e20f4(0x274),_0x2e20f4(0x22a)+_0x2e20f4(0x1cd),_0x2e20f4(0x1be)+_0x2e20f4(0x1ef),'CxvPCMvZih'+_0x2e20f4(0x264),_0x2e20f4(0x1b8)+'a',_0x2e20f4(0x23e),_0x2e20f4(0x27c)+'q','ihSGiMnVBw'+'1HBG','zsbIywnRz3'+_0x2e20f4(0x238),_0x2e20f4(0x24c)+_0x2e20f4(0x20e),_0x2e20f4(0x180)+'n1Da',_0x2e20f4(0x1ae)+'bFC2vH',_0x2e20f4(0x171)+'bMAq',_0x2e20f4(0x1c5),_0x2e20f4(0x272),'ihn0zxbZlG',_0x2e20f4(0x173),_0x2e20f4(0x228),_0x2e20f4(0x229)+_0x2e20f4(0x239),_0x2e20f4(0x170)+_0x2e20f4(0x19d),_0x2e20f4(0x26a)+_0x2e20f4(0x1c8),_0x2e20f4(0x15b)+_0x2e20f4(0x252),'ignOyxjZks'+_0x2e20f4(0x240),_0x2e20f4(0x23d)+'qGAq',_0x2e20f4(0x14e)+_0x2e20f4(0x1eb),'Fsa8l3rVB2'+_0x2e20f4(0x144),_0x2e20f4(0x246)+'fYzq',_0x2e20f4(0x1d3),_0x2e20f4(0x29a)+'zgBNn2CG',_0x2e20f4(0x281),_0x2e20f4(0x1ee),'l3nLzwqUCh'+_0x2e20f4(0x1f6),'ihrYDwuGFs'+_0x2e20f4(0x1ef),_0x2e20f4(0x168)+_0x2e20f4(0x250),_0x2e20f4(0x280)+_0x2e20f4(0x160),_0x2e20f4(0x263)+_0x2e20f4(0x226),_0x2e20f4(0x278)+_0x2e20f4(0x299),_0x2e20f4(0x2a8)+'SGCa',_0x2e20f4(0x266)+_0x2e20f4(0x24a),_0x2e20f4(0x227)+'jUzq','icHZEw5JAh'+_0x2e20f4(0x195),_0x2e20f4(0x1b5)+'aG4OAs',_0x2e20f4(0x1ea)+_0x2e20f4(0x214),_0x2e20f4(0x247)+_0x2e20f4(0x1d7),'CIbHChbYB3'+_0x2e20f4(0x275),_0x2e20f4(0x270),_0x2e20f4(0x156)+_0x2e20f4(0x1b7),'kgv4AxqGy2'+'9Kzq','swrLywWGzM'+_0x2e20f4(0x212),_0x2e20f4(0x204),_0x2e20f4(0x22f),_0x2e20f4(0x19c)+'1HBG',_0x2e20f4(0x1f3)+'v4DcbZ','lcb5yxjUlc'+_0x2e20f4(0x21a),'mJa3otq1md'+'bRrNHcs3u',_0x2e20f4(0x259)+_0x2e20f4(0x208),_0x2e20f4(0x237)+'aIBa',_0x2e20f4(0x163)+_0x2e20f4(0x152),'ihrOzsb1C2'+_0x2e20f4(0x1cc),_0x2e20f4(0x292)+'5Kia','CcdIGkyPlG',_0x2e20f4(0x223)+'bYzq','vxnLignVBw'+_0x2e20f4(0x146),_0x2e20f4(0x17e)+_0x2e20f4(0x24f),_0x2e20f4(0x202)+'bYzq',_0x2e20f4(0x298)+'DJBW',_0x2e20f4(0x1ec),_0x2e20f4(0x1af)+_0x2e20f4(0x14d),_0x2e20f4(0x28e)+_0x2e20f4(0x273),_0x2e20f4(0x148)+'nRz3jVDq','icaGihjLDh'+'vYBG',_0x2e20f4(0x254)+'TNCG',_0x2e20f4(0x1bb),_0x2e20f4(0x162)+_0x2e20f4(0x216),'Aw9UCYaGic'+_0x2e20f4(0x28f),'B3vZkqO',_0x2e20f4(0x1c7),_0x2e20f4(0x244),_0x2e20f4(0x28b),'ienVBNrPBN'+'vLia',_0x2e20f4(0x257)+_0x2e20f4(0x26b),_0x2e20f4(0x269)+_0x2e20f4(0x2aa),_0x2e20f4(0x209),_0x2e20f4(0x198)+'50ia',_0x2e20f4(0x18a),'AgvYCY4',_0x2e20f4(0x16e),_0x2e20f4(0x165)+'rFzgLY',_0x2e20f4(0x1f7),_0x2e20f4(0x150)+'bHia',_0x2e20f4(0x27e)+'W+',_0x2e20f4(0x24b)+_0x2e20f4(0x1e0),_0x2e20f4(0x20d),_0x2e20f4(0x222)+_0x2e20f4(0x1ad),'ChjVDMfS',_0x2e20f4(0x224)+_0x2e20f4(0x1b1),_0x2e20f4(0x188)+_0x2e20f4(0x15f),_0x2e20f4(0x201)+_0x2e20f4(0x24d),_0x2e20f4(0x1a7)+_0x2e20f4(0x1d6),_0x2e20f4(0x2a1)+_0x2e20f4(0x191),'C3rHCNqGyM'+_0x2e20f4(0x21e),'icdIGkiGu3'+_0x2e20f4(0x217),_0x2e20f4(0x181)+_0x2e20f4(0x159),_0x2e20f4(0x1c9)+'qIpG',_0x2e20f4(0x1e5)+_0x2e20f4(0x18d),_0x2e20f4(0x16f)+_0x2e20f4(0x189),_0x2e20f4(0x294)+_0x2e20f4(0x153),_0x2e20f4(0x25f)+'fSBa',_0x2e20f4(0x234)+_0x2e20f4(0x242),_0x2e20f4(0x16c)+_0x2e20f4(0x14f),_0x2e20f4(0x1b3),'mJu2ndm1vg'+'nLDvfn','DxrWDxqGCh'+'jLDG','BcbMBg93ig'+_0x2e20f4(0x25b),_0x2e20f4(0x1e9)+_0x2e20f4(0x1e1),_0x2e20f4(0x280)+_0x2e20f4(0x194),_0x2e20f4(0x151)+_0x2e20f4(0x277),_0x2e20f4(0x14c)+_0x2e20f4(0x25a),_0x2e20f4(0x29b),_0x2e20f4(0x26d)+_0x2e20f4(0x1cd),'zwfYy2GGic'+_0x2e20f4(0x28f),_0x2e20f4(0x145)+_0x2e20f4(0x1dd),_0x2e20f4(0x1e6)+_0x2e20f4(0x1c3),_0x2e20f4(0x1fe),_0x2e20f4(0x2a9),_0x2e20f4(0x268)+'mU',_0x2e20f4(0x287),_0x2e20f4(0x175)+'5N',_0x2e20f4(0x248)+_0x2e20f4(0x167),_0x2e20f4(0x1df)+_0x2e20f4(0x182),_0x2e20f4(0x1a1)+_0x2e20f4(0x1fb),_0x2e20f4(0x1ca)+_0x2e20f4(0x1d4),'CYaTBgeGC3'+'jJlW',_0x2e20f4(0x1a0)+_0x2e20f4(0x21c),'C3rYAw5N','y29TBwfUza','ChvZAa','icaGueLeic'+'aGia',_0x2e20f4(0x1aa)+'fJA2DY',_0x2e20f4(0x202)+'bLEa','ChjVAMvJDc'+_0x2e20f4(0x235),'zf9ZDgf0Dx'+_0x2e20f4(0x2ad),_0x2e20f4(0x26f)+_0x2e20f4(0x200),_0x2e20f4(0x1d1),_0x2e20f4(0x14a),_0x2e20f4(0x185)+'1L',_0x2e20f4(0x14b)+'vZDa',_0x2e20f4(0x243),_0x2e20f4(0x1ed)+_0x2e20f4(0x28f),_0x2e20f4(0x27d)+_0x2e20f4(0x154),_0x2e20f4(0x28d)+_0x2e20f4(0x20f),'y29TBwfUze'+_0x2e20f4(0x1b0)];return _0x4125=function(){return _0x5b7576;},_0x4125();}import{executeOrApproveCommand}from'../../routes/stream-tools.js';import{processManager}from'../ProcessManager.js';const MAX_COMMAND_LENGTH=0x1f40,ASYNC_BOOT_WAIT_MS=0x3e8,ASYNC_INITIAL_CHARS=0x1f4;export class TerminalTool extends BaseTool{constructor(){const _0x43ceb5=_0x2cdc,_0x5261e5=_0x2fc3;super({'name':'run_comman'+'d','description':[_0x43ceb5(0x1ba)+_0x5261e5(0x19d)+_0x5261e5(0x17b)+_0x5261e5(0x21a)+_0x5261e5(0x1f0)+_0x43ceb5(0x25e),'',_0x5261e5(0x16e)+_0x5261e5(0x164),_0x5261e5(0x1c9)+_0x5261e5(0x1ce)+_0x5261e5(0x1f9)+_0x43ceb5(0x183)+_0x5261e5(0x19f)+_0x5261e5(0x1d1)+_0x43ceb5(0x1c1),_0x5261e5(0x1aa)+_0x5261e5(0x220)+_0x5261e5(0x229)+_0x5261e5(0x22f)+'e.',_0x5261e5(0x1ee)+_0x43ceb5(0x1cf)+_0x5261e5(0x1d0)+_0x43ceb5(0x157)+_0x5261e5(0x228)+_0x5261e5(0x201),_0x5261e5(0x1fa)+_0x5261e5(0x1c1)+_0x5261e5(0x1bd)+_0x5261e5(0x1fb)+_0x43ceb5(0x256)+_0x5261e5(0x165)+'to',_0x5261e5(0x227)+_0x43ceb5(0x1c0)+_0x5261e5(0x208)+_0x43ceb5(0x1cb)+_0x5261e5(0x1bc),'',_0x5261e5(0x226)+_0x5261e5(0x20c)+_0x43ceb5(0x149)+_0x5261e5(0x214)+_0x5261e5(0x234)+_0x5261e5(0x1ca)+',',_0x5261e5(0x20b)+_0x5261e5(0x17e)+'\x20routed\x20th'+_0x43ceb5(0x25d)+_0x5261e5(0x18e)+_0x5261e5(0x1d5)+_0x5261e5(0x182),_0x5261e5(0x17c),'',_0x5261e5(0x176)+_0x43ceb5(0x261)+_0x43ceb5(0x290)+_0x43ceb5(0x1dc)+_0x43ceb5(0x15d)+_0x5261e5(0x161),_0x43ceb5(0x19a)+_0x5261e5(0x1f8)+_0x5261e5(0x1a7)+'e',_0x5261e5(0x216)+_0x43ceb5(0x27a)+_0x5261e5(0x1bb),_0x5261e5(0x198)+_0x5261e5(0x1dc)+_0x5261e5(0x16f)+_0x5261e5(0x1d2),_0x5261e5(0x211)+_0x5261e5(0x21b)+_0x43ceb5(0x26c)][_0x5261e5(0x181)]('\x0a'),'category':_0x43ceb5(0x1fc),'whenToUse':[_0x5261e5(0x1cd)+_0x5261e5(0x1f6)+_0x5261e5(0x20f)+_0x5261e5(0x1e6)+_0x5261e5(0x1c6)+_0x5261e5(0x199)+_0x5261e5(0x1a0),_0x43ceb5(0x17a)+_0x5261e5(0x1b7)+_0x5261e5(0x210)+_0x5261e5(0x15f)+_0x43ceb5(0x1e7)+_0x43ceb5(0x1b9),_0x5261e5(0x21e)+_0x43ceb5(0x1d2)+'overed\x20by\x20'+_0x5261e5(0x188)+_0x43ceb5(0x282)][_0x5261e5(0x181)]('\x0a'),'whenNotToUse':[_0x5261e5(0x1c7)+_0x5261e5(0x1d6)+_0x43ceb5(0x2a0)+_0x5261e5(0x232)+_0x5261e5(0x1c5)+_0x5261e5(0x20a),_0x43ceb5(0x1bd)+_0x5261e5(0x1e9)+_0x5261e5(0x163)+_0x5261e5(0x218)+'dir\x20instea'+'d.',_0x5261e5(0x206)+_0x5261e5(0x170)+_0x43ceb5(0x232)+_0x43ceb5(0x236)+_0x5261e5(0x1fe)+_0x5261e5(0x1ff),_0x5261e5(0x1a8)+_0x5261e5(0x1ae)+_0x5261e5(0x18d)+'\x20use\x20the\x20g'+_0x5261e5(0x1fc)+_0x5261e5(0x195)][_0x43ceb5(0x1bc)]('\x0a'),'mutatesWorkspace':!![],'requiresApproval':_0x5261e5(0x226)+_0x5261e5(0x20c)+_0x5261e5(0x224)+_0x5261e5(0x214)+_0x5261e5(0x1ad)+_0x5261e5(0x1b4)+_0x5261e5(0x213)+_0x5261e5(0x1a3)+_0x5261e5(0x169),'parameters':{'type':_0x5261e5(0x230),'required':[_0x43ceb5(0x210)],'properties':{'command':{'type':_0x5261e5(0x1ea),'description':_0x5261e5(0x233)+_0x43ceb5(0x15a)+_0x5261e5(0x179)+_0x43ceb5(0x22d)+_0x5261e5(0x20d)+_0x5261e5(0x1ba)+('\x22python3\x20-'+_0x5261e5(0x1c3)+_0x5261e5(0x19c)+_0x5261e5(0x1e8)+_0x5261e5(0x1e0))+(_0x43ceb5(0x25c)+_0x5261e5(0x172)+MAX_COMMAND_LENGTH+(_0x43ceb5(0x21f)+'s.'))},'RunAsync':{'type':_0x43ceb5(0x1fd),'description':_0x43ceb5(0x1d0)+_0x5261e5(0x160)+_0x5261e5(0x21c)+_0x5261e5(0x18a)+_0x5261e5(0x16c)+'nd\x20and\x20a\x20'+('commandId\x20'+_0x5261e5(0x18b)+_0x5261e5(0x212)+_0x5261e5(0x22c)+_0x5261e5(0x22b)+_0x5261e5(0x165))+(_0x5261e5(0x189)+_0x5261e5(0x1f2)+_0x5261e5(0x1cc)+_0x43ceb5(0x245))+(_0x5261e5(0x194)+_0x43ceb5(0x1f8)+'ng\x20process'+_0x43ceb5(0x18b)+_0x43ceb5(0x18c)+_0x5261e5(0x185)+_0x5261e5(0x1b9))}}},'examples':[_0x43ceb5(0x279)+'\x20a\x20package'+_0x5261e5(0x18c)+_0x5261e5(0x1af)+(_0x5261e5(0x1cf)+_0x5261e5(0x16d)+'_command\x22>'+_0x43ceb5(0x16d)+_0x43ceb5(0x285)+_0x43ceb5(0x1ac)+_0x5261e5(0x166)+_0x43ceb5(0x178)),_0x5261e5(0x22d)+_0x43ceb5(0x18c)+_0x5261e5(0x223)+'ackground\x0a'+(_0x5261e5(0x1cf)+_0x5261e5(0x16d)+_0x43ceb5(0x1b6)+_0x5261e5(0x16b)+_0x5261e5(0x1d7)+_0x5261e5(0x1e5)+_0x5261e5(0x209)+_0x5261e5(0x184)+_0x5261e5(0x1dd)),_0x43ceb5(0x1f9)+_0x5261e5(0x1c4)+(_0x5261e5(0x1cf)+_0x43ceb5(0x26e)+_0x5261e5(0x1cb)+_0x5261e5(0x16b)+_0x5261e5(0x186)+_0x5261e5(0x222)+_0x5261e5(0x1be)),_0x43ceb5(0x1e2)+_0x43ceb5(0x19f)+_0x5261e5(0x196)+(_0x5261e5(0x1cf)+_0x5261e5(0x16d)+_0x5261e5(0x1cb)+_0x5261e5(0x16b)+_0x43ceb5(0x1e8)+_0x5261e5(0x1e4)+_0x5261e5(0x183)+_0x5261e5(0x17d)+_0x43ceb5(0x19e))]});}async[_0xb98267(0x235)](_0x367827,_0x5c8f4b){const _0x587f8c=_0x2cdc,_0x495b45=_0xb98267,_0x22ac51=(_0x367827[_0x587f8c(0x210)]??'')[_0x495b45(0x175)]();if(!_0x22ac51)return this[_0x495b45(0x1a6)](_0x495b45(0x1a1)+_0x495b45(0x1e7)+_0x495b45(0x1a5)+_0x495b45(0x1f7));if(_0x22ac51[_0x495b45(0x207)]>MAX_COMMAND_LENGTH)return this[_0x587f8c(0x23f)](_0x495b45(0x1ef)+_0x587f8c(0x27f)+MAX_COMMAND_LENGTH+(_0x587f8c(0x205)+_0x495b45(0x1ac))+(_0x587f8c(0x1a4)+_0x22ac51[_0x495b45(0x207)]+(_0x495b45(0x17a)+_0x587f8c(0x19b)+_0x495b45(0x1fd)+_0x495b45(0x173))));return _0x367827[_0x495b45(0x202)]?this[_0x495b45(0x1ab)+_0x495b45(0x231)](_0x22ac51,_0x5c8f4b):this['_runSync'](_0x22ac51,_0x5c8f4b);}async[_0x326ad6(0x20c)+_0x326ad6(0x295)](_0x56519e,_0x42a78f){const _0x209c0a=_0x326ad6,_0x30af1d=_0xb98267,_0x379220=_0x42a78f[_0x209c0a(0x22b)+_0x30af1d(0x217)]||process[_0x30af1d(0x1e2)]();let _0x223779,_0x29faa8;try{({id:_0x29faa8,pid:_0x223779}=processManager[_0x209c0a(0x221)+'ss'](_0x56519e,_0x379220));}catch(_0x2d92ef){return this[_0x30af1d(0x1a6)](_0x30af1d(0x203)+_0x30af1d(0x1c8)+_0x30af1d(0x204)+'cess:\x20'+_0x2d92ef[_0x30af1d(0x1f4)]);}await new Promise(_0x484a20=>setTimeout(_0x484a20,ASYNC_BOOT_WAIT_MS));const _0x4f70a2=processManager[_0x30af1d(0x221)](_0x29faa8,ASYNC_INITIAL_CHARS*0xa);this[_0x30af1d(0x18f)+_0x209c0a(0x1da)](_0x42a78f,_0x30af1d(0x192)+':\x20'+_0x56519e[_0x30af1d(0x1e3)](0x0,0x32));const _0x416fbc=[_0x30af1d(0x1a9)+_0x209c0a(0x284)+_0x30af1d(0x16a),'\x20\x20\x20command'+_0x209c0a(0x233)+_0x29faa8,_0x30af1d(0x1ed)+_0x30af1d(0x1b0)+_0x223779,_0x30af1d(0x177)+_0x30af1d(0x1b0)+_0x56519e,_0x30af1d(0x1db)+_0x30af1d(0x1b0)+_0x4f70a2[_0x209c0a(0x199)]];if(_0x4f70a2[_0x30af1d(0x20e)]===_0x30af1d(0x174)){const _0x5e03c7=_0x4f70a2[_0x30af1d(0x205)]===0x0;_0x416fbc[_0x30af1d(0x1ec)](''),_0x416fbc[_0x30af1d(0x1ec)](_0x5e03c7?_0x209c0a(0x2a6)+_0x209c0a(0x21b)+_0x30af1d(0x187)+_0x209c0a(0x176)+_0x30af1d(0x191):_0x209c0a(0x16a)+_0x30af1d(0x1d9)+_0x30af1d(0x219)+_0x30af1d(0x193)+':\x20'+_0x4f70a2[_0x30af1d(0x205)]+').');if(_0x4f70a2[_0x30af1d(0x1c0)])_0x416fbc[_0x209c0a(0x1d8)]('',_0x209c0a(0x17b)+'──',_0x4f70a2[_0x30af1d(0x1c0)]);if(_0x4f70a2[_0x30af1d(0x1df)])_0x416fbc[_0x30af1d(0x1ec)]('',_0x30af1d(0x22a)+'──',_0x4f70a2[_0x30af1d(0x1df)]);return processManager[_0x209c0a(0x18e)](),{'success':_0x5e03c7,'commandId':_0x29faa8,'output':_0x416fbc[_0x30af1d(0x181)]('\x0a')};}return _0x416fbc[_0x30af1d(0x1ec)](''),_0x416fbc[_0x30af1d(0x1ec)](_0x30af1d(0x1a2)+_0x30af1d(0x1f1)+_0x30af1d(0x197)+_0x30af1d(0x22e)+_0x29faa8+(_0x209c0a(0x206)+_0x30af1d(0x1de)+'s.')),_0x4f70a2[_0x209c0a(0x1f5)]?.[_0x30af1d(0x175)]()&&(_0x416fbc[_0x30af1d(0x1ec)]('',_0x30af1d(0x19b)+_0x30af1d(0x1d4)+_0x209c0a(0x27b)),_0x416fbc[_0x209c0a(0x1d8)](_0x4f70a2[_0x30af1d(0x1c0)][_0x30af1d(0x171)](0x0,ASYNC_INITIAL_CHARS))),processManager[_0x30af1d(0x162)](),{'success':!![],'commandId':_0x29faa8,'output':_0x416fbc[_0x209c0a(0x1bc)]('\x0a')};}async[_0x326ad6(0x211)](_0x213ae6,_0x4cecab){const _0x277516=_0x326ad6,_0x2940a0=_0xb98267;let _0x4142ec;try{_0x4142ec=await executeOrApproveCommand(_0x213ae6,_0x4cecab);}catch(_0x4e7b95){return this[_0x2940a0(0x1a6)](_0x277516(0x296)+_0x277516(0x2ab)+_0x4e7b95[_0x2940a0(0x1f4)]);}if(_0x4142ec?.[_0x277516(0x1d9)+_0x2940a0(0x1b2)])return{'success':!![],'status':'pending_ap'+_0x2940a0(0x1c2),'pendingApproval':!![],'message':_0x2940a0(0x1a4)+_0x2940a0(0x167)+_0x2940a0(0x190)+_0x2940a0(0x178)+_0x2940a0(0x215)+'\x20\x20'+_0x213ae6+'\x0a\x0a'+(_0x277516(0x296)+_0x277516(0x288)+_0x2940a0(0x1b3)+_0x2940a0(0x200)+_0x2940a0(0x19e)+_0x2940a0(0x1e1))};return this['_emitActiv'+_0x2940a0(0x1f3)](_0x4cecab,_0x2940a0(0x1b8)+_0x213ae6[_0x2940a0(0x1e3)](0x0,0x32)),{'success':_0x4142ec[_0x2940a0(0x1b6)],'status':_0x2940a0(0x225),'command':_0x4142ec[_0x2940a0(0x1eb)],'output':_0x4142ec[_0x2940a0(0x1c0)]};}[_0xb98267(0x18f)+_0x326ad6(0x1da)](_0x18d145,_0x211221){const _0x327f1f=_0x326ad6,_0x1cffee=_0xb98267;try{_0x18d145[_0x1cffee(0x17f)]?.({'type':_0x1cffee(0x1b5)+_0x327f1f(0x16b),'agentId':_0x18d145[_0x1cffee(0x1b1)],'agentName':_0x18d145[_0x1cffee(0x1f5)],'label':_0x211221});}catch{}}[_0xb98267(0x1a6)](_0x3e08d0){return{'success':![],'output':_0x3e08d0};}}
+// server/tools/implementations/TerminalTool.js
+// ═══════════════════════════════════════════════════════════════════
+// 💻 TERMINAL TOOL — Execute shell commands in the workspace
+// Supports synchronous execution, background/async processes,
+// and user-approval flow for unsafe or destructive commands.
+// ═══════════════════════════════════════════════════════════════════
+
+import { BaseTool } from '../BaseTool.js';
+import { executeOrApproveCommand } from '../../routes/stream-tools.js';
+import { processManager } from '../ProcessManager.js';
+
+// ─── Constants ───────────────────────────────────────────────────────────────
+
+const MAX_COMMAND_LENGTH = 8_000;
+const ASYNC_BOOT_WAIT_MS = 1_000;   // time to detect immediate failures
+const ASYNC_INITIAL_CHARS = 500;     // chars of early output to preview
+
+// ─── Tool Definition ─────────────────────────────────────────────────────────
+
+export class TerminalTool extends BaseTool {
+    constructor() {
+        super({
+            name: 'run_command',
+
+            description: [
+                'Execute a bash shell command inside the project workspace.',
+                '',
+                'Two execution modes:',
+                '  • Synchronous (default) — waits for the command to finish and',
+                '    returns the full output and exit code.',
+                '  • Background / Async (RunAsync: true) — starts the command',
+                '    immediately and returns a commandId. Use command_status to',
+                '    stream output or detect completion later.',
+                '',
+                'Unsafe, destructive, or administrative commands (e.g. rm -rf,',
+                'sudo, chmod 777) are routed through a user-approval flow before',
+                'execution.',
+                '',
+                'Prefer specialised tools over shell commands where possible:',
+                '  • Reading files   → view_file',
+                '  • Listing dirs    → list_dir',
+                '  • Text search     → grep_search',
+                '  • Git operations  → git',
+            ].join('\n'),
+
+            category: 'terminal',
+
+            whenToUse: [
+                'Running build / test / lint / install scripts (npm, yarn, pip …).',
+                'Starting persistent background servers with RunAsync: true.',
+                'Any shell task not covered by a specialised tool.',
+            ].join('\n'),
+
+            whenNotToUse: [
+                'Reading file contents        → use view_file instead.',
+                'Listing directory contents   → use list_dir instead.',
+                'Searching text in files      → use grep_search instead.',
+                'Git operations               → use the git tool instead.',
+            ].join('\n'),
+
+            mutatesWorkspace: true,
+            requiresApproval: 'Unsafe, destructive, or administrative commands require user approval before execution.',
+
+            parameters: {
+                type: 'object',
+                required: ['command'],
+                properties: {
+                    command: {
+                        type: 'string',
+                        description:
+                            'The full shell command to execute (e.g. "npm run build", ' +
+                            '"python3 -m pytest tests/", "ls -la src/"). ' +
+                            `Maximum length: ${MAX_COMMAND_LENGTH} characters.`,
+                    },
+                    RunAsync: {
+                        type: 'boolean',
+                        description:
+                            'When true, the command is launched in the background and a ' +
+                            'commandId is returned immediately. Poll with command_status ' +
+                            'to track progress or retrieve output. ' +
+                            'Ideal for long-running processes such as dev servers or watchers.',
+                    },
+                },
+            },
+
+            examples: [
+                '// Install a package (synchronous)\n' +
+                '<tool_call name="run_command"> { "command": "npm install express" } </tool_call>',
+
+                '// Start a dev server in the background\n' +
+                '<tool_call name="run_command"> { "command": "npm run dev", "RunAsync": true } </tool_call>',
+
+                '// Run a test suite\n' +
+                '<tool_call name="run_command"> { "command": "npm test" } </tool_call>',
+
+                '// Execute a Python script\n' +
+                '<tool_call name="run_command"> { "command": "python3 scripts/seed.py" } </tool_call>',
+            ],
+        });
+    }
+
+    // ─── Execute ─────────────────────────────────────────────────────────────
+
+    async execute(params, context) {
+
+        // ── Input validation ────────────────────────────────────────────────
+
+        const command = (params.command ?? '').trim();
+
+        if (!command) {
+            return this._error("Missing required parameter 'command'.");
+        }
+
+        if (command.length > MAX_COMMAND_LENGTH) {
+            return this._error(
+                `Command exceeds the ${MAX_COMMAND_LENGTH}-character limit ` +
+                `(got ${command.length} chars). Split it into smaller steps.`
+            );
+        }
+
+        // ── Route to correct execution mode ─────────────────────────────────
+
+        return params.RunAsync
+            ? this._runBackground(command, context)
+            : this._runSync(command, context);
+    }
+
+    // ─── Background / Async execution ────────────────────────────────────────
+
+    async _runBackground(command, context) {
+        const cwd = context.workspacePath || process.cwd();
+
+        // Start the background process
+        let pid, id;
+        try {
+            ({ id, pid } = processManager.startProcess(command, cwd));
+        } catch (err) {
+            return this._error(`Failed to start background process: ${err.message}`);
+        }
+
+        // Brief pause to catch commands that fail immediately (bad binary, syntax error …)
+        await new Promise(resolve => setTimeout(resolve, ASYNC_BOOT_WAIT_MS));
+
+        const status = processManager.getStatus(id, ASYNC_INITIAL_CHARS * 10);
+
+        // Notify the UI
+        this._emitActivity(context, `Background: ${command.substring(0, 50)}`);
+
+        // Build a clear, structured response
+        const lines = [
+            '🔄 Background process started',
+            `   commandId : ${id}`,
+            `   PID       : ${pid}`,
+            `   Command   : ${command}`,
+            `   Status    : ${status.status}`,
+        ];
+
+        // Handle the case where the process died before we even polled it
+        if (status.status === 'done') {
+            const succeeded = status.exitCode === 0;
+            lines.push('');
+            lines.push(
+                succeeded
+                    ? `✅ Process finished immediately (exit code 0).`
+                    : `⚠️  Process exited immediately (exit code: ${status.exitCode}).`
+            );
+            if (status.output) lines.push('', '── stdout ──', status.output);
+            if (status.errors) lines.push('', '── stderr ──', status.errors);
+
+            processManager.cleanup();
+            return {
+                success: succeeded,
+                commandId: id,
+                output: lines.join('\n'),
+            };
+        }
+
+        // Still running — show any early output as a preview
+        lines.push('');
+        lines.push(`Use command_status with commandId "${id}" to monitor progress.`);
+        if (status.output?.trim()) {
+            lines.push('', '── Early output preview ──');
+            lines.push(status.output.slice(0, ASYNC_INITIAL_CHARS));
+        }
+
+        processManager.cleanup();
+        return {
+            success: true,
+            commandId: id,
+            output: lines.join('\n'),
+        };
+    }
+
+    // ─── Synchronous execution ───────────────────────────────────────────────
+
+    async _runSync(command, context) {
+        let result;
+
+        try {
+            result = await executeOrApproveCommand(command, context);
+        } catch (err) {
+            return this._error(`Execution error: ${err.message}`);
+        }
+
+        // Approval pending — the user must confirm before anything runs
+        if (result?.pendingApproval) {
+            return {
+                success: true,
+                status: 'pending_approval',
+                pendingApproval: true,
+                message:
+                    `Command requires user approval before it can run:\n  ${command}\n\n` +
+                    `Execution is paused. Continue only after the user confirms.`,
+            };
+        }
+
+        this._emitActivity(context, `Ran: ${command.substring(0, 50)}`);
+
+        return {
+            success: result.success,
+            status: 'completed',
+            command: result.command,
+            output: result.output,
+        };
+    }
+
+    // ─── Helpers ─────────────────────────────────────────────────────────────
+
+    /**
+     * Emit a lightweight activity event to the UI (best-effort — never throws).
+     */
+    _emitActivity(context, label) {
+        try {
+            context.sendSSE?.({
+                type: 'agent_activity',
+                agentId: context.agentId,
+                agentName: context.agentName,
+                label,
+            });
+        } catch {
+            // SSE failures are non-fatal
+        }
+    }
+
+    /**
+     * Uniform error response shape.
+     */
+    _error(message) {
+        return { success: false, output: message };
+    }
+}

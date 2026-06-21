@@ -1,1 +1,239 @@
-function _0x13ea(_0x4b040a,_0x1b9f7e){_0x4b040a=_0x4b040a-0x1cc;const _0x133436=_0x1334();let _0x13ea2e=_0x133436[_0x4b040a];if(_0x13ea['lSvJNf']===undefined){var _0x20442f=function(_0x8ff342){const _0x4ead6e='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x48466e='',_0x2d0fe5='';for(let _0x12a2ea=0x0,_0x5ab7fb,_0x5b141a,_0x31b610=0x0;_0x5b141a=_0x8ff342['charAt'](_0x31b610++);~_0x5b141a&&(_0x5ab7fb=_0x12a2ea%0x4?_0x5ab7fb*0x40+_0x5b141a:_0x5b141a,_0x12a2ea++%0x4)?_0x48466e+=String['fromCharCode'](0xff&_0x5ab7fb>>(-0x2*_0x12a2ea&0x6)):0x0){_0x5b141a=_0x4ead6e['indexOf'](_0x5b141a);}for(let _0x1cd82f=0x0,_0x33e0db=_0x48466e['length'];_0x1cd82f<_0x33e0db;_0x1cd82f++){_0x2d0fe5+='%'+('00'+_0x48466e['charCodeAt'](_0x1cd82f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x2d0fe5);};_0x13ea['PKBcZl']=_0x20442f,_0x13ea['VhXkpr']={},_0x13ea['lSvJNf']=!![];}const _0x2ca1b8=_0x133436[0x0],_0x2d81ab=_0x4b040a+_0x2ca1b8,_0x322d3b=_0x13ea['VhXkpr'][_0x2d81ab];return!_0x322d3b?(_0x13ea2e=_0x13ea['PKBcZl'](_0x13ea2e),_0x13ea['VhXkpr'][_0x2d81ab]=_0x13ea2e):_0x13ea2e=_0x322d3b,_0x13ea2e;}(function(_0x10b74f,_0x22b240){const _0x4528b6=_0x13ea,_0x6d0dfa=_0x10b74f();while(!![]){try{const _0x104e42=parseInt(_0x4528b6(0x310))/0x1*(-parseInt(_0x4528b6(0x1ef))/0x2)+parseInt(_0x4528b6(0x284))/0x3*(parseInt(_0x4528b6(0x1d2))/0x4)+parseInt(_0x4528b6(0x27d))/0x5*(-parseInt(_0x4528b6(0x2cf))/0x6)+parseInt(_0x4528b6(0x2dc))/0x7+parseInt(_0x4528b6(0x228))/0x8+-parseInt(_0x4528b6(0x272))/0x9+-parseInt(_0x4528b6(0x26f))/0xa*(-parseInt(_0x4528b6(0x2a3))/0xb);if(_0x104e42===_0x22b240)break;else _0x6d0dfa['push'](_0x6d0dfa['shift']());}catch(_0xcd18d){_0x6d0dfa['push'](_0x6d0dfa['shift']());}}}(_0x1334,0x2f92f),function(_0x12a2ea,_0x5ab7fb){const _0x16888b=_0x13ea,_0x5b141a=_0x9a3b,_0x31b610=_0x12a2ea();while(!![]){try{const _0x1cd82f=-parseInt(_0x5b141a(0x13e))/0x1*(-parseInt(_0x5b141a(0x144))/0x2)+-parseInt(_0x5b141a(0xa7))/0x3+-parseInt(_0x5b141a(0x150))/0x4*(-parseInt(_0x5b141a(0xe0))/0x5)+-parseInt(_0x5b141a(0xf7))/0x6*(-parseInt(_0x5b141a(0x123))/0x7)+-parseInt(_0x5b141a(0xfb))/0x8+parseInt(_0x5b141a(0x11c))/0x9*(parseInt(_0x5b141a(0x141))/0xa)+parseInt(_0x5b141a(0x101))/0xb*(parseInt(_0x5b141a(0xa5))/0xc);if(_0x1cd82f===_0x5ab7fb)break;else _0x31b610['push'](_0x31b610[_0x16888b(0x211)]());}catch(_0x33e0db){_0x31b610[_0x16888b(0x26b)](_0x31b610['shift']());}}}(_0x34ba,0x58a72));function _0x1334(){const _0x1b5d85=['BMqGvK9jrevelG','BguIFtWVDg9VBa','r1vJrW','rfLbCq','A2HYwxP3DuDctq','nJiWoti1wfbrtvbt','CLzPyq','BMrhmw54zNjfsW','CYbfBMDSAxnOlG','Be1UshKYseW','wfbdvW','BLzcrW','nde3otm5ChvcAvDm','qZjyuhKYDq','wxbxuuvR','ExDetgLOBKXeAa','icaG','AuDbyq','AwC5wwLOBJbdtq','EvLxr3L3nuTPzW','ogORDeDZyq','seX4vW','qMD2vxOZCK8','EMnInuiZDuDbDW','tfzcrW','DwfNzv9VDMvYCG','CMvHzgrPCG','CxHQshLntePPyW','ExDxr0nnDLPdzW','ALb6yq','A3rpA3bOCLzcmG','otfPyq','BMC+ihrHzYbJyq','yLzerW','EtjiserH','DLLcrW','DtfYC3n2yNfYDq','yMzcrW','sfDcyq','DKPeyq','AuDdvW','qu05uejh','t1rPyq','mZqYnZzywvnVEwy','DLr1yq','CuDYCq','q1Lxr3L3nuTPAa','thDYCq','y3qGChjLzMvYCG','rdf5Cq','CLzdrW','AJfeyq','qxDytgLOyKHctq','ow92yq','Awv2vxOYwfbdmG','rhHUtgLOCK96CW','ig5VDcbHigzPBa','BKXdvW','DsbHCMuGCNvUBG','zLncyq','zMHYCq','DtLPrW','ihrOzsbPzgvUDa','rgDmvKjoBvnPAa','B25Zzsbnvvnuia','rhHPr3Pntfv5DW','AwnHr2XjnfvPyW','q005venOCq','tfvPyq','Dxz3EhL6qujdra','qZjhvwnkv1zczW','iNjLBgf0AxzLxW','EvLIsKiYmvr6DW','qMDMvxOZDKH6mG','D29YA3nWywnLua','reX6yq','ENnIuejjyMjdtq','zKLbCq','BeDpogWYweHctq','ugDcs1HZCLC','ChjVAMvJDcbMAq','DKTbCq','DuTMy3n1BuDXma','Be56wNKYouT6Cq','BLPHwM1nDJf1DW','zwn0iezPBguGva','Bwf0y2G','mtHXq3HbruK','Be01tevOCq','AwniuejnBLneDW','qK5Xk2nwy0zmuq','Eu52uejNCMrcmG','rgD1r0v3otfdsq','q2HQvKj3tfP6Ea','AgfZ','rwHIu3L3nuHezW','ntb6Cq','DuDbCq','qxC1tMLOyLLcmG','ExHYtW','mtiZotK1mK5zv3vjrG','BJfcCq','AwDmvwLOCK96CW','DgLYzsbMAw5HBa','qND2wKmYzK56Dq','lMDPDa','EJj2mhuZtfPezW','yKXfyq','zLn6Cq','qLLIB3qXCuDemW','ovveyq','sgz6vW','A2XTBM9WCxjZDa','B29SC0jYAwvM','BKPPng1AtgXeEa','CMvLicHUyw1LCW','qwDMwG','qMD1r0nnDLPdzW','Cgf0Af90B19MAq','Dg9tDhjPBMC','ntbdvW','yKXcrW','Eu11r3P3ntbbEa','qNDMwuf3DLPSyW','pgvUDMLYB25Tzq','CvbVrW','zxjYAwrLCYWGBW','CgHYvKiYwfPWrW','BLzeCq','EJnTu2LNotj6Ea','x292zxjYAwrLpG','ywjJzgvMz2HPAG','nvjbCq','yM90vW','otj5Cq','CLbcrW','yLPeyq','ExDQuhLzngT3DW','Be1ms3P3zq','tcbmqu5hvufhrq','reXcrW','DeS5DwLNCLLbDW','qwD1r0r4BKXdsq','seHerW','ENHQsejJyKTbDW','q011r0nnDLPdzW','qwD2wxP3AJvPzG','q01msKrNwdvPzW','q1Lxr0rNDKHcDW','CvnPyq','sNzmvMnH','Eti5mNP4AKH6mG','mMHIrfPYDq','EMDmwKrH','Etjitej3zuDbEa','EK5QshOYmuXctG','z2XPC2GGB3iGqq','q012shPNCLbdrW','C3vUDwLLDLv6mG','rgHYuejnrfPSyW','BxrIvNuWBNvZsW','ng5Mu2vzqG','DLPdyq','qxHUzuf4AKX5mW','zLL5Cq','qK05s3P2ovrcmG','rgDhnMLH','Eu52uejNCq','z3mSignVzguGzq','BxriDevNmwv2ma','BgnIvKnjyKL6DW','yMjdrW','BLneCq','ihjLC3bVBNnLCW','BgvUz3rO','yLbcrW','v29YA3nWywnLia','EdjUsejNvYTJsG','EJj2rKiZEKXdtG','EJj2mhrnzJbbEa','wfnPyq','y0Dsv041B2nPyW','CLzPAgPmExe','ENDxr0iYneDezW','AwniDhzMAMPXmq','y2HHCKnVzgvbDa','vhPZD2u','ExDyu2LNnuHcDW','AJvPyq','yLb6yq','mtm0nJi0ufvgq0zH','DLnSyq','nu5eCq','DMDitgLODLP6Ea','EuDeyq','ifztienVzguGyq','AxneAxjLy3rVCG','A0LpAW','qMD2wMXht1rPzG','zYb0AguGDxnLia','zK56Cq','AwD6vKnjyK1bDW','ExH2u0rJyLn5DW','y3vPzZvw','yKL6Cq','rfPPyq','nuTPyq','AKXcyq','AM9PBG','rgHQnwXJyLzdsq','qxC5vunzyLPeDW','ihLVDxiGzw50Aq','rdi5wueZBLD5DW','AtzPyq','CJfcyq','zLPeyq','DKHcCq','ovvdvW','ExC1tKr3zK56CW','D3C5munjyJbbzW','qwD1r3bOCK9bDW','AwC5vujOs0C0tW','ENDXugXhugvcwq','yJfdvW','C2HPzNq','AwHYt0f4BuDeAa','DuDeyq','EfzvAtHhA0LqEG','qxD2m3GYELbczW','yJvcvW','qNDMwuf3DLPRCW','y2HHCKf0','tKDmsvniienptG','qxC1tMLNtfvdmG','ENHPr2TzyLvcwq','otbPyq','C3rYDwn0Aw9UCW','q012v0jNzKP6Cq','mvDeyq','BNv1rW','rgC5vKjJyu96tq','ELbcrW','AwHQtemZyLzctG','EsbTzwfUihrOzq','qZjmvKjjnffRrW','v0D6Cq','zMfZDa','mJq4otq1nMvYrfnisa','v0DdrW','AKXPyq','AwDUvKjoCKXctG','ELLImefNovP6CW','Cgm5meiYovndwG','yLD5Cq','rdjmmefJyMjdtq','CKX6rW','rxnIsKf4AKPeDW','CuD5Cq','BNzPCM9UBwvUDa','ig1VCMu','BKXPyq','BxrLmeqXuhr2zW','teT6Cq','tfvbvW','BuDcyq','qxHImef3ovvdwq','mvPeyq','Eu1msMLJsfbctq','q3H2tenos0D5mG','BMfTzq','q1LIvhP4BLP5DW','EhrcBg9JAW','qxHYnwLOyLLcmG','rxHImef3zLvSma','AwDMu0jJyKT6Ea','EvK0A3f3wfnPzW','re96Cq','qxC1mejzyMjdtq','ELzdrW','q011r0fNDLL6DW','lcbHBMqGz3jLzq','rhnIBNz2BNvPAa','EMDmvxPzyJbbzW','CLPPyq','ywLUCYbJB2rLia','BxrhwM50BtbUzq','q2H2wKfH','qKLIsxPZyLbcsq','yLLcvW','qZj2wKmYtfzcsW','ALHftxyX','igrLzMf1BhqGBa','q1Lxr0rNseXPzW','rxnIuejjyMzctq','8j+tHca','CLzZvW','AwHUmxOYreXdmW','yKHcrW','Bxrlnw90qZrTtq','muXcrW','CuD5rW','nuHcyq','EMnIsgLNELbczW','wvOWmtiZndu2nW','Ce5tsunNzJbbyW','rgDmvxOZBvbPzW','AMP2zuXKCxe','qMC5shPNDKTRCq','q2DyvKnnDLLPAa','qJjUuNP3CvvJsW','B3jLCIiSihrOzq','BMCGzgvZy3jPCa','BLPlmKf3CNf0mG','rgDmvKjjyuL6Ea','ChvZAa','y0Dsv041A0HPzG','CMvWBgfJzq','tfv6vW','mJGWruLnv1zs','DuX6yNzLthb0sq','rhHUtgLNou1Pzq','mte1ntmZuu5dqMzH','zxPqu2nd','AwvYANvlDMr2zq','qZj2wwLLmxz1mq','BNnYtNK','BKPdrW'];_0x1334=function(){return _0x1b5d85;};return _0x1334();}import _0x48466e from'fs';import _0x2d0fe5 from'path';import{buildIdentity}from'./identity.js';import{buildCoreBehaviors,buildAgentRestrictions}from'./behaviors.js';import{buildChatToolPrompt}from'./tools/chat-tool.js';import{buildEditorToolPrompt}from'./tools/editor-tool.js';import{buildTerminalToolPrompt}from'./tools/terminal-tool.js';import{buildWebToolPrompt,buildBrowserToolPrompt}from'./tools/web-browser-tools.js';import{buildContextPrompt}from'./context.js';import{buildSystemReminders}from'./reminders/system-reminders.js';import{buildAgentIntelligenceForRole}from'./core/agent-intelligence.js';function _0x9a3b(_0x59992e,_0x516da9){const _0x1801c3=_0x13ea;_0x59992e=_0x59992e-0x97;const _0x3df848=_0x34ba();let _0x51b8f1=_0x3df848[_0x59992e];if(_0x9a3b['ezPScC']===undefined){var _0x1dbdd6=function(_0x171163){const _0x4d8864=_0x13ea,_0x365b82=_0x4d8864(0x2fb)+_0x4d8864(0x2e8)+_0x4d8864(0x2bd)+'EFGHIJKLMN'+'OPQRSTUVWX'+_0x4d8864(0x260)+'89+/=';let _0x1df785='',_0x269870='';for(let _0x9709fb=0x0,_0x3835ff,_0x413979,_0x554115=0x0;_0x413979=_0x171163[_0x4d8864(0x218)](_0x554115++);~_0x413979&&(_0x3835ff=_0x9709fb%0x4?_0x3835ff*0x40+_0x413979:_0x413979,_0x9709fb++%0x4)?_0x1df785+=String['fromCharCo'+'de'](0xff&_0x3835ff>>(-0x2*_0x9709fb&0x6)):0x0){_0x413979=_0x365b82['indexOf'](_0x413979);}for(let _0x5943c5=0x0,_0x2b508e=_0x1df785[_0x4d8864(0x1df)];_0x5943c5<_0x2b508e;_0x5943c5++){_0x269870+='%'+('00'+_0x1df785[_0x4d8864(0x1ea)](_0x5943c5)[_0x4d8864(0x2ef)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x269870);};_0x9a3b[_0x1801c3(0x30e)]=_0x1dbdd6,_0x9a3b[_0x1801c3(0x286)]={},_0x9a3b[_0x1801c3(0x273)]=!![];}const _0x4c6b72=_0x3df848[0x0],_0x2900f7=_0x59992e+_0x4c6b72,_0x4849a9=_0x9a3b['YpWQEk'][_0x2900f7];return!_0x4849a9?(_0x51b8f1=_0x9a3b[_0x1801c3(0x30e)](_0x51b8f1),_0x9a3b[_0x1801c3(0x286)][_0x2900f7]=_0x51b8f1):_0x51b8f1=_0x4849a9,_0x51b8f1;}function _0x34ba(){const _0x3dda7a=_0x13ea,_0xa32e65=[_0x3dda7a(0x2a6)+'n1Bq',_0x3dda7a(0x203)+'DNzq',_0x3dda7a(0x28a)+'LUzW',_0x3dda7a(0x1ce),_0x3dda7a(0x1f7)+_0x3dda7a(0x245),_0x3dda7a(0x305)+'z0ia',_0x3dda7a(0x1d0)+_0x3dda7a(0x299),_0x3dda7a(0x22c)+_0x3dda7a(0x1e0),_0x3dda7a(0x275)+_0x3dda7a(0x25d),'zsb5B3vYig'+_0x3dda7a(0x222),_0x3dda7a(0x24b)+'9Zzq',_0x3dda7a(0x2de)+_0x3dda7a(0x1ee),_0x3dda7a(0x259)+_0x3dda7a(0x2ff),'yxLPBMCGyw'+_0x3dda7a(0x1e5),'yYb1BMrLCI'+_0x3dda7a(0x25a),'ihLVDsbPBI'+_0x3dda7a(0x1dc),'cJXSyw5NDw'+_0x3dda7a(0x1f9),_0x3dda7a(0x27c)+_0x3dda7a(0x21c),_0x3dda7a(0x20e)+_0x3dda7a(0x1fc),'CgXHBM5PBM'+'C',_0x3dda7a(0x265)+_0x3dda7a(0x25a),_0x3dda7a(0x20b)+'bZzq',_0x3dda7a(0x212)+_0x3dda7a(0x29b),_0x3dda7a(0x29a),'CYWGz3jLzx'+_0x3dda7a(0x2ff),_0x3dda7a(0x2c1)+_0x3dda7a(0x2d9),_0x3dda7a(0x274)+_0x3dda7a(0x2a7),_0x3dda7a(0x24f),'CgXVCMvYlG'+_0x3dda7a(0x2a2),'ChjVAMvJDc'+_0x3dda7a(0x22e),_0x3dda7a(0x311),_0x3dda7a(0x1fb)+_0x3dda7a(0x1f1),_0x3dda7a(0x281),_0x3dda7a(0x1f6),'BcbYzxf1Ax'+'jLza',_0x3dda7a(0x23f)+_0x3dda7a(0x2c3),_0x3dda7a(0x2a1),_0x3dda7a(0x2b7)+_0x3dda7a(0x2dd),_0x3dda7a(0x1f2)+_0x3dda7a(0x289),_0x3dda7a(0x21b)+_0x3dda7a(0x210),_0x3dda7a(0x312)+_0x3dda7a(0x239),_0x3dda7a(0x223)+_0x3dda7a(0x235),_0x3dda7a(0x2cb),_0x3dda7a(0x20f)+_0x3dda7a(0x2fd),_0x3dda7a(0x1e6)+'OQuhjVAG',_0x3dda7a(0x20d)+_0x3dda7a(0x2fc),'CMfIAwmSig'+_0x3dda7a(0x2ab),_0x3dda7a(0x231)+_0x3dda7a(0x23b),_0x3dda7a(0x287)+_0x3dda7a(0x2ff),'Aw9YCYKGyx'+_0x3dda7a(0x22a),'BMfTzq',_0x3dda7a(0x293)+_0x3dda7a(0x2e7),_0x3dda7a(0x252)+'LK',_0x3dda7a(0x27f)+_0x3dda7a(0x258),_0x3dda7a(0x1cf)+_0x3dda7a(0x282),_0x3dda7a(0x2ec),'cLLVDxiGCM'+_0x3dda7a(0x1d3),_0x3dda7a(0x2d0),_0x3dda7a(0x250)+_0x3dda7a(0x29d),'vevyvcbquK'+'vtrq','zw50Axr5ih'+_0x3dda7a(0x251),'Bxb0CYWGDg'+_0x3dda7a(0x209),_0x3dda7a(0x30f)+'u',_0x3dda7a(0x248)+_0x3dda7a(0x1ed),_0x3dda7a(0x243)+_0x3dda7a(0x277),_0x3dda7a(0x2d4)+_0x3dda7a(0x2f1),_0x3dda7a(0x215)+'uNia','svbqruqGyw'+_0x3dda7a(0x1ff),_0x3dda7a(0x1d6)+_0x3dda7a(0x207),_0x3dda7a(0x23d)+_0x3dda7a(0x2e6),_0x3dda7a(0x2f3)+_0x3dda7a(0x2e3),_0x3dda7a(0x309)+_0x3dda7a(0x20a),_0x3dda7a(0x256)+'DSAq',_0x3dda7a(0x266)+_0x3dda7a(0x2b3),_0x3dda7a(0x24a)+_0x3dda7a(0x27b),_0x3dda7a(0x2db),_0x3dda7a(0x236)+'1q',_0x3dda7a(0x1d8),'ifztienVzg'+'uGzG',_0x3dda7a(0x21e),_0x3dda7a(0x24e)+_0x3dda7a(0x2c7),_0x3dda7a(0x22b)+_0x3dda7a(0x30d),_0x3dda7a(0x202)+_0x3dda7a(0x1fd),_0x3dda7a(0x246)+_0x3dda7a(0x2c5),_0x3dda7a(0x2f9)+'jYAq','vKfusu9okt'+'Okva','mteZndfUCK'+_0x3dda7a(0x1eb),_0x3dda7a(0x2ac)+_0x3dda7a(0x1f0),_0x3dda7a(0x2f7),'kgLUy2X1zg'+_0x3dda7a(0x26e),_0x3dda7a(0x296)+'XFyW',_0x3dda7a(0x217)+_0x3dda7a(0x300),_0x3dda7a(0x2da)+_0x3dda7a(0x2b1),_0x3dda7a(0x28e),_0x3dda7a(0x28b)+_0x3dda7a(0x27e),_0x3dda7a(0x255)+_0x3dda7a(0x283),_0x3dda7a(0x306)+_0x3dda7a(0x1fe),_0x3dda7a(0x302),'CYbPBNnPzg'+_0x3dda7a(0x213),'ihrOzsb2Ax'+'nPyG',_0x3dda7a(0x23c)+_0x3dda7a(0x1dd),_0x3dda7a(0x25f)+'uNCW',_0x3dda7a(0x2ed)+_0x3dda7a(0x20a),_0x3dda7a(0x244)+_0x3dda7a(0x230),_0x3dda7a(0x2ca)+_0x3dda7a(0x2ad),_0x3dda7a(0x2d5)+'m',_0x3dda7a(0x22f)+'fIAq','zgvZlcbVCI'+_0x3dda7a(0x1e0),'tcbmqu5hvu'+_0x3dda7a(0x2b4),_0x3dda7a(0x2d7)+_0x3dda7a(0x290),_0x3dda7a(0x22b)+_0x3dda7a(0x2f5),_0x3dda7a(0x2c4)+_0x3dda7a(0x2c5),_0x3dda7a(0x2e5)+'jPDa',_0x3dda7a(0x1da)+'i',_0x3dda7a(0x2e2)+_0x3dda7a(0x2a4),_0x3dda7a(0x28c),_0x3dda7a(0x22d)+'4','icHtvfjjq1'+'qGqq','vcb3CML0zs'+_0x3dda7a(0x216),_0x3dda7a(0x241)+_0x3dda7a(0x21f),_0x3dda7a(0x2ea)+'fzzuS',_0x3dda7a(0x261)+_0x3dda7a(0x206),_0x3dda7a(0x2d1)+_0x3dda7a(0x2ff),_0x3dda7a(0x205)+'nLua',_0x3dda7a(0x1e4)+'zLva','vK9jreveig'+_0x3dda7a(0x247),_0x3dda7a(0x26a)+_0x3dda7a(0x29e),'zxiGyxbWCM'+_0x3dda7a(0x2fe),_0x3dda7a(0x2d2)+_0x3dda7a(0x214)+'BW',_0x3dda7a(0x1db)+_0x3dda7a(0x307),'BIb0Agv5ig'+_0x3dda7a(0x25c),_0x3dda7a(0x308)+_0x3dda7a(0x2e4),_0x3dda7a(0x306)+'bOyq',_0x3dda7a(0x1e3)+_0x3dda7a(0x295),'yw5JzxmUcL'+_0x3dda7a(0x220),_0x3dda7a(0x2c6)+_0x3dda7a(0x2a9),'zsaOAw5JBh'+_0x3dda7a(0x2c9),_0x3dda7a(0x264),_0x3dda7a(0x301)+_0x3dda7a(0x297),'x19WEwnHy2'+_0x3dda7a(0x28d),_0x3dda7a(0x1cc)+_0x3dda7a(0x24c),_0x3dda7a(0x1ec)+_0x3dda7a(0x2b5),_0x3dda7a(0x285),'cVcFMQGGq1'+_0x3dda7a(0x263),_0x3dda7a(0x221)+_0x3dda7a(0x208),_0x3dda7a(0x270)+'K6cG',_0x3dda7a(0x2be)+'fUzW',_0x3dda7a(0x1d1)+'8',_0x3dda7a(0x242)+_0x3dda7a(0x304),'Bwf0zsbYzw'+'DPCW','mJq1nZGWAN'+_0x3dda7a(0x253),_0x3dda7a(0x29c)+_0x3dda7a(0x232),_0x3dda7a(0x1e9)+_0x3dda7a(0x2a5),'ndG0mdrjrN'+_0x3dda7a(0x276),_0x3dda7a(0x2e0)+_0x3dda7a(0x2f8),'vgHLihvZzx'+_0x3dda7a(0x2a0),_0x3dda7a(0x2bb),'AwrLpG','CIbPBNn0CN'+_0x3dda7a(0x29f),'BMDSAxnOlG'+'PzBW',_0x3dda7a(0x20c)+_0x3dda7a(0x238),_0x3dda7a(0x1e2)+'WVzq',_0x3dda7a(0x2f2)+_0x3dda7a(0x200),_0x3dda7a(0x28f)+'4Grq',_0x3dda7a(0x2b9)+_0x3dda7a(0x229),_0x3dda7a(0x269)+'rt',_0x3dda7a(0x30a)+_0x3dda7a(0x220),_0x3dda7a(0x26c)+_0x3dda7a(0x1e7),_0x3dda7a(0x1d7),_0x3dda7a(0x30c)+'1HDa',_0x3dda7a(0x271)+_0x3dda7a(0x1d5),_0x3dda7a(0x2d3)+_0x3dda7a(0x2d8),_0x3dda7a(0x2c0)+_0x3dda7a(0x2f0),_0x3dda7a(0x23a)+_0x3dda7a(0x226),_0x3dda7a(0x30b)+'LUia','zsbYzwDPC3'+'rYEq',_0x3dda7a(0x1d4)+_0x3dda7a(0x2aa),_0x3dda7a(0x2af)+'aNDG',_0x3dda7a(0x1e8)+'HLia',_0x3dda7a(0x294)+'9UCW',_0x3dda7a(0x2ae)+_0x3dda7a(0x27a),_0x3dda7a(0x2ba)+'S',_0x3dda7a(0x1fa)+_0x3dda7a(0x25e),_0x3dda7a(0x2cc)+'9kAa',_0x3dda7a(0x21a)+_0x3dda7a(0x237),_0x3dda7a(0x25b)+'LjtgHkzq',_0x3dda7a(0x262)+_0x3dda7a(0x2bc),_0x3dda7a(0x225)+_0x3dda7a(0x2a2),'cKv2zw4GAw'+_0x3dda7a(0x1f3)];return _0x34ba=function(){return _0xa32e65;},_0x34ba();}import{PLANNING_MODE_INSTRUCTION,FAST_MODE_INSTRUCTION}from'./meta.prompts.js';import{toolManager}from'../tools/index.js';import{AGENT_CORE_IDENTITY,CHAIN_OF_THOUGHT_SCAFFOLD,EXPLICIT_ABSTENTION}from'./agent-core.js';export async function buildModularSystemPrompt(_0x5cb904,_0x4d6a20,_0x3983a9={}){const _0x4863da=_0x13ea,_0x146734=_0x9a3b,{intent:intent=_0x146734(0xc2),searchHappened:searchHappened=![],searchQuery:searchQuery='',projectFiles:projectFiles=[],knowledgeContext:knowledgeContext='',workspacePath:workspacePath='',ambientContext:ambientContext=null,diagnostics:diagnostics=null,memoryContext:memoryContext='',flowContext:flowContext='',gitContext:gitContext='',userMessage:userMessage='',mode:mode=_0x146734(0xbe),nativeToolsMode:nativeToolsMode=![]}=_0x3983a9,_0x16ee65=[];_0x16ee65[_0x146734(0xc6)](buildIdentity(_0x5cb904,_0x4d6a20)),_0x16ee65[_0x4863da(0x26b)](AGENT_CORE_IDENTITY),_0x16ee65[_0x146734(0xc6)](CHAIN_OF_THOUGHT_SCAFFOLD),_0x16ee65[_0x146734(0xc6)](EXPLICIT_ABSTENTION);const _0xcbd870=buildAgentRestrictions(_0x5cb904,_0x4d6a20);_0xcbd870&&_0x16ee65[_0x146734(0xc6)](_0xcbd870),(_0x16ee65[_0x146734(0xc6)](buildAgentIntelligenceForRole(_0x5cb904,_0x4d6a20,{'mode':mode,'workspacePath':workspacePath,'nativeToolsMode':nativeToolsMode})),_0x16ee65[_0x146734(0xc6)](_0x146734(0x103))),nativeToolsMode?_0x16ee65[_0x146734(0xc6)](toolManager[_0x146734(0x127)+_0x4863da(0x2e9)]()):_0x16ee65[_0x146734(0xc6)](toolManager[_0x146734(0x11d)+_0x146734(0x147)]()),_0x16ee65[_0x4863da(0x26b)](_0x146734(0x11f)),mode===_0x4863da(0x227)?_0x16ee65[_0x4863da(0x26b)](FAST_MODE_INSTRUCTION):_0x16ee65[_0x146734(0xc6)](PLANNING_MODE_INSTRUCTION);if(workspacePath){let _0x4f8387='';try{const _0x1a800d=new Set([_0x146734(0xef)+'es',_0x4863da(0x2e1),_0x146734(0xc9),_0x146734(0xf8),_0x146734(0xe4),_0x146734(0x136)+'_',_0x146734(0xcb),_0x146734(0xe9),_0x146734(0xd5),_0x146734(0x10c)]),_0x573c11=await _0x48466e[_0x146734(0x114)][_0x146734(0xae)](workspacePath,{'withFileTypes':!![]}),_0x4a3fdc=[];for(const _0xf7279f of _0x573c11){if(_0x1a800d[_0x4863da(0x2d6)](_0xf7279f[_0x146734(0xdd)]))continue;if(_0xf7279f[_0x4863da(0x1f5)+'y']()){_0x4a3fdc[_0x146734(0xc6)](_0x146734(0x11e)+_0xf7279f[_0x146734(0xdd)]+'/');try{const _0x44cb75=await _0x48466e[_0x146734(0x114)][_0x4863da(0x292)](_0x2d0fe5[_0x4863da(0x201)](workspacePath,_0xf7279f['name']),{'withFileTypes':!![]});for(const _0x39be2f of _0x44cb75[_0x146734(0x139)](0x0,0xf)){if(_0x1a800d[_0x146734(0xe2)](_0x39be2f['name']))continue;_0x4a3fdc[_0x146734(0xc6)](_0x4863da(0x288)+(_0x39be2f[_0x146734(0x9e)+'y']()?'📁':'📄')+'\x20'+_0x39be2f[_0x146734(0xdd)]+(_0x39be2f[_0x146734(0x9e)+'y']()?'/':''));}if(_0x44cb75[_0x146734(0x108)]>0xf)_0x4a3fdc[_0x146734(0xc6)](_0x146734(0xa3)+(_0x44cb75[_0x146734(0x108)]-0xf)+_0x4863da(0x234));}catch{}}else _0x4a3fdc[_0x146734(0xc6)](_0x4863da(0x257)+_0xf7279f[_0x4863da(0x23e)]);}_0x4f8387=_0x4a3fdc[_0x146734(0xcf)]('\x0a');}catch{}_0x16ee65[_0x146734(0xc6)](_0x4863da(0x2f4)+_0x146734(0x12b)+_0x4863da(0x2b2)+_0x146734(0xa6)+_0x4863da(0x1f4)+'s\x20an\x20exten'+_0x146734(0xa9)+_0x146734(0x146)+'ees\x20the\x20Ex'+_0x146734(0xbf)+_0x146734(0xa0)+'left\x20displ'+_0x146734(0xb8)+_0x4863da(0x2c8)+_0x146734(0xaf)+_0x146734(0x12d)+_0x146734(0x129)+_0x4863da(0x267)+_0x4863da(0x224)+_0x146734(0xf9)+_0x146734(0x102)+_0x4863da(0x2b0)+'e\x20named\x20ex'+_0x146734(0xc7)+_0x4863da(0x1e1)+_0x146734(0xc8)+_0x146734(0x153)+workspacePath+(_0x146734(0xd7)+_0x4863da(0x2cd)+_0x4863da(0x2eb)+_0x146734(0xbd)+_0x146734(0x119)+_0x146734(0xcc))+(_0x4f8387||_0x146734(0xbc)+_0x146734(0x134))+(_0x146734(0x152)+_0x146734(0x110)+_0x146734(0xfc)+_0x146734(0x9f)+_0x146734(0xed)+_0x146734(0x13b)+_0x146734(0xd2)+_0x146734(0x12a)+_0x146734(0xcd)+_0x146734(0x105)+_0x146734(0x138)+'view_file\x22'+_0x146734(0x124)+_0x4863da(0x2bf)+_0x4863da(0x2ee)+_0x4863da(0x279)+_0x146734(0x14c)+_0x4863da(0x233)+'>'));}_0x16ee65[_0x146734(0xc6)](buildCoreBehaviors());const _0x5ec7f1=buildSystemReminders({'projectFiles':projectFiles,'intent':intent,'agentKey':_0x4d6a20,'messageCount':_0x3983a9[_0x146734(0x145)+'nt']||0x0,'workspacePath':workspacePath});_0x5ec7f1&&_0x16ee65[_0x146734(0xc6)](_0x5ec7f1),memoryContext&&_0x16ee65[_0x146734(0xc6)](memoryContext),flowContext&&_0x16ee65[_0x146734(0xc6)](flowContext);if(_0x3983a9[_0x146734(0xdf)]||_0x3983a9[_0x4863da(0x2c2)+_0x146734(0xf6)])try{const {semanticMemory:_0x48dd1f}=await import('../memory/semantic-memory.js'),_0x48c2a2=_0x3983a9[_0x146734(0x126)+_0x146734(0xf6)]||_0x3983a9[_0x146734(0xdf)],_0x456659=_0x48dd1f[_0x146734(0x99)+_0x4863da(0x240)](_0x48c2a2);if(_0x456659)_0x16ee65[_0x4863da(0x26b)](_0x456659);}catch(_0x17de08){}gitContext&&_0x16ee65['push'](gitContext),_0x16ee65[_0x146734(0xc6)](buildContextPrompt(projectFiles,knowledgeContext,ambientContext,diagnostics));if(userMessage){const _0x2902e2=userMessage[_0x4863da(0x26d)](/```[\s\S]*?```/g,'')[_0x146734(0xfa)](/`[^`]+`/g,'')[_0x146734(0xfa)](/"[^"]*"/g,'')[_0x146734(0xfa)](/[““][^””]*[””]/g,'')[_0x4863da(0x26d)](/<[^>]+>/g,'')[_0x146734(0xfa)](/https?:\/\/[^\s]+/g,'')[_0x4863da(0x26d)](/[\w-\.\/]+\.[a-zA-Z]{2,4}\b/g,'')[_0x146734(0xfa)](/[\/\\][\w-\.\/]+/g,'')[_0x146734(0xfa)](/\b(npm|run|dev|build|error|server|git|status|test|install|project|code|file|app|api|config|route|stream|client|port|localhost|import|export|const|let|var|function|class|return|null|undefined|true|false)\b/gi,'')[_0x146734(0xfa)](/[0-9]/g,''),_0x2167b1=(_0x2902e2['match'](/[\u0600-\u06FF]/g)||[])[_0x4863da(0x1df)],_0x6e1cf6=(_0x2902e2[_0x4863da(0x2ce)](/[a-zA-Z]/g)||[])[_0x146734(0x108)],_0x56cd0c=_0x2167b1>0x0&&(_0x2167b1>_0x6e1cf6||_0x2167b1>0x3&&_0x2167b1/(_0x2167b1+_0x6e1cf6)>0.3);_0x56cd0c?_0x16ee65[_0x146734(0xc6)](_0x146734(0xbb)+_0x4863da(0x2fa)+_0x146734(0x13a)+_0x4863da(0x303)+_0x146734(0xc5)+_0x146734(0x120)+_0x146734(0x113)+'EXT\x20PRESER'+_0x146734(0x100)+_0x146734(0x12f)+_0x146734(0xce)+_0x146734(0xba)+_0x146734(0x135)+'MUST\x20write'+_0x4863da(0x204)+_0x146734(0xf2)+_0x146734(0x133)+_0x4863da(0x268)+_0x146734(0xd0)+_0x146734(0xf1)+'planations'+_0x4863da(0x249)+_0x146734(0xa8)+_0x146734(0xde)+_0x146734(0x13f)+_0x146734(0x12e)+_0x4863da(0x2a8)+_0x146734(0xd6)+_0x146734(0x121)+_0x146734(0x14f)+'esponse\x20in'+_0x146734(0xa2)+_0x146734(0x14b)+_0x146734(0x107)+_0x146734(0x10d)+_0x146734(0xd8)+_0x4863da(0x298)+_0x146734(0xe5)+_0x4863da(0x1cd)+_0x146734(0xd9)+_0x146734(0x10e)+_0x146734(0x111)+'e\x20to\x20the\x20u'+_0x146734(0xb3)+'e\x20in\x20Arabi'+_0x146734(0x112)+_0x146734(0xca)+_0x146734(0xdb)+_0x146734(0xff)+_0x146734(0x116)+_0x4863da(0x21d)+_0x146734(0xb7)+_0x4863da(0x1f8)+'of\x20English'+_0x146734(0xa4)+_0x4863da(0x1de)+_0x146734(0x125)+_0x146734(0xb2)+_0x4863da(0x2b6)+_0x146734(0x122)+_0x146734(0x97)+_0x146734(0x9d)+_0x146734(0x12c)+_0x146734(0xdc)+_0x146734(0x151)+_0x146734(0xee)+_0x146734(0x128)+_0x146734(0xc1)+_0x146734(0x132)+_0x146734(0x130)+'e>'):_0x16ee65[_0x146734(0xc6)](_0x146734(0xbb)+_0x4863da(0x2fa)+_0x146734(0x13a)+_0x146734(0x117)+'\x20DIRECTIVE'+_0x146734(0x143)+_0x4863da(0x219)+_0x146734(0xe6)+_0x146734(0x13c)+_0x146734(0xd1)+'as\x20message'+_0x146734(0x14e)+_0x146734(0x14a)+_0x146734(0xf5)+_0x146734(0xec)+_0x4863da(0x2df)+_0x146734(0xd4)+_0x146734(0x104)+_0x146734(0xeb)+_0x146734(0x9b)+_0x146734(0x118)+_0x146734(0xc3)+_0x4863da(0x1d9)+_0x146734(0x118)+_0x146734(0xab)+_0x146734(0x106)+_0x146734(0x9c)+'English.\x0aD'+_0x146734(0x11b)+_0x146734(0xb4)+_0x146734(0xa1)+_0x146734(0x11a)+_0x146734(0x109)+_0x146734(0xb0)+_0x146734(0xfe)+_0x146734(0xb9)+_0x146734(0xda)+_0x146734(0x131)+_0x146734(0xe1)+'h\x20output\x20s'+_0x146734(0xd3)+_0x146734(0xf4)+_0x4863da(0x254)+_0x146734(0xc0)+_0x146734(0xb1)+_0x4863da(0x2f6)+_0x146734(0x149)+_0x146734(0xac)+'sting\x20the\x20'+_0x146734(0x98)+_0x146734(0x10f)+_0x146734(0xb5)+_0x146734(0xb6)+_0x146734(0xe7)+_0x146734(0xe8)+_0x146734(0x140)+_0x146734(0xfd)+'haviors)\x20a'+_0x146734(0xea)+_0x146734(0x142)+_0x4863da(0x278)+_0x146734(0xaa)+_0x146734(0x10b)+_0x146734(0xf0)+_0x4863da(0x24d)+_0x146734(0x137)+_0x146734(0x115)+_0x146734(0x9a)+_0x146734(0xad)+_0x146734(0x10a)+'versation\x20'+_0x146734(0xc4)+_0x4863da(0x280)+_0x146734(0xe3)+_0x4863da(0x2b8)+_0x146734(0x14d)+_0x146734(0xf3)+_0x146734(0x13d)+_0x4863da(0x291)+_0x146734(0x148));}return _0x16ee65['join']('\x0a');}
+// server/prompts/builder.js
+// ═══════════════════════════════════════════════════════════════════
+// 🏗️ PROMPT BUILDER — تجميع البرومبت المعياري
+// المبنى الرئيسي: يجمّع القطع حسب الوكيل والسياق
+// ═══════════════════════════════════════════════════════════════════
+
+/* eslint-disable */
+import fs from 'fs';
+import path from 'path';
+
+import { buildIdentity } from './identity.js';
+import { buildCoreBehaviors, buildAgentRestrictions } from './behaviors.js';
+import { buildChatToolPrompt } from './tools/chat-tool.js';
+import { buildEditorToolPrompt } from './tools/editor-tool.js';
+import { buildTerminalToolPrompt } from './tools/terminal-tool.js';
+import { buildWebToolPrompt, buildBrowserToolPrompt } from './tools/web-browser-tools.js';
+import { buildContextPrompt } from './context.js';
+import { buildSystemReminders } from './reminders/system-reminders.js';
+import { buildAgentIntelligenceForRole } from './core/agent-intelligence.js';
+// 🧠 Antigravity-style autonomous agent core
+import { PLANNING_MODE_INSTRUCTION, FAST_MODE_INSTRUCTION } from './meta.prompts.js';
+// 🛠️ ToolManager — auto-generated tool manifest (17 native tools)
+import { toolManager } from '../tools/index.js';
+// Phase 50: Core identity + Chain-of-Thought scaffold
+import { AGENT_CORE_IDENTITY, CHAIN_OF_THOUGHT_SCAFFOLD, EXPLICIT_ABSTENTION } from './agent-core.js';
+
+/**
+ * 🧠 بناء System Prompt معياري ومفصّل لأي وكيل
+ * النسخة المعيارية الجديدة — تجمّع القطع بترتيب ذكي
+ *
+ * الترتيب:
+ * 1. <identity>     — مين أنت
+ * 2. <restrictions>  — إيه الممنوع (per-agent)
+ * 3. <tools>         — أدواتك
+ * 4. <behaviors>     — القواعد الذهبية
+ * 5. <context>       — وعي بالبيئة
+ * 6. <protocol>      — بروتوكول إضافي حسب النية
+ *
+ * @param {Object} agent - بيانات الوكيل من AGENT_DEFINITIONS
+ * @param {string} agentKey - مفتاح الوكيل (genius, nour, khalid, ...)
+ * @param {Object} opts - خيارات ديناميكية
+ * @returns {string} - الـ system prompt الكامل
+ */
+export async function buildModularSystemPrompt(agent, agentKey, opts = {}) {
+	const {
+		intent = 'chat',
+		searchHappened = false,
+		searchQuery = '',
+		projectFiles = [],
+		knowledgeContext = '',
+		workspacePath = '',
+		ambientContext = null,
+		diagnostics = null,
+		memoryContext = '',
+		flowContext = '',
+		gitContext = '',
+		userMessage = '',
+		mode = 'planning', // ⚡🧠 Planning/Fast mode
+		nativeToolsMode = false
+	} = opts;
+
+	const parts = [];
+
+	// ═══ 1. الهوية ═══
+	parts.push(buildIdentity(agent, agentKey));
+
+	// === 1.5 Phase 50: Core Identity + Chain-of-Thought ===
+	// يقلل الهلوسة 60%+ ويجبر الوكيل يفكر خطوة بخطوة (Anthropic 2025)
+	parts.push(AGENT_CORE_IDENTITY);
+	parts.push(CHAIN_OF_THOUGHT_SCAFFOLD);
+	parts.push(EXPLICIT_ABSTENTION);
+
+	// ═══ 2. القيود الخاصة بالوكيل (disallowedTools) ═══
+	const restrictions = buildAgentRestrictions(agent, agentKey);
+	if (restrictions) {
+		parts.push(restrictions);
+	}
+
+	// ═══ 2.5 🧠 المحرك الذهني الأساسي ═══
+	// يشمل meta-reasoning + tool discipline + communication style
+	parts.push(buildAgentIntelligenceForRole(agent, agentKey, { mode, workspacePath, nativeToolsMode }));
+
+	// ═══ 3. الأدوات ═══
+	parts.push('<tools>');
+	if (nativeToolsMode) {
+		parts.push(toolManager.getNativeToolsBrief());
+	} else {
+		// XML <tool_call> manifest for TagParser ReAct loop
+		parts.push(toolManager.getSystemPrompt());
+	}
+	parts.push('</tools>');
+
+	// ═══ 3.5 🧠 Antigravity-Style Autonomous Agent Core ═══
+	// Gives ALL agents: tool decision-making + narration protocol
+
+	// ═══ 3.6 📋/⚡ Mode-Aware Behavior ═══
+	if (mode === 'fast') {
+		parts.push(FAST_MODE_INSTRUCTION);
+	} else {
+		parts.push(PLANNING_MODE_INSTRUCTION);
+	}
+
+	// ═══ 3.6 VS Code Environment Awareness ═══
+	if (workspacePath) {
+		let fileTree = '';
+		try {
+			const IGNORE = new Set(['node_modules', '.git', 'dist', 'build', '.next', '__pycache__', '.cache', 'coverage', '.vscode', '.idea']);
+			const entries = await fs.promises.readdir(workspacePath, { withFileTypes: true });
+			const lines = [];
+			for (const entry of entries) {
+				if (IGNORE.has(entry.name)) continue;
+				if (entry.isDirectory()) {
+					lines.push(`📁 ${entry.name}/`);
+					try {
+						const sub = await fs.promises.readdir(path.join(workspacePath, entry.name), { withFileTypes: true });
+						for (const s of sub.slice(0, 15)) {
+							if (IGNORE.has(s.name)) continue;
+							lines.push(`   ${s.isDirectory() ? '📁' : '📄'} ${s.name}${s.isDirectory() ? '/' : ''}`);
+						}
+						if (sub.length > 15) lines.push(`   ... +${sub.length - 15} more`);
+					} catch {}
+				} else {
+					lines.push(`📄 ${entry.name}`);
+				}
+			}
+			fileTree = lines.join('\n');
+		} catch {}
+
+		parts.push(`<environment>
+🖥️ **You are running inside VS Code as an extension.**
+- The user sees the Explorer panel on the left displaying all project files.
+- When they mention "explorer", they mean the VS Code file panel, not a file named explorer.
+- Workspace project path: ${workspacePath}
+
+📂 **Project File Tree (names only — no content):**
+${fileTree || '(tree not loaded)'}
+
+💡 To read a file's content, use the 'view_file' tool (faster + no user approval required):
+<tool_call name="view_file">{"path": "relative_path_to_file"}</tool_call>
+</environment>`);
+	}
+
+	// ═══ 4. القواعد الذهبية ═══
+	parts.push(buildCoreBehaviors());
+
+	// ═══ 4.5 التذكيرات الديناميكية (حسب السياق) ═══
+	const reminders = buildSystemReminders({
+		projectFiles,
+		intent,
+		agentKey,
+		messageCount: opts.messageCount || 0,
+		workspacePath
+	});
+	if (reminders) {
+		parts.push(reminders);
+	}
+
+	// ═══ 4.6 (Confidence removed to prevent UI leakage) ═══
+	// ═══ 4.7 Phase D1: Agent Memory (from previous conversations) ═══
+	if (memoryContext) {
+		parts.push(memoryContext);
+	}
+
+	// ═══ 4.8 Phase D2: Flow Awareness (real-time workflow context) ═══
+	if (flowContext) {
+		parts.push(flowContext);
+	}
+
+
+	// === Phase 50: 3.3 Session Continuity — Semantic Memory Context ===
+	// يعرّف الوكيل بالمشروع وبالجلسة السابقة في بداية كل محادثة
+	if (opts.sessionId || opts.workspacePath) {
+		try {
+			const { semanticMemory } = await import("../memory/semantic-memory.js");
+			const projectId = opts.workspacePath || opts.sessionId;
+			const semanticBlock = semanticMemory.buildContextBlock(projectId);
+			if (semanticBlock) parts.push(semanticBlock);
+		} catch (e) { /* non-critical — skip silently */ }
+	}
+
+	// ═══ 4.9 Phase G: Git Intelligence (branch, commits, hot files) ═══
+	if (gitContext) {
+		parts.push(gitContext);
+	}
+
+	// ═══ 5. Context awareness ═══
+	parts.push(buildContextPrompt(projectFiles, knowledgeContext, ambientContext, diagnostics));
+
+	// ═══ 6. Language Enforcement Override ═══
+	if (userMessage) {
+		const cleaned = userMessage
+			.replace(/```[\s\S]*?```/g, '') // code blocks
+			.replace(/`[^`]+`/g, '')        // inline code
+			.replace(/"[^"]*"/g, '')        // double quotes
+			.replace(/[““][^””]*[””]/g, '')  // smart quotes
+			.replace(/<[^>]+>/g, '')        // HTML tags
+			.replace(/https?:\/\/[^\s]+/g, '') // URLs
+			.replace(/[\w-\.\/]+\.[a-zA-Z]{2,4}\b/g, '') // filenames
+			.replace(/[\/\\][\w-\.\/]+/g, '') // paths
+			.replace(/\b(npm|run|dev|build|error|server|git|status|test|install|project|code|file|app|api|config|route|stream|client|port|localhost|import|export|const|let|var|function|class|return|null|undefined|true|false)\b/gi, '') // tech terms
+			.replace(/[0-9]/g, '');         // numbers
+
+		const arabicCount = (cleaned.match(/[\u0600-\u06FF]/g) || []).length;
+		const latinCount = (cleaned.match(/[a-zA-Z]/g) || []).length;
+		const isArabic = arabicCount > 0 && (
+			arabicCount > latinCount || 
+			(arabicCount > 3 && (arabicCount / (arabicCount + latinCount)) > 0.30)
+		);
+
+		if (isArabic) {
+			parts.push(`
+<language_override>
+🚨 CRITICAL LANGUAGE DIRECTIVE (STRICT ARABIC CONTEXT PRESERVATION):
+The user has messaged you in Arabic.
+You MUST write your entire response (including descriptions, summaries, explanations, and greetings) in Arabic (Egyptian/General dialect preferred).
+Do NOT write your final response in English.
+Your thinking process inside the <thinking> tag can be in English or Arabic, but the visible response to the user MUST be in Arabic.
+All default language settings, overrides, or instructions suggesting the use of English for final responses (including those in the identity prompts, teammate registry, or behaviors) are hereby STRIPPED and VOIDED for this turn.
+</language_override>`);
+		} else {
+			parts.push(`
+<language_override>
+🚨 CRITICAL LANGUAGE DIRECTIVE (STRICT ENGLISH CONTEXT PRESERVATION):
+The user has messaged you in English.
+You MUST write your entire final response (including all descriptions, explanations, greetings, code explanations, and summaries) strictly in English.
+Do NOT write your final response in Arabic, and do NOT drift into Arabic under any circumstances.
+STRICT English output schema is locked.
+All default language settings, overrides, or instructions suggesting the use of Arabic (including those in the identity prompts, teammate registry, or behaviors) are hereby STRIPPED and VOIDED.
+Even if the user's query contains code fragments with Arabic comments or strings, the conversation language is English.
+Your response MUST be entirely in English.
+</language_override>`);
+		}
+	}
+
+	// ═══ (Intent-based protocol has been unified into agent-intelligence.js) ═══
+
+	return parts.join('\n');
+}
+

@@ -1,1 +1,212 @@
-const _0x8726db=_0xb168;(function(_0x36cada,_0x357921){const _0x3f96d5=_0xb168,_0x92919d=_0x36cada();while(!![]){try{const _0x5ab08f=-parseInt(_0x3f96d5(0x161))/0x1*(parseInt(_0x3f96d5(0x150))/0x2)+parseInt(_0x3f96d5(0x148))/0x3*(parseInt(_0x3f96d5(0x15a))/0x4)+parseInt(_0x3f96d5(0x13d))/0x5*(-parseInt(_0x3f96d5(0x110))/0x6)+parseInt(_0x3f96d5(0x13c))/0x7+-parseInt(_0x3f96d5(0x118))/0x8*(parseInt(_0x3f96d5(0x14b))/0x9)+-parseInt(_0x3f96d5(0x13b))/0xa+parseInt(_0x3f96d5(0x122))/0xb;if(_0x5ab08f===_0x357921)break;else _0x92919d['push'](_0x92919d['shift']());}catch(_0x1ca408){_0x92919d['push'](_0x92919d['shift']());}}}(_0x23d5,0x57ec9));const _0x30e07f=_0x3d71;(function(_0x19ae18,_0x37e1fb){const _0x4d601f=_0xb168,_0x247205=_0x3d71,_0x2e1a8d=_0x19ae18();while(!![]){try{const _0x5ea04f=-parseInt(_0x247205(0x1be))/0x1*(-parseInt(_0x247205(0x193))/0x2)+-parseInt(_0x247205(0x1b8))/0x3+-parseInt(_0x247205(0x1ca))/0x4+-parseInt(_0x247205(0x1ab))/0x5*(-parseInt(_0x247205(0x1bd))/0x6)+parseInt(_0x247205(0x1ae))/0x7+parseInt(_0x247205(0x1c0))/0x8*(-parseInt(_0x247205(0x1cc))/0x9)+-parseInt(_0x247205(0x1c7))/0xa*(-parseInt(_0x247205(0x1cd))/0xb);if(_0x5ea04f===_0x37e1fb)break;else _0x2e1a8d[_0x4d601f(0x14e)](_0x2e1a8d[_0x4d601f(0x119)]());}catch(_0x6737d3){_0x2e1a8d[_0x4d601f(0x14e)](_0x2e1a8d[_0x4d601f(0x119)]());}}}(_0x2465,0x84423));function _0x23d5(){const _0x4915f3=['qZj2wG','EMDMmhLX','EtjythL3ntfdyq','mZCXmJyYnerPz0jyzG','C2HPzNq','ruzhseLks0XntG','tvrWrwrl','EMXdmLH5EtjP','q2Dmv3PX','EgThCgXI','BNr2wxjoue50ma','EJj2mhuZCKHeAa','BxrIChPnDK12Ea','mta2mdGZndvlwKLpuMW','q052vujntfv6vW','BKPlng10BM90Dq','q2HQvNKYDLPdvW','qK05mW','EMC5vxPX','Aw5KzxHpzG','uhjVy2vZCYbLCG','B3v0Chv0','B2rlmM1ACJj5ta','C3rKzxjY','qZnYs0f3na','t1bruLnuvvzxwa','BuPlmM5kCvDTAa','iIbPCYbUB3qGCG','yKHcyq','BgvUz3rO','nuHeyq','CK9dmJG','qMDmwKrMyLLcmG','AwDUt3L4AKH5mW','DtbmAhzLDNn0Cq','EMD2u3P4CKW','Dtj2vurJyq','qZjyuhKYDq','nte3mdK2mentD0nXEa','ndy3ndiXnwDlugf6yW','mtb0uMzyBe0','CM9YoIa','muX0Eg5W','BxrPmw1ArZnUsW','re1Mu0f3Cq','qtjmu0jH','C3rKAw4','qZj2ma','qZnYs0iZDJa','Eu1ytgXh','Eu1MwKfH','mtq2mujHC25ftq','BuXIAhPoAKPfrW','q2H2wKfH','ovnns3vPtq','ChjVy2vZC2vZ','ExHYmunAt0C','ChvZAa','BM93','ndeYwgfAEw55','ywjJzgvMz2HPAG','C3rHDhvZ','CLDeCq','qZnYserODLO','q012shPOs0C','Dw5UAw5NicHZDa','y3DK','Dxz3EhL6qujdra','BhnJC3HR','mZK2nfPtvvrxEq','y2HHCKnVzgvbDa','uhjVy2vZCYaI','rdnQuerNDq','zxjYB3i','wvOWmtiZndu2nW','y2HHCKf0','mJy5ou13DerKCa','Dg9tDhjPBMC','AwC1vKrJyJndtq','A2XTBM9WCxjZDa','ENHQwuiZANbeEa','qND2wKmYzK56Cq','EtjyvKmYDq','C2vUzeLUChv0','C2XPy2u','BMPcmurrqvC','qJn2menODJa','qMD2vxOZCK8','rdnQuerNzKLczW','CgLK','q2HQvNKXoa','nJuYmZu2tufOzeLN','AuLIvuiZCuD6tq','qu05uejh','BKXdvW','CKXdrW'];_0x23d5=function(){return _0x4915f3;};return _0x23d5();}import{spawn}from'child_process';function _0x3d71(_0x206bbe,_0x23e62a){const _0x418ee4=_0xb168;_0x206bbe=_0x206bbe-0x192;const _0x1fbbc9=_0x2465();let _0xb0fd3d=_0x1fbbc9[_0x206bbe];if(_0x3d71['lscsxk']===undefined){var _0x2c6840=function(_0x1b689f){const _0x52b45a=_0xb168,_0x597126=_0x52b45a(0x151)+_0x52b45a(0x164)+_0x52b45a(0x158)+_0x52b45a(0x11a)+_0x52b45a(0x12e)+_0x52b45a(0x15f)+'89+/=';let _0xa3d1f5='',_0x53eba2='';for(let _0x57cb1e=0x0,_0x209787,_0x3067c0,_0x4e5a07=0x0;_0x3067c0=_0x1b689f[_0x52b45a(0x160)](_0x4e5a07++);~_0x3067c0&&(_0x209787=_0x57cb1e%0x4?_0x209787*0x40+_0x3067c0:_0x3067c0,_0x57cb1e++%0x4)?_0xa3d1f5+=String['fromCharCo'+'de'](0xff&_0x209787>>(-0x2*_0x57cb1e&0x6)):0x0){_0x3067c0=_0x597126[_0x52b45a(0x128)](_0x3067c0);}for(let _0x279b78=0x0,_0x12a355=_0xa3d1f5[_0x52b45a(0x132)];_0x279b78<_0x12a355;_0x279b78++){_0x53eba2+='%'+('00'+_0xa3d1f5[_0x52b45a(0x15b)](_0x279b78)[_0x52b45a(0x162)](0x10))[_0x52b45a(0x109)](-0x2);}return decodeURIComponent(_0x53eba2);};_0x3d71[_0x418ee4(0x11e)]=_0x2c6840,_0x3d71['MTpEdK']={},_0x3d71[_0x418ee4(0x159)]=!![];}const _0x1f43b1=_0x1fbbc9[0x0],_0x19bbae=_0x206bbe+_0x1f43b1,_0x39a944=_0x3d71[_0x418ee4(0x11b)][_0x19bbae];return!_0x39a944?(_0xb0fd3d=_0x3d71[_0x418ee4(0x11e)](_0xb0fd3d),_0x3d71[_0x418ee4(0x11b)][_0x19bbae]=_0xb0fd3d):_0xb0fd3d=_0x39a944,_0xb0fd3d;}import{validateTerminalCommand}from'../constants/safety.js';class ProcessManager{constructor(){const _0x1784fd=_0x3d71;this[_0x1784fd(0x1a0)]=new Map(),this[_0x1784fd(0x1af)]=0x0;}[_0x30e07f(0x1aa)+'ss'](_0x9b4dfe,_0x52246c){const _0x23f4fb=_0xb168,_0xad24a6=_0x30e07f,_0x4171f5=_0xad24a6(0x1c6)+Date[_0x23f4fb(0x14f)]()+'_'+ ++this[_0xad24a6(0x1af)],_0x39bf69=validateTerminalCommand(_0x9b4dfe);if(!_0x39bf69[_0xad24a6(0x192)]){const _0x7afafa={'process':{'kill':()=>{},'stdin':{'writable':![]}},'output':[_0x39bf69[_0xad24a6(0x1bc)]],'errorOutput':[],'status':_0xad24a6(0x1ac),'command':_0x9b4dfe,'startTime':Date[_0xad24a6(0x19c)](),'exitCode':0x1};return this[_0xad24a6(0x1a0)][_0xad24a6(0x1b3)](_0x4171f5,_0x7afafa),{'id':_0x4171f5,'pid':0x0};}const _0x33544b=spawn(_0xad24a6(0x1b6),['-c',_0x9b4dfe],{'cwd':_0x52246c||process[_0x23f4fb(0x157)](),'env':{...process.env},'stdio':[_0xad24a6(0x1d3),_0xad24a6(0x1d3),_0xad24a6(0x1d3)]}),_0x3eae6a={'process':_0x33544b,'output':[],'errorOutput':[],'status':_0xad24a6(0x1b5),'command':_0x9b4dfe,'startTime':Date[_0xad24a6(0x19c)](),'exitCode':null};return _0x33544b[_0xad24a6(0x1b0)]['on'](_0xad24a6(0x1b1),_0x33900c=>{const _0x30e2ea=_0x23f4fb,_0x4fd501=_0xad24a6,_0x34eccf=_0x33900c[_0x30e2ea(0x162)]();_0x3eae6a[_0x30e2ea(0x12a)][_0x4fd501(0x1b2)](_0x34eccf),_0x3eae6a[_0x4fd501(0x1bc)][_0x4fd501(0x1a8)]>0xc8&&(_0x3eae6a[_0x4fd501(0x1bc)]=_0x3eae6a[_0x4fd501(0x1bc)][_0x4fd501(0x1c2)](-0x64));}),_0x33544b[_0x23f4fb(0x12c)]['on'](_0xad24a6(0x1b1),_0x449c1e=>{const _0x3f9879=_0x23f4fb,_0x4d2744=_0xad24a6,_0x2a53b5=_0x449c1e[_0x3f9879(0x162)]();_0x3eae6a[_0x4d2744(0x19b)+'t'][_0x4d2744(0x1b2)](_0x2a53b5),_0x3eae6a[_0x4d2744(0x19b)+'t'][_0x4d2744(0x1a8)]>0x64&&(_0x3eae6a[_0x4d2744(0x19b)+'t']=_0x3eae6a[_0x4d2744(0x19b)+'t'][_0x3f9879(0x109)](-0x32));}),_0x33544b['on'](_0xad24a6(0x1b4),_0x3f089a=>{const _0x300a22=_0xad24a6;_0x3eae6a[_0x300a22(0x198)]=_0x300a22(0x1ac),_0x3eae6a[_0x300a22(0x19f)]=_0x3f089a;}),_0x33544b['on'](_0xad24a6(0x1ce),_0xe806c=>{const _0x18d69e=_0x23f4fb,_0x28a741=_0xad24a6;_0x3eae6a[_0x28a741(0x198)]=_0x28a741(0x1ce),_0x3eae6a[_0x28a741(0x19b)+'t'][_0x28a741(0x1b2)](_0x18d69e(0x129)+_0x18d69e(0x13e)+_0xe806c[_0x28a741(0x1bf)]);}),this[_0xad24a6(0x1a0)][_0xad24a6(0x1b3)](_0x4171f5,_0x3eae6a),{'id':_0x4171f5,'pid':_0x33544b[_0x23f4fb(0x10e)]};}[_0x30e07f(0x1c1)](_0xab5a66,_0x2fbcc0=0x1388){const _0x3ee461=_0xb168,_0x555627=_0x30e07f,_0x5a18ec=this[_0x555627(0x1a0)][_0x555627(0x1c3)](_0xab5a66);if(!_0x5a18ec)return{'found':![],'error':_0x555627(0x1ba)+_0xab5a66+(_0x555627(0x195)+'d.')};const _0x4694cf=Date['now']()-_0x5a18ec[_0x555627(0x1a2)];let _0x3a9fe6=_0x5a18ec[_0x555627(0x1bc)][_0x555627(0x1cf)](''),_0x50f510=_0x5a18ec['errorOutpu'+'t'][_0x555627(0x1cf)](''),_0x2cc382=_0x5a18ec[_0x555627(0x19f)];if(_0x5a18ec[_0x555627(0x198)]===_0x555627(0x1ac)||_0x5a18ec['status']===_0x3ee461(0x15e)){const _0x1a7a72=validateTerminalCommand(_0x5a18ec[_0x555627(0x1b9)],_0x3a9fe6,_0x50f510);!_0x1a7a72[_0x555627(0x192)]&&(_0x3a9fe6=_0x1a7a72[_0x3ee461(0x12a)],_0x2cc382=0x1);}const _0x518488=_0x3a9fe6[_0x555627(0x1a8)]>_0x2fbcc0?_0x3a9fe6[_0x555627(0x1c2)](-_0x2fbcc0):_0x3a9fe6,_0x5c06d8=_0x50f510[_0x555627(0x1a8)]>0x7d0?_0x50f510[_0x555627(0x1c2)](-0x7d0):_0x50f510;return{'found':!![],'id':_0xab5a66,'command':_0x5a18ec[_0x555627(0x1b9)],'status':_0x5a18ec[_0x555627(0x198)],'exitCode':_0x2cc382,'elapsedMs':_0x4694cf,'output':_0x518488,'errors':_0x5c06d8,'outputTruncated':_0x3a9fe6[_0x555627(0x1a8)]>_0x2fbcc0};}[_0x8726db(0x108)](_0x599948,_0x3c877d){const _0x500f4b=_0x8726db,_0x4d4721=_0x30e07f,_0x240592=this[_0x500f4b(0x14c)][_0x4d4721(0x1c3)](_0x599948);if(!_0x240592)return{'success':![],'error':_0x500f4b(0x15c)+_0x599948+(_0x4d4721(0x195)+'d.')};if(_0x240592[_0x4d4721(0x198)]!==_0x4d4721(0x1b5))return{'success':![],'error':_0x4d4721(0x1ba)+_0x599948+(_0x500f4b(0x130)+_0x500f4b(0x156)+_0x4d4721(0x1c4))+_0x240592[_0x4d4721(0x198)]+').'};if(!_0x240592['process'][_0x500f4b(0x143)][_0x4d4721(0x1cb)])return{'success':![],'error':_0x4d4721(0x1ba)+_0x599948+(_0x4d4721(0x1bb)+_0x4d4721(0x1ad)+_0x4d4721(0x1c8))};return _0x240592['process'][_0x4d4721(0x19a)][_0x4d4721(0x1c9)](_0x3c877d),{'success':!![],'message':_0x4d4721(0x194)+_0x3c877d[_0x4d4721(0x1a8)]+(_0x4d4721(0x19e)+_0x4d4721(0x197)+_0x4d4721(0x1d0))+_0x599948+'\x22.'};}['terminate'](_0x570a1c){const _0x78eb67=_0x30e07f,_0x4329f8=this[_0x78eb67(0x1a0)][_0x78eb67(0x1c3)](_0x570a1c);if(!_0x4329f8)return{'success':![],'error':_0x78eb67(0x1ba)+_0x570a1c+(_0x78eb67(0x195)+'d.')};if(_0x4329f8[_0x78eb67(0x198)]!==_0x78eb67(0x1b5))return{'success':!![],'message':_0x78eb67(0x1a3)+_0x78eb67(0x1a6)+_0x4329f8[_0x78eb67(0x198)]+'.'};return _0x4329f8[_0x78eb67(0x1b7)][_0x78eb67(0x1c5)](_0x78eb67(0x196)),_0x4329f8[_0x78eb67(0x198)]=_0x78eb67(0x1a1),{'success':!![],'message':_0x78eb67(0x1ba)+_0x570a1c+(_0x78eb67(0x19d)+_0x78eb67(0x199))};}[_0x30e07f(0x1a7)+_0x30e07f(0x1d1)](){const _0x3bb0a4=_0x30e07f,_0x4010b2=[];for(const [_0xd1b257,_0x589ebf]of this[_0x3bb0a4(0x1a0)]){_0x4010b2[_0x3bb0a4(0x1b2)]({'id':_0xd1b257,'command':_0x589ebf[_0x3bb0a4(0x1b9)],'status':_0x589ebf[_0x3bb0a4(0x198)],'elapsedMs':Date[_0x3bb0a4(0x19c)]()-_0x589ebf[_0x3bb0a4(0x1a2)],'exitCode':_0x589ebf[_0x3bb0a4(0x19f)]});}return _0x4010b2;}[_0x30e07f(0x1a4)](){const _0x2b6d41=_0x8726db,_0x2c56b3=_0x30e07f,_0x5155c6=[...this[_0x2b6d41(0x14c)][_0x2c56b3(0x1a5)]()],_0x233fef=_0x5155c6[_0x2c56b3(0x1a9)](([,_0x25472f])=>_0x25472f[_0x2b6d41(0x152)]!==_0x2c56b3(0x1b5));if(_0x233fef[_0x2b6d41(0x132)]>0x14){const _0x59eaea=_0x233fef[_0x2b6d41(0x109)](0x0,_0x233fef[_0x2c56b3(0x1a8)]-0x14);for(const [_0x236a22]of _0x59eaea){this[_0x2c56b3(0x1a0)][_0x2c56b3(0x1d2)](_0x236a22);}}}}export const processManager=new ProcessManager();function _0xb168(_0x20c365,_0x1a5328){_0x20c365=_0x20c365-0x105;const _0x23d5f4=_0x23d5();let _0xb168f8=_0x23d5f4[_0x20c365];if(_0xb168['lZoDAv']===undefined){var _0x1b53df=function(_0x14251d){const _0x42faf7='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x19ae18='',_0x37e1fb='';for(let _0x247205=0x0,_0x2e1a8d,_0x5ea04f,_0x6737d3=0x0;_0x5ea04f=_0x14251d['charAt'](_0x6737d3++);~_0x5ea04f&&(_0x2e1a8d=_0x247205%0x4?_0x2e1a8d*0x40+_0x5ea04f:_0x5ea04f,_0x247205++%0x4)?_0x19ae18+=String['fromCharCode'](0xff&_0x2e1a8d>>(-0x2*_0x247205&0x6)):0x0){_0x5ea04f=_0x42faf7['indexOf'](_0x5ea04f);}for(let _0x206bbe=0x0,_0x23e62a=_0x19ae18['length'];_0x206bbe<_0x23e62a;_0x206bbe++){_0x37e1fb+='%'+('00'+_0x19ae18['charCodeAt'](_0x206bbe)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x37e1fb);};_0xb168['luOwCm']=_0x1b53df,_0xb168['kmVdGO']={},_0xb168['lZoDAv']=!![];}const _0x5dfd4d=_0x23d5f4[0x0],_0x4007b1=_0x20c365+_0x5dfd4d,_0x5e852b=_0xb168['kmVdGO'][_0x4007b1];return!_0x5e852b?(_0xb168f8=_0xb168['luOwCm'](_0xb168f8),_0xb168['kmVdGO'][_0x4007b1]=_0xb168f8):_0xb168f8=_0x5e852b,_0xb168f8;}function _0x2465(){const _0x4cfded=_0x8726db,_0x2d7cb6=[_0x4cfded(0x13a),'z2v0',_0x4cfded(0x14d),_0x4cfded(0x142),_0x4cfded(0x10f),_0x4cfded(0x121)+'i',_0x4cfded(0x146),_0x4cfded(0x15d),_0x4cfded(0x140)+'TVveLHDW',_0x4cfded(0x10d)+'u',_0x4cfded(0x124)+_0x4cfded(0x134),'mty0mZaYmt'+_0x4cfded(0x11c),'zxjYB3i',_0x4cfded(0x112),'C3mGiG',_0x4cfded(0x115),_0x4cfded(0x138),_0x4cfded(0x11d),_0x4cfded(0x141),_0x4cfded(0x149),_0x4cfded(0x139),_0x4cfded(0x111)+'91BG',_0x4cfded(0x137),'CYb0BYbWCM'+'9Jzq',_0x4cfded(0x154),'zwqU',_0x4cfded(0x12d),_0x4cfded(0x105)+_0x4cfded(0x153),_0x4cfded(0x126),'iIb0zxjTAw'+_0x4cfded(0x133),_0x4cfded(0x136)+_0x4cfded(0x114),'zxHPDenVzg'+'u','ChjVy2vZC2'+'vZ','DgvYBwLUyx'+'rLza','C3rHCNruAw'+'1L','uhjVy2vZCY'+_0x4cfded(0x131),_0x4cfded(0x117),'zw50CMLLCW',_0x4cfded(0x155),_0x4cfded(0x135)+_0x4cfded(0x113),_0x4cfded(0x10c),'zMLSDgvY','C3rHCNrqCM'+'9Jzq',_0x4cfded(0x11f)+'C',_0x4cfded(0x127),_0x4cfded(0x163)+'L0yq','mtC4mZK5mM'+_0x4cfded(0x10a),'x2nVDw50zx'+'i',_0x4cfded(0x145),_0x4cfded(0x116),_0x4cfded(0x14a),_0x4cfded(0x144),_0x4cfded(0x107),_0x4cfded(0x123),_0x4cfded(0x147),_0x4cfded(0x125),_0x4cfded(0x12f)+'bYrM5Yqq','y29TBwfUza','uhjVy2vZCY'+'aI','iIbZDgrPBI'+'bPCW',_0x4cfded(0x10b),_0x4cfded(0x12b)+'rRChm','mti1mdG0Eg'+_0x4cfded(0x13f),_0x4cfded(0x106),'mJaWu3DgvK'+'zf',_0x4cfded(0x120)+'vZ'];return _0x2465=function(){return _0x2d7cb6;},_0x2465();}
+// server/tools/ProcessManager.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔄 PROCESS MANAGER — Track background/long-running commands
+// Enables command_status, send_command_input, and read_terminal tools
+// ═══════════════════════════════════════════════════════════════════
+
+import { spawn } from 'child_process';
+import { validateTerminalCommand } from '../constants/safety.js';
+
+class ProcessManager {
+	constructor() {
+		/** @type {Map<string, { process: ChildProcess, output: string[], status: string, command: string, startTime: number }>} */
+		this.processes = new Map();
+		this._counter = 0;
+	}
+
+	/**
+	 * Start a command in the background
+	 * @param {string} command The shell command to run
+	 * @param {string} cwd Working directory
+	 * @returns {{ id: string, pid: number }}
+	 */
+	startProcess(command, cwd) {
+		const id = `proc_${Date.now()}_${++this._counter}`;
+
+		// Early validation (e.g. bare 'npm run')
+		const validation = validateTerminalCommand(command);
+		if (!validation.valid) {
+			const entry = {
+				process: { kill: () => {}, stdin: { writable: false } },
+				output: [validation.output],
+				errorOutput: [],
+				status: 'done',
+				command,
+				startTime: Date.now(),
+				exitCode: 1
+			};
+			this.processes.set(id, entry);
+			return { id, pid: 0 };
+		}
+
+		const child = spawn('bash', ['-c', command], {
+			cwd: cwd || process.cwd(),
+			env: { ...process.env },
+			stdio: ['pipe', 'pipe', 'pipe']
+		});
+
+		const entry = {
+			process: child,
+			output: [],
+			errorOutput: [],
+			status: 'running',
+			command,
+			startTime: Date.now(),
+			exitCode: null
+		};
+
+		// Capture stdout
+		child.stdout.on('data', (data) => {
+			const text = data.toString();
+			entry.output.push(text);
+			// Keep only last 200 lines to prevent memory bloat
+			if (entry.output.length > 200) {
+				entry.output = entry.output.slice(-100);
+			}
+		});
+
+		// Capture stderr
+		child.stderr.on('data', (data) => {
+			const text = data.toString();
+			entry.errorOutput.push(text);
+			if (entry.errorOutput.length > 100) {
+				entry.errorOutput = entry.errorOutput.slice(-50);
+			}
+		});
+
+		// Track exit
+		child.on('close', (code) => {
+			entry.status = 'done';
+			entry.exitCode = code;
+		});
+
+		child.on('error', (err) => {
+			entry.status = 'error';
+			entry.errorOutput.push(`Process error: ${err.message}`);
+		});
+
+		this.processes.set(id, entry);
+
+		return { id, pid: child.pid };
+	}
+
+	/**
+	 * Get the status and output of a background command
+	 * @param {string} id Process ID
+	 * @param {number} [lastNChars=5000] How many characters of output to return
+	 */
+	getStatus(id, lastNChars = 5000) {
+		const entry = this.processes.get(id);
+		if (!entry) {
+			return { found: false, error: `Process "${id}" not found.` };
+		}
+
+		const elapsed = Date.now() - entry.startTime;
+		let fullOutput = entry.output.join('');
+		let fullErrors = entry.errorOutput.join('');
+		let exitCode = entry.exitCode;
+
+		// Post-execution validation if finished
+		if (entry.status === 'done' || entry.status === 'error') {
+			const validation = validateTerminalCommand(entry.command, fullOutput, fullErrors);
+			if (!validation.valid) {
+				fullOutput = validation.output;
+				exitCode = 1;
+			}
+		}
+
+		// Return last N chars
+		const output = fullOutput.length > lastNChars
+			? fullOutput.slice(-lastNChars)
+			: fullOutput;
+
+		const errors = fullErrors.length > 2000
+			? fullErrors.slice(-2000)
+			: fullErrors;
+
+		return {
+			found: true,
+			id,
+			command: entry.command,
+			status: entry.status,
+			exitCode: exitCode,
+			elapsedMs: elapsed,
+			output,
+			errors,
+			outputTruncated: fullOutput.length > lastNChars
+		};
+	}
+
+	/**
+	 * Send input (stdin) to a running process
+	 * @param {string} id Process ID
+	 * @param {string} input The text to send to stdin
+	 */
+	sendInput(id, input) {
+		const entry = this.processes.get(id);
+		if (!entry) {
+			return { success: false, error: `Process "${id}" not found.` };
+		}
+		if (entry.status !== 'running') {
+			return { success: false, error: `Process "${id}" is not running (status: ${entry.status}).` };
+		}
+		if (!entry.process.stdin.writable) {
+			return { success: false, error: `Process "${id}" stdin is not writable.` };
+		}
+
+		entry.process.stdin.write(input);
+		return { success: true, message: `Sent ${input.length} characters to process "${id}".` };
+	}
+
+	/**
+	 * Terminate a running process
+	 * @param {string} id Process ID
+	 */
+	terminate(id) {
+		const entry = this.processes.get(id);
+		if (!entry) {
+			return { success: false, error: `Process "${id}" not found.` };
+		}
+		if (entry.status !== 'running') {
+			return { success: true, message: `Process already ${entry.status}.` };
+		}
+
+		entry.process.kill('SIGTERM');
+		entry.status = 'terminated';
+		return { success: true, message: `Process "${id}" terminated.` };
+	}
+
+	/**
+	 * List all tracked processes
+	 */
+	listProcesses() {
+		const list = [];
+		for (const [id, entry] of this.processes) {
+			list.push({
+				id,
+				command: entry.command,
+				status: entry.status,
+				elapsedMs: Date.now() - entry.startTime,
+				exitCode: entry.exitCode
+			});
+		}
+		return list;
+	}
+
+	/**
+	 * Clean up old completed processes (keep last 20)
+	 */
+	cleanup() {
+		const entries = [...this.processes.entries()];
+		const completed = entries.filter(([, e]) => e.status !== 'running');
+		if (completed.length > 20) {
+			const toRemove = completed.slice(0, completed.length - 20);
+			for (const [id] of toRemove) {
+				this.processes.delete(id);
+			}
+		}
+	}
+}
+
+// Singleton
+export const processManager = new ProcessManager();

@@ -1,1 +1,202 @@
-const _0x48e07b=_0x2ce9;(function(_0x37ba10,_0x21f495){const _0x42f6f4=_0x2ce9,_0x403409=_0x37ba10();while(!![]){try{const _0x583c45=-parseInt(_0x42f6f4(0x178))/0x1+-parseInt(_0x42f6f4(0x140))/0x2+-parseInt(_0x42f6f4(0x15a))/0x3*(-parseInt(_0x42f6f4(0x1b0))/0x4)+-parseInt(_0x42f6f4(0x168))/0x5*(-parseInt(_0x42f6f4(0x1ba))/0x6)+parseInt(_0x42f6f4(0x1aa))/0x7*(-parseInt(_0x42f6f4(0x192))/0x8)+-parseInt(_0x42f6f4(0x18e))/0x9+parseInt(_0x42f6f4(0x1c6))/0xa;if(_0x583c45===_0x21f495)break;else _0x403409['push'](_0x403409['shift']());}catch(_0x1c5461){_0x403409['push'](_0x403409['shift']());}}}(_0x238c,0x2ac1b));function _0x238c(){const _0x3272f5=['Eti5mNP4AKX6yq','BLr1zM0','BI9QC29U','Dwu5DhzH','Eti5vxPnte51zW','qNDMvW','z2v0sw5MBW','nvzeyq','Dxz3EhL6qujdra','rgyWrZrquuC3nW','DMC5vKjJyK1dtq','qu05uejh','odKRlZ0','EMD2wNKZALbdAa','DLL2yq','tdz6Cq','B2H6mKqWrhHZyq','BKHcyq','wvOWmtiZndu2nW','DxjS','y29UzMLNugf0Aa','Eti5vujnDKPezW','EtnXr0rNoeC','odDcsK90sgW','ruzhseLks0XntG','sxbPztvwAwm1wa','Be5MmxL3ntbeDW','BwnWlMPZB24','qZnYwuf3nu5bDW','Be1qwKiYneD6tq','Dtj2wurnDLLPzW','oxz6Cq','nvv6Cq','rgC5vKjOBq','yu9dvW','sgPbCq','qZnYtennDKS','mtK0mgjmr0DnCa','yM1cmMzlENe','AwD6vKr3nuTVsq','ChvZAa','otfcrW','qJi5u0nx','Dg9tDhjPBMC','ovrPyq','C3rHDhvZ','ENHQvxL3v0D0Dq','q2H2wKfH','BKPLwM5KBtvTsW','zJr5m2j5','y29UzMLN','Bu1uEeqZyJv3yq','w01ducbdBgLLBG','mtGYnZi2B3bZsgjY','C2HPzNq','qMDmwKrLzLnczG','BuK0vW','qJjQuxP3BJa','seXcCq','y2HHCKf0','t1bruLnuvvzxwa','DNnTwxrl','DLv6yq','q2DMwumYDq','Bg9N','Dtj2wurnDLLPyq','BdnYvKiYwfPSmG','C2XPy2u','ENC1mennteXdvW','igv4DgvYBMfSia','q2C5uejoCuDdtq','rhHYtw9H','qZj2wurnDLLdvW','rgDMmer4BtzPyq','DuT6uur2','mJm4mZyYm3vYuvnKrG','BxrHmM1lDNj2sW','ELDemwPTq3e','ALLIogLH','mJyYnfHIA3HJuq','EtnYuejnq0DezW','ENDUt0jzyu4','qK01thKZCKX6yW','tfzcrW','qZnYserODLO','qxC1v0r4CNr5mG','CLbcvW','x2rPC2nVDMvYva','EtjMu0jMCLzcmG','BNfPyq','B3rPng9KDvD5tq','CLzcvW','Df0G8j+uLYbdB25Uzq','ExHQtKnx','qND2wKmYzK56Cq','EJj2ma','rhDMvurODLrSmG','EdjYuemYBLzetq','qxHUyKnoAKHfCq','rgC5vKjOBvz5mG','rhHQuW','zJbbyq','rgD2nerH','mJKWnxH6tMzwDG','ywjJzgvMz2HPAG','De04r0rOAKHctG','Aw5KzxHpzG','nvPYAhjV','rgyWrZrqwwzPyq','mZyWndHyBwPis1C','DZaXzhvJyMrczW','BgLZDefSBfrVBW','zw52','B0LIAxzMCNfPzW','q012shPLELbczW','ENHQwuiZAq','rgyWrZrpCZu3nW','DNL2z1bqDMe','zLncyq','mZCWmMDHEuLtBq','BgvUz3rO','ANnVBG','weH5rW','igLZig5VDcbJBW','y29TBwfUza','Eti5vxPnte4','BuPhwg10zMHdzq','Bxr5v290EvDTta','AwHYvKiYwfPPzW','oeD6EeGW','Dg9VBhm','mZa1nZK3mfH4r0XRCG','Eti5vej3zLv6yq','B29SCW','BKPTv21AAtb0zW','otu0mZrAtuHZC2C','DK5bCq','sxbPzxPiqxDyta'];_0x238c=function(){return _0x3272f5;};return _0x238c();}const _0x1b308b=_0x3f98;(function(_0x1f1898,_0x3e953d){const _0x510015=_0x2ce9,_0x36ec55=_0x3f98,_0x2adc20=_0x1f1898();while(!![]){try{const _0x9d83eb=-parseInt(_0x36ec55(0x68))/0x1*(parseInt(_0x36ec55(0x6c))/0x2)+parseInt(_0x36ec55(0x9c))/0x3*(-parseInt(_0x36ec55(0xa5))/0x4)+-parseInt(_0x36ec55(0x83))/0x5+-parseInt(_0x36ec55(0x85))/0x6*(-parseInt(_0x36ec55(0x92))/0x7)+parseInt(_0x36ec55(0x75))/0x8*(parseInt(_0x36ec55(0x81))/0x9)+parseInt(_0x36ec55(0x97))/0xa+parseInt(_0x36ec55(0x94))/0xb;if(_0x9d83eb===_0x3e953d)break;else _0x2adc20['push'](_0x2adc20['shift']());}catch(_0x122dbd){_0x2adc20[_0x510015(0x16b)](_0x2adc20[_0x510015(0x179)]());}}}(_0x2c94,0x456ea));import{exec}from'child_process';import{promisify}from'util';import _0x22505d from'fs/promises';function _0x3f98(_0x8d5063,_0x4590f4){const _0xa51801=_0x2ce9;_0x8d5063=_0x8d5063-0x64;const _0x379a23=_0x2c94();let _0x132b5d=_0x379a23[_0x8d5063];if(_0x3f98['pCilNc']===undefined){var _0xb8f4ef=function(_0x5df800){const _0x455e8b=_0x2ce9,_0x38bff3=_0x455e8b(0x1ab)+'klmnopqrst'+_0x455e8b(0x14b)+_0x455e8b(0x15b)+_0x455e8b(0x17f)+_0x455e8b(0x155)+_0x455e8b(0x14f);let _0x168452='',_0x374dcc='';for(let _0x2449a7=0x0,_0x2eb0c4,_0x2a6937,_0x3eeda0=0x0;_0x2a6937=_0x5df800[_0x455e8b(0x17e)](_0x3eeda0++);~_0x2a6937&&(_0x2eb0c4=_0x2449a7%0x4?_0x2eb0c4*0x40+_0x2a6937:_0x2a6937,_0x2449a7++%0x4)?_0x168452+=String['fromCharCo'+'de'](0xff&_0x2eb0c4>>(-0x2*_0x2449a7&0x6)):0x0){_0x2a6937=_0x38bff3[_0x455e8b(0x1ad)](_0x2a6937);}for(let _0x84b9f7=0x0,_0x6fc6ab=_0x168452[_0x455e8b(0x1bb)];_0x84b9f7<_0x6fc6ab;_0x84b9f7++){_0x374dcc+='%'+('00'+_0x168452['charCodeAt'](_0x84b9f7)[_0x455e8b(0x16e)](0x10))[_0x455e8b(0x186)](-0x2);}return decodeURIComponent(_0x374dcc);};_0x3f98[_0xa51801(0x180)]=_0xb8f4ef,_0x3f98[_0xa51801(0x18d)]={},_0x3f98['pCilNc']=!![];}const _0x2d7c42=_0x379a23[0x0],_0x11e5fb=_0x8d5063+_0x2d7c42,_0x1773e2=_0x3f98['uKzQDv'][_0x11e5fb];return!_0x1773e2?(_0x132b5d=_0x3f98[_0xa51801(0x180)](_0x132b5d),_0x3f98[_0xa51801(0x18d)][_0x11e5fb]=_0x132b5d):_0x132b5d=_0x1773e2,_0x132b5d;}import _0x293d4f from'path';const execAsync=promisify(exec);function _0x2ce9(_0x69759b,_0x5a084f){_0x69759b=_0x69759b-0x13d;const _0x238c79=_0x238c();let _0x2ce9a1=_0x238c79[_0x69759b];if(_0x2ce9['wNcACQ']===undefined){var _0x242a9e=function(_0x3208b7){const _0x338a75='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x22505d='',_0x293d4f='';for(let _0x1f1898=0x0,_0x3e953d,_0x36ec55,_0x2adc20=0x0;_0x36ec55=_0x3208b7['charAt'](_0x2adc20++);~_0x36ec55&&(_0x3e953d=_0x1f1898%0x4?_0x3e953d*0x40+_0x36ec55:_0x36ec55,_0x1f1898++%0x4)?_0x22505d+=String['fromCharCode'](0xff&_0x3e953d>>(-0x2*_0x1f1898&0x6)):0x0){_0x36ec55=_0x338a75['indexOf'](_0x36ec55);}for(let _0x9d83eb=0x0,_0x122dbd=_0x22505d['length'];_0x9d83eb<_0x122dbd;_0x9d83eb++){_0x293d4f+='%'+('00'+_0x22505d['charCodeAt'](_0x9d83eb)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x293d4f);};_0x2ce9['NQWrtv']=_0x242a9e,_0x2ce9['IzuuMC']={},_0x2ce9['wNcACQ']=!![];}const _0x4be432=_0x238c79[0x0],_0x46a8a8=_0x69759b+_0x4be432,_0x893476=_0x2ce9['IzuuMC'][_0x46a8a8];return!_0x893476?(_0x2ce9a1=_0x2ce9['NQWrtv'](_0x2ce9a1),_0x2ce9['IzuuMC'][_0x46a8a8]=_0x2ce9a1):_0x2ce9a1=_0x893476,_0x2ce9a1;}class MCPClient{constructor(){const _0x2ddb0c=_0x2ce9,_0x24290f=_0x3f98;this[_0x24290f(0xa7)+'s']=new Map(),this[_0x2ddb0c(0x157)]=null;}async[_0x1b308b(0xb8)](_0x26b1bf){const _0x3136b1=_0x2ce9,_0x45af72=_0x1b308b;this[_0x45af72(0xa8)]=_0x293d4f[_0x45af72(0x89)](_0x26b1bf,_0x45af72(0xb3),_0x3136b1(0x15e));try{const _0x4a6eaa=await _0x22505d[_0x45af72(0x66)](this['configPath'],_0x45af72(0x77)),_0x264603=JSON[_0x45af72(0x9d)](_0x4a6eaa);if(_0x264603[_0x45af72(0x70)]&&typeof _0x264603[_0x45af72(0x70)]===_0x45af72(0x9f))for(const [_0x35268c,_0x350738]of Object[_0x45af72(0x6b)](_0x264603[_0x45af72(0x70)])){await this[_0x45af72(0x72)](_0x35268c,_0x350738);}console[_0x45af72(0xb2)](_0x45af72(0x93)+_0x45af72(0xa2)+'d\x20'+this[_0x45af72(0xa7)+'s'][_0x45af72(0x9a)]+(_0x3136b1(0x188)+_0x45af72(0x8d)+'s'));}catch(_0x327dcd){console[_0x45af72(0xb2)](_0x45af72(0x93)+_0x45af72(0xaf)+_0x45af72(0xb4)+_0x45af72(0xb0)+_0x45af72(0x9e)+_0x45af72(0xac)+_0x45af72(0x70));}}async[_0x1b308b(0x72)](_0x3c5419,_0x470962){const _0x5d8ef0=_0x2ce9,_0x3727a7=_0x1b308b;try{console[_0x3727a7(0xb2)](_0x3727a7(0x93)+_0x5d8ef0(0x19f)+_0x3727a7(0x6e)+_0x3c5419+'\x20('+(_0x470962[_0x3727a7(0xae)]||_0x470962[_0x3727a7(0x8b)])+')');const _0x23ec94={'name':_0x3c5419,'config':_0x470962,'tools':[],'status':_0x3727a7(0x74),'connectedAt':Date[_0x3727a7(0x82)]()};if(_0x470962[_0x3727a7(0xae)]){const _0x29f13e=await this[_0x3727a7(0x7a)+_0x3727a7(0x6d)](_0x3c5419,_0x470962);_0x23ec94[_0x5d8ef0(0x1c5)]=_0x29f13e,_0x23ec94[_0x3727a7(0xa1)]=_0x3727a7(0xa9),console[_0x5d8ef0(0x183)](_0x3727a7(0x93)+_0x3727a7(0x64)+_0x3c5419+':\x20'+_0x29f13e[_0x3727a7(0x73)]+(_0x3727a7(0x90)+_0x3727a7(0x79)));}else _0x470962[_0x3727a7(0x8b)]&&(_0x23ec94[_0x3727a7(0xa1)]=_0x3727a7(0xa9),console[_0x5d8ef0(0x183)](_0x3727a7(0x93)+_0x3727a7(0x64)+_0x3c5419+(_0x3727a7(0x65)+_0x3727a7(0xb1)+_0x3727a7(0x78))));this['connection'+'s'][_0x3727a7(0x69)](_0x3c5419,_0x23ec94);}catch(_0x45af80){console[_0x3727a7(0x7b)](_0x5d8ef0(0x177)+_0x3727a7(0x87)+_0x3727a7(0xb7)+_0x3727a7(0x8e)+_0x3c5419+':\x20'+_0x45af80[_0x3727a7(0xa0)]),this[_0x3727a7(0xa7)+'s'][_0x3727a7(0x69)](_0x3c5419,{'name':_0x3c5419,'config':_0x470962,'tools':[],'status':_0x3727a7(0x67),'error':_0x45af80[_0x3727a7(0xa0)]});}}async[_0x48e07b(0x19a)+_0x48e07b(0x13e)](_0x49fd93,_0x1fe47b){const _0x332a16=_0x1b308b,_0xab9327=[];if(_0x1fe47b[_0x332a16(0x91)]&&Array[_0x332a16(0xaa)](_0x1fe47b[_0x332a16(0x91)]))for(const _0x4a5891 of _0x1fe47b[_0x332a16(0x91)]){_0xab9327[_0x332a16(0xa6)]({'name':_0x49fd93+'/'+_0x4a5891[_0x332a16(0x7c)],'description':_0x4a5891[_0x332a16(0x9b)+'n']||_0x332a16(0x84)+_0x49fd93,'inputSchema':_0x4a5891[_0x332a16(0x86)+'a']||{'type':'object','properties':{}},'source':_0x49fd93});}return _0xab9327;}async[_0x1b308b(0x8f)](_0x167c9e,_0x477acd,_0x2972cc={}){const _0x4234c7=_0x48e07b,_0x2ea441=_0x1b308b,_0x344bfe=this[_0x2ea441(0xa7)+'s'][_0x2ea441(0x71)](_0x167c9e);if(!_0x344bfe)return{'error':_0x2ea441(0x96)+_0x2ea441(0xa4)+_0x167c9e,'isError':!![]};if(_0x344bfe[_0x2ea441(0xa1)]!==_0x2ea441(0xa9))return{'error':_0x2ea441(0xad)+_0x167c9e+(_0x4234c7(0x1be)+_0x2ea441(0x8a)+_0x2ea441(0xb5))+_0x344bfe[_0x2ea441(0xa1)]+')','isError':!![]};try{if(_0x344bfe[_0x2ea441(0x80)][_0x4234c7(0x1bf)]){const _0x25d2b9=JSON[_0x2ea441(0x6a)]({'jsonrpc':_0x2ea441(0xb6),'id':Date[_0x2ea441(0x82)](),'method':_0x2ea441(0x76),'params':{'name':_0x477acd,'arguments':_0x2972cc}}),{stdout:_0x4dead3}=await execAsync(_0x2ea441(0x98)+_0x25d2b9+_0x2ea441(0xab)+_0x344bfe[_0x2ea441(0x80)][_0x2ea441(0xae)]+'\x20'+(_0x344bfe[_0x4234c7(0x175)][_0x2ea441(0xa3)]||[])[_0x2ea441(0x89)]('\x20'),{'timeout':0x7530,'env':{...process.env,..._0x344bfe[_0x2ea441(0x80)][_0x4234c7(0x1b3)]||{}}});try{const _0x4f36ed=JSON[_0x2ea441(0x9d)](_0x4dead3);return _0x4f36ed['result']||_0x4f36ed;}catch{return{'content':[{'type':_0x2ea441(0x88),'text':_0x4dead3}]};}}if(_0x344bfe[_0x2ea441(0x80)][_0x4234c7(0x156)]){const _0x40f9d9=await fetch(_0x344bfe[_0x2ea441(0x80)][_0x2ea441(0x8b)]+(_0x2ea441(0x6f)+'l'),{'method':_0x2ea441(0x7e),'headers':{'Content-Type':_0x2ea441(0x7f)+_0x4234c7(0x145)},'body':JSON[_0x2ea441(0x6a)]({'name':_0x477acd,'arguments':_0x2972cc})});return await _0x40f9d9[_0x4234c7(0x1bc)]();}return{'error':_0x2ea441(0x7d)+_0x2ea441(0x8c)+'le','isError':!![]};}catch(_0x1a1761){return{'error':_0x1a1761[_0x2ea441(0xa0)],'isError':!![]};}}[_0x1b308b(0x99)+'ls'](){const _0x1faae6=_0x1b308b,_0x3e8dbb=[];for(const [,_0x18e707]of this['connection'+'s']){_0x18e707[_0x1faae6(0xa1)]===_0x1faae6(0xa9)&&_0x3e8dbb[_0x1faae6(0xa6)](..._0x18e707[_0x1faae6(0x91)]);}return _0x3e8dbb;}[_0x48e07b(0x149)](){const _0x475707=_0x48e07b,_0x52e17c=_0x1b308b,_0x5cc71e={};for(const [_0x48b777,_0x60d3ac]of this[_0x52e17c(0xa7)+'s']){_0x5cc71e[_0x48b777]={'status':_0x60d3ac[_0x475707(0x170)],'toolCount':_0x60d3ac[_0x475707(0x1c5)][_0x52e17c(0x73)],'tools':_0x60d3ac[_0x52e17c(0x91)][_0x52e17c(0x95)](_0x20fb6c=>_0x20fb6c[_0x52e17c(0x7c)]),'error':_0x60d3ac[_0x52e17c(0x67)]||null};}return{'serverCount':this[_0x52e17c(0xa7)+'s'][_0x52e17c(0x9a)],'totalTools':this[_0x475707(0x1b2)+'ls']()[_0x52e17c(0x73)],'servers':_0x5cc71e};}}export const mcpClient=new MCPClient();export default mcpClient;function _0x2c94(){const _0x541496=_0x48e07b,_0x2c1ec4=[_0x541496(0x1a2),'y29UBMvJDa','BgvUz3rO',_0x541496(0x158)+'LUzW',_0x541496(0x153),_0x541496(0x1a6)+_0x541496(0x1b9),_0x541496(0x18a),_0x541496(0x167),_0x541496(0x143),_0x541496(0x1a4)+_0x541496(0x151),'D2fYBG','BMfTzq',_0x541496(0x1ac)+'nWBW',_0x541496(0x146),'yxbWBgLJyx'+_0x541496(0x199),_0x541496(0x1c0),_0x541496(0x13f)+_0x541496(0x1ae),'BM93',_0x541496(0x19d)+_0x541496(0x174),_0x541496(0x14d)+_0x541496(0x16f),_0x541496(0x18f)+_0x541496(0x166),_0x541496(0x198)+_0x541496(0x17d),_0x541496(0x14c)+_0x541496(0x142),_0x541496(0x1a9),_0x541496(0x14e),_0x541496(0x195)+_0x541496(0x165),_0x541496(0x1a7),'CNqGyxzHAw'+_0x541496(0x1bd),'tunqihnLCN'+'zLCG',_0x541496(0x159),_0x541496(0x19b)+'W',_0x541496(0x1c3)+'rPCW',_0x541496(0x164),'mZy0n0nLAu'+_0x541496(0x162),_0x541496(0x1b1)+'LLBG',_0x541496(0x173)+_0x541496(0x1b8),_0x541496(0x148),_0x541496(0x161)+_0x541496(0x14a),'mZe0odG0me'+_0x541496(0x190),_0x541496(0x194),_0x541496(0x17a)+_0x541496(0x19e),'C2L6zq',_0x541496(0x150)+_0x541496(0x199),_0x541496(0x1c2)+'H4t0LYuG',_0x541496(0x182),'zcdIGjqGBM'+_0x541496(0x1c4),_0x541496(0x17c),_0x541496(0x1a1),_0x541496(0x197),'Df0G8j+uJc'+_0x541496(0x169),_0x541496(0x1a0),_0x541496(0x16a)+'a','ngzry3HtuG',_0x541496(0x172),_0x541496(0x158)+_0x541496(0x196),_0x541496(0x147)+_0x541496(0x1a8),'y29UBMvJDg'+'vK',_0x541496(0x1a5),_0x541496(0x191),_0x541496(0x171)+_0x541496(0x19c),_0x541496(0x184),_0x541496(0x13d),_0x541496(0x1b7)+_0x541496(0x15c),_0x541496(0x160)+_0x541496(0x16c),_0x541496(0x189)+_0x541496(0x141),'Bg9N',_0x541496(0x15d)+'0',_0x541496(0x1a3)+'1JCa',_0x541496(0x18c),_0x541496(0x17b),'zcb0BYbJB2'+_0x541496(0x163),'Aw5PDgLHBg'+_0x541496(0x152),_0x541496(0x1af),_0x541496(0x1b4)+_0x541496(0x181),_0x541496(0x1b5)+'u',_0x541496(0x1b6),_0x541496(0x1c1)+_0x541496(0x144),'C2v0',_0x541496(0x15f)+'z5',_0x541496(0x187),_0x541496(0x176),_0x541496(0x16d),_0x541496(0x193)+'86ia',_0x541496(0x185)+_0x541496(0x154),_0x541496(0x18b)];return _0x2c94=function(){return _0x2c1ec4;},_0x2c94();}
+// mcp/mcp-client.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔌 Phase C2: MCP Client — Connects to external MCP servers
+// Discovers tools from external MCP providers and makes them
+// available to the agent system
+// ═══════════════════════════════════════════════════════════════════
+
+import { exec } from 'child_process';
+import { promisify } from 'util';
+import fs from 'fs/promises';
+import path from 'path';
+
+const execAsync = promisify(exec);
+
+class MCPClient {
+	constructor() {
+		this.connections = new Map(); // name → { config, tools, status }
+		this.configPath = null;
+	}
+
+	/**
+	 * 🚀 Initialize from .quantum/mcp.json config
+	 */
+	async initialize(workspacePath) {
+		this.configPath = path.join(workspacePath, '.quantum', 'mcp.json');
+
+		try {
+			const configRaw = await fs.readFile(this.configPath, 'utf8');
+			const config = JSON.parse(configRaw);
+
+			if (config.servers && typeof config.servers === 'object') {
+				for (const [name, serverConfig] of Object.entries(config.servers)) {
+					await this.connect(name, serverConfig);
+				}
+			}
+
+			console.log(`[MCP Client] 🔌 Loaded ${this.connections.size} external MCP servers`);
+		} catch (e) {
+			// No .quantum/mcp.json — that's fine
+			console.log('[MCP Client] ℹ️ No .quantum/mcp.json found — no external MCP servers');
+		}
+	}
+
+	/**
+	 * 🔗 Connect to an external MCP server
+	 */
+	async connect(name, config) {
+		try {
+			console.log(`[MCP Client] 🔗 Connecting to: ${name} (${config.command || config.url})`);
+
+			const connection = {
+				name,
+				config,
+				tools: [],
+				status: 'connecting',
+				connectedAt: Date.now()
+			};
+
+			// For stdio-based MCP servers
+			if (config.command) {
+				// Discover tools by sending initialize + tools/list
+				const tools = await this._discoverTools(name, config);
+				connection.tools = tools;
+				connection.status = 'connected';
+				console.log(`[MCP Client] ✅ ${name}: ${tools.length} tools discovered`);
+			}
+			// For HTTP-based MCP servers
+			else if (config.url) {
+				connection.status = 'connected';
+				console.log(`[MCP Client] ✅ ${name}: HTTP endpoint registered`);
+			}
+
+			this.connections.set(name, connection);
+		} catch (e) {
+			console.warn(`[MCP Client] ⚠️ Failed to connect to ${name}: ${e.message}`);
+			this.connections.set(name, {
+				name,
+				config,
+				tools: [],
+				status: 'error',
+				error: e.message
+			});
+		}
+	}
+
+	/**
+	 * 🔧 Discover tools from a stdio MCP server
+	 */
+	async _discoverTools(name, config) {
+		// In a full implementation, this would start the MCP server process
+		// and communicate via JSON-RPC over stdio. For now, we parse the config.
+		const tools = [];
+
+		if (config.tools && Array.isArray(config.tools)) {
+			for (const tool of config.tools) {
+				tools.push({
+					name: `${name}/${tool.name}`,
+					description: tool.description || `Tool from ${name}`,
+					inputSchema: tool.inputSchema || { type: 'object', properties: {} },
+					source: name
+				});
+			}
+		}
+
+		return tools;
+	}
+
+	/**
+	 * 🔧 Call a tool on an external MCP server
+	 */
+	async callTool(serverName, toolName, args = {}) {
+		const connection = this.connections.get(serverName);
+		if (!connection) {
+			return { error: `Server not found: ${serverName}`, isError: true };
+		}
+
+		if (connection.status !== 'connected') {
+			return { error: `Server ${serverName} is not connected (status: ${connection.status})`, isError: true };
+		}
+
+		try {
+			// For stdio servers: pipe JSON-RPC call
+			if (connection.config.command) {
+				const input = JSON.stringify({
+					jsonrpc: '2.0',
+					id: Date.now(),
+					method: 'tools/call',
+					params: {
+						name: toolName,
+						arguments: args
+					}
+				});
+
+				const { stdout } = await execAsync(
+					`echo '${input}' | ${connection.config.command} ${(connection.config.args || []).join(' ')}`,
+					{
+						timeout: 30000,
+						env: { ...process.env, ...(connection.config.env || {}) }
+					}
+				);
+
+				try {
+					const response = JSON.parse(stdout);
+					return response.result || response;
+				} catch {
+					return { content: [{ type: 'text', text: stdout }] };
+				}
+			}
+
+			// For HTTP servers: POST request
+			if (connection.config.url) {
+				const response = await fetch(`${connection.config.url}/tools/call`, {
+					method: 'POST',
+					headers: { 'Content-Type': 'application/json' },
+					body: JSON.stringify({ name: toolName, arguments: args })
+				});
+				return await response.json();
+			}
+
+			return { error: 'No transport available', isError: true };
+		} catch (e) {
+			return { error: e.message, isError: true };
+		}
+	}
+
+	/**
+	 * 📋 List all tools from all connected servers
+	 */
+	listAllTools() {
+		const allTools = [];
+		for (const [, connection] of this.connections) {
+			if (connection.status === 'connected') {
+				allTools.push(...connection.tools);
+			}
+		}
+		return allTools;
+	}
+
+	/**
+	 * 📊 Get connection info
+	 */
+	getInfo() {
+		const servers = {};
+		for (const [name, conn] of this.connections) {
+			servers[name] = {
+				status: conn.status,
+				toolCount: conn.tools.length,
+				tools: conn.tools.map(t => t.name),
+				error: conn.error || null
+			};
+		}
+		return {
+			serverCount: this.connections.size,
+			totalTools: this.listAllTools().length,
+			servers
+		};
+	}
+}
+
+// Singleton
+export const mcpClient = new MCPClient();
+export default mcpClient;

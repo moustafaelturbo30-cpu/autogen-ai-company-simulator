@@ -1,1 +1,486 @@
-function _0x1777(){const _0x3a39d0=['rhHTnG','DujSuuvY','CgfYC2u','weTPz3Pi','DhLtouLqAw5jnG','qZnUshOYDq','q2H2ma','wvOWmtiZndu2nW','q2Dysejnnvbctq','l2fWAs9WCM9Qzq','oxn0ztfsqwe','BgvUz3rO','Cti5vujnDKPezW','qMD2vxOZCK8','twKYAY95uxe','EtjMmhKYrW','ENHQwuiZAq','qJnXr3Pnotfctq','EMC5m0jnwfz5DW','EMDMmhLX','mJuYndi2ouvdBxbPwa','CNKVC3rHDhm','qwDMwG','y2HHDa','yMPPyq','DuD6Cq','CLr6D3zbreC','rhC1sW','DZbUt3L4CKrPBW','wfz5Cq','q2DMwxL3mvO','yKPbyq','AJfbCq','Aw5KzxHpzG','zc86C2vZC2LVBG','ovf6Cq','CxvPCMvK','q2HQvNKYDLPdwq','odCZnJC1rKXTCxr5','q2HQvKfnDKPezq','yK1bCq','nteWmJG2ww91rhnH','EJj2mhr3DLPdmG','qND2wKmYzK56Dq','EtnXvNPNotnctq','AwDQmuf3weTVsq','BM93','ndi2tKDXwfbp','yM9KEq','q2HQvKfnDKPezG','z2v0','zK56Cq','EtnXvKmZCKHeAa','CMvNAxn0zxjLza','EMDMmhL0t0C','Dg9tDhjPBMC','odKRlZ0','qZj2wKmYtfzctG','y0zluvDhDNe','u0D5vW','ExDYs3r3DLPdmG','ANnVBG','rhHUtenh','Aw5nzJj5sNLsBG','C2XPy2u','mMTgEKHUsvmYEq','qND2wKmYzK56Cq','EJj2vuf4DLO','zYbHz2vUDhm6','zxjYB3i','C2vYig1LC3nHzW','C3rHDhvZ','BfPquhPH','q005u3PX','CKrPyq','A0rky2jM','ovLPz0rm','ALbcrW','ogORDvbzyM1cmG','CMvHzezPBgu','DcbMB3vUza','DwHQvKfnDKPeyW','yLbcyq','nduZC3rwBgrk','z2v0twvZC2fNzq','qwDMwumYDJbWEa','De1Lte5L','zgf0ytOG','EJj2ma','CNKVBwvZC2fNzq','nwP6yq','q05lvKmYDLPdmG','qxC1tMLLzNfZEa','EtjithKYvfDcmG','u2vZC2LVBIbVCG','Eti5vujnDKPezW','q2HQvNKYDLPdmq','qZnYshOYDq','zLnbCq','Dtj2wKmYtfzcsq','EJj2mhuYDLPdmG','EtnQthL4CKX1mG','q2HQvKj3tfP6Ea','BKP1nw1kCtbUsW','EMD2u3P4CKX1mG','4PYfienOyxqGjIbq','BMrbD0XI','DLPdvW','nfaYBwLLDLLdtq','w0fqsv0G4P2mievY','DJb6rW','q1K4nKmYDLPdmG','BdjMv0fZou9bEa','tfveyq','DLPSvW','BdjMv0fZouPbzW','q005wwLNreXeAa','BLPXwM9KCLDbzG','y2HHCKf0','BNr1wM1KrZbTzq','BvPhmg90BvDVDW','B05UtemZBLbcmG','yKLeCq','Eu05s0vX','yNrez2zzrgDmvq','qND2mhL3CKHezW','CtjiserJyu1PzG','BKPIverlzNfbta','ouH6yq','ENnImejzyq','yLLcvW','qZnYwuf3nu5bDW','ChvZAa','DMukcG','Bgq6','ENHUmuj3DvzVtq','AwCXtemZBKH6mG','BM8Ty2fJAgu','CLPPyq','Eti5vurNDLveyq','AMvJDcbcDwLSza','EKzVD21I','w1bYB2PLy3rDia','EMD2u3P4CKW','z2v0u3rHDhvZ','ovLPAg4W','Be1qwKiYna','rgnItuiZDLv6yq','q2C5wKrH','Dxz3EhL6qujdra','rgC5ANuWoxreAa','CMfUzg9Tvvvjra','BwfW','qZj2mhnNDKH6zW','t1bruLnuvvzxwa','mJeZmZy4nZbTwfHpzgK','CLnetwK','CNKVC2vZC2LVBG','DLDbmNjAqMe','tfzcrW','lNPPCa','tfv5vW','DLveyq','mtm4nZC3nLvSDhbOva','q29UDgvUDc1uEq','rgnIwxP3zKTfCW','C3rHz2u','qu05uejh','mJe3neHvtunMra','q0LIs0iZrfvczW','yK1cvW','qZnYsenoCNvbDW','C3rYAw5NAwz5','B0LIuNP3DLDSDW','qZj2ma','rhD2wKrH','Cg9ZDa','BLPTnw50BvLVzW','DhD2wKmYzK56CW','zJbSvW','qZn2sumZCLLbDW','BwvZC2fNzq','EJj2mhuZCKHeAa','zKTbDZvoAwe','yLDdrW','ENHiuemZCLP1mW','ALLes3z3qwe','y3DK','qxDythPJyK1cmW','ExHXr0j3DLPdmG','w0fqsv0Gq2HLyW','DZbUvKnNtfncmW','C2HPzNq','Dgv4Dc9LDMvUDa','qK05mW','BdjMv0fZouPcmW','D25SB2fKAw5NoG','qMD2wMLNnvzeyW','4P2mievYCM9YigrV','DgLTzxn0yw1W','BeK0vq','qZj2wurnDLK','BNrIvhP3tgTftq','CMvUyw1Lu2vZCW','CKHeyq','ogORCeWRkZrkwq','mNLsEvnX','odHMu3rnBuu','ntKXmZvgEvLkwvG','zNjVBunOyxjdBW','BhHUmennDKHcDa','y2HHCKnVzgvbDa','z2v0qwXSqwDLBG','C2v0sgvHzgvY','DZbUt3L4CKrPCa','rgHYuejnq0DdmW','qxC5vq','rgDiuejnvfbctq','nfaYBwLLAJfbDW','ENC1s0nNovbctG','l2fWAs9OAxn0BW','yLvcvW'];_0x1777=function(){return _0x3a39d0;};return _0x1777();}(function(_0xc4c12d,_0x28a4a8){const _0x12f432=_0x242e,_0x52bb28=_0xc4c12d();while(!![]){try{const _0x5ce0bb=parseInt(_0x12f432(0x1f9))/0x1*(-parseInt(_0x12f432(0x24e))/0x2)+parseInt(_0x12f432(0x298))/0x3+parseInt(_0x12f432(0x249))/0x4+parseInt(_0x12f432(0x276))/0x5*(parseInt(_0x12f432(0x2b3))/0x6)+parseInt(_0x12f432(0x2ad))/0x7+parseInt(_0x12f432(0x275))/0x8*(parseInt(_0x12f432(0x2aa))/0x9)+-parseInt(_0x12f432(0x241))/0xa;if(_0x5ce0bb===_0x28a4a8)break;else _0x52bb28['push'](_0x52bb28['shift']());}catch(_0xdff826){_0x52bb28['push'](_0x52bb28['shift']());}}}(_0x1777,0x847f5),function(_0x1521ee,_0x5b3a92){const _0x4dc4b7=_0x242e,_0x16cbe4=_0x16f6,_0x5449e7=_0x1521ee();while(!![]){try{const _0x448a68=-parseInt(_0x16cbe4(0xed))/0x1+parseInt(_0x16cbe4(0x100))/0x2*(parseInt(_0x16cbe4(0x143))/0x3)+-parseInt(_0x16cbe4(0x14a))/0x4*(parseInt(_0x16cbe4(0x12f))/0x5)+-parseInt(_0x16cbe4(0x133))/0x6+parseInt(_0x16cbe4(0x110))/0x7+-parseInt(_0x16cbe4(0x144))/0x8+parseInt(_0x16cbe4(0xf7))/0x9*(parseInt(_0x16cbe4(0x10d))/0xa);if(_0x448a68===_0x5b3a92)break;else _0x5449e7['push'](_0x5449e7[_0x4dc4b7(0x266)]());}catch(_0x30ad91){_0x5449e7[_0x4dc4b7(0x22a)](_0x5449e7['shift']());}}}(_0x3993,0x917c1));function _0x3993(){const _0x445efb=_0x242e,_0x21187c=['rMfPBgvKih'+'rVia','BgrPBMCGqv'+_0x445efb(0x29c),_0x445efb(0x2a9)+_0x445efb(0x2a3),_0x445efb(0x2c3)+_0x445efb(0x292),_0x445efb(0x25f)+_0x445efb(0x247),_0x445efb(0x20b)+_0x445efb(0x211),_0x445efb(0x2ba),_0x445efb(0x23a),_0x445efb(0x20a)+'LVBG',_0x445efb(0x224)+_0x445efb(0x228),_0x445efb(0x254),'ndHbzgXuvw'+'y',_0x445efb(0x257)+_0x445efb(0x28e),_0x445efb(0x268),_0x445efb(0x22d)+_0x445efb(0x2a4),'EMLWugf0Aa',_0x445efb(0x235),_0x445efb(0x1f7)+_0x445efb(0x2ac),'mJG1mtCYt2'+_0x445efb(0x210),_0x445efb(0x2b0)+_0x445efb(0x2a1),'C2XPy2u',_0x445efb(0x238),_0x445efb(0x21f)+_0x445efb(0x200),_0x445efb(0x20e)+_0x445efb(0x211),_0x445efb(0x278)+_0x445efb(0x2bf),_0x445efb(0x2af)+'LK',_0x445efb(0x2a0)+_0x445efb(0x1f1),'CM9Qzwn0ie'+_0x445efb(0x2a4),_0x445efb(0x294),_0x445efb(0x29f),'AYbYzxn1Bw'+_0x445efb(0x29d),_0x445efb(0x26b)+_0x445efb(0x250),'D3jPDgu',_0x445efb(0x290)+_0x445efb(0x245),'l2fWAs9WCM'+_0x445efb(0x2a7),_0x445efb(0x253)+_0x445efb(0x208),_0x445efb(0x25a)+'5N','uhjVAMvJDc'+'bUBW','CNjVCJO',_0x445efb(0x231),'y2XVC2u','w1bYB2PLy3'+_0x445efb(0x1f0),_0x445efb(0x24d),'CY9ZDhjLyw'+'0',_0x445efb(0x1fe),_0x445efb(0x262)+'iG',_0x445efb(0x293),_0x445efb(0x206)+'jLCq','Bgrjza','DgLTzxn0yw'+'1W',_0x445efb(0x207),'uhjVAMvJDc'+_0x445efb(0x25e),_0x445efb(0x263)+_0x445efb(0x2b7),_0x445efb(0x20c)+'m','B21WDcbPCY'+'bYzq',_0x445efb(0x229)+'z5',_0x445efb(0x1f7)+_0x445efb(0x220),'ANnVBG',_0x445efb(0x221),_0x445efb(0x2b5)+'8',_0x445efb(0x2ae)+'fNzq',_0x445efb(0x2a2),_0x445efb(0x216)+'n0BW',_0x445efb(0x284),'ndKXmtL6wx'+_0x445efb(0x242),_0x445efb(0x1ee),'zMLSzxm',_0x445efb(0x201)+_0x445efb(0x245),_0x445efb(0x2b8)+_0x445efb(0x218),_0x445efb(0x281)+_0x445efb(0x230),_0x445efb(0x2b1)+'a',_0x445efb(0x1e9),_0x445efb(0x212)+'9YoG',_0x445efb(0x26f),_0x445efb(0x21e)+_0x445efb(0x260),_0x445efb(0x280)+_0x445efb(0x287),'C3rHDhvZ',_0x445efb(0x205)+'vK','CM9S',_0x445efb(0x273)+_0x445efb(0x222)+'zW',_0x445efb(0x296)+'q',_0x445efb(0x27f)+'C',_0x445efb(0x289),_0x445efb(0x21b)+'j2v0C','zc9YzxzLCN'+'qVoG',_0x445efb(0x27d)+_0x445efb(0x272),_0x445efb(0x227),_0x445efb(0x202)+'mUlG','lZPZzxnZAw'+'9Usq',_0x445efb(0x24b)+'bMBW',_0x445efb(0x28c)+'C','yxj0Aw5Nig'+_0x445efb(0x2a4),_0x445efb(0x1f4)+_0x445efb(0x25d),_0x445efb(0x255),_0x445efb(0x2ab)+'LK',_0x445efb(0x269)+_0x445efb(0x1f8),_0x445efb(0x270)+'S',_0x445efb(0x21a)+'rPBG',_0x445efb(0x26e),_0x445efb(0x21d)+_0x445efb(0x29e),_0x445efb(0x28a),'l2fWAs9Hz2'+_0x445efb(0x248),_0x445efb(0x27c)+_0x445efb(0x2be),_0x445efb(0x2bd)+'m',_0x445efb(0x1ef),_0x445efb(0x209)+_0x445efb(0x283),_0x445efb(0x265)+'rDia',_0x445efb(0x291),'BwvZC2fNzx'+'m','ihjLCxvPCM'+'vK',_0x445efb(0x1e7)+_0x445efb(0x288)+_0x445efb(0x274),_0x445efb(0x215)+'LVBG',_0x445efb(0x219)+_0x445efb(0x259),_0x445efb(0x239),_0x445efb(0x23f)+'vY','zgvMyxvSDa',_0x445efb(0x1fb)+_0x445efb(0x214),_0x445efb(0x258)+'bPCW',_0x445efb(0x25c)+'m',_0x445efb(0x1e8),_0x445efb(0x295)+'q',_0x445efb(0x23c)+_0x445efb(0x1f3),_0x445efb(0x24f)+_0x445efb(0x226),'y29TCgXLDg'+'u',_0x445efb(0x223)+'e',_0x445efb(0x203)+_0x445efb(0x217),_0x445efb(0x212)+_0x445efb(0x237),_0x445efb(0x251)+'1L',_0x445efb(0x2c2),_0x445efb(0x212)+_0x445efb(0x1f2),_0x445efb(0x225)+'G',_0x445efb(0x27e),'C2vUza',_0x445efb(0x29a),_0x445efb(0x20d)+_0x445efb(0x244),_0x445efb(0x297),'B3qVC3rHDh'+'vZ',_0x445efb(0x2c0)+_0x445efb(0x2b7),_0x445efb(0x22e)+'uGBG'];return _0x3993=function(){return _0x21187c;},_0x3993();}function _0x16f6(_0x229e00,_0x347c49){const _0x493a59=_0x242e;_0x229e00=_0x229e00-0xd0;const _0x4f8451=_0x3993();let _0x268da1=_0x4f8451[_0x229e00];if(_0x16f6['zFowmb']===undefined){var _0x120110=function(_0x228060){const _0x4ba880=_0x242e,_0x8441ec='abcdefghij'+'klmnopqrst'+_0x4ba880(0x23b)+'EFGHIJKLMN'+_0x4ba880(0x240)+_0x4ba880(0x28b)+_0x4ba880(0x2bc);let _0xa06ff3='',_0x5e2569='';for(let _0x2c2bc6=0x0,_0x29bfcf,_0x271ec6,_0x312de2=0x0;_0x271ec6=_0x228060[_0x4ba880(0x21c)](_0x312de2++);~_0x271ec6&&(_0x29bfcf=_0x2c2bc6%0x4?_0x29bfcf*0x40+_0x271ec6:_0x271ec6,_0x2c2bc6++%0x4)?_0xa06ff3+=String[_0x4ba880(0x277)+'de'](0xff&_0x29bfcf>>(-0x2*_0x2c2bc6&0x6)):0x0){_0x271ec6=_0x8441ec[_0x4ba880(0x2a5)](_0x271ec6);}for(let _0x3fedf9=0x0,_0xf29f47=_0xa06ff3[_0x4ba880(0x28f)];_0x3fedf9<_0xf29f47;_0x3fedf9++){_0x5e2569+='%'+('00'+_0xa06ff3[_0x4ba880(0x279)](_0x3fedf9)[_0x4ba880(0x2bb)](0x10))[_0x4ba880(0x2c4)](-0x2);}return decodeURIComponent(_0x5e2569);};_0x16f6[_0x493a59(0x1fc)]=_0x120110,_0x16f6[_0x493a59(0x285)]={},_0x16f6[_0x493a59(0x233)]=!![];}const _0x3bbd44=_0x4f8451[0x0],_0x138096=_0x229e00+_0x3bbd44,_0x16f7bf=_0x16f6['uBlQEr'][_0x138096];return!_0x16f7bf?(_0x268da1=_0x16f6[_0x493a59(0x1fc)](_0x268da1),_0x16f6['uBlQEr'][_0x138096]=_0x268da1):_0x268da1=_0x16f7bf,_0x268da1;}function _0x242e(_0x5bb04b,_0x3eeb9b){_0x5bb04b=_0x5bb04b-0x1e7;const _0x1777de=_0x1777();let _0x242ef3=_0x1777de[_0x5bb04b];if(_0x242e['nnDKgB']===undefined){var _0x530a50=function(_0x1206f0){const _0x164d94='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1521ee='',_0x5b3a92='';for(let _0x16cbe4=0x0,_0x5449e7,_0x448a68,_0x30ad91=0x0;_0x448a68=_0x1206f0['charAt'](_0x30ad91++);~_0x448a68&&(_0x5449e7=_0x16cbe4%0x4?_0x5449e7*0x40+_0x448a68:_0x448a68,_0x16cbe4++%0x4)?_0x1521ee+=String['fromCharCode'](0xff&_0x5449e7>>(-0x2*_0x16cbe4&0x6)):0x0){_0x448a68=_0x164d94['indexOf'](_0x448a68);}for(let _0x21187c=0x0,_0x229e00=_0x1521ee['length'];_0x21187c<_0x229e00;_0x21187c++){_0x5b3a92+='%'+('00'+_0x1521ee['charCodeAt'](_0x21187c)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5b3a92);};_0x242e['oDlnJa']=_0x530a50,_0x242e['iPVizH']={},_0x242e['nnDKgB']=!![];}const _0x30f988=_0x1777de[0x0],_0x35d82e=_0x5bb04b+_0x30f988,_0x3184cf=_0x242e['iPVizH'][_0x35d82e];return!_0x3184cf?(_0x242ef3=_0x242e['oDlnJa'](_0x242ef3),_0x242e['iPVizH'][_0x35d82e]=_0x242ef3):_0x242ef3=_0x3184cf,_0x242ef3;}import{log}from'../utils/logging.js';export function setupOrchestratedRoutes(_0x54f31a,{chatAgent:_0x43dc40,memories:_0x2dda7b,Memory:_0x8db3be,agentRegistry:_0x4aa82e,chatHistory:_0x33fdd5,copilotService:_0xc8f1f6,activeSessions:_0x25ab1c,tryJson:_0x4af199,normalizeToFiles:_0x5a170d,calculateProgress:_0x385743,log:_0x49ca5b,path:_0x2fad4f,fs:_0x3e3f4d,loadDB:_0x39c51c}){const _0x3b2dff=_0x242e,_0x57ae93=_0x16f6;_0x49ca5b(_0x57ae93(0x109)+_0x57ae93(0x141)+_0x3b2dff(0x232)+_0x57ae93(0x104)+'.'),_0x54f31a[_0x57ae93(0x13f)](_0x57ae93(0x11d)+_0x57ae93(0x131),async(_0x844a2d,_0x13b9ae)=>{const _0xdd9cff=_0x3b2dff,_0x275d37=_0x57ae93;try{const {message:_0x800c5e,sessionId:_0x14b71c,agentName:_0x2bde06}=_0x844a2d[_0x275d37(0xe7)];if(!_0x800c5e)return _0x13b9ae[_0x275d37(0xf9)](0x190)[_0x275d37(0xe6)]({'success':![],'error':_0x275d37(0x122)+_0x275d37(0x11a)});const _0x4fb967=_0x14b71c||crypto[_0xdd9cff(0x23d)]();!_0x2dda7b[_0x275d37(0x132)](_0x4fb967)&&_0x2dda7b[_0x275d37(0x142)](_0x4fb967,new _0x8db3be(_0x4fb967));const _0xc32ffd=_0x2bde06||_0x275d37(0xf4);_0x49ca5b(_0x275d37(0x113)+_0xdd9cff(0x1ec)+_0x275d37(0x103)+_0xc32ffd+':\x20'+_0x800c5e[_0x275d37(0xd1)](0x0,0x32)+_0x275d37(0x10f));const _0x399bb8=await _0x43dc40(_0xc32ffd,[{'role':_0x275d37(0x12d),'content':_0x800c5e}],{'sessionId':_0x4fb967,'temperature':0.7});_0x13b9ae[_0x275d37(0xe6)]({'success':!![],'response':_0x399bb8,'agent':_0xc32ffd,'sessionId':_0x4fb967,'timestamp':new Date()[_0x275d37(0x126)+'g']()});}catch(_0x346129){console[_0x275d37(0x154)](_0x275d37(0x152)+'rror:',_0x346129),_0x13b9ae[_0x275d37(0xf9)](0x1f4)[_0x275d37(0xe6)]({'success':![],'error':_0x346129[_0x275d37(0x124)],'details':_0x275d37(0x138)+_0x275d37(0x13a)+_0x275d37(0xe1)});}}),_0x54f31a[_0x57ae93(0x13f)](_0x57ae93(0x15a)+'ct/build',async(_0x246e5d,_0x54b5aa)=>{const _0x23f026=_0x3b2dff,_0x33977d=_0x57ae93;try{const {prompt:_0x53b8f1,sessionId:_0x3a1be8}=_0x246e5d[_0x23f026(0x2b4)];if(!_0x53b8f1)return _0x54b5aa[_0x33977d(0xf9)](0x190)[_0x33977d(0xe6)]({'success':![],'error':_0x33977d(0xe0)+_0x33977d(0xe3)+_0x23f026(0x2a8)});const _0x11ca0c=_0x3a1be8||crypto[_0x23f026(0x23d)](),_0x25fd7c=_0x33977d(0xe8)+Date[_0x33977d(0x145)]();_0x49ca5b(_0x33977d(0xd6)+_0x33977d(0xfc)+_0x33977d(0xf3)+_0x53b8f1[_0x33977d(0xd1)](0x0,0x32)+_0x33977d(0x10f)),_0x25ab1c[_0x33977d(0x142)](_0x11ca0c,{'projectId':_0x25fd7c,'prompt':_0x53b8f1,'stage':_0x33977d(0x107),'startTime':Date[_0x23f026(0x2b2)](),'messages':[],'files':[]}),buildProjectAsync(_0x11ca0c,_0x53b8f1,_0x25fd7c)[_0x33977d(0xdb)](_0x5626f9=>{const _0x5ae952=_0x23f026,_0x4f51a3=_0x33977d;console[_0x4f51a3(0x154)](_0x5ae952(0x234)+_0x4f51a3(0xf8)+_0x4f51a3(0xda)+_0x25fd7c+':',_0x5626f9);const _0x52f2fb=_0x25ab1c['get'](_0x11ca0c);_0x52f2fb&&(_0x52f2fb[_0x4f51a3(0xdf)]=_0x4f51a3(0x154),_0x52f2fb[_0x5ae952(0x1eb)]=_0x5626f9[_0x4f51a3(0x124)]);}),_0x54b5aa[_0x33977d(0xe6)]({'success':!![],'sessionId':_0x11ca0c,'projectId':_0x25fd7c,'message':_0x33977d(0xe5)+'ild\x20starte'+'d','statusUrl':_0x33977d(0x15a)+_0x33977d(0xf1)+_0x11ca0c});}catch(_0x4fd230){console[_0x33977d(0x154)](_0x23f026(0x234)+_0x33977d(0x12b)+_0x33977d(0x108)+_0x23f026(0x22c),_0x4fd230),_0x54b5aa['status'](0x1f4)[_0x33977d(0xe6)]({'success':![],'error':_0x4fd230[_0x33977d(0x124)]});}}),_0x54f31a[_0x57ae93(0xd9)](_0x57ae93(0x112)+_0x57ae93(0xd8),(_0xbd9d5e,_0x499760)=>{const _0x156fc3=_0x3b2dff,_0x481ada=_0x57ae93;_0x499760[_0x156fc3(0x27b)](_0x156fc3(0x24a)+'pe',_0x156fc3(0x267)+_0x481ada(0x150)+_0x481ada(0x121)+'-8'),_0x499760[_0x481ada(0x11f)]('Cache-Cont'+_0x481ada(0xfb),_0x156fc3(0x22f)),_0x499760[_0x481ada(0x11f)](_0x481ada(0x159),'keep-alive');try{const _0x417ab8=_0x4aa82e[_0x156fc3(0x27a)+'ts']();_0x499760['write'](_0x156fc3(0x1fd)+JSON[_0x156fc3(0x252)]({'type':_0x481ada(0xfa),'agents':_0x417ab8})+'\x0a\x0a');}catch(_0x56c699){_0x499760[_0x481ada(0x158)](_0x481ada(0x13e)+JSON[_0x481ada(0xe4)]({'type':_0x481ada(0x154),'message':_0x56c699['message']})+'\x0a\x0a');}const _0x3a2a31=setInterval(()=>{const _0x51aad2=_0x156fc3,_0x468f9d=_0x481ada;_0x499760[_0x468f9d(0x158)](_0x468f9d(0xd0)+_0x51aad2(0x22b));},0x3a98);_0xbd9d5e['on'](_0x481ada(0xd5),()=>{clearInterval(_0x3a2a31);});}),_0x54f31a[_0x3b2dff(0x2b6)](_0x57ae93(0x15a)+_0x57ae93(0xf1)+_0x57ae93(0x14e),(_0x5d51de,_0x5261f9)=>{const _0x597658=_0x3b2dff,_0x482086=_0x57ae93;try{const {sessionId:_0x4df34b}=_0x5d51de[_0x482086(0xea)],_0x38a8b6=_0x25ab1c[_0x482086(0xd9)](_0x4df34b);if(!_0x38a8b6)return _0x5261f9[_0x482086(0xf9)](0x194)[_0x482086(0xe6)]({'success':![],'error':_0x482086(0x116)+_0x482086(0x11e)});_0x5261f9[_0x482086(0xe6)]({'success':!![],'projectId':_0x38a8b6['projectId'],'stage':_0x38a8b6[_0x482086(0xdf)],'progress':_0x385743(_0x38a8b6[_0x597658(0x24c)]),'messages':_0x38a8b6[_0x482086(0x119)][_0x482086(0x14c)](-0xa),'files':_0x38a8b6[_0x482086(0xef)][_0x482086(0x118)],'error':_0x38a8b6[_0x482086(0x154)]||null,'elapsedTime':Date[_0x482086(0x145)]()-_0x38a8b6[_0x482086(0x12c)]});}catch(_0x14fbf0){console['error'](_0x482086(0xd6)+_0x482086(0x12e)+_0x482086(0x102)+_0x482086(0xec),_0x14fbf0),_0x5261f9[_0x482086(0xf9)](0x1f4)[_0x482086(0xe6)]({'success':![],'error':_0x14fbf0[_0x482086(0x124)]});}}),_0x54f31a[_0x3b2dff(0x2b6)](_0x3b2dff(0x28d)+'ct/check-r'+_0x57ae93(0x146)+_0x57ae93(0xdd),async(_0x587f1c,_0x4c0c1d)=>{const _0x488778=_0x3b2dff,_0x42f4c3=_0x57ae93;try{const {buildId:_0x49b278}=_0x587f1c[_0x42f4c3(0xea)],_0x5aaffb=_0x2fad4f[_0x42f4c3(0xd7)](process[_0x488778(0x261)](),_0x42f4c3(0xf6),_0x42f4c3(0x134),_0x42f4c3(0x12a)+'s'),_0x4d3f97=_0x2fad4f[_0x42f4c3(0xd7)](_0x5aaffb,_0x49b278+_0x42f4c3(0x14d));if(_0x3e3f4d[_0x42f4c3(0x13c)](_0x4d3f97)){const _0x4c183b=await _0x3e3f4d[_0x42f4c3(0xe2)][_0x488778(0x1f5)](_0x4d3f97,'utf8'),_0x55f7ad=JSON[_0x488778(0x286)](_0x4c183b);_0x4c0c1d[_0x42f4c3(0xe6)]({'canResume':!![],'stage':_0x55f7ad[_0x42f4c3(0xdf)],'timestamp':_0x55f7ad[_0x42f4c3(0xde)]});}else _0x4c0c1d['json']({'canResume':![]});}catch(_0x5edf29){console[_0x488778(0x1eb)](_0x488778(0x264)+_0x42f4c3(0x156)+_0x42f4c3(0xd3),_0x5edf29),_0x4c0c1d[_0x42f4c3(0xe6)]({'canResume':![],'error':_0x5edf29[_0x42f4c3(0x124)]});}}),_0x54f31a[_0x57ae93(0xd9)](_0x57ae93(0x112)+'s',(_0x34d381,_0x1627b2)=>{const _0x52ce3e=_0x3b2dff,_0x585fd2=_0x57ae93;try{const _0x4ad801=_0x4aa82e[_0x52ce3e(0x27a)+'ts']();_0x1627b2[_0x52ce3e(0x2c1)]({'success':!![],'agents':_0x4ad801});}catch(_0x53c751){console[_0x585fd2(0x154)](_0x52ce3e(0x213)+_0x585fd2(0x10e)+_0x52ce3e(0x1ea),_0x53c751),_0x1627b2[_0x585fd2(0xf9)](0x1f4)[_0x585fd2(0xe6)]({'success':![],'error':_0x53c751[_0x585fd2(0x124)]});}}),_0x54f31a[_0x57ae93(0xd9)](_0x57ae93(0xeb)+_0x3b2dff(0x243)+'s',(_0x3ae6cc,_0x2f7474)=>{const _0x3bb5f=_0x3b2dff,_0x1d67b8=_0x57ae93;try{const _0x4b810f=_0x33fdd5[_0x1d67b8(0x140)+'s']();_0x2f7474[_0x1d67b8(0xe6)]({'success':!![],'sessions':_0x4b810f});}catch(_0x1d78ec){_0x2f7474[_0x1d67b8(0xf9)](0x1f4)[_0x3bb5f(0x2c1)]({'success':![],'error':_0x1d78ec[_0x1d67b8(0x124)]});}}),_0x54f31a[_0x57ae93(0x13f)](_0x57ae93(0xeb)+_0x57ae93(0xf0),(_0xa85b44,_0x49f0d7)=>{const _0x4f3f03=_0x3b2dff,_0x462d20=_0x57ae93;try{const {title:_0x49bdd5}=_0xa85b44[_0x462d20(0xe7)],_0x234abc=_0x33fdd5[_0x462d20(0x13d)+_0x462d20(0x130)](_0x49bdd5),_0x22dc39=_0x33fdd5[_0x462d20(0x140)](_0x234abc);_0x49f0d7[_0x462d20(0xe6)]({'success':!![],'session':_0x22dc39});}catch(_0x3b97fc){_0x49f0d7[_0x4f3f03(0x1ed)](0x1f4)[_0x462d20(0xe6)]({'success':![],'error':_0x3b97fc[_0x462d20(0x124)]});}}),_0x54f31a[_0x57ae93(0x148)](_0x57ae93(0xeb)+_0x3b2dff(0x243)+_0x57ae93(0xee),(_0x524a8c,_0x190636)=>{const _0x50277a=_0x3b2dff,_0x4a3563=_0x57ae93;try{const {id:_0x5d0369}=_0x524a8c[_0x4a3563(0xea)],_0x4f592e=_0x33fdd5[_0x4a3563(0x14f)+_0x4a3563(0x130)](_0x5d0369);_0x190636['json']({'success':_0x4f592e});}catch(_0x31e2a9){_0x190636[_0x4a3563(0xf9)](0x1f4)[_0x50277a(0x2c1)]({'success':![],'error':_0x31e2a9[_0x4a3563(0x124)]});}}),_0x54f31a[_0x57ae93(0x148)](_0x57ae93(0xeb)+_0x57ae93(0xf0)+_0x57ae93(0x105)+_0x57ae93(0x101)+_0x57ae93(0x151),(_0x173a15,_0x282c85)=>{const _0x285441=_0x3b2dff,_0x1b1a3d=_0x57ae93;try{const {sessionId:_0x5dfde6,messageId:_0x1d9c60}=_0x173a15[_0x1b1a3d(0xea)],_0x4281fa=_0x33fdd5['revertToMe'+_0x1b1a3d(0xff)](_0x5dfde6,_0x1d9c60);_0x4281fa?_0x282c85[_0x1b1a3d(0xe6)]({'success':!![],'messages':_0x33fdd5[_0x285441(0x1fa)+'s'](_0x5dfde6)}):_0x282c85[_0x1b1a3d(0xf9)](0x194)[_0x1b1a3d(0xe6)]({'success':![],'error':_0x285441(0x204)+_0x1b1a3d(0x137)+_0x1b1a3d(0x125)});}catch(_0x547895){_0x282c85[_0x1b1a3d(0xf9)](0x1f4)[_0x1b1a3d(0xe6)]({'success':![],'error':_0x547895[_0x1b1a3d(0x124)]});}}),_0x54f31a[_0x57ae93(0x111)](_0x3b2dff(0x282)+_0x57ae93(0xf0)+_0x57ae93(0xee),(_0x81eb80,_0x37f08b)=>{const _0x4660ee=_0x3b2dff,_0x5b877d=_0x57ae93;try{const {id:_0x58c8c4}=_0x81eb80[_0x5b877d(0xea)],{title:_0x380494}=_0x81eb80['body'],_0x27c82e=_0x33fdd5[_0x4660ee(0x271)+_0x5b877d(0x130)](_0x58c8c4,_0x380494);_0x37f08b[_0x5b877d(0xe6)]({'success':_0x27c82e});}catch(_0x124811){_0x37f08b[_0x5b877d(0xf9)](0x1f4)[_0x5b877d(0xe6)]({'success':![],'error':_0x124811[_0x5b877d(0x124)]});}}),_0x54f31a[_0x3b2dff(0x2b6)](_0x3b2dff(0x282)+_0x3b2dff(0x1ff)+_0x57ae93(0x11c)+'Id',(_0x6d7a76,_0x139d17)=>{const _0x355f78=_0x3b2dff,_0x288663=_0x57ae93;try{const {sessionId:_0x36908b}=_0x6d7a76[_0x288663(0xea)],_0x411503=_0x33fdd5[_0x288663(0xe9)+'s'](_0x36908b);let _0x3334ca=[];try{if(_0x39c51c){const _0x1b0292=_0x39c51c();_0x3334ca=_0x1b0292[_0x288663(0x114)]?.[_0x36908b]?.[_0x355f78(0x29b)]?.[_0x288663(0x119)]||[];}}catch(_0xba881f){}let _0x3fe57f;_0x411503[_0x355f78(0x28f)]>=_0x3334ca[_0x288663(0x118)]?_0x3fe57f=_0x411503:_0x3fe57f=_0x3334ca[_0x355f78(0x23e)](_0x802b76=>({'id':_0x802b76['id'],'role':_0x802b76[_0x288663(0x115)],'content':_0x802b76[_0x288663(0xd4)]||'','timestamp':_0x802b76[_0x355f78(0x26d)]||_0x802b76['ts']||Date[_0x288663(0x145)](),'thinking':_0x802b76[_0x288663(0xfe)]||_0x802b76[_0x288663(0x129)]?.[_0x288663(0xfe)]||'','metadata':_0x802b76[_0x288663(0x129)]||{}})),_0x139d17[_0x288663(0xe6)]({'success':!![],'messages':_0x3fe57f});}catch(_0x43f263){_0x139d17[_0x288663(0xf9)](0x1f4)[_0x288663(0xe6)]({'success':![],'error':_0x43f263[_0x355f78(0x25b)]});}}),_0x54f31a[_0x57ae93(0x13f)](_0x57ae93(0xeb)+_0x3b2dff(0x1ff),(_0x47c370,_0x4122a9)=>{const _0x54fc0e=_0x3b2dff,_0x38d97c=_0x57ae93;try{const {sessionId:_0x33db13,role:_0x30c591,content:_0x485e53,metadata:_0x56b16e}=_0x47c370[_0x38d97c(0xe7)],_0x4c7f7c=_0x33fdd5[_0x38d97c(0x136)](_0x33db13,_0x30c591,_0x485e53,_0x56b16e);_0x4c7f7c?_0x4122a9[_0x54fc0e(0x2c1)]({'success':!![],'message':_0x4c7f7c}):_0x4122a9[_0x38d97c(0xf9)](0x194)[_0x38d97c(0xe6)]({'success':![],'error':_0x38d97c(0x11b)+_0x38d97c(0x13b)});}catch(_0x7df1d4){_0x4122a9['status'](0x1f4)[_0x38d97c(0xe6)]({'success':![],'error':_0x7df1d4[_0x38d97c(0x124)]});}}),_0x54f31a[_0x57ae93(0xd9)](_0x57ae93(0xeb)+_0x3b2dff(0x299),(_0x41a009,_0x241313)=>{const _0x30cd07=_0x57ae93;try{const _0x5edc30=_0x33fdd5[_0x30cd07(0x123)]();_0x241313[_0x30cd07(0xe6)]({'success':!![],'stats':_0x5edc30});}catch(_0x529a84){_0x241313[_0x30cd07(0xf9)](0x1f4)[_0x30cd07(0xe6)]({'success':![],'error':_0x529a84[_0x30cd07(0x124)]});}}),_0x54f31a[_0x3b2dff(0x256)](_0x57ae93(0x10c)+'ot/chat',async(_0x4c2add,_0x178dd7)=>{const _0x597c69=_0x3b2dff,_0x379d44=_0x57ae93;try{const {message:_0xb09721,context:_0x587136,language:_0x3f7a9b,sessionId:_0xd4046f}=_0x4c2add[_0x379d44(0xe7)],_0x39fc99=await _0xc8f1f6[_0x379d44(0xdc)+_0x379d44(0x10a)](_0xb09721,_0x587136,_0x3f7a9b,_0xd4046f||_0x379d44(0x120));_0x178dd7[_0x379d44(0xe6)](_0x39fc99);}catch(_0x4a86aa){console[_0x597c69(0x1eb)](_0x379d44(0x117)+_0x379d44(0xf5),_0x4a86aa),_0x178dd7[_0x379d44(0xf9)](0x1f4)[_0x379d44(0xe6)]({'success':![],'error':_0x4a86aa[_0x379d44(0x124)]});}}),_0x54f31a[_0x57ae93(0xd9)](_0x57ae93(0x10c)+_0x57ae93(0x135),(_0x32a40a,_0x439755)=>{const _0x4240b6=_0x3b2dff,_0x7fb362=_0x57ae93;try{_0x439755[_0x7fb362(0xe6)]({'success':!![],'status':_0xc8f1f6[_0x4240b6(0x236)]()});}catch(_0x4cb214){_0x439755[_0x7fb362(0xf9)](0x1f4)[_0x7fb362(0xe6)]({'success':![],'error':_0x4cb214[_0x7fb362(0x124)]});}}),_0x54f31a[_0x57ae93(0xd9)](_0x57ae93(0x15a)+_0x57ae93(0x14b)+_0x3b2dff(0x2a6)+'Id',async(_0x42adad,_0x53b1a3)=>{const _0x568c86=_0x3b2dff,_0x4d9ee0=_0x57ae93;try{const {sessionId:_0x19890a}=_0x42adad[_0x4d9ee0(0xea)],_0x389c59=_0x25ab1c[_0x4d9ee0(0xd9)](_0x19890a);if(!_0x389c59)return _0x53b1a3[_0x4d9ee0(0xf9)](0x194)[_0x4d9ee0(0xe6)]({'success':![],'error':_0x4d9ee0(0x116)+_0x568c86(0x1f6)});if(_0x389c59['stage']!==_0x4d9ee0(0x128))return _0x53b1a3[_0x4d9ee0(0xf9)](0x190)[_0x4d9ee0(0xe6)]({'success':![],'error':_0x4d9ee0(0xd2)+_0x4d9ee0(0x106)+_0x4d9ee0(0x127),'currentStage':_0x389c59[_0x4d9ee0(0xdf)]});if(!_0x389c59[_0x4d9ee0(0x147)])return _0x53b1a3[_0x4d9ee0(0xf9)](0x194)['json']({'success':![],'error':_0x4d9ee0(0x149)+_0x4d9ee0(0x157)+_0x4d9ee0(0x155)});_0x53b1a3[_0x4d9ee0(0xfd)](_0x389c59[_0x4d9ee0(0x147)],_0x389c59[_0x4d9ee0(0x10b)]+_0x568c86(0x246));}catch(_0x456e86){console[_0x4d9ee0(0x154)](_0x4d9ee0(0xd6)+_0x568c86(0x26c)+_0x568c86(0x26a),_0x456e86),_0x53b1a3[_0x4d9ee0(0xf9)](0x1f4)[_0x4d9ee0(0xe6)]({'success':![],'error':_0x456e86[_0x4d9ee0(0x124)]});}}),_0x49ca5b(_0x3b2dff(0x20f)+_0x57ae93(0x153)+_0x57ae93(0x139)+_0x57ae93(0xf2)+_0x3b2dff(0x2b9));}
+import { log } from '../utils/logging.js';
+
+export function setupOrchestratedRoutes(app, {
+    chatAgent, memories, Memory, agentRegistry, chatHistory,
+    copilotService, activeSessions, tryJson,
+    normalizeToFiles, calculateProgress, log, path, fs, loadDB
+}) {
+// ═══════════════════════════════════════════════════════════════════
+// Connect frontend to backend - Fix chat not responding issue
+// ═══════════════════════════════════════════════════════════════════
+
+log('🔧 Loading Chat & Project Building APIs...');
+
+// activeSessions مُمرَّر عبر function params
+
+/**
+ * 💬 API Endpoint: Send Chat Message
+ * POST /api/chat/send
+ */
+// app هنا مضمون وجوده عبر function params
+	app.post('/api/chat/send', async (req, res) => {
+		try {
+			const { message, sessionId, agentName } = req.body;
+
+			if (!message) {
+				return res.status(400).json({
+					success: false,
+					error: 'Message is required'
+				});
+			}
+
+			const session = sessionId || crypto.randomUUID();
+
+			// Create or get session memory
+			if (!memories.has(session)) {
+				memories.set(session, new Memory(session));
+			}
+
+			// Determine which agent to use
+			const agent = agentName || 'genius'; // Default to genius
+
+			log(`[Chat] 💬 User message to ${agent}: ${message.substring(0, 50)}...`);
+
+			// Call the agent
+			const response = await chatAgent(agent, [
+				{ role: 'user', content: message }
+			], {
+				sessionId: session,
+				temperature: 0.7
+			});
+
+			res.json({
+				success: true,
+				response,
+				agent,
+				sessionId: session,
+				timestamp: new Date().toISOString()
+			});
+
+		} catch (error) {
+			console.error('[Chat] ❌ Error:', error);
+			res.status(500).json({
+				success: false,
+				error: error.message,
+				details: 'Failed to process chat message'
+			});
+		}
+	});
+
+	/**
+	 * 🏗️ API Endpoint: Build Project
+	 * POST /api/project/build
+	 */
+	app.post('/api/project/build', async (req, res) => {
+		try {
+			const { prompt, sessionId } = req.body;
+
+			if (!prompt) {
+				return res.status(400).json({
+					success: false,
+					error: 'Project prompt is required'
+				});
+			}
+
+			const session = sessionId || crypto.randomUUID();
+			const projectId = `project_${Date.now()}`;
+
+			log(`[Project] 🏗️ Starting build: ${prompt.substring(0, 50)}...`);
+
+			// Store session info
+			activeSessions.set(session, {
+				projectId,
+				prompt,
+				stage: 'planning',
+				startTime: Date.now(),
+				messages: [],
+				files: []
+			});
+
+			// Start building asynchronously
+			buildProjectAsync(session, prompt, projectId).catch(error => {
+				console.error(`[Project] ❌ Build failed for ${projectId}:`, error);
+				const sessionData = activeSessions.get(session);
+				if (sessionData) {
+					sessionData.stage = 'error';
+					sessionData.error = error.message;
+				}
+			});
+
+			res.json({
+				success: true,
+				sessionId: session,
+				projectId,
+				message: 'Project build started',
+				statusUrl: `/api/project/status/${session}`
+			});
+
+		} catch (error) {
+			console.error('[Project] ❌ Error starting build:', error);
+			res.status(500).json({
+				success: false,
+				error: error.message
+			});
+		}
+	});
+
+	// ═══════════════════════════════════════════════════════════════════
+	// 🧠 AGENTS API ENDPOINTS - غرفة التحكم
+	// ═══════════════════════════════════════════════════════════════════
+
+	/**
+	 * 📡 API Endpoint: Subscribe to Agent Updates (SSE)
+	 * GET /api/agents/stream
+	 */
+	app.get('/api/agents/stream', (req, res) => {
+		res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+		res.setHeader('Cache-Control', 'no-cache');
+		res.setHeader('Connection', 'keep-alive');
+
+		// Initial state
+		try {
+			const agents = agentRegistry.getAllAgents();
+			res.write(`data: ${JSON.stringify({ type: 'connected', agents })}\n\n`);
+		} catch (e) {
+			res.write(`data: ${JSON.stringify({ type: 'error', message: e.message })}\n\n`);
+		}
+
+		// Keep connection alive
+		const keepAlive = setInterval(() => {
+			res.write(': keep-alive\n\n');
+		}, 15000);
+
+		req.on('close', () => {
+			clearInterval(keepAlive);
+		});
+	});
+
+
+	/**
+	 * 📊 API Endpoint: Get Project Status
+	 * GET /api/project/status/:sessionId
+	 */
+	app.get('/api/project/status/:sessionId', (req, res) => {
+		try {
+			const { sessionId } = req.params;
+			const sessionData = activeSessions.get(sessionId);
+
+			if (!sessionData) {
+				return res.status(404).json({
+					success: false,
+					error: 'Session not found'
+				});
+			}
+
+			res.json({
+				success: true,
+				projectId: sessionData.projectId,
+				stage: sessionData.stage,
+				progress: calculateProgress(sessionData.stage),
+				messages: sessionData.messages.slice(-10), // Last 10 messages
+				files: sessionData.files.length,
+				error: sessionData.error || null,
+				elapsedTime: Date.now() - sessionData.startTime
+			});
+
+		} catch (error) {
+			console.error('[Project] ❌ Error getting status:', error);
+			res.status(500).json({
+				success: false,
+				error: error.message
+			});
+		}
+	});
+
+
+	/**
+	 * ♻️ API Endpoint: Check Resume Capability
+	 * GET /api/project/check-resume/:buildId
+	 */
+	app.get('/api/project/check-resume/:buildId', async (req, res) => {
+		try {
+			const { buildId } = req.params;
+			const checkpointDir = path.join(process.cwd(), 'server', 'data', 'checkpoints');
+			const filePath = path.join(checkpointDir, `${buildId}.json`);
+
+			if (fs.existsSync(filePath)) {
+				const data = await fs.promises.readFile(filePath, 'utf8');
+				const json = JSON.parse(data);
+				res.json({ canResume: true, stage: json.stage, timestamp: json.timestamp });
+			} else {
+				res.json({ canResume: false });
+			}
+		} catch (error) {
+			console.error('[API] Check resume error:', error);
+			res.json({ canResume: false, error: error.message });
+		}
+	});
+
+
+	/**
+	 * 👥 API Endpoint: Get All Agents
+	 * GET /api/agents
+	 */
+	app.get('/api/agents', (req, res) => {
+		try {
+			const agents = agentRegistry.getAllAgents();
+			res.json({
+				success: true,
+				agents
+			});
+		} catch (error) {
+			console.error('[API] ❌ Error getting agents:', error);
+			res.status(500).json({
+				success: false,
+				error: error.message
+			});
+		}
+	});
+
+	// ═══════════════════════════════════════════════════════════════════
+	// 🗂️ CHAT HISTORY API ENDPOINTS (Professional v2.0)
+	// ═══════════════════════════════════════════════════════════════════
+
+	/**
+	 * 📋 جلب كل الجلسات
+	 * GET /api/history/sessions
+	 */
+	app.get('/api/history/sessions', (req, res) => {
+		try {
+			const sessions = chatHistory.getSessions();
+			res.json({ success: true, sessions });
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+	/**
+	 * ➕ إنشاء جلسة جديدة
+	 * POST /api/history/session
+	 */
+	app.post('/api/history/session', (req, res) => {
+		try {
+			const { title } = req.body;
+			const sessionId = chatHistory.createSession(title);
+			const session = chatHistory.getSession(sessionId);
+			res.json({ success: true, session });
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+	/**
+	 * 🗑️ حذف جلسة
+	 * DELETE /api/history/session/:id
+	 */
+	app.delete('/api/history/session/:id', (req, res) => {
+		try {
+			const { id } = req.params;
+			const deleted = chatHistory.deleteSession(id);
+			res.json({ success: deleted });
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+	/**
+	 * ⏪ استرجاع محادثة لما قبل رسالة معينة
+	 * DELETE /api/history/session/:sessionId/revert/:messageId
+	 */
+	app.delete('/api/history/session/:sessionId/revert/:messageId', (req, res) => {
+		try {
+			const { sessionId, messageId } = req.params;
+			const success = chatHistory.revertToMessage(sessionId, messageId);
+			if (success) {
+				res.json({ success: true, messages: chatHistory.getMessages(sessionId) });
+			} else {
+				res.status(404).json({ success: false, error: 'Session or message not found' });
+			}
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+	/**
+	 * ✏️ إعادة تسمية جلسة
+	 * PUT /api/history/session/:id
+	 */
+	app.put('/api/history/session/:id', (req, res) => {
+		try {
+			const { id } = req.params;
+			const { title } = req.body;
+			const updated = chatHistory.renameSession(id, title);
+			res.json({ success: updated });
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+	/**
+	 * 💬 جلب رسائل جلسة
+	 * GET /api/history/messages/:sessionId
+	 */
+	app.get('/api/history/messages/:sessionId', (req, res) => {
+		try {
+			const { sessionId } = req.params;
+
+			// 1️⃣ أولاً: اجلب من chatHistory (نظام السجلات الجديد)
+			const histMessages = chatHistory.getMessages(sessionId);
+
+			// 2️⃣ ثانياً: أجلب من db.sessions (النظام القديم) لو كان عنده أكثر
+			let dbMessages = [];
+			try {
+				if (loadDB) {
+					const db = loadDB();
+					dbMessages = db.sessions?.[sessionId]?.chat?.messages || [];
+				}
+			} catch (_) { /* ignore db read errors */ }
+
+			// 3️⃣ اختر الأكثر اكتمالاً ودمج بدون تكرار
+			let messages;
+			if (histMessages.length >= dbMessages.length) {
+				// chatHistory أكتمل — استخدمه
+				messages = histMessages;
+			} else {
+				// db عنده أكتر — استخدمه وسوّف تتزامن المرة الجاية تلقائياً
+				messages = dbMessages.map(m => ({
+					id: m.id,
+					role: m.role,
+					content: m.content || '',
+					timestamp: m.timestamp || m.ts || Date.now(),
+					thinking: m.thinking || m.metadata?.thinking || '',
+					metadata: m.metadata || {}
+				}));
+			}
+
+			res.json({ success: true, messages });
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+	/**
+	 * ➕ إضافة رسالة لجلسة
+	 * POST /api/history/message
+	 */
+	app.post('/api/history/message', (req, res) => {
+		try {
+			const { sessionId, role, content, metadata } = req.body;
+			const message = chatHistory.addMessage(sessionId, role, content, metadata);
+			if (message) {
+				res.json({ success: true, message });
+			} else {
+				res.status(404).json({ success: false, error: 'الجلسة غير موجودة' });
+			}
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+	/**
+	 * 📊 إحصائيات النظام
+	 * GET /api/history/stats
+	 */
+	app.get('/api/history/stats', (req, res) => {
+		try {
+			const stats = chatHistory.getStats();
+			res.json({ success: true, stats });
+		} catch (e) {
+			res.status(500).json({ success: false, error: e.message });
+		}
+	});
+
+
+	// ═══════════════════════════════════════════════════════════════════
+	// 🤖 COPILOT API ENDPOINTS
+	// ═══════════════════════════════════════════════════════════════════
+
+	/**
+	 * 🤖 API Endpoint: Copilot Chat
+	 * POST /api/copilot/chat
+	 */
+	app.post('/api/copilot/chat', async (req, res) => {
+		try {
+			const { message, context, language, sessionId } = req.body;
+
+			const result = await copilotService.processRequest(
+				message,
+				context,
+				language,
+				sessionId || 'default'
+			);
+
+			res.json(result);
+
+		} catch (error) {
+			console.error('[Copilot] ❌ Error:', error);
+			res.status(500).json({
+				success: false,
+				error: error.message
+			});
+		}
+	});
+
+	/**
+	 * 📊 API Endpoint: Get Copilot Status
+	 * GET /api/copilot/status
+	 */
+	app.get('/api/copilot/status', (req, res) => {
+		try {
+			res.json({
+				success: true,
+				status: copilotService.getStatus()
+			});
+		} catch (error) {
+			res.status(500).json({ success: false, error: error.message });
+		}
+	});
+
+	/**
+	 * 📉 API Endpoint: Get Project Status
+
+	/**
+	 * 📥 API Endpoint: Download Project
+	 * GET /api/project/download/:sessionId
+	 */
+	app.get('/api/project/download/:sessionId', async (req, res) => {
+		try {
+			const { sessionId } = req.params;
+			const sessionData = activeSessions.get(sessionId);
+
+			if (!sessionData) {
+				return res.status(404).json({
+					success: false,
+					error: 'Session not found'
+				});
+			}
+
+			if (sessionData.stage !== 'complete') {
+				return res.status(400).json({
+					success: false,
+					error: 'Project not ready for download',
+					currentStage: sessionData.stage
+				});
+			}
+
+			if (!sessionData.zipPath) {
+				return res.status(404).json({
+					success: false,
+					error: 'Project files not found'
+				});
+			}
+
+			res.download(sessionData.zipPath, `${sessionData.projectId}.zip`);
+
+		} catch (error) {
+			console.error('[Project] ❌ Error downloading:', error);
+			res.status(500).json({
+				success: false,
+				error: error.message
+			});
+		}
+	});
+
+
+	log('✅ Chat & Project Building API endpoints registered');
+}

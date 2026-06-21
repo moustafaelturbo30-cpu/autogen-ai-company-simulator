@@ -1,1 +1,1693 @@
-const _0x2700eb=_0x3f74;(function(_0x4d4f19,_0x4ca6a6){const _0xbb8590=_0x3f74,_0x1edda3=_0x4d4f19();while(!![]){try{const _0x533629=-parseInt(_0xbb8590(0x157))/0x1+-parseInt(_0xbb8590(0x303))/0x2*(-parseInt(_0xbb8590(0x269))/0x3)+-parseInt(_0xbb8590(0x18a))/0x4+parseInt(_0xbb8590(0x4a4))/0x5*(-parseInt(_0xbb8590(0x248))/0x6)+parseInt(_0xbb8590(0x214))/0x7+parseInt(_0xbb8590(0x423))/0x8*(parseInt(_0xbb8590(0x185))/0x9)+-parseInt(_0xbb8590(0x128))/0xa*(-parseInt(_0xbb8590(0x434))/0xb);if(_0x533629===_0x4ca6a6)break;else _0x1edda3['push'](_0x1edda3['shift']());}catch(_0x132ba4){_0x1edda3['push'](_0x1edda3['shift']());}}}(_0x1e0d,0x417aa));const _0x175dde=_0x18a5;(function(_0x4079bb,_0x4314f1){const _0x1fdc3d=_0x3f74,_0x46edd9=_0x18a5,_0x12c1e6=_0x4079bb();while(!![]){try{const _0x1b0ca1=parseInt(_0x46edd9(0x1b7))/0x1+-parseInt(_0x46edd9(0x250))/0x2+parseInt(_0x46edd9(0x1ba))/0x3+parseInt(_0x46edd9(0x3a8))/0x4*(-parseInt(_0x46edd9(0x1f7))/0x5)+parseInt(_0x46edd9(0x406))/0x6+-parseInt(_0x46edd9(0x3d5))/0x7+parseInt(_0x46edd9(0x379))/0x8;if(_0x1b0ca1===_0x4314f1)break;else _0x12c1e6['push'](_0x12c1e6['shift']());}catch(_0x395ff5){_0x12c1e6['push'](_0x12c1e6[_0x1fdc3d(0xf2)]());}}}(_0x3eb8,0x1c1c2));import{log,logImportant,DEBUG_MODE}from'../utils/logging.js';import{tryJson}from'../utils/json-parser.js';import{chatAgent}from'./llm.js';import{AGENT_DEFINITIONS as _0x14c5a4}from'../agents/AgentRegistry.js';import{CollaborationManager}from'../collaboration_engine.js';function _0x3eb8(){const _0x4502f2=_0x3f74,_0x41a617=[_0x4502f2(0x4a6)+_0x4502f2(0x195),_0x4502f2(0x1e2),_0x4502f2(0x223),_0x4502f2(0x1b0),_0x4502f2(0x426)+'K','qwDLBNqGBM'+_0x4502f2(0x450),_0x4502f2(0x126)+'m',_0x4502f2(0x41f)+_0x4502f2(0x1bd),_0x4502f2(0x28e)+'jMBW',_0x4502f2(0x455)+_0x4502f2(0x308)+'2yxzGG',_0x4502f2(0x3bc)+'u','Bwf4',_0x4502f2(0x2dd)+'m',_0x4502f2(0x341)+'f0',_0x4502f2(0x2c1)+_0x4502f2(0x40c),_0x4502f2(0x4b9)+_0x4502f2(0x271),_0x4502f2(0x26f),_0x4502f2(0x1a9)+_0x4502f2(0x44c)+'2ypyPW',_0x4502f2(0x1d5)+'eG2kFzHnII'+_0x4502f2(0x187),_0x4502f2(0x425),_0x4502f2(0x2d9)+_0x4502f2(0x3f6),_0x4502f2(0x4a3)+'q',_0x4502f2(0xfe)+_0x4502f2(0xf3)+_0x4502f2(0x215),_0x4502f2(0x349)+'CGjG',_0x4502f2(0x479)+'W',_0x4502f2(0x38a)+_0x4502f2(0x195),_0x4502f2(0x322)+_0x4502f2(0x43d)+_0x4502f2(0x438),_0x4502f2(0x165)+_0x4502f2(0x405),_0x4502f2(0x194)+_0x4502f2(0x2e6),_0x4502f2(0x474),_0x4502f2(0x36c)+'bSyq','2kpyQTMb2y'+'i',_0x4502f2(0x4ac)+_0x4502f2(0x2a2),'B25Zzq','q291BgqGBM'+_0x4502f2(0x450),_0x4502f2(0x42d),_0x4502f2(0x4a3)+'ruBW',_0x4502f2(0x3cd),_0x4502f2(0x1ad)+_0x4502f2(0x13c),'Bgv2zwXjBM'+'zV',_0x4502f2(0x3e5)+'q',_0x4502f2(0x13f),_0x4502f2(0x49a),_0x4502f2(0x46f),_0x4502f2(0x46c)+'RzHnIO2yRy'+'Qq',_0x4502f2(0x2c4)+_0x4502f2(0x3cb)+_0x4502f2(0x471),_0x4502f2(0x155)+_0x4502f2(0x47c)+_0x4502f2(0x4e7)+'wq',_0x4502f2(0x298),_0x4502f2(0x2c5)+'9Myq',_0x4502f2(0x46e)+'nirq',_0x4502f2(0x4d4)+'IN2lNyQTIX'+_0x4502f2(0x2fb),_0x4502f2(0x199)+'iG2lNzHnMj'+'inIN',_0x4502f2(0x32f),_0x4502f2(0x302),_0x4502f2(0x252)+_0x4502f2(0x1fd),_0x4502f2(0x268),_0x4502f2(0x493)+_0x4502f2(0x14e),'C3bSAwnL',_0x4502f2(0x3c5)+_0x4502f2(0x307),_0x4502f2(0x1f7),'yxbWCM92zq',_0x4502f2(0x2ce)+_0x4502f2(0x4af),_0x4502f2(0x48c),_0x4502f2(0x1de)+_0x4502f2(0x1c7),_0x4502f2(0xdc)+_0x4502f2(0x378),_0x4502f2(0x2a8)+_0x4502f2(0x20f),_0x4502f2(0x2e9)+'j5','w9I52ldySD'+'IN2yVyJcdz'+_0x4502f2(0x1c6),_0x4502f2(0x385),_0x4502f2(0x15a),'xsdWN5seie'+_0x4502f2(0x294),_0x4502f2(0x367),'4PYfienVBg'+'XHyM9Y',_0x4502f2(0x2cb)+_0x4502f2(0x2a9),'BwfQB3i',_0x4502f2(0x33b)+_0x4502f2(0x20f),_0x4502f2(0x1dc),_0x4502f2(0x358)+'Me2ym6cUkv'+_0x4502f2(0x205),'2kFzHnIQ2y'+'JyP9Mb2yi',_0x4502f2(0x4bf)+'bBiG',_0x4502f2(0x278)+_0x4502f2(0x497),_0x4502f2(0x22b),_0x4502f2(0x26e)+_0x4502f2(0x4d6)+'cG',_0x4502f2(0xe7)+'5N',_0x4502f2(0x4e7)+_0x4502f2(0x47c)+'4PwqcVcFJQ'+_0x4502f2(0x23d),_0x4502f2(0x318)+_0x4502f2(0x28d)+_0x4502f2(0x419),_0x4502f2(0x2b4)+_0x4502f2(0x443),_0x4502f2(0x150)+'m',_0x4502f2(0x180)+_0x4502f2(0x235),'C2vLza',_0x4502f2(0x2bd),'inIJ2lpyQn'+_0x4502f2(0x499)+'HnIN',_0x4502f2(0x345),'ywDYzwvTzw'+'50',_0x4502f2(0x1d3)+_0x4502f2(0x1bd),_0x4502f2(0x247)+_0x4502f2(0x259),_0x4502f2(0x110),'2kWG2kRyS9'+_0x4502f2(0x2c8)+_0x4502f2(0x2f4),_0x4502f2(0x11f)+_0x4502f2(0xde),_0x4502f2(0x35a)+'dyUDIV2yuG'+_0x4502f2(0x105),_0x4502f2(0x1c9)+_0x4502f2(0xda),_0x4502f2(0x130)+_0x4502f2(0x2a2),'y29TCgXLDg'+_0x4502f2(0x153),_0x4502f2(0x2ff)+_0x4502f2(0x191)+_0x4502f2(0x30b),'CYWGAw5PDg'+_0x4502f2(0x116),'2ytzHsdzIT'+'IQ2yuG2kFz'+_0x4502f2(0x289),_0x4502f2(0x4e7)+'wq4Pwq4Pwq'+_0x4502f2(0x262)+'IQ',_0x4502f2(0x4e7)+'wq4PwqcGRW'+_0x4502f2(0x217),_0x4502f2(0x15f)+'HTCW',_0x4502f2(0x2d8)+_0x4502f2(0x2da),_0x4502f2(0x20e)+_0x4502f2(0x26a)+_0x4502f2(0xd9),'inMk2k3yQT'+_0x4502f2(0x210)+'O9Mk',_0x4502f2(0x401),_0x4502f2(0x1a5)+_0x4502f2(0x2c2),_0x4502f2(0x2d0)+_0x4502f2(0x2e7)+_0x4502f2(0x113),_0x4502f2(0x178)+_0x4502f2(0x42f),_0x4502f2(0x3b1)+_0x4502f2(0x3e3),_0x4502f2(0x440)+_0x4502f2(0x237),_0x4502f2(0x449),_0x4502f2(0xf1)+'Me2ytzHDIZ'+_0x4502f2(0x1f1),_0x4502f2(0x2ce)+_0x4502f2(0x3d2)+_0x4502f2(0x310),_0x4502f2(0x1c2),_0x4502f2(0xef),_0x4502f2(0x3f0)+'vUDa','z2v0',_0x4502f2(0x3b4)+'m',_0x4502f2(0x2fe),'Bgf5B3v0',_0x4502f2(0x472)+_0x4502f2(0x203),'y3rPB25Z','Aw9UsxrLBx'+'m','A2v5CW',_0x4502f2(0x1ee)+'IN2ytzGY4k'+'cG',_0x4502f2(0x4c2)+_0x4502f2(0x20f),'ih0ScIaGiM'+_0x4502f2(0x352),_0x4502f2(0x1f4)+_0x4502f2(0xe0)+_0x4502f2(0x1ab),'BL0G8j+tIY'+_0x4502f2(0x4b3),'2kRyRDMe2y'+_0x4502f2(0x202)+_0x4502f2(0x290),_0x4502f2(0x3b1)+_0x4502f2(0x405),_0x4502f2(0x24c),_0x4502f2(0xe8)+'K',_0x4502f2(0x37e)+_0x4502f2(0x41d),_0x4502f2(0x47e),'C3rHCNruAw'+'1L',_0x4502f2(0x446)+_0x4502f2(0x444)+'2yRzGG',_0x4502f2(0x1f0)+_0x4502f2(0x498),'BwfW',_0x4502f2(0x1cc),_0x4502f2(0x2bb)+'9Tia',_0x4502f2(0x179)+'0','AgLLCMfYy2'+'H5',_0x4502f2(0x492)+_0x4502f2(0x270)+_0x4502f2(0x46b),_0x4502f2(0x208),_0x4502f2(0x1b4)+_0x4502f2(0x459),'y3jPDgLXDw'+'u','CMvZB2X2zu'+_0x4502f2(0x1bd),_0x4502f2(0x4e7)+_0x4502f2(0x47c)+_0x4502f2(0x381)+_0x4502f2(0x4b6),_0x4502f2(0x40b)+_0x4502f2(0x101)+'HG',_0x4502f2(0x18e)+_0x4502f2(0x168),'yw5Jzvn0yx'+'rZ',_0x4502f2(0x3e4)+_0x4502f2(0x183),_0x4502f2(0x1ef),_0x4502f2(0x4e3)+_0x4502f2(0x145)+'2yeG','ifrHC2SG',_0x4502f2(0x255)+'5Z','yw5HBhL6zq',_0x4502f2(0x249)+_0x4502f2(0x40f)+'HnMi',_0x4502f2(0x384)+_0x4502f2(0x33a)+_0x4502f2(0x4ce),'AgvSCa','BIiScIaGiM'+_0x4502f2(0x1bd),'2kCGsLnptT'+_0x4502f2(0x41e),_0x4502f2(0x19b),_0x4502f2(0x2aa)+_0x4502f2(0x2bf)+'knMe',_0x4502f2(0x4b2),'2kFySTMein'+_0x4502f2(0xe1)+'ia',_0x4502f2(0x3a2),_0x4502f2(0x24f)+_0x4502f2(0x17b),'8j+uPYbdt0'+_0x4502f2(0x245),_0x4502f2(0x1cf)+'rezq',_0x4502f2(0x263)+'beAxn0CG','2kFzHnIL2k'+_0x4502f2(0x12b)+_0x4502f2(0x310),_0x4502f2(0x18c)+'JyP9Mb2ylz'+'Ia',_0x4502f2(0x140)+'MkktO',_0x4502f2(0x4e7)+_0x4502f2(0x47c)+_0x4502f2(0x24b)+_0x4502f2(0x172),'CgfYDgLJAx'+_0x4502f2(0x166),_0x4502f2(0x3f8),_0x4502f2(0x16c)+_0x4502f2(0x388),_0x4502f2(0x3da),_0x4502f2(0x287)+'zPzq',_0x4502f2(0x2e2),_0x4502f2(0x234)+'vUDa',_0x4502f2(0x2e1)+'9UCW',_0x4502f2(0x34c)+_0x4502f2(0xe6)+_0x4502f2(0x2af),_0x4502f2(0x34b),'y29UzMLKzw'+'5Jzq',_0x4502f2(0x4d5)+_0x4502f2(0x108)+_0x4502f2(0x447),_0x4502f2(0x393)+_0x4502f2(0x445),_0x4502f2(0x3a7)+_0x4502f2(0x305),_0x4502f2(0x2ba),'C29SDMvY',_0x4502f2(0x1f9)+'jL',_0x4502f2(0x174)+_0x4502f2(0x21c),_0x4502f2(0x2ce)+_0x4502f2(0x184),'z3vLCW',_0x4502f2(0x1ed),_0x4502f2(0x45e)+'hzGsdzGDMc'+_0x4502f2(0x48a),_0x4502f2(0x4eb)+_0x4502f2(0x1e8),_0x4502f2(0x26b)+_0x4502f2(0x266)+'2la',_0x4502f2(0x1fe)+_0x4502f2(0x2db)+_0x4502f2(0x2f2),_0x4502f2(0x387)+_0x4502f2(0x4c9)+_0x4502f2(0x28c),_0x4502f2(0x2ed)+'RySDI2inI5'+_0x4502f2(0x3fa),_0x4502f2(0x2d3),_0x4502f2(0xe3)+_0x4502f2(0x400),_0x4502f2(0x4da),_0x4502f2(0x181)+_0x4502f2(0x35d)+'OW',_0x4502f2(0x12d)+_0x4502f2(0x163),_0x4502f2(0x3f3),_0x4502f2(0x1ac),_0x4502f2(0x369)+'PLy3q','2lxzInMein'+'Me2kpzGDI2'+'2yqG','inMb2yOG2y'+_0x4502f2(0x48d),_0x4502f2(0x3f4)+'vUCW',_0x4502f2(0x257)+_0x4502f2(0x3c2),'2lhySsdzHD'+_0x4502f2(0x421),_0x4502f2(0x398)+_0x4502f2(0xee),_0x4502f2(0x4a1),'DMvSCW',_0x4502f2(0x344)+_0x4502f2(0x452)+'2le',_0x4502f2(0x45c)+_0x4502f2(0x11d),_0x4502f2(0x3e8)+_0x4502f2(0x167),_0x4502f2(0x20a)+_0x4502f2(0x495)+'cG','2k3zHnMein'+_0x4502f2(0x4a7)+'2kJyPW',_0x4502f2(0x226)+'bZ',_0x4502f2(0xf9)+_0x4502f2(0x1a0)+'2yqG',_0x4502f2(0x293),_0x4502f2(0x2cd),_0x4502f2(0x4a2)+_0x4502f2(0x442),'B2fKCW',_0x4502f2(0x291)+'rHAq',_0x4502f2(0xf8)+_0x4502f2(0x4c5),'zw5KvgLTzq','2kFyT9IX2k'+_0x4502f2(0x4ae)+_0x4502f2(0x2e4),_0x4502f2(0x4b5)+_0x4502f2(0x403)+_0x4502f2(0x17e),_0x4502f2(0x10f),_0x4502f2(0x3b9),_0x4502f2(0x4b8)+_0x4502f2(0xfa),_0x4502f2(0x494)+_0x4502f2(0x333)+'2lhyPG',_0x4502f2(0x3ff)+'m',_0x4502f2(0x2b0)+_0x4502f2(0x1ec),'icJyUTMk2l'+_0x4502f2(0x1fa)+_0x4502f2(0x2f3),_0x4502f2(0x3b3)+_0x4502f2(0x30e)+_0x4502f2(0x42c),_0x4502f2(0x144)+_0x4502f2(0x24e),'2kFzHnIX2k'+'86ia',_0x4502f2(0x462)+_0x4502f2(0x19d),_0x4502f2(0x1ea),_0x4502f2(0x1c1)+'5Z',_0x4502f2(0x280)+_0x4502f2(0x17b),'zgvSzwDHDg'+_0x4502f2(0x405),'CMvMywn0B3'+_0x4502f2(0x1c3),_0x4502f2(0x4d9),_0x4502f2(0x35c)+_0x4502f2(0x49f),_0x4502f2(0x3a3)+_0x4502f2(0x4a9),'y2HHBgXLBM'+'DL',_0x4502f2(0x2ac)+'rPBW',_0x4502f2(0x16b)+'OG',_0x4502f2(0x326),'C3rHCNrdB2'+_0x4502f2(0x34f),'Aw9UxsdWN5'+'kSia',_0x4502f2(0x11c)+'Me',_0x4502f2(0x29a)+'vt',_0x4502f2(0x366),_0x4502f2(0x46a)+_0x4502f2(0x29e)+_0x4502f2(0x4c7),_0x4502f2(0x306)+'OG2kFzHnIQ'+_0x4502f2(0x383),'4Pwq4Pwq4P'+'wq4Pwq4Pwq'+'4Pwq4Pwq4P'+_0x4502f2(0x49e),_0x4502f2(0x35f)+_0x4502f2(0x3db),'DgfZA18',_0x4502f2(0x22d),_0x4502f2(0x1c9)+_0x4502f2(0x22c),_0x4502f2(0x3b7),'B21WCM9TAx'+'nL',_0x4502f2(0x477),_0x4502f2(0x4e7)+_0x4502f2(0x47c)+_0x4502f2(0x4e7)+_0x4502f2(0x256),_0x4502f2(0x402)+_0x4502f2(0x173),_0x4502f2(0x321),'jsdzITMi2k'+_0x4502f2(0x40e)+'HG','2kRzIcdySD'+'I62yuG2yBy'+_0x4502f2(0x1c0),_0x4502f2(0x43e),_0x4502f2(0x276)+_0x4502f2(0x1f8)+_0x4502f2(0x100),'CMvZB2X2zw'+'q',_0x4502f2(0x3a1)+_0x4502f2(0xf6),_0x4502f2(0xf5),_0x4502f2(0x4e5)+_0x4502f2(0xf0)+_0x4502f2(0xed),_0x4502f2(0x3e9)+_0x4502f2(0x1b9),_0x4502f2(0x3c0)+'bHChbY','2lhyRYdyUD'+'Me2yKG2kFz'+_0x4502f2(0x11a),_0x4502f2(0x1a2)+_0x4502f2(0x375),_0x4502f2(0x4e7)+_0x4502f2(0x382)+_0x4502f2(0x430)+'K','zgvJAxnPB2'+'4',_0x4502f2(0x351),_0x4502f2(0x3ba)+'Mk2kZyP9IY'+_0x4502f2(0x304),'ywn0AxzLqx'+_0x4502f2(0x177),_0x4502f2(0x4d8),_0x4502f2(0x43b),_0x4502f2(0x2fa)+_0x4502f2(0x1b2),_0x4502f2(0x42b)+_0x4502f2(0x1c8)+_0x4502f2(0x489),_0x4502f2(0x4e8)+'K',_0x4502f2(0xdd)+_0x4502f2(0x348)+_0x4502f2(0x373)+'a',_0x4502f2(0x275)+'u',_0x4502f2(0x236)+'qPcJiUia',_0x4502f2(0x227)+_0x4502f2(0x405),_0x4502f2(0x2d1),_0x4502f2(0x2fc)+_0x4502f2(0x125)+_0x4502f2(0x31e),_0x4502f2(0x2ee),_0x4502f2(0x260)+_0x4502f2(0x1a4),_0x4502f2(0x19c)+_0x4502f2(0x4dd),_0x4502f2(0xe8)+_0x4502f2(0x297),'2lxyP9IT2k'+_0x4502f2(0x33c)+_0x4502f2(0x131),_0x4502f2(0x239),_0x4502f2(0xdf)+_0x4502f2(0x3bd),_0x4502f2(0x372)+_0x4502f2(0x39a),_0x4502f2(0x4c4)+_0x4502f2(0x429)+_0x4502f2(0x146),_0x4502f2(0x240)+_0x4502f2(0x4e4)+_0x4502f2(0x121),_0x4502f2(0x107),_0x4502f2(0x4eb)+_0x4502f2(0x3d0),_0x4502f2(0x435),_0x4502f2(0x2dc)+_0x4502f2(0x40d),_0x4502f2(0x175),'cGRySDIVin'+'IO2kFyS9Mf'+'ia',_0x4502f2(0x48e)+_0x4502f2(0xff)+'P9I5',_0x4502f2(0x3e2)+_0x4502f2(0x405),_0x4502f2(0x1cd)+_0x4502f2(0x37f),_0x4502f2(0x267),_0x4502f2(0x3a9)+_0x4502f2(0x488),'C29Tzq',_0x4502f2(0x22a)+'IN2ytyOTMg'+'ia',_0x4502f2(0x30f),_0x4502f2(0x3ae)+'f0Aq',_0x4502f2(0x314)+'ruBg1JDa',_0x4502f2(0x3c7)+_0x4502f2(0x39d),_0x4502f2(0x138)+_0x4502f2(0x416)+_0x4502f2(0x17f),_0x4502f2(0x44d),_0x4502f2(0x3d7)+'jVDa',_0x4502f2(0x4ee)+_0x4502f2(0x26c)+_0x4502f2(0x1d1)+_0x4502f2(0x3aa),_0x4502f2(0x222),_0x4502f2(0x1b5),_0x4502f2(0x15d),_0x4502f2(0x241)+_0x4502f2(0x163),_0x4502f2(0x156),_0x4502f2(0x1f5),_0x4502f2(0x431)+_0x4502f2(0x49d),'DMv0B0vUyw'+_0x4502f2(0x2f1),_0x4502f2(0x46c)+_0x4502f2(0x282)+_0x4502f2(0x261),_0x4502f2(0x255)+'4',_0x4502f2(0x368),'2lNyQTIX2k'+'FyTGOYlIdy'+'PW',_0x4502f2(0x411),_0x4502f2(0x24a),'inMf2k3yQT'+_0x4502f2(0x1e7)+_0x4502f2(0x1ae),'icaGlsbdB2'+_0x4502f2(0x10d),_0x4502f2(0x496),_0x4502f2(0x436),_0x4502f2(0x1b7),_0x4502f2(0x439)+_0x4502f2(0x347),'zgvMzw5K',_0x4502f2(0x3d6)+_0x4502f2(0x3ca),'2kRyRTI32y'+_0x4502f2(0x137),_0x4502f2(0x154),_0x4502f2(0x2b7)+_0x4502f2(0x484)+_0x4502f2(0x467),'2yxyTnMd2y'+_0x4502f2(0x3ec)+'2ylyRW',_0x4502f2(0x2d5),_0x4502f2(0xea),'DM90Aw5NuM'+_0x4502f2(0x34a),_0x4502f2(0x106)+_0x4502f2(0x228),'CMvWzwf0',_0x4502f2(0x159)+'XK','BNrgB3i','q29TCgXLDg'+'u',_0x4502f2(0x3fd)+'RyP9Me2yxz'+'InI22yG','2yxzHTIN2y'+'lyTnIPinMe'+'2ytzIa',_0x4502f2(0x32d)+'nL',_0x4502f2(0x3eb)+_0x4502f2(0x39b)+_0x4502f2(0x3b0),_0x4502f2(0x274)+'C',_0x4502f2(0x2a3),'ifjfu09mvv'+_0x4502f2(0x23a),_0x4502f2(0x3c6)+_0x4502f2(0x25c),_0x4502f2(0x2fd),'ote3mZy0r2'+_0x4502f2(0x339),'C2nVCMu',_0x4502f2(0x23e)+_0x4502f2(0x354),_0x4502f2(0x3c4),_0x4502f2(0x4cf),_0x4502f2(0x23b)+'bHBG','AwvYyxjJAh'+'K',_0x4502f2(0x4e7)+_0x4502f2(0x47c)+_0x4502f2(0x4e7)+_0x4502f2(0x3f1),_0x4502f2(0x1c1)+_0x4502f2(0x3a6),_0x4502f2(0x44b)+_0x4502f2(0x21d),'2k/yQIjDla'+_0x4502f2(0x221),'CgXHBM5PBM'+'C',_0x4502f2(0x453)+_0x4502f2(0x39d),'2kFzHnIQ2l'+_0x4502f2(0x29d),_0x4502f2(0x182)+'vL',_0x4502f2(0x103),_0x4502f2(0x45a)+_0x4502f2(0x404),_0x4502f2(0x229)+_0x4502f2(0x3e1),'2yxySDIN2k'+_0x4502f2(0x1f2)+_0x4502f2(0x409),_0x4502f2(0x299)+_0x4502f2(0x21e),_0x4502f2(0x46c)+'FySDIN2yeG'+_0x4502f2(0x310),_0x4502f2(0x45b)+_0x4502f2(0x1e9),_0x4502f2(0xe2),'iJOGiTMf2k'+_0x4502f2(0x357),_0x4502f2(0x1d2)+_0x4502f2(0x4a5),_0x4502f2(0x124),_0x4502f2(0x3ea)+'u',_0x4502f2(0x3e6)+_0x4502f2(0x47d),_0x4502f2(0x42e)+_0x4502f2(0x27b),'CMvHC29UAw'+'5N','CMvWB3j0vg'+_0x4502f2(0x3bd),'C3nLBNrZiJ'+_0x4502f2(0x151),_0x4502f2(0x143)+'OXlIdzGW','2yuG2yxySD'+_0x4502f2(0x4d7)+_0x4502f2(0x313),'4Pwq4Pwq4P'+'wq4Pwq4Pwq'+_0x4502f2(0x2e5)+_0x4502f2(0x3cf),'zMLUzeLUzg'+'v4',_0x4502f2(0xfb)+_0x4502f2(0x4cb)+_0x4502f2(0x332),'C3rHDhvZ',_0x4502f2(0x1b3)+_0x4502f2(0x405),_0x4502f2(0x330)+'IN2lNyQTIX'+_0x4502f2(0x19f),_0x4502f2(0x427)+_0x4502f2(0x397)+_0x4502f2(0x332),'icjHy2TUB3'+'DSzq','iNzVDguIoI'+'aIyq',_0x4502f2(0x3b2)+_0x4502f2(0x295)+'2kZzHq',_0x4502f2(0x286)+_0x4502f2(0x4ba),_0x4502f2(0x1e5),_0x4502f2(0x353)+_0x4502f2(0x12f)+_0x4502f2(0x2d2),_0x4502f2(0x277)+_0x4502f2(0x32c)+_0x4502f2(0xeb),_0x4502f2(0x33f)+_0x4502f2(0x3d8),_0x4502f2(0x2f6)+_0x4502f2(0x445),_0x4502f2(0x265)+_0x4502f2(0x3b6),_0x4502f2(0x15e),_0x4502f2(0x2c6),'mZi1nZu4sM'+_0x4502f2(0x465),'AgfZt3DUuh'+_0x4502f2(0x114),_0x4502f2(0x1aa)+_0x4502f2(0x34e),'q29SBgfIB3'+_0x4502f2(0x258),_0x4502f2(0x25e)+_0x4502f2(0x3bd),_0x4502f2(0x359),'Dg9vChbLCK'+'nHCW',_0x4502f2(0x1c5)+_0x4502f2(0x486)+'PW','2ytyRTI1in'+'IN2ytzHTIQ'+_0x4502f2(0x49b),_0x4502f2(0x15c),_0x4502f2(0x2eb)+_0x4502f2(0x1e6)+'2k/yQq',_0x4502f2(0x198)+'vKqq',_0x4502f2(0x42a)+_0x4502f2(0x32e),_0x4502f2(0x14b)+'Me2k3zHca',_0x4502f2(0x320),_0x4502f2(0x12e)+_0x4502f2(0x34f),_0x4502f2(0x4e7)+_0x4502f2(0x47c)+'4Pwq4PwqcU'+'kALU+4JYa',_0x4502f2(0x14c),_0x4502f2(0x4ab)+'IQ2lhyP9IT'+_0x4502f2(0x19f),_0x4502f2(0x4e3)+_0x4502f2(0x13e)+'2ypzHa','CMvZB2X2zu'+'j5sa',_0x4502f2(0x4ea),_0x4502f2(0x284),_0x4502f2(0x39f),_0x4502f2(0x389)+'Me2kRzInI1'+_0x4502f2(0x29f),_0x4502f2(0x43c),'cVcFK50GkI'+_0x4502f2(0x161)+'UDMe',_0x4502f2(0x2e3)+_0x4502f2(0x348)+_0x4502f2(0x373)+_0x4502f2(0x149),'2kFyQnMg2z'+_0x4502f2(0x232)+_0x4502f2(0x1a7),'zgvSzxrL',_0x4502f2(0x4e7)+_0x4502f2(0x379),_0x4502f2(0x238)+'MeinIN2yty'+'O9Mb',_0x4502f2(0x1ca)+_0x4502f2(0x4bc)+'ma',_0x4502f2(0x410)+_0x4502f2(0x40d),_0x4502f2(0x491),_0x4502f2(0x4ed)+_0x4502f2(0x1e9),'AgfZrwfYBh'+_0x4502f2(0x136),_0x4502f2(0x27f),_0x4502f2(0x2b1),_0x4502f2(0x17a),_0x4502f2(0x44f)+_0x4502f2(0x1da)+_0x4502f2(0x424),_0x4502f2(0x15b),_0x4502f2(0x29c),_0x4502f2(0x200)+_0x4502f2(0x16f),_0x4502f2(0x170)+_0x4502f2(0x47f),_0x4502f2(0x3bb)+'kDJcbf',_0x4502f2(0x46d)+'q','2yCG2kFzHn'+_0x4502f2(0x38b)+_0x4502f2(0x18f),_0x4502f2(0x390)+_0x4502f2(0x323),_0x4502f2(0x193)+'Mf2kRzHTI5',_0x4502f2(0x4e7)+_0x4502f2(0x256),_0x4502f2(0x2cc)+'qIxqP9',_0x4502f2(0x2d4),_0x4502f2(0x25f)+'nLBG',_0x4502f2(0x147)+'rPBW','z2vUAxvZ',_0x4502f2(0x377),'CMvZB2X2zu'+_0x4502f2(0x134),_0x4502f2(0x356)+'m',_0x4502f2(0x456)+_0x4502f2(0x38d),'2ypyQ9IXin'+'IN2ytyO9I1'+_0x4502f2(0x1d4),_0x4502f2(0x231),_0x4502f2(0x12a)+_0x4502f2(0x10e)+_0x4502f2(0x2b6),_0x4502f2(0x243)+_0x4502f2(0x224),_0x4502f2(0x28f)+_0x4502f2(0x258),'2lNyQTIX2k'+_0x4502f2(0x10c)+_0x4502f2(0x36a),_0x4502f2(0x132)+_0x4502f2(0x441)+_0x4502f2(0x490),_0x4502f2(0x4b4),_0x4502f2(0x4d0)+'50',_0x4502f2(0x309)+_0x4502f2(0x1a3),_0x4502f2(0x204),_0x4502f2(0x3be),_0x4502f2(0x209)+'kvKokvKokv'+_0x4502f2(0x1d1)+'kvKa','y29TCgXLDg'+'vK',_0x4502f2(0x45f)+'pyT9IX2kFz'+'Gsa','BM91CG',_0x4502f2(0x17d),'q29UC2vUC3'+_0x4502f2(0x44e),_0x4502f2(0x36e),'ywDLBNroyw'+'1L',_0x4502f2(0x1ca)+_0x4502f2(0x338)+'nW',_0x4502f2(0x3a5),_0x4502f2(0x3d9)+_0x4502f2(0x2e8),_0x4502f2(0x3fc)+_0x4502f2(0x21a),'ywrKzwq6ia','inIO2yByP9'+'IH2ySG2lNz'+'HnMj',_0x4502f2(0x315),_0x4502f2(0x329)+_0x4502f2(0x1af),_0x4502f2(0x3a0)+_0x4502f2(0x26c)+_0x4502f2(0x133),'2ytzITIPin'+_0x4502f2(0x288)+'2kRySq',_0x4502f2(0x3d3),_0x4502f2(0x27e),_0x4502f2(0x3cc)+_0x4502f2(0x2cf)+_0x4502f2(0x3ef),_0x4502f2(0x4c0)+_0x4502f2(0x4b7)+'inMi',_0x4502f2(0x31a)+_0x4502f2(0x1e3),_0x4502f2(0x386)+_0x4502f2(0x340)+_0x4502f2(0x41a),_0x4502f2(0x460)+_0x4502f2(0x2da),'y29UC2vUC3'+'vZ','DM90Aw5Ntw'+_0x4502f2(0x190),_0x4502f2(0x1fb),_0x4502f2(0x220)+_0x4502f2(0x2a0),_0x4502f2(0x1dd),_0x4502f2(0x11e)+_0x4502f2(0x2da),_0x4502f2(0x414)+_0x4502f2(0x32a),_0x4502f2(0x2be)+'4Wia',_0x4502f2(0x2ec),_0x4502f2(0x148)+_0x4502f2(0x342),_0x4502f2(0x476)+_0x4502f2(0x4d2)+_0x4502f2(0x186),'2kCG2kFzHn'+'IT2yqG2lNy'+_0x4502f2(0x3e7),'2ylyR9Mfin'+'Mg2ylyR9IN'+_0x4502f2(0x19a),_0x4502f2(0x365),_0x4502f2(0x109),'AgfUzgXLt2'+_0x4502f2(0x45d),_0x4502f2(0x1cb),'2k7yT9Mi2k'+'FyQIdyP9Me'+'2kRyPW','C2vYDMvY','2yxyRDIV2k'+_0x4502f2(0x139)+'lq',_0x4502f2(0x4de)+_0x4502f2(0x3b5)+_0x4502f2(0x283),_0x4502f2(0x43f),'C29YDa',_0x4502f2(0x362)+'bxB3jRBa',_0x4502f2(0x3c8)+_0x4502f2(0x4db),'y29TChjVBw'+'LZzq',_0x4502f2(0x1b1)+_0x4502f2(0x405),_0x4502f2(0x478)+'xzH9Mf2kRz'+_0x4502f2(0x480),_0x4502f2(0x206),_0x4502f2(0x14d)+'nJDq',_0x4502f2(0x2ae)+_0x4502f2(0x296),_0x4502f2(0x406)+'rZ',_0x4502f2(0x250)+'rbzW',_0x4502f2(0x334)+_0x4502f2(0x392),_0x4502f2(0x4ec)+'vUCW',_0x4502f2(0x35f)+'j5vG',_0x4502f2(0x380)+'rPBW',_0x4502f2(0x437)+_0x4502f2(0x4e2)+_0x4502f2(0x2f9),_0x4502f2(0x2f7)+_0x4502f2(0x469)+_0x4502f2(0x113),'2ytzHDMi2l'+_0x4502f2(0x117),_0x4502f2(0x3e0)+_0x4502f2(0x10b),_0x4502f2(0x4e7)+'wq4Pwq4Pwq'+_0x4502f2(0x36f)+'Me',_0x4502f2(0x391)+_0x4502f2(0x3c3),_0x4502f2(0x4e0)+_0x4502f2(0x164),_0x4502f2(0x4cc)+_0x4502f2(0x4d1)+'2kC','2yFySDMf2y'+'O',_0x4502f2(0x14a),_0x4502f2(0x1ce)+_0x4502f2(0x20d)+_0x4502f2(0x212),_0x4502f2(0x13b),_0x4502f2(0x28a)+'u',_0x4502f2(0x47b),_0x4502f2(0x3ad),_0x4502f2(0x2d7)+_0x4502f2(0x141),_0x4502f2(0x35e)+_0x4502f2(0x343),_0x4502f2(0x30d),_0x4502f2(0x2df)+_0x4502f2(0xfd)+'cG',_0x4502f2(0x4e6),_0x4502f2(0x292),_0x4502f2(0x3f9),_0x4502f2(0x20c)+_0x4502f2(0x395),_0x4502f2(0x158)+_0x4502f2(0x2e0),_0x4502f2(0x316),_0x4502f2(0x112)+'K','2kFzHnIJ2l'+_0x4502f2(0x282)+_0x4502f2(0x11b),_0x4502f2(0xf4)+_0x4502f2(0x4be),_0x4502f2(0x18d),'Dw5Kia','2leG2kJzHT'+_0x4502f2(0x25b),_0x4502f2(0x285),_0x4502f2(0x301),'CMvXDwLYzw'+_0x4502f2(0x2b8),_0x4502f2(0x129)+'5VihbL','C3vIC3rYAw'+'5N',_0x4502f2(0x432)+_0x4502f2(0x225)+'2kBzIG',_0x4502f2(0x4e7)+_0x4502f2(0x47c)+_0x4502f2(0x4e7)+_0x4502f2(0x47c),_0x4502f2(0xe4)+_0x4502f2(0x43a),_0x4502f2(0x363),_0x4502f2(0x13d)+'RzHDINinMc'+_0x4502f2(0x19f),_0x4502f2(0x1c9)+_0x4502f2(0x1bd),_0x4502f2(0x197)+'Me2ylySDIN',_0x4502f2(0x4cd),_0x4502f2(0x2de)+_0x4502f2(0x18b),'Aw5NigrPC2'+_0x4502f2(0x49d),'Aw5dB25JBh'+_0x4502f2(0x196),_0x4502f2(0x1df),_0x4502f2(0x2b2),_0x4502f2(0x1bb)+_0x4502f2(0xdb),_0x4502f2(0x4e9)+'nHCW','B21HCG','2yxySDIN2k'+'ZyUDIP',_0x4502f2(0x1f3)+_0x4502f2(0x23c)+'inIL',_0x4502f2(0x152)+'tzInIOia',_0x4502f2(0x327),_0x4502f2(0x430)+_0x4502f2(0x4bb)+_0x4502f2(0x207),_0x4502f2(0x483),'zgv0zxjTAw'+'5L',_0x4502f2(0x31d)+'hyP9IXiIWk'+'ia',_0x4502f2(0x394)+_0x4502f2(0x3a4)+'PW',_0x4502f2(0x2a5)+_0x4502f2(0x40d),_0x4502f2(0x192),_0x4502f2(0x448)+'Me2yRzH9IN',_0x4502f2(0x376)+'rYyq',_0x4502f2(0x1a6)+'O',_0x4502f2(0x244)+'f0Aq',_0x4502f2(0x4d3)+_0x4502f2(0x1bf)+'HDIU'];return _0x3eb8=function(){return _0x41a617;},_0x3eb8();}class AgentConversation{constructor(){const _0x1218c8=_0x3f74,_0x4bd66a=_0x18a5;this[_0x4bd66a(0x2cf)+_0x4bd66a(0x2a9)]=new Map(),this[_0x1218c8(0x2f0)+_0x4bd66a(0x2c6)]=[],this[_0x4bd66a(0x1f4)]=0xa,this[_0x4bd66a(0x2bf)]=0x7530,this[_0x1218c8(0x2f0)+_0x4bd66a(0x2e3)]={'debate':{'name':'نقاش','description':_0x4bd66a(0x3fe)+_0x4bd66a(0x35f)+'حل','structure':[_0x1218c8(0x48b),_0x4bd66a(0x38a),_0x4bd66a(0x3ef),_0x4bd66a(0x384)],'minParticipants':0x2},'brainstorm':{'name':_0x1218c8(0x35b),'description':_0x4bd66a(0x295)+_0x4bd66a(0x32b),'structure':[_0x4bd66a(0x2dd),_0x1218c8(0x3bf),_0x4bd66a(0x3e8),_0x4bd66a(0x1df)],'minParticipants':0x2},'review':{'name':_0x4bd66a(0x274),'description':_0x4bd66a(0x197)+_0x4bd66a(0x390),'structure':[_0x4bd66a(0x201),_0x4bd66a(0x31e),_0x4bd66a(0x3d3),_0x4bd66a(0x19f)],'minParticipants':0x2},'planning':{'name':_0x4bd66a(0x3f1),'description':_0x4bd66a(0x3f3)+_0x4bd66a(0x1b5),'structure':[_0x1218c8(0x118),_0x4bd66a(0x2af),_0x4bd66a(0x2fa),_0x4bd66a(0x279)],'minParticipants':0x2},'problemSolving':{'name':_0x1218c8(0x31c),'description':_0x4bd66a(0x30d)+_0x4bd66a(0x3f4)+'ة','structure':[_0x4bd66a(0x21f),_0x4bd66a(0x329),_0x4bd66a(0x2af),_0x4bd66a(0x28e),_0x4bd66a(0x3dc)],'minParticipants':0x3}},this[_0x4bd66a(0x2a2)+_0x4bd66a(0x402)]={'present':_0x4bd66a(0x2f2)+_0x1218c8(0x4aa)+_0x1218c8(0x115),'challenge':_0x1218c8(0x4b1)+_0x4bd66a(0x3cc)+_0x4bd66a(0x37e),'defend':_0x1218c8(0x374)+_0x4bd66a(0x1fb)+_0x4bd66a(0x363),'synthesize':_0x4bd66a(0x400)+_0x1218c8(0x233)+_0x4bd66a(0x19e),'seed':_0x4bd66a(0x375)+_0x4bd66a(0x2d9)+_0x4bd66a(0x27f),'expand':_0x1218c8(0x396)+_0x4bd66a(0x3bb)+_0x4bd66a(0x1c4),'build':_0x1218c8(0x281)+_0x4bd66a(0x296)+'ين','filter':_0x1218c8(0x417)+_0x4bd66a(0x1d9)+'كار','critique':_0x4bd66a(0x227)+'بناءً\x20ومحد'+_0x4bd66a(0x39c),'respond':_0x4bd66a(0x3aa)+_0x4bd66a(0x293),'conclude':_0x4bd66a(0x1c2)+_0x4bd66a(0x1d2)+'ت','goal':_0x4bd66a(0x326)+_0x4bd66a(0x1c6),'propose':_0x1218c8(0x188)+_0x4bd66a(0x353),'refine':_0x4bd66a(0x24a)+_0x4bd66a(0x20f)+_0x1218c8(0x16d),'commit':'التزم\x20بالخ'+_0x4bd66a(0x264)+'ة','define':_0x4bd66a(0x1cd)+_0x4bd66a(0x373),'analyze':_0x4bd66a(0x36b)+_0x4bd66a(0x240),'evaluate':_0x4bd66a(0x219)+_0x1218c8(0x3fb),'decide':'اتخذ\x20القرا'+_0x1218c8(0x29b)};}async[_0x175dde(0x38e)+_0x175dde(0x3dd)](_0x2c6f82,_0x1b9258,_0x186071=_0x175dde(0x229),_0x4d05f3={}){const _0x575d25=_0x3f74,_0x3ab57b=_0x175dde,_0x3f55ae=_0x3ab57b(0x312)+Date[_0x575d25(0x466)]()+'_'+Math['random']()[_0x3ab57b(0x401)](0x24)[_0x3ab57b(0x2d0)](0x2,0x9);log('\x0a'+'═'[_0x3ab57b(0x3f9)](0x46)),log(_0x3ab57b(0x2c4)+_0x3ab57b(0x39e)+_0x3ab57b(0x2ac)),log(''+'═'[_0x3ab57b(0x3f9)](0x46)),log(_0x3ab57b(0x378)+_0x3f55ae),log(_0x3ab57b(0x357)+_0x2c6f82[_0x3ab57b(0x263)](0x0,0x64)+_0x575d25(0x2b3)),log('Pattern:\x20'+(this[_0x575d25(0x2f0)+_0x3ab57b(0x2e3)][_0x186071]?.[_0x3ab57b(0x302)]||_0x186071)),log(_0x3ab57b(0x40b)+'ts:\x20'+_0x1b9258['join'](',\x20')),log('═'[_0x3ab57b(0x3f9)](0x46)+'\x0a');const _0x377f9e={'id':_0x3f55ae,'topic':_0x2c6f82,'pattern':_0x186071,'patternInfo':this[_0x3ab57b(0x2cf)+_0x3ab57b(0x2e3)][_0x186071]||this[_0x3ab57b(0x2cf)+_0x3ab57b(0x2e3)][_0x3ab57b(0x229)],'participants':_0x1b9258,'context':_0x4d05f3,'turns':[],'status':_0x575d25(0x4a0),'startTime':Date[_0x3ab57b(0x405)](),'endTime':null,'consensus':null,'insights':[],'actionItems':[]};this[_0x3ab57b(0x2cf)+_0x3ab57b(0x2a9)][_0x3ab57b(0x1d3)](_0x3f55ae,_0x377f9e);try{return await this[_0x3ab57b(0x2e2)+_0x575d25(0x3b8)](_0x377f9e),_0x377f9e[_0x3ab57b(0x21b)]=await this[_0x3ab57b(0x269)+_0x3ab57b(0x1e0)](_0x377f9e),_0x377f9e[_0x3ab57b(0x2db)]=this[_0x3ab57b(0x399)+_0x3ab57b(0x24d)](_0x377f9e),_0x377f9e[_0x3ab57b(0x233)+'s']=this[_0x575d25(0x485)+_0x3ab57b(0x306)](_0x377f9e),_0x377f9e['status']=_0x3ab57b(0x203),_0x377f9e[_0x3ab57b(0x374)]=Date[_0x3ab57b(0x405)](),this[_0x3ab57b(0x2cf)+_0x3ab57b(0x2c6)][_0x3ab57b(0x387)]({'id':_0x377f9e['id'],'topic':_0x2c6f82[_0x3ab57b(0x263)](0x0,0xc8),'pattern':_0x186071,'participants':_0x1b9258,'turnsCount':_0x377f9e[_0x3ab57b(0x287)]['length'],'hasConsensus':!!_0x377f9e[_0x3ab57b(0x21b)]?.[_0x575d25(0x2f8)],'duration':_0x377f9e[_0x3ab57b(0x374)]-_0x377f9e[_0x3ab57b(0x313)],'timestamp':Date[_0x3ab57b(0x405)]()}),this[_0x3ab57b(0x2cf)+_0x3ab57b(0x2c6)][_0x575d25(0x22f)]>0x64&&(this[_0x3ab57b(0x2cf)+_0x3ab57b(0x2c6)]=this[_0x575d25(0x2f0)+_0x3ab57b(0x2c6)][_0x3ab57b(0x36e)](-0x64)),log('\x0a'+'═'[_0x3ab57b(0x3f9)](0x46)),log(_0x3ab57b(0x239)+_0x3ab57b(0x2be)+_0x3ab57b(0x206)),log(_0x3ab57b(0x1e1)+_0x377f9e[_0x575d25(0x1f6)][_0x3ab57b(0x2ae)]),log(_0x3ab57b(0x207)+'\x20'+(_0x377f9e[_0x3ab57b(0x21b)]?.[_0x3ab57b(0x2e1)]?'Yes':'No')),log(_0x3ab57b(0x191)+(_0x377f9e[_0x575d25(0x2c3)]-_0x377f9e[_0x3ab57b(0x313)])+'ms'),log('═'[_0x3ab57b(0x3f9)](0x46)+'\x0a'),_0x377f9e;}catch(_0x5dd957){return console[_0x3ab57b(0x31c)](_0x3ab57b(0x2a0)+_0x3ab57b(0x196)+_0x575d25(0x370),_0x5dd957[_0x3ab57b(0x1b9)]),_0x377f9e[_0x575d25(0x346)]=_0x3ab57b(0x31c),_0x377f9e[_0x3ab57b(0x31c)]=_0x5dd957[_0x3ab57b(0x1b9)],_0x377f9e;}}async[_0x175dde(0x2e2)+_0x2700eb(0x3b8)](_0x4b3c71){const _0x28fd77=_0x2700eb,_0x4e2644=_0x175dde,{pattern:_0x7a65b5,patternInfo:_0x9e6993,participants:_0x7eb566,topic:_0x18c545,context:_0x114d9a}=_0x4b3c71,_0x28e5c5=_0x9e6993[_0x4e2644(0x34c)],_0x20560c=Math[_0x4e2644(0x1e3)](_0x28e5c5[_0x4e2644(0x2ae)],this[_0x4e2644(0x1f4)]);for(let _0x17efc7=0x0;_0x17efc7<_0x20560c;_0x17efc7++){const _0xd9053=_0x28e5c5[_0x17efc7%_0x28e5c5[_0x4e2644(0x2ae)]],_0x330748=this[_0x4e2644(0x2a2)+_0x4e2644(0x402)][_0xd9053];log(_0x4e2644(0x19d)+_0x4e2644(0x2cd)+_0x4e2644(0x25d)+(_0x17efc7+0x1)+'/'+_0x20560c+':\x20'+_0xd9053);for(const _0x7481fa of _0x7eb566){if(this[_0x4e2644(0x266)+'Participan'+'t'](_0xd9053,_0x7481fa,_0x4b3c71[_0x4e2644(0x287)]))continue;const _0x3555b3=await this['generateTu'+'rn'](_0x7481fa,_0x18c545,_0xd9053,_0x330748,_0x4b3c71[_0x4e2644(0x287)],_0x114d9a);_0x4b3c71[_0x28fd77(0x1f6)][_0x4e2644(0x387)](_0x3555b3),log(_0x28fd77(0x120)+_0x4e2644(0x38f)+_0x3555b3[_0x4e2644(0x209)]+':\x20'+_0x3555b3[_0x4e2644(0x2ad)][_0x4e2644(0x263)](0x0,0x64)+_0x4e2644(0x251));if(_0x17efc7>=0x2&&this['hasEarlyCo'+_0x4e2644(0x2de)](_0x4b3c71[_0x4e2644(0x287)])){log(_0x4e2644(0x2a0)+_0x4e2644(0x3b3)+_0x4e2644(0x361)+_0x4e2644(0x271)+'!');return;}}}}async[_0x2700eb(0x1e4)+'rn'](_0x23953b,_0x339158,_0x413a2a,_0x2e3854,_0x78ad32,_0x1093ef){const _0x5a0dbd=_0x2700eb,_0xa204dd=_0x175dde,_0x381ccf=_0x14c5a4[_0x23953b];if(!_0x381ccf)throw new Error(_0xa204dd(0x289)+_0x5a0dbd(0x461)+_0x23953b);const _0x2bf9ff=this[_0xa204dd(0x1c9)+_0xa204dd(0x28b)+_0x5a0dbd(0x335)](_0x78ad32),_0x5e9111=_0xa204dd(0x1cf)+_0x381ccf[_0xa204dd(0x302)]+'،\x20'+_0x381ccf[_0xa204dd(0x277)]+(_0xa204dd(0x2b2)+_0xa204dd(0x265)+_0x5a0dbd(0x1ba)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0xa204dd(0x2d8)+_0xa204dd(0x242))+_0x339158+(_0xa204dd(0x3da)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0x5a0dbd(0x1ba)+_0xa204dd(0x2ef)+_0xa204dd(0x3c4)+_0xa204dd(0x1e9)+'*\x20')+_0x413a2a[_0xa204dd(0x1c0)+'e']()+(_0xa204dd(0x1d4)+_0xa204dd(0x20c))+_0x2e3854+'\x0a\x0a'+(_0x2bf9ff?_0xa204dd(0x268)+_0xa204dd(0x393)+_0x5a0dbd(0x272)+_0x2bf9ff+'\x0a':'')+(_0xa204dd(0x1d5)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0x5a0dbd(0x1ba)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0xa204dd(0x320)+_0xa204dd(0x3a3)+_0xa204dd(0x1a5)+_0xa204dd(0x217)+_0xa204dd(0x22e)+_0xa204dd(0x3b8)+_0xa204dd(0x1d6)+_0xa204dd(0x296)+_0xa204dd(0x3b4)+_0x5a0dbd(0x408)+_0xa204dd(0x3ab)+'حججاً\x20منطق'+_0x5a0dbd(0x311)+_0xa204dd(0x3a7)+_0xa204dd(0x321)+_0xa204dd(0x3e9)+'مهنياً\x0a═══'+_0xa204dd(0x265)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0xa204dd(0x265)+_0x5a0dbd(0x1ba)+_0xa204dd(0x265)+_0xa204dd(0x3d2)+_0xa204dd(0x241)+_0xa204dd(0x330)+_0xa204dd(0x32e)+_0xa204dd(0x33a));try{const _0x32d4e7=await chatAgent(_0x23953b,[{'role':_0xa204dd(0x2bb),'content':_0x5e9111}],{'temperature':0.6,'timeout':this['timeout']});return{'id':_0xa204dd(0x267)+Date[_0xa204dd(0x405)](),'agentKey':_0x23953b,'agentName':_0x381ccf[_0xa204dd(0x302)],'agentRole':_0x381ccf[_0xa204dd(0x277)],'turnType':_0x413a2a,'content':_0x32d4e7[_0xa204dd(0x1c8)](),'timestamp':Date[_0xa204dd(0x405)]()};}catch(_0x2ab344){return console[_0xa204dd(0x31c)](_0xa204dd(0x1e7)+_0xa204dd(0x318)+_0x23953b+':',_0x2ab344[_0xa204dd(0x1b9)]),{'id':_0xa204dd(0x267)+Date[_0xa204dd(0x405)](),'agentKey':_0x23953b,'agentName':_0x381ccf[_0xa204dd(0x302)],'agentRole':_0x381ccf[_0xa204dd(0x277)],'turnType':_0x413a2a,'content':_0xa204dd(0x2c7)+'\x20أتمكن\x20من\x20'+_0xa204dd(0x380)+_0x2ab344[_0x5a0dbd(0x111)]+']','error':!![],'timestamp':Date[_0xa204dd(0x405)]()};}}[_0x2700eb(0x123)+_0x175dde(0x28b)+_0x2700eb(0x335)](_0x46d6c2){const _0x4ec851=_0x2700eb,_0x271797=_0x175dde;if(_0x46d6c2[_0x4ec851(0x22f)]===0x0)return'';const _0x4cfce3=_0x46d6c2['slice'](-0x6);return _0x4cfce3[_0x271797(0x316)](_0x55cd2e=>'**'+_0x55cd2e[_0x4ec851(0x41c)]+_0x271797(0x2a1)+_0x55cd2e[_0x271797(0x24c)]+'):\x20'+_0x55cd2e[_0x4ec851(0x25d)])[_0x271797(0x1c3)]('\x0a\x0a');}[_0x175dde(0x266)+'Participan'+'t'](_0xe44a43,_0x1157dc,_0x1918a8){const _0x4f34b2=_0x2700eb,_0x1bda48=_0x175dde;if([_0x1bda48(0x384),_0x1bda48(0x19f),_0x1bda48(0x3dc),_0x4f34b2(0xf7)][_0x1bda48(0x28a)](_0xe44a43)){const _0x52c9f0=_0x1918a8['some'](_0xf8490c=>_0xf8490c[_0x1bda48(0x24c)]===_0xe44a43);if(_0x52c9f0)return!![];return![_0x1bda48(0x1dc),_0x1bda48(0x1f1)][_0x1bda48(0x28a)](_0x1157dc);}return![];}[_0x175dde(0x1de)+_0x175dde(0x2de)](_0x48a00f){const _0x1b8b92=_0x2700eb,_0x593027=_0x175dde;if(_0x48a00f[_0x593027(0x2ae)]<0x4)return![];const _0x42ab3a=_0x48a00f[_0x1b8b92(0x325)](-0x4),_0x3b2906=_0x42ab3a[_0x1b8b92(0x1d7)](_0x30190b=>_0x30190b[_0x593027(0x2ad)][_0x593027(0x272)+'e']())[_0x1b8b92(0x160)]('\x20'),_0x5d4edc=[_0x593027(0x2a3),_0x593027(0x35b),_0x593027(0x3de),'صحيح',_0x593027(0x3bd),_0x593027(0x249),_0x593027(0x2fe),_0x593027(0x2b3),_0x593027(0x392),_0x593027(0x32f),_0x593027(0x36f),_0x593027(0x389),'اتفقنا',_0x1b8b92(0x3f5)],_0x3efb5a=_0x5d4edc['filter'](_0x110a47=>_0x3b2906[_0x593027(0x28a)](_0x110a47))[_0x593027(0x2ae)];return _0x3efb5a>=0x3;}async[_0x175dde(0x269)+'sensus'](_0x21f7cf){const _0x4d955a=_0x2700eb,_0x6e2824=_0x175dde,_0x1eb75c=_0x21f7cf[_0x6e2824(0x287)][_0x6e2824(0x316)](_0x4c690c=>_0x4c690c[_0x6e2824(0x209)]+':\x20'+_0x4c690c[_0x6e2824(0x2ad)])[_0x6e2824(0x1c3)]('\x0a\x0a'),_0x5c4604=_0x6e2824(0x29e)+_0x6e2824(0x30b)+_0x6e2824(0x1b0)+_0x6e2824(0x212)+_0x6e2824(0x265)+_0x4d955a(0x1ba)+_0x6e2824(0x265)+_0x6e2824(0x265)+_0x4d955a(0x1ba)+_0x6e2824(0x395)+_0x6e2824(0x242)+_0x21f7cf[_0x6e2824(0x1b2)]+(_0x6e2824(0x3da)+_0x6e2824(0x265)+_0x4d955a(0x1ba)+_0x4d955a(0x1ba)+_0x6e2824(0x265)+_0x6e2824(0x265)+_0x6e2824(0x1d8))+_0x1eb75c+(_0x6e2824(0x1d5)+_0x4d955a(0x1ba)+_0x6e2824(0x265)+_0x6e2824(0x265)+_0x6e2824(0x265)+_0x4d955a(0x1ba)+_0x4d955a(0x3ee))+STRICT_JSON+(_0x6e2824(0x2f7)+_0x4d955a(0x3f7)+_0x6e2824(0x2b4)+_0x6e2824(0x304)+_0x6e2824(0x26e)+_0x6e2824(0x369)+_0x6e2824(0x37a)+_0x6e2824(0x1ad)+_0x6e2824(0x221)+_0x6e2824(0x1dd)+_0x4d955a(0x37c)+_0x6e2824(0x2d4)+_0x6e2824(0x211)+_0x6e2824(0x1a4)+_0x6e2824(0x2b1)+_0x6e2824(0x283)+_0x4d955a(0x1e0)+_0x6e2824(0x18f)+'onfidence\x22'+_0x6e2824(0x3f0)+'\x0a\x20\x20\x22nextSt'+_0x4d955a(0xfc)+_0x6e2824(0x22c)+_0x6e2824(0x213)+_0x6e2824(0x319));try{const _0x384c70=await chatAgent(_0x6e2824(0x1dc),[{'role':_0x6e2824(0x2bb),'content':_0x5c4604}],{'format':!![],'temperature':0.2});return tryJson(_0x384c70)||{'agreement':![]};}catch(_0x45fa36){return console[_0x6e2824(0x31c)](_0x6e2824(0x3e1)+_0x6e2824(0x1a0),_0x45fa36['message']),{'agreement':![],'error':_0x45fa36[_0x6e2824(0x1b9)]};}}[_0x175dde(0x399)+_0x175dde(0x24d)](_0x23dd79){const _0xd4bac8=_0x2700eb,_0xf6f3ed=_0x175dde,_0xb8daf4=[];return _0x23dd79[_0xd4bac8(0x1f6)][_0xf6f3ed(0x345)](_0x2adab2=>{const _0x102bee=_0xf6f3ed;/اقترح|أقترح|فكرة|حل|يمكن|نستطيع/i[_0x102bee(0x1f2)](_0x2adab2[_0x102bee(0x2ad)])&&_0xb8daf4[_0x102bee(0x387)]({'from':_0x2adab2[_0x102bee(0x209)],'insight':_0x2adab2[_0x102bee(0x2ad)][_0x102bee(0x263)](0x0,0xc8),'type':'suggestion'}),/لكن|ولكن|انتبه|حذر|خطر|مشكلة/i[_0x102bee(0x1f2)](_0x2adab2[_0x102bee(0x2ad)])&&_0xb8daf4[_0x102bee(0x387)]({'from':_0x2adab2[_0x102bee(0x209)],'insight':_0x2adab2[_0x102bee(0x2ad)][_0x102bee(0x263)](0x0,0xc8),'type':_0x102bee(0x409)});}),_0xb8daf4[_0xd4bac8(0x325)](0x0,0xa);}[_0x175dde(0x2e8)+_0x175dde(0x306)](_0x43e9b2){const _0x3a07d8=_0x175dde,_0x11ffb1=[];return _0x43e9b2['consensus']?.['nextSteps']&&_0x43e9b2[_0x3a07d8(0x21b)][_0x3a07d8(0x36c)][_0x3a07d8(0x345)]((_0x2aa693,_0x51f31d)=>{const _0x105d06=_0x3f74,_0x5a2d9d=_0x3a07d8;_0x11ffb1[_0x5a2d9d(0x387)]({'id':_0x51f31d+0x1,'action':_0x2aa693,'priority':_0x51f31d===0x0?_0x105d06(0x14f):_0x5a2d9d(0x3a2),'assignedTo':null});}),_0x11ffb1;}[_0x175dde(0x2f5)+_0x175dde(0x35d)](_0x50c9c5){const _0x10ce0b=_0x2700eb,_0xc04795=_0x175dde;return this[_0x10ce0b(0x2f0)+_0xc04795(0x2a9)][_0xc04795(0x300)](_0x50c9c5);}[_0x2700eb(0x16a)](){const _0x519e43=_0x2700eb,_0x1a2464=_0x175dde,_0x2c276d=this[_0x1a2464(0x2cf)+_0x1a2464(0x2c6)][_0x519e43(0x22f)],_0x3e5c11=this[_0x519e43(0x2f0)+_0x1a2464(0x2c6)][_0x1a2464(0x1df)](_0x1b8ef2=>_0x1b8ef2[_0x1a2464(0x23d)+'us'])[_0x519e43(0x22f)],_0x55e70c=_0x2c276d>0x0?this[_0x519e43(0x2f0)+_0x519e43(0x39c)][_0x1a2464(0x2e4)]((_0x421f93,_0x46e3ef)=>_0x421f93+_0x46e3ef[_0x1a2464(0x342)],0x0)/_0x2c276d:0x0,_0x7b60a=_0x2c276d>0x0?this[_0x519e43(0x2f0)+_0x1a2464(0x2c6)][_0x1a2464(0x2e4)]((_0x45cdb2,_0xaa99cb)=>_0x45cdb2+_0xaa99cb[_0x519e43(0x162)],0x0)/_0x2c276d:0x0;return{'totalConversations':_0x2c276d,'consensusRate':_0x2c276d>0x0?(_0x3e5c11/_0x2c276d*0x64)[_0x1a2464(0x365)](0x1)+'%':'0%','averageTurns':Math[_0x1a2464(0x3ec)](_0x55e70c*0xa)/0xa,'averageDuration':Math[_0x1a2464(0x3ec)](_0x7b60a)+'ms','activeConversations':this[_0x1a2464(0x2cf)+_0x1a2464(0x2a9)][_0x1a2464(0x21d)]};}}class ConsensusEngine{constructor(){const _0x5b31b7=_0x2700eb,_0x9db3c6=_0x175dde;this[_0x9db3c6(0x315)+_0x5b31b7(0x213)]=[],this[_0x9db3c6(0x3f7)+_0x5b31b7(0x4c6)]=[],this[_0x9db3c6(0x21c)+'ods']={'majority':{'name':_0x9db3c6(0x2b0),'threshold':0.5,'description':_0x9db3c6(0x1da)+_0x9db3c6(0x3a0)},'supermajority':{'name':_0x9db3c6(0x3e3)+_0x9db3c6(0x3be),'threshold':0.67,'description':_0x9db3c6(0x20a)+_0x9db3c6(0x3a0)},'unanimous':{'name':_0x9db3c6(0x338)+_0x9db3c6(0x377),'threshold':0x1,'description':_0x5b31b7(0x36b)},'consensus':{'name':_0x9db3c6(0x2d2),'threshold':0.75,'description':_0x9db3c6(0x339)+_0x9db3c6(0x2e7)+_0x9db3c6(0x2b6)+_0x9db3c6(0x3ee)}},this[_0x5b31b7(0x253)+_0x9db3c6(0x366)]={'critical':{'name':_0x9db3c6(0x237),'requiredMethod':_0x5b31b7(0x482)+_0x9db3c6(0x286),'requiredParticipants':[_0x9db3c6(0x1dc),_0x9db3c6(0x325),_0x9db3c6(0x1f1)],'vetoEnabled':!![]},'major':{'name':_0x5b31b7(0x279),'requiredMethod':_0x9db3c6(0x21b),'requiredParticipants':[_0x5b31b7(0xe5)],'vetoEnabled':![]},'minor':{'name':_0x5b31b7(0x3ce),'requiredMethod':_0x9db3c6(0x259),'requiredParticipants':[],'vetoEnabled':![]}};}async[_0x175dde(0x1ef)+_0x175dde(0x398)](_0x21cf42,_0x4fb92a,_0x447af0=_0x175dde(0x2ce),_0x2a8d67={}){const _0x2aa541=_0x2700eb,_0x103ecf=_0x175dde,_0x363cb0='consensus_'+Date[_0x103ecf(0x405)]()+'_'+Math[_0x103ecf(0x3d8)]()['toString'](0x24)[_0x103ecf(0x2d0)](0x2,0x9);log('\x0a'+'═'[_0x103ecf(0x3f9)](0x46)),log(_0x103ecf(0x24f)+_0x103ecf(0x391)),log(''+'═'[_0x103ecf(0x3f9)](0x46)),log(_0x103ecf(0x378)+_0x363cb0),log(_0x103ecf(0x3d6)+_0x21cf42[_0x2aa541(0x324)](0x0,0x64)+_0x103ecf(0x251)),log(_0x2aa541(0x355)+(this[_0x103ecf(0x18d)+_0x103ecf(0x366)][_0x447af0]?.[_0x103ecf(0x302)]||_0x447af0)),log(_0x103ecf(0x40b)+_0x103ecf(0x24e)+_0x4fb92a[_0x103ecf(0x1c3)](',\x20')),log('═'[_0x103ecf(0x3f9)](0x46)+'\x0a');const _0x394d2d={'id':_0x363cb0,'decision':_0x21cf42,'level':_0x447af0,'levelInfo':this[_0x103ecf(0x18d)+_0x103ecf(0x366)][_0x447af0]||this[_0x103ecf(0x18d)+_0x103ecf(0x366)]['minor'],'participants':_0x4fb92a,'context':_0x2a8d67,'votes':[],'discussion':[],'status':_0x103ecf(0x1fd),'startTime':Date['now'](),'endTime':null,'result':null};try{const _0x1a31b9=_0x394d2d[_0x103ecf(0x2ab)][_0x103ecf(0x2e9)+_0x103ecf(0x19a)],_0x4c0a3a=_0x1a31b9[_0x103ecf(0x1df)](_0x21ea92=>!_0x4fb92a[_0x103ecf(0x28a)](_0x21ea92));_0x4c0a3a[_0x103ecf(0x2ae)]>0x0&&(log(_0x103ecf(0x3e1)+_0x103ecf(0x362)+_0x2aa541(0x104)+_0x103ecf(0x33c)+_0x103ecf(0x24e)+_0x4c0a3a[_0x103ecf(0x1c3)](',\x20')),_0x4fb92a[_0x2aa541(0x2c7)](..._0x4c0a3a)),await this[_0x103ecf(0x3ce)+'es'](_0x394d2d);const _0x43e56e=_0x394d2d[_0x103ecf(0x26f)][_0x103ecf(0x1df)](_0x34f6a3=>_0x34f6a3[_0x103ecf(0x33f)]===_0x2aa541(0x2ea));return _0x43e56e[_0x2aa541(0x22f)]>0x0&&(log(_0x103ecf(0x3e1)+_0x2aa541(0x264)+_0x43e56e[_0x103ecf(0x2ae)]+('\x20objection'+_0x103ecf(0x2ec)+_0x103ecf(0x26d)+_0x103ecf(0x200))),await this[_0x103ecf(0x22a)+_0x103ecf(0x305)](_0x394d2d,_0x43e56e)),_0x394d2d[_0x103ecf(0x20b)]=this[_0x103ecf(0x352)+'esult'](_0x394d2d),_0x394d2d[_0x103ecf(0x1aa)]=_0x394d2d[_0x103ecf(0x20b)]['passed']?_0x103ecf(0x1d0):_0x103ecf(0x2b9),_0x394d2d[_0x103ecf(0x374)]=Date[_0x103ecf(0x405)](),this[_0x103ecf(0x315)+_0x103ecf(0x260)][_0x103ecf(0x387)]({'id':_0x363cb0,'decision':_0x21cf42[_0x103ecf(0x263)](0x0,0xc8),'level':_0x447af0,'participants':_0x4fb92a[_0x103ecf(0x2ae)],'passed':_0x394d2d[_0x103ecf(0x20b)][_0x103ecf(0x1d0)],'approval':_0x394d2d[_0x103ecf(0x20b)][_0x2aa541(0x475)+'te'],'duration':_0x394d2d[_0x2aa541(0x2c3)]-_0x394d2d[_0x103ecf(0x313)],'timestamp':Date[_0x103ecf(0x405)]()}),log('\x0a'+'═'[_0x103ecf(0x3f9)](0x46)),log(_0x103ecf(0x2da)+'S\x20'+(_0x394d2d[_0x2aa541(0x273)][_0x103ecf(0x1d0)]?_0x103ecf(0x25b):_0x103ecf(0x2b5)+_0x103ecf(0x2d5))),log(_0x2aa541(0x27c)+_0x394d2d[_0x2aa541(0x273)][_0x2aa541(0x475)+'te']+'%'),log(_0x103ecf(0x408)+_0x394d2d[_0x103ecf(0x20b)][_0x2aa541(0x399)+_0x103ecf(0x2c9)]+'%'),log('═'[_0x2aa541(0x3dd)](0x46)+'\x0a'),_0x394d2d;}catch(_0x424314){return console[_0x103ecf(0x31c)](_0x103ecf(0x3e1)+_0x2aa541(0x2a1),_0x424314[_0x103ecf(0x1b9)]),_0x394d2d[_0x103ecf(0x1aa)]=_0x103ecf(0x31c),_0x394d2d[_0x103ecf(0x31c)]=_0x424314['message'],_0x394d2d;}}async[_0x175dde(0x3ce)+'es'](_0x5483cd){const _0xc40192=_0x2700eb,_0x3014c3=_0x175dde,{decision:_0x453ebf,participants:_0x488c31,context:_0x351e58}=_0x5483cd;for(const _0x2e1107 of _0x488c31){const _0x146c7f=await this[_0x3014c3(0x3ed)](_0x2e1107,_0x453ebf,_0x351e58);_0x5483cd[_0x3014c3(0x26f)][_0x3014c3(0x387)](_0x146c7f);const _0x47daf4=_0x146c7f[_0x3014c3(0x33f)]===_0x3014c3(0x2c0)?'✅':_0x146c7f[_0x3014c3(0x33f)]===_0x3014c3(0x214)?'❌':'🤔';log('[Vote]\x20'+_0x47daf4+'\x20'+_0x146c7f[_0xc40192(0x41c)]+':\x20'+_0x146c7f[_0x3014c3(0x33f)]+'\x20('+Math[_0x3014c3(0x3ec)](_0x146c7f[_0x3014c3(0x346)]*0x64)+'%)');}}async[_0x175dde(0x3ed)](_0x5cd43b,_0x2c73cf,_0x13669e){const _0x277d95=_0x2700eb,_0x1da1cc=_0x175dde,_0x1a967b=_0x14c5a4[_0x5cd43b];if(!_0x1a967b)return{'agentKey':_0x5cd43b,'agentName':_0x5cd43b,'vote':_0x1da1cc(0x215),'confidence':0x0,'reason':_0x1da1cc(0x289)+_0x1da1cc(0x285)};const _0x43068e=_0x1da1cc(0x1cf)+_0x1a967b[_0x1da1cc(0x302)]+'،\x20'+_0x1a967b[_0x1da1cc(0x277)]+(_0x1da1cc(0x2b2)+_0x277d95(0x1ba)+_0x1da1cc(0x265)+_0x277d95(0x1ba)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x1da1cc(0x1a7)+_0x277d95(0x119)+_0x277d95(0x2ab)+_0x277d95(0x4dc)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x277d95(0x1ba)+_0x1da1cc(0x265)+_0x277d95(0x1ba)+_0x1da1cc(0x39d)+'\x22')+_0x2c73cf+_0x1da1cc(0x2cb)+(_0x13669e?.[_0x1da1cc(0x1e6)]?_0x1da1cc(0x257)+_0x13669e[_0x1da1cc(0x1e6)]:'')+(_0x1da1cc(0x1d5)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x1da1cc(0x33b)+_0x1da1cc(0x394)+_0x1da1cc(0x3a9)+'ove:\x20موافق'+_0x277d95(0x2ef)+_0x1da1cc(0x35e)+_0x1da1cc(0x356)+_0x277d95(0x337)+_0x1da1cc(0x216)+_0x1da1cc(0x2bc)+_0x1da1cc(0x1eb)+_0x1da1cc(0x37d)+_0x1da1cc(0x202)+_0x277d95(0x1ba)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+_0x1da1cc(0x265)+'══════\x0a\x0a')+STRICT_JSON+('\x0aأعد:\x0a{\x0a\x20\x20'+_0x1da1cc(0x1af)+_0x1da1cc(0x368)+_0x1da1cc(0x372)+_0x1da1cc(0x32d)+_0x1da1cc(0x218)+_0x277d95(0x142)+_0x277d95(0x211)+_0x1da1cc(0x1b3)+_0x1da1cc(0x3af)+_0x1da1cc(0x256)+_0x277d95(0x17c)+'وف\x20إن\x20وجدت'+_0x1da1cc(0x2e6)+_0x1da1cc(0x27d)+_0x1da1cc(0x1cc)+_0x1da1cc(0x355)+_0x1da1cc(0x36a)+'}');try{const _0x10d4bf=await chatAgent(_0x5cd43b,[{'role':_0x1da1cc(0x2bb),'content':_0x43068e}],{'format':!![],'temperature':0.3}),_0x1cfc73=tryJson(_0x10d4bf);if(_0x1cfc73)return{'agentKey':_0x5cd43b,'agentName':_0x1a967b[_0x277d95(0x412)],'agentRole':_0x1a967b[_0x277d95(0x4c8)],'vote':_0x1cfc73[_0x277d95(0x3dc)]||_0x1da1cc(0x215),'confidence':_0x1cfc73[_0x1da1cc(0x346)]||0.5,'reason':_0x1cfc73[_0x1da1cc(0x223)]||'','concerns':_0x1cfc73[_0x277d95(0x458)]||[],'suggestions':_0x1cfc73[_0x277d95(0x12c)+'s']||[],'timestamp':Date[_0x1da1cc(0x405)]()};return{'agentKey':_0x5cd43b,'agentName':_0x1a967b[_0x277d95(0x412)],'vote':_0x277d95(0x2a6),'confidence':0.5,'reason':_0x1da1cc(0x2a6)+_0x277d95(0x428)+_0x1da1cc(0x2a5)};}catch(_0x459f30){return{'agentKey':_0x5cd43b,'agentName':_0x1a967b[_0x1da1cc(0x302)],'vote':_0x1da1cc(0x215),'confidence':0x0,'reason':_0x1da1cc(0x3df)+_0x459f30[_0x1da1cc(0x1b9)]};}}async[_0x175dde(0x22a)+_0x175dde(0x305)](_0x5a7f51,_0x49cb99){const _0x21a082=_0x2700eb,_0x4e312c=_0x175dde,_0x5db7cb=_0x49cb99[_0x4e312c(0x316)](_0x4e4d05=>_0x4e4d05[_0x4e312c(0x209)]+':\x20'+_0x4e4d05[_0x4e312c(0x223)])[_0x4e312c(0x1c3)]('\x0a'),_0x390942=_0x4e312c(0x1b4)+_0x21a082(0xd8)+_0x4e312c(0x36d)+_0x21a082(0x360)+_0x4e312c(0x3b6)+_0x4e312c(0x265)+'══════════'+'══════════'+_0x4e312c(0x265)+_0x21a082(0x1ba)+_0x4e312c(0x1ca)+_0x4e312c(0x278)+_0x4e312c(0x2d1)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x21a082(0x44a)+_0x4e312c(0x3c5)+_0x5a7f51[_0x4e312c(0x3ad)]+(_0x4e312c(0x1ac)+_0x4e312c(0x281))+_0x5db7cb+(_0x4e312c(0x1d5)+_0x21a082(0x1ba)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x21a082(0x1ba)+_0x4e312c(0x2ee)+_0x4e312c(0x246)+_0x4e312c(0x2df)+_0x4e312c(0x3e6)+_0x4e312c(0x344)+_0x4e312c(0x2f6)+_0x4e312c(0x35a)+_0x4e312c(0x1fc)+'ر\x20القرار\x20م'+_0x4e312c(0x354)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x21a082(0x1ba)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x4e312c(0x265)+_0x4e312c(0x1ec))+STRICT_JSON+(_0x4e312c(0x2f7)+_0x21a082(0x361)+_0x4e312c(0x1b1)+_0x21a082(0x32b)+_0x4e312c(0x1f9)+_0x21a082(0x463)+_0x21a082(0x1a1)+_0x4e312c(0x26a)+_0x4e312c(0x275)+_0x4e312c(0x2ba)+_0x4e312c(0x3d4)+_0x21a082(0x4ca)+_0x4e312c(0x27b)+_0x4e312c(0x1ae)+_0x4e312c(0x1db)+_0x4e312c(0x247)+_0x4e312c(0x376)+_0x4e312c(0x1a6)+_0x4e312c(0x317));try{const _0x16cdec=await chatAgent(_0x4e312c(0x1dc),[{'role':_0x4e312c(0x2bb),'content':_0x390942}],{'format':!![],'temperature':0.3}),_0x5aebe1=tryJson(_0x16cdec);_0x5aebe1&&(_0x5a7f51[_0x4e312c(0x3b9)][_0x4e312c(0x387)]({'type':_0x21a082(0x189),'mediator':_0x4e312c(0x1dc),'resolution':_0x5aebe1[_0x21a082(0xe9)],'modifiedDecision':_0x5aebe1[_0x4e312c(0x336)+_0x4e312c(0x2c8)],'explanation':_0x5aebe1[_0x4e312c(0x38b)+'n'],'timestamp':Date[_0x21a082(0x466)]()}),_0x5aebe1[_0x4e312c(0x3cd)]===_0x21a082(0x1fc)&&_0x5aebe1[_0x4e312c(0x336)+_0x21a082(0x49c)]&&(log(_0x4e312c(0x3e1)+_0x4e312c(0x2ca)+_0x4e312c(0x340)+_0x4e312c(0x2dc)+_0x4e312c(0x270)),_0x5a7f51[_0x4e312c(0x3ad)]=_0x5aebe1[_0x4e312c(0x336)+_0x4e312c(0x2c8)],_0x5a7f51[_0x4e312c(0x26f)]=[],await this[_0x4e312c(0x3ce)+'es'](_0x5a7f51)));}catch(_0x395331){console[_0x4e312c(0x31c)](_0x21a082(0x1be)+']\x20❌\x20Error:',_0x395331[_0x4e312c(0x1b9)]);}}[_0x2700eb(0x1ff)+_0x175dde(0x382)](_0x2947b1){const _0x25bc0c=_0x2700eb,_0x4e2620=_0x175dde,{votes:_0x2013f1,levelInfo:_0x59baa1}=_0x2947b1,_0x1ceb29=this[_0x4e2620(0x21c)+_0x4e2620(0x258)][_0x59baa1[_0x4e2620(0x261)+_0x4e2620(0x359)]],_0x4575ce=_0x2013f1[_0x4e2620(0x2ae)],_0x52025b=_0x2013f1['filter'](_0x2edfd9=>_0x2edfd9[_0x4e2620(0x33f)]===_0x4e2620(0x2c0))[_0x4e2620(0x2ae)],_0x2b0755=_0x2013f1[_0x25bc0c(0x468)](_0x5bed2f=>_0x5bed2f[_0x4e2620(0x33f)]===_0x4e2620(0x214))[_0x4e2620(0x2ae)],_0x423f4c=_0x2013f1[_0x25bc0c(0x468)](_0x42a4dc=>_0x42a4dc[_0x4e2620(0x33f)]===_0x4e2620(0x215))[_0x4e2620(0x2ae)],_0x2acc39=_0x52025b+_0x2b0755,_0x15e51d=_0x2acc39>0x0?_0x52025b/_0x2acc39*0x64:0x0,_0x1be4b2=_0x1ceb29[_0x4e2620(0x3fa)]*0x64,_0x356c65=_0x15e51d>=_0x1be4b2;let _0xfd25f0=![];if(_0x59baa1[_0x4e2620(0x3e2)+'d']&&_0x2b0755>0x0){const _0x847bce=[_0x4e2620(0x1dc),_0x4e2620(0x325)];_0xfd25f0=_0x2013f1[_0x4e2620(0x3d1)](_0x909c9f=>_0x909c9f[_0x4e2620(0x33f)]===_0x4e2620(0x214)&&_0x847bce[_0x4e2620(0x28a)](_0x909c9f[_0x4e2620(0x3b5)])&&_0x909c9f[_0x4e2620(0x346)]>0.8);}return{'passed':_0x356c65&&!_0xfd25f0,'vetoed':_0xfd25f0,'approvalRate':Math[_0x4e2620(0x3ec)](_0x15e51d),'requiredThreshold':_0x1be4b2,'totalVotes':_0x4575ce,'approvals':_0x52025b,'objections':_0x2b0755,'abstentions':_0x423f4c,'method':_0x1ceb29[_0x25bc0c(0x412)],'summary':this[_0x4e2620(0x18e)+_0x4e2620(0x381)+'y'](_0x356c65,_0xfd25f0,_0x15e51d,_0x1ceb29)};}[_0x175dde(0x18e)+_0x175dde(0x381)+'y'](_0x55046b,_0x11dcd0,_0x17c529,_0x13c1e3){const _0x37180a=_0x2700eb,_0x45bad0=_0x175dde;if(_0x11dcd0)return _0x37180a(0x169)+_0x45bad0(0x347)+_0x45bad0(0x3a1)+'ة\x20الموافقة'+'\x20'+_0x17c529+'%';if(_0x55046b)return _0x45bad0(0x314)+_0x37180a(0x2ef)+_0x45bad0(0x25e)+_0x17c529+(_0x37180a(0x19e)+':\x20')+_0x13c1e3[_0x45bad0(0x3fa)]*0x64+'%)';return _0x45bad0(0x2ed)+_0x45bad0(0x2b7)+_0x37180a(0x2b9)+_0x45bad0(0x1a9)+'ة\x20'+_0x17c529+(_0x45bad0(0x27c)+_0x45bad0(0x276))+_0x13c1e3[_0x37180a(0x37b)]*0x64+'%';}async[_0x2700eb(0x4bd)](_0xe19a11,_0x47debe,_0x375705=0.5){const _0x1bb821=_0x2700eb,_0x198188=_0x175dde,_0x53c63d=[];for(const _0x2e8634 of _0x47debe){const _0x189242=await this[_0x198188(0x3ed)](_0x2e8634,_0xe19a11,{});_0x53c63d[_0x198188(0x387)](_0x189242);}const _0x79202c=_0x53c63d[_0x198188(0x1df)](_0x4ea669=>_0x4ea669[_0x198188(0x33f)]===_0x198188(0x2c0))[_0x198188(0x2ae)],_0xc09cae=_0x79202c/_0x47debe[_0x198188(0x2ae)]>=_0x375705;return this[_0x1bb821(0x328)+_0x198188(0x1d1)][_0x198188(0x387)]({'decision':_0xe19a11[_0x198188(0x263)](0x0,0x64),'participants':_0x47debe[_0x198188(0x2ae)],'approvals':_0x79202c,'passed':_0xc09cae,'timestamp':Date[_0x1bb821(0x466)]()}),{'passed':_0xc09cae,'approvals':_0x79202c,'total':_0x47debe[_0x198188(0x2ae)],'votes':_0x53c63d};}[_0x175dde(0x290)](){const _0x6a063e=_0x2700eb,_0x59426c=_0x175dde,_0x79976f=this[_0x59426c(0x315)+_0x59426c(0x260)][_0x59426c(0x2ae)],_0x4edfa8=this[_0x59426c(0x315)+_0x59426c(0x260)][_0x59426c(0x1df)](_0x1175ce=>_0x1175ce[_0x6a063e(0x135)])[_0x59426c(0x2ae)],_0x2b427=_0x79976f>0x0?this[_0x59426c(0x315)+_0x59426c(0x260)][_0x6a063e(0x1db)]((_0x3ff69f,_0x17850a)=>_0x3ff69f+_0x17850a[_0x59426c(0x29c)],0x0)/_0x79976f:0x0;return{'totalConsensusRequests':_0x79976f,'passRate':_0x79976f>0x0?(_0x4edfa8/_0x79976f*0x64)[_0x59426c(0x365)](0x1)+'%':'0%','averageApproval':_0x2b427[_0x59426c(0x365)](0x1)+'%','quickVotes':this[_0x59426c(0x3f7)+_0x59426c(0x1d1)][_0x59426c(0x2ae)]};}}class TaskDelegation{constructor(){const _0x11976d=_0x2700eb,_0x17a1ce=_0x175dde;this[_0x17a1ce(0x193)]=[],this[_0x17a1ce(0x3b0)+_0x11976d(0x2bc)]=new Map(),this[_0x11976d(0x3fe)+_0x17a1ce(0x39f)]=[],this[_0x17a1ce(0x284)+_0x11976d(0x300)]=new Map(),this[_0x17a1ce(0x28c)+_0x17a1ce(0x3e5)]=new Map(),this[_0x17a1ce(0x311)+_0x17a1ce(0x25f)]={'nour':[_0x17a1ce(0x301),_0x17a1ce(0x19b),_0x17a1ce(0x224)+_0x17a1ce(0x3eb),_0x11976d(0x242)+_0x17a1ce(0x253)],'khalid':[_0x11976d(0x364)+'re',_0x17a1ce(0x333),_0x17a1ce(0x190),_0x17a1ce(0x34c)],'ahmed':[_0x17a1ce(0x21a),_0x17a1ce(0x2c5)+'on',_0x17a1ce(0x383),_0x17a1ce(0x27e)],'assistant':[_0x11976d(0x2f0)+'on',_0x17a1ce(0x32c),_0x11976d(0x47a)+'n',_0x11976d(0x464)],'layla':['ui','ux',_0x17a1ce(0x333),_0x17a1ce(0x26c),_0x17a1ce(0x1b8),_0x17a1ce(0x303)],'genius':[_0x11976d(0x1a8),_0x17a1ce(0x2f0),_0x11976d(0x4c1),_0x11976d(0x1d9),_0x11976d(0x470)],'zainab':[_0x17a1ce(0x1e8),_0x11976d(0x22e),'css',_0x17a1ce(0x349),'responsive',_0x17a1ce(0x343)],'omar':[_0x11976d(0x1bc),_0x17a1ce(0x3c8),_0x17a1ce(0x3b7),_0x11976d(0x127),_0x17a1ce(0x22d)],'yasser':[_0x17a1ce(0x26b),_0x17a1ce(0x2d7),_0x17a1ce(0x3ca),_0x17a1ce(0x235),'qa'],'huda':[_0x17a1ce(0x331),_0x17a1ce(0x27e),_0x17a1ce(0x386)+'g',_0x17a1ce(0x2e0),_0x17a1ce(0x23a)],'sami':[_0x17a1ce(0x194),_0x11976d(0x319),_0x17a1ce(0x282)+_0x11976d(0x37a),_0x17a1ce(0x38d)]},Object[_0x17a1ce(0x307)](this[_0x17a1ce(0x311)+_0x17a1ce(0x25f)])[_0x17a1ce(0x345)](_0x31a899=>{const _0x159ff0=_0x17a1ce;this['agentWorkl'+_0x159ff0(0x297)]['set'](_0x31a899,0x0),this[_0x159ff0(0x28c)+_0x159ff0(0x3e5)][_0x159ff0(0x1d3)](_0x31a899,{'success':0x0,'failure':0x0,'avgTime':0x0});}),this[_0x11976d(0x230)+_0x17a1ce(0x24d)]={'critical':0x4,'high':0x3,'medium':0x2,'low':0x1};}async[_0x175dde(0x255)](_0x1bedc2){const _0x3eb869=_0x2700eb,_0x257964=_0x175dde,_0x57ea57=_0x257964(0x397)+Date[_0x257964(0x405)]()+'_'+Math['random']()[_0x257964(0x401)](0x24)[_0x257964(0x2d0)](0x2,0x9),_0x414111={'id':_0x57ea57,..._0x1bedc2,'priority':_0x1bedc2[_0x3eb869(0x457)]||_0x257964(0x3a2),'status':_0x257964(0x294),'assignedTo':null,'createdAt':Date[_0x257964(0x405)](),'startedAt':null,'completedAt':null,'result':null};return _0x414111[_0x257964(0x1c5)+_0x257964(0x30f)]=this[_0x3eb869(0x41b)+_0x257964(0x1ee)](_0x414111),this[_0x257964(0x193)][_0x257964(0x387)](_0x414111),log(_0x257964(0x1f0)+_0x257964(0x30c)+_0x257964(0x20e)+_0x57ea57),log(_0x257964(0x1f0)+'n]\x20🎯\x20Sugge'+_0x257964(0x2b8)+_0x414111[_0x3eb869(0x317)+_0x257964(0x30f)]),_0x414111;}[_0x175dde(0x23b)+_0x175dde(0x1ee)](_0x5b2d0d){const _0x14dfb=_0x2700eb,_0x591e7c=_0x175dde,_0x49a098=_0x5b2d0d[_0x591e7c(0x3c1)]||_0x591e7c(0x2f4),_0x2b5293=(_0x5b2d0d[_0x14dfb(0x350)+'n']||_0x5b2d0d[_0x14dfb(0x412)]||'')['toLowerCas'+'e'](),_0xe5dfd8=[];for(const [_0x556d1b,_0x12af65]of Object[_0x14dfb(0x3df)](this[_0x591e7c(0x311)+_0x591e7c(0x25f)])){let _0xcc504=0x0;const _0x325181=_0x12af65[_0x14dfb(0x468)](_0x43ce30=>_0x49a098[_0x591e7c(0x28a)](_0x43ce30)||_0x2b5293[_0x591e7c(0x28a)](_0x43ce30))[_0x591e7c(0x2ae)];_0xcc504+=_0x325181/_0x12af65[_0x591e7c(0x2ae)]*0x28;const _0x1969e0=this[_0x591e7c(0x284)+_0x14dfb(0x300)][_0x591e7c(0x300)](_0x556d1b)||0x0;_0xcc504+=Math[_0x14dfb(0x38f)](0x0,0x1e-_0x1969e0*0xa);const _0x50dad6=this[_0x591e7c(0x28c)+_0x591e7c(0x3e5)][_0x14dfb(0x2a7)](_0x556d1b);if(_0x50dad6&&_0x50dad6[_0x14dfb(0x1e1)]+_0x50dad6[_0x591e7c(0x3db)]>0x0){const _0x329052=_0x50dad6[_0x591e7c(0x230)]/(_0x50dad6[_0x591e7c(0x230)]+_0x50dad6[_0x14dfb(0x413)]);_0xcc504+=_0x329052*0x14;}else _0xcc504+=0xa;const _0x3d37e0=this[_0x591e7c(0x3b0)+_0x591e7c(0x2fd)]['has'](_0x556d1b);_0xcc504+=_0x3d37e0?0x0:0xa,_0xe5dfd8['push']({'agentKey':_0x556d1b,'score':_0xcc504});}return _0xe5dfd8[_0x591e7c(0x231)]((_0x2b067f,_0x47d45a)=>_0x47d45a[_0x591e7c(0x407)]-_0x2b067f[_0x591e7c(0x407)]),_0xe5dfd8[0x0]?.[_0x591e7c(0x3b5)]||'genius';}async[_0x175dde(0x348)+_0x175dde(0x25c)](_0xb3a91d=0x3){const _0x501a6c=_0x2700eb,_0x65cee8=_0x175dde,_0x450932=this[_0x65cee8(0x193)][_0x501a6c(0x468)](_0x3e45a3=>_0x3e45a3[_0x65cee8(0x1aa)]===_0x501a6c(0x331));if(_0x450932[_0x65cee8(0x2ae)]===0x0)return log(_0x501a6c(0x246)+_0x65cee8(0x262)+_0x65cee8(0x3c2)+'s'),[];_0x450932[_0x65cee8(0x231)]((_0x3cfbfd,_0x553db5)=>{const _0x3e39b7=_0x501a6c,_0x54b605=_0x65cee8;return(this[_0x54b605(0x3bf)+_0x3e39b7(0x31b)][_0x553db5[_0x3e39b7(0x457)]]||0x2)-(this[_0x54b605(0x3bf)+'ights'][_0x3cfbfd[_0x54b605(0x310)]]||0x2);});const _0x396561=[];let _0xcdc94=0x0;for(const _0x1cb753 of _0x450932){if(_0xcdc94>=_0xb3a91d)break;const _0x501063=_0x1cb753['suggestedA'+_0x501a6c(0x20b)]||this[_0x65cee8(0x23b)+_0x65cee8(0x1ee)](_0x1cb753),_0x9f12c3=this[_0x65cee8(0x284)+_0x65cee8(0x297)][_0x65cee8(0x300)](_0x501063)||0x0;if(_0x9f12c3<0x2){const _0x407915=await this[_0x501a6c(0x27d)](_0x1cb753,_0x501063);_0x396561[_0x501a6c(0x2c7)](_0x407915),_0xcdc94++;}}return log(_0x65cee8(0x1f0)+_0x65cee8(0x337)+_0x65cee8(0x350)+_0x396561[_0x501a6c(0x22f)]+_0x65cee8(0x2c2)),_0x396561;}async[_0x175dde(0x1be)](_0x2229cd,_0x24a0ed){const _0x5b627f=_0x2700eb,_0x1163c7=_0x175dde;return log('[Delegatio'+_0x5b627f(0x23f)+_0x1163c7(0x3cf)+(_0x2229cd[_0x1163c7(0x302)]||_0x2229cd['id'])+_0x1163c7(0x3e0)+_0x24a0ed),_0x2229cd[_0x1163c7(0x2a8)]=_0x24a0ed,_0x2229cd[_0x1163c7(0x1aa)]=_0x1163c7(0x299),_0x2229cd[_0x1163c7(0x291)]=Date[_0x1163c7(0x405)](),this[_0x1163c7(0x284)+_0x1163c7(0x297)][_0x1163c7(0x1d3)](_0x24a0ed,(this[_0x1163c7(0x284)+'oad'][_0x5b627f(0x2a7)](_0x24a0ed)||0x0)+0x1),this[_0x1163c7(0x3b0)+_0x1163c7(0x2fd)][_0x1163c7(0x1d3)](_0x2229cd['id'],{'taskId':_0x2229cd['id'],'agentKey':_0x24a0ed,'startTime':Date[_0x1163c7(0x405)]()}),{'taskId':_0x2229cd['id'],'agentKey':_0x24a0ed,'agentName':_0x14c5a4[_0x24a0ed]?.[_0x1163c7(0x302)]||_0x24a0ed,'task':_0x2229cd};}[_0x175dde(0x1a3)+_0x175dde(0x3fc)](_0x1bac38,_0x376d8f,_0x1b58e0=!![]){const _0x52298a=_0x2700eb,_0x2a01ec=_0x175dde,_0x180078=this[_0x2a01ec(0x193)][_0x2a01ec(0x1a8)](_0x49a542=>_0x49a542['id']===_0x1bac38);if(_0x180078===-0x1){console[_0x2a01ec(0x24b)](_0x2a01ec(0x1f0)+_0x2a01ec(0x298)+'not\x20found:'+'\x20'+_0x1bac38);return;}const _0x447870=this[_0x2a01ec(0x193)][_0x180078];_0x447870[_0x52298a(0x346)]=_0x1b58e0?_0x2a01ec(0x203):_0x2a01ec(0x2b9),_0x447870[_0x2a01ec(0x195)+'t']=Date[_0x2a01ec(0x405)](),_0x447870[_0x2a01ec(0x20b)]=_0x376d8f;const _0x365a67=_0x447870[_0x2a01ec(0x2a8)];if(_0x365a67){this[_0x2a01ec(0x284)+_0x2a01ec(0x297)][_0x2a01ec(0x1d3)](_0x365a67,Math[_0x2a01ec(0x28f)](0x0,(this[_0x52298a(0x451)+_0x52298a(0x300)][_0x2a01ec(0x300)](_0x365a67)||0x1)-0x1));const _0x46128d=this[_0x2a01ec(0x28c)+_0x52298a(0x4ad)][_0x2a01ec(0x300)](_0x365a67)||{'success':0x0,'failure':0x0,'avgTime':0x0};_0x1b58e0?_0x46128d[_0x2a01ec(0x230)]++:_0x46128d[_0x52298a(0x413)]++;const _0x1feb85=_0x447870[_0x2a01ec(0x195)+'t']-_0x447870[_0x2a01ec(0x291)];_0x46128d[_0x52298a(0x30c)]=(_0x46128d[_0x2a01ec(0x3bc)]*(_0x46128d[_0x2a01ec(0x230)]+_0x46128d[_0x2a01ec(0x3db)]-0x1)+_0x1feb85)/(_0x46128d[_0x2a01ec(0x230)]+_0x46128d[_0x52298a(0x413)]),this[_0x2a01ec(0x28c)+'rmance']['set'](_0x365a67,_0x46128d);}this[_0x2a01ec(0x2ea)+_0x2a01ec(0x39f)][_0x52298a(0x2c7)](_0x447870),this[_0x2a01ec(0x193)][_0x2a01ec(0x2bd)](_0x180078,0x1),this[_0x2a01ec(0x3b0)+_0x2a01ec(0x2fd)][_0x2a01ec(0x1d7)](_0x1bac38),log(_0x2a01ec(0x1f0)+_0x52298a(0x25a)+(_0x1b58e0?'✅':'❌')+_0x2a01ec(0x327)+_0x1bac38+'\x20'+(_0x1b58e0?_0x52298a(0x27a):_0x52298a(0x418)));}async[_0x175dde(0x23c)+'sk'](_0x399145,_0x54d58a=null){const _0x4482f8=_0x2700eb,_0x1e7a02=_0x175dde,_0xc453bf=this[_0x1e7a02(0x193)][_0x1e7a02(0x3b1)](_0x8fd8bc=>_0x8fd8bc['id']===_0x399145);if(!_0xc453bf)return console[_0x1e7a02(0x24b)](_0x1e7a02(0x1f0)+_0x4482f8(0x24d)+_0x1e7a02(0x2f9)+'\x20'+_0x399145),null;const _0xdad01b=_0x54d58a?[_0x54d58a]:[];_0xc453bf[_0x1e7a02(0x2a8)]&&_0xdad01b[_0x1e7a02(0x387)](_0xc453bf[_0x1e7a02(0x2a8)]);const _0x54daff=Object[_0x4482f8(0x1d8)](this[_0x4482f8(0x312)+_0x4482f8(0x28b)])[_0x1e7a02(0x1df)](_0x254a39=>!_0xdad01b[_0x1e7a02(0x28a)](_0x254a39));let _0x4dfb8c=null,_0x33fff5=-0x1;for(const _0x330dc7 of _0x54daff){const _0x4aae84=this[_0x1e7a02(0x3c7)+_0x4482f8(0x3ab)](_0x330dc7,_0xc453bf);_0x4aae84>_0x33fff5&&(_0x33fff5=_0x4aae84,_0x4dfb8c=_0x330dc7);}if(_0x4dfb8c)return _0xc453bf[_0x1e7a02(0x2a8)]&&this[_0x4482f8(0x451)+_0x1e7a02(0x297)][_0x1e7a02(0x1d3)](_0xc453bf[_0x1e7a02(0x2a8)],Math[_0x1e7a02(0x28f)](0x0,(this[_0x1e7a02(0x284)+_0x4482f8(0x300)][_0x4482f8(0x2a7)](_0xc453bf[_0x1e7a02(0x2a8)])||0x1)-0x1)),_0xc453bf[_0x1e7a02(0x1aa)]=_0x1e7a02(0x294),_0xc453bf[_0x4482f8(0x473)]=null,_0xc453bf[_0x4482f8(0x317)+_0x1e7a02(0x30f)]=_0x4dfb8c,await this['assignTask'](_0xc453bf,_0x4dfb8c);return null;}[_0x175dde(0x3c7)+_0x2700eb(0x3ab)](_0x5f3c86,_0x1188ad){const _0x4da377=_0x2700eb,_0x42ccd6=_0x175dde,_0x701b70=this[_0x42ccd6(0x311)+_0x42ccd6(0x25f)][_0x5f3c86]||[],_0x35c1f1=(_0x1188ad[_0x42ccd6(0x1bc)+'n']||_0x1188ad[_0x42ccd6(0x302)]||'')[_0x4da377(0x38e)+'e']();let _0x3b09d8=0x0;_0x701b70[_0x42ccd6(0x345)](_0x45f81f=>{const _0x353787=_0x42ccd6;if(_0x35c1f1[_0x353787(0x28a)](_0x45f81f))_0x3b09d8+=0xa;});const _0x2f1693=this[_0x42ccd6(0x284)+_0x42ccd6(0x297)][_0x42ccd6(0x300)](_0x5f3c86)||0x0;_0x3b09d8-=_0x2f1693*0x5;const _0x3285c0=this[_0x42ccd6(0x28c)+_0x42ccd6(0x3e5)][_0x42ccd6(0x300)](_0x5f3c86);return _0x3285c0&&_0x3285c0[_0x42ccd6(0x230)]+_0x3285c0[_0x42ccd6(0x3db)]>0x0&&(_0x3b09d8+=_0x3285c0[_0x42ccd6(0x230)]/(_0x3285c0[_0x42ccd6(0x230)]+_0x3285c0[_0x42ccd6(0x3db)])*0x14),_0x3b09d8;}[_0x2700eb(0x371)](){const _0x1fa36d=_0x2700eb,_0x320be8=_0x175dde,_0x56ceaf=this[_0x1fa36d(0x21f)][_0x1fa36d(0x468)](_0x3e8ea3=>_0x3e8ea3[_0x320be8(0x1aa)]===_0x320be8(0x294))[_0x320be8(0x2ae)],_0x35991d=this[_0x320be8(0x193)][_0x320be8(0x1df)](_0x416d70=>_0x416d70[_0x320be8(0x1aa)]===_0x320be8(0x299))[_0x320be8(0x2ae)],_0x582322=this[_0x320be8(0x2ea)+_0x320be8(0x39f)][_0x320be8(0x2ae)],_0x3a3c94={};for(const [_0x48afb4,_0x247395]of this[_0x320be8(0x284)+_0x1fa36d(0x300)]){_0x247395>0x0&&(_0x3a3c94[_0x48afb4]=_0x247395);}return{'pending':_0x56ceaf,'assigned':_0x35991d,'completed':_0x582322,'active':this[_0x320be8(0x3b0)+_0x320be8(0x2fd)][_0x320be8(0x21d)],'workloads':_0x3a3c94};}[_0x175dde(0x243)+_0x175dde(0x323)](){const _0xcd288d=_0x2700eb,_0x3ddeba=_0x175dde,_0x14f9b9={};for(const [_0x1aeb4c,_0x3839be]of this[_0xcd288d(0x37d)+_0x3ddeba(0x3e5)]){const _0x4de333=_0x3839be[_0x3ddeba(0x230)]+_0x3839be[_0xcd288d(0x413)];_0x4de333>0x0&&(_0x14f9b9[_0x1aeb4c]={'total':_0x4de333,'successRate':(_0x3839be[_0x3ddeba(0x230)]/_0x4de333*0x64)[_0x3ddeba(0x365)](0x1)+'%','avgTime':Math[_0x3ddeba(0x3ec)](_0x3839be['avgTime'])+'ms'});}return _0x14f9b9;}[_0x175dde(0x29d)+_0x175dde(0x371)](){const _0xf9182c=_0x175dde;for(const _0x3ab803 of this[_0xf9182c(0x284)+_0xf9182c(0x297)][_0xf9182c(0x307)]()){this[_0xf9182c(0x284)+_0xf9182c(0x297)][_0xf9182c(0x1d3)](_0x3ab803,0x0);}this[_0xf9182c(0x3b0)+_0xf9182c(0x2fd)][_0xf9182c(0x34a)](),log(_0xf9182c(0x1f0)+_0xf9182c(0x232)+_0xf9182c(0x33e));}}class ConflictResolver{constructor(){const _0x58b1dc=_0x2700eb,_0xf6d18e=_0x175dde;this['conflicts']=[],this[_0xf6d18e(0x3cd)+'s']=[],this[_0xf6d18e(0x364)]={'hierarchical':{'name':_0xf6d18e(0x2fc)+_0xf6d18e(0x248),'description':_0xf6d18e(0x31b)+_0xf6d18e(0x404),'hierarchy':[_0xf6d18e(0x1dc),_0xf6d18e(0x325),_0xf6d18e(0x1f1),_0xf6d18e(0x1bf),_0xf6d18e(0x3ba),_0xf6d18e(0x1e4),_0xf6d18e(0x273),_0xf6d18e(0x3a6),_0xf6d18e(0x35c),_0xf6d18e(0x205),_0xf6d18e(0x1fe)]},'expertise':{'name':_0x58b1dc(0x415),'description':_0xf6d18e(0x3c0)+'ة\x20في\x20المجا'+_0xf6d18e(0x21e)},'voting':{'name':_0xf6d18e(0x192),'description':_0xf6d18e(0x25a)+_0xf6d18e(0x1cb)},'compromise':{'name':_0xf6d18e(0x34e),'description':_0x58b1dc(0x26d)+_0xf6d18e(0x3a5)},'escalation':{'name':_0xf6d18e(0x2c1),'description':_0xf6d18e(0x2fb)+_0xf6d18e(0x367)}};}async[_0x175dde(0x31f)+_0x2700eb(0xec)](_0x1dc876){const _0x1f0214=_0x2700eb,_0x28c79d=_0x175dde,_0x5b4f60='conflict_'+Date[_0x1f0214(0x466)]();log('\x0a'+'═'[_0x1f0214(0x3dd)](0x46)),log(_0x28c79d(0x335)+_0x28c79d(0x403)+'N'),log(''+'═'[_0x28c79d(0x3f9)](0x46)),log(_0x28c79d(0x38c)+_0x1dc876[_0x28c79d(0x3e7)][_0x28c79d(0x1c3)](_0x28c79d(0x3c6))),log('Issue:\x20'+_0x1dc876[_0x28c79d(0x210)]['substring'](0x0,0x64)+_0x28c79d(0x251)),log('═'[_0x1f0214(0x3dd)](0x46)+'\x0a');const _0x17f732={'id':_0x5b4f60,'conflict':_0x1dc876,'strategy':null,'decision':null,'reasoning':null,'timestamp':Date[_0x28c79d(0x405)]()};try{_0x17f732[_0x28c79d(0x288)]=this[_0x28c79d(0x280)+_0x28c79d(0x33d)](_0x1dc876),log(_0x28c79d(0x1e5)+_0x28c79d(0x3c3)+_0x1f0214(0x201)+this[_0x28c79d(0x364)][_0x17f732[_0x1f0214(0x40a)]][_0x28c79d(0x302)]);switch(_0x17f732[_0x28c79d(0x288)]){case _0x28c79d(0x388)+'al':_0x17f732['decision']=await this[_0x28c79d(0x1ce)+_0x28c79d(0x40c)](_0x1dc876);break;case _0x28c79d(0x3ff):_0x17f732[_0x28c79d(0x3ad)]=await this[_0x28c79d(0x396)+_0x1f0214(0x176)](_0x1dc876);break;case _0x1f0214(0x481):_0x17f732[_0x1f0214(0x2a4)]=await this[_0x1f0214(0x1b6)+_0x28c79d(0x3f6)](_0x1dc876);break;case _0x28c79d(0x234):_0x17f732[_0x28c79d(0x3ad)]=await this[_0x28c79d(0x1f3)+_0x28c79d(0x39b)](_0x1dc876);break;case _0x28c79d(0x30e):_0x17f732[_0x1f0214(0x2a4)]=this['escalateTo'+_0x28c79d(0x22b)](_0x1dc876);break;default:_0x17f732[_0x28c79d(0x3ad)]=await this[_0x28c79d(0x1ce)+_0x28c79d(0x40c)](_0x1dc876);}return _0x17f732[_0x28c79d(0x3a4)]=!!_0x17f732[_0x28c79d(0x3ad)]?.[_0x1f0214(0x4c3)]||!!_0x17f732[_0x28c79d(0x3ad)]?.[_0x28c79d(0x234)],this[_0x28c79d(0x3cd)+'s'][_0x28c79d(0x387)](_0x17f732),log(_0x28c79d(0x1e5)+'\x20'+(_0x17f732[_0x1f0214(0x2c9)]?_0x1f0214(0x4df):_0x1f0214(0x21b)+'ed')),_0x17f732;}catch(_0x347ac1){return console[_0x28c79d(0x31c)](_0x28c79d(0x1e5)+_0x28c79d(0x34d),_0x347ac1[_0x28c79d(0x1b9)]),_0x17f732[_0x28c79d(0x31c)]=_0x347ac1[_0x28c79d(0x1b9)],_0x17f732;}}[_0x2700eb(0x3de)+_0x175dde(0x33d)](_0x11d318){const _0x392ad0=_0x2700eb,_0x58b6ef=_0x175dde;if(_0x11d318[_0x392ad0(0x4e1)]==='technical')return _0x58b6ef(0x3ff);if(_0x11d318[_0x392ad0(0x4e1)]===_0x58b6ef(0x21a)||_0x11d318['type']===_0x58b6ef(0x310))return _0x58b6ef(0x388)+'al';if(_0x11d318[_0x58b6ef(0x3e7)][_0x58b6ef(0x2ae)]>=0x3)return _0x58b6ef(0x1fd);if(_0x11d318[_0x58b6ef(0x3c1)]===_0x392ad0(0x251)||_0x11d318['type']===_0x58b6ef(0x341))return _0x58b6ef(0x234);return _0x58b6ef(0x388)+'al';}async[_0x175dde(0x1ce)+_0x2700eb(0x2ad)](_0x468296){const _0x3f59d9=_0x2700eb,_0x54c375=_0x175dde,_0x3083a4=this[_0x54c375(0x364)][_0x54c375(0x388)+'al'][_0x54c375(0x31a)];let _0x1eb14f=Infinity,_0x33219c=null;for(const _0x4507ce of _0x468296[_0x54c375(0x3e7)]){const _0x163f9c=_0x3083a4[_0x3f59d9(0x33e)](_0x4507ce);_0x163f9c!==-0x1&&_0x163f9c<_0x1eb14f&&(_0x1eb14f=_0x163f9c,_0x33219c=_0x4507ce);}if(_0x33219c)return{'winner':_0x33219c,'method':_0x54c375(0x388)+'al','reasoning':(_0x14c5a4[_0x33219c]?.['name']||_0x33219c)+(_0x54c375(0x32a)+_0x54c375(0x3d7)+'لسل\x20الهرمي')};return null;}async[_0x2700eb(0x3d5)+_0x2700eb(0x176)](_0x576d8d){const _0x337516=_0x2700eb,_0x242223=_0x175dde,_0x13479e=_0x576d8d[_0x242223(0x208)]||_0x337516(0x48f),_0x7911a7={'frontend':_0x242223(0x1e4),'backend':_0x242223(0x273),'design':_0x242223(0x3a6),'testing':_0x242223(0x3ba),'quality':_0x242223(0x1bf),'architecture':_0x242223(0x325),'management':_0x242223(0x1dc),'analysis':_0x242223(0x205),'coding':_0x242223(0x1f1)},_0x40f98a=_0x7911a7[_0x13479e];if(_0x40f98a&&_0x576d8d[_0x242223(0x3e7)]['includes'](_0x40f98a))return{'winner':_0x40f98a,'method':_0x242223(0x3ff),'reasoning':(_0x14c5a4[_0x40f98a]?.[_0x242223(0x302)]||_0x40f98a)+('\x20هو\x20الخبير'+_0x242223(0x360))+_0x13479e};if(_0x40f98a){const _0xc7fb6c=await this[_0x242223(0x3d0)+'pinion'](_0x40f98a,_0x576d8d);return{'winner':_0xc7fb6c[_0x242223(0x2c3)+'ty'],'method':_0x337516(0x3ac),'reasoning':_0xc7fb6c[_0x242223(0x1a2)]};}return null;}async[_0x2700eb(0x2ca)+_0x175dde(0x3ae)](_0x399124,_0xe2a4ad){const _0xda0cb7=_0x2700eb,_0x4be3cd=_0x175dde,_0x18252d=_0x4be3cd(0x1cf)+(_0x14c5a4[_0x399124]?.[_0x4be3cd(0x302)]||_0x399124)+(_0xda0cb7(0x31f)+_0x4be3cd(0x308)+_0x4be3cd(0x265)+_0x4be3cd(0x265)+'══════════'+_0x4be3cd(0x265)+_0x4be3cd(0x265)+_0x4be3cd(0x265)+_0x4be3cd(0x3ac)+_0x4be3cd(0x2f3)+_0xda0cb7(0x2b5)+_0xda0cb7(0x1ba)+_0x4be3cd(0x265)+_0x4be3cd(0x265)+_0x4be3cd(0x265)+_0x4be3cd(0x265)+_0x4be3cd(0x244)+_0xda0cb7(0x171))+_0xe2a4ad[_0x4be3cd(0x210)]+(_0x4be3cd(0x204)+_0xda0cb7(0x2f5))+_0xe2a4ad[_0x4be3cd(0x328)][_0x4be3cd(0x316)](_0x2a5922=>'-\x20'+_0x2a5922[_0x4be3cd(0x254)]+':\x20'+_0x2a5922[_0x4be3cd(0x3e4)])[_0x4be3cd(0x1c3)]('\x0a')+(_0x4be3cd(0x1d5)+_0x4be3cd(0x265)+_0x4be3cd(0x265)+'══════════'+_0x4be3cd(0x265)+_0x4be3cd(0x265)+'═════\x0a\x0a')+STRICT_JSON+(_0x4be3cd(0x2f7)+_0x4be3cd(0x2a4)+'rty\x22:\x20\x22اسم'+_0x4be3cd(0x29a)+_0x4be3cd(0x252)+_0xda0cb7(0x102)+_0x4be3cd(0x37f)+_0x4be3cd(0x2eb)+_0x4be3cd(0x1a1)+_0x4be3cd(0x1ff)+_0x4be3cd(0x1c1)+'ت\x20أو\x20تحفظا'+_0x4be3cd(0x39a));try{const _0x5a7881=await chatAgent(_0x399124,[{'role':_0xda0cb7(0x122),'content':_0x18252d}],{'format':!![],'temperature':0.3});return tryJson(_0x5a7881)||{'favoredParty':null,'reasoning':'Could\x20not\x20'+_0x4be3cd(0x27a)};}catch(_0x1c161b){return{'favoredParty':null,'reasoning':_0x1c161b[_0x4be3cd(0x1b9)]};}}async[_0x175dde(0x23e)+_0x175dde(0x3f6)](_0x577149){const _0x27bbef=_0x2700eb,_0x56ed26=_0x175dde,_0x204e64=Object[_0x27bbef(0x1d8)](_0x14c5a4)[_0x56ed26(0x1df)](_0x5025ec=>!_0x577149[_0x56ed26(0x3e7)][_0x56ed26(0x28a)](_0x5025ec)),_0x3ce83a={};_0x577149['parties'][_0x56ed26(0x345)](_0x3c1b60=>{_0x3ce83a[_0x3c1b60]=0x0;});for(const _0x374367 of _0x204e64[_0x56ed26(0x36e)](0x0,0x5)){try{const _0x20150d=await this[_0x56ed26(0x3ed)](_0x374367,_0x577149);_0x20150d&&_0x3ce83a[_0x56ed26(0x1bb)+_0x27bbef(0x3d1)](_0x20150d)&&_0x3ce83a[_0x20150d]++;}catch(_0x250f91){console[_0x56ed26(0x24b)](_0x56ed26(0x292)+_0x374367+(_0x27bbef(0x38c)+_0x56ed26(0x228)));}}let _0x3153a8=null,_0x4b313a=0x0;for(const [_0x3e8602,_0x3ab5e0]of Object[_0x56ed26(0x40a)](_0x3ce83a)){_0x3ab5e0>_0x4b313a&&(_0x4b313a=_0x3ab5e0,_0x3153a8=_0x3e8602);}return{'winner':_0x3153a8,'method':_0x27bbef(0x481),'votes':_0x3ce83a,'reasoning':_0x3153a8+(_0x27bbef(0x33d)+_0x56ed26(0x1f6)+_0x27bbef(0x3f2))+_0x4b313a+')'};}async[_0x175dde(0x3ed)](_0x5e9cc0,_0x9d04f8){const _0x1c2007=_0x2700eb,_0x4185b4=_0x175dde,_0x5dc432=_0x4185b4(0x22f)+_0x4185b4(0x199)+_0x1c2007(0x1eb)+_0x4185b4(0x225)+'\x0a\x0aالموضوع:'+'\x20'+_0x9d04f8[_0x4185b4(0x210)]+(_0x1c2007(0x420)+':\x0a')+_0x9d04f8[_0x4185b4(0x3e7)][_0x4185b4(0x316)]((_0x597f80,_0x2c9af2)=>_0x2c9af2+0x1+'.\x20'+_0x597f80)[_0x4185b4(0x1c3)]('\x0a')+(_0x4185b4(0x3cb)+_0x4185b4(0x351)+_0x4185b4(0x1e2)+_0x4185b4(0x2a7));try{const _0x47ac0c=await chatAgent(_0x5e9cc0,[{'role':_0x1c2007(0x122),'content':_0x5dc432}],{'temperature':0.5}),_0xf2c5a2=_0x9d04f8[_0x4185b4(0x3e7)][_0x4185b4(0x3b1)](_0xa2897c=>_0x47ac0c[_0x4185b4(0x272)+'e']()[_0x4185b4(0x28a)](_0xa2897c[_0x1c2007(0x38e)+'e']()));return _0xf2c5a2;}catch(_0x2c2d76){return null;}}async[_0x2700eb(0x3d4)+'ompromise'](_0x52fd0b){const _0x445dbf=_0x2700eb,_0x662562=_0x175dde,_0x116839=_0x662562(0x1b4)+_0x445dbf(0xd8)+_0x662562(0x236)+_0x445dbf(0x4a8)+'سط.\x0a\x0a═════'+_0x445dbf(0x1ba)+_0x662562(0x265)+_0x662562(0x265)+_0x662562(0x265)+_0x445dbf(0x1ba)+_0x662562(0x18c)+_0x445dbf(0x3c1)+_0x662562(0x2e5)+_0x662562(0x265)+_0x662562(0x265)+_0x445dbf(0x1ba)+_0x662562(0x265)+_0x662562(0x265)+_0x445dbf(0x1ba)+_0x662562(0x3fd)+'ع:\x20'+_0x52fd0b[_0x662562(0x210)]+(_0x445dbf(0x3a8)+_0x445dbf(0x2f5))+_0x52fd0b[_0x445dbf(0x216)][_0x662562(0x316)](_0xaef5f9=>'-\x20'+_0xaef5f9[_0x662562(0x254)]+':\x20'+_0xaef5f9[_0x662562(0x3e4)])[_0x662562(0x1c3)]('\x0a')+(_0x662562(0x1d5)+_0x445dbf(0x1ba)+_0x662562(0x265)+_0x662562(0x265)+_0x445dbf(0x1ba)+_0x662562(0x265)+_0x445dbf(0x3ee))+STRICT_JSON+(_0x662562(0x2f7)+_0x662562(0x2aa)+_0x662562(0x1c7)+_0x662562(0x28d)+_0x662562(0x1f5)+_0x445dbf(0x407)+_0x662562(0x1f8)+_0x662562(0x226)+_0x662562(0x198)+_0x662562(0x3c9)+_0x445dbf(0x219))+_0x52fd0b[_0x662562(0x3e7)][0x0]+(_0x662562(0x19c)+_0x662562(0x2d6)+_0x662562(0x3f2))+_0x52fd0b[_0x662562(0x3e7)][0x1]+(_0x662562(0x19c)+_0x662562(0x332)+_0x662562(0x30a)+_0x662562(0x2d3)+_0x445dbf(0x10a)+_0x662562(0x1ed));try{const _0x49ad8d=await chatAgent(_0x662562(0x1dc),[{'role':_0x662562(0x2bb),'content':_0x116839}],{'format':!![],'temperature':0.4}),_0x5dae58=tryJson(_0x49ad8d);if(_0x5dae58?.['compromise'])return{'compromise':_0x5dae58[_0x445dbf(0x36d)],'method':_0x662562(0x234),'reasoning':_0x5dae58[_0x662562(0x1a2)],'concessions':_0x5dae58[_0x662562(0x1ab)+'s'],'benefits':_0x5dae58[_0x662562(0x37b)]};return null;}catch(_0xaa523a){return null;}}[_0x175dde(0x2f8)+_0x175dde(0x22b)](_0x3d5de1){const _0x3eb459=_0x175dde;return{'escalated':!![],'method':_0x3eb459(0x30e),'message':_0x3eb459(0x278)+'\x20قرارك:\x20'+_0x3d5de1[_0x3eb459(0x210)],'options':_0x3d5de1[_0x3eb459(0x3e7)],'positions':_0x3d5de1[_0x3eb459(0x328)]};}[_0x2700eb(0x16a)](){const _0x29ab2e=_0x2700eb,_0x1f7abd=_0x175dde,_0x16e0d8=this[_0x1f7abd(0x3cd)+'s'][_0x29ab2e(0x22f)],_0x5425a3=this[_0x1f7abd(0x3cd)+'s'][_0x1f7abd(0x1df)](_0x53196e=>_0x53196e[_0x1f7abd(0x3a4)])[_0x1f7abd(0x2ae)],_0x2d8d6c={};return this[_0x1f7abd(0x3cd)+'s'][_0x1f7abd(0x345)](_0x1bcd2e=>{const _0x449b16=_0x29ab2e,_0x32623c=_0x1f7abd;_0x2d8d6c[_0x1bcd2e[_0x32623c(0x288)]]=(_0x2d8d6c[_0x1bcd2e[_0x449b16(0x40a)]]||0x0)+0x1;}),{'totalConflicts':_0x16e0d8,'resolvedRate':_0x16e0d8>0x0?(_0x5425a3/_0x16e0d8*0x64)[_0x1f7abd(0x365)](0x1)+'%':'0%','byStrategy':_0x2d8d6c};}}const collaborationManager=new CollaborationManager();globalThis[_0x175dde(0x1fa)+_0x175dde(0x3f8)]=collaborationManager,globalThis[_0x2700eb(0x254)+_0x175dde(0x3dd)]=AgentConversation,globalThis[_0x175dde(0x322)+_0x2700eb(0x1d0)]=ConsensusEngine,globalThis[_0x175dde(0x245)+_0x175dde(0x253)]=TaskDelegation,globalThis[_0x2700eb(0x336)+_0x175dde(0x34b)]=ConflictResolver,globalThis[_0x175dde(0x1bd)+_0x175dde(0x3f8)]=CollaborationManager,log(_0x175dde(0x2cc)+_0x175dde(0x3d9)+_0x175dde(0x222)+_0x175dde(0x334)+'d'),log(_0x175dde(0x220)+_0x175dde(0x309)+_0x175dde(0x1ea)+_0x175dde(0x358)+_0x175dde(0x34f)),log(_0x175dde(0x3ea)+_0x2700eb(0x1c4)+_0x175dde(0x29b)+_0x175dde(0x2f1)),log(_0x175dde(0x31d)+'elegation:'+'\x20Smart\x20tas'+_0x2700eb(0x487)+_0x175dde(0x253)),log(_0x175dde(0x37c)+_0x175dde(0x370)+_0x175dde(0x1b6)+_0x175dde(0x23f)+'n');function _0x1e0d(){const _0x4bd886=['BKXeyq','mMTxrZj5sNLqoq','q012wNP4CNHcmW','svmYEuP6sg5jua','ignVDwXKig5VDa','v2TPy2fjq0C','Dg9mB3DLCKnHCW','Bwf4','qJi0nMLMAKX5DW','DMDMwKeWCKXczW','nxv5Cq','EMDmwKrOALb5tG','ANnKEu85twmYEq','BKXdrW','2yJyS9Mr2lKG2kFzHnMb2ypySq','su4YExr6serjuq','qZnYwxL4CKX6mG','CMvXDwLYzwruAa','CLL5EhjmELC','v0CYA0z6sg5jsG','B25iAxn0B3j5','ndzPyq','yxnuC2rA','q01YwG','mMTgEvv0t2TJvq','mNLprZjRrNPiBG','EMD2wKf3rfu','mNL4EvfutwiYEq','CuCYExH6seLKEq','q012wKr3wda','nw16Cq','qu1MmNL4BKPdtq','cGRyP9Me2kpyT9IX2kFzGsa','EJj2mhj4sfD6Ea','A3zlB2T2s2e','z2vUDfnJB3jL','zxHWzxj0AxnL','rgHTnMLH','Au12nenNweHctq','zgvSzwDHDgvuBW','mNLOEKDx','ENHUsNL3weHezW','mMTsEvjusvGYAW','mMTsEvnestjPBG','ExC1sejOtfPbEa','t0CYExr5tZLjva','veL2DKHK','mMTpsxHXudK','DMvYC2f0Aw9U','C3vXnMLH','mNLTrZjRsNLqra','DZfYmunnnurPBW','ENH6sejODKHezW','zLPbvW','q2HQtemYDLveyq','zxHWyw5K','mNLsEvfkt2TSCW','inMg2llyP9I5inMk2k3yQTIN','oeDXD3jlqxC1tG','DK55Cq','rdjMwujntfv6vW','DMvmChrjyMr0ma','mMXoEKHUtwPPBG','CMD2sKf4BLbcmG','ExDUmef3ovvZEa','C0LOEeLK','nfDSyq','svGYA0z5vfrjtG','mNL4EvvZzhLtBG','qJi1wG','2lNyP9IV2yO','kZrkwwr6she','CKXXCq','zxj0Eq','ChPiBKLAmNLXrW','qJjQuxP3BJa','CMvZB2X2zuj5qW','CMvZB2X2zuj5rq','B0LHv2XkyvrTCW','ExHYueiYneD1Aa','uNLrCq','mNLsEKHesu4YAW','re05mhPX','AJvYCq','DM90zq','CMvWzwf0','C2vSzwn0u3rYyq','zw50CMLLCW','EJj2mhvNDLL6tq','v0DYEgPz','q012wKiYwdfezW','DNvcvW','EJj2mhfnDLPezq','AwzUDxf2ANvYDq','EhnKsu55v0DYEa','udLjvG','qJi0sw9jyuKYAW','BxrhmM1KCvD1Dq','Eti5vxKYwdf6zW','mMTgEvi5twyYAW','DhLrC2r6serjnq','ywrKvgfZAW','4Pwq4Pwq4Pwq4Pwq4PwqcGO','sg5jwG','qZnYsenoCMj6mG','D3fJvMngtgTd','2kOGka','qZjMvefX','qMHlr3KYovvdmG','2ylySDIX2yByPW','sxbPzNjiqZjtrW','iMfNCMvLBwvUDa','rgD2tKvX','ExDYs3zNzLPbvW','mNLX','2yqG2kFzHnMf2ylyQTIX2k3yQq','qZj2teeXCKX5DW','nfb3CtrqD3fJrW','y29TCgXLDgvKva','Eu12vxP3ELbeAa','zLncvW','EJj2vxP4AKHcyq','DeX6zNvmBMj2zq','su4YExr5uvrnAW','DKTXCq','tfzcrW','qZnYsejnCKHdtq','zwfZB25PBMCIoG','2yeG2yxyUDMh2kCG2kJzInI2','mNLcEKDh','C3rYyxrLz3K','mNL4EKHUtwSYAW','A0fpBYS0sLLH','BuLVrW','rNPhre1JmNLkEG','rNPiBKLkmNLkEG','EMDetej3DLveAa','q2DMwurNteXdvW','BMfTzq','zMfPBhvYzq','Aw5jntj5DhPjva','2kFzHnIU2kJySDIP','twTPBKLomNL0Eq','2lxzHTMr2yeG2yJyP9IU2kRySq','zMfPBgvK','mMTkEKHh','mNL0EKLH','zMLUzejLC3rbzW','ywDLBNroyw1L','DKPbCq','sw1PBK1NmMX1','q05UserNtfzcsW','cGRyP9Me2k7zITIN2lhyP9IQ','twKYEwX6r0rnza','C2zlCwvj','mJmYqLzkCMXN','uKrjvG','qJjMsW','qZnYwxL4CKX6mW','mNLsEvm5twTPBG','CgfYC2uGCMvZCa','BuCYEwH6suLKEG','mMTkEKLUstiYEq','mNLsEKHjzhLpoq','mNLt','mMTlug9h','Aw5jtJj5DhLtra','t2Tfv09hAwe','mNLcEvnusu4YBa','DZbUvKjoBKXctG','mMXgEvfZzhLqoq','t1bruLnuvvzxwa','mZyWmdnbAMvjufq','ExHIua','q005mujnCq','mMThrZj5sNLqoq','udLnzq','mMTgEvfjzhPhva','vfbdyq','q2HQvKrnzLm','qZj2ma','twGYBgr6sfLKEq','qND2s0f4DLq','qZn2sNKYDLPdvW','qK05mgLNELzeDW','svHPBKLrmNL4Eq','wdj6Cq','BNb0tg5MDeXUDG','twuYA1j5verjvG','DJb6Cq','mMTsEKHZzhLqoq','mNLOEKLh','mMTgEu9ZzhLvra','q012tuf3nuW','4PwqcGRyP9Me2ylySDIN2leG','EJj2vxP4AKHezW','uNLswwr5tZLnyG','q01MvxPNovq','DLPVrW','A25nzdj5DhPira','otbPyq','ywDLBNrxB3jRBa','twuYEwX5u0rjtG','CMH2wxL4CLbcmG','qwDLBNrZ','mMTgEKHUtwKYBa','mMTsEvnesvrPsq','ChjPB3jPDhK','y29Uy2vYBNm','BLjYyq','Eti5venNweXezW','q05YuhKYtfD5DW','q2HIwuiZEKXgzW','ALf6Cq','mMTgEKHUstmYBa','y0DsEva5twuYAW','qNDMvxL3reXcDW','zM91BMq6ia','qZn2u0rMBJfcDW','laOGicjTB2rPzG','z3vPzgfUy2u','uefZmg5T','BM93','uvrnzW','zMLSDgvY','AhPhwwr6r0rnAW','mNL0EKHzzhLqoq','mNL0Eu9x','mMTgEKHUsuOYBa','EK5QvKjoCKXctq','DeS5DwLMAMzXDq','q2HQvKnNovP6Cq','Aw5UB3zHDgLVBG','mMTprW','qMHUtgXHt0DPyW','yxnZAwDUzwruBW','A0Lpr2TH','yxbWCM92ywXsyq','mMXKEvbzzhLqoq','mMSVEva5twW','mNLkEvvZneCYEq','ExHIv0nnotj5DW','zxHWBgfUyxrPBW','qxDet0rOBq','D3e0uhDXnfb3Cq','ALLcm2K2','Eti5vurmoa','DLv6yq','r1LH','DM90Aw5N','C3vWzxjTywPVCG','Eti5vej3tda','svuYBez5uxnKEq','zxH0CMfJDefJDa','DhLqouLumMXkEq','AYbKAxn0CMLIDq','AJb0vW','uvrnzq','mMXdrW','ChjLC2vUDa','AwHYsemYvfO','EhLsBKLomNLXrW','Aw5nzZj5BhLsoq','z2vUzxjHBa','u0rnAW','ExDivhP3Cq','mMTgEKHUtwKYEq','mMTkEvfJs2TSCW','mMTsEKHusveYAW','svmYAY95uuLQra','qxC1tG','twmYBez5uxnH','DLPZyq','su4YA0DhmMTgEG','qMD2vxOZCK8','mMTgEvbh','y2LZAw9U','BJfdvW','D3fJveLo','sfb5vW','ywn0AxzL','rgC5z0f4seX6yq','qxDUmhvnDLPcmG','ExHUwKf3rfv6DW','mJuXnu10uuTPsG','ALP5Cq','ExDetejoCNHcmW','su4YExr5tZLjwG','2kxzITIS2kFyRYdyRDMeinMi','BhPjBK1N','l9IQ2k3zHnMk2ytzGYdyQnMi','AwztstjRrNPhva','Au16sernovL6DW','CM1HBMnL','meCYEwH6rZLjwa','EhLvre1RmMS4','y2HHCKf0','2kFyT9IX2k0G2kpyS9IM2ytyQq','q012mKf3DJm','yNv5Eg5sAwe','re05mef3nu4','mMXcEva5svfPBG','yvfRrW','svmYBgX5udLnBa','BLPdnw5ADvL2DW','mNLSEvjzzhPjBG','CLb6rW','s0CYEvj5uKrjuq','zuCYExH6seLHmq','CxvPy2TwB3rL','zeLoAxu','END6uerOBuLVsq','mNL5rZj5EhPjBG','zNvSBhn0ywnR','Cti5vurnDLLdmG','D2LUBMvY','mMSVEKLUsvGYEq','twmYA0S','CMrZ','mNLkEKHh','CM9Szq','sveYAZn5uZLnAW','B24IoIaI2ltySDITia','twuYExH6sw5jtG','AwztstjRrNPiBG','rgD2wKrNtfv6vW','mMTl','ENC1mennteXdvW','ExHUwKf4BJb5DW','su4YBe55uvrjwa','twuYEuj5u1rjtG','mMTWEKLJzhLpva','mMTAEKLUsvzPBG','mMXOEKDestiYEq','stuYEuj6sfLPuW','su4YBe55udLjuq','EK1mvxPH','q2H2wKfH','rgDivNPH','CKXcCq','2lhyP9IXoGRILzdILzdILzdILzdILza','m3PhveLq','mMX4EKLUtxiYAW','4PYfifjLC29SDMvK','mNLTnMnkzvvPBG','DhLWzq','twuYA2X5utLjtG','mMSZEvi5svzPBG','BhLrveLymMSWnG','mMSWrZjRm3PiBG','rgDmvKjh','nfb3CtrqD3e0ua','ExDetejoCMX6Ea','rgC5BuiZreXdsW','mMTWEKHusvfPyq','EtjMu3KZDLn5Ea','qwDMwNeYovvdmG','Au1utev2yLzbDW','y1vRDKTVA3zlBW','2yxyR9Mk2leG2kFzHnMf2ltySq','mMTsEKDx','zKPeyq','seX6yq','ogORC1jJyMjYma','mMTpvwnhuKLmEG','BJf6vW','qK1Yuejnq0DezW','l3LrouLqAw5nAq','stuYEuj6sfLPAW','qxC1mhP3nta','EJj2vurJyKTbDW','qZjivKr3weT1mG','ywHTzwq','meCYA1j5vurjvG','EMD2sur3re5bDW','q2HQueiZALbeAa','CMvZB2X1DgLVBG','qJnYuejnqW','mMLxrW','zMXPy3q','Aw5jnq','teXdvW','ExDewxP3Dq','twKYExr5udLnBa','mMXOEKDestvPBG','C2HPzNq','svGYEwvhmMTgEG','DuT2yNeWsgzYyW','qMDMnujNzq','svmYExH6svrjnq','y29TBwL0','mMTlrZjRsNLsoq','mNLkEvvZzhPjBG','nvLcm2zA','mMTkEvfZzhLqoq','zxbZiJOGwYlyP9Me','twSYAY96sfLPuW','Aw5jtJj5DhLuoq','twSYA0ThmNLkEq','mMSZEKLH','s2TUCZrhmNLWEG','icaICMvHC29UAq','re1mwKr3zLm','ihjLCxvPCMvKia','mNLh','qxC5vxr3zLv5DW','AwH6wMLH','q0CYA0P5udLnzq','EMD2sxL4CKW','2yhzInIN2kByRYdzH9IW2kCG','ovLcCq','rNLuveLomMTprW','nvP6Cq','rNLtBKLoAw5nAa','mMTsEva5twy','q012s0r3BKW','BwvZC2fNzq','qNDMuuiZALbeAa','Aw5jtG','ALzdyq','2lBzInIT','teHeyq','qNPjBKK1B0LH','z29HBa','2lFzHnMi2kGG2lhyO9Mk2ymG','sg5nzW','uxnKEvfh','mMS4rZjStNPira','ouLbrW','AwnHr2XZyMj6mG','AuWWu2njyuDPtG','w0nVBNzLCNnHDa','AwnP','DxnLCG','yNvPBgrdB252zq','mMTgEvjesvy','stiYEwvhmMTWEq','qxC1sKjODKT6Ea','C2vJDxjPDhK','mti3mhbfA0HPEa','qKWWrZrqwwzPzq','AwnSEKHUtwyYAW','wNPireLomMXlrW','C3vNz2vZDgLVBG','mMTWEKLUsu4YEq','Eu52uejNCMrcmG','r0CYExH6sw5nyW','q012wer3tfL6DW','mMTkEvnX','mNLhrZj5BhLtra','s29RDKTVA3zlyq','AJvXvW','CgfZC2vK','tgrcvW','uNLuvW','mNLsEvfZzhPhra','l3Lqou1SAwnhwG','wvOWmtiZndu2nW','rdjMwujh','mvbdvW','y1zJrKTrv0DRsq','su4YExr6serjma','Eti5vurNDLveyq','Aw5jntjRrNLsoq','BMzYDvrQDeTdrW','mc4WlteUmcWkia','mMTgEvn0t1fRrW','qK1dsw9jyuKYEq','su4YExr6sdLjvG','sdLjvW','DZbYtejNDK55Ea','rhC1s3P4ALPezW','zeLmEMe','mNLcEvvetwy','ENnPnMLJBhLqoq','mNLSEvnesvG','q3H2uhKYvgvbEa','yKH5tM4W','AgLNAa','qxC1wKf3re9eAa','t0D3vW','mNL0EKHestmYEq','DKT2yq','AwnHr2LJAq','BeDpAZrqD3e0ua','CNHQwuiZAtzPyq','mJu5mtC1D050y2HO','y1rjtJj5DhLtoq','rgDiwxP4BK9cmG','q012wKfNovn6yq','qNDmvq','qu05uejh','q05UserNtfzcrW','Eti5u0iZALO','ExDytKiZALbezW','AM9PBG','uNLqou1LmMTsEq','zhvYyxrPB24','AhPhrW','su4YEwH6sdLnzG','CMDmwNKZDLPdmG','yKHcrW','rNPiBKLomMXT','DLPYCq','2kFzHnMc2lhyP9IXinIQ2yuG','z2v0u3rHDhm','DwDMwurNteXdwG','qJjMs0nzyLL6Ea','inIN2ytzHDMe2kFyRDI42kFyQG','Dxz3EhL6qujdra','BJb4Cq','Eu1MsKeYrfLcmW','2yxzInI22yJyUtOG','n3PjrW','thb0rW','Aw9RrePJyMzdtG','Eu52tKnx','EhbLCNrPC2u','BLPbCq','y1rjsJjStNLswG','mMSZEvfZAKrJtG','DMH2wujoBtzPyq','tdz6Cq','BNmIoIbBiTMf2k7yPW','CNzYzNjH','Aw5juq','uvrjwG','EMnxr0nnDvretq','mNL0EvjUtwyYEq','rgDMwKeXzJf6Ea','zK56Cq','ChPjBK1RmMTl','mtiWmta1Cu50D2rs','mMXlnG','mMS3EvnX','2kFzGTIQ2lhyRsdyRTI32yJyPW','BwvKAwf0Aw9U','mte4mJq4ogH3s0znra','tePdvW','BLP1tgLUtwSYEq','DMDMwKeZBq','Cti5vumYDLvdmW','B0Lp','DJbbyq','twSYAZHhmNLgEq','q3H2sejNtdbfCq','ExDmvw9jzhPira','DZbUvKjoEKXdtG','ALjcyq','DLPbCq','qKLPnMLJBhLqoq','qZn2tNOYDLPezW','mMX4Evi5twSYEq','mNLtrW','rxD2wG','mNL0Evm5su4YAW','muHdrW','jsaO2kFzHnMf2lFzHnMi2kG','mMTd','twyYBhb5ug5nAq','AwvKrgvJAxnPBW','mNLkEvjXt1PSsq','CLPPrW','qNLrBKKZ','EJj2mheYovvetq','mMXcEva5svfVrW','Aw5jsG','y29KAw5N','mMTsEKLUtwuYEq','EMD2wNKZALbdAa','mMTgEvnx','ExHYueiYna','Au1UvKj4yLLcmG','Aw5nAq','AKTbCq','rgH2wujoBq','re1Mu0f3CKHezW','DuDYD2zz','Eti5vxKYDLPdmG','AwnHr2XZyNv5Ea','EMD2sKf3CKW','CMvZB2X2zuj5vG','EJj2mhznotb6Cq','odKRlZ0','ELDZmKXb','4Pwq4Pwq4Pwq4Pwq4Pwq4Pwq4Pwq4Pwq4Pwq4Pwq','rhHTr0nnDKH5mG','yMfJA2vUza','BLzcrW','w01LzgLHDgLVBG','svGYA0z5t3nKEG','uZLjtW','EMD2sKf4BLbcmG','EJi1vhP3ntbdvW','ALbcrW','BNn1C0vUz2LUzq','B0LIqMLutwyYEq','sg5nzG','yKHdrW','twLPBKLomMS3Eq','ENHimennzKPezq','mMTWEKC5sviYBa','DNHUtenh','AuWWA0zX','Eti5u0jNDKPezG','mMSZEvm5txiYEq','qNC5s0f3ELb6DW','BMDPBMu','s29RDKTVA3zlBW','y0XuzeiYntj6Ea','ENHithKZDJb6Dq','mNLkEvbx','mNLOEKC5su4YBa','A2HHBgLK','BwfW','A2v5CW','y29TCgXLEa','svbPBK1PmMTgEq','CMvKDwnL','qZn2sumZCLK','EMD2tuf3nuW','EK1MmKiZAKX6zG','re05mhP4Bq','2kRzHnMb2kKG2kxzHIdzInIS','C3vJy2vZCW','EK05mujnCq','AtzPyq','z2vUzxjHDgvuDq','rgC5v0f3Bq','u0CYA1P5uJLnAW','svGYExH5udLnBa','CKX1rW','ntbdvW','ENHUmujOCq','2kRyP9Me2yRyQsdzGDMkinMh','nu1cyq','qxDQmurNDKTPyq','mNLprZj5EhLsBG','qtjisejNteS','Eti5vumYDLvdmW','mMTsEvjh','wNLvreLqAw5nAq','mMXLrZjRrNPiBG','mNL4Evjesu4YAW','AuLImejzyq','DhvYBNm','rgDmvhP3otfeyq','tNLswwr5udLnzq','qZnYwur3BJbeEa','zuCYExH5uvrjsG','qZjmnNPX','Bw9KAwz5','svzPsvDRAwnH','mMXlrZj5EhPiBG','y2fSy3vSyxrLuG','DZbUvKjnELnbDW','EtOG','uNPiy2r6sw5jva','ALr5Cq','qZjmvKjjnfvSrW','s29RDKTH','mMSZEvnesvm','mMTgEvjH','ENHQwuiZAq','mMS4ugnvA3zlBW','mMT4EKHjzhPjBG','z2vUDa','y0LHr2LnBLzctq','EuCYA0z6sg5jvq','mMTgEvvesvGYBa','zJbbCq','su4YA1DhmMXOEq','icjYzwfZB24IoG','mMXgEvfX','Axn0B3j5','mtKXoteYn2P2u05ezG','sg5jvW','Cg9ZAxrPB25Z','tJvVBgLJt1e','zw50','ihSkicaGici','mwjdyq','4P2mifvUCMvZB2X2','ALzdsK8','DNn6Cq','AKPcmJq','DgfZA1f1zxvL','mNLXrZj5uNPhva','t0DPy2Pk','EK1MuejODLL6Cq','qxHYnq','zJnPrW','twuYEuj6sdLjtG','qK12nerMBJb6Ea','EMDmwNKZDLPdmG','reXdrW','qxC5vxHZzeLoEq','y0DsEvnesvzPBG','CMnKsu55vW','tfvdvW','qZn2wG','AhrTBa','BgvUz3rO','ChjPB3jPDhLxzq','BNHYBevnmwHbCq','yuCYBe56sg5nAG','2kFySsdzGDMkinIT2yqG2yG','rgH2wujoBMrcmW','otbbCq','BNnKEvjUtwyYEq','nuTVrW','Aw5jsJj5AhLuva','rgHmv3PX','CMP0vW','DwDMwurNtePbEa','twyYBe55uJLnzq','oeCYA0m','Du12wer3tfL6DW','BL0G4PYliefZC2LN','mMTgEKHUtwyYEq','mNL4EKLUsu4YEq','y2XHC3nPzMLJyq','rMHeuerNseTdtq','qNC5s0f3ELb5mG','nwD0zuXKDMe','w0rLBgvNyxrPBW','qJi1CxL4CJb6Ea','ntqXogXxCKDsvG','Aw5nztj5q0CYAW','Eu52uejNCq','y1zJrKS0u0CYAW','EJj2vurH','BL0G4PQG77IpifrHC2SG','DhPireLomMXH','qxC1uerNteHczW','EK1mvxPLAKXdmW','zgvZAwDU','mNL5rZj5sNLsBG','zgvJAxnPB25mzq','qwDLBNrdB252zq','q2C5wKf4CLbcmG','D3fJr08','EhnKsu1rzfzvAq','AKHeyq','ALvdvW','BL0G','svOYA0P5uxnH','twSYEwX5u0rjwa','y29UDgvUDa','ExHUwKf3rfv2zW','qZj2teeWBLzctG','mMTkEva5twuYBa','uxnKEvbx','y1rnzJj5rNPira','qKWWrZHQk3rqyW','xsdIMQdVUi8G','BxrLng10CtbZDW','sveYEuj6r0rnAW','qK1mvxPzyuK','rhHUtenh','m2fgtKn3Aa','EuCYEwH6rZLjwa','mMTprZjRrNPiBG','A3zlB2T2s29RDG','2k3zHcdzInIZ2lCG2yRySDI2','mMTgEvnutwvPBG','q2D2vxPNtfv6vW','ChPjve1LAw5jtG','svqYBhb6s0rnzW','oIOQcG','CMvZDwX0','rgC5DerOALbctq','EMDMmhL3AKHdmG','mNLSEKLUsu4YBa','mMTWEKHusvfPBG','BxnPu2LJBhPiva','2yxzH9Mf','y29TCgXLDgvK','suOYEu9jBgfprW','qxbWCM92ywW6ia','yxnZAwDUvgfZAW','ExDQwKrNzLbcrW','EK1mu0rNDLK','qZnmvurNseXdmG','2kFyQnMg2zaG2lNzHnMjinIJ','uNPiBKLpmNLsEq','mMS4rW','q2DMwKmYDKS','ExDymef3DLO','qKLPnMLJALrcmG','qJi0r0j3ouTbDW','su4YExr6sernyW','sg5juq','rgH2wujmCJvdzW','ywX0AwvZ','mNL5rW','uNLrC2r6sg5nzq','ExDetejoCNf6Ea','Eti5u0jNzKLcmW','mNLXrW','ENDUmezNzKLdmW','q2DMwurOsW','qZjyuhKYDq','CKX5mKXAqxe','v0CYA0z6sg5jta','nxDYDMP0Cxe','thH6Cq','Eti5wunnDKPeyq','mNLXswXHt0DPyW','Cta5B3uWDM91mq','2leG2kFzHnMg2yFyP9IM2yO','ru1MuejnzKK','EhPjBK1RmMTp','twuYA2X5uLrjwa','mNLsEvbx','svGYBgu','xsdINyWGrxjYB3i6','CNf5Cq','rgD2wG','zgvJAxnPB24','EJj2wKrNtfzctG','ywjZDgfPBG','z2v0','Eti5vKnnCLbctq','k3viy2jZqLC','mNL0EKHesvqYAW','2yhzIIdzH9IW2kCG2kFzHnMc','ENHiv0jNzLv5Ea','AwvYyxjJAhK','ogORC1jJyMr0ma','mNLsEKHH','AwnHr2XZyMrcmG','qZj2vumZDLO','qK1dvwXjna','lI4U','nfbrDZC3sxbPzq','2ym6cUkvKokvKokvKokvKokvKokvKokvKa','mMXH','mNLkEvrustvPBG','CM56Cq','2ytzGTIX2kFySsaTinMg2lm','EtjythL4Aq','q05QvKnjyK1dtq','z25Tzw50CW','qK5UtejoBJfdvW','qJjUvKjJyJjTCW','rNLsouLsmMTlrW','zNjVBunOyxjdBW','DZf6vKrNDKrPBW','DLLdvW','zw5KvgLTzq','AvrjtJjStNLrva','AuPpr0rOAJf6CW','qND2wKmYzK56Cq','ChvZAa','twKYEvj5uxrpAW','CMvZB2X2zwq','z2v0rxHWzxj0tW','rgDmvKjmmeC4AG','mMTgEKHUsvqYEq','q2D2wxPnDKPeyq','mMTgEKHUsveYBa','twqYBgvhmMTgEG','mMTgEKLzzhPjva','rxDMwKmYDLK','mNLL','DMC5v0f3BtzPyq','ENC1ma','qZnUueiYna','C2vLA0nVBNnLBG','nfbrDZC3sxbPzG','AwDMtKnnDKXcDW','qKWWrZrquuC3nW','DLveyq','su4YAZn5vw5jtG','Etj2wKmYtfzctG','EJj2mhuZCKHeAa','ExD2wKrNseXezW','mNLprZjRuNLqBG','twSYA0z6r0PprW','ExC1uej3zJbbDW','qZnYnujNDq','y0DssuX6zeLmEG','mMTlrW','nfb3CwnvA0fmvq','BKHeyq','txaYBgH5vfrnAW','tZzRsu9h','qJi1Auf4BJbcmW','B2jQzwn0','mMTgEvi5su4YEq','q012semYovu','B0LKEKHestuYAW','ExH6tNzNtfr6Cq','inI52ytzIsdyP9Me2ylySDIN','y29UDMvYC2f0Aq','ALn6Cq','mMTpAW','mNLT','nfb3Cq','2yJyOTIX2kFyPnMh2yu6cG','q0Ppr3jNtfPdAa','mMTkEvi5twKYBa','ywDYzwvTzw50','mMXL','qxC5vxHZzeLoAq','mMTgEvrh','mMTlrZj5sNLpoq','qK05mW','qK1MvhPX','mMTdrZjRuNLqBG','B2fK','qxHUmeiZAJu','EK1MuejNDKS','ndaWnZqYCunstvLc','AuLx','tfDeyq','mMTgEvnesu4YAW','mxf0yq','ChLuwwr5udLnzq','AwnQsNL4EKX5Ea','ruzhseLks0XntG','u25jtG','yxzNvgLTzq','BeK0vq','su8YEuj5udLjsa','q012wKnNovv6yq','mMTgEKHH','2yRyQqO0lIdyP9Mc2kRySq','ywDLBNrtCgvJAq','mNLgEvbx','BxrPm290CvPVDq','qxHUwKr3Dq','qJjYwG','C3vNz2vZDgvKqq','mMTWEKLUtwuYEq','zwrPDgLUzW','EK1ms3P3nuP6CW','AwDODhm','2k3zHcdzHDI02ypzHnIP','mMTgEKHUtwmYBa','uw5jnq','2iWG2kFzHnIU2kJzITIXinMb','rgHQuejX','ExHUuKnx','mMSZEKHUtwvPBG','v0D5Cq','C3vIC3rYAw5N','C2XPy2u','qZnYnujNtfv6vW','q005u3PX','DM90Aw5NuMvJBW','BuLQrgXHt0DPyW','twHPsvDRAwnH','ExXVDMvYCMLKzq','suOYAZn6serjvG','ENHiv3P4AJbbEa','sNLsCq','qZnYthPKt0C','AuDpAZjRrNPiBG','CgvUzgLUzW','mNLOEKDh','rNLsy2r5udLnzq','q012semZBLb6mG','Dgv4Da','q29UzMXPy3rszq','2yKG2kFzHnMc2lhyP9IXicG','zuCYExH6seLHmG','se1XtgPV','svyYA0z5vurnAW','Eti5vurnDLLdmG','r0CYA0z6sg5jvq','inIT2lxzHcdyUDMe2yKG2km','Aw5KzxHpzG','mNLOEKLusvCYEq','DuCYA0z6sg5jva','qZnYsenoCKX6zq','zLv6yq','AKTXDvHU','mMSVEKHZzhPiBG','EtjythL3ntfdyq','C3rHDhvZ','twKYEvj5uxe','zeLmEMrjthPKsq','B0LID0iZCLbctq','DKPcvW','EK05wxj3zKPbyq','mNLSEvfusvGYAW','y2HHCKnVzgvbDa','CLbcvW','ntj6Cq','zgvZy3jPChrPBW','q2Dmvuf3ovu','AKXcrW','AwnSEvm5su8YAW','CtzPyq','tgv2zwW6ia','qNDMnhzODLLctG','q0CYEvj5uvrnzW','Aw5jutjRl3Lsva','qwH2s3LX','mNL5rZj5EhLvCW','2lNyTDMbinIW2yFzHTMk','qwDmtennzLL5mG','uNLvCu9ABeLKEq','BuP5mw1ABtjXDq','q012wKiYwdj6Dq','2k3zHcdyP9Me2yBySTIN2lNyPW','iNjLC29SDxrPBW','qKWWrZHQk3viyW','rgH2wujmoa','yxjJAgL0zwn0Dq','AwH6vKrNDq','ENHishKZCLnfCq','AuDpAW','q00XsejnBKW','mMXLA2XZyLz5tq','mNLkEvfH','2kFzHnMd2yqG2yRzInIN2yhzGG','rgH2wujmCKXcEa','y29TChjVBwLZzq','EMC5vhL3tfu','nfb3CwnhuNLqoq','B3i6','z2v0u3rHDhvZ','AxbJrKS0u0D1mW','thPKsuX6zeLmEG','2lhyRYdyUDMe2yKG2kFzHnIN','zhPhveLwmNL1rW','qZj2u3P3BJb1mW','rgD2wKrH','DM92y2jKDfC','D3e0uhDXy0Dp','B25Z','DgHYzxnOB2XK','iJOGwYlzHTMc2lFyQsa','ywDLBNrqzxjMBW','ExDetejoCNrdzW','ELzeyq','AwHQtemYovneEa','y1vRqu9VkZrkwq','D3fJvMngtgTdrW','mMX4EKLH','mMXLrZjREhLrBG','EtjmwKf3ovu','mNLSEKLutxiYEq','mMTprZj5DhPiBG'];_0x1e0d=function(){return _0x4bd886;};return _0x1e0d();}async function startAgentDiscussion(_0x4e00c4,_0x3c7217,_0x3f324c=_0x175dde(0x229)){const _0x411a0f=_0x175dde;return await collaborationManager[_0x411a0f(0x238)+_0x411a0f(0x3f5)](_0x4e00c4,_0x3c7217,_0x3f324c);}async function seekTeamApproval(_0x32a695,_0x5a33e3=[_0x2700eb(0xe5),_0x2700eb(0x1d6),_0x175dde(0x1f1)]){const _0x4f4c01=_0x2700eb,_0x4776d2=_0x175dde;return await collaborationManager[_0x4776d2(0x21b)][_0x4f4c01(0x2d6)+_0x4776d2(0x398)](_0x32a695,_0x5a33e3,_0x4776d2(0x2ce));}function _0x3f74(_0x2f6cf1,_0x1e5d6c){_0x2f6cf1=_0x2f6cf1-0xd8;const _0x1e0df4=_0x1e0d();let _0x3f74da=_0x1e0df4[_0x2f6cf1];if(_0x3f74['itsDFy']===undefined){var _0x163795=function(_0x4701ea){const _0x7d1b0b='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x14c5a4='',_0x4079bb='';for(let _0x4314f1=0x0,_0x46edd9,_0x12c1e6,_0x1b0ca1=0x0;_0x12c1e6=_0x4701ea['charAt'](_0x1b0ca1++);~_0x12c1e6&&(_0x46edd9=_0x4314f1%0x4?_0x46edd9*0x40+_0x12c1e6:_0x12c1e6,_0x4314f1++%0x4)?_0x14c5a4+=String['fromCharCode'](0xff&_0x46edd9>>(-0x2*_0x4314f1&0x6)):0x0){_0x12c1e6=_0x7d1b0b['indexOf'](_0x12c1e6);}for(let _0x395ff5=0x0,_0x41a617=_0x14c5a4['length'];_0x395ff5<_0x41a617;_0x395ff5++){_0x4079bb+='%'+('00'+_0x14c5a4['charCodeAt'](_0x395ff5)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x4079bb);};_0x3f74['LKaJLG']=_0x163795,_0x3f74['rAbCLO']={},_0x3f74['itsDFy']=!![];}const _0x6ad454=_0x1e0df4[0x0],_0x4f9e58=_0x2f6cf1+_0x6ad454,_0x4198db=_0x3f74['rAbCLO'][_0x4f9e58];return!_0x4198db?(_0x3f74da=_0x3f74['LKaJLG'](_0x3f74da),_0x3f74['rAbCLO'][_0x4f9e58]=_0x3f74da):_0x3f74da=_0x4198db,_0x3f74da;}async function delegateToAgents(_0x55552a){const _0x16c46d=_0x2700eb,_0x1c66af=_0x175dde;return await collaborationManager[_0x1c66af(0x385)][_0x16c46d(0x3ed)](_0x55552a);}function getBestAgentFor(_0x4abbc3){const _0x3dac45=_0x2700eb,_0x2cc341=_0x175dde;return collaborationManager[_0x2cc341(0x385)][_0x2cc341(0x23b)+_0x3dac45(0x218)]({'type':_0x4abbc3});}globalThis[_0x175dde(0x2ff)+_0x175dde(0x29f)]=startAgentDiscussion,globalThis[_0x175dde(0x20d)+_0x175dde(0x3b2)]=seekTeamApproval,globalThis[_0x2700eb(0x3af)+_0x2700eb(0x454)]=delegateToAgents,globalThis[_0x175dde(0x324)+_0x175dde(0x3fb)]=getBestAgentFor;function _0x18a5(_0x32eace,_0x2e19c6){const _0x255413=_0x2700eb;_0x32eace=_0x32eace-0x18c;const _0x1f1c1b=_0x3eb8();let _0x421c37=_0x1f1c1b[_0x32eace];if(_0x18a5[_0x255413(0x39e)]===undefined){var _0x78f80c=function(_0x312070){const _0x21e133=_0x255413,_0xcf2953='abcdefghij'+'klmnopqrst'+_0x21e133(0x16e)+_0x21e133(0x30a)+_0x21e133(0x433)+_0x21e133(0x13a)+_0x21e133(0x1b8);let _0x2f25a5='',_0x587dce='';for(let _0xe08974=0x0,_0x184b9f,_0x1e7f67,_0x3e7861=0x0;_0x1e7f67=_0x312070[_0x21e133(0x4b0)](_0x3e7861++);~_0x1e7f67&&(_0x184b9f=_0xe08974%0x4?_0x184b9f*0x40+_0x1e7f67:_0x1e7f67,_0xe08974++%0x4)?_0x2f25a5+=String[_0x21e133(0x2c0)+'de'](0xff&_0x184b9f>>(-0x2*_0xe08974&0x6)):0x0){_0x1e7f67=_0xcf2953['indexOf'](_0x1e7f67);}for(let _0x540c8d=0x0,_0x420514=_0x2f25a5[_0x21e133(0x22f)];_0x540c8d<_0x420514;_0x540c8d++){_0x587dce+='%'+('00'+_0x2f25a5[_0x21e133(0x34d)](_0x540c8d)['toString'](0x10))[_0x21e133(0x325)](-0x2);}return decodeURIComponent(_0x587dce);};_0x18a5[_0x255413(0x422)]=_0x78f80c,_0x18a5[_0x255413(0x3c9)]={},_0x18a5[_0x255413(0x39e)]=!![];}const _0x3e7dc2=_0x1f1c1b[0x0],_0x3ddabd=_0x32eace+_0x3e7dc2,_0x2b8753=_0x18a5[_0x255413(0x3c9)][_0x3ddabd];return!_0x2b8753?(_0x421c37=_0x18a5[_0x255413(0x422)](_0x421c37),_0x18a5['sIhxId'][_0x3ddabd]=_0x421c37):_0x421c37=_0x2b8753,_0x421c37;}export{AgentConversation,ConsensusEngine,TaskDelegation,ConflictResolver,startAgentDiscussion,seekTeamApproval,delegateToAgents,getBestAgentFor};
+import { log, logImportant, DEBUG_MODE } from "../utils/logging.js";
+import { tryJson } from "../utils/json-parser.js";
+import { chatAgent } from "./llm.js";
+import { AGENT_DEFINITIONS as AGENTS } from "../agents/AgentRegistry.js";
+import { CollaborationManager } from "../collaboration_engine.js";
+// ═══════════════════════════════════════════════════════════════════
+// 🤝🤝🤝 COLLABORATION PROTOCOL v1.0 🤝🤝🤝
+// ═══════════════════════════════════════════════════════════════════
+// نظام التعاون الحقيقي بين الوكلاء
+// يشمل: حوار الوكلاء، الإجماع، توزيع المهام، حل النزاعات
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * 💬 AgentConversation - نظام الحوار بين الوكلاء
+ * يتيح للوكلاء التحدث مع بعضهم البعض وتبادل الأفكار
+ */
+class AgentConversation {
+	constructor() {
+		this.conversations = new Map(); // المحادثات النشطة
+		this.conversationHistory = [];  // تاريخ المحادثات
+		this.maxTurns = 10;             // أقصى عدد من الردود في محادثة
+		this.timeout = 30000;           // timeout لكل رد
+
+		// أنماط المحادثات
+		this.conversationPatterns = {
+			debate: {
+				name: 'نقاش',
+				description: 'مناقشة للوصول لأفضل حل',
+				structure: ['present', 'challenge', 'defend', 'synthesize'],
+				minParticipants: 2
+			},
+			brainstorm: {
+				name: 'عصف ذهني',
+				description: 'توليد أفكار إبداعية',
+				structure: ['seed', 'expand', 'build', 'filter'],
+				minParticipants: 2
+			},
+			review: {
+				name: 'مراجعة',
+				description: 'مراجعة ونقد عمل',
+				structure: ['present', 'critique', 'respond', 'conclude'],
+				minParticipants: 2
+			},
+			planning: {
+				name: 'تخطيط',
+				description: 'وضع خطة تنفيذية',
+				structure: ['goal', 'propose', 'refine', 'commit'],
+				minParticipants: 2
+			},
+			problemSolving: {
+				name: 'حل مشكلة',
+				description: 'تحليل وحل مشكلة معقدة',
+				structure: ['define', 'analyze', 'propose', 'evaluate', 'decide'],
+				minParticipants: 3
+			}
+		};
+
+		// قوالب الحوار لكل نمط
+		this.turnTemplates = {
+			present: 'اعرض فكرتك/تحليلك بوضوح',
+			challenge: 'اطرح أسئلة نقدية واعترض بناءً',
+			defend: 'رد على الاعتراضات وبرر موقفك',
+			synthesize: 'ادمج الأفكار في حل واحد',
+			seed: 'اطرح فكرة أولية للبناء عليها',
+			expand: 'وسّع الفكرة وأضف أبعاداً جديدة',
+			build: 'ابنِ على أفكار الآخرين',
+			filter: 'صنّف واختر أفضل الأفكار',
+			critique: 'قدم نقداً بناءً ومحدداً',
+			respond: 'رد على النقد وحسّن',
+			conclude: 'لخص النتائج والتوصيات',
+			goal: 'حدد الهدف بوضوح',
+			propose: 'اقترح خطوات التنفيذ',
+			refine: 'حسّن الخطة بناءً على الملاحظات',
+			commit: 'التزم بالخطة النهائية',
+			define: 'حدد المشكلة بدقة',
+			analyze: 'حلل الأسباب والآثار',
+			evaluate: 'قيّم الحلول المقترحة',
+			decide: 'اتخذ القرار النهائي'
+		};
+	}
+
+	/**
+	 * 🎤 بدء محادثة جديدة بين الوكلاء
+	 */
+	async startConversation(topic, participants, pattern = 'debate', context = {}) {
+		const conversationId = `conv_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+
+		log(`\n${'═'.repeat(70)}`);
+		log(`💬 AGENT CONVERSATION STARTED`);
+		log(`${'═'.repeat(70)}`);
+		log(`ID: ${conversationId}`);
+		log(`Topic: ${topic.substring(0, 100)}...`);
+		log(`Pattern: ${this.conversationPatterns[pattern]?.name || pattern}`);
+		log(`Participants: ${participants.join(', ')}`);
+		log(`${'═'.repeat(70)}\n`);
+
+		const conversation = {
+			id: conversationId,
+			topic,
+			pattern,
+			patternInfo: this.conversationPatterns[pattern] || this.conversationPatterns.debate,
+			participants,
+			context,
+			turns: [],
+			status: 'active',
+			startTime: Date.now(),
+			endTime: null,
+			consensus: null,
+			insights: [],
+			actionItems: []
+		};
+
+		this.conversations.set(conversationId, conversation);
+
+		try {
+			// تنفيذ المحادثة
+			await this.executeConversation(conversation);
+
+			// استخلاص النتائج
+			conversation.consensus = await this.extractConsensus(conversation);
+			conversation.insights = this.extractInsights(conversation);
+			conversation.actionItems = this.extractActionItems(conversation);
+
+			conversation.status = 'completed';
+			conversation.endTime = Date.now();
+
+			// حفظ في التاريخ
+			this.conversationHistory.push({
+				id: conversation.id,
+				topic: topic.substring(0, 200),
+				pattern,
+				participants,
+				turnsCount: conversation.turns.length,
+				hasConsensus: !!conversation.consensus?.agreement,
+				duration: conversation.endTime - conversation.startTime,
+				timestamp: Date.now()
+			});
+
+			// تنظيف التاريخ
+			if (this.conversationHistory.length > 100) {
+				this.conversationHistory = this.conversationHistory.slice(-100);
+			}
+
+			log(`\n${'═'.repeat(70)}`);
+			log(`💬 CONVERSATION COMPLETED`);
+			log(`Turns: ${conversation.turns.length}`);
+			log(`Consensus: ${conversation.consensus?.agreement ? 'Yes' : 'No'}`);
+			log(`Duration: ${conversation.endTime - conversation.startTime}ms`);
+			log(`${'═'.repeat(70)}\n`);
+
+			return conversation;
+
+		} catch (error) {
+			console.error(`[Conversation] ❌ Error:`, error.message);
+			conversation.status = 'error';
+			conversation.error = error.message;
+			return conversation;
+		}
+	}
+
+	/**
+	 * 🔄 تنفيذ المحادثة
+	 */
+	async executeConversation(conversation) {
+		const { pattern, patternInfo, participants, topic, context } = conversation;
+		const structure = patternInfo.structure;
+
+		// تحديد عدد الدورات
+		const rounds = Math.min(structure.length, this.maxTurns);
+
+		for (let round = 0; round < rounds; round++) {
+			const turnType = structure[round % structure.length];
+			const turnInstruction = this.turnTemplates[turnType];
+
+			log(`\n[Conversation] 🔄 Round ${round + 1}/${rounds}: ${turnType}`);
+
+			// كل مشارك يتحدث في هذه الدورة
+			for (const participantKey of participants) {
+				// تجنب التكرار غير الضروري في بعض الأنماط
+				if (this.shouldSkipParticipant(turnType, participantKey, conversation.turns)) {
+					continue;
+				}
+
+				const turn = await this.generateTurn(
+					participantKey,
+					topic,
+					turnType,
+					turnInstruction,
+					conversation.turns,
+					context
+				);
+
+				conversation.turns.push(turn);
+				log(`[Conversation] 💬 ${turn.agentName}: ${turn.content.substring(0, 100)}...`);
+
+				// فحص الإجماع المبكر
+				if (round >= 2 && this.hasEarlyConsensus(conversation.turns)) {
+					log(`[Conversation] ✅ Early consensus reached!`);
+					return;
+				}
+			}
+		}
+	}
+
+	/**
+	 * توليد دور واحد في المحادثة
+	 */
+	async generateTurn(agentKey, topic, turnType, instruction, previousTurns, context) {
+		const agent = AGENTS[agentKey];
+		if (!agent) {
+			throw new Error(`Agent not found: ${agentKey}`);
+		}
+
+		// بناء سياق المحادثة
+		const conversationContext = this.buildConversationContext(previousTurns);
+
+		const prompt = `أنت ${agent.name}، ${agent.role}.
+
+═══════════════════════════════════════════════════════════════
+🎯 الموضوع: ${topic}
+═══════════════════════════════════════════════════════════════
+
+📋 **دورك في هذه الجولة:** ${turnType.toUpperCase()}
+📝 **التعليمات:** ${instruction}
+
+${conversationContext ? `
+💬 **ما قاله الآخرون:**
+${conversationContext}
+` : ''}
+
+═══════════════════════════════════════════════════════════════
+⚠️ **قواعد الحوار:**
+1. كن موجزاً ومحدداً (3-5 جمل)
+2. ابنِ على أفكار الآخرين أو اختلف معها بوضوح
+3. قدم حججاً منطقية
+4. اقترح حلولاً عملية
+5. كن محترماً ومهنياً
+═══════════════════════════════════════════════════════════════
+
+رد الآن بدورك في المحادثة (لا JSON، نص عادي):`;
+
+		try {
+			const response = await chatAgent(agentKey, [
+				{ role: 'user', content: prompt }
+			], {
+				temperature: 0.6,
+				timeout: this.timeout
+			});
+
+			return {
+				id: `turn_${Date.now()}`,
+				agentKey,
+				agentName: agent.name,
+				agentRole: agent.role,
+				turnType,
+				content: response.trim(),
+				timestamp: Date.now()
+			};
+
+		} catch (error) {
+			console.error(`[Turn] ❌ Error from ${agentKey}:`, error.message);
+
+			return {
+				id: `turn_${Date.now()}`,
+				agentKey,
+				agentName: agent.name,
+				agentRole: agent.role,
+				turnType,
+				content: `[عذراً، لم أتمكن من الرد: ${error.message}]`,
+				error: true,
+				timestamp: Date.now()
+			};
+		}
+	}
+
+	/**
+	 * بناء سياق المحادثة السابقة
+	 */
+	buildConversationContext(previousTurns) {
+		if (previousTurns.length === 0) return '';
+
+		// آخر 6 ردود فقط لتجنب السياق الطويل
+		const recentTurns = previousTurns.slice(-6);
+
+		return recentTurns.map(turn =>
+			`**${turn.agentName}** (${turn.turnType}): ${turn.content}`
+		).join('\n\n');
+	}
+
+	/**
+	 * هل نتخطى هذا المشارك في هذا الدور؟
+	 */
+	shouldSkipParticipant(turnType, participantKey, previousTurns) {
+		// في دور "synthesize" أو "conclude"، نحتاج فقط مشارك واحد (عادة أحمد)
+		if (['synthesize', 'conclude', 'decide', 'commit'].includes(turnType)) {
+			const alreadyDone = previousTurns.some(t => t.turnType === turnType);
+			if (alreadyDone) return true;
+
+			// فقط أحمد أو العبقري يقوم بالتلخيص
+			return !['ahmed', 'genius'].includes(participantKey);
+		}
+
+		return false;
+	}
+
+	/**
+	 * فحص الإجماع المبكر
+	 */
+	hasEarlyConsensus(turns) {
+		if (turns.length < 4) return false;
+
+		const recentTurns = turns.slice(-4);
+		const contents = recentTurns.map(t => t.content.toLowerCase()).join(' ');
+
+		// علامات الإجماع
+		const consensusIndicators = [
+			'أتفق', 'أوافق', 'موافق', 'صحيح', 'بالضبط', 'نعم',
+			'agree', 'correct', 'exactly', 'yes', 'perfect',
+			'متفقون', 'اتفقنا', 'قررنا'
+		];
+
+		const agreementCount = consensusIndicators.filter(ind =>
+			contents.includes(ind)
+		).length;
+
+		return agreementCount >= 3;
+	}
+
+	/**
+	 * استخلاص الإجماع النهائي
+	 */
+	async extractConsensus(conversation) {
+		const allContent = conversation.turns.map(t =>
+			`${t.agentName}: ${t.content}`
+		).join('\n\n');
+
+		const prompt = `حلل هذه المحادثة واستخرج الإجماع:
+
+═══════════════════════════════════════════════════════════════
+الموضوع: ${conversation.topic}
+═══════════════════════════════════════════════════════════════
+
+${allContent}
+
+═══════════════════════════════════════════════════════════════
+
+${STRICT_JSON}
+أعد:
+{
+  "agreement": true/false,
+  "mainConclusion": "الاستنتاج الرئيسي المتفق عليه",
+  "keyPoints": ["نقطة 1", "نقطة 2"],
+  "dissents": ["اعتراضات أو آراء مختلفة إن وجدت"],
+  "confidence": 0.0-1.0,
+  "nextSteps": ["الخطوات التالية المقترحة"]
+}`;
+
+		try {
+			const response = await chatAgent('ahmed', [
+				{ role: 'user', content: prompt }
+			], {
+				format: true,
+				temperature: 0.2
+			});
+
+			return tryJson(response) || { agreement: false };
+
+		} catch (error) {
+			console.error(`[Consensus] ❌ Error:`, error.message);
+			return { agreement: false, error: error.message };
+		}
+	}
+
+	/**
+	 * استخراج الرؤى من المحادثة
+	 */
+	extractInsights(conversation) {
+		const insights = [];
+
+		conversation.turns.forEach(turn => {
+			// البحث عن أفكار مميزة
+			if (/اقترح|أقترح|فكرة|حل|يمكن|نستطيع/i.test(turn.content)) {
+				insights.push({
+					from: turn.agentName,
+					insight: turn.content.substring(0, 200),
+					type: 'suggestion'
+				});
+			}
+
+			// البحث عن تحذيرات
+			if (/لكن|ولكن|انتبه|حذر|خطر|مشكلة/i.test(turn.content)) {
+				insights.push({
+					from: turn.agentName,
+					insight: turn.content.substring(0, 200),
+					type: 'warning'
+				});
+			}
+		});
+
+		return insights.slice(0, 10); // أهم 10 رؤى
+	}
+
+	/**
+	 * استخراج عناصر العمل
+	 */
+	extractActionItems(conversation) {
+		const actionItems = [];
+
+		// من الإجماع
+		if (conversation.consensus?.nextSteps) {
+			conversation.consensus.nextSteps.forEach((step, index) => {
+				actionItems.push({
+					id: index + 1,
+					action: step,
+					priority: index === 0 ? 'high' : 'medium',
+					assignedTo: null
+				});
+			});
+		}
+
+		return actionItems;
+	}
+
+	/**
+	 * الحصول على محادثة نشطة
+	 */
+	getConversation(conversationId) {
+		return this.conversations.get(conversationId);
+	}
+
+	/**
+	 * إحصائيات المحادثات
+	 */
+	getStats() {
+		const total = this.conversationHistory.length;
+		const withConsensus = this.conversationHistory.filter(c => c.hasConsensus).length;
+		const avgTurns = total > 0
+			? this.conversationHistory.reduce((sum, c) => sum + c.turnsCount, 0) / total
+			: 0;
+		const avgDuration = total > 0
+			? this.conversationHistory.reduce((sum, c) => sum + c.duration, 0) / total
+			: 0;
+
+		return {
+			totalConversations: total,
+			consensusRate: total > 0 ? ((withConsensus / total) * 100).toFixed(1) + '%' : '0%',
+			averageTurns: Math.round(avgTurns * 10) / 10,
+			averageDuration: Math.round(avgDuration) + 'ms',
+			activeConversations: this.conversations.size
+		};
+	}
+}
+
+/**
+ * ⚖️ ConsensusEngine - محرك الإجماع والاتفاق
+ * يضمن اتفاق الوكلاء على القرارات المهمة
+ */
+class ConsensusEngine {
+	constructor() {
+		this.consensusHistory = [];
+		this.votingRecords = [];
+
+		// أنواع التصويت
+		this.votingMethods = {
+			majority: {
+				name: 'الأغلبية',
+				threshold: 0.5,
+				description: 'أكثر من 50% يوافقون'
+			},
+			supermajority: {
+				name: 'الأغلبية الساحقة',
+				threshold: 0.67,
+				description: 'أكثر من 67% يوافقون'
+			},
+			unanimous: {
+				name: 'الإجماع التام',
+				threshold: 1.0,
+				description: 'الكل يوافق'
+			},
+			consensus: {
+				name: 'التوافق',
+				threshold: 0.75,
+				description: '75% يوافقون مع عدم وجود اعتراضات قوية'
+			}
+		};
+
+		// مستويات أهمية القرار
+		this.decisionLevels = {
+			critical: {
+				name: 'حرج',
+				requiredMethod: 'supermajority',
+				requiredParticipants: ['ahmed', 'khalid', 'genius'],
+				vetoEnabled: true
+			},
+			major: {
+				name: 'مهم',
+				requiredMethod: 'consensus',
+				requiredParticipants: ['ahmed'],
+				vetoEnabled: false
+			},
+			minor: {
+				name: 'عادي',
+				requiredMethod: 'majority',
+				requiredParticipants: [],
+				vetoEnabled: false
+			}
+		};
+	}
+
+	/**
+	 * 🗳️ طلب إجماع على قرار
+	 */
+	async seekConsensus(decision, participants, level = 'major', context = {}) {
+		const consensusId = `consensus_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+
+		log(`\n${'═'.repeat(70)}`);
+		log(`⚖️ SEEKING CONSENSUS`);
+		log(`${'═'.repeat(70)}`);
+		log(`ID: ${consensusId}`);
+		log(`Decision: ${decision.substring(0, 100)}...`);
+		log(`Level: ${this.decisionLevels[level]?.name || level}`);
+		log(`Participants: ${participants.join(', ')}`);
+		log(`${'═'.repeat(70)}\n`);
+
+		const consensusRequest = {
+			id: consensusId,
+			decision,
+			level,
+			levelInfo: this.decisionLevels[level] || this.decisionLevels.minor,
+			participants,
+			context,
+			votes: [],
+			discussion: [],
+			status: 'voting',
+			startTime: Date.now(),
+			endTime: null,
+			result: null
+		};
+
+		try {
+			// التحقق من المشاركين المطلوبين
+			const requiredParticipants = consensusRequest.levelInfo.requiredParticipants;
+			const missingRequired = requiredParticipants.filter(p => !participants.includes(p));
+
+			if (missingRequired.length > 0) {
+				log(`[Consensus] ⚠️ Adding required participants: ${missingRequired.join(', ')}`);
+				participants.push(...missingRequired);
+			}
+
+			// 1️⃣ جمع الآراء والتصويت
+			await this.collectVotes(consensusRequest);
+
+			// 2️⃣ معالجة الاعتراضات
+			const objections = consensusRequest.votes.filter(v => v.vote === 'object');
+			if (objections.length > 0) {
+				log(`[Consensus] ⚠️ ${objections.length} objections, initiating discussion...`);
+				await this.handleObjections(consensusRequest, objections);
+			}
+
+			// 3️⃣ حساب النتيجة
+			consensusRequest.result = this.calculateResult(consensusRequest);
+			consensusRequest.status = consensusRequest.result.passed ? 'passed' : 'failed';
+			consensusRequest.endTime = Date.now();
+
+			// حفظ في التاريخ
+			this.consensusHistory.push({
+				id: consensusId,
+				decision: decision.substring(0, 200),
+				level,
+				participants: participants.length,
+				passed: consensusRequest.result.passed,
+				approval: consensusRequest.result.approvalRate,
+				duration: consensusRequest.endTime - consensusRequest.startTime,
+				timestamp: Date.now()
+			});
+
+			log(`\n${'═'.repeat(70)}`);
+			log(`⚖️ CONSENSUS ${consensusRequest.result.passed ? 'REACHED ✅' : 'NOT REACHED ❌'}`);
+			log(`Approval: ${consensusRequest.result.approvalRate}%`);
+			log(`Required: ${consensusRequest.result.requiredThreshold}%`);
+			log(`${'═'.repeat(70)}\n`);
+
+			return consensusRequest;
+
+		} catch (error) {
+			console.error(`[Consensus] ❌ Error:`, error.message);
+			consensusRequest.status = 'error';
+			consensusRequest.error = error.message;
+			return consensusRequest;
+		}
+	}
+
+	/**
+	 * جمع التصويتات
+	 */
+	async collectVotes(consensusRequest) {
+		const { decision, participants, context } = consensusRequest;
+
+		for (const participantKey of participants) {
+			const vote = await this.getVote(participantKey, decision, context);
+			consensusRequest.votes.push(vote);
+
+			const voteEmoji = vote.vote === 'approve' ? '✅' : vote.vote === 'object' ? '❌' : '🤔';
+			log(`[Vote] ${voteEmoji} ${vote.agentName}: ${vote.vote} (${Math.round(vote.confidence * 100)}%)`);
+		}
+	}
+
+	/**
+	 * الحصول على تصويت وكيل واحد
+	 */
+	async getVote(agentKey, decision, context) {
+		const agent = AGENTS[agentKey];
+		if (!agent) {
+			return {
+				agentKey,
+				agentName: agentKey,
+				vote: 'abstain',
+				confidence: 0,
+				reason: 'Agent not found'
+			};
+		}
+
+		const prompt = `أنت ${agent.name}، ${agent.role}.
+
+═══════════════════════════════════════════════════════════════
+⚖️ مطلوب رأيك في هذا القرار:
+═══════════════════════════════════════════════════════════════
+
+"${decision}"
+
+${context?.background ? `\nالسياق: ${context.background}` : ''}
+
+═══════════════════════════════════════════════════════════════
+📋 خيارات التصويت:
+- approve: موافق على القرار
+- object: معترض على القرار (مع ذكر السبب)
+- abstain: ممتنع (غير متأكد)
+═══════════════════════════════════════════════════════════════
+
+${STRICT_JSON}
+أعد:
+{
+  "vote": "approve|object|abstain",
+  "confidence": 0.0-1.0,
+  "reason": "سبب موقفك بإيجاز",
+  "concerns": ["مخاوف إن وجدت"],
+  "suggestions": ["اقتراحات للتحسين إن وجدت"]
+}`;
+
+		try {
+			const response = await chatAgent(agentKey, [
+				{ role: 'user', content: prompt }
+			], {
+				format: true,
+				temperature: 0.3
+			});
+
+			const parsed = tryJson(response);
+
+			if (parsed) {
+				return {
+					agentKey,
+					agentName: agent.name,
+					agentRole: agent.role,
+					vote: parsed.vote || 'abstain',
+					confidence: parsed.confidence || 0.5,
+					reason: parsed.reason || '',
+					concerns: parsed.concerns || [],
+					suggestions: parsed.suggestions || [],
+					timestamp: Date.now()
+				};
+			}
+
+			return {
+				agentKey,
+				agentName: agent.name,
+				vote: 'abstain',
+				confidence: 0.5,
+				reason: 'Could not parse response'
+			};
+
+		} catch (error) {
+			return {
+				agentKey,
+				agentName: agent.name,
+				vote: 'abstain',
+				confidence: 0,
+				reason: `Error: ${error.message}`
+			};
+		}
+	}
+
+	/**
+	 * معالجة الاعتراضات
+	 */
+	async handleObjections(consensusRequest, objections) {
+		// جمع أسباب الاعتراض
+		const objectionReasons = objections.map(o =>
+			`${o.agentName}: ${o.reason}`
+		).join('\n');
+
+		// طلب من أحمد حل النزاع
+		const mediationPrompt = `أنت أحمد، مدير المشروع ومسؤول حل النزاعات.
+
+═══════════════════════════════════════════════════════════════
+⚖️ نزاع يحتاج تدخلك:
+═══════════════════════════════════════════════════════════════
+
+القرار المقترح: "${consensusRequest.decision}"
+
+الاعتراضات:
+${objectionReasons}
+
+═══════════════════════════════════════════════════════════════
+مهمتك:
+1. افهم أسباب الاعتراض
+2. اقترح تعديلاً يُرضي الجميع
+3. أو قرر تمرير القرار مع ملاحظات
+═══════════════════════════════════════════════════════════════
+
+${STRICT_JSON}
+أعد:
+{
+  "resolution": "modify|override|withdraw",
+  "modifiedDecision": "القرار المعدل إن وجد",
+  "explanation": "شرح القرار",
+  "acknowledgements": ["الاعتراضات التي تم مراعاتها"]
+}`;
+
+		try {
+			const response = await chatAgent('ahmed', [
+				{ role: 'user', content: mediationPrompt }
+			], {
+				format: true,
+				temperature: 0.3
+			});
+
+			const parsed = tryJson(response);
+
+			if (parsed) {
+				consensusRequest.discussion.push({
+					type: 'mediation',
+					mediator: 'ahmed',
+					resolution: parsed.resolution,
+					modifiedDecision: parsed.modifiedDecision,
+					explanation: parsed.explanation,
+					timestamp: Date.now()
+				});
+
+				// لو تم التعديل، نعيد التصويت على القرار المعدل
+				if (parsed.resolution === 'modify' && parsed.modifiedDecision) {
+					log(`[Consensus] 🔄 Decision modified, re-voting...`);
+					consensusRequest.decision = parsed.modifiedDecision;
+					consensusRequest.votes = [];
+					await this.collectVotes(consensusRequest);
+				}
+			}
+
+		} catch (error) {
+			console.error(`[Mediation] ❌ Error:`, error.message);
+		}
+	}
+
+	/**
+	 * حساب النتيجة النهائية
+	 */
+	calculateResult(consensusRequest) {
+		const { votes, levelInfo } = consensusRequest;
+		const method = this.votingMethods[levelInfo.requiredMethod];
+
+		const totalVotes = votes.length;
+		const approvals = votes.filter(v => v.vote === 'approve').length;
+		const objections = votes.filter(v => v.vote === 'object').length;
+		const abstentions = votes.filter(v => v.vote === 'abstain').length;
+
+		// حساب نسبة الموافقة (بدون الممتنعين)
+		const effectiveVotes = approvals + objections;
+		const approvalRate = effectiveVotes > 0
+			? (approvals / effectiveVotes) * 100
+			: 0;
+
+		const requiredThreshold = method.threshold * 100;
+		const passed = approvalRate >= requiredThreshold;
+
+		// فحص حق الفيتو
+		let vetoed = false;
+		if (levelInfo.vetoEnabled && objections > 0) {
+			// فحص هل المعترض لديه حق فيتو
+			const vetoHolders = ['ahmed', 'khalid'];
+			vetoed = votes.some(v =>
+				v.vote === 'object' &&
+				vetoHolders.includes(v.agentKey) &&
+				v.confidence > 0.8
+			);
+		}
+
+		return {
+			passed: passed && !vetoed,
+			vetoed,
+			approvalRate: Math.round(approvalRate),
+			requiredThreshold,
+			totalVotes,
+			approvals,
+			objections,
+			abstentions,
+			method: method.name,
+			summary: this.generateResultSummary(passed, vetoed, approvalRate, method)
+		};
+	}
+
+	/**
+	 * توليد ملخص النتيجة
+	 */
+	generateResultSummary(passed, vetoed, approvalRate, method) {
+		if (vetoed) {
+			return `القرار تم رفضه بالفيتو رغم نسبة الموافقة ${approvalRate}%`;
+		}
+		if (passed) {
+			return `تم التصديق على القرار بنسبة ${approvalRate}% (المطلوب: ${method.threshold * 100}%)`;
+		}
+		return `لم يتم التصديق على القرار - نسبة الموافقة ${approvalRate}% أقل من المطلوب ${method.threshold * 100}%`;
+	}
+
+	/**
+	 * طلب تصويت سريع (بدون نقاش)
+	 */
+	async quickVote(decision, participants, threshold = 0.5) {
+		const votes = [];
+
+		for (const participant of participants) {
+			const vote = await this.getVote(participant, decision, {});
+			votes.push(vote);
+		}
+
+		const approvals = votes.filter(v => v.vote === 'approve').length;
+		const passed = (approvals / participants.length) >= threshold;
+
+		this.votingRecords.push({
+			decision: decision.substring(0, 100),
+			participants: participants.length,
+			approvals,
+			passed,
+			timestamp: Date.now()
+		});
+
+		return {
+			passed,
+			approvals,
+			total: participants.length,
+			votes
+		};
+	}
+
+	/**
+	 * إحصائيات
+	 */
+	getStats() {
+		const total = this.consensusHistory.length;
+		const passed = this.consensusHistory.filter(c => c.passed).length;
+		const avgApproval = total > 0
+			? this.consensusHistory.reduce((sum, c) => sum + c.approval, 0) / total
+			: 0;
+
+		return {
+			totalConsensusRequests: total,
+			passRate: total > 0 ? ((passed / total) * 100).toFixed(1) + '%' : '0%',
+			averageApproval: avgApproval.toFixed(1) + '%',
+			quickVotes: this.votingRecords.length
+		};
+	}
+}
+
+/**
+ * 📋 TaskDelegation - نظام توزيع المهام الذكي
+ * يوزع المهام على الوكلاء حسب مهاراتهم وحملهم الحالي
+ */
+class TaskDelegation {
+	constructor() {
+		this.taskQueue = [];
+		this.activeAssignments = new Map();
+		this.completedTasks = [];
+		this.agentWorkload = new Map();
+		this.agentPerformance = new Map();
+
+		// تخصصات الوكلاء (للتوزيع الذكي)
+		this.agentSpecialties = {
+			nour: ['analysis', 'intent', 'understanding', 'classification'],
+			khalid: ['architecture', 'design', 'planning', 'structure'],
+			ahmed: ['management', 'coordination', 'decisions', 'quality'],
+			assistant: ['conversation', 'help', 'explanation', 'guidance'],
+			layla: ['ui', 'ux', 'design', 'aesthetics', 'colors', 'layout'],
+			genius: ['coding', 'algorithms', 'fullstack', 'complex', 'innovation'],
+			zainab: ['frontend', 'html', 'css', 'javascript', 'responsive', 'animations'],
+			omar: ['backend', 'api', 'database', 'security', 'server'],
+			yasser: ['testing', 'debugging', 'bugs', 'validation', 'qa'],
+			huda: ['review', 'quality', 'refactoring', 'cleanup', 'standards'],
+			sami: ['visual', 'editing', 'modifications', 'styling']
+		};
+
+		// تهيئة أحمال العمل (بدون الاعتماد على AGENTS)
+		Object.keys(this.agentSpecialties).forEach(key => {
+			this.agentWorkload.set(key, 0);
+			this.agentPerformance.set(key, { success: 0, failure: 0, avgTime: 0 });
+		});
+
+		// أولويات المهام
+		this.priorityWeights = {
+			critical: 4,
+			high: 3,
+			medium: 2,
+			low: 1
+		};
+	}
+
+	/**
+	 * 📋 إضافة مهمة للتوزيع
+	 */
+	async addTask(task) {
+		const taskId = `task_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+
+		const enrichedTask = {
+			id: taskId,
+			...task,
+			priority: task.priority || 'medium',
+			status: 'pending',
+			assignedTo: null,
+			createdAt: Date.now(),
+			startedAt: null,
+			completedAt: null,
+			result: null
+		};
+
+		// تحديد أفضل وكيل
+		enrichedTask.suggestedAgent = this.findBestAgent(enrichedTask);
+
+		this.taskQueue.push(enrichedTask);
+
+		log(`[Delegation] 📋 Task added: ${taskId}`);
+		log(`[Delegation] 🎯 Suggested: ${enrichedTask.suggestedAgent}`);
+
+		return enrichedTask;
+	}
+
+	/**
+	 * 🎯 إيجاد أفضل وكيل للمهمة
+	 */
+	findBestAgent(task) {
+		const taskType = task.type || 'general';
+		const taskDescription = (task.description || task.name || '').toLowerCase();
+
+		const scores = [];
+
+		for (const [agentKey, specialties] of Object.entries(this.agentSpecialties)) {
+			let score = 0;
+
+			// 1️⃣ التخصص (40%)
+			const specialtyMatch = specialties.filter(s =>
+				taskType.includes(s) || taskDescription.includes(s)
+			).length;
+			score += (specialtyMatch / specialties.length) * 40;
+
+			// 2️⃣ حمل العمل الحالي (30%) - كلما قل الحمل زادت النقاط
+			const workload = this.agentWorkload.get(agentKey) || 0;
+			score += Math.max(0, 30 - (workload * 10));
+
+			// 3️⃣ الأداء السابق (20%)
+			const performance = this.agentPerformance.get(agentKey);
+			if (performance && (performance.success + performance.failure) > 0) {
+				const successRate = performance.success / (performance.success + performance.failure);
+				score += successRate * 20;
+			} else {
+				score += 10; // نقاط محايدة للجدد
+			}
+
+			// 4️⃣ التوفر (10%)
+			const hasActiveTask = this.activeAssignments.has(agentKey);
+			score += hasActiveTask ? 0 : 10;
+
+			scores.push({ agentKey, score });
+		}
+
+		// ترتيب حسب النقاط
+		scores.sort((a, b) => b.score - a.score);
+
+		return scores[0]?.agentKey || 'genius';
+	}
+
+	/**
+	 * 📤 توزيع المهام من القائمة
+	 */
+	async distributeTasks(maxConcurrent = 3) {
+		const pendingTasks = this.taskQueue.filter(t => t.status === 'pending');
+
+		if (pendingTasks.length === 0) {
+			log('[Delegation] ✅ No pending tasks');
+			return [];
+		}
+
+		// ترتيب حسب الأولوية
+		pendingTasks.sort((a, b) => {
+			return (this.priorityWeights[b.priority] || 2) - (this.priorityWeights[a.priority] || 2);
+		});
+
+		const assigned = [];
+		let concurrent = 0;
+
+		for (const task of pendingTasks) {
+			if (concurrent >= maxConcurrent) break;
+
+			// التحقق من توفر الوكيل المقترح
+			const agentKey = task.suggestedAgent || this.findBestAgent(task);
+			const currentWorkload = this.agentWorkload.get(agentKey) || 0;
+
+			if (currentWorkload < 2) { // حد أقصى 2 مهام متزامنة للوكيل
+				const assignment = await this.assignTask(task, agentKey);
+				assigned.push(assignment);
+				concurrent++;
+			}
+		}
+
+		log(`[Delegation] 📤 Distributed ${assigned.length} tasks`);
+		return assigned;
+	}
+
+	/**
+	 * ✋ تعيين مهمة لوكيل
+	 */
+	async assignTask(task, agentKey) {
+		log(`[Delegation] ✋ Assigning "${task.name || task.id}" to ${agentKey}`);
+
+		task.assignedTo = agentKey;
+		task.status = 'assigned';
+		task.startedAt = Date.now();
+
+		// تحديث حمل العمل
+		this.agentWorkload.set(agentKey, (this.agentWorkload.get(agentKey) || 0) + 1);
+
+		// تسجيل التعيين
+		this.activeAssignments.set(task.id, {
+			taskId: task.id,
+			agentKey,
+			startTime: Date.now()
+		});
+
+		return {
+			taskId: task.id,
+			agentKey,
+			agentName: AGENTS[agentKey]?.name || agentKey,
+			task
+		};
+	}
+
+	/**
+	 * ✅ الإبلاغ عن إكمال مهمة
+	 */
+	reportTaskComplete(taskId, result, success = true) {
+		const taskIndex = this.taskQueue.findIndex(t => t.id === taskId);
+		if (taskIndex === -1) {
+			console.warn(`[Delegation] ⚠️ Task not found: ${taskId}`);
+			return;
+		}
+
+		const task = this.taskQueue[taskIndex];
+		task.status = success ? 'completed' : 'failed';
+		task.completedAt = Date.now();
+		task.result = result;
+
+		// تحديث حمل العمل
+		const agentKey = task.assignedTo;
+		if (agentKey) {
+			this.agentWorkload.set(agentKey, Math.max(0, (this.agentWorkload.get(agentKey) || 1) - 1));
+
+			// تحديث الأداء
+			const perf = this.agentPerformance.get(agentKey) || { success: 0, failure: 0, avgTime: 0 };
+			if (success) {
+				perf.success++;
+			} else {
+				perf.failure++;
+			}
+			const duration = task.completedAt - task.startedAt;
+			perf.avgTime = (perf.avgTime * (perf.success + perf.failure - 1) + duration) / (perf.success + perf.failure);
+			this.agentPerformance.set(agentKey, perf);
+		}
+
+		// نقل للمكتملة
+		this.completedTasks.push(task);
+		this.taskQueue.splice(taskIndex, 1);
+
+		// إزالة من التعيينات النشطة
+		this.activeAssignments.delete(taskId);
+
+		log(`[Delegation] ${success ? '✅' : '❌'} Task ${taskId} ${success ? 'completed' : 'failed'}`);
+	}
+
+	/**
+	 * 🔄 إعادة توزيع مهمة فاشلة
+	 */
+	async reassignTask(taskId, excludeAgent = null) {
+		const task = this.taskQueue.find(t => t.id === taskId);
+		if (!task) {
+			console.warn(`[Delegation] ⚠️ Task not found: ${taskId}`);
+			return null;
+		}
+
+		// استبعاد الوكيل الذي فشل
+		const excluded = excludeAgent ? [excludeAgent] : [];
+		if (task.assignedTo) {
+			excluded.push(task.assignedTo);
+		}
+
+		// إيجاد وكيل جديد
+		const candidates = Object.keys(this.agentSpecialties).filter(k => !excluded.includes(k));
+
+		let bestAgent = null;
+		let bestScore = -1;
+
+		for (const agentKey of candidates) {
+			const score = this.calculateAgentScore(agentKey, task);
+			if (score > bestScore) {
+				bestScore = score;
+				bestAgent = agentKey;
+			}
+		}
+
+		if (bestAgent) {
+			// تحديث حمل العمل القديم
+			if (task.assignedTo) {
+				this.agentWorkload.set(task.assignedTo, Math.max(0, (this.agentWorkload.get(task.assignedTo) || 1) - 1));
+			}
+
+			// إعادة التعيين
+			task.status = 'pending';
+			task.assignedTo = null;
+			task.suggestedAgent = bestAgent;
+
+			return await this.assignTask(task, bestAgent);
+		}
+
+		return null;
+	}
+
+	/**
+	 * حساب نقاط الوكيل لمهمة
+	 */
+	calculateAgentScore(agentKey, task) {
+		const specialties = this.agentSpecialties[agentKey] || [];
+		const taskDesc = (task.description || task.name || '').toLowerCase();
+
+		let score = 0;
+
+		// التخصص
+		specialties.forEach(s => {
+			if (taskDesc.includes(s)) score += 10;
+		});
+
+		// حمل العمل
+		const workload = this.agentWorkload.get(agentKey) || 0;
+		score -= workload * 5;
+
+		// الأداء
+		const perf = this.agentPerformance.get(agentKey);
+		if (perf && (perf.success + perf.failure) > 0) {
+			score += (perf.success / (perf.success + perf.failure)) * 20;
+		}
+
+		return score;
+	}
+
+	/**
+	 * 📊 الحصول على حالة التوزيع
+	 */
+	getStatus() {
+		const pending = this.taskQueue.filter(t => t.status === 'pending').length;
+		const assigned = this.taskQueue.filter(t => t.status === 'assigned').length;
+		const completed = this.completedTasks.length;
+
+		const workloads = {};
+		for (const [agent, load] of this.agentWorkload) {
+			if (load > 0) {
+				workloads[agent] = load;
+			}
+		}
+
+		return {
+			pending,
+			assigned,
+			completed,
+			active: this.activeAssignments.size,
+			workloads
+		};
+	}
+
+	/**
+	 * 📈 إحصائيات الأداء
+	 */
+	getPerformanceStats() {
+		const stats = {};
+
+		for (const [agent, perf] of this.agentPerformance) {
+			const total = perf.success + perf.failure;
+			if (total > 0) {
+				stats[agent] = {
+					total,
+					successRate: ((perf.success / total) * 100).toFixed(1) + '%',
+					avgTime: Math.round(perf.avgTime) + 'ms'
+				};
+			}
+		}
+
+		return stats;
+	}
+
+	/**
+	 * 🔄 إعادة تعيين حمل العمل
+	 */
+	resetWorkloads() {
+		for (const key of this.agentWorkload.keys()) {
+			this.agentWorkload.set(key, 0);
+		}
+		this.activeAssignments.clear();
+		log('[Delegation] 🔄 Workloads reset');
+	}
+}
+
+/**
+ * 🔧 ConflictResolver - حلّ النزاعات بين الوكلاء
+ * عندما يختلف الوكلاء، هذا النظام يحل النزاع
+ */
+class ConflictResolver {
+	constructor() {
+		this.conflicts = [];
+		this.resolutions = [];
+
+		// استراتيجيات الحل
+		this.strategies = {
+			hierarchical: {
+				name: 'التسلسل الهرمي',
+				description: 'الوكيل الأعلى يقرر',
+				hierarchy: ['ahmed', 'khalid', 'genius', 'huda', 'yasser', 'zainab', 'omar', 'layla', 'sami', 'nour', 'assistant']
+			},
+			expertise: {
+				name: 'الخبرة',
+				description: 'صاحب الخبرة في المجال يقرر'
+			},
+			voting: {
+				name: 'التصويت',
+				description: 'الأغلبية تقرر'
+			},
+			compromise: {
+				name: 'التسوية',
+				description: 'حل وسط يرضي الجميع'
+			},
+			escalation: {
+				name: 'التصعيد',
+				description: 'رفع للمستخدم للقرار'
+			}
+		};
+	}
+
+	/**
+	 * 🔧 حل نزاع بين الوكلاء
+	 */
+	async resolveConflict(conflict) {
+		const conflictId = `conflict_${Date.now()}`;
+
+		log(`\n${'═'.repeat(70)}`);
+		log(`🔧 CONFLICT RESOLUTION`);
+		log(`${'═'.repeat(70)}`);
+		log(`Parties: ${conflict.parties.join(' vs ')}`);
+		log(`Issue: ${conflict.issue.substring(0, 100)}...`);
+		log(`${'═'.repeat(70)}\n`);
+
+		const resolution = {
+			id: conflictId,
+			conflict,
+			strategy: null,
+			decision: null,
+			reasoning: null,
+			timestamp: Date.now()
+		};
+
+		try {
+			// 1️⃣ تحديد الاستراتيجية المناسبة
+			resolution.strategy = this.selectStrategy(conflict);
+			log(`[Conflict] 📋 Strategy: ${this.strategies[resolution.strategy].name}`);
+
+			// 2️⃣ تطبيق الاستراتيجية
+			switch (resolution.strategy) {
+				case 'hierarchical':
+					resolution.decision = await this.resolveByHierarchy(conflict);
+					break;
+				case 'expertise':
+					resolution.decision = await this.resolveByExpertise(conflict);
+					break;
+				case 'voting':
+					resolution.decision = await this.resolveByVoting(conflict);
+					break;
+				case 'compromise':
+					resolution.decision = await this.resolveByCompromise(conflict);
+					break;
+				case 'escalation':
+					resolution.decision = this.escalateToUser(conflict);
+					break;
+				default:
+					resolution.decision = await this.resolveByHierarchy(conflict);
+			}
+
+			// 3️⃣ توثيق القرار
+			resolution.resolved = !!resolution.decision?.winner || !!resolution.decision?.compromise;
+
+			this.resolutions.push(resolution);
+
+			log(`[Conflict] ${resolution.resolved ? '✅ Resolved' : '❌ Unresolved'}`);
+
+			return resolution;
+
+		} catch (error) {
+			console.error(`[Conflict] ❌ Error:`, error.message);
+			resolution.error = error.message;
+			return resolution;
+		}
+	}
+
+	/**
+	 * اختيار الاستراتيجية المناسبة
+	 */
+	selectStrategy(conflict) {
+		// لو الموضوع تقني بحت
+		if (conflict.type === 'technical') {
+			return 'expertise';
+		}
+
+		// لو الموضوع إداري
+		if (conflict.type === 'management' || conflict.type === 'priority') {
+			return 'hierarchical';
+		}
+
+		// لو الأطراف كثيرة
+		if (conflict.parties.length >= 3) {
+			return 'voting';
+		}
+
+		// لو النزاع على التصميم/الأسلوب
+		if (conflict.type === 'design' || conflict.type === 'style') {
+			return 'compromise';
+		}
+
+		// افتراضي
+		return 'hierarchical';
+	}
+
+	/**
+	 * حل بالتسلسل الهرمي
+	 */
+	async resolveByHierarchy(conflict) {
+		const hierarchy = this.strategies.hierarchical.hierarchy;
+
+		// إيجاد صاحب الرتبة الأعلى
+		let highestRank = Infinity;
+		let winner = null;
+
+		for (const party of conflict.parties) {
+			const rank = hierarchy.indexOf(party);
+			if (rank !== -1 && rank < highestRank) {
+				highestRank = rank;
+				winner = party;
+			}
+		}
+
+		if (winner) {
+			return {
+				winner,
+				method: 'hierarchical',
+				reasoning: `${AGENTS[winner]?.name || winner} له الأولوية في التسلسل الهرمي`
+			};
+		}
+
+		return null;
+	}
+
+	/**
+	 * حل بالخبرة
+	 */
+	async resolveByExpertise(conflict) {
+		// تحديد مجال النزاع
+		const domain = conflict.domain || 'general';
+
+		// إيجاد الخبير
+		const expertMap = {
+			frontend: 'zainab',
+			backend: 'omar',
+			design: 'layla',
+			testing: 'yasser',
+			quality: 'huda',
+			architecture: 'khalid',
+			management: 'ahmed',
+			analysis: 'nour',
+			coding: 'genius'
+		};
+
+		const expert = expertMap[domain];
+
+		if (expert && conflict.parties.includes(expert)) {
+			return {
+				winner: expert,
+				method: 'expertise',
+				reasoning: `${AGENTS[expert]?.name || expert} هو الخبير في مجال ${domain}`
+			};
+		}
+
+		// لو الخبير مش طرف، نسأله
+		if (expert) {
+			const expertOpinion = await this.getExpertOpinion(expert, conflict);
+			return {
+				winner: expertOpinion.favoredParty,
+				method: 'expertise',
+				reasoning: expertOpinion.reasoning
+			};
+		}
+
+		return null;
+	}
+
+	/**
+	 * الحصول على رأي الخبير
+	 */
+	async getExpertOpinion(expertKey, conflict) {
+		const prompt = `أنت ${AGENTS[expertKey]?.name || expertKey}، الخبير في مجالك.
+
+═══════════════════════════════════════════════════════════════
+🔧 نزاع يحتاج رأيك:
+═══════════════════════════════════════════════════════════════
+
+الموضوع: ${conflict.issue}
+
+الأطراف وآراؤهم:
+${conflict.positions.map(p => `- ${p.party}: ${p.position}`).join('\n')}
+
+═══════════════════════════════════════════════════════════════
+
+${STRICT_JSON}
+أعد:
+{
+  "favoredParty": "اسم الطرف الذي تؤيده",
+  "reasoning": "لماذا تؤيد هذا الرأي",
+  "caveats": ["ملاحظات أو تحفظات"]
+}`;
+
+		try {
+			const response = await chatAgent(expertKey, [
+				{ role: 'user', content: prompt }
+			], {
+				format: true,
+				temperature: 0.3
+			});
+
+			return tryJson(response) || { favoredParty: null, reasoning: 'Could not determine' };
+
+		} catch (error) {
+			return { favoredParty: null, reasoning: error.message };
+		}
+	}
+
+	/**
+	 * حل بالتصويت
+	 */
+	async resolveByVoting(conflict) {
+		// جمع أصوات من وكلاء محايدين
+		const voters = Object.keys(AGENTS).filter(k => !conflict.parties.includes(k));
+
+		const votes = {};
+		conflict.parties.forEach(p => { votes[p] = 0; });
+
+		for (const voter of voters.slice(0, 5)) { // أول 5 محايدين
+			try {
+				const vote = await this.getVote(voter, conflict);
+				if (vote && votes.hasOwnProperty(vote)) {
+					votes[vote]++;
+				}
+			} catch (e) {
+				console.warn(`[Vote] ⚠️ ${voter} could not vote`);
+			}
+		}
+
+		// إيجاد الفائز
+		let winner = null;
+		let maxVotes = 0;
+
+		for (const [party, count] of Object.entries(votes)) {
+			if (count > maxVotes) {
+				maxVotes = count;
+				winner = party;
+			}
+		}
+
+		return {
+			winner,
+			method: 'voting',
+			votes,
+			reasoning: `${winner} حصل على أكثر الأصوات (${maxVotes})`
+		};
+	}
+
+	/**
+	 * الحصول على صوت
+	 */
+	async getVote(voterKey, conflict) {
+		const prompt = `صوّت لأحد الأطراف التالية في هذا النزاع:
+
+الموضوع: ${conflict.issue}
+
+الخيارات:
+${conflict.parties.map((p, i) => `${i + 1}. ${p}`).join('\n')}
+
+رد باسم الطرف فقط (كلمة واحدة):`;
+
+		try {
+			const response = await chatAgent(voterKey, [
+				{ role: 'user', content: prompt }
+			], {
+				temperature: 0.5
+			});
+
+			// استخراج الاسم من الرد
+			const vote = conflict.parties.find(p =>
+				response.toLowerCase().includes(p.toLowerCase())
+			);
+
+			return vote;
+
+		} catch (error) {
+			return null;
+		}
+	}
+
+	/**
+	 * حل بالتسوية
+	 */
+	async resolveByCompromise(conflict) {
+		const prompt = `أنت أحمد، مدير المشروع. مهمتك إيجاد حل وسط.
+
+═══════════════════════════════════════════════════════════════
+🔧 نزاع يحتاج تسوية:
+═══════════════════════════════════════════════════════════════
+
+الموضوع: ${conflict.issue}
+
+الأطراف وآراؤهم:
+${conflict.positions.map(p => `- ${p.party}: ${p.position}`).join('\n')}
+
+═══════════════════════════════════════════════════════════════
+
+${STRICT_JSON}
+أعد:
+{
+  "compromise": "الحل الوسط المقترح",
+  "reasoning": "لماذا هذا الحل عادل",
+  "concessions": {
+    "${conflict.parties[0]}": "ما يتنازل عنه",
+    "${conflict.parties[1]}": "ما يتنازل عنه"
+  },
+  "benefits": ["فوائد هذا الحل"]
+}`;
+
+		try {
+			const response = await chatAgent('ahmed', [
+				{ role: 'user', content: prompt }
+			], {
+				format: true,
+				temperature: 0.4
+			});
+
+			const parsed = tryJson(response);
+
+			if (parsed?.compromise) {
+				return {
+					compromise: parsed.compromise,
+					method: 'compromise',
+					reasoning: parsed.reasoning,
+					concessions: parsed.concessions,
+					benefits: parsed.benefits
+				};
+			}
+
+			return null;
+
+		} catch (error) {
+			return null;
+		}
+	}
+
+	/**
+	 * تصعيد للمستخدم
+	 */
+	escalateToUser(conflict) {
+		return {
+			escalated: true,
+			method: 'escalation',
+			message: `نزاع يحتاج قرارك: ${conflict.issue}`,
+			options: conflict.parties,
+			positions: conflict.positions
+		};
+	}
+
+	/**
+	 * إحصائيات
+	 */
+	getStats() {
+		const total = this.resolutions.length;
+		const resolved = this.resolutions.filter(r => r.resolved).length;
+
+		const byStrategy = {};
+		this.resolutions.forEach(r => {
+			byStrategy[r.strategy] = (byStrategy[r.strategy] || 0) + 1;
+		});
+
+		return {
+			totalConflicts: total,
+			resolvedRate: total > 0 ? ((resolved / total) * 100).toFixed(1) + '%' : '0%',
+			byStrategy
+		};
+	}
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🌍 GLOBAL INSTANCES
+// ═══════════════════════════════════════════════════════════════════
+
+const collaborationManager = new CollaborationManager();
+
+// تصدير للاستخدام العالمي
+globalThis.collaborationManager = collaborationManager;
+globalThis.AgentConversation = AgentConversation;
+globalThis.ConsensusEngine = ConsensusEngine;
+globalThis.TaskDelegation = TaskDelegation;
+globalThis.ConflictResolver = ConflictResolver;
+globalThis.CollaborationManager = CollaborationManager;
+
+log('✅ Collaboration Protocol v1.0 initialized');
+log('   - AgentConversation: Real agent dialogues');
+log('   - ConsensusEngine: Voting & agreement');
+log('   - TaskDelegation: Smart task distribution');
+log('   - ConflictResolver: Dispute resolution');
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔗 HELPER FUNCTIONS للدمج مع الكود الموجود
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * بدء حوار سريع بين وكلاء
+ */
+async function startAgentDiscussion(topic, participants, pattern = 'debate') {
+	return await collaborationManager.quickDiscussion(topic, participants, pattern);
+}
+
+/**
+ * طلب موافقة جماعية
+ */
+async function seekTeamApproval(decision, team = ['ahmed', 'khalid', 'genius']) {
+	return await collaborationManager.consensus.seekConsensus(decision, team, 'major');
+}
+
+/**
+ * توزيع مهمة على الوكلاء
+ */
+async function delegateToAgents(task) {
+	return await collaborationManager.delegation.addTask(task);
+}
+
+/**
+ * الحصول على أفضل وكيل لمهمة
+ */
+function getBestAgentFor(taskType) {
+	return collaborationManager.delegation.findBestAgent({ type: taskType });
+}
+
+// تصدير الدوال المساعدة
+globalThis.startAgentDiscussion = startAgentDiscussion;
+globalThis.seekTeamApproval = seekTeamApproval;
+globalThis.delegateToAgents = delegateToAgents;
+globalThis.getBestAgentFor = getBestAgentFor;
+
+export { 
+    AgentConversation, 
+    ConsensusEngine, 
+    TaskDelegation, 
+    ConflictResolver, 
+    
+    startAgentDiscussion,
+    seekTeamApproval,
+    delegateToAgents,
+    getBestAgentFor
+};

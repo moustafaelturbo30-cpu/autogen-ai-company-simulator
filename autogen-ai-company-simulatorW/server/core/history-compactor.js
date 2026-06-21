@@ -1,1 +1,273 @@
-const _0x5da3db=_0x1c9a;(function(_0x4337fe,_0xe31211){const _0x58eba3=_0x1c9a,_0x20e2d9=_0x4337fe();while(!![]){try{const _0x7a263d=-parseInt(_0x58eba3(0x2a8))/0x1*(-parseInt(_0x58eba3(0x287))/0x2)+parseInt(_0x58eba3(0x280))/0x3*(-parseInt(_0x58eba3(0x284))/0x4)+parseInt(_0x58eba3(0x21b))/0x5+-parseInt(_0x58eba3(0x237))/0x6*(parseInt(_0x58eba3(0x236))/0x7)+parseInt(_0x58eba3(0x240))/0x8*(parseInt(_0x58eba3(0x20a))/0x9)+parseInt(_0x58eba3(0x267))/0xa*(parseInt(_0x58eba3(0x20d))/0xb)+-parseInt(_0x58eba3(0x285))/0xc*(parseInt(_0x58eba3(0x1f1))/0xd);if(_0x7a263d===_0xe31211)break;else _0x20e2d9['push'](_0x20e2d9['shift']());}catch(_0x315a1c){_0x20e2d9['push'](_0x20e2d9['shift']());}}}(_0x31db,0x3adee));const _0x45a0ba=_0x3af5;(function(_0x5c076a,_0x9d0756){const _0xe1c404=_0x1c9a,_0x553835=_0x3af5,_0x4f84a8=_0x5c076a();while(!![]){try{const _0x455fce=-parseInt(_0x553835(0xe2))/0x1+-parseInt(_0x553835(0x119))/0x2+parseInt(_0x553835(0x132))/0x3*(parseInt(_0x553835(0x14b))/0x4)+parseInt(_0x553835(0x108))/0x5*(parseInt(_0x553835(0x113))/0x6)+-parseInt(_0x553835(0x110))/0x7+-parseInt(_0x553835(0xef))/0x8+parseInt(_0x553835(0x126))/0x9;if(_0x455fce===_0x9d0756)break;else _0x4f84a8[_0xe1c404(0x2bb)](_0x4f84a8['shift']());}catch(_0x2c9e48){_0x4f84a8[_0xe1c404(0x2bb)](_0x4f84a8['shift']());}}}(_0x5657,0xdeb09));function _0x3af5(_0x48c815,_0x403ac4){const _0x136fa3=_0x1c9a;_0x48c815=_0x48c815-0xc6;const _0x433a6d=_0x5657();let _0x5b1c6f=_0x433a6d[_0x48c815];if(_0x3af5[_0x136fa3(0x2b9)]===undefined){var _0x1b067c=function(_0x4815ab){const _0x51e70a=_0x136fa3,_0x1508de=_0x51e70a(0x25f)+'klmnopqrst'+_0x51e70a(0x26a)+'EFGHIJKLMN'+_0x51e70a(0x2c4)+_0x51e70a(0x1f3)+_0x51e70a(0x2bc);let _0x2520be='',_0x3ce1b9='';for(let _0x107b90=0x0,_0x49bd66,_0xc2d265,_0x2fd906=0x0;_0xc2d265=_0x4815ab['charAt'](_0x2fd906++);~_0xc2d265&&(_0x49bd66=_0x107b90%0x4?_0x49bd66*0x40+_0xc2d265:_0xc2d265,_0x107b90++%0x4)?_0x2520be+=String[_0x51e70a(0x279)+'de'](0xff&_0x49bd66>>(-0x2*_0x107b90&0x6)):0x0){_0xc2d265=_0x1508de[_0x51e70a(0x248)](_0xc2d265);}for(let _0x4a6adf=0x0,_0x549f05=_0x2520be[_0x51e70a(0x2b4)];_0x4a6adf<_0x549f05;_0x4a6adf++){_0x3ce1b9+='%'+('00'+_0x2520be['charCodeAt'](_0x4a6adf)[_0x51e70a(0x26f)](0x10))[_0x51e70a(0x286)](-0x2);}return decodeURIComponent(_0x3ce1b9);};_0x3af5[_0x136fa3(0x2b8)]=_0x1b067c,_0x3af5[_0x136fa3(0x1ec)]={},_0x3af5['aSGBCg']=!![];}const _0x1075ee=_0x433a6d[0x0],_0xfe579a=_0x48c815+_0x1075ee,_0x579977=_0x3af5[_0x136fa3(0x1ec)][_0xfe579a];return!_0x579977?(_0x5b1c6f=_0x3af5[_0x136fa3(0x2b8)](_0x5b1c6f),_0x3af5[_0x136fa3(0x1ec)][_0xfe579a]=_0x5b1c6f):_0x5b1c6f=_0x579977,_0x5b1c6f;}import{log}from'../utils/logging.js';import _0x65fafb from'path';import _0xdce9f3 from'fs/promises';import{chatAgent}from'./llm.js';function _0x31db(){const _0x578961=['ChqWA2nmBJfcDW','z3Ddugfp','qxC1wKnNDKPezW','DMu4r3eWow51zG','DZbiuemZCLzdtG','qK05mW','mZG3ne5sAxDArG','s0Ddyq','wvOWmtiZndu2nW','BJfcCq','AwCXuhPNCLn6Da','BNbcrW','q1LpuwLVA2fmyW','rdnQuerNDMDbDW','yKHcrW','AwDMsNKYovrdzW','BdiXvNPNte1bDW','qNDMwuvZyK1dtq','DKTWvW','qMD2vxOZCK8','yLL6Cq','zLzZAeHrDge','sgv0ztuYqNe','y29TCgfJDgLVBG','tfzcrW','lwnHy2HLlMPZBW','qK1MuW','Aw9RyuXJyJfdmG','qJi1mNP4ALP5Ea','Aw9RyuXJyK15DW','AwHQthKYDLveza','mJm1mdCXvfnRywHT','tgrcvW','y29UDMvYC2f0Aq','mtq0mvHSr2zVsW','meC0udjT','qK1mvxPzyLzdtq','qNDMmhKYrW','BvfRrW','qxHUtgLOyKHdtq','tfn6Cq','q0fdsevFvfrmxW','AwCXwNOZBuDgyW','AwHYwur3nuP5Ea','BeK0vwLMvdbdtG','q012vhL3tfvdwq','AxnbCNjHEq','DgvyBMXJyK15DW','mtqZotG3mgXgt2z3tG','q2H2mgXJyLL6Ea','q2DMwumYDq','AwHMmxP4BJbbDW','CLbcvW','tdz5Cq','zvvPyq','AwHQthPnDLL6DW','qu05swLNtfPPAa','DLP6Cq','Dg9gAxHLza','yKXcrW','BK9XCq','ow9Pyq','rgD2nerH','B3rLnw9KCvLYzq','q005u3PX','BxbHy3rVCL0G4O+T77Ip','ChqWr3qWwgvPzq','Cs9JrW','y2vKig5Vig91Da','AwHUmuj3muHdtG','ExDUt3P3CuDdmW','q011r3KZAKX5Ea','r0C0t2n1','uf9dt1vova','rhHUtenh','mti0nMHVtxnQBa','nZa0nhfnuvvAyW','neDRrW','zNvZyq','Eti5venOAKXdmW','EJj2vuf4DLO','qZnmwKrNDLq','zK5drW','wfbdvW','yJnbz0Xk','nZjTsvbSzfa','yLr6Cq','ExHQshOZAKHdzW','y29UDgvUDa','q056tenAt2TJsG','qZjyuhKYDq','qtj2nunx','zKPeyq','Aw5KzxHpzG','yJn6Cq','BNrXww5KyvH3Aa','q012s0r3BKW','vgzYCq','zsbMywLSzwq6ia','zKTYz1bYCNe','BvbPyq','EJj2vurJyKT6DW','ihrYEwLUzYb0BW','ue15D0m','B3rLwg1OrhbZtq','AwvUvKj4yKH5mW','C2fNzxmGy29TCa','rgD2wMXJyLvcwq','yLbcrW','q012wKiYwdj6DW','y0TYvMLLnxb2yW','DMu5Bhj1nuz2zq','qNDus0f4Aq','AwHqvKjnDuDezW','zJbPAeri','mvvfDtLb','ywjJzgvMz2HPAG','C3u1AhrLDuD5mG','AwzUmuj3muHdtq','CK96Cq','DLv5vW','yxbOicHTyxGGmG','yLDdrW','y0OWoxbZyMz0sW','mZu0mtbeBfPtswS','BwfW','BeK0vq','Dxz3EhL6qujdra','meC0uffhnZDjCa','rgH2wujntfv6wq','w0HPC3rVCNLdBW','AM9PBG','Dg9tDhjPBMC','qND2vxPKogTTwq','BuP5m0fotefdDq','CJfdrW','rgDiserJyLDdtq','ENDMvhLnweXSrW','shnYCq','rhHYtwX0rW','DgeTy29TBwvUDa','DKT2C3uWzNvZDq','zNjVBunOyxjdBW','DgLUz3mSigzPBa','DuT2zhj1nxv4ma','q012shPLELbczW','AwvUshKYseXPzq','qwq4A21jneDRsq','zJfcvW','nZq1nZfWAfLgqNC','BwrHr0qYovL6Aa','AJvPyq','AwHIvKnoCLbcmG','nJbmwMnTvKG','mJi4mtjWDxH2sKS','C2XPy2u','odK0ntrVzNvqBe8','BMCGyMfJAYb0BW','qJiXv3L3BJbSyW','DLLPyq','te5bCq','DKTSvW','wfnbCq','q012wKmYDKT4Cq','EMDmwujnzLr6Cq','CLzdrW','nuP6Cq','yKHPyq','A0XYvKiYv1z6tq','BxbHy3rVCL0G8j+sVG','Awu1vMLNmvb6zW','sgP2yq','ifn1Bw1HCML6yq','q1LImefNDuDeEa','DuD5Cq','ovrPyq','Eti5vurNDLveyq','Awv2venOCJvPAa','AKX6Cq','w0nVBNzLCNnHDa','oeDeyq','qKLIs0iYnuXVsq','AwDmvurNDLveAa','qJi0r3KYovrdzW','AwvUshKYseXPAa','wfnbDZvo','AwC5u3PNDLLPzW','qND2wKmYzK56Cq','BMrPmM1ABtjTAa','ouLRAenLuW','qMD2wwXJyLzdsq','qKLIuejoCLzPzW','BKHerW','CLn6Cq','Dwy5zhqXDM92yq','Etj2uejH','CKX6yq','BuD5Cq','qNHIshKZCLzdta','ExHYthPMma','DvLHoxb0mgS','BgvUz3rO','BKXdrW','rgnIChrlwhPPAa','EK1mu0rNDLK','swnnuxHL','yvnhqKnN','AwHYvKeYDLvdwq','ChvZAa','odKRlZ0','B2r5ww9KztfUta','lwLZ','ienVBxbHy3rPBW','meC4AIT4tM8Rna','C3rYAw5NAwz5','qwnItuf3weXdwq','yJfcrW','t1bruLnuvvzxwa','qNDMvW','zuD1vW','D3C5mwLNzLL6CW','q0fdsevFuefusa','zIbHBIbVBgqGyW','AwC1vMLNseX5DW','BKHdvW','EtjymxPNDuD6mW','rgDmvKjjyLDdtq','ExHQnwLNELzdsq','yJnbz2yW','tfv6wwjk','DNu1BhrloxH0rW','CLzPyq','rgC5DKnOyKXdsW','EJnTu2LNnvzPAa','BLzcCq'];_0x31db=function(){return _0x578961;};return _0x31db();}const CONFIG={'TOKEN_THRESHOLD':0x9c40,'RECENT_KEEP_COUNT':0x6,'ANCHOR_KEEP_COUNT':0x2,'CACHE_TTL_MS':0x18*0x3c*0x3c*0x3e8,'CACHE_PATH':_0x65fafb[_0x5da3db(0x26e)](process[_0x45a0ba(0x12f)](),'server',_0x45a0ba(0xd6),_0x5da3db(0x202)+_0x5da3db(0x204)+'n'),'CHARS_PER_TOKEN':3.5};function estimateTokens(_0xd12b7a){const _0x42b50c=_0x5da3db,_0x29cc40=_0x45a0ba;if(!_0xd12b7a)return 0x0;const _0x4c92d2=_0xd12b7a[_0x29cc40(0x141)](/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g),_0x162e16=_0x4c92d2?_0x4c92d2[_0x42b50c(0x2b4)]:0x0,_0x136e71=_0xd12b7a[_0x42b50c(0x2b4)]-_0x162e16,_0x32303b=_0x162e16/1.8,_0x562e36=_0x136e71/0x4;return Math[_0x29cc40(0x138)](_0x32303b+_0x562e36);}function estimateMessagesTokens(_0x1bf7a5){const _0x4c946d=_0x45a0ba;return _0x1bf7a5[_0x4c946d(0x105)]((_0x4358c8,_0x2b7157)=>_0x4358c8+estimateTokens(_0x2b7157[_0x4c946d(0xfb)])+0x4,0x0);}function messagesFingerprint(_0x1dd2b2){const _0x1893a8=_0x5da3db,_0x5be46b=_0x45a0ba,_0xfc3566=_0x1dd2b2[_0x5be46b(0xd7)](_0x3e622c=>_0x3e622c['role']===_0x5be46b(0xee)),_0x1eddc2=_0xfc3566[0x0]?.[_0x1893a8(0x243)]?.[_0x1893a8(0x286)](0x0,0xc8)||'',_0xbbcb08=_0xfc3566[_0xfc3566[_0x1893a8(0x2b4)]-0x1]?.[_0x1893a8(0x243)]?.[_0x5be46b(0x14c)](0x0,0xc8)||'';return _0x1dd2b2[_0x5be46b(0x14a)]+':'+_0x1eddc2[_0x5be46b(0x14a)]+':'+_0xbbcb08[_0x1893a8(0x2b4)]+':'+_0x1eddc2[_0x5be46b(0x14c)](0x0,0x32);}async function loadCache(){const _0x25f911=_0x5da3db,_0x8d397d=_0x45a0ba;try{const _0x2d84c6=await _0xdce9f3[_0x8d397d(0x13b)](CONFIG[_0x25f911(0x2c8)],_0x8d397d(0xd4));return JSON[_0x8d397d(0x10c)](_0x2d84c6);}catch{return{};}}function _0x1c9a(_0x2877da,_0x443031){_0x2877da=_0x2877da-0x1eb;const _0x31dba8=_0x31db();let _0x1c9a44=_0x31dba8[_0x2877da];if(_0x1c9a['tLflAh']===undefined){var _0x2a8778=function(_0x9fe775){const _0x2eff77='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x65fafb='',_0xdce9f3='';for(let _0x5c076a=0x0,_0x9d0756,_0x553835,_0x4f84a8=0x0;_0x553835=_0x9fe775['charAt'](_0x4f84a8++);~_0x553835&&(_0x9d0756=_0x5c076a%0x4?_0x9d0756*0x40+_0x553835:_0x553835,_0x5c076a++%0x4)?_0x65fafb+=String['fromCharCode'](0xff&_0x9d0756>>(-0x2*_0x5c076a&0x6)):0x0){_0x553835=_0x2eff77['indexOf'](_0x553835);}for(let _0x455fce=0x0,_0x2c9e48=_0x65fafb['length'];_0x455fce<_0x2c9e48;_0x455fce++){_0xdce9f3+='%'+('00'+_0x65fafb['charCodeAt'](_0x455fce)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xdce9f3);};_0x1c9a['QPSflp']=_0x2a8778,_0x1c9a['rDzRzM']={},_0x1c9a['tLflAh']=!![];}const _0x59e38c=_0x31dba8[0x0],_0x2a527c=_0x2877da+_0x59e38c,_0x1c5970=_0x1c9a['rDzRzM'][_0x2a527c];return!_0x1c5970?(_0x1c9a44=_0x1c9a['QPSflp'](_0x1c9a44),_0x1c9a['rDzRzM'][_0x2a527c]=_0x1c9a44):_0x1c9a44=_0x1c5970,_0x1c9a44;}async function saveCache(_0x2a8e0e){const _0x2d3833=_0x5da3db,_0x41e4ef=_0x45a0ba;try{await _0xdce9f3[_0x41e4ef(0x10b)](_0x65fafb[_0x41e4ef(0xf6)](CONFIG[_0x41e4ef(0xea)]),{'recursive':!![]}),await _0xdce9f3[_0x41e4ef(0xfe)](CONFIG[_0x41e4ef(0xea)],JSON[_0x2d3833(0x2c1)](_0x2a8e0e,null,0x2),_0x41e4ef(0xd4));}catch(_0xef201a){log(_0x41e4ef(0x10d)+_0x41e4ef(0xec)+_0x41e4ef(0x112)+_0x2d3833(0x24d)+_0xef201a[_0x41e4ef(0x134)]);}}export function shouldCompact(_0x45d1dd){const _0xdeee48=_0x5da3db,_0x10c509=_0x45a0ba;if(!Array[_0xdeee48(0x219)](_0x45d1dd)||_0x45d1dd[_0xdeee48(0x2b4)]===0x0)return![];if(_0x45d1dd[_0x10c509(0x14a)]<CONFIG[_0x10c509(0xdf)+_0x10c509(0x128)]+CONFIG[_0x10c509(0xfd)+_0xdeee48(0x234)]+0x4)return![];const _0x50e3fd=estimateMessagesTokens(_0x45d1dd);return _0x50e3fd>CONFIG[_0x10c509(0xe5)+_0x10c509(0xf9)];}function splitIntoZones(_0x43829a){const _0x54e62f=_0x5da3db,_0x18c790=_0x45a0ba,_0x13b3f7=_0x43829a[_0x54e62f(0x2b4)];if(_0x13b3f7<=CONFIG[_0x18c790(0xfd)+_0x18c790(0x128)]+CONFIG[_0x18c790(0xdf)+_0x54e62f(0x234)])return{'anchor':_0x43829a,'middle':[],'recent':[]};const _0x2ef2e5=CONFIG[_0x18c790(0xfd)+_0x18c790(0x128)],_0xe0526e=_0x13b3f7-CONFIG[_0x18c790(0xdf)+_0x18c790(0x128)];return{'anchor':_0x43829a[_0x18c790(0x14c)](0x0,_0x2ef2e5),'middle':_0x43829a[_0x18c790(0x14c)](_0x2ef2e5,_0xe0526e),'recent':_0x43829a[_0x18c790(0x14c)](_0xe0526e)};}const SUMMARIZATION_AGENT=_0x45a0ba(0x129),SUMMARIZATION_PROMPT=_0x59e35c=>_0x45a0ba(0x14e)+_0x5da3db(0x20c)+_0x45a0ba(0xc6)+'ion\x20assist'+_0x45a0ba(0x137)+_0x45a0ba(0x13e)+_0x45a0ba(0xf7)+_0x45a0ba(0x139)+_0x5da3db(0x2c9)+_0x45a0ba(0x146)+_0x45a0ba(0xe9)+_0x45a0ba(0xcb)+_0x45a0ba(0x145)+_0x5da3db(0x264)+_0x45a0ba(0x106)+_0x45a0ba(0x11c)+_0x45a0ba(0xdc)+_0x45a0ba(0xc8)+_0x45a0ba(0xfa)+_0x45a0ba(0x140)+_0x45a0ba(0x143)+_0x5da3db(0x251)+_0x45a0ba(0xfc)+_0x45a0ba(0x130)+_0x45a0ba(0x102)+_0x45a0ba(0xcc)+_0x45a0ba(0xcf)+_0x45a0ba(0x120)+_0x45a0ba(0xd5)+_0x45a0ba(0x127)+_0x45a0ba(0xd1)+_0x45a0ba(0x116)+_0x45a0ba(0x13c)+_0x45a0ba(0x104)+_0x45a0ba(0xc9)+_0x45a0ba(0x117)+_0x45a0ba(0x11b)+_0x45a0ba(0x101)+_0x45a0ba(0x10a)+_0x45a0ba(0xdd)+_0x45a0ba(0xd8)+_0x45a0ba(0x136)+_0x45a0ba(0xe4)+_0x45a0ba(0x12c)+_0x5da3db(0x27a)+_0x45a0ba(0xce)+_0x5da3db(0x277)+'ary.\x20Outpu'+_0x45a0ba(0x13f)+_0x45a0ba(0x10e)+_0x45a0ba(0x12e)+_0x45a0ba(0xcd)+_0x45a0ba(0x13a)+_0x45a0ba(0x123)+_0x45a0ba(0x148)+_0x45a0ba(0x12d)+_0x45a0ba(0xda)+_0x45a0ba(0x149)+_0x45a0ba(0x11a)+_0x59e35c+(_0x45a0ba(0xed)+_0x45a0ba(0x151)+'y:');async function summarizeZone(_0xba6a7b,_0x23082d){const _0x2a3aa0=_0x5da3db,_0x32a9a9=_0x45a0ba;if(!_0xba6a7b||_0xba6a7b[_0x32a9a9(0x14a)]===0x0)return'';const _0x15ad77=_0xba6a7b[_0x32a9a9(0x133)]((_0x1180fc,_0x44045f)=>{const _0x1bc29e=_0x1c9a,_0x510939=_0x32a9a9,_0x1be338=_0x1180fc[_0x510939(0x150)]?.[_0x510939(0xd3)+'e']()||_0x510939(0x114),_0x550c6f=(_0x1180fc[_0x1bc29e(0x243)]||'')[_0x1bc29e(0x286)](0x0,0x5dc);return'['+(_0x44045f+0x1)+']\x20'+_0x1be338+':\x20'+_0x550c6f;})[_0x2a3aa0(0x26e)]('\x0a\x0a');try{const _0x1e47fa=[{'role':_0x32a9a9(0xee),'content':SUMMARIZATION_PROMPT(_0x15ad77)}],_0x32c743=await chatAgent(SUMMARIZATION_AGENT,_0x1e47fa,{'temperature':0.2,'maxRetries':0x1}),_0x422776=(typeof _0x32c743===_0x32a9a9(0xe1)?_0x32c743:_0x32c743?.[_0x32a9a9(0xfb)]||_0x32c743?.[_0x32a9a9(0x142)]||'')[_0x32a9a9(0xf8)]();if(_0x422776)return _0x422776;log(_0x32a9a9(0x10d)+_0x32a9a9(0xec)+_0x32a9a9(0x100)+_0x32a9a9(0x111)+_0x32a9a9(0x107)+_0x2a3aa0(0x288)+_0x32a9a9(0xf2)+'n');}catch(_0x41d3c4){log(_0x2a3aa0(0x26d)+_0x32a9a9(0xec)+_0x2a3aa0(0x297)+_0x32a9a9(0xff)+_0x32a9a9(0xe6)+_0x41d3c4[_0x32a9a9(0x134)]+(_0x32a9a9(0x124)+_0x32a9a9(0x152)+_0x32a9a9(0x153)));}return _0x15ad77[_0x32a9a9(0x14c)](0x0,0x258)+(_0x32a9a9(0xf5)+_0x32a9a9(0x14d));}function insertSummaryIntoMessages(_0x5c00f1,_0x1a5c6e){const _0x48e88b=_0x5da3db,_0x120e92=_0x45a0ba,{anchor:_0x12da15,middle:_0x1d1849,recent:_0x16d4f2}=splitIntoZones(_0x5c00f1);if(_0x1d1849['length']===0x0)return _0x5c00f1;const _0x36ddb5={'role':_0x120e92(0x147),'content':_0x48e88b(0x29e)+_0x120e92(0xe0)+_0x120e92(0xe3)+'—\x20'+_0x1d1849[_0x48e88b(0x2b4)]+(_0x120e92(0xeb)+_0x48e88b(0x255)+_0x120e92(0x14f))+_0x1a5c6e};return[..._0x12da15,_0x36ddb5,..._0x16d4f2];}export async function compactHistory(_0x216ff2,_0x5856d7=_0x45a0ba(0x129)){const _0x229df3=_0x5da3db,_0xefea17=_0x45a0ba;if(!shouldCompact(_0x216ff2))return _0x216ff2;const _0x22c8e1=estimateMessagesTokens(_0x216ff2),_0x4183c2=messagesFingerprint(_0x216ff2),_0x265be2=await loadCache(),_0x271ef2=_0x5856d7+':'+_0x4183c2;if(_0x265be2[_0x271ef2]&&Date[_0xefea17(0xdb)]()-(_0x265be2[_0x271ef2]['ts']||0x0)<CONFIG[_0x229df3(0x214)+'MS'])return log(_0xefea17(0x10d)+_0x229df3(0x294)+_0xefea17(0x115)+_0xefea17(0xf0)+_0xefea17(0x131)+_0xefea17(0x118)+_0x271ef2[_0xefea17(0x14c)](0x0,0x28)+_0xefea17(0x11e)),insertSummaryIntoMessages(_0x216ff2,_0x265be2[_0x271ef2][_0xefea17(0x12a)]);const {anchor:_0x1d41ac,middle:_0x41c0c3,recent:_0x3a7127}=splitIntoZones(_0x216ff2);if(_0x41c0c3[_0x229df3(0x2b4)]===0x0)return log(_0xefea17(0x10d)+_0x229df3(0x22c)+_0xefea17(0x10f)+_0xefea17(0xd9)+_0xefea17(0xd0)+_0xefea17(0x135)+_0x229df3(0x2be)),_0x216ff2;log('[HistoryCo'+_0xefea17(0x144)+_0xefea17(0xf1)+'g:\x20'+_0x216ff2[_0xefea17(0x14a)]+(_0xefea17(0x103)+_0xefea17(0xc7))+_0x1d41ac['length']+_0xefea17(0x109)+_0x41c0c3[_0x229df3(0x2b4)]+_0xefea17(0xe8)+_0x3a7127[_0xefea17(0x14a)]);const _0x36a37f=await summarizeZone(_0x41c0c3,_0x5856d7);if(!_0x36a37f)return log(_0xefea17(0x10d)+_0xefea17(0xf3)+_0xefea17(0xe7)+_0xefea17(0x11d)+_0x229df3(0x22f)+_0xefea17(0x125)+_0xefea17(0x122)+_0xefea17(0xca)),_0x216ff2;_0x265be2[_0x271ef2]={'summary':_0x36a37f,'ts':Date['now']()};const _0x1994d7=Object[_0xefea17(0x11f)](_0x265be2);if(_0x1994d7[_0x229df3(0x2b4)]>0x32){const _0x40dbe9=_0x1994d7[_0xefea17(0x133)](_0x24b71a=>({'k':_0x24b71a,'ts':_0x265be2[_0x24b71a]['ts']||0x0}))[_0xefea17(0x12b)]((_0xd1d568,_0xd0bd92)=>_0xd1d568['ts']-_0xd0bd92['ts'])[_0x229df3(0x286)](0x0,_0x1994d7[_0xefea17(0x14a)]-0x32)[_0x229df3(0x268)](_0x1e87b1=>_0x1e87b1['k']);_0x40dbe9[_0xefea17(0xf4)](_0xeccf5a=>delete _0x265be2[_0xeccf5a]);}await saveCache(_0x265be2);const _0x39d09c=insertSummaryIntoMessages(_0x216ff2,_0x36a37f),_0x832c7d=estimateMessagesTokens(_0x39d09c);return log(_0xefea17(0x10d)+_0xefea17(0x13d)+_0x229df3(0x2bf)+_0xefea17(0xde)+_0x22c8e1+_0xefea17(0x121)+_0x832c7d+_0xefea17(0xd2)+(_0x832c7d/_0x22c8e1*0x64)[_0x229df3(0x225)](0x0)+'%)'),_0x39d09c;}export default{'shouldCompact':shouldCompact,'compactHistory':compactHistory,'CONFIG':CONFIG};function _0x5657(){const _0x3f70e3=_0x5da3db,_0x36574c=[_0x3f70e3(0x22d)+'nptG',_0x3f70e3(0x242)+_0x3f70e3(0x233),'y3DK',_0x3f70e3(0x27e)+'Plzq',_0x3f70e3(0x231)+'vTBq',_0x3f70e3(0x271)+'Hu',_0x3f70e3(0x2c5),_0x3f70e3(0x2a6),_0x3f70e3(0x26c)+'bHCW',_0x3f70e3(0x258)+_0x3f70e3(0x22e),'yw50lIbzB3'+_0x3f70e3(0x28a),_0x3f70e3(0x2ae),_0x3f70e3(0x283)+'4GBW',_0x3f70e3(0x2d4)+_0x3f70e3(0x27f),_0x3f70e3(0x27c)+'u',_0x3f70e3(0x1f7)+_0x3f70e3(0x23f),_0x3f70e3(0x2b1)+'0G4PYf',_0x3f70e3(0x223)+_0x3f70e3(0x2d2),_0x3f70e3(0x2b6)+_0x3f70e3(0x262),'iokaLcb3Ag'+_0x3f70e3(0x25d),_0x3f70e3(0x210),_0x3f70e3(0x229),_0x3f70e3(0x298)+_0x3f70e3(0x2b5),'BxbHy3rVCL'+_0x3f70e3(0x2c0)+'JW',_0x3f70e3(0x212)+_0x3f70e3(0x23d),_0x3f70e3(0x207)+_0x3f70e3(0x21f),_0x3f70e3(0x23c),_0x3f70e3(0x274)+'Okpq',_0x3f70e3(0x1ee)+'jfuW',_0x3f70e3(0x1fe),'nJeWnZjtCM'+_0x3f70e3(0x252),_0x3f70e3(0x245),_0x3f70e3(0x2b2),_0x3f70e3(0x2c7)+_0x3f70e3(0x292),_0x3f70e3(0x28e)+'O',_0x3f70e3(0x22b),_0x3f70e3(0x1eb)+'1HCG','igjHy2SGDg'+_0x3f70e3(0x29f),'CNvUy2f0Aw'+'9U',_0x3f70e3(0x2a2)+_0x3f70e3(0x247),'y2HVCJ0','kIPlzxKGDx'+_0x3f70e3(0x2b5),_0x3f70e3(0x232)+_0x3f70e3(0x2af),_0x3f70e3(0x205),_0x3f70e3(0x260)+'9UyW','CYOQiokaLc'+_0x3f70e3(0x2cf),_0x3f70e3(0x2ca)+'rPBG',_0x3f70e3(0x2a9)+_0x3f70e3(0x241),'igrPzcb0Ag'+_0x3f70e3(0x299),_0x3f70e3(0x289)+_0x3f70e3(0x1ff),_0x3f70e3(0x293)+_0x3f70e3(0x213),_0x3f70e3(0x2ba)+'aO',_0x3f70e3(0x2d3)+_0x3f70e3(0x2cb),_0x3f70e3(0x276),'zsbVCIbYzw'+_0x3f70e3(0x2d5),'zgf0yq',_0x3f70e3(0x2b7),_0x3f70e3(0x218)+_0x3f70e3(0x2c3),_0x3f70e3(0x25c)+'8GyW',_0x3f70e3(0x278)+_0x3f70e3(0x228),_0x3f70e3(0x1f0),_0x3f70e3(0x244)+_0x3f70e3(0x221),'kIOG4Ocuih'+'DOyxqG',_0x3f70e3(0x2a0)+'a',_0x3f70e3(0x27b)+'Tfrq','Aw9UieHPC3'+_0x3f70e3(0x290),'C3rYAw5N',_0x3f70e3(0x24a)+'HtBKjg','EsbtDw1Tyx'+_0x3f70e3(0x282),_0x3f70e3(0x259)+_0x3f70e3(0x257),_0x3f70e3(0x25a)+_0x3f70e3(0x275),'zdOG',_0x3f70e3(0x261)+_0x3f70e3(0x220),_0x3f70e3(0x209)+'0',_0x3f70e3(0x2aa)+_0x3f70e3(0x2c6),'q0fdsevFue'+_0x3f70e3(0x239),_0x3f70e3(0x2a5)+'1LCW',_0x3f70e3(0x2b1)+_0x3f70e3(0x26b),_0x3f70e3(0x266)+'qGpq',_0x3f70e3(0x235),_0x3f70e3(0x2a7)+_0x3f70e3(0x24e),_0x3f70e3(0x206)+_0x3f70e3(0x2d0),_0x3f70e3(0x254)+'rPBG',_0x3f70e3(0x216)+_0x3f70e3(0x21f),_0x3f70e3(0x2b1)+_0x3f70e3(0x20e),'zM9YrwfJAa',_0x3f70e3(0x217)+_0x3f70e3(0x263),_0x3f70e3(0x28f),_0x3f70e3(0x23a)+_0x3f70e3(0x2b0),'DhjPBq','u0Hpteq',_0x3f70e3(0x2a1)+_0x3f70e3(0x211),_0x3f70e3(0x29b),_0x3f70e3(0x1fa)+_0x3f70e3(0x23e),'qu5dse9sx0'+_0x3f70e3(0x24c),_0x3f70e3(0x1f8)+'XL','DgLVBIbMyw'+'LSzq',_0x3f70e3(0x29c)+_0x3f70e3(0x1f4),'cJqUicOQt3'+_0x3f70e3(0x226),'EsbKzwnPC2'+_0x3f70e3(0x203),_0x3f70e3(0x215)+_0x3f70e3(0x1f9),_0x3f70e3(0x2c2)+_0x3f70e3(0x249),_0x3f70e3(0x24b),_0x3f70e3(0x281)+_0x3f70e3(0x24f),_0x3f70e3(0x21a)+_0x3f70e3(0x28d),_0x3f70e3(0x253)+_0x3f70e3(0x1f6),_0x3f70e3(0x1f5)+'0',_0x3f70e3(0x21e)+'9UCW',_0x3f70e3(0x25b),_0x3f70e3(0x21d),_0x3f70e3(0x1ef)+_0x3f70e3(0x20b),_0x3f70e3(0x230)+_0x3f70e3(0x1f2),_0x3f70e3(0x295)+_0x3f70e3(0x2ac),'otCXnte4mv'+_0x3f70e3(0x200),_0x3f70e3(0x1fc)+_0x3f70e3(0x29a),_0x3f70e3(0x2a3)+_0x3f70e3(0x2ab),'ndK5oeDwtu'+_0x3f70e3(0x227),_0x3f70e3(0x2d1),_0x3f70e3(0x27d)+_0x3f70e3(0x296),_0x3f70e3(0x222)+_0x3f70e3(0x291),_0x3f70e3(0x1fb)+_0x3f70e3(0x28c),_0x3f70e3(0x2ce)+'a',_0x3f70e3(0x22a)+_0x3f70e3(0x25e),_0x3f70e3(0x2b3),_0x3f70e3(0x1ed)+_0x3f70e3(0x1fd),_0x3f70e3(0x273)+_0x3f70e3(0x224),_0x3f70e3(0x2cd)+'9KDq',_0x3f70e3(0x269),_0x3f70e3(0x246),_0x3f70e3(0x250)+'nPza','iokgKIa',_0x3f70e3(0x20f)+_0x3f70e3(0x28b),_0x3f70e3(0x256)+_0x3f70e3(0x265),_0x3f70e3(0x208)+_0x3f70e3(0x2a4),_0x3f70e3(0x21c)+_0x3f70e3(0x272),_0x3f70e3(0x2bd)+_0x3f70e3(0x201),_0x3f70e3(0x270)+_0x3f70e3(0x238),_0x3f70e3(0x2ad),_0x3f70e3(0x23b),'C3vTBwfYEq','C29YDa',_0x3f70e3(0x2cc)+_0x3f70e3(0x29d)];return _0x5657=function(){return _0x36574c;},_0x5657();}
+// core/history-compactor.js
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ HISTORY COMPACTOR — Phase 41: Intelligent History Compaction
+// Inspired by Claude Code's Conversation Compaction strategy
+// 3-Zone Compression: Anchor | Summarized | Recent
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+import path from 'path';
+import fs from 'fs/promises';
+import { chatAgent } from './llm.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 📊 Configuration
+// ═══════════════════════════════════════════════════════════════════
+
+const CONFIG = {
+    // 40K tokens threshold to trigger compaction
+    TOKEN_THRESHOLD: 40000,
+    // Zone A: last N messages to keep in FULL detail
+    RECENT_KEEP_COUNT: 6,
+    // Zone C: first N messages to keep as system context anchor
+    ANCHOR_KEEP_COUNT: 2,
+    // Cache TTL for summaries (24h)
+    CACHE_TTL_MS: 24 * 60 * 60 * 1000,
+    // Cache file path
+    CACHE_PATH: path.join(process.cwd(), 'server', 'data', 'compaction-cache.json'),
+    // Token estimation: ~3.5 chars per token (mix of EN/AR)
+    CHARS_PER_TOKEN: 3.5,
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 📏 Utilities
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Rough token estimation
+ */
+function estimateTokens(text) {
+    if (!text) return 0;
+    // Arabic Unicode blocks: \u0600-\u06FF, \u0750-\u077F, \u08A0-\u08FF
+    const arabicMatch = text.match(/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g);
+    const arabicCount = arabicMatch ? arabicMatch.length : 0;
+    const nonArabicCount = text.length - arabicCount;
+
+    // Arabic tokenization is less efficient (approx 1.8 chars/token)
+    // English tokenization is more efficient (approx 4.0 chars/token)
+    const arabicTokens = arabicCount / 1.8;
+    const nonArabicTokens = nonArabicCount / 4.0;
+
+    return Math.ceil(arabicTokens + nonArabicTokens);
+}
+
+function estimateMessagesTokens(messages) {
+    return messages.reduce((sum, m) => sum + estimateTokens(m.content) + 4, 0); // +4 for role/tokens overhead
+}
+
+/**
+ * Build a stable fingerprint for a list of messages (used for cache lookup).
+ * Uses first/last user message + message count + total length.
+ */
+function messagesFingerprint(messages) {
+    const userMsgs = messages.filter(m => m.role === 'user');
+    const first = userMsgs[0]?.content?.slice(0, 200) || '';
+    const last = userMsgs[userMsgs.length - 1]?.content?.slice(0, 200) || '';
+    return `${messages.length}:${first.length}:${last.length}:${first.slice(0, 50)}`;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🗄️ Cache I/O — Avoid re-summarizing the same content
+// ═══════════════════════════════════════════════════════════════════
+
+async function loadCache() {
+    try {
+        const raw = await fs.readFile(CONFIG.CACHE_PATH, 'utf-8');
+        return JSON.parse(raw);
+    } catch {
+        return {};
+    }
+}
+
+async function saveCache(cache) {
+    try {
+        // Ensure parent dir exists
+        await fs.mkdir(path.dirname(CONFIG.CACHE_PATH), { recursive: true });
+        await fs.writeFile(CONFIG.CACHE_PATH, JSON.stringify(cache, null, 2), 'utf-8');
+    } catch (e) {
+        log(`[HistoryCompactor] ⚠️ Cache save failed: ${e.message}`);
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🧠 Decision: should we compact?
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Determine if the message history is large enough to warrant compaction.
+ * @param {Array} messages - Full conversation history
+ * @returns {boolean}
+ */
+export function shouldCompact(messages) {
+    if (!Array.isArray(messages) || messages.length === 0) return false;
+    // Don't bother with short conversations
+    if (messages.length < (CONFIG.RECENT_KEEP_COUNT + CONFIG.ANCHOR_KEEP_COUNT + 4)) return false;
+    const tokens = estimateMessagesTokens(messages);
+    return tokens > CONFIG.TOKEN_THRESHOLD;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ Zone Splitter
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Split messages into 3 zones:
+ * - Zone C (Anchor): first N messages — keep as system context anchor
+ * - Zone B (Middle): old messages to summarize
+ * - Zone A (Recent): last N messages — keep in full
+ */
+function splitIntoZones(messages) {
+    const totalLen = messages.length;
+    // Ensure we have at least 1 in each zone
+    if (totalLen <= (CONFIG.ANCHOR_KEEP_COUNT + CONFIG.RECENT_KEEP_COUNT)) {
+        return { anchor: messages, middle: [], recent: [] };
+    }
+    const anchorEnd = CONFIG.ANCHOR_KEEP_COUNT;
+    const recentStart = totalLen - CONFIG.RECENT_KEEP_COUNT;
+    return {
+        anchor: messages.slice(0, anchorEnd),
+        middle: messages.slice(anchorEnd, recentStart),
+        recent: messages.slice(recentStart),
+    };
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📝 Summarization — Use chatAgent with a designated summary agent key
+// ═══════════════════════════════════════════════════════════════════
+
+const SUMMARIZATION_AGENT = 'genius'; // Genius is a generalist — good for summarization
+const SUMMARIZATION_PROMPT = (zoneContent) => `You are a conversation compaction assistant. Your job is to compress a portion of an old conversation into a SINGLE concise paragraph (max 200 words) that preserves:
+
+1. **Key user intents** — what was the user trying to accomplish?
+2. **Key decisions** — what did the agent decide or recommend?
+3. **Tool/file references** — which files were created/modified/inspected?
+4. **Open questions** — what remains unresolved?
+
+Do NOT include greetings, filler, or meta-commentary. Output ONLY the summary paragraph — no headings, no quotes, no preamble.
+
+=== OLD CONVERSATION TO COMPRESS ===
+${zoneContent}
+=== END ===
+
+Summary:`;
+
+/**
+ * Summarize a chunk of messages into a single paragraph.
+ * Falls back to a simple truncation if LLM call fails.
+ */
+async function summarizeZone(zoneMessages, agentKey) {
+    if (!zoneMessages || zoneMessages.length === 0) return '';
+    
+    // Build a textual representation of the zone
+    const zoneText = zoneMessages.map((m, i) => {
+        const role = m.role?.toUpperCase() || 'UNKNOWN';
+        const content = (m.content || '').slice(0, 1500); // cap each message
+        return `[${i + 1}] ${role}: ${content}`;
+    }).join('\n\n');
+
+    try {
+        // Use the same agent that will consume the summary, OR a default summarizer
+        // We use chatAgent with a single message to drive the LLM
+        const summaryMessages = [{ role: 'user', content: SUMMARIZATION_PROMPT(zoneText) }];
+        const result = await chatAgent(SUMMARIZATION_AGENT, summaryMessages, {
+            temperature: 0.2,
+            maxRetries: 1,
+        });
+        const summary = (typeof result === 'string' ? result : result?.content || result?.text || '').trim();
+        if (summary) {
+            return summary;
+        }
+        log('[HistoryCompactor] ⚠️ Empty summary from LLM, falling back to truncation');
+    } catch (e) {
+        log(`[HistoryCompactor] ⚠️ Summarization failed: ${e.message} — falling back to truncation`);
+    }
+    
+    // Fallback: simple truncation
+    return zoneText.slice(0, 600) + '... [truncated]';
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ MAIN: compactHistory
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Insert a summary message between anchor and recent zones.
+ */
+function insertSummaryIntoMessages(messages, summary) {
+    const { anchor, middle, recent } = splitIntoZones(messages);
+    if (middle.length === 0) return messages;
+    
+    const summaryMessage = {
+        role: 'system',
+        content: `[Conversation History Summary — ${middle.length} older messages compressed]\n${summary}`
+    };
+    return [...anchor, summaryMessage, ...recent];
+}
+
+/**
+ * Apply 3-Zone Compression to the conversation history.
+ * Returns a new array of messages with a summary inserted.
+ *
+ * @param {Array} messages - Full conversation messages
+ * @param {string} agentKey - The agent that will consume the compacted history
+ * @returns {Array} - Compacted messages
+ */
+export async function compactHistory(messages, agentKey = 'genius') {
+    if (!shouldCompact(messages)) return messages;
+
+    const startTokens = estimateMessagesTokens(messages);
+    const fingerprint = messagesFingerprint(messages);
+    const cache = await loadCache();
+
+    // Check cache first
+    const cacheKey = `${agentKey}:${fingerprint}`;
+    if (cache[cacheKey] && Date.now() - (cache[cacheKey].ts || 0) < CONFIG.CACHE_TTL_MS) {
+        log(`[HistoryCompactor] 💾 Cache HIT — using cached summary for ${cacheKey.slice(0, 40)}...`);
+        return insertSummaryIntoMessages(messages, cache[cacheKey].summary);
+    }
+
+    // Split into zones
+    const { anchor, middle, recent } = splitIntoZones(messages);
+    if (middle.length === 0) {
+        log(`[HistoryCompactor] ⏭️ No middle zone to compact, returning as-is`);
+        return messages;
+    }
+
+    log(`[HistoryCompactor] 🗜️ Compacting: ${messages.length} msgs | anchor=${anchor.length} middle=${middle.length} recent=${recent.length}`);
+
+    // Summarize the middle zone
+    const summary = await summarizeZone(middle, agentKey);
+    if (!summary) {
+        log(`[HistoryCompactor] ❌ Summarization produced no output, returning original`);
+        return messages;
+    }
+
+    // Save to cache
+    cache[cacheKey] = { summary, ts: Date.now() };
+    // Bound cache size — keep only last 50 entries
+    const keys = Object.keys(cache);
+    if (keys.length > 50) {
+        const toDelete = keys
+            .map(k => ({ k, ts: cache[k].ts || 0 }))
+            .sort((a, b) => a.ts - b.ts)
+            .slice(0, keys.length - 50)
+            .map(x => x.k);
+        toDelete.forEach(k => delete cache[k]);
+    }
+    await saveCache(cache);
+
+    const result = insertSummaryIntoMessages(messages, summary);
+    const endTokens = estimateMessagesTokens(result);
+    log(`[HistoryCompactor] ✅ Compaction done: ${startTokens} → ${endTokens} tokens (${(endTokens / startTokens * 100).toFixed(0)}%)`);
+    return result;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📤 Public API
+// ═══════════════════════════════════════════════════════════════════
+
+export default {
+    shouldCompact,
+    compactHistory,
+    CONFIG,
+};

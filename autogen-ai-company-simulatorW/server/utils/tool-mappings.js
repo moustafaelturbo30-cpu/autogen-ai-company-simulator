@@ -1,1 +1,145 @@
-const _0x345612=_0x4982;(function(_0x22906a,_0x3b72dd){const _0x28a10f=_0x4982,_0x199286=_0x22906a();while(!![]){try{const _0x5574f5=-parseInt(_0x28a10f(0x133))/0x1*(-parseInt(_0x28a10f(0x193))/0x2)+-parseInt(_0x28a10f(0x17a))/0x3+parseInt(_0x28a10f(0x16f))/0x4*(-parseInt(_0x28a10f(0x14c))/0x5)+-parseInt(_0x28a10f(0x141))/0x6*(-parseInt(_0x28a10f(0x15d))/0x7)+-parseInt(_0x28a10f(0x12e))/0x8*(-parseInt(_0x28a10f(0x130))/0x9)+-parseInt(_0x28a10f(0x131))/0xa+-parseInt(_0x28a10f(0x14f))/0xb*(-parseInt(_0x28a10f(0x17e))/0xc);if(_0x5574f5===_0x3b72dd)break;else _0x199286['push'](_0x199286['shift']());}catch(_0x106822){_0x199286['push'](_0x199286['shift']());}}}(_0x13d1,0x838cd));function _0x13d1(){const _0x1c4d39=['mZGYody2shbOq3PJ','B2n1BwvUDa','wvOWmtiZndu2nW','CxC1sejOtdzbDW','qNCXsejnCq','zMLSzq','zNjLzxPL','DMv2zq','qNH2u0rNtez6DW','A29swg9q','BKHdvW','EMDmmenx','CtnQthL4CLbctq','CxHIv0jOtfbctq','mtmWmtCXm2vyz0jmBa','ywnLx2zPBgvFyW','Dg9vChbLCKnHCW','Dxz3EhL6qujdra','BgvUz3rO','ovL6Cq','CMP2yq','ywjJzgvMz2HPAG','ruzhseLks0XntG','CNDYuerNDKS','EtjithPH','AMD5thPM','DgvYBwLUywXFCG','Bxr1nw5nsef3Dq','zNjVBunOyxjdBW','ENHQwuiZAq','quDftLrFqunusq','B2rTwM5Kr1D5tq','ndbZrMXezfu','rez6Cq','sfD0vW','q2DMmefH','x1jvtK5jtKDFxW','qJi1mhP3nta','nuHcyq','nu5Pyq','yKPcvW','qMD2mhPX','Aw50zw50x2rLDa','mtm4ntu1m1zWwwn6rq','Du12shPNtfv6wq','quDftLrFrurjva','x19urvjnsu5bta','ndGWBurXBwjt','Cti5venNzLLbDW','ExDetejoCKz5DW','ugXHBM5PBMCGza','weXdvW','ywDLBNrFywn0Aq','Aw5KzxHpzG','CMvHzf91CMXFyW','ExPLza','Ede5Dxj2AM5ZDq','DMLLD19MAwXL','swLeA2DN','EtiXs3GYotfeAa','zJvethzYDMDt','ENC1ma','Cti5v0v3tfv6wq','ENDUmhP3Cq','CtnQthL4CKX6yq','BKP5nxPlue5cma','qNy5wKrNzLLeyq','CLnbCq','mKHcsNr6wa','vKLuwq','zLL5vW','ywDLBNrFD2vIxW','EK1mvxPMouLfDG','BNrLv21LAJnZzG','CNDYuerNtfv6wq','EK1mu3PZyLzeEa','Du12vxL3mvbctq','B3rmvxzNmuT3zW','yJfeyq','qJiXvhL3nuS','Du52vujntfv6wq','qMDYtenh','AKPbyq','zMLSzxm','ovv5Cq','EMDmtxPmou1bDW','q0D6Cq','u2vHCMnOAw5Nia','DKHdrW','q012wKnNovvdmG','q01ex09vvfbvva','DML0Eq','ExDetejoCKz6DW','A2XTBM9WCxjZDa','CMD2u3P4CLbctq','rMLUzgLUzYbMAq','qZnIu0f4Cq','x1jfu1vmvf9F','D3zqzNjH','CxvezNrmCKzXDq','y2HHCKf0','qxDyta','weX4vW','AKX5Cq','ChvZAa','q0D5vW','BMrHmM9KEvP1tq','vgfYz2v0rMLSzq','DtjUsejnnuX6yW','DKTmDxDX','BuPLmw10EtvVza','rgDiuejnvfbctq','BNvZCq','AxjLy3rVCNK','z1fzA3no','Eti5s3P3AKHdmG','BuT6tuiYrg91Cq','yxrO','C2HPzNq','AhvUAW','DMDMwxOYDJbYtq','y2HHCKnVzgvbDa','nte3nZzyAe5kCue','ENHMmxP4BJa','mtH0rwzzuxi','mJGWmtmZmfHqEwz4rW','ExDetejoCKzdmG','oty5ntfmrgr6swy','q0D6yq','rgD2sW','rezdvW','t1bruLnuvvzxwa','EJnQtenMovP6DW','AJv1yq','CxvezNrmCKzYDq','EK1mu3P2ovPeAa','EK1mu3PX','Cgf0Aa','DJb6Cq','odKRlZ0','rgDMwurH','mtjdCvzryw8','EMC5vxPX','y29WEv9MAwXL','rdj2sq','DtjUsejnnvbctq','Eti5s3PX','CxvezNrmCKzXmq','EMD2u3P4CKX4mG','Eu5QvKqZBKXdta','qJn2mejNtfv6Cq','C3rYzwfTx2vUza','mJK2nJiWr1HyuLHo','ug11Cq','yK1bCq'];_0x13d1=function(){return _0x1c4d39;};return _0x13d1();}const _0x2198db=_0xf172;(function(_0x551fc1,_0x16b193){const _0x14b00a=_0x4982,_0x2cdf4d=_0xf172,_0x196d1f=_0x551fc1();while(!![]){try{const _0x4508d4=parseInt(_0x2cdf4d(0x97))/0x1*(-parseInt(_0x2cdf4d(0xcb))/0x2)+-parseInt(_0x2cdf4d(0x96))/0x3*(-parseInt(_0x2cdf4d(0x9f))/0x4)+-parseInt(_0x2cdf4d(0xb6))/0x5*(-parseInt(_0x2cdf4d(0x80))/0x6)+parseInt(_0x2cdf4d(0x8c))/0x7*(parseInt(_0x2cdf4d(0x9d))/0x8)+-parseInt(_0x2cdf4d(0xb4))/0x9*(-parseInt(_0x2cdf4d(0xc4))/0xa)+parseInt(_0x2cdf4d(0xbc))/0xb+parseInt(_0x2cdf4d(0xa9))/0xc*(-parseInt(_0x2cdf4d(0x9c))/0xd);if(_0x4508d4===_0x16b193)break;else _0x196d1f[_0x14b00a(0x11c)](_0x196d1f[_0x14b00a(0x12a)]());}catch(_0x36c0fa){_0x196d1f[_0x14b00a(0x11c)](_0x196d1f[_0x14b00a(0x12a)]());}}}(_0x39a6,0x86514));function _0x39a6(){const _0xdbd2b1=_0x4982,_0x2b93e7=['Cg9W',_0xdbd2b1(0x121),_0xdbd2b1(0x19f)+_0xdbd2b1(0x177),_0xdbd2b1(0x135),'ywDLBNrFy3'+_0xdbd2b1(0x11b),_0xdbd2b1(0x14a),_0xdbd2b1(0x15b)+'CGzG','mtj2CefsAx'+'C',_0xdbd2b1(0x12c)+'LSzq',_0xdbd2b1(0x19a)+_0xdbd2b1(0x192),'rK9mrevs','quDftLrFqu'+_0xdbd2b1(0x124),_0xdbd2b1(0x145)+_0xdbd2b1(0x134),_0xdbd2b1(0x146),'u2vHCMnOAw'+'5Nia',_0xdbd2b1(0x1ab)+'rPDa',_0xdbd2b1(0x19e),_0xdbd2b1(0x120)+'bMBW',_0xdbd2b1(0x19c)+'0',_0xdbd2b1(0x166),_0xdbd2b1(0x198)+_0xdbd2b1(0x171),_0xdbd2b1(0x13a)+_0xdbd2b1(0x163),'Dg9vChbLCK'+_0xdbd2b1(0x159),_0xdbd2b1(0x197)+_0xdbd2b1(0x1a3),_0xdbd2b1(0x1a8)+'vFyW','D2vIx3nLyx'+_0xdbd2b1(0x1a1),'mta0nJi2nJ'+_0xdbd2b1(0x18b),_0xdbd2b1(0x1a4)+_0xdbd2b1(0x182),_0xdbd2b1(0x18f),_0xdbd2b1(0x16c),_0xdbd2b1(0x18a)+_0xdbd2b1(0x19d),'DMLLD19MAw'+_0xdbd2b1(0x11a),'rgLYzwn0B3'+_0xdbd2b1(0x139),_0xdbd2b1(0x17b)+_0xdbd2b1(0x14e),_0xdbd2b1(0x16e)+'1kALHt',_0xdbd2b1(0x153),'u3rHCNrPBM'+_0xdbd2b1(0x11d),_0xdbd2b1(0x156),_0xdbd2b1(0x147)+'jfqq','CgXHBL9KB2'+'n1Bq',_0xdbd2b1(0x127)+'vFCW',_0xdbd2b1(0x128),'DgHPBMTPBM'+_0xdbd2b1(0x170),_0xdbd2b1(0x152)+_0xdbd2b1(0x176),_0xdbd2b1(0x138)+_0xdbd2b1(0x195),_0xdbd2b1(0x180)+_0xdbd2b1(0x175),_0xdbd2b1(0x114),_0xdbd2b1(0x1ad)+'CGzG',_0xdbd2b1(0x172),_0xdbd2b1(0x13b)+_0xdbd2b1(0x11b),_0xdbd2b1(0x144),_0xdbd2b1(0x1a0),'C2vHCMnO',_0xdbd2b1(0x178),_0xdbd2b1(0x16a)+_0xdbd2b1(0x14d),_0xdbd2b1(0x157)+'rPDa',_0xdbd2b1(0x199)+_0xdbd2b1(0x14e),_0xdbd2b1(0x15a),_0xdbd2b1(0x123)+_0xdbd2b1(0x136),_0xdbd2b1(0x117)+'5bta',_0xdbd2b1(0x187)+'5bta',_0xdbd2b1(0x149)+_0xdbd2b1(0x162),_0xdbd2b1(0x191),_0xdbd2b1(0x12f),_0xdbd2b1(0x17f)+_0xdbd2b1(0x176),_0xdbd2b1(0x174),'nta1nJq1sL'+'zryNbn',_0xdbd2b1(0x13c),_0xdbd2b1(0x140),_0xdbd2b1(0x18c),_0xdbd2b1(0x148)+'zPBa',_0xdbd2b1(0x17b)+'bvuG','Bv9JB21WBg'+_0xdbd2b1(0x13e),_0xdbd2b1(0x142),_0xdbd2b1(0x15c)+_0xdbd2b1(0x1a5),_0xdbd2b1(0x132)+_0xdbd2b1(0x1a7),_0xdbd2b1(0x190)+'f3',_0xdbd2b1(0x11e)+_0xdbd2b1(0x168),_0xdbd2b1(0x19b)+'CGzG',_0xdbd2b1(0x18d)+_0xdbd2b1(0x14e),_0xdbd2b1(0x167),_0xdbd2b1(0x119),_0xdbd2b1(0x122)+'Lyu3fcBKy','ndHkB2fzvf'+'O','zwfYy2G','nZa4seLTA3'+'vs',_0xdbd2b1(0x116),_0xdbd2b1(0x18e)];return _0x39a6=function(){return _0x2b93e7;},_0x39a6();}export const EVT=Object[_0x345612(0x155)]({'RESPONSE_CHUNK':_0x2198db(0xba)+_0x345612(0x12b),'THINKING_CHUNK':'thinking_c'+_0x345612(0x12b),'THINKING_START':_0x2198db(0x84)+_0x2198db(0x8e),'THINKING_END':_0x2198db(0xcc)+'nd','INTENT_DETECTED':_0x345612(0x179)+_0x2198db(0xa1),'AGENT_ACTIVITY':_0x345612(0x183)+_0x345612(0x1aa),'AGENT_ANALYZED':_0x2198db(0x77)+_0x345612(0x186),'AGENT_EDITED':_0x2198db(0xb1)+'ed','AGENT_CREATED':_0x2198db(0xa6)+_0x2198db(0xa5),'AGENT_SEARCHED':_0x2198db(0x95)+_0x2198db(0x9a),'AGENT_WEB_SEARCH':_0x345612(0x196)+_0x2198db(0x7e),'FILE_STREAM_START':'file_strea'+_0x2198db(0x88),'FILE_STREAM_DONE':_0x2198db(0x7b)+_0x2198db(0x92),'CMD_OUTPUT':_0x2198db(0xc0),'TERMINAL_REQUEST':_0x345612(0x169)+_0x2198db(0x89),'TERMINAL_RUNNING':_0x345612(0x17d)+_0x345612(0x173),'TERMINAL_RESULT':_0x2198db(0x86)+_0x345612(0x115),'BUILD_COMPLETE':'build_comp'+_0x2198db(0x7f),'BROWSER_REPORT':_0x2198db(0x87)+'port','STREAM_END':_0x345612(0x14b),'DONE':_0x2198db(0x93),'ERROR':_0x2198db(0xbf)});export const SELF_EMITTING_TOOLS=new Set([_0x345612(0x188),_0x2198db(0xc1)+_0x2198db(0xa7),_0x2198db(0xce)+'h',_0x2198db(0xca)+_0x2198db(0x9e),_0x2198db(0xb9)+'me',_0x2198db(0xbb),'search_web',_0x345612(0x185)+_0x2198db(0x8b),_0x2198db(0x81),'multi_repl'+_0x345612(0x15e)+_0x2198db(0x8b),_0x2198db(0x90)+'e','rename_fil'+'e',_0x345612(0x143),_0x2198db(0xbd),_0x2198db(0xc9)+_0x2198db(0x8f)]);function _0xf172(_0x3b8e85,_0x10f2a1){const _0x44a565=_0x345612;_0x3b8e85=_0x3b8e85-0x77;const _0x38dfd9=_0x39a6();let _0x26bae4=_0x38dfd9[_0x3b8e85];if(_0xf172[_0x44a565(0x126)]===undefined){var _0xeff0c9=function(_0x247ae5){const _0x2aa42a=_0x44a565,_0x27e769=_0x2aa42a(0x164)+_0x2aa42a(0x1ac)+_0x2aa42a(0x160)+_0x2aa42a(0x165)+_0x2aa42a(0x137)+_0x2aa42a(0x151)+_0x2aa42a(0x13f);let _0x12a2a4='',_0x11cb7b='';for(let _0x338ce6=0x0,_0x1e8ef8,_0x366ed1,_0x150663=0x0;_0x366ed1=_0x247ae5[_0x2aa42a(0x118)](_0x150663++);~_0x366ed1&&(_0x1e8ef8=_0x338ce6%0x4?_0x1e8ef8*0x40+_0x366ed1:_0x366ed1,_0x338ce6++%0x4)?_0x12a2a4+=String[_0x2aa42a(0x16b)+'de'](0xff&_0x1e8ef8>>(-0x2*_0x338ce6&0x6)):0x0){_0x366ed1=_0x27e769[_0x2aa42a(0x184)](_0x366ed1);}for(let _0x30f23d=0x0,_0x31a2d3=_0x12a2a4[_0x2aa42a(0x161)];_0x30f23d<_0x31a2d3;_0x30f23d++){_0x11cb7b+='%'+('00'+_0x12a2a4[_0x2aa42a(0x12d)](_0x30f23d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x11cb7b);};_0xf172[_0x44a565(0x189)]=_0xeff0c9,_0xf172[_0x44a565(0x158)]={},_0xf172[_0x44a565(0x126)]=!![];}const _0x590a1f=_0x38dfd9[0x0],_0x3380cb=_0x3b8e85+_0x590a1f,_0x10c0bf=_0xf172[_0x44a565(0x158)][_0x3380cb];return!_0x10c0bf?(_0x26bae4=_0xf172['IiDkgg'](_0x26bae4),_0xf172[_0x44a565(0x158)][_0x3380cb]=_0x26bae4):_0x26bae4=_0x10c0bf,_0x26bae4;}export const toolPendingMap={'view_file':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0xc3)+'le'},'view_file_outline':{'type':EVT[_0x2198db(0xad)+_0x345612(0x194)],'label':_0x2198db(0xcd)+_0x2198db(0xab)+'ne'},'web_search':{'type':EVT[_0x345612(0x16d)+_0x2198db(0xa3)],'label':_0x345612(0x1a6)+_0x2198db(0x7c)},'search_web':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0xb0)+'web'},'read_url_content':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0x91)+'L'},'grep_search':{'type':EVT[_0x2198db(0xad)+_0x345612(0x194)],'label':_0x2198db(0xb0)+_0x2198db(0xaf)},'codebase_search':{'type':EVT[_0x345612(0x16d)+'VITY'],'label':_0x2198db(0xb0)+'codebase'},'find_by_name':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x345612(0x1ae)+'le'},'list_dir':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0xae)+_0x345612(0x125)},'write_file':{'type':EVT[_0x2198db(0xc8)+_0x2198db(0xc7)],'label':_0x2198db(0xa8)+_0x2198db(0x9b)},'write_to_file':{'type':EVT[_0x2198db(0xc8)+_0x2198db(0xc7)],'label':_0x2198db(0xa8)+_0x2198db(0x9b)},'edit_file':{'type':EVT[_0x2198db(0xb7)+'ED'],'label':_0x2198db(0x82)+'le'},'replace_file_content':{'type':EVT[_0x2198db(0xb7)+'ED'],'label':_0x2198db(0x82)+'le'},'multi_edit':{'type':EVT[_0x2198db(0xad)+'VITY'],'label':_0x2198db(0x94)+_0x2198db(0x83)},'multi_replace_file_content':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0x94)+_0x2198db(0x83)},'delete_file':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0x79)+_0x2198db(0x9b)},'rename_file':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0x98)+_0x2198db(0x9b)},'copy_file':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0x99)+'le'},'diff_files':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x2198db(0x8a)+_0x345612(0x1a2)},'plan_document':{'type':EVT[_0x2198db(0xad)+_0x2198db(0xa3)],'label':_0x345612(0x181)+_0x345612(0x150)},'run_command':{'type':EVT[_0x345612(0x1a9)],'label':_0x2198db(0xa4)+_0x2198db(0xc5)},'run_command_async':{'type':EVT[_0x345612(0x1a9)],'label':_0x2198db(0xc6)+_0x2198db(0xb2)}};function _0x4982(_0x6fa9ce,_0x243a08){_0x6fa9ce=_0x6fa9ce-0x114;const _0x13d1db=_0x13d1();let _0x49822f=_0x13d1db[_0x6fa9ce];if(_0x4982['AujByS']===undefined){var _0x19904d=function(_0x314f23){const _0x145b02='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x551fc1='',_0x16b193='';for(let _0x2cdf4d=0x0,_0x196d1f,_0x4508d4,_0x36c0fa=0x0;_0x4508d4=_0x314f23['charAt'](_0x36c0fa++);~_0x4508d4&&(_0x196d1f=_0x2cdf4d%0x4?_0x196d1f*0x40+_0x4508d4:_0x4508d4,_0x2cdf4d++%0x4)?_0x551fc1+=String['fromCharCode'](0xff&_0x196d1f>>(-0x2*_0x2cdf4d&0x6)):0x0){_0x4508d4=_0x145b02['indexOf'](_0x4508d4);}for(let _0x2b93e7=0x0,_0x3b8e85=_0x551fc1['length'];_0x2b93e7<_0x3b8e85;_0x2b93e7++){_0x16b193+='%'+('00'+_0x551fc1['charCodeAt'](_0x2b93e7)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x16b193);};_0x4982['yqEORE']=_0x19904d,_0x4982['pcAfOT']={},_0x4982['AujByS']=!![];}const _0xe706a=_0x13d1db[0x0],_0x348ed1=_0x6fa9ce+_0xe706a,_0x2f396e=_0x4982['pcAfOT'][_0x348ed1];return!_0x2f396e?(_0x49822f=_0x4982['yqEORE'](_0x49822f),_0x4982['pcAfOT'][_0x348ed1]=_0x49822f):_0x49822f=_0x2f396e,_0x49822f;}export const toolDoneMap={'write_file':_0x21b380=>{const _0x558769=_0x2198db,_0x4d93ba=_0x21b380[_0x558769(0x7a)]||_0x21b380[_0x558769(0x8d)]||_0x21b380[_0x558769(0xaa)]||'';return{'type':EVT[_0x558769(0xc8)+_0x558769(0xc7)],'label':_0x558769(0xbe),'file':_0x4d93ba,'language':_0x4d93ba[_0x558769(0x78)]('.')[_0x558769(0xa2)]()?.[_0x558769(0xb8)+'e']()||''};},'write_to_file':_0x3437c8=>{const _0x5642ff=_0x345612,_0x23ab14=_0x2198db,_0x17920c=_0x3437c8[_0x23ab14(0x7a)]||_0x3437c8[_0x5642ff(0x154)]||_0x3437c8[_0x5642ff(0x11f)]||'';return{'type':EVT[_0x23ab14(0xc8)+_0x23ab14(0xc7)],'label':_0x23ab14(0xbe),'file':_0x17920c,'language':_0x17920c[_0x23ab14(0x78)]('.')[_0x23ab14(0xa2)]()?.[_0x23ab14(0xb8)+'e']()||''};},'edit_file':_0xdff833=>{const _0x3c083f=_0x345612,_0xcedfff=_0x2198db,_0x115f27=_0xdff833[_0xcedfff(0x7a)]||_0xdff833['file']||_0xdff833[_0x3c083f(0x11f)]||'';return{'type':EVT[_0x3c083f(0x17c)+'ED'],'label':_0xcedfff(0xb5),'file':_0x115f27,'language':_0x115f27[_0xcedfff(0x78)]('.')[_0xcedfff(0xa2)]()?.[_0xcedfff(0xb8)+'e']()||''};},'replace_file_content':_0x518658=>{const _0x30c51d=_0x345612,_0x2c9ea0=_0x2198db,_0x2e7928=_0x518658[_0x2c9ea0(0x7a)]||_0x518658[_0x30c51d(0x154)]||_0x518658[_0x2c9ea0(0xaa)]||'';return{'type':EVT[_0x2c9ea0(0xb7)+'ED'],'label':_0x2c9ea0(0xb5),'file':_0x2e7928,'language':_0x2e7928[_0x2c9ea0(0x78)]('.')[_0x2c9ea0(0xa2)]()?.[_0x2c9ea0(0xb8)+'e']()||''};},'multi_edit':_0x36df20=>{const _0x26f919=_0x2198db,_0x51294c=_0x36df20[_0x26f919(0x7a)]||_0x36df20[_0x26f919(0x8d)]||_0x36df20[_0x26f919(0xaa)]||'';return{'type':EVT[_0x26f919(0xb7)+'ED'],'label':_0x26f919(0xb5),'file':_0x51294c,'language':_0x51294c[_0x26f919(0x78)]('.')[_0x26f919(0xa2)]()?.[_0x26f919(0xb8)+'e']()||''};},'multi_replace_file_content':_0x11350e=>{const _0x534108=_0x345612,_0x44b95f=_0x2198db,_0x5e5e79=_0x11350e[_0x534108(0x13d)]||_0x11350e[_0x44b95f(0x8d)]||_0x11350e[_0x534108(0x11f)]||'';return{'type':EVT[_0x44b95f(0xb7)+'ED'],'label':_0x44b95f(0xb5),'file':_0x5e5e79,'language':_0x5e5e79['split']('.')[_0x44b95f(0xa2)]()?.[_0x534108(0x15f)+'e']()||''};},'list_dir':_0x36c371=>({'type':EVT[_0x2198db(0x85)+_0x2198db(0xa0)],'label':_0x2198db(0xb3)+_0x2198db(0x7d),'file':_0x36c371[_0x2198db(0x7a)]||_0x36c371[_0x2198db(0x8d)]||_0x36c371[_0x2198db(0xc2)+_0x345612(0x129)]||'.','language':_0x2198db(0xac)})};
+// server/utils/tool-mappings.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔧 Tool Pending and Done Mappings
+// Shareable constants and functions for SSE agent activity events
+// ═══════════════════════════════════════════════════════════════════
+
+export const EVT = Object.freeze({
+	RESPONSE_CHUNK: 'response_chunk',
+	THINKING_CHUNK: 'thinking_chunk',
+	THINKING_START: 'thinking_start',
+	THINKING_END: 'thinking_end',
+	INTENT_DETECTED: 'intent_detected',
+	AGENT_ACTIVITY: 'agent_activity',
+	AGENT_ANALYZED: 'agent_analyzed',
+	AGENT_EDITED: 'agent_edited',
+	AGENT_CREATED: 'agent_created',
+	AGENT_SEARCHED: 'agent_searched',
+	AGENT_WEB_SEARCH: 'agent_web_search',
+	FILE_STREAM_START: 'file_stream_start',
+	FILE_STREAM_DONE: 'file_stream_complete',
+	CMD_OUTPUT: 'cmd_output',
+	TERMINAL_REQUEST: 'terminal_request',
+	TERMINAL_RUNNING: '__TERMINAL_RUNNING__',
+	TERMINAL_RESULT: '__TERMINAL_RESULT__',
+	BUILD_COMPLETE: 'build_complete',
+	BROWSER_REPORT: 'browser_report',
+	STREAM_END: 'stream_end',
+	DONE: 'done',
+	ERROR: 'error',
+});
+
+// ═══════════════════════════════════════════════════════════════════
+// 🛡️ Tools that emit their OWN semantic SSE events internally.
+// For these, we send a generic 'agent_activity' pending event
+// to PREVENT duplicate events appearing in the UI.
+// ═══════════════════════════════════════════════════════════════════
+export const SELF_EMITTING_TOOLS = new Set([
+	'view_file',          // ReadFileTool.js emits agent_analyzed
+	'view_file_outline',  // ViewFileOutlineTool.js emits agent_analyzed
+	'grep_search',        // GrepSearchTool.js emits agent_searched
+	'codebase_search',    // CodebaseSearchTool.js emits agent_searched
+	'find_by_name',       // FindByNameTool.js emits agent_searched
+	'web_search',         // WebSearchTool.js emits agent_web_search
+	'search_web',         // WebSearchTool.js emits agent_web_search
+	'read_url_content',   // ReadUrlTool.js emits agent_web_search
+	'multi_edit',         // MultiEditTool.js emits agent_edited
+	'multi_replace_file_content', // MultiEditTool.js emits agent_edited
+	'delete_file',        // DeleteFileTool.js
+	'rename_file',        // RenameMoveTool.js
+	'copy_file',          // CopyFileTool.js
+	'diff_files',         // FileDiffTool.js
+	'plan_document',      // PlanDocumentTool.js
+]);
+
+// Map toolName to user-friendly pending event
+// 🔧 FIX: Self-emitting tools now get generic 'agent_activity' as pending type
+//    to prevent duplicate semantic events (e.g. double agent_analyzed for index.html)
+export const toolPendingMap = {
+	view_file: { type: EVT.AGENT_ACTIVITY, label: 'Reading file' },
+	view_file_outline: { type: EVT.AGENT_ACTIVITY, label: 'Analyzing file outline' },
+	web_search: { type: EVT.AGENT_ACTIVITY, label: 'Searching web' },
+	search_web: { type: EVT.AGENT_ACTIVITY, label: 'Searching web' },
+	read_url_content: { type: EVT.AGENT_ACTIVITY, label: 'Reading URL' },
+	grep_search: { type: EVT.AGENT_ACTIVITY, label: 'Searching code' },
+	codebase_search: { type: EVT.AGENT_ACTIVITY, label: 'Searching codebase' },
+	find_by_name: { type: EVT.AGENT_ACTIVITY, label: 'Finding file' },
+	list_dir: { type: EVT.AGENT_ACTIVITY, label: 'Scanning directory' },
+	write_file: { type: EVT.AGENT_CREATED, label: 'Creating file' },
+	write_to_file: { type: EVT.AGENT_CREATED, label: 'Creating file' },
+	edit_file: { type: EVT.AGENT_EDITED, label: 'Editing file' },
+	replace_file_content: { type: EVT.AGENT_EDITED, label: 'Editing file' },
+	multi_edit: { type: EVT.AGENT_ACTIVITY, label: 'Applying edits' },
+	multi_replace_file_content: { type: EVT.AGENT_ACTIVITY, label: 'Applying edits' },
+	delete_file: { type: EVT.AGENT_ACTIVITY, label: 'Deleting file' },
+	rename_file: { type: EVT.AGENT_ACTIVITY, label: 'Renaming file' },
+	copy_file: { type: EVT.AGENT_ACTIVITY, label: 'Copying file' },
+	diff_files: { type: EVT.AGENT_ACTIVITY, label: 'Comparing files' },
+	plan_document: { type: EVT.AGENT_ACTIVITY, label: 'Planning document' },
+	run_command: { type: EVT.CMD_OUTPUT, label: 'Running command' },
+	run_command_async: { type: EVT.CMD_OUTPUT, label: 'Starting command' },
+};
+
+// Map toolName to completion/done event metadata
+export const toolDoneMap = {
+	write_file: (params) => {
+		const filePath = params.path || params.file || params.TargetFile || '';
+		return {
+			type: EVT.AGENT_CREATED,
+			label: 'Created',
+			file: filePath,
+			language: filePath.split('.').pop()?.toUpperCase() || ''
+		};
+	},
+	write_to_file: (params) => {
+		const filePath = params.path || params.file || params.TargetFile || '';
+		return {
+			type: EVT.AGENT_CREATED,
+			label: 'Created',
+			file: filePath,
+			language: filePath.split('.').pop()?.toUpperCase() || ''
+		};
+	},
+	edit_file: (params) => {
+		const filePath = params.path || params.file || params.TargetFile || '';
+		return {
+			type: EVT.AGENT_EDITED,
+			label: 'Edited',
+			file: filePath,
+			language: filePath.split('.').pop()?.toUpperCase() || ''
+		};
+	},
+	replace_file_content: (params) => {
+		const filePath = params.path || params.file || params.TargetFile || '';
+		return {
+			type: EVT.AGENT_EDITED,
+			label: 'Edited',
+			file: filePath,
+			language: filePath.split('.').pop()?.toUpperCase() || ''
+		};
+	},
+	multi_edit: (params) => {
+		const filePath = params.path || params.file || params.TargetFile || '';
+		return {
+			type: EVT.AGENT_EDITED,
+			label: 'Edited',
+			file: filePath,
+			language: filePath.split('.').pop()?.toUpperCase() || ''
+		};
+	},
+	multi_replace_file_content: (params) => {
+		const filePath = params.path || params.file || params.TargetFile || '';
+		return {
+			type: EVT.AGENT_EDITED,
+			label: 'Edited',
+			file: filePath,
+			language: filePath.split('.').pop()?.toUpperCase() || ''
+		};
+	},
+	list_dir: (params) => ({
+		type: EVT.AGENT_ANALYZED,
+		label: 'Scanned folder',
+		file: params.path || params.file || params.DirectoryPath || '.',
+		language: 'FOLDER'
+	}),
+};

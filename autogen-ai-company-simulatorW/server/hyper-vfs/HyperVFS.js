@@ -1,1 +1,304 @@
-const _0x6b7166=_0x5211;(function(_0x47c223,_0x521805){const _0x2ccaf5=_0x5211,_0x41338b=_0x47c223();while(!![]){try{const _0xc1f760=parseInt(_0x2ccaf5(0x125))/0x1*(parseInt(_0x2ccaf5(0xe5))/0x2)+-parseInt(_0x2ccaf5(0xcf))/0x3*(-parseInt(_0x2ccaf5(0xcd))/0x4)+parseInt(_0x2ccaf5(0xeb))/0x5+parseInt(_0x2ccaf5(0xd7))/0x6*(parseInt(_0x2ccaf5(0x10a))/0x7)+-parseInt(_0x2ccaf5(0x117))/0x8+-parseInt(_0x2ccaf5(0xea))/0x9*(parseInt(_0x2ccaf5(0xfb))/0xa)+-parseInt(_0x2ccaf5(0x102))/0xb;if(_0xc1f760===_0x521805)break;else _0x41338b['push'](_0x41338b['shift']());}catch(_0x343798){_0x41338b['push'](_0x41338b['shift']());}}}(_0x5377,0x7eee1));const _0x50e026=_0x2dd7;(function(_0x3d5b33,_0x69cfc){const _0x16ad7d=_0x5211,_0x40cee5=_0x2dd7,_0x1793eb=_0x3d5b33();while(!![]){try{const _0x3f703d=parseInt(_0x40cee5(0x1dd))/0x1*(parseInt(_0x40cee5(0x1e2))/0x2)+parseInt(_0x40cee5(0x1ab))/0x3+-parseInt(_0x40cee5(0x1b0))/0x4*(parseInt(_0x40cee5(0x1a9))/0x5)+parseInt(_0x40cee5(0x1e7))/0x6*(parseInt(_0x40cee5(0x1d2))/0x7)+-parseInt(_0x40cee5(0x1df))/0x8*(parseInt(_0x40cee5(0x1ac))/0x9)+-parseInt(_0x40cee5(0x1d6))/0xa*(-parseInt(_0x40cee5(0x1e8))/0xb)+-parseInt(_0x40cee5(0x1d5))/0xc*(-parseInt(_0x40cee5(0x1c3))/0xd);if(_0x3f703d===_0x69cfc)break;else _0x1793eb[_0x16ad7d(0x118)](_0x1793eb[_0x16ad7d(0xe1)]());}catch(_0x14799c){_0x1793eb[_0x16ad7d(0x118)](_0x1793eb['shift']());}}}(_0x110a,0xd75d4));import _0x2db508 from'path';import _0x3f598e from'fs-extra';function _0x5377(){const _0x215c55=['CMP1rW','nZu2nJa1nKTQvfLbCG','ChvZAa','rgC5wuvX','tg10rW','t1bruLnuvvzxwa','qxC1uerNteHczW','Dhu5D3jX','sfbdvW','BMD6z0C','EJj2mhjntfn6DG','CuDeAgPm','vM1dD3fQ','z2v0u3rHDhm','CMzZtw5kqNe','mtrZAM9oBxO','z2v0sw5KzxHLCG','BvPLmw5Lrhj3DG','C3LZDgvT','Dg9YEq','qZjmnNPX','w0H5CgvYvKztxq','EK1mu3P1CKXczW','seXdrW','q012tunnDLPbyq','Dxz3EhL6qujdra','rgDmmKf4CJu','Dg9tDhjPBMC','z2v0qwn0AxzLta','Aw9RrePJyMrdtq','ENr4Cq','ENHQwuiZAtzPyq','odKRlZ0','BMrdwxvnCK5dzq','zgvSzxrLu2fMzq','BwvZC2fNzq','tfL6Cq','mvb5vW','q005ww9jyq','lI9Zzxj2zxiVBW','ENCXuerH','qND2wKmYzK56Cq','BvPXnhOZEMD3ta','BMDMAhDnAKf3yq','CJb6Cq','CMv2Bxj2CMy','qJjUuKnx','EK1mu3P1mvzetq','y2HHCKf0','q012wKiYwdj6Cq','ALjfCq','EJj2mhjoDLnczG','EJj2ma','EtnQthL4CKXYzW','DKHez3vh','Aw5PDgLHBgL6zq','nejWA29Oua','DMP5DKrq','mZi2nZG3s0PmvLHN','zxjYB3i','weXez3vh','rhHIs3L4CKX0tq','qZj2sennBK9Ytq','CtfQzNf2CMz4ma','qwDMwG','EJj2mhn3nuT6Ea','mJq5ndu2vuzZrLrd','Aw9RrePJyNr6DW','wvOWmtiZndu2nW','Aw5KzxHpzG','zgvSzxrLrMLSzq','wfz5vW','tfn6Cq','BgvUz3rO','iokDJcbszwfKigvY','yKHeyq','C2HPzNq','BvPHnw1MzKLYDq','Bg9N','ENHQwuiZAq','nJm4ntbps29krum','Eu1MwNP2yKHezW','iokDJcbxCML0zsbL','yxb6zhHs','qZnmwKrNDLq','oxnHBKznDG','nte5otaXnuXTCuDxrq','DZbinunNDLL2sW','z2v0rMLSzuHPCW','ALnoCgr4','Aw9RrePJyM5cmW','BNrezxy2DeC','DuT2yNjH','yNvPBgruCMvL','z2v0qwDLBNriAq','CM9YoIa','ALL5Cq','q012shPLELbczW','ruzhseLks0XntG','qMD2vxOZCK8','BxrYAxznovn1Aa','BuPLnw1KBvPfzW','mZi5mtmWt0P3s1PQ','DhjLzq','nvbez0XiqMe','DJfQANzLDq','ywjJzgvMz2HPAG','Bw92zuzPBgu','qZnYvKnosW','mteXmJK1nJLRCxf0ueS','Aw9RrePJyMv6DW','q05QvKnkt0C','q012shPMBKH6tq','Aw9RrePJyMH6Ea','EJj2mhf3BJbbEa','EtjithKYvfPeDW','AxbJrK1pyuDZDW','mtu0sxPju1vU','ovrbCq','EJj2mhf3reXctG','CMj5vW','EKX0yq','rhHYv0r4CLO','BvP1v25AtdrbsW','ENnItenoALzdsG','qNC5mNP1zJbcmG','sgzcD0rU','BuP1mM1LvhvZzW','yMfZzvbHDgG'];_0x5377=function(){return _0x215c55;};return _0x5377();}function _0x2dd7(_0x5eec58,_0xb8f72d){const _0x34ac43=_0x5211;_0x5eec58=_0x5eec58-0x1a6;const _0x87aa04=_0x110a();let _0x21157c=_0x87aa04[_0x5eec58];if(_0x2dd7[_0x34ac43(0xe8)]===undefined){var _0x40b75d=function(_0x1c33ac){const _0x31fb52=_0x34ac43,_0x14e9fc=_0x31fb52(0xff)+'klmnopqrst'+_0x31fb52(0x12f)+_0x31fb52(0xf7)+_0x31fb52(0x11b)+_0x31fb52(0xd9)+_0x31fb52(0x136);let _0x2bec92='',_0x3b3ea7='';for(let _0x150486=0x0,_0x2216a1,_0x145fab,_0x3f5c0e=0x0;_0x145fab=_0x1c33ac[_0x31fb52(0xc5)](_0x3f5c0e++);~_0x145fab&&(_0x2216a1=_0x150486%0x4?_0x2216a1*0x40+_0x145fab:_0x145fab,_0x150486++%0x4)?_0x2bec92+=String['fromCharCo'+'de'](0xff&_0x2216a1>>(-0x2*_0x150486&0x6)):0x0){_0x145fab=_0x14e9fc[_0x31fb52(0xda)](_0x145fab);}for(let _0x3a14a9=0x0,_0x4bf978=_0x2bec92[_0x31fb52(0xde)];_0x3a14a9<_0x4bf978;_0x3a14a9++){_0x3b3ea7+='%'+('00'+_0x2bec92['charCodeAt'](_0x3a14a9)[_0x31fb52(0x131)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3b3ea7);};_0x2dd7[_0x34ac43(0xee)]=_0x40b75d,_0x2dd7[_0x34ac43(0x122)]={},_0x2dd7[_0x34ac43(0xe8)]=!![];}const _0x1d4da3=_0x87aa04[0x0],_0x1dc92f=_0x5eec58+_0x1d4da3,_0xb3c914=_0x2dd7[_0x34ac43(0x122)][_0x1dc92f];return!_0xb3c914?(_0x21157c=_0x2dd7[_0x34ac43(0xee)](_0x21157c),_0x2dd7[_0x34ac43(0x122)][_0x1dc92f]=_0x21157c):_0x21157c=_0xb3c914,_0x21157c;}import{EventEmitter}from'events';import _0x3bb3f0 from'./core/LockManager.js';function _0x5211(_0x59b80e,_0x8b1357){_0x59b80e=_0x59b80e-0xb6;const _0x5377c5=_0x5377();let _0x521171=_0x5377c5[_0x59b80e];if(_0x5211['ubjfxY']===undefined){var _0x2780ce=function(_0xb9dad4){const _0x5b756c='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x2db508='',_0x3f598e='';for(let _0x3bb3f0=0x0,_0x45697f,_0x3854b4,_0x3d5b33=0x0;_0x3854b4=_0xb9dad4['charAt'](_0x3d5b33++);~_0x3854b4&&(_0x45697f=_0x3bb3f0%0x4?_0x45697f*0x40+_0x3854b4:_0x3854b4,_0x3bb3f0++%0x4)?_0x2db508+=String['fromCharCode'](0xff&_0x45697f>>(-0x2*_0x3bb3f0&0x6)):0x0){_0x3854b4=_0x5b756c['indexOf'](_0x3854b4);}for(let _0x69cfc=0x0,_0x40cee5=_0x2db508['length'];_0x69cfc<_0x40cee5;_0x69cfc++){_0x3f598e+='%'+('00'+_0x2db508['charCodeAt'](_0x69cfc)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3f598e);};_0x5211['MFhQIh']=_0x2780ce,_0x5211['pDTBnl']={},_0x5211['ubjfxY']=!![];}const _0x4ff48e=_0x5377c5[0x0],_0x2c248e=_0x59b80e+_0x4ff48e,_0x4ee638=_0x5211['pDTBnl'][_0x2c248e];return!_0x4ee638?(_0x521171=_0x5211['MFhQIh'](_0x521171),_0x5211['pDTBnl'][_0x2c248e]=_0x521171):_0x521171=_0x4ee638,_0x521171;}import _0x45697f from'./core/AtomicIO.js';import _0x3854b4 from'./core/AuditLog.js';function _0x110a(){const _0x5585b8=_0x5211,_0x546f2b=[_0x5585b8(0xd6)+_0x5585b8(0x12d),_0x5585b8(0x101),_0x5585b8(0xbf)+'v1',_0x5585b8(0x114)+_0x5585b8(0xc7),_0x5585b8(0x130),_0x5585b8(0xca)+_0x5585b8(0xb9),_0x5585b8(0x103)+_0x5585b8(0xd1),_0x5585b8(0x120)+'rYzq',_0x5585b8(0xbb),_0x5585b8(0xd5),_0x5585b8(0x127)+_0x5585b8(0xf5),_0x5585b8(0xf8),_0x5585b8(0xb6)+'rZ',_0x5585b8(0xe6)+'G',_0x5585b8(0xc2),_0x5585b8(0xf9)+'u','D3jPDgvbDg'+_0x5585b8(0x10b),'D2L0AeXVy2'+'S',_0x5585b8(0x135),_0x5585b8(0xec)+_0x5585b8(0x134),_0x5585b8(0xe2)+'X3vG',_0x5585b8(0x110)+_0x5585b8(0x11f),_0x5585b8(0x11d),_0x5585b8(0xbe),_0x5585b8(0x133)+_0x5585b8(0xcb),_0x5585b8(0xc4)+'vK','CMvSzwfZzu'+_0x5585b8(0xdc),_0x5585b8(0xd2)+'9Kzq',_0x5585b8(0x12a),_0x5585b8(0xfe),_0x5585b8(0xd3)+_0x5585b8(0xdd),'Aw5KzxHLCN'+'m',_0x5585b8(0x11c)+'L6zq',_0x5585b8(0xf6)+'u','nteWndiZnw'+_0x5585b8(0xf0),_0x5585b8(0x106)+_0x5585b8(0x121),'mJi2mtm4nx'+_0x5585b8(0x124),_0x5585b8(0xfa)+_0x5585b8(0x113),'Bg9N',_0x5585b8(0xe9),_0x5585b8(0x112)+_0x5585b8(0xba),_0x5585b8(0xc0),'C2v0',_0x5585b8(0xef)+'zLigvY',_0x5585b8(0x109)+_0x5585b8(0xfd),'D3jPDgvgAw'+'XL',_0x5585b8(0xf1),_0x5585b8(0x108)+'0',_0x5585b8(0x12e),'AxPLzcbHDc'+'a',_0x5585b8(0x105)+'u',_0x5585b8(0x12c)+'v0zq',_0x5585b8(0x107)+_0x5585b8(0x10e),'C2vHCMnO',_0x5585b8(0x119),_0x5585b8(0xbd),_0x5585b8(0xc9),_0x5585b8(0xc3),_0x5585b8(0x10f),_0x5585b8(0x10c)+_0x5585b8(0x10d),'ntG4ntC1uL'+_0x5585b8(0xce),'zgLYigvYCM'+'9YoG',_0x5585b8(0xd8)+'fYy2GG',_0x5585b8(0xe4),_0x5585b8(0x111)+'OG','zMLSzvDYAx'+_0x5585b8(0xc1),_0x5585b8(0xd4)+_0x5585b8(0x116),_0x5585b8(0xc6),'AM9PBG',_0x5585b8(0x104),'z2v0rMLSzu'+_0x5585b8(0x11e),'ywnXDwLYzu'+_0x5585b8(0xdc),'y3rVCNK',_0x5585b8(0xc8)+_0x5585b8(0xe0),'zw5ZDxjLrg'+'LY','ntG5nhHxzM'+_0x5585b8(0x11a)];return _0x110a=function(){return _0x546f2b;},_0x110a();}import{FileIndexer}from'./core/FileIndexer.js';export class HyperVFS extends EventEmitter{constructor(_0x3f1da7=_0x6b7166(0xbc)+_0x50e026(0x1c1)){const _0x3c2562=_0x6b7166,_0xd02b0d=_0x50e026;super(),this[_0xd02b0d(0x1e0)]=_0x2db508[_0xd02b0d(0x1ca)](_0x3f1da7),this[_0xd02b0d(0x1a6)]=new Map(),this[_0x3c2562(0xcc)+'d']=![];}async[_0x50e026(0x1a7)](){const _0x1961dc=_0x6b7166,_0x1bab3e=_0x50e026;if(this[_0x1bab3e(0x1a7)+'d'])return;await _0x3f598e[_0x1bab3e(0x1d1)](this[_0x1bab3e(0x1e0)]),console[_0x1961dc(0xe3)](_0x1bab3e(0x1e6)+_0x1bab3e(0x1b3)+_0x1bab3e(0x1b8)+this[_0x1961dc(0x115)]),this[_0x1bab3e(0x1a7)+'d']=!![],this[_0x1bab3e(0x1be)](_0x1bab3e(0x1a7)+'d');}async[_0x50e026(0x1d3)](_0x2ab664){const _0x137c8a=_0x6b7166,_0x1e34ce=_0x50e026;if(!this[_0x1e34ce(0x1a6)][_0x1e34ce(0x1dc)](_0x2ab664)){const _0xb51f42=_0x2db508[_0x1e34ce(0x1cb)](this[_0x1e34ce(0x1e0)],_0x2ab664),_0x47af22=new FileIndexer(_0xb51f42);await _0x47af22[_0x137c8a(0xf2)](),this[_0x1e34ce(0x1a6)][_0x1e34ce(0x1b1)](_0x2ab664,_0x47af22);}return this[_0x1e34ce(0x1a6)][_0x1e34ce(0x1bf)](_0x2ab664);}[_0x50e026(0x1d0)+'h'](_0x993744,_0x46680f){const _0x7b6949=_0x50e026;return _0x2db508[_0x7b6949(0x1cb)](this[_0x7b6949(0x1e0)],_0x993744,_0x46680f);}async[_0x50e026(0x1a8)](_0x48ae57,_0x3d1ff8,_0x388b43=_0x50e026(0x1ae)){const _0x1e1e95=_0x6b7166,_0x3965f7=_0x50e026,_0x3698c4=this[_0x3965f7(0x1d0)+'h'](_0x48ae57,_0x3d1ff8);try{const _0x100115=await _0x45697f[_0x3965f7(0x1b9)](_0x3698c4);return await _0x3854b4[_0x1e1e95(0xe3)]({'action':_0x3965f7(0x1b5),'sessionId':_0x48ae57,'filepath':_0x3d1ff8,'agentId':_0x388b43,'size':_0x100115[_0x3965f7(0x1ef)]}),{'success':!![],..._0x100115};}catch(_0x37a24a){return console[_0x3965f7(0x1c6)](_0x3965f7(0x1e6)+_0x1e1e95(0xdf)+_0x3965f7(0x1db)+_0x37a24a[_0x3965f7(0x1ea)]),{'success':![],'error':_0x37a24a[_0x1e1e95(0xb8)]};}}async[_0x50e026(0x1b4)](_0x3cc229,_0x383b81,_0x4ceafc,_0x4cced2=_0x50e026(0x1ae)){const _0x44326b=_0x50e026,_0x2f0c29=this[_0x44326b(0x1d0)+'h'](_0x3cc229,_0x383b81);return await _0x3bb3f0[_0x44326b(0x1e4)](_0x383b81,_0x4cced2,async()=>{const _0x131bd0=_0x5211,_0xabd6d0=_0x44326b;try{const _0x82cc96=await _0x45697f[_0xabd6d0(0x1e3)+'c'](_0x2f0c29,_0x4ceafc);await _0x3854b4[_0xabd6d0(0x1ad)]({'action':_0xabd6d0(0x1f0),'sessionId':_0x3cc229,'filepath':_0x383b81,'agentId':_0x4cced2,'size':_0x82cc96[_0xabd6d0(0x1ef)],'checksum':_0x82cc96[_0xabd6d0(0x1b6)]});const _0x39f504=await this[_0xabd6d0(0x1d3)](_0x3cc229);return await _0x39f504[_0xabd6d0(0x1ee)](_0x383b81),this[_0xabd6d0(0x1be)](_0xabd6d0(0x1c8)+'n',{'sessionId':_0x3cc229,'filepath':_0x383b81,'agentId':_0x4cced2}),{'success':!![],..._0x82cc96};}catch(_0x7e35a5){return console[_0xabd6d0(0x1c6)](_0xabd6d0(0x1e6)+_0x131bd0(0xe7)+_0xabd6d0(0x1cc)+_0x7e35a5[_0xabd6d0(0x1ea)]),{'success':![],'error':_0x7e35a5[_0x131bd0(0xb8)]};}});}async[_0x6b7166(0xdb)](_0x496a5c,_0x18fe71,_0x539f21=_0x50e026(0x1ae)){const _0x3626b7=_0x50e026,_0xf3e296=this[_0x3626b7(0x1d0)+'h'](_0x496a5c,_0x18fe71);return await _0x3bb3f0[_0x3626b7(0x1e4)](_0x18fe71,_0x539f21,async()=>{const _0x9b6d8f=_0x5211,_0x1085b3=_0x3626b7;try{const _0x1af1af=await _0x45697f[_0x9b6d8f(0xb7)](_0xf3e296);await _0x3854b4[_0x1085b3(0x1ad)]({'action':_0x1085b3(0x1e1),'sessionId':_0x496a5c,'filepath':_0x18fe71,'agentId':_0x539f21});const _0x2c17b1=await this[_0x1085b3(0x1d3)](_0x496a5c);return await _0x2c17b1[_0x1085b3(0x1ee)](_0x18fe71),this[_0x1085b3(0x1be)](_0x1085b3(0x1ba)+'d',{'sessionId':_0x496a5c,'filepath':_0x18fe71,'agentId':_0x539f21}),_0x1af1af;}catch(_0x584561){return console[_0x1085b3(0x1c6)](_0x1085b3(0x1e6)+_0x1085b3(0x1d9)+_0x1085b3(0x1e5)+_0x584561[_0x1085b3(0x1ea)]),{'success':![],'error':_0x584561[_0x1085b3(0x1ea)]};}});}async[_0x6b7166(0x100)](_0x3acd6d,_0x37bd8d,_0x8a9e2a,_0x5991cd=_0x6b7166(0x128)){const _0x26af2d=_0x6b7166,_0x57ea8d=_0x50e026,_0x4ba212=this[_0x57ea8d(0x1d0)+'h'](_0x3acd6d,_0x37bd8d),_0x58cc59=this[_0x57ea8d(0x1d0)+'h'](_0x3acd6d,_0x8a9e2a);await _0x3bb3f0[_0x57ea8d(0x1ce)+'k'](_0x37bd8d,_0x5991cd),await _0x3bb3f0[_0x57ea8d(0x1ce)+'k'](_0x8a9e2a,_0x5991cd);try{const _0x5410b5=await _0x45697f[_0x57ea8d(0x1af)](_0x4ba212,_0x58cc59);await _0x3854b4[_0x26af2d(0xe3)]({'action':_0x57ea8d(0x1e9),'sessionId':_0x3acd6d,'filepath':_0x37bd8d,'destPath':_0x8a9e2a,'agentId':_0x5991cd});const _0x5e94f8=await this[_0x57ea8d(0x1d3)](_0x3acd6d);return await _0x5e94f8[_0x57ea8d(0x1ee)](_0x37bd8d),await _0x5e94f8[_0x57ea8d(0x1ee)](_0x8a9e2a),this[_0x57ea8d(0x1be)](_0x57ea8d(0x1ec),{'sessionId':_0x3acd6d,'sourcePath':_0x37bd8d,'destPath':_0x8a9e2a,'agentId':_0x5991cd}),_0x5410b5;}catch(_0x3445d5){return console[_0x57ea8d(0x1c6)](_0x57ea8d(0x1e6)+_0x57ea8d(0x1b2)+_0x26af2d(0xf4)+_0x3445d5[_0x57ea8d(0x1ea)]),{'success':![],'error':_0x3445d5[_0x57ea8d(0x1ea)]};}finally{_0x3bb3f0['releaseLoc'+'k'](_0x37bd8d,_0x5991cd),_0x3bb3f0[_0x57ea8d(0x1ed)+'k'](_0x8a9e2a,_0x5991cd);}}async[_0x50e026(0x1d8)+_0x50e026(0x1cf)](_0x4bebac,_0x5b3d9d,_0x57bb7c=_0x50e026(0x1ae)){const _0x5b14a0=_0x50e026,_0x594526=this[_0x5b14a0(0x1d0)+'h'](_0x4bebac,_0x5b3d9d);try{await _0x45697f[_0x5b14a0(0x1d1)](_0x594526),await _0x3854b4[_0x5b14a0(0x1ad)]({'action':_0x5b14a0(0x1c9),'sessionId':_0x4bebac,'filepath':_0x5b3d9d,'agentId':_0x57bb7c});const _0x39c4f7=await this[_0x5b14a0(0x1d3)](_0x4bebac);return await _0x39c4f7[_0x5b14a0(0x1b7)](),{'success':!![],'path':_0x5b3d9d};}catch(_0xa813e1){return console[_0x5b14a0(0x1c6)](_0x5b14a0(0x1e6)+_0x5b14a0(0x1eb)+_0x5b14a0(0x1c4)+'\x20'+_0xa813e1[_0x5b14a0(0x1ea)]),{'success':![],'error':_0xa813e1[_0x5b14a0(0x1ea)]};}}async[_0x50e026(0x1da)+'e'](_0x45397a){const _0x595e8e=_0x6b7166,_0x5aa688=_0x50e026;try{const _0x2308b1=await this[_0x595e8e(0x126)](_0x45397a),_0x410d9e=_0x2308b1[_0x595e8e(0xfc)]||[],_0x72f0=_0x2308b1[_0x595e8e(0x123)]();return{'success':!![],'files':_0x410d9e,'stats':_0x72f0};}catch(_0x450987){return console[_0x595e8e(0xd0)](_0x595e8e(0x12b)+_0x5aa688(0x1aa)+_0x5aa688(0x1c7)+_0x450987[_0x5aa688(0x1ea)]),{'success':![],'error':_0x450987[_0x5aa688(0x1ea)],'files':[]};}}async[_0x50e026(0x1f1)+'s'](_0x480e43,_0x102e05,_0x566716={}){const _0x503ce2=_0x50e026;try{const _0x2b5b80=await this[_0x503ce2(0x1d3)](_0x480e43),_0x4e7468=_0x2b5b80[_0x503ce2(0x1bc)](_0x102e05,_0x566716);return{'success':!![],'results':_0x4e7468,'count':_0x4e7468[_0x503ce2(0x1de)]};}catch(_0x34c7e3){return console[_0x503ce2(0x1c6)]('[HyperVFS]'+_0x503ce2(0x1c5)+_0x503ce2(0x1e5)+_0x34c7e3[_0x503ce2(0x1ea)]),{'success':![],'error':_0x34c7e3[_0x503ce2(0x1ea)],'results':[]};}}[_0x50e026(0x1cd)+_0x6b7166(0x129)](_0x15cdbd,_0x5a2d9b=0x14){const _0x1e951c=_0x6b7166,_0x48f449=_0x50e026;return _0x3854b4[_0x1e951c(0xed)+_0x48f449(0x1bd)](_0x15cdbd,_0x5a2d9b);}[_0x50e026(0x1c2)+_0x50e026(0x1d7)](_0x4f69ca,_0x25ec96=0x14){const _0x5d368b=_0x6b7166,_0x42a9d3=_0x50e026;return _0x3854b4[_0x5d368b(0xf3)+_0x42a9d3(0x1d4)](_0x4f69ca,_0x25ec96);}[_0x6b7166(0x132)+_0x50e026(0x1c0)](){const _0x3c7bc0=_0x50e026;return _0x3bb3f0[_0x3c7bc0(0x1bb)+_0x3c7bc0(0x1c0)]();}}export default new HyperVFS();
+// server/hyper-vfs/HyperVFS.js
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 HYPER VFS - Main Virtual File System Orchestrator
+// ═══════════════════════════════════════════════════════════════════
+// The brain of the file system - coordinates all operations
+
+import path from 'path';
+import fs from 'fs-extra';
+import { EventEmitter } from 'events';
+import lockManager from './core/LockManager.js';
+import AtomicIO from './core/AtomicIO.js';
+import auditLog from './core/AuditLog.js';
+import { FileIndexer } from './core/FileIndexer.js';
+
+/**
+ * HyperVFS - The Ultimate File System
+ */
+export class HyperVFS extends EventEmitter {
+    constructor(basePath = './server/outputs') {
+        super();
+        this.basePath = path.resolve(basePath);
+        this.indexers = new Map(); // sessionId -> FileIndexer
+        this.initialized = false;
+    }
+
+    /**
+     * Initialize the VFS
+     */
+    async initialize() {
+        if (this.initialized) return;
+
+        await fs.ensureDir(this.basePath);
+        console.log(`[HyperVFS] 🚀 Initialized at ${this.basePath}`);
+
+        this.initialized = true;
+        this.emit('initialized');
+    }
+
+    /**
+     * Get or create indexer for a session
+     */
+    async getIndexer(sessionId) {
+        if (!this.indexers.has(sessionId)) {
+            const sessionPath = path.join(this.basePath, sessionId);
+            const indexer = new FileIndexer(sessionPath);
+            await indexer.buildTree();
+            this.indexers.set(sessionId, indexer);
+        }
+        return this.indexers.get(sessionId);
+    }
+
+    /**
+     * Get full file path
+     */
+    getFullPath(sessionId, filepath) {
+        return path.join(this.basePath, sessionId, filepath);
+    }
+
+    /**
+     * Read file
+     */
+    async readFile(sessionId, filepath, agentId = 'system') {
+        const fullPath = this.getFullPath(sessionId, filepath);
+
+        try {
+            const result = await AtomicIO.readSafe(fullPath);
+
+            await auditLog.log({
+                action: 'READ',
+                sessionId,
+                filepath,
+                agentId,
+                size: result.size
+            });
+
+            return {
+                success: true,
+                ...result
+            };
+        } catch (error) {
+            console.error(`[HyperVFS] ❌ Read error: ${error.message}`);
+            return {
+                success: false,
+                error: error.message
+            };
+        }
+    }
+
+    /**
+     * Write file (with locking)
+     */
+    async writeFile(sessionId, filepath, content, agentId = 'system') {
+        const fullPath = this.getFullPath(sessionId, filepath);
+
+        return await lockManager.withLock(filepath, agentId, async () => {
+            try {
+                const result = await AtomicIO.writeAtomic(fullPath, content);
+
+                await auditLog.log({
+                    action: 'WRITE',
+                    sessionId,
+                    filepath,
+                    agentId,
+                    size: result.size,
+                    checksum: result.checksum
+                });
+
+                // Update index
+                const indexer = await this.getIndexer(sessionId);
+                await indexer.updateNode(filepath);
+
+                this.emit('fileWritten', { sessionId, filepath, agentId });
+
+                return {
+                    success: true,
+                    ...result
+                };
+            } catch (error) {
+                console.error(`[HyperVFS] ❌ Write error: ${error.message}`);
+                return {
+                    success: false,
+                    error: error.message
+                };
+            }
+        });
+    }
+
+    /**
+     * Delete file
+     */
+    async deleteFile(sessionId, filepath, agentId = 'system') {
+        const fullPath = this.getFullPath(sessionId, filepath);
+
+        return await lockManager.withLock(filepath, agentId, async () => {
+            try {
+                const result = await AtomicIO.deleteSafe(fullPath);
+
+                await auditLog.log({
+                    action: 'DELETE',
+                    sessionId,
+                    filepath,
+                    agentId
+                });
+
+                // Update index
+                const indexer = await this.getIndexer(sessionId);
+                await indexer.updateNode(filepath);
+
+                this.emit('fileDeleted', { sessionId, filepath, agentId });
+
+                return result;
+            } catch (error) {
+                console.error(`[HyperVFS] ❌ Delete error: ${error.message}`);
+                return {
+                    success: false,
+                    error: error.message
+                };
+            }
+        });
+    }
+
+    /**
+     * Move/Rename file
+     */
+    async moveFile(sessionId, sourcePath, destPath, agentId = 'system') {
+        const fullSource = this.getFullPath(sessionId, sourcePath);
+        const fullDest = this.getFullPath(sessionId, destPath);
+
+        // Lock both paths
+        await lockManager.acquireLock(sourcePath, agentId);
+        await lockManager.acquireLock(destPath, agentId);
+
+        try {
+            const result = await AtomicIO.moveAtomic(fullSource, fullDest);
+
+            await auditLog.log({
+                action: 'MOVE',
+                sessionId,
+                filepath: sourcePath,
+                destPath,
+                agentId
+            });
+
+            // Update index
+            const indexer = await this.getIndexer(sessionId);
+            await indexer.updateNode(sourcePath);
+            await indexer.updateNode(destPath);
+
+            this.emit('fileMoved', { sessionId, sourcePath, destPath, agentId });
+
+            return result;
+        } catch (error) {
+            console.error(`[HyperVFS] ❌ Move error: ${error.message}`);
+            return {
+                success: false,
+                error: error.message
+            };
+        } finally {
+            lockManager.releaseLock(sourcePath, agentId);
+            lockManager.releaseLock(destPath, agentId);
+        }
+    }
+
+    /**
+     * Create directory
+     */
+    async createDirectory(sessionId, dirpath, agentId = 'system') {
+        const fullPath = this.getFullPath(sessionId, dirpath);
+
+        try {
+            await AtomicIO.ensureDir(fullPath);
+
+            await auditLog.log({
+                action: 'CREATE_DIR',
+                sessionId,
+                filepath: dirpath,
+                agentId
+            });
+
+            // Update index
+            const indexer = await this.getIndexer(sessionId);
+            await indexer.refresh();
+
+            return { success: true, path: dirpath };
+        } catch (error) {
+            console.error(`[HyperVFS] ❌ Create dir error: ${error.message}`);
+            return {
+                success: false,
+                error: error.message
+            };
+        }
+    }
+
+    /**
+     * Get file tree
+     */
+    async getFileTree(sessionId) {
+        try {
+            const indexer = await this.getIndexer(sessionId);
+            const tree = indexer.tree || [];
+            const stats = indexer.getStats();
+
+            return {
+                success: true,
+                files: tree,
+                stats
+            };
+        } catch (error) {
+            console.error(`[HyperVFS] ❌ Get tree error: ${error.message}`);
+            return {
+                success: false,
+                error: error.message,
+                files: []
+            };
+        }
+    }
+
+    /**
+     * Search files
+     */
+    async searchFiles(sessionId, query, options = {}) {
+        try {
+            const indexer = await this.getIndexer(sessionId);
+            const results = indexer.search(query, options);
+
+            return {
+                success: true,
+                results,
+                count: results.length
+            };
+        } catch (error) {
+            console.error(`[HyperVFS] ❌ Search error: ${error.message}`);
+            return {
+                success: false,
+                error: error.message,
+                results: []
+            };
+        }
+    }
+
+    /**
+     * Get file history
+     */
+    getFileHistory(filepath, limit = 20) {
+        return auditLog.getFileHistory(filepath, limit);
+    }
+
+    /**
+     * Get agent activity
+     */
+    getAgentActivity(agentId, limit = 20) {
+        return auditLog.getAgentHistory(agentId, limit);
+    }
+
+    /**
+     * Get active locks
+     */
+    getActiveLocks() {
+        return lockManager.getActiveLocks();
+    }
+}
+
+// Singleton instance
+export default new HyperVFS();

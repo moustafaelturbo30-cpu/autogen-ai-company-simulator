@@ -1,1 +1,339 @@
-function _0x51fe(_0x1708f8,_0x4e77c0){_0x1708f8=_0x1708f8-0x7c;const _0x210778=_0x2107();let _0x51fe41=_0x210778[_0x1708f8];if(_0x51fe['TpAVpF']===undefined){var _0x16af52=function(_0x36b36f){const _0x590cac='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x572ddf='',_0xd2fc9d='';for(let _0x4dc5e9=0x0,_0x1f525a,_0x9c063,_0x3ae448=0x0;_0x9c063=_0x36b36f['charAt'](_0x3ae448++);~_0x9c063&&(_0x1f525a=_0x4dc5e9%0x4?_0x1f525a*0x40+_0x9c063:_0x9c063,_0x4dc5e9++%0x4)?_0x572ddf+=String['fromCharCode'](0xff&_0x1f525a>>(-0x2*_0x4dc5e9&0x6)):0x0){_0x9c063=_0x590cac['indexOf'](_0x9c063);}for(let _0x25f383=0x0,_0x5c3903=_0x572ddf['length'];_0x25f383<_0x5c3903;_0x25f383++){_0xd2fc9d+='%'+('00'+_0x572ddf['charCodeAt'](_0x25f383)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xd2fc9d);};_0x51fe['EDOvVD']=_0x16af52,_0x51fe['isPiAp']={},_0x51fe['TpAVpF']=!![];}const _0x1b397a=_0x210778[0x0],_0x5beb6e=_0x1708f8+_0x1b397a,_0x11c3d4=_0x51fe['isPiAp'][_0x5beb6e];return!_0x11c3d4?(_0x51fe41=_0x51fe['EDOvVD'](_0x51fe41),_0x51fe['isPiAp'][_0x5beb6e]=_0x51fe41):_0x51fe41=_0x11c3d4,_0x51fe41;}(function(_0x225e3b,_0x5bec55){const _0x2745d2=_0x51fe,_0x11a446=_0x225e3b();while(!![]){try{const _0x1cfdfd=parseInt(_0x2745d2(0x9c))/0x1*(-parseInt(_0x2745d2(0x8f))/0x2)+-parseInt(_0x2745d2(0xcd))/0x3*(parseInt(_0x2745d2(0x9a))/0x4)+-parseInt(_0x2745d2(0xa8))/0x5*(parseInt(_0x2745d2(0xae))/0x6)+-parseInt(_0x2745d2(0x94))/0x7*(parseInt(_0x2745d2(0xd6))/0x8)+-parseInt(_0x2745d2(0xa7))/0x9+-parseInt(_0x2745d2(0xc7))/0xa*(parseInt(_0x2745d2(0x84))/0xb)+parseInt(_0x2745d2(0xf6))/0xc;if(_0x1cfdfd===_0x5bec55)break;else _0x11a446['push'](_0x11a446['shift']());}catch(_0x2bbb57){_0x11a446['push'](_0x11a446['shift']());}}}(_0x2107,0x76c64));const _0xa8a802=_0x5a5f;(function(_0x572ddf,_0xd2fc9d){const _0x7cbc18=_0x51fe,_0x4dc5e9=_0x5a5f,_0x1f525a=_0x572ddf();while(!![]){try{const _0x9c063=-parseInt(_0x4dc5e9(0xe9))/0x1+-parseInt(_0x4dc5e9(0xc8))/0x2*(parseInt(_0x4dc5e9(0xe5))/0x3)+parseInt(_0x4dc5e9(0xc7))/0x4+-parseInt(_0x4dc5e9(0xe6))/0x5*(parseInt(_0x4dc5e9(0xcb))/0x6)+parseInt(_0x4dc5e9(0xf3))/0x7*(parseInt(_0x4dc5e9(0xfe))/0x8)+parseInt(_0x4dc5e9(0xc1))/0x9+-parseInt(_0x4dc5e9(0xc4))/0xa;if(_0x9c063===_0xd2fc9d)break;else _0x1f525a[_0x7cbc18(0x98)](_0x1f525a[_0x7cbc18(0xbb)]());}catch(_0x3ae448){_0x1f525a[_0x7cbc18(0x98)](_0x1f525a['shift']());}}}(_0x3f8e,0xd9cb8));import{log}from'./logging.js';function safeString(_0x25f383){const _0x4606ed=_0x51fe,_0x5c3903=_0x5a5f;if(typeof _0x25f383===_0x5c3903(0xd5))return _0x25f383;if(_0x25f383===null||_0x25f383===undefined)return'';if(typeof _0x25f383==='object')try{return JSON[_0x4606ed(0xbe)](_0x25f383);}catch{return String(_0x25f383);}return String(_0x25f383);}function safeIncludes(_0x35bc7e,_0x5c362e){const _0x475ced=_0x51fe,_0x49c175=_0x5a5f,_0x3984e9=safeString(_0x35bc7e);return _0x3984e9[_0x475ced(0xf4)+'e']()[_0x49c175(0xf4)](_0x5c362e[_0x49c175(0xfb)+'e']());}function extractBalanced(_0x204aa0,_0x59ac80){const _0x1dc4c9=_0x5a5f,_0xb1381f=_0x204aa0[_0x59ac80],_0x46b7b0=_0xb1381f==='{'?'}':']';let _0x48406d=0x0,_0x59e0bd=![],_0x227838=![];for(let _0x5f0006=_0x59ac80;_0x5f0006<_0x204aa0[_0x1dc4c9(0xc5)];_0x5f0006++){const _0x8367a1=_0x204aa0[_0x5f0006];if(_0x227838){_0x227838=![];continue;}if(_0x8367a1==='\x5c'){_0x227838=!![];continue;}if(_0x8367a1==='\x22'&&!_0x227838){_0x59e0bd=!_0x59e0bd;continue;}if(_0x59e0bd)continue;if(_0x8367a1==='{'||_0x8367a1==='[')_0x48406d++;if(_0x8367a1==='}'||_0x8367a1===']'){_0x48406d--;if(_0x48406d===0x0)return _0x204aa0[_0x1dc4c9(0xef)](_0x59ac80,_0x5f0006+0x1);}}return null;}function _0x3f8e(){const _0x5c384a=_0x51fe,_0x3ebe51=[_0x5c384a(0x92),_0x5c384a(0xe4)+_0x5c384a(0xe0),_0x5c384a(0xf2)+'j0','mte4ntC0md'+'vXv0HeEvK',_0x5c384a(0x8b)+'m',_0x5c384a(0xab)+_0x5c384a(0xb1),_0x5c384a(0xc1)+_0x5c384a(0xb0),_0x5c384a(0xfd),_0x5c384a(0x8e),_0x5c384a(0xb8)+'nSzq','A2v5CW',_0x5c384a(0xa6)+_0x5c384a(0x86),_0x5c384a(0xdb),_0x5c384a(0xf0),_0x5c384a(0x7d),_0x5c384a(0xad),'4PYfiePtt0'+_0x5c384a(0x8a),_0x5c384a(0xa5)+_0x5c384a(0xcf),_0x5c384a(0xe7)+_0x5c384a(0x83),_0x5c384a(0xff),'jdeIjdiIoG',_0x5c384a(0xbf)+_0x5c384a(0xf3),_0x5c384a(0xef),_0x5c384a(0x9b),_0x5c384a(0x100)+_0x5c384a(0xf7),_0x5c384a(0x90),_0x5c384a(0xeb)+_0x5c384a(0x9d),'CNnLihn1y2'+_0x5c384a(0xee),'nJC5otG2sM'+_0x5c384a(0xf9),_0x5c384a(0xc0)+'q6',_0x5c384a(0xba)+_0x5c384a(0x7f),_0x5c384a(0xfa)+_0x5c384a(0xd4),'CgfYC2u',_0x5c384a(0xca)+_0x5c384a(0xed),_0x5c384a(0xc9),_0x5c384a(0x93)+'G',_0x5c384a(0xe1)+_0x5c384a(0xb6),_0x5c384a(0xe1)+_0x5c384a(0xec),_0x5c384a(0xd2),_0x5c384a(0xd9)+_0x5c384a(0xc4),_0x5c384a(0xe2)+_0x5c384a(0xc5),_0x5c384a(0x8c),_0x5c384a(0xe1)+_0x5c384a(0xc6),_0x5c384a(0xe8)+'L0Aa','4PYfifbOyx'+_0x5c384a(0x7e),_0x5c384a(0xdf)+_0x5c384a(0xc2),_0x5c384a(0xb9),_0x5c384a(0x9e)+_0x5c384a(0xaa),_0x5c384a(0xbd)+'vKia','oIbeAxjLy3'+_0x5c384a(0xd0),_0x5c384a(0xda)+'q',_0x5c384a(0x97)+_0x5c384a(0xb7),_0x5c384a(0xf8),'ygbGANnVBG',_0x5c384a(0xaf)+_0x5c384a(0x95),_0x5c384a(0xc3)+'0',_0x5c384a(0x7c),_0x5c384a(0xe1)+'nLide6',_0x5c384a(0x9f)+_0x5c384a(0xb5),'Aw5Qzwn0Aw'+_0x5c384a(0x96),_0x5c384a(0xd1),_0x5c384a(0x99)+_0x5c384a(0xde),_0x5c384a(0xbc)+_0x5c384a(0xa0),_0x5c384a(0xdc),_0x5c384a(0x8d)+'5N'];return _0x3f8e=function(){return _0x3ebe51;},_0x3f8e();}function tryParseWithRepair(_0x411a28){const _0x295af9=_0x51fe,_0x9c3b60=_0x5a5f;try{return JSON[_0x9c3b60(0xcf)](_0x411a28);}catch{}let _0x194e26=_0x411a28[_0x9c3b60(0xc2)](/"([^"\\]|\\.)*"/g,_0xd40b9e=>{const _0x22ae66=_0x9c3b60;return _0xd40b9e[_0x22ae66(0xc2)](/\n/g,'\x5cn')[_0x22ae66(0xc2)](/\r/g,'\x5cr')['replace'](/\t/g,'\x5ct');});try{return JSON['parse'](_0x194e26);}catch{}_0x194e26=fixBrokenJSON(_0x411a28);try{return JSON[_0x295af9(0xcb)](_0x194e26);}catch{}return null;}function findBalancedJSON(_0x2c1550){const _0x8422ff=_0x51fe,_0x4edeed=_0x5a5f;if(!_0x2c1550)return null;const _0x1cb867=_0x2c1550[_0x4edeed(0xf2)]()[0x0],_0x5cc31d=_0x2c1550[_0x8422ff(0x88)]-_0x2c1550[_0x4edeed(0xf2)]()[_0x4edeed(0xc5)];if(_0x1cb867==='{'||_0x1cb867==='['){const _0x209585=extractBalanced(_0x2c1550,_0x5cc31d);if(_0x209585){const _0x2afa08=tryParseWithRepair(_0x209585);if(_0x2afa08&&typeof _0x2afa08===_0x4edeed(0xc6)&&Object[_0x4edeed(0xfa)](_0x2afa08)[_0x8422ff(0x88)]>0x0)return _0x2afa08;}}for(let _0xb7745b=0x0;_0xb7745b<_0x2c1550[_0x4edeed(0xc5)];_0xb7745b++){if((_0x2c1550[_0xb7745b]==='{'||_0x2c1550[_0xb7745b]==='[')&&_0xb7745b!==_0x5cc31d){const _0x54710e=extractBalanced(_0x2c1550,_0xb7745b);if(!_0x54710e||_0x54710e[_0x4edeed(0xc5)]<0xa)continue;const _0x4c0219=tryParseWithRepair(_0x54710e);if(_0x4c0219&&typeof _0x4c0219===_0x8422ff(0xb3)&&Object[_0x4edeed(0xfa)](_0x4c0219)[_0x8422ff(0x88)]>0x0)return _0x4c0219;}}return null;}function _0x5a5f(_0x17df3a,_0x4e7f75){const _0x196025=_0x51fe;_0x17df3a=_0x17df3a-0xc0;const _0x523c6f=_0x3f8e();let _0x48e230=_0x523c6f[_0x17df3a];if(_0x5a5f['NhVieK']===undefined){var _0x44fba5=function(_0x5860dc){const _0x20f200=_0x51fe,_0x1930b0=_0x20f200(0xfc)+_0x20f200(0xfb)+_0x20f200(0xe9)+_0x20f200(0xf5)+'OPQRSTUVWX'+_0x20f200(0xd7)+_0x20f200(0xe6);let _0x4fb0a2='',_0x41ce52='';for(let _0x4ed558=0x0,_0x3fc2cb,_0x3f179c,_0x530dd0=0x0;_0x3f179c=_0x5860dc[_0x20f200(0xc8)](_0x530dd0++);~_0x3f179c&&(_0x3fc2cb=_0x4ed558%0x4?_0x3fc2cb*0x40+_0x3f179c:_0x3f179c,_0x4ed558++%0x4)?_0x4fb0a2+=String[_0x20f200(0xe5)+'de'](0xff&_0x3fc2cb>>(-0x2*_0x4ed558&0x6)):0x0){_0x3f179c=_0x1930b0[_0x20f200(0x87)](_0x3f179c);}for(let _0x39bf86=0x0,_0x51da86=_0x4fb0a2[_0x20f200(0x88)];_0x39bf86<_0x51da86;_0x39bf86++){_0x41ce52+='%'+('00'+_0x4fb0a2[_0x20f200(0x82)](_0x39bf86)[_0x20f200(0x80)](0x10))[_0x20f200(0xce)](-0x2);}return decodeURIComponent(_0x41ce52);};_0x5a5f['jQJEaQ']=_0x44fba5,_0x5a5f[_0x196025(0xb4)]={},_0x5a5f['NhVieK']=!![];}const _0x85ad99=_0x523c6f[0x0],_0x143837=_0x17df3a+_0x85ad99,_0x3b83e2=_0x5a5f['YEumoe'][_0x143837];return!_0x3b83e2?(_0x48e230=_0x5a5f['jQJEaQ'](_0x48e230),_0x5a5f['YEumoe'][_0x143837]=_0x48e230):_0x48e230=_0x3b83e2,_0x48e230;}function fixBrokenJSON(_0x538e5d){const _0x13d798=_0x51fe,_0x124f2a=_0x5a5f;if(!_0x538e5d)return _0x538e5d;let _0x599d0b=_0x538e5d;const _0x109418=[[/,\s*([\]}])/g,'$1'],[/}\s*{/g,_0x13d798(0xb2)],[/]\s*\[/g,_0x124f2a(0xeb)],[/"\s*{/g,_0x13d798(0xf1)],[/}\s*"/g,_0x13d798(0xa2)],[/([{,]\s*)([a-zA-Z_][a-zA-Z0-9_]*)\s*:/g,_0x124f2a(0xc3)],[/:\s*'([^']*?)'/g,_0x124f2a(0xdd)],[/:\s*undefined\s*([,}\]])/g,_0x124f2a(0xf8)],[/:\s*NaN\s*([,}\]])/g,':null$1'],[/\/\/[^\n]*/g,''],[/\/\*[\s\S]*?\*\//g,''],[/,\s*$/,'']];_0x109418[_0x124f2a(0xd8)](([_0x21ebcb,_0x47a308])=>{const _0x385f28=_0x124f2a;_0x599d0b=_0x599d0b[_0x385f28(0xc2)](_0x21ebcb,_0x47a308);});let _0x3b76ed=![],_0x25bdb0=![],_0x501105=[],_0xd3276c='';for(let _0xa7ac33=0x0;_0xa7ac33<_0x599d0b[_0x13d798(0x88)];_0xa7ac33++){const _0x3653f9=_0x599d0b[_0xa7ac33];if(_0x25bdb0){_0x25bdb0=![],_0xd3276c+=_0x3653f9;continue;}if(_0x3653f9==='\x5c'){_0x25bdb0=!![],_0xd3276c+=_0x3653f9;continue;}if(_0x3653f9==='\x22'){_0x3b76ed=!_0x3b76ed,_0xd3276c+=_0x3653f9;continue;}if(_0x3b76ed){if(_0x3653f9==='\x0a')_0xd3276c+='\x5cn';else{if(_0x3653f9==='\x0d')_0xd3276c+='\x5cr';else _0x3653f9==='\x09'?_0xd3276c+='\x5ct':_0xd3276c+=_0x3653f9;}}else{_0xd3276c+=_0x3653f9;if(_0x3653f9==='{'||_0x3653f9==='[')_0x501105[_0x13d798(0x98)](_0x3653f9);else(_0x3653f9==='}'||_0x3653f9===']')&&_0x501105[_0x13d798(0xac)]();}}_0x3b76ed&&(_0xd3276c+='\x22');while(_0x501105[_0x124f2a(0xc5)]>0x0){const _0x65250e=_0x501105[_0x13d798(0xac)]();_0xd3276c+=_0x65250e==='{'?'}':']';}return _0xd3276c;}function tryJson(_0x59e477,_0x1a2ef1=null){const _0x4e9bc2=_0x51fe,_0x11958d=_0x5a5f;if(!_0x59e477||typeof _0x59e477!==_0x4e9bc2(0xd8))return log(_0x11958d(0xe2)+_0x4e9bc2(0xfe)+_0x4e9bc2(0xa3)+_0x11958d(0xe3)),null;log(_0x11958d(0xe2)+_0x11958d(0xf1)+_0x4e9bc2(0x91),_0x59e477[_0x11958d(0xc5)]);let _0x4151bd=_0x59e477[_0x4e9bc2(0x85)]();if(_0x4151bd[_0x4e9bc2(0xea)](_0x11958d(0xe4)))_0x4151bd=_0x4151bd[_0x11958d(0xef)](0x7);else{if(_0x4151bd[_0x11958d(0xda)](_0x11958d(0xd1)))_0x4151bd=_0x4151bd[_0x11958d(0xef)](0x3);}if(_0x4151bd[_0x11958d(0xd2)](_0x11958d(0xd1)))_0x4151bd=_0x4151bd[_0x11958d(0xef)](0x0,_0x4151bd[_0x11958d(0xc5)]-0x3);_0x4151bd=_0x4151bd[_0x4e9bc2(0x85)]();try{const _0x34cd69=JSON[_0x4e9bc2(0xcb)](_0x4151bd);if(_0x34cd69&&typeof _0x34cd69===_0x11958d(0xc6))return log(_0x4e9bc2(0xe3)+_0x11958d(0xe8)+_0x4e9bc2(0x81)+_0x11958d(0xca)+_0x11958d(0xfd)),_0x34cd69;}catch{}let _0x223fd3=_0x4151bd[_0x11958d(0xc2)](/"([^"\\]|\\.)*"/g,_0x290a08=>{const _0x360e3b=_0x4e9bc2,_0x1f94ce=_0x11958d;return _0x290a08[_0x1f94ce(0xc2)](/\n/g,'\x5cn')[_0x1f94ce(0xc2)](/\r/g,'\x5cr')[_0x360e3b(0xcc)](/\t/g,'\x5ct');});try{const _0x23f8c9=JSON[_0x11958d(0xcf)](_0x223fd3);if(_0x23f8c9&&typeof _0x23f8c9===_0x11958d(0xc6))return log(_0x4e9bc2(0xe3)+_0x11958d(0xd3)+_0x11958d(0xce)+_0x4e9bc2(0xdd)+_0x11958d(0xe7)),_0x23f8c9;}catch{}const _0x9e4ded=findBalancedJSON(_0x4151bd);if(_0x9e4ded)return log('[tryJson]\x20'+_0x11958d(0xd4)+_0x11958d(0xdf)+_0x11958d(0xc9)),_0x9e4ded;if(_0x59e477!==_0x4151bd){const _0x4c7a11=findBalancedJSON(_0x59e477);if(_0x4c7a11)return log(_0x11958d(0xe2)+_0x4e9bc2(0xa9)+_0x11958d(0xf6)+_0x11958d(0xde)+'d\x20in\x20origi'+_0x11958d(0xe1)),_0x4c7a11;}try{const _0x346503=fixBrokenJSON(_0x4151bd),_0x4a4e18=JSON[_0x11958d(0xcf)](_0x346503);if(_0x4a4e18&&typeof _0x4a4e18===_0x11958d(0xc6))return log(_0x11958d(0xe2)+_0x11958d(0xd9)+_0x11958d(0xec)+_0x4e9bc2(0xd3)+_0x4e9bc2(0xd5)+_0x11958d(0xd7)+'l'),_0x4a4e18;}catch{}try{const _0x28b412=fixBrokenJSON(_0x59e477),_0x1b1d52=JSON[_0x11958d(0xcf)](_0x28b412);if(_0x1b1d52&&typeof _0x1b1d52===_0x11958d(0xc6))return log(_0x11958d(0xe2)+_0x11958d(0xdb)+_0x11958d(0xe0)+_0x11958d(0xc0)+_0x11958d(0xf5)+_0x4e9bc2(0xa1)+_0x11958d(0xee)),_0x1b1d52;}catch{}return console[_0x11958d(0xff)]('[tryJson]\x20'+_0x11958d(0xd6)+_0x4e9bc2(0x89)+_0x11958d(0xed)+_0x11958d(0xcc),_0x59e477[_0x11958d(0xef)](0x0,0xc8)),null;}log(_0xa8a802(0x100)+_0xa8a802(0xdc)+_0xa8a802(0xf9)+_0xa8a802(0xd0)+_0xa8a802(0xcd)+_0xa8a802(0xea));function normalizeToFiles(_0x166748){const _0x3f681a=_0x51fe,_0x9b39c6=_0xa8a802;if(!_0x166748)return null;if(_0x166748[_0x9b39c6(0xf7)]&&Array[_0x9b39c6(0xf0)](_0x166748[_0x9b39c6(0xf7)]))return _0x166748;if(Array[_0x3f681a(0xa4)](_0x166748))return{'files':_0x166748};for(const _0x59f048 of Object[_0x9b39c6(0xfa)](_0x166748)){if(Array[_0x3f681a(0xa4)](_0x166748[_0x59f048])&&_0x166748[_0x59f048][_0x9b39c6(0xc5)]>0x0&&_0x166748[_0x59f048][0x0][_0x9b39c6(0xfc)])return{'files':_0x166748[_0x59f048]};}return null;}export{safeString,safeIncludes,findBalancedJSON,fixBrokenJSON,tryJson,normalizeToFiles};function _0x2107(){const _0x5210a4=['Dg9mB3DLCKnHCW','ruzhseLks0XntG','ndC1mdqWntjbv0fnBNG','zJvYzNy2EuC','qxC1tG','DLvfD2zP','AwzQtenNzLbdtq','A2XTBM9WCxjZDa','ywjJzgvMz2HPAG','EK1mu3P4Bq','4PQG77IpieLUChv0igLZ','q012v0jNzKP6Cq','BMr5mg90ytjUAa','ENHUwNPoDLm','B2zqsKv4EKXeyq','BKXPzhjj','CKXPyq','Dg9tDhjPBMC','ierPCMvJDcbWyq','y2HHCKnVzgvbDa','mxPbm25lrfC','mJm0mZiYq3ztzMrv','DhjPBq','BKHdvW','Aw5KzxHpzG','BgvUz3rO','Aw5Nig1LDgHVza','neD1z2zz','qxC1sKjODKT6Ea','EK05wxj3zKPbyq','qZn2sumZCLLbDW','B001mujNv0TTCq','ntq4mZa4C05cqK9x','BuTQzhrmDMv5rW','BMD0AdO','qxHUyKnoAKHfCq','ENC1s0mXrfbezW','mZG3oeDssgXvuq','sfzXthzYq0C','ovvRCq','DZnYwuv1ufPcmG','ChvZAa','AwvYuennDKPeyW','mti1mZa4tgzNAgjH','qJjQuxP3BJa','mM13s1PuBW','DLv6yq','AwvqDhqWneD6tq','BxrTmw1ABtbTmW','CuD6rW','EhqGC3vJy2vZCW','FsWI','ig5VDcbHihn0CG','AxnbCNjHEq','ENHIsef4AuDcmG','rgC5BuiZreXdsW','mZiXnJe5nuvjyKfNBG','ndi3ndmXnvL6CMTjuG','4PYfifbOyxnLidnI','otfcrW','q01mtKf3nuHcyW','Cg9W','ENHQwuiZAq','nLHzDLzpDW','BxrHmg5KrZfVAa','BKX6yq','yJb6Cq','FsX7','B2jQzwn0','wuv1Bw9L','tgTcDKH5EMe','BKXPzgK2','nurPyq','qJjMs3P3CuDRzW','B0LPs21ZAq','BgnIvujzyKPcmG','C2HPzNq','q1LItxL3tfn6DW','AwvQsejNzLv5mG','C3rYAw5NAwz5','BvPLmw1kqZbTzW','qJnPr0f3nvDeEa','B0LIy3L3weHctq','yuDcyq','BvP2wernzNH6ma','yLD5EgPA','BK1eCq','BKXPzhe2','ndeWD1fMr2nz','y2HHCKf0','EwDIrW','ExC0u2LOBKX5mW','CgfYC2u','CMvWBgfJzq','mZLAv1jnugK','C2XPy2u','neDcvW','CuDdrW','EhnyqG','qZnYwuf3nu4','CgfPCIbVBIbJBa','DKTPyq','zwfUzwqGDgv4Da','nJiYngrPq3LdAG','wvOWmtiZndu2nW','C3rYAw5N','nfaYBwLLzLncyW','qK1Mu2LOCKXfAa','EK1mu3PX','EK52uW','CgfYC2uGC3vJyW','yLL6Cq','qZj2wwLOEtbSsG','yJfey2jtENe','nfbzzMLMyK95Ea','AwHUmxKYBKXdmW','w3rYEuPZB25Dia','ogORDe5ZyMPctG','zNjVBunOyxjdBW','odKRlZ0','BLP5wg50ztbTma','qZnYsenoCLP2mG','Dxz3EhL6qujdra','C3rHCNrZv2L0Aa','C0XUChrjyK1cmW','BKXPzg02','DLL6Cq','BKXdvW','qMD2vxOZCK8','qZj6mujH','iIX7','rgHQuej2BJb5Ea','mwvXDuXqq3e'];_0x2107=function(){return _0x5210a4;};return _0x2107();}
+// utils/json-parser.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔧 JSON PARSER v4.0 — نسخة نظيفة وآمنة
+// ═══════════════════════════════════════════════════════════════════
+// تم تقليص هذا الملف من 1075 سطر إلى ~250 سطر.
+// تم حذف:
+//   - الـ Loose Parser (new Function) — ثغرة أمنية
+//   - الـ Regex Fallbacks لكل أداة — لم تعد ضرورية مع TagParser صارم
+//   - normalizeToFiles, deepSearchForCode, generateCodeFromStructure — كود ميت
+//   - calculateImportanceSafe, findContradictionsSafe — ليست مسؤولية JSON parser
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from './logging.js';
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🛡️ Safe String Utilities
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+/**
+ * تحويل أي قيمة لـ string بأمان
+ */
+function safeString(value) {
+	if (typeof value === 'string') return value;
+	if (value === null || value === undefined) return '';
+	if (typeof value === 'object') {
+		try { return JSON.stringify(value); } catch { return String(value); }
+	}
+	return String(value);
+}
+
+/**
+ * فحص includes بأمان (يحل مشكلة t.includes)
+ */
+function safeIncludes(value, searchString) {
+	const str = safeString(value);
+	return str.toLowerCase().includes(searchString.toLowerCase());
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🔍 Balanced JSON Finder
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+/**
+ * Walk from startIndex and extract a balanced { } or [ ] substring.
+ * Returns the substring or null if no balanced close is found.
+ */
+function extractBalanced(str, startIndex) {
+	const openChar = str[startIndex];
+	const closeChar = openChar === '{' ? '}' : ']';
+	let depth = 0;
+	let inString = false;
+	let escapeNext = false;
+
+	for (let i = startIndex; i < str.length; i++) {
+		const char = str[i];
+		if (escapeNext) { escapeNext = false; continue; }
+		if (char === '\\') { escapeNext = true; continue; }
+		if (char === '"' && !escapeNext) { inString = !inString; continue; }
+		if (inString) continue;
+		if (char === '{' || char === '[') depth++;
+		if (char === '}' || char === ']') {
+			depth--;
+			if (depth === 0) return str.substring(startIndex, i + 1);
+		}
+	}
+	return null;
+}
+
+/**
+ * Attempt to repair a balanced JSON string that fails JSON.parse
+ * (usually because the LLM left literal newlines inside string values).
+ */
+function tryParseWithRepair(jsonStr) {
+	// Attempt 1: direct parse
+	try { return JSON.parse(jsonStr); } catch { /* continue */ }
+
+	// Attempt 2: repair literal newlines/tabs inside strings
+	let repaired = jsonStr.replace(/"([^"\\]|\\.)*"/g, (match) => {
+		return match
+			.replace(/\n/g, '\\n')
+			.replace(/\r/g, '\\r')
+			.replace(/\t/g, '\\t');
+	});
+	try { return JSON.parse(repaired); } catch { /* continue */ }
+
+	// Attempt 3: fixBrokenJSON pipeline
+	repaired = fixBrokenJSON(jsonStr);
+	try { return JSON.parse(repaired); } catch { /* continue */ }
+
+	return null;
+}
+
+/**
+ * البحث عن JSON في النص (متوازن الأقواس)
+ * Prioritizes the outermost match and repairs it before
+ * falling back to inner/smaller matches.
+ */
+function findBalancedJSON(text) {
+	if (!text) return null;
+
+	// Phase 1: If text starts with { or [, try the outermost match first
+	const firstChar = text.trimStart()[0];
+	const trimOffset = text.length - text.trimStart().length;
+
+	if (firstChar === '{' || firstChar === '[') {
+		const balanced = extractBalanced(text, trimOffset);
+		if (balanced) {
+			const result = tryParseWithRepair(balanced);
+			if (result && typeof result === 'object' && Object.keys(result).length > 0) {
+				return result;
+			}
+		}
+	}
+
+	// Phase 2: Fallback — try all other { or [ positions
+	for (let i = 0; i < text.length; i++) {
+		if ((text[i] === '{' || text[i] === '[') && i !== trimOffset) {
+			const balanced = extractBalanced(text, i);
+			if (!balanced || balanced.length < 10) continue;
+			const result = tryParseWithRepair(balanced);
+			if (result && typeof result === 'object' && Object.keys(result).length > 0) {
+				return result;
+			}
+		}
+	}
+
+	return null;
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🔧 JSON Repair
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+/**
+ * إصلاح JSON المكسور
+ */
+function fixBrokenJSON(str) {
+	if (!str) return str;
+	let fixed = str;
+
+	const fixes = [
+		// إزالة الفاصلة الأخيرة قبل الإغلاق
+		[/,\s*([\]}])/g, '$1'],
+		// إضافة فاصلة بين العناصر
+		[/}\s*{/g, '},{'],
+		[/]\s*\[/g, '],['],
+		[/"\s*{/g, '",{'],
+		[/}\s*"/g, '},"'],
+		// إصلاح المفاتيح بدون تنصيص
+		[/([{,]\s*)([a-zA-Z_][a-zA-Z0-9_]*)\s*:/g, '$1"$2":'],
+		// تحويل single quotes لـ double quotes
+		[/:\s*'([^']*?)'/g, ':"$1"'],
+		// إصلاح القيم الخاصة
+		[/:\s*undefined\s*([,}\]])/g, ':null$1'],
+		[/:\s*NaN\s*([,}\]])/g, ':null$1'],
+		// إزالة التعليقات
+		[/\/\/[^\n]*/g, ''],
+		[/\/\*[\s\S]*?\*\//g, ''],
+		// إصلاح النهايات المكسورة
+		[/,\s*$/, ''],
+	];
+
+	fixes.forEach(([pattern, replacement]) => {
+		fixed = fixed.replace(pattern, replacement);
+	});
+
+	// إغلاق الأقواس المفتوحة والسلاسل النصية المبتورة (Self-Healing)
+	let inString = false;
+	let escapeNext = false;
+	let stack = [];
+	let newFixed = '';
+	
+	for (let i = 0; i < fixed.length; i++) {
+		const char = fixed[i];
+		if (escapeNext) {
+			escapeNext = false;
+			newFixed += char;
+			continue;
+		}
+		if (char === '\\') {
+			escapeNext = true;
+			newFixed += char;
+			continue;
+		}
+		if (char === '"') {
+			inString = !inString;
+			newFixed += char;
+			continue;
+		}
+		if (inString) {
+			if (char === '\n') {
+				newFixed += '\\n';
+			} else if (char === '\r') {
+				newFixed += '\\r';
+			} else if (char === '\t') {
+				newFixed += '\\t';
+			} else {
+				newFixed += char;
+			}
+		} else {
+			newFixed += char;
+			if (char === '{' || char === '[') {
+				stack.push(char);
+			} else if (char === '}' || char === ']') {
+				stack.pop();
+			}
+		}
+	}
+
+	if (inString) {
+		newFixed += '"';
+	}
+	while (stack.length > 0) {
+		const open = stack.pop();
+		newFixed += open === '{' ? '}' : ']';
+	}
+
+	return newFixed;
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🧠 Main Parser — tryJson v4.0
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+/**
+ * 🧠 ULTIMATE JSON PARSER v4.0
+ * 3 مراحل نظيفة بدلاً من 6 مراحل مليئة بالترقيع.
+ *
+ * @param {string} text — النص الخام من الـ LLM
+ * @param {string} [toolName] — اسم الأداة (لم يعد يُستخدم للـ Regex fallback)
+ * @returns {Object|null}
+ */
+function tryJson(text, toolName = null) {
+	if (!text || typeof text !== 'string') {
+		log('[tryJson] ⚠️ Input is not a string');
+		return null;
+	}
+
+	log('[tryJson] 📝 Input length:', text.length);
+
+	// ── Pre-clean: strip markdown code fences ──
+	let cleaned = text.trim();
+	if (cleaned.startsWith('```json')) cleaned = cleaned.substring(7);
+	else if (cleaned.startsWith('```')) cleaned = cleaned.substring(3);
+	if (cleaned.endsWith('```')) cleaned = cleaned.substring(0, cleaned.length - 3);
+	cleaned = cleaned.trim();
+
+	// ── Phase 1: Direct parse ──
+	try {
+		const parsed = JSON.parse(cleaned);
+		if (parsed && typeof parsed === 'object') {
+			log('[tryJson] ✅ Phase 1: Direct parse successful');
+			return parsed;
+		}
+	} catch { /* continue */ }
+
+	// ── Phase 2: Repair newlines inside strings + retry ──
+	let repaired = cleaned.replace(/"([^"\\]|\\.)*"/g, (match) => {
+		return match.replace(/\n/g, '\\n').replace(/\r/g, '\\r').replace(/\t/g, '\\t');
+	});
+	try {
+		const parsed = JSON.parse(repaired);
+		if (parsed && typeof parsed === 'object') {
+			log('[tryJson] ✅ Phase 2: Repaired parse successful');
+			return parsed;
+		}
+	} catch { /* continue */ }
+
+	// ── Phase 3: Find balanced JSON in text ──
+	const balanced = findBalancedJSON(cleaned);
+	if (balanced) {
+		log('[tryJson] ✅ Phase 3: Balanced JSON found');
+		return balanced;
+	}
+
+	// Also try in original text (before markdown strip)
+	if (text !== cleaned) {
+		const balancedOriginal = findBalancedJSON(text);
+		if (balancedOriginal) {
+			log('[tryJson] ✅ Phase 3b: Balanced JSON found in original text');
+			return balancedOriginal;
+		}
+	}
+
+	// ── Phase 4: Direct repair on cleaned/original text ──
+	try {
+		const fixed = fixBrokenJSON(cleaned);
+		const parsed = JSON.parse(fixed);
+		if (parsed && typeof parsed === 'object') {
+			log('[tryJson] ✅ Phase 4: Direct repair on cleaned text successful');
+			return parsed;
+		}
+	} catch { /* continue */ }
+
+	try {
+		const fixed = fixBrokenJSON(text);
+		const parsed = JSON.parse(fixed);
+		if (parsed && typeof parsed === 'object') {
+			log('[tryJson] ✅ Phase 4b: Direct repair on original text successful');
+			return parsed;
+		}
+	} catch { /* continue */ }
+
+	console.error('[tryJson] ❌ All parsing methods failed for input:', text.substring(0, 200));
+	return null;
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 📤 EXPORTS
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+log('✅ JSON Parser v4.0 loaded (clean, secure, no code injection)');
+
+/**
+ * Normalize various JSON structures to { files: [...] } format
+ */
+function normalizeToFiles(parsed) {
+	if (!parsed) return null;
+	// Already in correct format
+	if (parsed.files && Array.isArray(parsed.files)) return parsed;
+	// If it's an array of file objects
+	if (Array.isArray(parsed)) return { files: parsed };
+	// If it has a different key containing files
+	for (const key of Object.keys(parsed)) {
+		if (Array.isArray(parsed[key]) && parsed[key].length > 0 && parsed[key][0].file) {
+			return { files: parsed[key] };
+		}
+	}
+	return null;
+}
+
+export {
+	safeString,
+	safeIncludes,
+	findBalancedJSON,
+	fixBrokenJSON,
+	tryJson,
+	normalizeToFiles
+};

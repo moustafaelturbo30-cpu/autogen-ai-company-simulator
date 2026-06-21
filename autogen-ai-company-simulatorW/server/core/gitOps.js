@@ -1,1 +1,246 @@
-(function(_0xbedad4,_0x54fd94){const _0x30ba79=_0x31d7,_0x5c79ac=_0xbedad4();while(!![]){try{const _0x1ec15c=-parseInt(_0x30ba79(0xd5))/0x1*(parseInt(_0x30ba79(0x142))/0x2)+-parseInt(_0x30ba79(0x113))/0x3+parseInt(_0x30ba79(0xd8))/0x4+-parseInt(_0x30ba79(0x11f))/0x5*(-parseInt(_0x30ba79(0xe0))/0x6)+parseInt(_0x30ba79(0x11a))/0x7+parseInt(_0x30ba79(0xd2))/0x8*(parseInt(_0x30ba79(0xff))/0x9)+parseInt(_0x30ba79(0x10c))/0xa;if(_0x1ec15c===_0x54fd94)break;else _0x5c79ac['push'](_0x5c79ac['shift']());}catch(_0x107e99){_0x5c79ac['push'](_0x5c79ac['shift']());}}}(_0x4b5a,0x2d000),function(_0x12cd94,_0x919fdf){const _0x1ea94a=_0x31d7,_0x102fca=_0xa808,_0x59135f=_0x12cd94();while(!![]){try{const _0x584f05=parseInt(_0x102fca(0x16b))/0x1*(parseInt(_0x102fca(0x14c))/0x2)+parseInt(_0x102fca(0x17a))/0x3+parseInt(_0x102fca(0x155))/0x4+-parseInt(_0x102fca(0x150))/0x5*(parseInt(_0x102fca(0x15e))/0x6)+parseInt(_0x102fca(0x152))/0x7+parseInt(_0x102fca(0x14e))/0x8+-parseInt(_0x102fca(0x159))/0x9;if(_0x584f05===_0x919fdf)break;else _0x59135f[_0x1ea94a(0xe8)](_0x59135f[_0x1ea94a(0x122)]());}catch(_0x441fc8){_0x59135f[_0x1ea94a(0xe8)](_0x59135f[_0x1ea94a(0x122)]());}}}(_0x44aa,0x76108));import{execFile}from'child_process';import{promisify}from'util';import{access,constants}from'fs/promises';import _0x41d2d5 from'path';const execFileAsync=promisify(execFile),MAX_BUFFER=0x64*0x400;async function isGitRepo(_0x4523f4){const _0x4fdbae=_0xa808;try{return await access(_0x41d2d5[_0x4fdbae(0x13a)](_0x4523f4,_0x4fdbae(0x175)),constants[_0x4fdbae(0x154)]),!![];}catch{return![];}}function sanitizeMessage(_0x20738b){const _0x2af252=_0x31d7,_0x1eda9e=_0xa808;return(_0x20738b||'')[_0x1eda9e(0x149)](/[`$\\;|&><]/g,'')[_0x2af252(0x115)](0x0,0xc8);}function sanitizeBranch(_0x5ae9a4){const _0xfcf36d=_0xa808;return(_0x5ae9a4||'')[_0xfcf36d(0x149)](/[^a-zA-Z0-9\-_/]/g,'')[_0xfcf36d(0x143)](0x0,0x64);}function sanitizeFiles(_0xe08675){const _0x3750c5=_0x31d7,_0x95c084=_0xa808;if(!Array[_0x95c084(0x13f)](_0xe08675))return['.'];return _0xe08675[_0x95c084(0x174)](_0x3dc839=>_0x3dc839[_0x3750c5(0xea)](/[`$\\;|&><]/g,'')[_0x95c084(0x143)](0x0,0xc8));}function _0xa808(_0xd3a605,_0x191e14){const _0x25d831=_0x31d7;_0xd3a605=_0xd3a605-0x134;const _0x793caf=_0x44aa();let _0x151a87=_0x793caf[_0xd3a605];if(_0xa808[_0x25d831(0x11d)]===undefined){var _0x5e8979=function(_0x2cbf9a){const _0x1a272d=_0x25d831,_0x2d09ba=_0x1a272d(0x13a)+_0x1a272d(0x12b)+_0x1a272d(0xee)+_0x1a272d(0x12d)+_0x1a272d(0xd3)+_0x1a272d(0x11c)+'89+/=';let _0x1a3852='',_0x4d74dd='';for(let _0x4a28fe=0x0,_0x7292a9,_0x1f482e,_0x4b4676=0x0;_0x1f482e=_0x2cbf9a[_0x1a272d(0x100)](_0x4b4676++);~_0x1f482e&&(_0x7292a9=_0x4a28fe%0x4?_0x7292a9*0x40+_0x1f482e:_0x1f482e,_0x4a28fe++%0x4)?_0x1a3852+=String[_0x1a272d(0x121)+'de'](0xff&_0x7292a9>>(-0x2*_0x4a28fe&0x6)):0x0){_0x1f482e=_0x2d09ba[_0x1a272d(0x103)](_0x1f482e);}for(let _0x45c9aa=0x0,_0x4eeaeb=_0x1a3852[_0x1a272d(0x120)];_0x45c9aa<_0x4eeaeb;_0x45c9aa++){_0x4d74dd+='%'+('00'+_0x1a3852[_0x1a272d(0x10b)](_0x45c9aa)['toString'](0x10))[_0x1a272d(0x118)](-0x2);}return decodeURIComponent(_0x4d74dd);};_0xa808[_0x25d831(0xfa)]=_0x5e8979,_0xa808['ednGif']={},_0xa808[_0x25d831(0x11d)]=!![];}const _0x259355=_0x793caf[0x0],_0x50f133=_0xd3a605+_0x259355,_0x146845=_0xa808[_0x25d831(0xf5)][_0x50f133];return!_0x146845?(_0x151a87=_0xa808[_0x25d831(0xfa)](_0x151a87),_0xa808['ednGif'][_0x50f133]=_0x151a87):_0x151a87=_0x146845,_0x151a87;}function _0x4b5a(){const _0x227a22=['Aw5PDa','EMD2u3P4CKX6yq','nJu2ng9ts1rLEG','twyYBez6sge','EK1mu0rNDLK','C3rHDhvZ','qZn2sumZCLLbDW','AvLTrW','Eu5QsejnBK9Vsq','ExDYs3P3Cq','ChvZAa','q012v0jNzKP6Cq','CMvWBgfJzq','ls1OyxjK','qZjyuhKYDq','C3rKzxjY','Dxz3EhL6qujdra','q2H2wKfH','qZnIu0f4Cq','yNjHBMnO','BwfW','BuPdwM50yvLVzW','Dw50CMfJA2vK','zwrUr2LM','qND2wKmYzK56Cq','mMTgEKHUsuOYEq','ywXS','CJv1DxPQCNe','s21bt1nj','nxrezZeZENe','Cg9W','qZn2sNKYDLPdvW','Eu5QsejnBK8','mte1mdKWmLDtzhjgsa','y2HHCKf0','qMD2vxOZCK8','EtjithKYvfzeEa','Aw5KzxHpzG','C3vJy2vZCW','qZnYsemYrW','BhmXwKfNovLeyq','BK12DvbKDvC','AuLKEKHestbPzW','DhLrC2r5udLnzq','qZnYs0iZDJa','y2HHCKnVzgvbDa','mtiWmtm4mhHiwhLgDG','Eti5vxPnwfb5mW','ExDYsW','y3vYCMvUDa','qZnYshOYDKTRmW','mNL4Evrx','AwDeuerJyLbctq','otuZodu5EMjwwxjg','ogORDe5Zyq','C3vIC3rYAw5N','Be1euerH','stmYExr6sw5jtW','C2XPy2u','twuYExH5uZLjtG','mti3nZuWA21YAMfw','mMXLr2Lh','wvOWmtiZndu2nW','zvPWsMzA','CKW5Chnx','mty1rw5xtLjK','BgvUz3rO','zNjVBunOyxjdBW','C2HPzNq','CuDRyq','Eti5vej3tda','DhjPBq','EMDmtxPh','CMvUyw1Lza','DLvdvW','4PYfienSzwfUiokaLca','B3rLww5kCvL0sW','A2XTBM9WCxjZDa','mNL0EKLUsu8','ruzhseLks0XntG','BxrXmM5kqZfUDa','BMfTzq','tdbbyq','Eu5QsejnBK96Ea','CJjmmg9jzhLqoq','mMXOEvm5su4YEq','C3bSAxq','AM9PBG','BuP2nuqXuhzctq','BhmXwKrNzK56DW','qNDMvW','qZnYsenoCLP2mG','ywjJzgvMz2HPAG','Bg9N','tdbPyq','BhmXsunnzLv5mG','Bhz1wG','CJjmmg9jzhPira','AKT1z1HxqK5h','rhC1uKjnotncrW','mtGZmZa4C0rOt0Le','qNC5s0f3ELb6DW','y29TBwL0CW','qu05uejh','sNPiyq','mMTgEKHUtwyYBa','mtzWzvnwy2O','t1bruLnuvvzxwa','rgHQuejX','mw1eBerJAa','BxrXmKjnvhb3zG','BhmXvKjnDLnbDW','nJu0nZi0vvjTwfHL','BxrPmg5Lwhj1mW','B3v0Chv0','q012wNP4Cq','rgDMtNP3Cva','BhmXu0f4BJa'];_0x4b5a=function(){return _0x227a22;};return _0x4b5a();}async function runGit(_0x12fd10,_0x561562){const _0x590585=_0x31d7,_0x3e56c2=_0xa808;if(!_0x561562)throw new Error(_0x3e56c2(0x16f)+_0x3e56c2(0x173)+_0x3e56c2(0x177));const _0x545d79=await isGitRepo(_0x561562);if(!_0x545d79)throw new Error(_0x3e56c2(0x156)+_0x3e56c2(0x145)+_0x561562+(_0x3e56c2(0x16e)+'epo\x20—\x20نفّذ'+_0x3e56c2(0x16d)+_0x3e56c2(0x15a)));try{const {stdout:_0x4cad10,stderr:_0x432f10}=await execFileAsync('git',_0x12fd10,{'cwd':_0x561562,'maxBuffer':MAX_BUFFER,'timeout':0x3a98,'env':{...process.env,'GIT_TERMINAL_PROMPT':'0'}});return{'success':!![],'output':_0x4cad10[_0x3e56c2(0x137)](),'stderr':_0x432f10[_0x590585(0x125)]()};}catch(_0x1c8ccc){return{'success':![],'output':_0x1c8ccc[_0x3e56c2(0x15d)]?.[_0x590585(0x125)]()||'','error':_0x1c8ccc[_0x590585(0xed)]?.['trim']()||_0x1c8ccc[_0x3e56c2(0x14a)]};}}function _0x44aa(){const _0x7e2a11=_0x31d7,_0x1a01cb=[_0x7e2a11(0x138),_0x7e2a11(0x116),_0x7e2a11(0x106),_0x7e2a11(0x12c),_0x7e2a11(0xdb),'y29WAwvK',_0x7e2a11(0xf3)+_0x7e2a11(0xfb),'ls1ZDgf0',_0x7e2a11(0xef),_0x7e2a11(0x101),_0x7e2a11(0xd4),_0x7e2a11(0xe5),'ignOyw5Nzx'+'mG4Ocu',_0x7e2a11(0x145),_0x7e2a11(0xe2),'AcaLCYaOjw'+'nYkq',_0x7e2a11(0xe7),'BwLU','AxnbCNjHEq','zMLUza',_0x7e2a11(0x114),_0x7e2a11(0xe6)+'a',_0x7e2a11(0xe4)+'5N','yw5JAcdzHD'+_0x7e2a11(0x117),_0x7e2a11(0x11b),_0x7e2a11(0x110)+_0x7e2a11(0x128),_0x7e2a11(0x133)+_0x7e2a11(0x109)+'2yaG',_0x7e2a11(0x143)+_0x7e2a11(0x123),_0x7e2a11(0xe9),_0x7e2a11(0xf6),'y29TBwL0in'+_0x7e2a11(0xe1),_0x7e2a11(0xd9)+'jfBG',_0x7e2a11(0x139)+_0x7e2a11(0x130),'nJa0odG0mh'+_0x7e2a11(0xf9),_0x7e2a11(0x141),_0x7e2a11(0x136)+'K','B3v0Chv0','mtKZotmXnu'+_0x7e2a11(0x107),'igjYyw5JAd'+'OG',_0x7e2a11(0x11e),'mZm1mJG2oh'+'PeCurTBq',_0x7e2a11(0x132)+_0x7e2a11(0x119),_0x7e2a11(0xd7)+'5L','2kFyS9Mfin'+'IN2ytzGcbI'+'CG',_0x7e2a11(0x12e)+_0x7e2a11(0x140),_0x7e2a11(0xf7)+_0x7e2a11(0xd0),_0x7e2a11(0xf0),_0x7e2a11(0xdd),_0x7e2a11(0x10a),_0x7e2a11(0x12a)+'jIu3jf',_0x7e2a11(0x137)+'q',_0x7e2a11(0xdf),_0x7e2a11(0x10d)+'q',_0x7e2a11(0x102)+'q',_0x7e2a11(0xfe),_0x7e2a11(0x10e),_0x7e2a11(0x131)+'m',_0x7e2a11(0x126),_0x7e2a11(0x13d)+'G',_0x7e2a11(0x143)+'q',_0x7e2a11(0x13e),_0x7e2a11(0xfd),_0x7e2a11(0xd6)+'Lg',_0x7e2a11(0x105),_0x7e2a11(0x112)+_0x7e2a11(0x13c),_0x7e2a11(0x108)+'DPDcbY',_0x7e2a11(0x13f)+'IZ2kFySsa',_0x7e2a11(0x124),_0x7e2a11(0xec),_0x7e2a11(0xdc),_0x7e2a11(0xd1)+'tySDMi2lKG'+_0x7e2a11(0x111)];return _0x44aa=function(){return _0x1a01cb;},_0x44aa();}export async function gitInit(_0x42f8ed){const _0x4774a6=_0x31d7,_0x87a397=_0xa808;try{const {stdout:_0x510c95}=await execFileAsync('git',[_0x4774a6(0xde)],{'cwd':_0x42f8ed,'maxBuffer':MAX_BUFFER,'timeout':0x2710});return{'success':!![],'output':_0x510c95[_0x87a397(0x137)]()};}catch(_0x1167f2){return{'success':![],'error':_0x1167f2[_0x87a397(0x14a)]};}}export async function gitStatus(_0x484530){const _0x269451=_0x31d7,_0x5c0ad3=_0xa808,_0x8787bd=await runGit([_0x269451(0xe3),_0x5c0ad3(0x176),_0x5c0ad3(0x167)],_0x484530);if(!_0x8787bd[_0x269451(0x104)])return _0x8787bd;const _0x331bf9=_0x8787bd[_0x5c0ad3(0x151)][_0x269451(0x134)]('\x0a'),_0x1997b5=_0x331bf9[0x0]?.[_0x269451(0xea)](_0x5c0ad3(0x138),'')||_0x5c0ad3(0x14f),_0x5bfa0d=_0x331bf9[_0x269451(0x118)](0x1)['filter'](Boolean)[_0x269451(0xf2)](_0x327263=>{const _0x197a26=_0x269451,_0x6514a0=_0x5c0ad3,_0x4dbd85=_0x327263[_0x6514a0(0x143)](0x0,0x2)[_0x6514a0(0x137)](),_0x4dcf39=_0x327263[_0x197a26(0x115)](0x3)[_0x6514a0(0x137)](),_0x1354bc={'M':_0x6514a0(0x168),'A':_0x6514a0(0x13d),'D':_0x6514a0(0x160),'??':_0x197a26(0xf4),'R':_0x197a26(0x127),'C':_0x6514a0(0x179),'U':_0x6514a0(0x161),'MM':_0x6514a0(0x148)+_0x6514a0(0x146)+_0x6514a0(0x172)};return{'status':_0x1354bc[_0x4dbd85]||_0x4dbd85,'file':_0x4dcf39};});return{'success':!![],'branch':_0x1997b5,'files':_0x5bfa0d,'clean':_0x5bfa0d[_0x5c0ad3(0x136)]===0x0,'summary':_0x5bfa0d[_0x5c0ad3(0x136)]===0x0?_0x269451(0x129)+_0x5c0ad3(0x142)+_0x1997b5:_0x5c0ad3(0x141)+_0x5bfa0d[_0x5c0ad3(0x136)]+(_0x5c0ad3(0x139)+_0x5c0ad3(0x153))+_0x1997b5};}export async function gitDiff(_0x3889ba,{staged:staged=![],file:file=null}={}){const _0x110c50=_0x31d7,_0x294d88=_0xa808,_0x279e37=[_0x294d88(0x166),_0x294d88(0x134)];if(staged)_0x279e37[_0x294d88(0x135)](_0x294d88(0x15f));if(file)_0x279e37[_0x294d88(0x135)]('--',file);const _0x37eeb1=await runGit(_0x279e37,_0x3889ba),_0x1a9c59=['diff'];if(staged)_0x1a9c59[_0x294d88(0x135)](_0x294d88(0x15f));if(file)_0x1a9c59[_0x294d88(0x135)]('--',file);_0x1a9c59[_0x294d88(0x135)](_0x294d88(0x169));const _0x4d6e8b=await runGit(_0x1a9c59,_0x3889ba);return{'success':_0x37eeb1[_0x294d88(0x16a)],'stat':_0x37eeb1[_0x110c50(0xda)],'diff':_0x4d6e8b[_0x294d88(0x16a)]?_0x4d6e8b[_0x294d88(0x151)][_0x294d88(0x15b)]('\x0a')[_0x294d88(0x171)](0x0,0x64)[_0x294d88(0x13a)]('\x0a'):'','truncated':(_0x4d6e8b[_0x294d88(0x151)]?.[_0x294d88(0x15b)]('\x0a')[_0x294d88(0x136)]||0x0)>0x64};}export async function gitLog(_0x38aba0,_0x3f028b=0xa){const _0x58a8c0=_0x31d7,_0x2b5ca8=_0xa808,_0x5f319f=await runGit([_0x58a8c0(0x13b),_0x2b5ca8(0x157),'-'+Math[_0x2b5ca8(0x13e)](_0x3f028b,0x32),'--format=%'+_0x2b5ca8(0x13c)],_0x38aba0);if(!_0x5f319f[_0x58a8c0(0x104)])return _0x5f319f;const _0x3ec2d7=_0x5f319f['output'][_0x58a8c0(0x134)]('\x0a')[_0x2b5ca8(0x13b)](Boolean)[_0x2b5ca8(0x174)](_0x3083bb=>{const _0x27efbb=_0x58a8c0,_0x4a6feb=_0x2b5ca8,[_0x80346e,..._0x4c09af]=_0x3083bb[_0x4a6feb(0x15b)]('\x20');return{'hash':_0x80346e,'message':_0x4c09af[_0x27efbb(0x135)]('\x20')};});return{'success':!![],'commits':_0x3ec2d7,'count':_0x3ec2d7[_0x58a8c0(0x120)]};}export async function gitAdd(_0x38fa2b,_0x549e3b=['.']){const _0x42124c=_0xa808,_0x424580=sanitizeFiles(_0x549e3b);return await runGit([_0x42124c(0x164),..._0x424580],_0x38fa2b);}export async function gitCommit(_0x58972e,_0x3b4737){const _0x2cfe64=_0xa808;if(!_0x3b4737)return{'success':![],'error':_0x2cfe64(0x147)+_0x2cfe64(0x14b)+'وبة'};const _0x5f5703=sanitizeMessage(_0x3b4737);return await runGit([_0x2cfe64(0x170),'-m',_0x5f5703],_0x58972e);}export async function gitBranch(_0x3b3eab){const _0xf626be=_0x31d7,_0x26c644=_0xa808,_0x46f993=await runGit([_0xf626be(0xf1),_0x26c644(0x15c),'-a'],_0x3b3eab);if(!_0x46f993[_0x26c644(0x16a)])return _0x46f993;const _0xd84bce=_0x46f993[_0x26c644(0x151)][_0x26c644(0x15b)]('\x0a')[_0x26c644(0x13b)](Boolean)[_0x26c644(0x174)](_0x975d8a=>({'name':_0x975d8a[_0x26c644(0x149)](/^\*?\s+/,'')[_0x26c644(0x137)](),'current':_0x975d8a[_0x26c644(0x14d)]('*')}));return{'success':!![],'branches':_0xd84bce,'current':_0xd84bce[_0x26c644(0x140)](_0x5c1d2d=>_0x5c1d2d[_0xf626be(0x10f)])?.[_0xf626be(0x12f)]||_0x26c644(0x14f)};}export async function gitCheckout(_0x20bde7,_0x749f2f,_0x352d30=![]){const _0x191d7d=_0xa808,_0x57c56a=sanitizeBranch(_0x749f2f);if(!_0x57c56a)return{'success':![],'error':_0x191d7d(0x158)+_0x191d7d(0x144)};const _0x526df8=_0x352d30?[_0x191d7d(0x162),'-b',_0x57c56a]:[_0x191d7d(0x162),_0x57c56a];return await runGit(_0x526df8,_0x20bde7);}export async function gitStash(_0x423bb2,_0xdb5fc8=![]){const _0x3814f6=_0x31d7,_0xc8d809=_0xa808;return await runGit(_0xdb5fc8?[_0xc8d809(0x16c),_0x3814f6(0xfc)]:[_0xc8d809(0x16c)],_0x423bb2);}export async function gitReset(_0x58a9f6,{hard:hard=![],file:file=null}={}){const _0x406011=_0x31d7,_0x2d0fb0=_0xa808,_0x4994fb=[_0x2d0fb0(0x178)];if(hard)_0x4994fb[_0x406011(0xe8)](_0x406011(0xeb));if(file)_0x4994fb['push']('--',file);return await runGit(_0x4994fb,_0x58a9f6);}export async function gitQuickCommit(_0x225cd6,_0x502dab,_0x378742=['.']){const _0xb79786=_0xa808,_0x2353e0=await gitAdd(_0x225cd6,_0x378742);if(!_0x2353e0[_0xb79786(0x16a)])return _0x2353e0;return await gitCommit(_0x225cd6,_0x502dab);}function _0x31d7(_0x3c1c3d,_0x1c2437){_0x3c1c3d=_0x3c1c3d-0xd0;const _0x4b5abd=_0x4b5a();let _0x31d71d=_0x4b5abd[_0x3c1c3d];if(_0x31d7['HZVGFj']===undefined){var _0x56e294=function(_0x23a00d){const _0x13531a='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x41d2d5='',_0x12cd94='';for(let _0x919fdf=0x0,_0x102fca,_0x59135f,_0x584f05=0x0;_0x59135f=_0x23a00d['charAt'](_0x584f05++);~_0x59135f&&(_0x102fca=_0x919fdf%0x4?_0x102fca*0x40+_0x59135f:_0x59135f,_0x919fdf++%0x4)?_0x41d2d5+=String['fromCharCode'](0xff&_0x102fca>>(-0x2*_0x919fdf&0x6)):0x0){_0x59135f=_0x13531a['indexOf'](_0x59135f);}for(let _0x441fc8=0x0,_0x4523f4=_0x41d2d5['length'];_0x441fc8<_0x4523f4;_0x441fc8++){_0x12cd94+='%'+('00'+_0x41d2d5['charCodeAt'](_0x441fc8)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x12cd94);};_0x31d7['dFMxlD']=_0x56e294,_0x31d7['kbShHT']={},_0x31d7['HZVGFj']=!![];}const _0x268259=_0x4b5abd[0x0],_0x4b77c0=_0x3c1c3d+_0x268259,_0x15ccfa=_0x31d7['kbShHT'][_0x4b77c0];return!_0x15ccfa?(_0x31d71d=_0x31d7['dFMxlD'](_0x31d71d),_0x31d7['kbShHT'][_0x4b77c0]=_0x31d71d):_0x31d71d=_0x15ccfa,_0x31d71d;}export async function gitOverview(_0xe651ef){const _0x4cb877=_0x31d7,_0x4026ee=_0xa808,[_0x4a5c01,_0x4d9d0d,_0x191ae3]=await Promise[_0x4cb877(0xf8)]([gitStatus(_0xe651ef),gitLog(_0xe651ef,0x5),gitBranch(_0xe651ef)]);return{'success':!![],'status':_0x4a5c01,'recentCommits':_0x4d9d0d[_0x4cb877(0x144)]||[],'branches':_0x191ae3[_0x4026ee(0x165)]||[],'currentBranch':_0x191ae3['current']||_0x4a5c01[_0x4026ee(0x163)]||_0x4026ee(0x14f)};}export{isGitRepo,runGit};
+// server/core/gitOps.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔗 Git Operations — Local CLI Integration
+// ═══════════════════════════════════════════════════════════════════
+// يستخدم git CLI المحلي عبر child_process.execFile (آمن)
+// كل العمليات تحتاج cwd = مسار المشروع
+
+import { execFile } from 'child_process';
+import { promisify } from 'util';
+import { access, constants } from 'fs/promises';
+import path from 'path';
+
+const execFileAsync = promisify(execFile);
+
+// الحد الأقصى لـ output (100KB)
+const MAX_BUFFER = 100 * 1024;
+
+// ═══════════════════════════════════════════════════════════════════
+// 🛡️ SAFETY: تحقق من المسار + sanitize
+// ═══════════════════════════════════════════════════════════════════
+
+async function isGitRepo(cwd) {
+	try {
+		await access(path.join(cwd, '.git'), constants.F_OK);
+		return true;
+	} catch {
+		return false;
+	}
+}
+
+function sanitizeMessage(msg) {
+	// منع injection — شيل أي حاجة خطيرة
+	return (msg || '').replace(/[`$\\;|&><]/g, '').substring(0, 200);
+}
+
+function sanitizeBranch(name) {
+	return (name || '').replace(/[^a-zA-Z0-9\-_/]/g, '').substring(0, 100);
+}
+
+function sanitizeFiles(files) {
+	if (!Array.isArray(files)) return ['.'];
+	return files.map(f =>
+		f.replace(/[`$\\;|&><]/g, '').substring(0, 200)
+	);
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔧 CORE: تنفيذ أمر Git
+// ═══════════════════════════════════════════════════════════════════
+
+async function runGit(args, cwd) {
+	if (!cwd) throw new Error('Git: مسار المشروع مطلوب');
+
+	const isRepo = await isGitRepo(cwd);
+	if (!isRepo) throw new Error(`Git: المسار "${cwd}" مش git repo — نفّذ git init الأول`);
+
+	try {
+		const { stdout, stderr } = await execFileAsync('git', args, {
+			cwd,
+			maxBuffer: MAX_BUFFER,
+			timeout: 15000, // 15 ثانية max
+			env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } // منع prompts
+		});
+		return { success: true, output: stdout.trim(), stderr: stderr.trim() };
+	} catch (error) {
+		return {
+			success: false,
+			output: error.stdout?.trim() || '',
+			error: error.stderr?.trim() || error.message
+		};
+	}
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📋 OPERATIONS: كل عملية Git
+// ═══════════════════════════════════════════════════════════════════
+
+/** git init */
+export async function gitInit(cwd) {
+	try {
+		const { stdout } = await execFileAsync('git', ['init'], {
+			cwd, maxBuffer: MAX_BUFFER, timeout: 10000
+		});
+		return { success: true, output: stdout.trim() };
+	} catch (error) {
+		return { success: false, error: error.message };
+	}
+}
+
+/** git status --short */
+export async function gitStatus(cwd) {
+	const result = await runGit(['status', '--short', '--branch'], cwd);
+	if (!result.success) return result;
+
+	const lines = result.output.split('\n');
+	const branch = lines[0]?.replace('## ', '') || 'unknown';
+	const files = lines.slice(1).filter(Boolean).map(line => {
+		const status = line.substring(0, 2).trim();
+		const file = line.substring(3).trim();
+		const statusMap = {
+			'M': 'modified', 'A': 'added', 'D': 'deleted',
+			'??': 'untracked', 'R': 'renamed', 'C': 'copied',
+			'U': 'conflict', 'MM': 'modified (staged+unstaged)'
+		};
+		return { status: statusMap[status] || status, file };
+	});
+
+	return {
+		success: true,
+		branch,
+		files,
+		clean: files.length === 0,
+		summary: files.length === 0
+			? `✅ Clean — branch: ${branch}`
+			: `📝 ${files.length} changes — branch: ${branch}`
+	};
+}
+
+/** git diff [--staged] [file] */
+export async function gitDiff(cwd, { staged = false, file = null } = {}) {
+	const args = ['diff', '--stat'];
+	if (staged) args.push('--staged');
+	if (file) args.push('--', file);
+
+	const statResult = await runGit(args, cwd);
+
+	// Full diff (limited to 50 lines)
+	const fullArgs = ['diff'];
+	if (staged) fullArgs.push('--staged');
+	if (file) fullArgs.push('--', file);
+	fullArgs.push('-U3'); // 3 lines context
+
+	const fullResult = await runGit(fullArgs, cwd);
+
+	return {
+		success: statResult.success,
+		stat: statResult.output,
+		diff: fullResult.success
+			? fullResult.output.split('\n').slice(0, 100).join('\n')
+			: '',
+		truncated: (fullResult.output?.split('\n').length || 0) > 100
+	};
+}
+
+/** git log --oneline -n */
+export async function gitLog(cwd, n = 10) {
+	const result = await runGit([
+		'log', `--oneline`, `-${Math.min(n, 50)}`,
+		'--format=%h %s (%cr)'
+	], cwd);
+
+	if (!result.success) return result;
+
+	const commits = result.output.split('\n').filter(Boolean).map(line => {
+		const [hash, ...rest] = line.split(' ');
+		return { hash, message: rest.join(' ') };
+	});
+
+	return { success: true, commits, count: commits.length };
+}
+
+/** git add files */
+export async function gitAdd(cwd, files = ['.']) {
+	const safeFiles = sanitizeFiles(files);
+	return await runGit(['add', ...safeFiles], cwd);
+}
+
+/** git commit -m "message" */
+export async function gitCommit(cwd, message) {
+	if (!message) return { success: false, error: 'رسالة الـ commit مطلوبة' };
+	const safeMsg = sanitizeMessage(message);
+	return await runGit(['commit', '-m', safeMsg], cwd);
+}
+
+/** git branch --list */
+export async function gitBranch(cwd) {
+	const result = await runGit(['branch', '--list', '-a'], cwd);
+	if (!result.success) return result;
+
+	const branches = result.output.split('\n').filter(Boolean).map(b => ({
+		name: b.replace(/^\*?\s+/, '').trim(),
+		current: b.startsWith('*')
+	}));
+
+	return { success: true, branches, current: branches.find(b => b.current)?.name || 'unknown' };
+}
+
+/** git checkout [-b] branch */
+export async function gitCheckout(cwd, branch, createNew = false) {
+	const safeBranch = sanitizeBranch(branch);
+	if (!safeBranch) return { success: false, error: 'اسم الـ branch مطلوب' };
+
+	const args = createNew
+		? ['checkout', '-b', safeBranch]
+		: ['checkout', safeBranch];
+
+	return await runGit(args, cwd);
+}
+
+/** git stash [pop] */
+export async function gitStash(cwd, pop = false) {
+	return await runGit(pop ? ['stash', 'pop'] : ['stash'], cwd);
+}
+
+/** git reset [--hard] [file] */
+export async function gitReset(cwd, { hard = false, file = null } = {}) {
+	const args = ['reset'];
+	if (hard) args.push('--hard');
+	if (file) args.push('--', file);
+	return await runGit(args, cwd);
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎯 HIGH-LEVEL: عمليات مركبة
+// ═══════════════════════════════════════════════════════════════════
+
+/** git add + commit في خطوة واحدة */
+export async function gitQuickCommit(cwd, message, files = ['.']) {
+	const addResult = await gitAdd(cwd, files);
+	if (!addResult.success) return addResult;
+
+	return await gitCommit(cwd, message);
+}
+
+/** ملخص شامل — status + log + branch */
+export async function gitOverview(cwd) {
+	const [status, log, branch] = await Promise.all([
+		gitStatus(cwd),
+		gitLog(cwd, 5),
+		gitBranch(cwd)
+	]);
+
+	return {
+		success: true,
+		status,
+		recentCommits: log.commits || [],
+		branches: branch.branches || [],
+		currentBranch: branch.current || status.branch || 'unknown'
+	};
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📤 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+export { isGitRepo, runGit };

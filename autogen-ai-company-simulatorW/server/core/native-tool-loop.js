@@ -1,1 +1,336 @@
-const _0x48b96c=_0x57a1;(function(_0x238592,_0x358202){const _0x7a578a=_0x57a1,_0x127ee5=_0x238592();while(!![]){try{const _0x50c535=parseInt(_0x7a578a(0x85))/0x1*(-parseInt(_0x7a578a(0xc3))/0x2)+-parseInt(_0x7a578a(0xbf))/0x3+-parseInt(_0x7a578a(0x15b))/0x4+parseInt(_0x7a578a(0x131))/0x5+-parseInt(_0x7a578a(0x7e))/0x6+parseInt(_0x7a578a(0x15e))/0x7*(-parseInt(_0x7a578a(0x165))/0x8)+parseInt(_0x7a578a(0xe7))/0x9;if(_0x50c535===_0x358202)break;else _0x127ee5['push'](_0x127ee5['shift']());}catch(_0x29d956){_0x127ee5['push'](_0x127ee5['shift']());}}}(_0x2f99,0x3cd83));const _0x2ea6e0=_0x1ad1;(function(_0x3a1fa1,_0x1cf1da){const _0x337670=_0x57a1,_0x488e66=_0x1ad1,_0x35b8d7=_0x3a1fa1();while(!![]){try{const _0x51139c=parseInt(_0x488e66(0x242))/0x1+parseInt(_0x488e66(0x265))/0x2+-parseInt(_0x488e66(0x248))/0x3*(parseInt(_0x488e66(0x278))/0x4)+parseInt(_0x488e66(0x1fc))/0x5*(parseInt(_0x488e66(0x208))/0x6)+parseInt(_0x488e66(0x269))/0x7*(-parseInt(_0x488e66(0x229))/0x8)+parseInt(_0x488e66(0x21d))/0x9+parseInt(_0x488e66(0x25b))/0xa*(-parseInt(_0x488e66(0x24b))/0xb);if(_0x51139c===_0x1cf1da)break;else _0x35b8d7[_0x337670(0xfe)](_0x35b8d7[_0x337670(0x11a)]());}catch(_0x1519a8){_0x35b8d7['push'](_0x35b8d7[_0x337670(0x11a)]());}}}(_0x36b7,0x49ce5));import{log}from'../utils/logging.js';import{toolPendingMap,toolDoneMap}from'../utils/tool-mappings.js';import{chatWithModel}from'./llm.js';import{MODELS,OPENAI_MODEL_ID,resolveProvider}from'../config/models.config.js';import{verifyReasoningGate,checkAndInstallDeps,checkPlanAdherence,verifyStepOutput,verifyTaskCompletion}from'../utils/agent-gates.js';function _0x36b7(){const _0x30705a=_0x57a1,_0x429776=['lIbqBgvHC2'+_0x30705a(0xa2),_0x30705a(0x7b),_0x30705a(0x8c),'ywXSB3DLza',_0x30705a(0x147)+'1LBq','zMfPBgvKig'+_0x30705a(0x107),_0x30705a(0xe9)+_0x30705a(0xbd),_0x30705a(0x89),'mJi3mZK5ne'+'zLrg9rBq',_0x30705a(0x10c)+'nHCW','qMvMB3jLig'+_0x30705a(0xcd),'zxrPB24','qwjZB2X1Dg'+_0x30705a(0x9b),'AxrLCMf0Aw'+_0x30705a(0x114),_0x30705a(0x7f),'y29TBwfUza',_0x30705a(0xce)+'zPyW',_0x30705a(0x104),_0x30705a(0x80),_0x30705a(0x120)+_0x30705a(0x79),_0x30705a(0xde)+'vWBa',_0x30705a(0x141)+_0x30705a(0x137),'yxv0BW',_0x30705a(0x150),_0x30705a(0xa3)+_0x30705a(0x133),'BgvUz3rO',_0x30705a(0xaa),_0x30705a(0xe0),_0x30705a(0x110),'mZq1odeXnx'+_0x30705a(0x91),_0x30705a(0x8b)+'vS','D2LUzYbJB2'+_0x30705a(0x133),_0x30705a(0x93),_0x30705a(0x122)+'kDJcbb',_0x30705a(0x156)+'CU',_0x30705a(0xd7)+_0x30705a(0x10f),'y2vZC2fYEs'+'b0BW','ihWGDg9VBh'+'m9',_0x30705a(0x153),_0x30705a(0xb8)+'LHDa',_0x30705a(0xee)+_0x30705a(0xe5),_0x30705a(0xcf)+_0x30705a(0x78),_0x30705a(0x8f)+_0x30705a(0xf4),_0x30705a(0x15d)+_0x30705a(0x13c),'DgfZA19JB2'+'1WBa',_0x30705a(0x10a)+_0x30705a(0x7d),'B3bLBNjVDx'+_0x30705a(0x9f),_0x30705a(0xca),_0x30705a(0x160),_0x30705a(0xf2),_0x30705a(0x136)+_0x30705a(0x152),_0x30705a(0x130),'yMfZzvvYBa','ChjVDMLKzx'+'i',_0x30705a(0x10d),_0x30705a(0x86)+_0x30705a(0xb4),_0x30705a(0x121)+_0x30705a(0xb2),_0x30705a(0xb5)+_0x30705a(0x14e),_0x30705a(0xdc),_0x30705a(0x7c)+_0x30705a(0xc5),_0x30705a(0xab),_0x30705a(0xfb),_0x30705a(0xc4)+_0x30705a(0x128),'BwvZC2fNzq','zwrPDf9MAw'+'XL',_0x30705a(0xb9),_0x30705a(0x15f)+'rLqMLq',_0x30705a(0x162)+_0x30705a(0xa4),_0x30705a(0x100)+'qGsq',_0x30705a(0x12a),_0x30705a(0x92)+_0x30705a(0xa5),'y2HHDa',_0x30705a(0x82)+'5Z','BNzPzgLH',_0x30705a(0x14b)+_0x30705a(0xba),_0x30705a(0x157)+'e',_0x30705a(0xd2)+'vK',_0x30705a(0x129)+'LMAwnH',_0x30705a(0x119),_0x30705a(0xf6)+_0x30705a(0xd3),_0x30705a(0x161),_0x30705a(0xb0),_0x30705a(0x103),_0x30705a(0x96)+_0x30705a(0x13a),'q0Hbva',_0x30705a(0x122)+'kAOo+4JYbw',_0x30705a(0xf0)+_0x30705a(0x13f),'DgfYDgLUzY'+_0x30705a(0x11b),_0x30705a(0x14c)+'LZia',_0x30705a(0xa7)+_0x30705a(0x151),_0x30705a(0x98)+_0x30705a(0xc9),_0x30705a(0x102)+_0x30705a(0x8d),_0x30705a(0xdb)+'CGzW',_0x30705a(0xd5),'CMvHC29U','Dg9VBa',_0x30705a(0xa0),'w05HDgL2zv'+_0x30705a(0xfc),_0x30705a(0xe8),_0x30705a(0xd8)+'cFM6dVUi8G',_0x30705a(0xd0)+_0x30705a(0x11b),_0x30705a(0xff)+_0x30705a(0x127),_0x30705a(0xd8)+'cFKQWGqW','BeXVB3bDip'+_0x30705a(0xaf),_0x30705a(0xda)+_0x30705a(0x159),_0x30705a(0xbb)+'G',_0x30705a(0xc6)+'fKzq',_0x30705a(0x11d),_0x30705a(0x109)+_0x30705a(0x90),_0x30705a(0x10b),_0x30705a(0x13b),'C3rYAw5NAw'+'z5',_0x30705a(0x13d),'C3rHDhvZ',_0x30705a(0x124),_0x30705a(0x12c),'DgvTCgvYyx'+_0x30705a(0xa6),_0x30705a(0xa8)+_0x30705a(0x155),_0x30705a(0xdf),_0x30705a(0x113),_0x30705a(0xf5)+_0x30705a(0x12d),_0x30705a(0xd9)+_0x30705a(0x14d),_0x30705a(0x15c)+'LZia',_0x30705a(0x13e)+_0x30705a(0xc2),_0x30705a(0xa1),_0x30705a(0xf3)+'4',_0x30705a(0xc0)+_0x30705a(0x11c),'B3iGyxnZDw'+_0x30705a(0x9e),_0x30705a(0xac)+_0x30705a(0xcb),_0x30705a(0x87)+_0x30705a(0x14f),_0x30705a(0x11f)+_0x30705a(0xbe),'AxqGD29YA3'+_0x30705a(0x158),_0x30705a(0x164),'C2XPy2u',_0x30705a(0xef)+'vFyW',_0x30705a(0x126),_0x30705a(0x7a)+_0x30705a(0x106),'C3rYAw5N',_0x30705a(0x122)+_0x30705a(0x81),_0x30705a(0xd8)+_0x30705a(0x11e),_0x30705a(0xcc)+'n0Aq',_0x30705a(0x15a),'Cgf0Aa',_0x30705a(0x135),_0x30705a(0xd1)+_0x30705a(0xad),_0x30705a(0xeb),_0x30705a(0x140),_0x30705a(0xb6),_0x30705a(0x8a)+_0x30705a(0xfc),_0x30705a(0xea)+'a',_0x30705a(0xe3)+'50',_0x30705a(0x148)+_0x30705a(0xb3),_0x30705a(0xe4)+_0x30705a(0x7d),_0x30705a(0xd4),_0x30705a(0x105)+'u',_0x30705a(0x134)+_0x30705a(0x95),_0x30705a(0x118)+_0x30705a(0x139)];return _0x36b7=function(){return _0x429776;},_0x36b7();}import{prepareAgentContext}from'./llm.js';const MAX_ITERATIONS=0xa,OUTPUT_MAX_CHARS=0x2ee0,FILE_TOOLS=new Set(['write_to_f'+_0x2ea6e0(0x23d),_0x2ea6e0(0x282),_0x2ea6e0(0x22b)+_0x48b96c(0x149),_0x2ea6e0(0x240),'multi_edit',_0x2ea6e0(0x214)+_0x2ea6e0(0x286)+_0x2ea6e0(0x236)]),NATIVE_CAPABLE_PROVIDERS=new Set([_0x2ea6e0(0x21e),'freemodel-'+'claude',_0x2ea6e0(0x27b),_0x2ea6e0(0x249),_0x2ea6e0(0x22e)]);function _0x57a1(_0x44eb07,_0xebee99){_0x44eb07=_0x44eb07-0x78;const _0x2f996e=_0x2f99();let _0x57a12f=_0x2f996e[_0x44eb07];if(_0x57a1['lhCQKn']===undefined){var _0x22364f=function(_0x102ef1){const _0x26c6c4='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3a1fa1='',_0x1cf1da='';for(let _0x488e66=0x0,_0x35b8d7,_0x51139c,_0x1519a8=0x0;_0x51139c=_0x102ef1['charAt'](_0x1519a8++);~_0x51139c&&(_0x35b8d7=_0x488e66%0x4?_0x35b8d7*0x40+_0x51139c:_0x51139c,_0x488e66++%0x4)?_0x3a1fa1+=String['fromCharCode'](0xff&_0x35b8d7>>(-0x2*_0x488e66&0x6)):0x0){_0x51139c=_0x26c6c4['indexOf'](_0x51139c);}for(let _0x429776=0x0,_0x41f664=_0x3a1fa1['length'];_0x429776<_0x41f664;_0x429776++){_0x1cf1da+='%'+('00'+_0x3a1fa1['charCodeAt'](_0x429776)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x1cf1da);};_0x57a1['CHtKQF']=_0x22364f,_0x57a1['mHJawM']={},_0x57a1['lhCQKn']=!![];}const _0x50145f=_0x2f996e[0x0],_0x4dac5d=_0x44eb07+_0x50145f,_0x34a88a=_0x57a1['mHJawM'][_0x4dac5d];return!_0x34a88a?(_0x57a12f=_0x57a1['CHtKQF'](_0x57a12f),_0x57a1['mHJawM'][_0x4dac5d]=_0x57a12f):_0x57a12f=_0x34a88a,_0x57a12f;}export function supportsNativeFunctionCalling(_0x41f664){const _0x1fecca=_0x2ea6e0;if(!_0x41f664)return![];const _0x2850a8=resolveProvider(_0x41f664);return NATIVE_CAPABLE_PROVIDERS[_0x1fecca(0x262)](_0x2850a8[_0x1fecca(0x235)]);}export async function runNativeToolLoop({agentKey:_0x360c9b,messages:_0x50608c,toolManager:_0x161998,context:_0x487ab7,options:options={}}){const _0x532d5b=_0x48b96c,_0x595f88=_0x2ea6e0,{sse:_0x5e9f7b,workspacePath:_0x544b1c,nativeApply:_0x6aeb1,agentId:_0x567fd9,agentName:_0x58788b,sid:_0x4f0c36,pendingTerminalCommands:_0x106bf2}=_0x487ab7,_0x384cc6=_0x487ab7[_0x595f88(0x212)]||(_0x15f11f=>_0x5e9f7b?.[_0x595f88(0x20e)]?.(_0x15f11f)),_0x13f2f6=_0x487ab7[_0x595f88(0x1ff)+'k']||(_0x12e3b3=>_0x5e9f7b?.[_0x595f88(0x21b)]?.(_0x12e3b3)),{finalMessages:_0x152418,chatMode:_0x258b5c}=await prepareAgentContext(_0x360c9b,_0x50608c,{...options,'nativeToolsMode':!![]}),_0x5231fe=options[_0x595f88(0x252)]||OPENAI_MODEL_ID||MODELS[_0x532d5b(0xc8)]||MODELS[_0x595f88(0x254)],_0x561a18=_0x161998['getOpenAIT'+_0x595f88(0x27c)]();let _0x4f48fb=[..._0x152418],_0x5e98e9='',_0xe07406=0x0,_0x46e34e=![];log(_0x595f88(0x261)+_0x595f88(0x267)+_0x595f88(0x257)+_0x532d5b(0x132)+_0x5231fe+_0x595f88(0x225)+_0x561a18[_0x595f88(0x219)]);for(let _0x1d5451=0x0;_0x1d5451<MAX_ITERATIONS;_0x1d5451++){let _0x26cdc9;try{_0x26cdc9=await _chatWithTools(_0x5231fe,_0x4f48fb,_0x561a18,{'temperature':_0x258b5c===_0x595f88(0x26e)?0.7:0.3});}catch(_0x93c30c){log(_0x595f88(0x261)+_0x595f88(0x221)+_0x532d5b(0xfd)+_0x595f88(0x22d)+'n\x20'+_0x1d5451+':\x20'+_0x93c30c[_0x595f88(0x23f)]);throw _0x93c30c;}const _0x254aad=_0x26cdc9[_0x532d5b(0x145)]?.[0x0];if(!_0x254aad?.[_0x595f88(0x23f)]){log(_0x595f88(0x261)+'lLoop]\x20⚠️\x20E'+_0x595f88(0x232)+_0x532d5b(0x97)+_0x595f88(0x270));break;}const _0x91a32f=_0x254aad[_0x595f88(0x23f)];_0x91a32f[_0x595f88(0x260)]&&(_0x5e98e9+=_0x91a32f[_0x595f88(0x260)],_0x13f2f6(_0x91a32f[_0x595f88(0x260)]));const _0x2357b2=_0x91a32f['tool_calls'],_0x307e18=_0x254aad[_0x532d5b(0x115)+_0x595f88(0x26b)];if(!_0x2357b2?.[_0x595f88(0x219)]||_0x307e18===_0x532d5b(0x94)){if(options[_0x595f88(0x217)]===_0x595f88(0x247)||_0x1d5451===0x0&&!_0x2357b2?.[_0x595f88(0x219)])return log(_0x595f88(0x261)+_0x595f88(0x266)+_0x532d5b(0x83)+_0x595f88(0x275)+_0x595f88(0x24a)+_0x595f88(0x1f0)),_0x384cc6({'type':_0x595f88(0x22c)+_0x595f88(0x251),'agentId':_0x567fd9||_0x360c9b,'agentName':_0x58788b||_0x360c9b,'status':_0x595f88(0x276)}),{'text':_0x5e98e9,'fileOpsEmitted':_0xe07406,'iterations':_0x1d5451+0x1};if(!_0x46e34e){_0x46e34e=!![],_0x4f48fb[_0x595f88(0x24e)]({'role':_0x595f88(0x211),'content':_0x595f88(0x20a)+_0x595f88(0x27a)+_0x595f88(0x218)+_0x532d5b(0x117)+_0x595f88(0x228)+_0x595f88(0x24f)+_0x595f88(0x244)+_0x532d5b(0x112)+_0x595f88(0x258)+_0x595f88(0x27f)+_0x595f88(0x283)+_0x595f88(0x1fe)+_0x595f88(0x237)+_0x595f88(0x268)+_0x532d5b(0xe1)+_0x595f88(0x204)+_0x595f88(0x1fa)+_0x595f88(0x215)+_0x595f88(0x246)+_0x595f88(0x243)+_0x595f88(0x223)+_0x595f88(0x25a)+_0x595f88(0x239)+_0x595f88(0x224)+_0x595f88(0x26c)+_0x595f88(0x202)}),log(_0x595f88(0x261)+_0x595f88(0x28b)+_0x595f88(0x253)+_0x595f88(0x23b)+_0x595f88(0x230));continue;}const _0x459267=await verifyTaskCompletion(_0x4f48fb,{'sid':_0x4f0c36,'workspacePath':_0x544b1c});if(!_0x459267[_0x532d5b(0x9c)]){const _0x68d032=_0x4f48fb[_0x595f88(0x273)](_0x56d65d=>_0x56d65d[_0x595f88(0x201)]===_0x532d5b(0x8e)&&_0x56d65d[_0x595f88(0x260)][_0x532d5b(0x163)](_0x595f88(0x24d)+_0x532d5b(0x154)+'d:'))[_0x595f88(0x219)];if(_0x68d032<0x2){_0x4f48fb['push']({'role':_0x595f88(0x211),'content':_0x595f88(0x24d)+_0x532d5b(0x154)+_0x595f88(0x231)+_0x459267[_0x595f88(0x25e)]+(_0x595f88(0x200)+_0x595f88(0x210)+_0x595f88(0x280)+_0x532d5b(0xbc)+_0x595f88(0x281)+_0x595f88(0x259)+_0x595f88(0x222))});continue;}log(_0x595f88(0x261)+_0x595f88(0x255)+_0x532d5b(0x146)+_0x595f88(0x288)+_0x532d5b(0x12f)+_0x595f88(0x213)+_0x595f88(0x21f)+_0x595f88(0x20b));}return log(_0x595f88(0x261)+_0x532d5b(0xdd)+_0x595f88(0x264)+_0x595f88(0x20d)+'='+(_0x1d5451+0x1)+(_0x532d5b(0x144)+'=')+_0xe07406),_0x384cc6({'type':_0x595f88(0x22c)+_0x595f88(0x251),'agentId':_0x567fd9||_0x360c9b,'agentName':_0x58788b||_0x360c9b,'status':_0x595f88(0x276)}),{'text':_0x5e98e9,'fileOpsEmitted':_0xe07406,'iterations':_0x1d5451+0x1};}_0x4f48fb[_0x595f88(0x24e)]({'role':_0x595f88(0x1f9),'content':_0x91a32f[_0x595f88(0x260)]??null,'tool_calls':_0x2357b2});for(const _0x5bacf9 of _0x2357b2){const _0x17565c=_0x5bacf9[_0x595f88(0x27d)]?.[_0x595f88(0x1f5)];let _0xa04597={};try{_0xa04597=JSON[_0x532d5b(0xe6)](_0x5bacf9[_0x595f88(0x27d)]?.[_0x532d5b(0x125)]||'{}');}catch(_0x2386ca){log(_0x595f88(0x261)+_0x595f88(0x28a)+'SON\x20parse\x20'+_0x595f88(0x205)+'\x20'+_0x17565c+':\x20'+_0x2386ca[_0x595f88(0x23f)]),_0x4f48fb[_0x595f88(0x24e)]({'role':_0x595f88(0x25f),'tool_call_id':_0x5bacf9['id'],'content':_0x532d5b(0xc7)+_0x595f88(0x1f8)+_0x2386ca[_0x595f88(0x23f)]});continue;}const _0x152365=await checkPlanAdherence(_0x17565c,_0xa04597,_0x4f48fb,{'sid':_0x4f0c36,'workspacePath':_0x544b1c});if(!_0x152365[_0x595f88(0x284)]){log(_0x595f88(0x261)+_0x532d5b(0xc1)+_0x595f88(0x227)+_0x532d5b(0x116)+'d\x20'+_0x17565c+':\x20'+_0x152365[_0x595f88(0x25e)]),_0x4f48fb[_0x532d5b(0xfe)]({'role':_0x532d5b(0x143),'tool_call_id':_0x5bacf9['id'],'content':_0x152365[_0x595f88(0x25e)]});continue;}const _0x4152b5=await verifyReasoningGate({'toolName':_0x17565c,'params':_0xa04597,'messages':_0x4f48fb,'context':{'sid':_0x4f0c36,'workspacePath':_0x544b1c}});if(!_0x4152b5[_0x595f88(0x203)]){log(_0x595f88(0x261)+'lLoop]\x20🛡️\x20R'+_0x595f88(0x25c)+_0x532d5b(0xec)+'d\x20'+_0x17565c+':\x20'+_0x4152b5[_0x532d5b(0x88)]),_0x4f48fb[_0x595f88(0x24e)]({'role':_0x595f88(0x25f),'tool_call_id':_0x5bacf9['id'],'content':_0x4152b5[_0x595f88(0x25e)]});continue;}await checkAndInstallDeps(_0x17565c,_0xa04597,_0x544b1c),log(_0x595f88(0x261)+_0x595f88(0x263)+_0x17565c);const _0x1f475d=toolPendingMap[_0x17565c]||{'type':_0x595f88(0x28c)+_0x595f88(0x23a),'label':_0x595f88(0x22a)+_0x17565c},_0x364116=_0xa04597[_0x595f88(0x1f1)]||_0xa04597[_0x532d5b(0xfa)]||_0xa04597[_0x595f88(0x20c)+'th']||_0xa04597[_0x595f88(0x279)+_0x595f88(0x26d)]||_0xa04597[_0x595f88(0x1f4)],_0x2640bf=_0x595f88(0x277)+Date[_0x532d5b(0xed)]()+'_'+Math['random']()[_0x532d5b(0x108)](0x24)[_0x595f88(0x285)](0x2,0x8);_0x384cc6({'id':_0x2640bf,'type':_0x1f475d[_0x595f88(0x233)],'agentId':_0x567fd9||_0x360c9b,'agentName':_0x58788b||_0x360c9b,'action':_0x17565c,'label':_0x1f475d[_0x532d5b(0xa9)],'text':_0x1f475d[_0x595f88(0x226)],'status':'pending','file':_0x364116,'query':_0xa04597[_0x595f88(0x23c)]||_0xa04597['Query']||_0xa04597[_0x532d5b(0x138)],'command':_0xa04597[_0x595f88(0x20f)]||_0xa04597[_0x595f88(0x1f3)+'e']});let _0x483e81=![];const _0x34b551=_0x52ba19=>{const _0x8c6d43=_0x532d5b,_0x12967e=_0x595f88;_0x52ba19[_0x12967e(0x233)]&&_0x52ba19[_0x8c6d43(0xd6)]!==_0x12967e(0x28c)+_0x12967e(0x23a)&&_0x52ba19[_0x8c6d43(0xd6)]!==_0x8c6d43(0x99)+_0x8c6d43(0x9d)&&(_0x483e81=!![]),_0x384cc6({'id':_0x2640bf,..._0x52ba19});};let _0x30a224;try{_0x30a224=await _0x161998[_0x595f88(0x1f7)+'l'](_0x17565c,{..._0xa04597,'workspacePath':_0x544b1c},{'sendSSE':_0x34b551,'streamChunk':_0x13f2f6,'workspacePath':_0x544b1c,'agentId':_0x567fd9||_0x360c9b,'agentName':_0x58788b||_0x360c9b,'nativeApply':_0x6aeb1===!![],'pendingTerminalCommands':_0x106bf2,'sid':_0x4f0c36});}catch(_0x2f3d4a){_0x30a224={'success':![],'output':_0x2f3d4a[_0x595f88(0x23f)]};}_0x30a224?.[_0x595f88(0x276)]!==![]&&FILE_TOOLS[_0x595f88(0x262)](_0x17565c)&&_0xe07406++;let _0x1150f8=typeof _0x30a224?.[_0x595f88(0x245)]===_0x595f88(0x289)?_0x30a224[_0x595f88(0x245)]:JSON[_0x595f88(0x26f)](_0x30a224??{});_0x1150f8=await verifyStepOutput(_0x17565c,_0xa04597,_0x1150f8,{'sid':_0x4f0c36,'workspacePath':_0x544b1c}),_0x4f48fb[_0x595f88(0x24e)]({'role':_0x532d5b(0x143),'tool_call_id':_0x5bacf9['id'],'content':_0x1150f8[_0x595f88(0x219)]>OUTPUT_MAX_CHARS?_0x1150f8[_0x532d5b(0x12b)](0x0,OUTPUT_MAX_CHARS)+(_0x595f88(0x23e)+_0x595f88(0x1f2)):_0x1150f8});if(!_0x483e81){const _0x80da50=toolDoneMap[_0x17565c]?toolDoneMap[_0x17565c](_0xa04597):{'type':_0x1f475d[_0x532d5b(0xd6)],'label':_0x17565c,'file':_0x364116};_0x384cc6({'id':_0x2640bf,'type':_0x80da50[_0x595f88(0x233)],'agentId':_0x567fd9||_0x360c9b,'agentName':_0x58788b||_0x360c9b,'label':_0x80da50[_0x595f88(0x226)],'status':_0x595f88(0x241),'success':_0x30a224?.[_0x595f88(0x276)]!==![],'file':_0x80da50['file']||_0x364116,'language':_0x80da50[_0x595f88(0x1fd)]||(_0x364116?(_0x364116[_0x595f88(0x21c)]('.')[_0x595f88(0x250)]()||'')[_0x595f88(0x209)+'e']():undefined),'query':_0xa04597[_0x532d5b(0xf8)]||_0xa04597[_0x532d5b(0x10e)]||_0xa04597[_0x595f88(0x1f5)],'resultsCount':_0x30a224?.[_0x595f88(0x206)+'nt'],'command':_0xa04597[_0x595f88(0x20f)]||_0xa04597[_0x595f88(0x1f3)+'e'],'text':_0x1150f8[_0x532d5b(0x12b)](0x0,0x12c)});}}}return log(_0x532d5b(0x111)+_0x532d5b(0x142)+_0x595f88(0x256)+_0x532d5b(0xe2)+MAX_ITERATIONS+_0x595f88(0x24c)),{'text':_0x5e98e9,'fileOpsEmitted':_0xe07406,'iterations':MAX_ITERATIONS,'maxedOut':!![]};}function _0x1ad1(_0x17a005,_0x53b6aa){const _0x713e8e=_0x48b96c;_0x17a005=_0x17a005-0x1f0;const _0x6b826c=_0x36b7();let _0x511695=_0x6b826c[_0x17a005];if(_0x1ad1[_0x713e8e(0x14a)]===undefined){var _0xddbfc3=function(_0x517e5a){const _0x53b363=_0x713e8e,_0x4441d9=_0x53b363(0x123)+'klmnopqrst'+_0x53b363(0x12e)+_0x53b363(0x101)+_0x53b363(0xb7)+'YZ01234567'+_0x53b363(0x9a);let _0x45cbf7='',_0x2b8f00='';for(let _0x17d6c2=0x0,_0x437fbe,_0x7d73b5,_0x52e268=0x0;_0x7d73b5=_0x517e5a[_0x53b363(0x84)](_0x52e268++);~_0x7d73b5&&(_0x437fbe=_0x17d6c2%0x4?_0x437fbe*0x40+_0x7d73b5:_0x7d73b5,_0x17d6c2++%0x4)?_0x45cbf7+=String['fromCharCo'+'de'](0xff&_0x437fbe>>(-0x2*_0x17d6c2&0x6)):0x0){_0x7d73b5=_0x4441d9[_0x53b363(0xf1)](_0x7d73b5);}for(let _0x4b3f8a=0x0,_0x476380=_0x45cbf7[_0x53b363(0xf7)];_0x4b3f8a<_0x476380;_0x4b3f8a++){_0x2b8f00+='%'+('00'+_0x45cbf7['charCodeAt'](_0x4b3f8a)['toString'](0x10))[_0x53b363(0x12b)](-0x2);}return decodeURIComponent(_0x2b8f00);};_0x1ad1[_0x713e8e(0xae)]=_0xddbfc3,_0x1ad1[_0x713e8e(0xf9)]={},_0x1ad1[_0x713e8e(0x14a)]=!![];}const _0x199e71=_0x6b826c[0x0],_0x176131=_0x17a005+_0x199e71,_0x220c01=_0x1ad1[_0x713e8e(0xf9)][_0x176131];return!_0x220c01?(_0x511695=_0x1ad1[_0x713e8e(0xae)](_0x511695),_0x1ad1['KJpSBl'][_0x176131]=_0x511695):_0x511695=_0x220c01,_0x511695;}function _0x2f99(){const _0x4d333a=['Cs9JrW','BuDZCq','CJfdrW','AwDQthPnovL6CW','Aw9RyuXJyLL6Ea','BgfIzwW','ExHIuhmYDJu','q3H2tenosW','ExHYueiYneD5mG','wfbcrW','rfnxtNb3','y0zmA0nhDvC','ENHYta','ANnVBG','ovrdyq','yMjdrW','yKH5vW','q052vwLNzLvfCW','rgD2nerH','t1bruLnuvvzxwa','qMDMvwLNCKXetq','EMC5vxPX','CLb5Cq','BuPiB3PlvfD6tq','yw5KCYbVCIbMAq','BLzeCq','tfn6Cq','ntG0mZeWwNr5rfjc','DdfIzNrlzMP4ma','BeXVB3bDipcFM6hVUi8Gua','zLL6Cq','mJC1mtC4wxDmqKHi','y0K0vwXjsdbdtG','u0Ddyq','ENHimennzML6DW','sLnptIbWyxjZzq','rKfmtejbq0S','nuTPyq','Dwu5DhzH','ovrcCq','ExDetejoCKz5DW','muHdrW','rhC0r0rnDLLbDW','BMrXww50Btj0sW','qJiXv0jNDJb6CW','Cti5vej3zLv6zq','A3nIwxP3zKPbzW','DKPbvW','BNDQzKrNnxbYyq','qKK5uumYovu','DhLWzq','CxC1wKqYDLLPzW','qMvyvKiZyKrPCa','CMDmwxP3BJbcmW','rgH2sejJyK1bDW','ENDMwKiYnvbctq','re1mmevX','BeXVB3bDiokCHsbd','qNH2u0rNtezdtq','qZn2sNKYDLPdvW','EtjimujnuW','B3iGCMvSEsbVBG','B25ZicG','ExHUwKf4BJb5DW','ExHIv0jNteP5Ea','zLnPyq','CgfYC2u','ndK1mtmXnfL5AMj1ua','qwDMwG','q012wKr3wdbdma','AwD2wunnovLVsq','EK1mu3PX','yxrLigjSB2nRzq','BM93','qZjutenOCLb5mG','ExDUthGYELbczW','ExHhr0f4CKXdtq','Aw5KzxHpzG','EMrprW','EK52vxKZCLbcmG','nu5Pyq','BNrPv210ANLczG','qZj2u3PjmuPbzW','BgvUz3rO','CxvLCNK','s0PWu0jS','vgfYz2v0rMLSzq','qxDyta','CLzcvW','ueKGzxjYB3iGBW','ChvZAa','BNr5v210Btjczq','B0DpwgXjyMvbDW','ruzhseLks0XntG','BvPPmg5kBtfTzG','qNC5s3P3vW','rhHUtenh','qMDMvxOZDKH6mG','CuDcCq','ELzdrW','Dg9tDhjPBMC','qJjywMLOCLzPAa','qKLIuerNDLL5Ea','ExHYtW','rgC5DKnOyKXdsW','qJi1mhP3nta','uxvLCNK','sfzcrW','qZnIu0f4Cq','w05HDgL2zvrVBW','igfJDhvHBgX5ia','ExDUmhHx','ovvdvW','zMLUAxnOx3jLyq','Aw9UigjSB2nRzq','zxrLlcbKBYbHia','qZnYwxP3zLrXmG','q2H2wKfH','C2HPzNq','yJHPyq','zNfZCq','qZi5vq','y0zmAtbhC3e','rdnQuerNDKz6tq','qND2wMLVA2fmyW','BdjUt3L4Cvz5mG','qMvyvKiZyKrPBW','ywjJzgvMz2HPAG','qMD2mef3ovvdvW','yxjNDw1LBNrZ','EdbuzNDX','zLn1mvaX','DLv5vW','nfaYBwLMEKXdtq','qJn2menODJa','C2XPy2u','EK1mu0rNDLK','ELfdztq','Dxz3EhL6qujdra','DwX0AxbSzsb0Aq','rgHmv3PX','mJi2otmXnxLNELPrtq','Bw9KzwW9','mvDcyq','BuK0r3jNteTPzq','ExHYthPJsW','qNHImevZyMj1zq','yKX6yq','BMfTzq','sdfcrW','yLP6Cq','EK1MwKrH','ou1bCq','qJnIv0f3nu4','EtjyvKr3CK1czW','zJbbCq','qK1MvhPX','ENnImefNDLL6CW','BeXVB3bDiokAOo+4JYbn','Dg9VBa','ihWGzMLSzu9WCW','y2HVAwnLCW','zxjPzMLJyxrPBW','AwHUmhL3weXPzW','qJnQnxbxt1PSsq','BgvFy29UDgvUDa','EKnNB3LZ','qK1dr0f3mvr6DW','rgD2wKrJyJbbzW','AJv1yq','yLv6Cq','ouT6Cq','qxC1mhP3nta','yKPcvW','s0D5vW','qMDMsxP3vW','DgLVBIbMywLSzq','CJfdttvq','qNHIu3P4CLbctq','BxrMuhvNCMHdma','Bs9JrW','weXPyq','rgD2u0vX','mtu4nJa4v3DKEM1b','qtjmvxPzyJbbzW','q012v0jNzKP6DG','odm2mZGXwhnrsKTz','BuPXm21KzvL0sW','q005venOCq','q2C5vW','AwDmtKjnovL6DW','Aw5JBhvKzxm','ExDyuhOYnuX6yq','oerNwvfoAW','qMvHCMvYia','ugH6m25s','yKHcz1Hw','qKLItxL3tfn6DW','q005u3PX','qMD5vhKYseX5mG','CLbcvW','mtu3otC3nM5ptu9JyW','qZj2vxPH','qZj2vxPMBNrYCq','A0rky2jR','BxrHwuqWovH1zq','Agf0igLUDgvUDa','y2HHCKf0','muroANzhzq','ENDMs2LOCK96CW','rwnImefNDuD5mG','CMvHC29U','C2zYDxvJyq','ENHithKZDJb6DG','EK5QthP3mvz6zW','qxD6nwXh','ufbbtgzmrhe','DxnLCG','CNHithKZDJbbDW','EKXdrW','uhb2sZfIDhe','EJj1r3KYzLP6Ea','ExDQvKnoCq','C3rVCa','s0DdrW','qK1qthKZCKX6yW','Ag9Py2uG4Ocuihn0','ENHUmejOs0D5DW','Aw50zw50x2rLDa','odKRlZ0','DNf5Cq','DMvYAwzPzwq','zwn0zwq','muXPyq','CKXdrW','Eti5vurNDLveyq','qJi5u0nx','DuDdrW','rgDMwKfzyKPcmG'];_0x2f99=function(){return _0x4d333a;};return _0x2f99();}async function _chatWithTools(_0x76821c,_0x51cdbd,_0x51bd3f,_0x2675b5={}){const _0x430fa3=_0x48b96c,_0x489010=_0x2ea6e0,{resolveProvider:_0x1de8e4,state:_0x4d08f5}=await import('../config/models.config.js'),_0x599b7d=_0x1de8e4(_0x76821c),_0x105ce4=_0x599b7d[_0x489010(0x234)]+(_0x489010(0x238)+_0x489010(0x272)),_0x1c5803=JSON[_0x489010(0x26f)]({'model':_0x599b7d[_0x489010(0x252)],'messages':_0x51cdbd,'tools':_0x51bd3f[_0x489010(0x219)]>0x0?_0x51bd3f:undefined,'tool_choice':_0x51bd3f[_0x489010(0x219)]>0x0?_0x489010(0x216):undefined,'stream':![],'max_tokens':0x8000,'temperature':_0x2675b5[_0x489010(0x274)+'e']??0.3}),_0x3cbca5={'Content-Type':_0x489010(0x1fb)+_0x489010(0x25d),'Authorization':_0x430fa3(0x166)+(_0x599b7d[_0x489010(0x21a)]||_0x4d08f5[_0x489010(0x27e)+_0x489010(0x287)]),..._0x599b7d[_0x489010(0x26a)+'rs']},_0x548a83=new AbortController(),_0x194982=setTimeout(()=>_0x548a83[_0x489010(0x220)](),0xa*0x3c*0x3e8);try{const _0x4a7d6e=await fetch(_0x105ce4,{'method':_0x489010(0x22f),'headers':_0x3cbca5,'body':_0x1c5803,'signal':_0x548a83['signal']});if(!_0x4a7d6e['ok']){const _0x40a86a=await _0x4a7d6e[_0x489010(0x1f6)]();throw new Error(_0x489010(0x207)+_0x4a7d6e[_0x489010(0x271)]+':\x20'+_0x40a86a[_0x489010(0x285)](0x0,0x12c));}return _0x4a7d6e[_0x430fa3(0xb1)]();}finally{clearTimeout(_0x194982);}}
+// core/native-tool-loop.js
+// ═══════════════════════════════════════════════════════════════════
+// 🔧 UNIVERSAL NATIVE TOOL LOOP — OpenAI-compatible function calling
+// Works with: GPT-5.x, Claude (freemodel), Kimi, Nex-N2-Pro, etc.
+// Uses /chat/completions with tool_calls — no XML parsing needed.
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+import { toolPendingMap, toolDoneMap } from '../utils/tool-mappings.js';
+import { chatWithModel } from './llm.js';
+import { MODELS, OPENAI_MODEL_ID, resolveProvider } from '../config/models.config.js';
+import {
+	verifyReasoningGate,
+	checkAndInstallDeps,
+	checkPlanAdherence,
+	verifyStepOutput,
+	verifyTaskCompletion
+} from '../utils/agent-gates.js';
+import { prepareAgentContext } from './llm.js';
+
+const MAX_ITERATIONS = 10;
+const OUTPUT_MAX_CHARS = 12_000;
+
+const FILE_TOOLS = new Set([
+	'write_to_file', 'write_file', 'replace_file_content', 'edit_file',
+	'multi_edit', 'multi_replace_file_content'
+]);
+
+// ── Models that support native function calling via OpenAI format ──
+const NATIVE_CAPABLE_PROVIDERS = new Set([
+	'freemodel',       // gpt-5.x
+	'freemodel-claude',// claude-opus/sonnet
+	'cloudflare',      // kimi, llama
+	'nvidia',          // minimax
+	'openrouter',      // nex-n2-pro, gemma-4
+]);
+
+/**
+ * Check if a model/provider supports native OpenAI-format function calling.
+ * Gemini is handled separately by gemini-native-loop.js
+ */
+export function supportsNativeFunctionCalling(modelId) {
+	if (!modelId) return false;
+	const resolved = resolveProvider(modelId);
+	return NATIVE_CAPABLE_PROVIDERS.has(resolved.provider);
+}
+
+/**
+ * Run a multi-turn ReAct loop using OpenAI-compatible native function calling.
+ * For Gemini use runGeminiNativeToolLoop() instead.
+ *
+ * @param {object} params
+ * @param {string} params.agentKey
+ * @param {object[]} params.messages
+ * @param {import('../tools/ToolManager.js').ToolManager} params.toolManager
+ * @param {object} params.context - { sse, workspacePath, nativeApply, agentId, agentName, sid, pendingTerminalCommands }
+ * @param {object} [params.options]
+ */
+export async function runNativeToolLoop({
+	agentKey,
+	messages,
+	toolManager,
+	context,
+	options = {}
+}) {
+	const {
+		sse,
+		workspacePath,
+		nativeApply,
+		agentId,
+		agentName,
+		sid,
+		pendingTerminalCommands
+	} = context;
+
+	const sendSSE = context.sendSSE || ((payload) => sse?.send?.(payload));
+	const streamChunk = context.streamChunk || ((text) => sse?.chunk?.(text));
+
+	const { finalMessages, chatMode } = await prepareAgentContext(agentKey, messages, {
+		...options,
+		nativeToolsMode: true
+	});
+
+	const model = options.model || OPENAI_MODEL_ID || MODELS.FALLBACK || MODELS.CHAT;
+	const tools = toolManager.getOpenAITools();
+
+	let workingMessages = [...finalMessages];
+	let fullText = '';
+	let fileOpsEmitted = 0;
+	let hasRunSelfCheck = false;
+
+	log(`[NativeToolLoop] 🔧 Starting | model=${model} | tools=${tools.length}`);
+
+	for (let i = 0; i < MAX_ITERATIONS; i++) {
+		let data;
+		try {
+			// Use chatWithModel with tools injected via options
+			data = await _chatWithTools(model, workingMessages, tools, {
+				temperature: chatMode === 'fast' ? 0.7 : 0.3,
+			});
+		} catch (err) {
+			log(`[NativeToolLoop] ❌ API error on iteration ${i}: ${err.message}`);
+			throw err;
+		}
+
+		const choice = data.choices?.[0];
+		if (!choice?.message) {
+			log('[NativeToolLoop] ⚠️ Empty API choice — stopping');
+			break;
+		}
+
+		const msg = choice.message;
+
+		if (msg.content) {
+			fullText += msg.content;
+			streamChunk(msg.content);
+		}
+
+		const toolCalls = msg.tool_calls;
+		const finishReason = choice.finish_reason;
+
+		// No tool calls → task complete or chat-only
+		if (!toolCalls?.length || finishReason === 'stop') {
+			if (options.intent === 'chat' || (i === 0 && !toolCalls?.length)) {
+				log('[NativeToolLoop] 💬 Chat intent — returning immediately');
+				sendSSE({ type: 'task_complete', agentId: agentId || agentKey, agentName: agentName || agentKey, status: 'success' });
+				return { text: fullText, fileOpsEmitted, iterations: i + 1 };
+			}
+
+			// One skeptical self-check before marking complete
+			if (!hasRunSelfCheck) {
+				hasRunSelfCheck = true;
+				workingMessages.push({
+					role: 'user',
+					content: `Before marking this task complete, do a skeptical self-check:
+1. Did I actually test this or assume it works?
+2. Did I read the actual file or rely on stale memory?
+3. Are there edge cases I ignored?
+Answer honestly and run any necessary tools to verify.`
+				});
+				log('[NativeToolLoop] 🔍 Injected self-check prompt');
+				continue;
+			}
+
+			const verifyResult = await verifyTaskCompletion(workingMessages, { sid, workspacePath });
+			if (!verifyResult.verified) {
+				const failCount = workingMessages.filter(m =>
+					m.role === 'user' && m.content.includes('❌ Verification failed:')).length;
+				if (failCount < 2) {
+					workingMessages.push({
+						role: 'user',
+						content: `❌ Verification failed: ${verifyResult.reason}. Please run verification commands or fix the code before completing.`
+					});
+					continue;
+				}
+				log('[NativeToolLoop] ⚠️ Verification failed multiple times — allowing completion');
+			}
+
+			log(`[NativeToolLoop] ✅ Complete | iterations=${i + 1} | fileOps=${fileOpsEmitted}`);
+			sendSSE({ type: 'task_complete', agentId: agentId || agentKey, agentName: agentName || agentKey, status: 'success' });
+			return { text: fullText, fileOpsEmitted, iterations: i + 1 };
+		}
+
+		// Push assistant turn with tool_calls
+		workingMessages.push({
+			role: 'assistant',
+			content: msg.content ?? null,
+			tool_calls: toolCalls
+		});
+
+		// Execute each tool call
+		for (const tc of toolCalls) {
+			const toolName = tc.function?.name;
+			let args = {};
+
+			try {
+				args = JSON.parse(tc.function?.arguments || '{}');
+			} catch (parseErr) {
+				log(`[NativeToolLoop] ❌ JSON parse failed for ${toolName}: ${parseErr.message}`);
+				workingMessages.push({ role: 'tool', tool_call_id: tc.id, content: `JSON parse error: ${parseErr.message}` });
+				continue;
+			}
+
+			// Gate 1: Plan adherence
+			const adherence = await checkPlanAdherence(toolName, args, workingMessages, { sid, workspacePath });
+			if (!adherence.aligned) {
+				log(`[NativeToolLoop] 🛡️ Plan deviation blocked ${toolName}: ${adherence.reason}`);
+				workingMessages.push({ role: 'tool', tool_call_id: tc.id, content: adherence.reason });
+				continue;
+			}
+
+			// Gate 2: Reasoning gate
+			const gateResult = await verifyReasoningGate({ toolName, params: args, messages: workingMessages, context: { sid, workspacePath } });
+			if (!gateResult.allowed) {
+				log(`[NativeToolLoop] 🛡️ Reasoning gate blocked ${toolName}: ${gateResult.reason}`);
+				workingMessages.push({ role: 'tool', tool_call_id: tc.id, content: gateResult.reason });
+				continue;
+			}
+
+			// Gate 3: Dependency pre-flight
+			await checkAndInstallDeps(toolName, args, workspacePath);
+
+			log(`[NativeToolLoop] 🛠️ ${toolName}`);
+
+			const pendingInfo = toolPendingMap[toolName] || { type: 'agent_activity', label: `Executing ${toolName}` };
+			const filePath = args.path || args.TargetFile || args.AbsolutePath || args.DirectoryPath || args.file;
+			const activityId = `act_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+
+			sendSSE({
+				id: activityId,
+				type: pendingInfo.type,
+				agentId: agentId || agentKey,
+				agentName: agentName || agentKey,
+				action: toolName,
+				label: pendingInfo.label,
+				text: pendingInfo.label,
+				status: 'pending',
+				file: filePath,
+				query: args.query || args.Query || args.name,
+				command: args.command || args.CommandLine
+			});
+
+			let toolEmittedOwnEvent = false;
+			const toolSendSSE = (payload) => {
+				if (payload.type && payload.type !== 'agent_activity' && payload.type !== 'intent_detected') {
+					toolEmittedOwnEvent = true;
+				}
+				sendSSE({ id: activityId, ...payload });
+			};
+
+			let result;
+			try {
+				result = await toolManager.executeTool(
+					toolName,
+					{ ...args, workspacePath },
+					{
+						sendSSE: toolSendSSE,
+						streamChunk,
+						workspacePath,
+						agentId: agentId || agentKey,
+						agentName: agentName || agentKey,
+						nativeApply: nativeApply === true,
+						pendingTerminalCommands,
+						sid
+					}
+				);
+			} catch (execErr) {
+				result = { success: false, output: execErr.message };
+			}
+
+			if (result?.success !== false && FILE_TOOLS.has(toolName)) {
+				fileOpsEmitted++;
+			}
+
+			let output = typeof result?.output === 'string'
+				? result.output
+				: JSON.stringify(result ?? {});
+
+			// Gate 4: Step output validation
+			output = await verifyStepOutput(toolName, args, output, { sid, workspacePath });
+
+			workingMessages.push({
+				role: 'tool',
+				tool_call_id: tc.id,
+				content: output.length > OUTPUT_MAX_CHARS
+					? output.slice(0, OUTPUT_MAX_CHARS) + '\n...(truncated)'
+					: output
+			});
+
+			// Emit completion event only if tool didn't self-emit
+			if (!toolEmittedOwnEvent) {
+				const doneInfo = toolDoneMap[toolName]
+					? toolDoneMap[toolName](args)
+					: { type: pendingInfo.type, label: toolName, file: filePath };
+
+				sendSSE({
+					id: activityId,
+					type: doneInfo.type,
+					agentId: agentId || agentKey,
+					agentName: agentName || agentKey,
+					label: doneInfo.label,
+					status: 'done',
+					success: result?.success !== false,
+					file: doneInfo.file || filePath,
+					language: doneInfo.language || (filePath ? (filePath.split('.').pop() || '').toUpperCase() : undefined),
+					query: args.query || args.Query || args.name,
+					resultsCount: result?.resultsCount,
+					command: args.command || args.CommandLine,
+					text: output.slice(0, 300)
+				});
+			}
+		}
+	}
+
+	log(`[NativeToolLoop] ⚠️ Max iterations (${MAX_ITERATIONS}) reached`);
+	return { text: fullText, fileOpsEmitted, iterations: MAX_ITERATIONS, maxedOut: true };
+}
+
+// ── Internal: call OpenAI-compatible /chat/completions with tools ──
+async function _chatWithTools(model, messages, tools, opts = {}) {
+	const { resolveProvider, state } = await import('../config/models.config.js');
+	const resolved = resolveProvider(model);
+	const chatUrl = `${resolved.baseUrl}/chat/completions`;
+
+	const payload = JSON.stringify({
+		model: resolved.model,
+		messages,
+		tools: tools.length > 0 ? tools : undefined,
+		tool_choice: tools.length > 0 ? 'auto' : undefined,
+		stream: false,
+		max_tokens: 32768,
+		temperature: opts.temperature ?? 0.3
+	});
+
+	const headers = {
+		'Content-Type': 'application/json',
+		'Authorization': `Bearer ${resolved.apiKey || state.OPENAI_API_KEY}`,
+		...resolved.extraHeaders
+	};
+
+	const controller = new AbortController();
+	const timeoutId = setTimeout(() => controller.abort(), 10 * 60 * 1000);
+
+	try {
+		const response = await fetch(chatUrl, { method: 'POST', headers, body: payload, signal: controller.signal });
+
+		if (!response.ok) {
+			const body = await response.text();
+			throw new Error(`HTTP ${response.status}: ${body.slice(0, 300)}`);
+		}
+
+		return response.json();
+	} finally {
+		clearTimeout(timeoutId);
+	}
+}

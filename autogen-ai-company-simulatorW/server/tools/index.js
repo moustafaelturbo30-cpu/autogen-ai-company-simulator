@@ -1,1 +1,82 @@
-var _0x7a54fb=_0x50ff;(function(_0x20a92a,_0x57c93e){var _0x17170c=_0x50ff,_0xbbec13=_0x20a92a();while(!![]){try{var _0x3e3e1a=-parseInt(_0x17170c(0x1f5))/0x1+parseInt(_0x17170c(0x1fe))/0x2+parseInt(_0x17170c(0x1f1))/0x3*(parseInt(_0x17170c(0x21b))/0x4)+parseInt(_0x17170c(0x216))/0x5*(-parseInt(_0x17170c(0x20a))/0x6)+parseInt(_0x17170c(0x21c))/0x7*(parseInt(_0x17170c(0x21a))/0x8)+-parseInt(_0x17170c(0x209))/0x9*(parseInt(_0x17170c(0x1fc))/0xa)+-parseInt(_0x17170c(0x21e))/0xb;if(_0x3e3e1a===_0x57c93e)break;else _0xbbec13['push'](_0xbbec13['shift']());}catch(_0x519850){_0xbbec13['push'](_0xbbec13['shift']());}}}(_0x2ec0,0xc4bb2));var _0x5cfb66=_0x44e5;(function(_0x340013,_0x5afdfc){var _0x2a1d7d=_0x50ff,_0x34cbda=_0x44e5,_0x1f17d9=_0x340013();while(!![]){try{var _0x6f92d4=parseInt(_0x34cbda(0xc4))/0x1*(-parseInt(_0x34cbda(0xc2))/0x2)+-parseInt(_0x34cbda(0xc1))/0x3*(-parseInt(_0x34cbda(0xbf))/0x4)+-parseInt(_0x34cbda(0xc0))/0x5*(parseInt(_0x34cbda(0xb8))/0x6)+parseInt(_0x34cbda(0xb7))/0x7+-parseInt(_0x34cbda(0xc5))/0x8+parseInt(_0x34cbda(0xbc))/0x9+-parseInt(_0x34cbda(0xc7))/0xa*(-parseInt(_0x34cbda(0xbb))/0xb);if(_0x6f92d4===_0x5afdfc)break;else _0x1f17d9['push'](_0x1f17d9[_0x2a1d7d(0x218)]());}catch(_0x317eda){_0x1f17d9[_0x2a1d7d(0x1f8)](_0x1f17d9[_0x2a1d7d(0x218)]());}}}(_0x2e42,0xe8fb6));import{toolManager}from'./ToolManager.js';import{TerminalTool}from'./implementations/TerminalTool.js';import{CommandStatusTool}from'./implementations/CommandStatusTool.js';import{SendCommandInputTool}from'./implementations/SendCommandInputTool.js';function _0x2e42(){var _0x1d620f=_0x50ff,_0x2dc874=['mtGZmZiZn2'+_0x1d620f(0x20c),_0x1d620f(0x20d)+'8G',_0x1d620f(0x212)+'jLzW',_0x1d620f(0x20e)+'PK',_0x1d620f(0x201)+'vND2LbAa',_0x1d620f(0x1f7)+_0x1d620f(0x207),_0x1d620f(0x1fa)+_0x1d620f(0x211),_0x1d620f(0x217),_0x1d620f(0x200)+'9K',_0x1d620f(0x219)+_0x1d620f(0x203),'y291BNq',_0x1d620f(0x20b)+'jywvq',_0x1d620f(0x1f4)+'5vEvvXta',_0x1d620f(0x1f6)+'u','AM9PBG',_0x1d620f(0x1f9)+_0x1d620f(0x208),'nJiXnxDIAN'+'bSDW'];return _0x2e42=function(){return _0x2dc874;},_0x2e42();}import{WriteFileTool}from'./implementations/WriteFileTool.js';import{EditFileTool}from'./implementations/EditFileTool.js';import{MultiEditTool}from'./implementations/MultiEditTool.js';import{DeleteFileTool}from'./implementations/DeleteFileTool.js';import{RenameMoveTool}from'./implementations/RenameMoveTool.js';import{CopyFileTool}from'./implementations/CopyFileTool.js';import{ReadFileTool}from'./implementations/ReadFileTool.js';import{ListDirTool}from'./implementations/ListDirTool.js';import{CodebaseSearchTool}from'./implementations/CodebaseSearchTool.js';function _0x2ec0(){var _0x59fc0f=['mta2odmZotbLwuLbtxq','CMvNAxn0zxjuBW','mJK3mJeWngXoywfiAa','BgvUz3rO','B2rlwNOZrfD5ma','BuP1ww1kztvUEa','A2XTBM9WCxjZDa','DM51muHrEvC','Aw5KzxHpzG','y29Vr1b3','wvOWmtiZndu2nW','re50mhzK','ANvcvW','oxvPwgntuq','nKH2ruzpEq','BxrPmw5kyK9Ymq','END0mNjrD0C','ENHQrgLWy0zkuq','BxrdwxDNovjema','ywjJzgvMz2HPAG','r1nVEfPg','DJj0yq','AwHYvKiYwfPPAa','y2HHCKnVzgvbDa','C2XPy2u','wNzYvfnV','nde5ntvlv3rpDLK','qMC5tG','C2HPzNq','Bxr1wM9Ks1LVzq','oeDeAKfuvW','mta0mZq4D3vStKnK','otGWmZy0n1fPu09Jsq','zNjVBunOyxjdBW','mJa0mJGXnJzNqxnRvuy','mtuZzLfuC0jU','Dg9tDhjPBMC','t1bruLnuvvzxwa','BLPHnw1kzvLTzW','ndC3mZy0v1jMthDA','BxriCev3AJfXmW','BxrHmg5ks1HdDG','ChvZAa','q012tKf4BJb6Ea','Bxrdwg9MBMv1Dq','ruzhseLks0XntG'];_0x2ec0=function(){return _0x59fc0f;};return _0x2ec0();}import{GrepSearchTool}from'./implementations/GrepSearchTool.js';import{FindByNameTool}from'./implementations/FindByNameTool.js';import{ViewFileOutlineTool}from'./implementations/ViewFileOutlineTool.js';import{PlanDocumentTool}from'./implementations/PlanDocumentTool.js';function _0x44e5(_0x4ea0b4,_0xbce76){var _0x133c62=_0x50ff;_0x4ea0b4=_0x4ea0b4-0xb7;var _0xdbc985=_0x2e42(),_0x575541=_0xdbc985[_0x4ea0b4];if(_0x44e5[_0x133c62(0x210)]===undefined){var _0x258f8c=function(_0x316bbd){var _0xf6c07=_0x133c62,_0x4bcc7a=_0xf6c07(0x20f)+_0xf6c07(0x202)+'uvwxyzABCD'+_0xf6c07(0x1fb)+_0xf6c07(0x1f3)+_0xf6c07(0x206)+'89+/=',_0xb95aa9='',_0x1c9932='';for(var _0x56bff3=0x0,_0x5708c1,_0x4d7211,_0x2cbf94=0x0;_0x4d7211=_0x316bbd['charAt'](_0x2cbf94++);~_0x4d7211&&(_0x5708c1=_0x56bff3%0x4?_0x5708c1*0x40+_0x4d7211:_0x4d7211,_0x56bff3++%0x4)?_0xb95aa9+=String[_0xf6c07(0x21d)+'de'](0xff&_0x5708c1>>(-0x2*_0x56bff3&0x6)):0x0){_0x4d7211=_0x4bcc7a[_0xf6c07(0x204)](_0x4d7211);}for(var _0x385d06=0x0,_0x27fe30=_0xb95aa9[_0xf6c07(0x1ff)];_0x385d06<_0x27fe30;_0x385d06++){_0x1c9932+='%'+('00'+_0xb95aa9[_0xf6c07(0x213)](_0x385d06)[_0xf6c07(0x1f2)](0x10))[_0xf6c07(0x214)](-0x2);}return decodeURIComponent(_0x1c9932);};_0x44e5[_0x133c62(0x205)]=_0x258f8c,_0x44e5[_0x133c62(0x215)]={},_0x44e5[_0x133c62(0x210)]=!![];}var _0xc83a26=_0xdbc985[0x0],_0x5125ac=_0x4ea0b4+_0xc83a26,_0x228e2b=_0x44e5['ZvrTSo'][_0x5125ac];return!_0x228e2b?(_0x575541=_0x44e5[_0x133c62(0x205)](_0x575541),_0x44e5[_0x133c62(0x215)][_0x5125ac]=_0x575541):_0x575541=_0x228e2b,_0x575541;}import{FileDiffTool}from'./implementations/FileDiffTool.js';import{WebSearchTool}from'./implementations/WebSearchTool.js';import{BrowserTool}from'./implementations/BrowserTool.js';function _0x50ff(_0x4a4e4a,_0x79813f){_0x4a4e4a=_0x4a4e4a-0x1f1;var _0x2ec025=_0x2ec0();var _0x50ffa9=_0x2ec025[_0x4a4e4a];if(_0x50ff['WCOuEK']===undefined){var _0x389a87=function(_0x4724b0){var _0x2ef06f='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x340013='',_0x5afdfc='';for(var _0x34cbda=0x0,_0x1f17d9,_0x6f92d4,_0x317eda=0x0;_0x6f92d4=_0x4724b0['charAt'](_0x317eda++);~_0x6f92d4&&(_0x1f17d9=_0x34cbda%0x4?_0x1f17d9*0x40+_0x6f92d4:_0x6f92d4,_0x34cbda++%0x4)?_0x340013+=String['fromCharCode'](0xff&_0x1f17d9>>(-0x2*_0x34cbda&0x6)):0x0){_0x6f92d4=_0x2ef06f['indexOf'](_0x6f92d4);}for(var _0x2dc874=0x0,_0x4ea0b4=_0x340013['length'];_0x2dc874<_0x4ea0b4;_0x2dc874++){_0x5afdfc+='%'+('00'+_0x340013['charCodeAt'](_0x2dc874)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5afdfc);};_0x50ff['KxvYnw']=_0x389a87,_0x50ff['vcDKcq']={},_0x50ff['WCOuEK']=!![];}var _0x2b726=_0x2ec025[0x0],_0x2d7080=_0x4a4e4a+_0x2b726,_0x30acb1=_0x50ff['vcDKcq'][_0x2d7080];return!_0x30acb1?(_0x50ffa9=_0x50ff['KxvYnw'](_0x50ffa9),_0x50ff['vcDKcq'][_0x2d7080]=_0x50ffa9):_0x50ffa9=_0x30acb1,_0x50ffa9;}import{ReadUrlTool}from'./implementations/ReadUrlTool.js';import{GitTool}from'./implementations/GitTool.js';toolManager[_0x5cfb66(0xba)+'ol'](new TerminalTool()),toolManager[_0x5cfb66(0xba)+'ol'](new CommandStatusTool()),toolManager[_0x5cfb66(0xba)+'ol'](new SendCommandInputTool()),toolManager[_0x7a54fb(0x1fd)+'ol'](new WriteFileTool()),toolManager[_0x7a54fb(0x1fd)+'ol'](new EditFileTool()),toolManager[_0x7a54fb(0x1fd)+'ol'](new MultiEditTool()),toolManager[_0x7a54fb(0x1fd)+'ol'](new DeleteFileTool()),toolManager[_0x5cfb66(0xba)+'ol'](new RenameMoveTool()),toolManager[_0x5cfb66(0xba)+'ol'](new CopyFileTool()),toolManager[_0x5cfb66(0xba)+'ol'](new ReadFileTool()),toolManager[_0x5cfb66(0xba)+'ol'](new ListDirTool()),toolManager[_0x5cfb66(0xba)+'ol'](new CodebaseSearchTool()),toolManager[_0x5cfb66(0xba)+'ol'](new GrepSearchTool()),toolManager[_0x5cfb66(0xba)+'ol'](new FindByNameTool()),toolManager[_0x7a54fb(0x1fd)+'ol'](new ViewFileOutlineTool()),toolManager[_0x5cfb66(0xba)+'ol'](new PlanDocumentTool()),toolManager[_0x5cfb66(0xba)+'ol'](new FileDiffTool()),toolManager[_0x5cfb66(0xba)+'ol'](new WebSearchTool()),toolManager[_0x5cfb66(0xba)+'ol'](new BrowserTool()),toolManager[_0x5cfb66(0xba)+'ol'](new ReadUrlTool()),toolManager[_0x5cfb66(0xba)+'ol'](new GitTool()),console[_0x5cfb66(0xc3)]('[ToolManag'+_0x5cfb66(0xbd)+toolManager[_0x5cfb66(0xc6)]+(_0x5cfb66(0xbe)+'istered:\x20')+toolManager['getToolNam'+'es']()[_0x5cfb66(0xb9)](',\x20'));export{toolManager};
+// server/tools/index.js
+// ═══════════════════════════════════════════════════════════════════
+// 🏭 TOOL REGISTRY — Auto-registers all available tools
+// Add new tools here and they'll be available to all agents instantly
+// ═══════════════════════════════════════════════════════════════════
+
+import { toolManager } from './ToolManager.js';
+
+// ═══ 💻 Terminal Tools ═══
+import { TerminalTool } from './implementations/TerminalTool.js';
+import { CommandStatusTool } from './implementations/CommandStatusTool.js';
+import { SendCommandInputTool } from './implementations/SendCommandInputTool.js';
+
+// ═══ ✏️ Editor Tools ═══
+import { WriteFileTool } from './implementations/WriteFileTool.js';
+import { EditFileTool } from './implementations/EditFileTool.js';
+import { MultiEditTool } from './implementations/MultiEditTool.js';
+import { DeleteFileTool } from './implementations/DeleteFileTool.js';
+import { RenameMoveTool } from './implementations/RenameMoveTool.js';
+import { CopyFileTool } from './implementations/CopyFileTool.js';
+
+// ═══ 🔍 Search & Read Tools ═══
+import { ReadFileTool } from './implementations/ReadFileTool.js';
+import { ListDirTool } from './implementations/ListDirTool.js';
+import { CodebaseSearchTool } from './implementations/CodebaseSearchTool.js';
+import { GrepSearchTool } from './implementations/GrepSearchTool.js';
+import { FindByNameTool } from './implementations/FindByNameTool.js';
+import { ViewFileOutlineTool } from './implementations/ViewFileOutlineTool.js';
+import { PlanDocumentTool } from './implementations/PlanDocumentTool.js';
+import { FileDiffTool } from './implementations/FileDiffTool.js';
+
+// ═══ 🌐 Web & Browser Tools ═══
+import { WebSearchTool } from './implementations/WebSearchTool.js';
+import { BrowserTool } from './implementations/BrowserTool.js';
+import { ReadUrlTool } from './implementations/ReadUrlTool.js';
+
+// ═══ 🔗 Git Tools ═══
+import { GitTool } from './implementations/GitTool.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔧 AUTO-REGISTER ALL TOOLS (16 total)
+// ═══════════════════════════════════════════════════════════════════
+
+// Terminal (3)
+toolManager.registerTool(new TerminalTool());
+toolManager.registerTool(new CommandStatusTool());
+toolManager.registerTool(new SendCommandInputTool());
+
+// Editor (6)
+toolManager.registerTool(new WriteFileTool());
+toolManager.registerTool(new EditFileTool());
+toolManager.registerTool(new MultiEditTool());
+toolManager.registerTool(new DeleteFileTool());
+toolManager.registerTool(new RenameMoveTool());
+toolManager.registerTool(new CopyFileTool());
+
+// Search & Read (8)
+toolManager.registerTool(new ReadFileTool());
+toolManager.registerTool(new ListDirTool());
+toolManager.registerTool(new CodebaseSearchTool());
+toolManager.registerTool(new GrepSearchTool());
+toolManager.registerTool(new FindByNameTool());
+toolManager.registerTool(new ViewFileOutlineTool());
+toolManager.registerTool(new PlanDocumentTool());
+toolManager.registerTool(new FileDiffTool());
+
+// ═══ 🌐 Web & Browser Tools ═══
+toolManager.registerTool(new WebSearchTool());
+toolManager.registerTool(new BrowserTool());
+toolManager.registerTool(new ReadUrlTool());
+
+// Git (1)
+toolManager.registerTool(new GitTool());
+
+console.log(`[ToolManager] 🎯 ${toolManager.count} tools registered: ${toolManager.getToolNames().join(', ')}`);
+
+// ═══════════════════════════════════════════════════════════════════
+// 📤 EXPORT
+// ═══════════════════════════════════════════════════════════════════
+
+export { toolManager };
+

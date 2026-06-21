@@ -1,1 +1,99 @@
-(function(_0x39cc01,_0x56cdf7){const _0x1095c0=_0x10ec,_0x3b966d=_0x39cc01();while(!![]){try{const _0x567a9f=-parseInt(_0x1095c0(0x1e9))/0x1*(parseInt(_0x1095c0(0x1bf))/0x2)+-parseInt(_0x1095c0(0x1a0))/0x3*(-parseInt(_0x1095c0(0x1aa))/0x4)+-parseInt(_0x1095c0(0x1ad))/0x5*(-parseInt(_0x1095c0(0x1e6))/0x6)+-parseInt(_0x1095c0(0x1a8))/0x7+-parseInt(_0x1095c0(0x1d7))/0x8+parseInt(_0x1095c0(0x1dd))/0x9+-parseInt(_0x1095c0(0x1c8))/0xa*(-parseInt(_0x1095c0(0x19e))/0xb);if(_0x567a9f===_0x56cdf7)break;else _0x3b966d['push'](_0x3b966d['shift']());}catch(_0x3c8137){_0x3b966d['push'](_0x3b966d['shift']());}}}(_0x2036,0xb4fcc));function _0x2036(){const _0x576f05=['C2HPzNq','BuP1v21KsZrTmW','BMjdyq','AuO0rW','CLDeD3jyDeC','DuH4Bgnk','mZq1mJLvuxvLDwq','ENC1mennteXdvW','mJyXmZK5mfP1qwvTBW','ANn6m2PN','Eu05vKjNDKHcrW','A3nWywnL','odKRlZ0','A0LprZrpy3vPyq','DLLdvW','BuPHng1AsZfftG','oty1mZuZmK5vrvDNzq','C3rYAw5N','nefoD05ZCG','A3rprW','ywjJzgvMz2HPAG','mte3nvLwy0jcuq','zxnOq29UDgv4Da','AKPcyq','q2DMwxL3muXezW','ENHisej4yLn6Ea','ruzhseLks0XntG','yLDcyq','EJj2mhvOALzcEa','BIbPCYbYzxf1Aq','zNjVBunOyxjdBW','C2XPy2u','y2HHCKnVzgvbDa','D2HLBLrVvxnL','Cu1MwNP2CLzcmG','qK5UmenoDKPezW','ChjVDMfS','vZzPyq','tdbfCq','mte3nti1nfzjCgjTBG','AJv6txjTD0C','ChvZAa','q012wer3tfL6Ea','EMD2wNKZALbdAa','rfzdrW','EtjMv3L3ALbczW','CLbcvW','qxC1sKjODKT6Ea','mJK5mfjMBM5Lrq','CLz2Cq','rxvQtefNzJjbDW','qMDxr0jnzLr6Da','Dxz3EhL6qujdra','whLdmduYrhe','t1bruLnuvvzxwa','y2f0zwDVCNK','yJbZCq','DuX3ExP5','y2HHCKf0','BMfTzq','ALLcs1aZ','ntb6Cq','qK52vhLnDLK','ndi4mdG4mgrRAhjAqW','AwrxvKrNovzczG','A3nIver4BJbPzW','qK1MvhPZyLbdwq','qxCXv0jNDLr6DW','mvPVrW','odmXmdi0sfrYzvz6','teXdvW','qNH2mhL4CKXdmq','ChjVCgvYDgLLCW','BgvUz3rO','q3H2uennDKS','oIa8Dg9VBf9Jyq','BvPHm290ztjetG','rdjitejlnvzezG','mZqYmZzysvfVELC','ENHithKZDJb6Cq','BMHmBenmEKH2rW','mw5qBensBG','EJj2vxP4AKHcyq','yLL6Cq','EMnIsuvZyLPeDW','DhLWzq','AwnHr3j4seHcEa','CgfYyw1LDgvYCW','Bxr5m25kAvPVzW','BxrHnw1Aztb5Ea','qK1Mmef4EKXXEa','zuvbAuHq','qK1MvhPX','DNj0DtvI'];_0x2036=function(){return _0x576f05;};return _0x2036();}function _0x2dd3(_0x434aa1,_0x53a7bc){const _0x4b9881=_0x10ec;_0x434aa1=_0x434aa1-0x89;const _0x130be9=_0x5947();let _0x25d27f=_0x130be9[_0x434aa1];if(_0x2dd3[_0x4b9881(0x19d)]===undefined){var _0x4e76fb=function(_0x391019){const _0x1bc512=_0x4b9881,_0x4eec01=_0x1bc512(0x1ac)+'klmnopqrst'+_0x1bc512(0x1cc)+_0x1bc512(0x1b2)+_0x1bc512(0x1ce)+'YZ01234567'+_0x1bc512(0x1a4);let _0x5e803f='',_0x37011e='';for(let _0x519b0d=0x0,_0xee0a55,_0x2ad72b,_0x3ae947=0x0;_0x2ad72b=_0x391019[_0x1bc512(0x1d2)](_0x3ae947++);~_0x2ad72b&&(_0xee0a55=_0x519b0d%0x4?_0xee0a55*0x40+_0x2ad72b:_0x2ad72b,_0x519b0d++%0x4)?_0x5e803f+=String[_0x1bc512(0x1b6)+'de'](0xff&_0xee0a55>>(-0x2*_0x519b0d&0x6)):0x0){_0x2ad72b=_0x4eec01['indexOf'](_0x2ad72b);}for(let _0x8569e2=0x0,_0x59f289=_0x5e803f[_0x1bc512(0x1e1)];_0x8569e2<_0x59f289;_0x8569e2++){_0x37011e+='%'+('00'+_0x5e803f[_0x1bc512(0x1b8)](_0x8569e2)['toString'](0x10))[_0x1bc512(0x1b7)](-0x2);}return decodeURIComponent(_0x37011e);};_0x2dd3[_0x4b9881(0x195)]=_0x4e76fb,_0x2dd3[_0x4b9881(0x1d1)]={},_0x2dd3[_0x4b9881(0x19d)]=!![];}const _0x213798=_0x130be9[0x0],_0x32cfb5=_0x434aa1+_0x213798,_0x4ae0c1=_0x2dd3[_0x4b9881(0x1d1)][_0x32cfb5];return!_0x4ae0c1?(_0x25d27f=_0x2dd3[_0x4b9881(0x195)](_0x25d27f),_0x2dd3[_0x4b9881(0x1d1)][_0x32cfb5]=_0x25d27f):_0x25d27f=_0x4ae0c1,_0x25d27f;}const _0x590139=_0x2dd3;function _0x10ec(_0x18885e,_0x1b447d){_0x18885e=_0x18885e-0x18d;const _0x2036cd=_0x2036();let _0x10ec97=_0x2036cd[_0x18885e];if(_0x10ec['pEQTJi']===undefined){var _0x7a3bb4=function(_0x2d0fea){const _0x2430e3='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x434aa1='',_0x53a7bc='';for(let _0x130be9=0x0,_0x25d27f,_0x4e76fb,_0x213798=0x0;_0x4e76fb=_0x2d0fea['charAt'](_0x213798++);~_0x4e76fb&&(_0x25d27f=_0x130be9%0x4?_0x25d27f*0x40+_0x4e76fb:_0x4e76fb,_0x130be9++%0x4)?_0x434aa1+=String['fromCharCode'](0xff&_0x25d27f>>(-0x2*_0x130be9&0x6)):0x0){_0x4e76fb=_0x2430e3['indexOf'](_0x4e76fb);}for(let _0x32cfb5=0x0,_0x4ae0c1=_0x434aa1['length'];_0x32cfb5<_0x4ae0c1;_0x32cfb5++){_0x53a7bc+='%'+('00'+_0x434aa1['charCodeAt'](_0x32cfb5)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x53a7bc);};_0x10ec['GtWqSJ']=_0x7a3bb4,_0x10ec['uDCnvo']={},_0x10ec['pEQTJi']=!![];}const _0x24e62d=_0x2036cd[0x0],_0x59b519=_0x18885e+_0x24e62d,_0x29b1fa=_0x10ec['uDCnvo'][_0x59b519];return!_0x29b1fa?(_0x10ec97=_0x10ec['GtWqSJ'](_0x10ec97),_0x10ec['uDCnvo'][_0x59b519]=_0x10ec97):_0x10ec97=_0x29b1fa,_0x10ec97;}(function(_0x504ef5,_0x120ff6){const _0x22f468=_0x10ec,_0x3a6532=_0x2dd3,_0x2947bb=_0x504ef5();while(!![]){try{const _0x4a25bc=-parseInt(_0x3a6532(0xa7))/0x1+parseInt(_0x3a6532(0xaa))/0x2*(parseInt(_0x3a6532(0xae))/0x3)+-parseInt(_0x3a6532(0xa3))/0x4*(parseInt(_0x3a6532(0xb7))/0x5)+-parseInt(_0x3a6532(0x9a))/0x6+-parseInt(_0x3a6532(0xb5))/0x7*(parseInt(_0x3a6532(0xa8))/0x8)+parseInt(_0x3a6532(0xb9))/0x9+parseInt(_0x3a6532(0x89))/0xa;if(_0x4a25bc===_0x120ff6)break;else _0x2947bb[_0x22f468(0x1c1)](_0x2947bb[_0x22f468(0x198)]());}catch(_0x1a30bc){_0x2947bb[_0x22f468(0x1c1)](_0x2947bb[_0x22f468(0x198)]());}}}(_0x5947,0x322c7));function _0x5947(){const _0x51f9fc=_0x10ec,_0x255714=[_0x51f9fc(0x1cb)+'0I','yxjYyxK',_0x51f9fc(0x1d9)+'jLia','yxnZ',_0x51f9fc(0x1b4)+_0x51f9fc(0x1d0),_0x51f9fc(0x192)+_0x51f9fc(0x19c),'icaGugfYyw'+_0x51f9fc(0x1dc),_0x51f9fc(0x1e5)+_0x51f9fc(0x1c9),_0x51f9fc(0x1df)+_0x51f9fc(0x1c4),_0x51f9fc(0x1c2)+'ngCG','CMvXDwLYzw'+'q','DhLWzq',_0x51f9fc(0x1d8)+'9Jyq',_0x51f9fc(0x1ba)+_0x51f9fc(0x1bd),_0x51f9fc(0x1e8),_0x51f9fc(0x1d6),'ChjVCgvYDg'+_0x51f9fc(0x1de),_0x51f9fc(0x1bb)+'LVBG','mJK4nta1D2'+_0x51f9fc(0x197),'mtzswMLVCw'+'e',_0x51f9fc(0x1c7)+'m',_0x51f9fc(0x193)+'vuyw1R','C3rYAw5NAw'+'z5',_0x51f9fc(0x1c5)+_0x51f9fc(0x1be),_0x51f9fc(0x1ca)+'9Y','m1jkEwjcBa',_0x51f9fc(0x1b0)+_0x51f9fc(0x1a6),'AM9PBG',_0x51f9fc(0x1e2),_0x51f9fc(0x18e)+_0x51f9fc(0x1af),_0x51f9fc(0x1a2),_0x51f9fc(0x194)+_0x51f9fc(0x1b3),_0x51f9fc(0x1e4)+_0x51f9fc(0x1d4),_0x51f9fc(0x1c3)+_0x51f9fc(0x1c6),_0x51f9fc(0x1a7)+_0x51f9fc(0x1a1),'BgW+cG',_0x51f9fc(0x199)+_0x51f9fc(0x1c0),'CMvXDwLYzx'+_0x51f9fc(0x19a),_0x51f9fc(0x19f),'ntGWntaWmg'+_0x51f9fc(0x1cd),_0x51f9fc(0x19b),_0x51f9fc(0x196),_0x51f9fc(0x1ab),_0x51f9fc(0x1a5),_0x51f9fc(0x1b1)+'m',_0x51f9fc(0x1db)+_0x51f9fc(0x1d5),_0x51f9fc(0x190)+'bSzq','CMvK',_0x51f9fc(0x1ea),_0x51f9fc(0x1e7),_0x51f9fc(0x1da)+_0x51f9fc(0x18d)];return _0x5947=function(){return _0x255714;},_0x5947();}export class BaseTool{constructor({name:_0x410855,description:_0x174c04,parameters:_0x5be584,examples:examples=[],category:category=_0x590139(0x92),capability:capability='',whenToUse:whenToUse='',whenNotToUse:whenNotToUse='',requiresFreshContext:requiresFreshContext=![],mutatesWorkspace:mutatesWorkspace=![],requiresApproval:requiresApproval=![],nativeApplyBehavior:nativeApplyBehavior=''}){const _0xe3bba4=_0x10ec,_0xc4542a=_0x590139;if(!_0x410855)throw new Error(_0xc4542a(0xa2)+_0xc4542a(0x94)+_0xc4542a(0xb1));if(!_0x174c04)throw new Error('BaseTool:\x20'+_0xc4542a(0xb6)+_0xe3bba4(0x1b5)+_0xc4542a(0x91));this[_0xc4542a(0x8b)]=_0x410855,this[_0xc4542a(0xb6)+'n']=_0x174c04,this[_0xc4542a(0xaf)]=_0x5be584||{},this[_0xc4542a(0x8e)]=examples,this[_0xe3bba4(0x1cf)]=category,this[_0xc4542a(0xac)]=capability,this[_0xe3bba4(0x1b9)]=whenToUse,this[_0xc4542a(0x9c)+'se']=whenNotToUse,this[_0xc4542a(0x9e)+_0xe3bba4(0x1ae)]=requiresFreshContext,this[_0xc4542a(0x9d)+_0xe3bba4(0x1a3)]=mutatesWorkspace,this[_0xc4542a(0xba)+_0xe3bba4(0x1bc)]=requiresApproval,this[_0xc4542a(0xb4)+_0xc4542a(0xad)]=nativeApplyBehavior;}async[_0x590139(0x93)](_0x4fcaaa,_0x418a84){const _0x3a99b7=_0x590139;throw new Error(this[_0x3a99b7(0x8b)]+(':\x20execute('+_0x3a99b7(0x97)+_0x3a99b7(0x8f)+_0x3a99b7(0xb2)+_0x3a99b7(0x98)));}[_0x590139(0x99)+_0x590139(0xa6)](){const _0x38827a=_0x10ec,_0x4b102c=_0x590139,_0x5b3c6b={};if(this[_0x4b102c(0xaf)]?.[_0x38827a(0x1e0)])for(const [_0x15d041,_0x12f7cb]of Object[_0x4b102c(0xbb)](this[_0x4b102c(0xaf)][_0x4b102c(0xa5)])){const _0x28f26f=this[_0x38827a(0x191)][_0x4b102c(0x9f)]?.[_0x4b102c(0xa9)](_0x15d041);if(_0x28f26f){if(_0x12f7cb[_0x4b102c(0xa0)]===_0x38827a(0x1a9))_0x5b3c6b[_0x15d041]='<'+_0x15d041+'>';else{if(_0x12f7cb[_0x38827a(0x18f)]===_0x4b102c(0xa4))_0x5b3c6b[_0x15d041]=0x1;else{if(_0x12f7cb[_0x4b102c(0xa0)]===_0x4b102c(0xb3))_0x5b3c6b[_0x15d041]=!![];else{if(_0x12f7cb[_0x4b102c(0xa0)]===_0x4b102c(0x96))_0x5b3c6b[_0x15d041]=[];else _0x5b3c6b[_0x15d041]='<'+_0x15d041+'>';}}}}}const _0x46b296=[];if(this[_0x4b102c(0xaf)]?.[_0x4b102c(0xa5)])for(const [_0x403360,_0x1d636b]of Object[_0x4b102c(0xbb)](this[_0x4b102c(0xaf)][_0x4b102c(0xa5)])){const _0x2367f7=this[_0x4b102c(0xaf)][_0x4b102c(0x9f)]?.[_0x4b102c(0xa9)](_0x403360)?'★':'○';_0x46b296[_0x38827a(0x1c1)]('\x20\x20\x20\x20\x20'+_0x2367f7+'\x20'+_0x403360+'\x20('+_0x1d636b['type']+_0x4b102c(0x8c)+(_0x1d636b[_0x4b102c(0xb6)+'n']||''));}let _0x3e26d5='**'+this[_0x4b102c(0x8b)]+_0x4b102c(0x8d)+this[_0x4b102c(0xb6)+'n']+'\x0a';return _0x3e26d5+=_0x4b102c(0x9b)+'\x0a'+_0x46b296[_0x4b102c(0xb0)]('\x0a')+'\x0a',_0x3e26d5+=_0x4b102c(0x90)+_0x38827a(0x1e3)+_0x4b102c(0x95)+this[_0x38827a(0x1d3)]+_0x4b102c(0x8a)+JSON[_0x4b102c(0xab)](_0x5b3c6b)+(_0x4b102c(0xa1)+_0x4b102c(0xb8)),_0x3e26d5;}}
+// server/tools/BaseTool.js
+// ═══════════════════════════════════════════════════════════════════
+// 🧱 BASE TOOL — Abstract base class for all ToolManager tools
+// Every tool MUST extend this class and implement execute()
+// ═══════════════════════════════════════════════════════════════════
+
+export class BaseTool {
+    /**
+     * @param {Object} options
+     * @param {string} options.name Tool name (e.g., 'run_command')
+     * @param {string} options.description What the tool does
+     * @param {Object} options.parameters JSON schema of parameters
+     * @param {string[]} [options.examples] Example usage strings
+     * @param {string} [options.category] Tool category (terminal, editor, search, etc.)
+     * @param {string} [options.capability] The sense/action this tool gives the agent
+     * @param {string} [options.whenToUse] Decision rule for using this tool
+     * @param {string} [options.whenNotToUse] Decision rule for avoiding this tool
+     * @param {boolean} [options.requiresFreshContext] Whether the tool should be used after fresh observation
+     * @param {boolean} [options.mutatesWorkspace] Whether this tool changes workspace state
+     * @param {boolean|string} [options.requiresApproval] Whether this tool can require user approval
+     * @param {string} [options.nativeApplyBehavior] Behavior when VS Code native apply/review mode is active
+     */
+    constructor({
+        name,
+        description,
+        parameters,
+        examples = [],
+        category = 'general',
+        capability = '',
+        whenToUse = '',
+        whenNotToUse = '',
+        requiresFreshContext = false,
+        mutatesWorkspace = false,
+        requiresApproval = false,
+        nativeApplyBehavior = ''
+    }) {
+        if (!name) throw new Error('BaseTool: name is required');
+        if (!description) throw new Error('BaseTool: description is required');
+        this.name = name;
+        this.description = description;
+        this.parameters = parameters || {};
+        this.examples = examples;
+        this.category = category;
+        this.capability = capability;
+        this.whenToUse = whenToUse;
+        this.whenNotToUse = whenNotToUse;
+        this.requiresFreshContext = requiresFreshContext;
+        this.mutatesWorkspace = mutatesWorkspace;
+        this.requiresApproval = requiresApproval;
+        this.nativeApplyBehavior = nativeApplyBehavior;
+    }
+
+    /**
+     * Execute the tool logic — MUST be implemented by subclass
+     * @param {Object} params Parsed JSON parameters from the LLM
+     * @param {Object} context App context (sendSSE, streamChunk, workspacePath, etc)
+     * @returns {Promise<{ success: boolean, output: string, [key: string]: any }>}
+     */
+    async execute(params, context) {
+        throw new Error(`${this.name}: execute() must be implemented by subclass`);
+    }
+
+    /**
+     * Generate rich prompt instruction for the system prompt
+     * Used by ToolManager.getSystemPrompt() to auto-document all tools
+     */
+    getPromptInstruction() {
+        // Build a simple example JSON with placeholder values
+        const exampleParams = {};
+        if (this.parameters?.properties) {
+            for (const [key, schema] of Object.entries(this.parameters.properties)) {
+                const isRequired = this.parameters.required?.includes(key);
+                if (isRequired) {
+                    // Use descriptive placeholder values
+                    if (schema.type === 'string') exampleParams[key] = `<${key}>`;
+                    else if (schema.type === 'number') exampleParams[key] = 1;
+                    else if (schema.type === 'boolean') exampleParams[key] = true;
+                    else if (schema.type === 'array') exampleParams[key] = [];
+                    else exampleParams[key] = `<${key}>`;
+                }
+            }
+        }
+
+        // Build parameter descriptions (one line each, only required params highlighted)
+        const paramDescs = [];
+        if (this.parameters?.properties) {
+            for (const [key, schema] of Object.entries(this.parameters.properties)) {
+                const req = this.parameters.required?.includes(key) ? '★' : '○';
+                paramDescs.push(`     ${req} ${key} (${schema.type}): ${schema.description || ''}`);
+            }
+        }
+
+        let instruction = `**${this.name}** — ${this.description}\n`;
+        instruction += `   Params:\n${paramDescs.join('\n')}\n`;
+        instruction += `   Example: <tool_call name="${this.name}"> ${JSON.stringify(exampleParams)} </tool_call>\n`;
+
+        return instruction;
+    }
+}

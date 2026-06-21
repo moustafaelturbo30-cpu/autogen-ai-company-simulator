@@ -1,1 +1,2049 @@
-const _0x32279e=_0x57cd;(function(_0x8d46bb,_0x37cc2d){const _0x40751a=_0x57cd,_0x26b30a=_0x8d46bb();while(!![]){try{const _0x53c6ed=parseInt(_0x40751a(0xd4))/0x1*(-parseInt(_0x40751a(0x1c6))/0x2)+parseInt(_0x40751a(0xec))/0x3*(parseInt(_0x40751a(0xbb))/0x4)+-parseInt(_0x40751a(0x287))/0x5+parseInt(_0x40751a(0x1f2))/0x6*(-parseInt(_0x40751a(0x181))/0x7)+-parseInt(_0x40751a(0x122))/0x8*(parseInt(_0x40751a(0x7b))/0x9)+-parseInt(_0x40751a(0x1f0))/0xa+parseInt(_0x40751a(0xa3))/0xb;if(_0x53c6ed===_0x37cc2d)break;else _0x26b30a['push'](_0x26b30a['shift']());}catch(_0x579ba4){_0x26b30a['push'](_0x26b30a['shift']());}}}(_0x38e3,0x44848));import{log}from'../utils/logging.js';import{AGENT_DEFINITIONS}from'../agents/AgentRegistry.js';function _0x57cd(_0xd22ee9,_0xce5e54){_0xd22ee9=_0xd22ee9-0x68;const _0x38e369=_0x38e3();let _0x57cd51=_0x38e369[_0xd22ee9];if(_0x57cd['dPLfEg']===undefined){var _0x556811=function(_0x2aa68e){const _0x40ded7='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x48d97d='',_0x4f29bd='';for(let _0x1d0fd0=0x0,_0x5ad2a8,_0x8db5fe,_0x21845d=0x0;_0x8db5fe=_0x2aa68e['charAt'](_0x21845d++);~_0x8db5fe&&(_0x5ad2a8=_0x1d0fd0%0x4?_0x5ad2a8*0x40+_0x8db5fe:_0x8db5fe,_0x1d0fd0++%0x4)?_0x48d97d+=String['fromCharCode'](0xff&_0x5ad2a8>>(-0x2*_0x1d0fd0&0x6)):0x0){_0x8db5fe=_0x40ded7['indexOf'](_0x8db5fe);}for(let _0x2079a5=0x0,_0x3eff05=_0x48d97d['length'];_0x2079a5<_0x3eff05;_0x2079a5++){_0x4f29bd+='%'+('00'+_0x48d97d['charCodeAt'](_0x2079a5)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x4f29bd);};_0x57cd['TFCNGm']=_0x556811,_0x57cd['BVjRcQ']={},_0x57cd['dPLfEg']=!![];}const _0x58d05f=_0x38e369[0x0],_0x5a566b=_0xd22ee9+_0x58d05f,_0xac2079=_0x57cd['BVjRcQ'][_0x5a566b];return!_0xac2079?(_0x57cd51=_0x57cd['TFCNGm'](_0x57cd51),_0x57cd['BVjRcQ'][_0x5a566b]=_0x57cd51):_0x57cd51=_0xac2079,_0x57cd51;}import{tryJson}from'../utils/json-parser.js';import{toolManager as _0x48d97d}from'../tools/index.js';import{viewFileGate}from'../tools/viewFileGate.js';import{tryMarkdownFileFallback}from'./stream-tools.js';import{runGeminiNativeToolLoop,isGeminiModel}from'../core/gemini-native-loop.js';import{runNativeToolLoop,supportsNativeFunctionCalling}from'../core/native-tool-loop.js';import{MODELS,OPENAI_MODEL_ID}from'../config/models.config.js';import{toolPendingMap as _0x4f29bd,SELF_EMITTING_TOOLS}from'../utils/tool-mappings.js';import{verifyReasoningGate,checkAndInstallDeps,checkPlanAdherence,verifyStepOutput,verifyTaskCompletion}from'../utils/agent-gates.js';import{isCommandSafe,validateTerminalCommand}from'../constants/safety.js';import{agentMetrics}from'../monitoring/agent-metrics.js';import{circuitBreaker,diagnoseError,buildRecoveryMessage}from'../utils/error-recovery.js';import{semanticMemory}from'../memory/semantic-memory.js';function _0x38e3(){const _0x204382=['BMv2zxi','CM9YoIa','oIaI','lxn0CMvHBtSGyW','tufyx1nftezFqW','y2HTB2q','2kFzHcdyP9Me2yxyS9IQ2k7yRW','A2vWDgLJywWGCW','y29UDgLUDwu','CMvHA2LUzYbSBW','DgHPBMTtDgfYDa','zxHLy3v0zvbYBW','zxHLy3v0zvrVBW','DgLTzq','y3vYBca','ieTLExDVCMqGzq','BwvZC2fNzxm','ChvZAa','iokgKIa','D3jPDgvFzMLSzq','w1n0CMvHBv0G8j+uJq','2kFzHnMg2kRyP9IM2kWG2kpyUq','B3v0BgLUzq','w0nPCMn1BgfYxq','B2WGsLnptIbWyq','BM93','xsdWN5ssiefWChjVDG','yMLN','Dg9VBf9LCNjVCG','CMvtDhjLywS','zMX1C2HizwfKzq','q1nt','oIbLBxb0EsbWyq','z2L0ihjLC2v0','rxHLy3v0Aw9Uia','2kZyP9IX2yOG2kFzHnIQ2yBzGq','Bwf5','ieDLBwLUAsbUyq','u2nHBM5LzcbMBW','DgHPBMS','C3vTBwfYAxPLqW','zhuj','C29YDca','EgvJDxrPB24GzG','C3vJAa','D2HPy2G','ExPLza','ywXPEMuGzxzLBG','q29TBwfUzcbMyq','ief1Dg8Ty29UDa','lsdzHnINinIQ2yByS9IUia','DMLLD19MAwXLxW','B25L','Bgf5Bge','w1jLqwn0xsdWN6EQia','x2rPC3bHDgnOqW','cVcFLlqGkIRyO9IU2lFyP9IH','ksaTls0k','A2vKlcb1BMv4zq','zxn0Aw9UiokaLcbI','DgL2zsbMywLSzq','2kxzHnMk2ymG2kFzHnMg2kRyPW','BgL2zq','B3jZ','DhrLza','BNqGq29UDgv4Da','Dw5RBM93BG','ywnLx2zPBgvFyW','4P2mifzLCMLMAwnH','BwvZC2fNzsbHDa','Ew91','ksdIGjqGzMfSBgLU','z2v0u3rHDhvZ','ywDHAw4','C3rPBgW','C2SGDMvYAwzPyW','ycdIHPaGy3jLyxrL','C3vYzsb5B3uGDq','zMLSzvbHDgG','Bg9JywXZ','zxiUia','zxHLyW','CJOG','BhrZigfUzcbWCG','yw5KCYaOzs5NlG','DMvYAwzPzwq','AxngAwXL','ienVBNnVBguGka','B3zLCG','x2rPC3bHDgnOva','cGRWN5sniokvKokvKokvKcdyS9Mk','C3LZDgvT','uNvUBMLUzYb0yq','iejHC2GGzMfSBa','AwnHDgLVBIbMyq','z3jLCaK','AwXLzcaO','vgfYz2v0rMLSzq','2ytyO9Mi2kFzHDIX','igzPBguGAw50zq','ignOyxjZksdIGjqG','yMfJAW','vu5eruzjtKve','2ytzHDIQ2lxzGDIToIOQia','CM0j','D3jPDgfIBgvfBG','C2vHCMnOx3DLyG','B25dBwrpDxrWDq','B2WGzxHLy3v0Aq','C2HHBgW','ugfYC2uGzxjYBW','D3nLCG','DwvYEsiGCgfYyq','BM90','ycbm','lsbG','AYKQkIbG','cUkDJcbfCNjVCJOG','yMXVy2TZigLUCW','w1n0CMvHBv0G8j+FOG','EMfPBMfI','y29TBwfUza','DgHPBMC','Bv9ZDgfYDa','B3rOzxi','y2HLza','Dhj1BMnHDgvK','C29Tzq','x2vTAxrfzgL0','q0Hbva','DwnJzxnZzNvSBa','x3nWBgL0t24','inMk2lpyQTIV2lNzIIdyP9Me','ChjVAMvJDa','BIb3yxjUAw5N','yc4UlGO','zg93BG','BgfIzwW','Cg5WBsa','ieLUDgvUDdOG','qw5HBhL6zwq','BgLZDf9KAxi','C2SG4OAsieXHEwXH','yxv0B18','AxneAxjLy3rVCG','jMX0oYqX','x2vKAxrqyxrO','BxvJAa','2kRyRTI32yRyTY4UlG','BNbTia','2k3yQYdILzdILzdILzak','C3vTBwfYEq','CM9Szq','ywLSzwqGka','yxjYyxK','qLjpv1nfuL9srq','zMfPBgvKicG','vefsva','ywX3yxLZ','Aw5MB3jTyxrPBW','A2LSBca','BYbZzw5KihrOzq','2yukcG','ihWGAxrLCJ0','ywLSzwq6','cGOQkpcFLi0G2kZyP9IXia','CMvJDcbVBIb0Aa','yNvPBgq','w1n0CMvHBv0G8j+oME+4JW','Dcb3B3jRCZ8kmG','vMvYAwzPy2f0Aq','CNvUx2nVBw1HBG','phrVB2XFy2fSBa','BezHAwX1CMu','2kRzHsdyQTMg2yhzITIWinIN','w1n0CMvHBv0G8j+tGG','x2vTAxruzxH0','CgTPBgW','iokaLca','C2vZC2LVBNm','rwrPDgvK','Dg9VBenHBgW','2lNyR9IPinMf2k3yP9Mi2ytyPW','l2fWAs9JAgf0lW','y21Ku3rHCNq','ovDTsxjpuq','DgGUifjHDYbkuW','igXPBMvZlca','y3v0cq','EgfYz3mGy2HTBW','2ltySDIT2yFyPYdzInMe2kCG','veHjtKTjtKDFqW','BMv4Da','B3vYigfZC3vTCa','8j+mKcbcCM93C2vYoG','rxjYB3iP','AgvHCNrIzwf0','DxnPBMC','B3aGzwfYBhK','ywn0xW','mcbJAgfYCYK6ia','w1n0CMvHBv0G4PQz77Ip','zwXMlwnOzwnRia','B3v0Chv0CW','DgHPBMTfBMq','q01ex09vvfbvva','Bwv0zxiU','iIdIHPiGiG','BxvSDgLFzwrPDa','x2vKAxrfBMq','2kFzHnMf2lpyQTIU2k/zHtOG','DgHPCW','DxrMoa','2ytyRTI1inIN2ytzHDIT2kFyRW','quDftLrFqu5bta','2kxyTDMe2kFyRs4','C3rHDca','2kxzHnINinIL2ldyPYdzG9IN','zxjYB3i','Bwv0zxiUia','C3vKBW','wvPfra','ywz0zxi','C2L6zq','Dwn0DxjLlIbfBG','mJi0nZqYnJvdEu1csLa','y29UC29SzuvYCG','C3nL','l21UDc8','ktOkcG','zxrL','zxHLy3v0zvrHCW','ywrK','2kRzHTMb2yRyScdyP9Me2kpyRW','ywXPz25Lza','zMzLCMLUzW','C3rKB3v0','zgf0ywjHC2u','sNnVBG','C3rKzxjY','CM9S','ieXLywTLzcb0BW','B25SEq','2yxyTnIX2yJyUsaO','igXPA2vSEsbKBW','C2vL','zgvZDhjVEwvK','xsdINyWGvg9VBcbk','B3v0Chv0','oeTtwNnPDW','ig9Mia','Chv0','z2v0','Bgu6ia','zMLSzv9ZDhjLyq','C2vUza','y3v0','w1n0CMvHBv0GqW','ihvZzwqGBwfYAW','AgvSCa','inMb2yOG2kFyS9IQ2k7yR9IN','Bg9JA2vKia','AxjZDcbTB2rLia','BgLUzq','inIN2ytzHDIW2ypzInIX2kKG','Bwf0oIa8Dg9VBa','CM1KAxi','C3bLyW','AwXLzdOG','DgfPBca','rK9mrevs','vg9VBcbG','sfrnta','C2vKic1U','ntqXtg12ywfs','t1jsrunusu9oxW','yxv0Aa','BMCGC2vSzI1JAa','veve','y2H1BMS','we1m','zwqGDg9VBcbIDq','cGRWN5ocifTbBwjPzq','Cgf0Aa','BNmGC2f2zwq6ia','ig1LBw9YAwvZia','quDftLrFqunusq','BYbUB3qGC2f5ia','BwvZC2fNzq','DxnLCG','B2W6iga','zMLYC3q','x2nVBNrPBNvLrq','pc90B29Sx2nHBa','y29UDgvUDa','D3jPDgvFDg9FzG','cUkvKokvKokvKcdzHTMh2kFzITIP','Ew91ihDPBgWGCW','ntu2ntLPCxfhBNK','zMLSzu5HBwu','cMbGyaO','A2LWCgvKihnVia','cTMc2k/zHsdyPDIS2kFyQnIQ','zgLZy2fYzgLUzW','vKfmsurbveLptG','x2nSzwfYvg9VBa','A2vLCa','yNvPBgrFy29TCa','BMf0AxzLqxbWBa','ifDPBMrVD3pIHPjx','DcbSB29WihDPBa','2kFzHnIL2yByQTIX2yByQIOQ','z3jVDxa','ywXSB3DLza','vevstuLoquXFuG','x2HHBMrSzujYBW','zwqUiev4CgvJDa','CMvHDgvKia','ycaO','q3jLyxrLza','AwXLza','CMvuB3rHBa','vgHLihrVB2XFyW','C29JA2v0','inMi2ytyPYdyQTIZ2kRzHDIX','yw5K','C2vUzcbMywLSzq','y2HLy2S','w1n0CMvHBv0G4PQG77Ip','ifvUAxzLCNnHBa','inIN2ytyO9Mi2kFzHDIXlIa','ihrYAwDNzxjLza','zMLSzvn0yxj0','twLZC2LUzYaICq','igvYCM9YoIbLBq','BxnNxW','ihnRAxbWzwq','x2LUvg9VBa','uhL0Ag9U','2yxySDIN2kZyUDIPinMk2k/zIa','ywTLzcb0B29Sia','q2HHDcbPBNrLBG','BxyG','CMvHBa','Cg9ZDa','Dhj1zq','DgHLBwu','ycbGkW','qvjooIbnB2rLBa','yxr0zw1WDgLUzW','yMfZAa','zwjHC2u6cG','mZC0ntK2oerXEvfOqW','ChjVBxb0','AxnbCNjHEq','BgvKoIa','yxv0B1n1Bw1HCG','yMfZzwq','icHMAxjZDca1ma','B250zw50','ywWGzwrPDhmGAq','yxrLzcK','zgvSzxrL','yxb0','BwL0DgvKoIa','x2vKAxrtDgfYDa','4P2mifrVB2WG','8j+mKcaQkTMg2kRyP9IM2kWG','CgvYBwLZC2LVBG','CMvQzwn0','Dgv4Da','AxrZ','uNvZDa','zNjVBq','2ytzGDI52ytzITIPinMe2lpyPa','Dg9mB3DLCKnHCW','AgvHzaK','DgL2zsb8ig1Vza','veHjtKTjtKDFuW','B21HCG','u09oihbHCNnLia','CIbYzwX5ig9Uia','C2TPCfbSyw5UAq','icJzHnMe2kFyS9IQ2k7yR9IN','qsbUB24TC2vYAq','yxjL','cL9Fqunusvzjva','DhDV','D2mG','EMLUzYbWywDLoG','C2v0','zMLSzvnPEMu','zMfPBgvK','D2HLCMu','4PYficHbDxrVlxjL','y2fZzq','vfny','Aw9U','zg9PBMC','icHMAxjZDcaZma','zwq6ia','quDftLrFrurjva','AhvUAW','tM8GzMLSzsbWyq','pc9LzgL0pG','zg9LCW','u09oig9IAMvJDa','y2XVC2vKihrHzW','z3jLCf9ZzwfYyW','Bhmk','yNv0','z2vUzxjHDgvKia','zMfSBgjHy2SGyW','ru5uiokaLcbPBNzV','BNbTihj1BIbIDq','zM9Y','ydOkygbGcG','cJ4G8j+tHcaQkG','zMX1C2G','BwvKihrVB2WGyW','ywXPEMfIBguGzq','C3rYzwfT','sLnptG','y21KxW','DgLVBIbMywLSzq','C29YDaK','ywDLBNroyw1L','C2uGDgHLigzVCG','Bhq6ia','CMvHzgrPCG','DhjLywS6ia','B2zM','rvfvrvnu','D29YAW','BM8GBMfTzsdIGjqG','yM9KEq','y2XVC2u','vw5RBM93BIbLCG','CMvHC29U','zYbIywnRihrVia','y2f0','z2vUzxjHBa','y3DK','zxzLCNK','Aw50zw50','ywn0DwfSBhKGDa','zwXMlwnOzwnRoG','n1vxrg5Luq','2lxyP9IV2leG2kFzHnMf2yFzHq','BgvMDa','igXVB3a','AwXLpI93CML0zq','ihzHBgLKyxrPBW','B3zPzguGEw91CG','z3jLCa','D2LSBa','rKLmrv9tvfjfqq','rxHLy3v0Aw5Nia','2yyG2yFzHTIN2ymG2k7yT9IJ','igvYCM9YoIa','x2nTzej1zG','Bwv0Ag9K','kIOGya','zwqGDg9VBdOG','x2nVBNrPBNvLrG','zMLSzu9WC0vTAq','y2HHDa','DgHLBG','CNjPDMvKigfZia','zgf5','x2nVBNrPBNvLqW','ignTzdOG','C2TPBMCGysbXDq','2k7zH9INinIT2lhzGDMk2kFzIW','zw5K','Dg9VBe1HBMfNzq','qvruru1qvfm','CMvZDwX0CYbMCG','zNvSBa','cUkAOo+4JYaQkTIU2lFyOYdzGq','iIb8igzPBgvZoG','x2nHBgWGBMfTzq','8j+tJsbtDgvWia','CMvZB2X2zq','B3v0','Dg9vChbLCKnHCW','CxvLCNK','BgvHA2vKihrVBW','Dw5PCsa','B24GzMfPBgvK','w1n0CMvHBv0G8j+uHa','AgfYC2v0pxv0zG','zMLSDgvY','DgfRzq','AwqGDg9VBcbJyq','ihjLC3vSDhm','DMfSAwq','zcaTihn0B3bWAq','zM9Yihn1CMDPyW','FcbMAwXLt3bZpq','x3nOB3vSzevZyW','zwqGyw4GB2jQzq','z3jLyxq','igfUzcbYDw4Gyq','iokAOo+4JYbuuLvoq0fu','AxnszwfKEq','CMf0Aw9UlG','DgLVBNmU','icOQ2yByQTMk2kZyQsdyPW','Dg9VBdO','vhLWzs1pChrPBW','BNn0zwfKlG','BMv3','ywDLBNrjza','u29JA2v0','y3aG','mty0uLnQwvLp','ywHTzwq','zwnOBYa','DhLWzq','yxbW','pc9MAwXLpG','y2f0y2G','C3rVCa','ue9sva','xsdINyWGuMvQzwn0','u0WGCgf0AdOGiG','w1n0CMvHBv0G8j+uTW','zxHLy3v0Aw9Uia','zsbJyxnLCYbjia','AhvKyq','DgHPBMTPBMC','x3jLy29YzfrVBW','ANnVBLn0CG','BM9Kzv9TB2r1Ba','yxrPB24Gy29TBq','2lCGlsdzHnINinIQ2yBySW','DhjLyw0GzxzLBG','igXPBMvZksaTlq','y2fU','DxrMltG','Bhmj','xsdWN5UH77Ipiejmt0nlrq','Aw5KzxG','AwXK','cI0TlsdWN5oeia','CM91Dgu','EgfYz3mGy3a','inMb2ylyTY4G2ytyPYdyQG','C2vHCMnO','ksOkcG','2kGG2kFzHnMf2lpyQTIU2k/zHq','Bw9Yzq','EgfYz3mGBxy','BgvUz3rO','AciGCgfYyw1LDa','yw55','y3nZ','ntyWotG0mhnjswXWDq','zxj5','mZe1ndaYnKL3sKPQuq','BhmG','A1n0yxj0','inMb2yOG2lNzHTMi2kFzHIa','quDftLrFu0vbuG','FtWVDg9VBf9Jyq','BKnVBw1HBMq','BxvZDa','CMfUzg9T','D2HHDa','y3qU','igLUzgv4ia','w1rHz1bHCNnLCG','xsbsyxCGsLnptG','zwfYy2G','DhjLyw1Fzw5Kia','Bw9KzwW9','BwvTB3j5','B3vY','DcbMCM9TihrYEq','y2f0zwqP','2yuG2ypzHDIX2kZyUsdzGDMc','DgvZDa','AgLNAa','ChjVAMvJDfbHDa','C2v0sgvHzgvY','4PYfifrVB2WG','AwDUB3jLzd8kqq','C2vZC2LVBL91Ca','DhiG','zwfYy2GGywDHAq','zsbUzxH0igL0zq','x3zHBgLKyxrLva','y2fSBhmPinIQ2yuG','sLny','zMLSzxm','B29S','inI12lhyP9IT2kKU','vg9VBcbYzxn1Ba','u1rsrufnx0vora','w1jLqwn0xsdWN5Uria','DhjLyw0Gy2fUia','z2DLCMvKlIbvBG','z2vUAxvZ','DhvYBG','B24GzMfPBgvKia','Dhj5','u09oifbHCNnLia','w1n0CMvHBv0G4PYf','lsdySDMd2zhySIdyUDMe2yK','2ymG2kFzHnMg2yFyP9IM2yRyQq','w1jLqwn0xsbtva','DMLLD19MAwXL','zxmUzw5KigzHAq','psj0B29Sx25HBq','zMLSzsa','zNjLzxPL','AguGC2vHCMnOia','C3bSAxq','ksaTls0','w1n0CMvHBv0GCW','x2vTAxrgAwXL','sw5Qzwn0zwqGCW','ywDLBNrFyw5HBa','Chr5ihbHCMfTzq','DgHPBMTPBMDFzq','y292zxjLzcbSzq','vu5osu5h','xsdWN5oeiezPBguGzq','zgL0','Dxn0igjLigeGsG','cI4UlIaODhj1BG','AM9PBG','vg9VBcbku09oia','BgWGwe1mihn0CG','w0TUB3DSzwrNzq','2yJyP9IQoGOk','zdOG','qLvjterFq09nua','CMvWBgfJzv9MAq','yw5HBhLZAxm','Aw5NihrVB2W6ia','y2f0ia','CNnLigzHAwXLza','zMLUzca','2lNySDIO2yRyQsOQinIO2km','AgvYzq','BxvSDgLFCMvWBa','C3rHCNrmAw5L','ysbZDhjPBMCG4Ocu','x3rHz0j1zG','CYbOB25LC3rSEq','z2vUzxjHDgvnzq','zg9Uzq','igvUDgLYzsbMAq','C2vYDMvY','C3vYzq','zwqGDg8GC2vYAq','yxnZAxn0yw50','AxrLCMf0Aw9UCW','lIbvC2uGvgfYzW','BMuGFcbMAwXLtW','C2v0tM9ezwXHEq','Dg9gAxHLza','cUkAOo+4JYaQkTIQ2lNzHnMk2yu','BM8Ty2fJAgu','CgXHBL9TB2rL','wv9FoG','DgfZA19JB21WBa','zgf0yq','DMvUDcb3yxmGCW','cGRIMQdVUi8Gw1jvtevD','rKfmtejbq0S','CMvHza','AgvHzca','zMLUzaK','quDftLrFq1jfqq','DxrPBMCGBgvHAW','2ytzG9Mi2k/yQnMk2lmUlI4','Bv9JB21WBgv0zq','zxHJzxb0Aw9U','x3bHCNnLtM9YBq','2lmGka','B20GDgHLignVza','qwjZB2X1Dgvqyq','x2LUrMLSzq','cJ4G8j+sUYaQkIHbDq','rMfPBhvYzq','2yhzITIV2kKGkIRyQnIN2yq','x3rVB2XcDwy','ywXHDgvuB1vZzq','Ew91CG','icdWN5oeia','x2v4zwnbBMrfBq','ienVBxbSzxrL','inMf2ytzGDIN2kOPoGO','iNbHDgGIihbHCG','rxjYB3i6ia','BgfUz3vHz2u','ywXSihrHzZOG','DgHLBq','inMg2kRyP9IM2kWG2kFzHnIO','ievsuK9soIbnAq','wc1by2nLBc1cDq','D2mj','y2HVD24','BIdIGjqGDgHLihjL','w1rVB2WGuMvZDq','Dg9Rzw4','mtaWmtu1mfbMt1L6sG','2ytyQTIT2ylzGIdyQnI52k8G','qMvMB3jLihLVDq','C3rLCa','DgHLAxi','zxrPBMCU','ig1HCMSGDgHPCW','C2HVDwXK','tv9et05f','DhjVBc1bBgXVDW','yxDR','zgvSzxrLx2zPBa','Dg9tDhjPBMC','C3vIC3rYAw5N','D2HLBG','ignOyxjZ','w1ntrv0GrMfPBa','x3rVB2Xoyw1L','DwfSigzPBguGBW','z2L2zq','igjSB2nRzwq','2lNzHnMi2yxyP9IQinIN2ytzHq','Dw4GDMvYAwzPyW','DcdIGjqGC2TPChbP','y3v0zwqGDg9VBa','AgfK','CMvZCg9UC2vFyW','zcaO','uxvLCNK','CgLWia','BNKGBMvJzxnZyq','sgvYzsbHCMuGDa','CNKGDg9VBhmGDa','zxzPyxrPB24GyG','pc9JBwq+','CM0G','2yRySc4UlG','lsdzHnIU2zhyTsdyP9Me2yu','2kFzHnIO2k3yQYdyUDMe2yKG','C2LK','AMvJDa','ywn0Aw9U','4PQG77IpifrVB2WG','C2XPy2u','BgvFy29UDgvUDa','zwfJAa','4Pwq4Pwq4PwqcG','2ylyTDMk2leGkduG2ypzHa','cMbGyaOk','vKLuwq','CgvUzgLUzW','sLnptIbWyxjZzq','Ag93','2kJyTYdzHDIU2kRyTDIX2kKk','z29Vza','EwfYBIa','Aw51Axr5ihrYAq','cJ4G4PYp77IpicOQ','B2jQzwn0','BNjPy2HTzw50oG','x2LZvgHPBMTPBG','ksbVCIbMAxGGDa','veHjtKTjtKDFrq','DxnL','AgvHza','B21WBgv0zsWGCa','C3vJy2vZCW','cIaGia','ktOG','zMv3','zM9YrwfJAa','BgvZCW','Cg9W','CMvWBgfJzq','inMf2kCG2ytzHsdzITI32yq','2kOUinMk2lhyRnMjinIN2yq','A2LUza','cJeUierPzcbjia','CgvUzgLUz0nTza','2lpzHnMi2kJzGYdyP9Me2k7yPW','Dg8TzMfSBgjHyW','AgfZ','CM9Y','D2vIx3nLyxjJAa','kIOG','ifrPDgXLigDLBG','rxHLy3v0zwqGCW','Agf2zq','BwLZC2vKvgHPBG','BNvSBcbYzxn1Ba','Bgv0zq','CgfYC2uGzxjYBW','2kFzIZOQkGO','zMvLza','x2zPBgvqyxrO','2kFyQIdzHDMh2yxyQsdyRnIV','AwXL','xsdyP9Me2yxzHnMb2kFyQIa','DgHHBG','icHZAg93Aw5Nia','BguGy29UDgvUDa','zw5YAwnOBwvUDa','CMDLicG','y2fSBa','CIbHz2vUDcbLCG','ugf0AdOGiG','ycbWyxjHBxmGyq','2yxzH9Mf2kKG2ypyQnMk2lhyQq','CIbHC3n1BwuGAq','t04GBgvUz3rOoG','igrIlNnLC3nPBW','CgHHC2u','C3rYAw5N','AND0','ihDVCMTZCgfJzq','l2j1zMzLCIbKzq','y2f0cq','w1jLqwn0xsdWN5snia','ievsuK9soIa','ifzPC2LVBIb0yq','sfvosW','2yxyP9IQks4G2lhyRYdyQa','Cg9YDa','EgfYz3mGCM0','cTIN2ytySDIVoIa','yxnR','lcaUlI4','C2vJDxjPDhK','BwfSzM9YBwvKva','ifTm','xsdIMQdVUi8Gt3jWAgfU','BhKGBwvHBNmGEq','ywWGCMvXDwvZDa','ChjVDMfS','Dg90ywXmAw5LCW','vw5RBM93BIb0BW','ue9tva','BNqOCYK','zMLSzq','zw50CMLLCW','w1jLqwn0xsdWN5kSia','x1jfu1vmvf9F','xsdWN4YqiejYB3DZzq','DxbKyxrLzef0','ig5HDgL2zsbMyq','igXPBMvZkq','ChbSEtOG','qwnJzxnZlunVBG','zf9HC3LUyW','zsbXDwvZDgLVBG','yw1LDgvYlG','C3nPBMCGiNf1zq','q2fJAguTq29UDa','y29UC3rYDwn0BW','DhjLzsa','uKvtue9ou0vFqW','y29KzwjHC2vFCW','2yRyP9MllGO','zgvK','iezPBguTCMvMia','C29YDa','BYb2zxjPzNKGEq','BwfKzq','inIN2ytyS9Mk2kFzGIdILzdILza','D3jPDgu','Dhj1DgG','x19urvjnsu5bta','x2vKAxrcDwy','w1n0CMvHBv0Gsa','D2vSBa','zwfYDgjLyxqGzG','CMLMEsbHDhrLBq','CMf0zv9SAw1PDa','2kFzHnIO2k3yQYdzGDMkinIN','DgHHDa','x2LUq21K','DgvYBwLUywXFCG','EwfZC2vY','u3rVCMu','xsdIHPiG','C2v0vgLTzw91Da','zwnVDMvYEsK','x2nVBNrPBNvLva','vgfNugfYC2vYlG','ig1HDgnOzxmPia','igfUC3DLCI4Gra','DgGGD2fZihbYBW','cI4UlIH0CNvUyW','vNvL','w1n0CMvHBv0G4P2m','DMvYEq','AguGy29KzsbIzq','xsdIMQdVUi8G','x3jLCxvLC3rbCa','2lxzGDIT2kK','igzHAwXLzcaOsG','zcbMB3iG','Aw5KzxHpzG','C3rYzwfTx2vUza','C3rHDhvZ','zMLUza','2ytyP9MhinMd2yxyPYdzH9Mk','B29Sq2fSBa','C3rYAw5NAwz5','CgfYDa','y29Tzq','BwLNAhq','ifnTyxj0ihjVDq','w1n0CMvHBv0G8j+sUW','C3rHBguGBwvTBW','ignVBxbSzxrLza','Aw5NigDHDguGyG','DcbZA2LWCgvK','Bwf0y2G','ihrOzxjLigvKzW','q0Hfra','tevurq','z2L0ihjLyMfZzq','ie1HCMTKB3DUia','igzHAwXLza','igrPC3bHDgnO','zgf0ytOG','zM9Yia','BMvLza','2yhzIIdyP9Me2ypzInIV2kJzIG','ihnJyw4GzMfPBa','Aw5JBhvKzxm','DgHLEq','DgvHzcbVzIa8zG','DhjPBq','lcbNB3qG','ywDLBNrFD2vIxW','xsdWN6EGia','q29UBMvJDgLVBG','C2vYDMvYx2j1CW','BwfW','CgXHy2u','zwrPDfn0yxj0mq','C3vSDhmGyxjLia','DgHPCYb1C3vHBa','inIO2kFzHnI52lhyQnMk2kNyJa','tufmrK9stuvexW','Bg9UzW','D2DLDca','zsbZDxjLihrVia','zwW9','BMfTzq','vgfZAYb2zxjPzG','wc1dB250zw50lq','x3rVB2XgywLSDq','vgLTzxjZtgLZDa','cGRIMQdVUi8G2kRyUDIW2leG2kC','2yOG2kFzHnMf2kRyTDMb2k06','x2zPBgvcDwy','cUkDJcaQkTMb2ltzHcdyPW','Cgf0AciGCgfYyq','q29TBwfUzeXPBG','x2LUrwrPDa','BMCGBg9VCa','C3nPBMCGiNbHDa','CNvU'];_0x38e3=function(){return _0x204382;};return _0x38e3();}const AGENTS=AGENT_DEFINITIONS,MAX_REACT_ITERATIONS=0x5,CMD_EXEC_TIMEOUT_MS=0x0,CMD_MAX_BUFFER_BYTES=0x200*0x400,CMD_OUTPUT_MAX_CHARS=0x1f40,HISTORY_WINDOW=0x14,MAX_SELF_CHECKS=0x1,MAX_VERIFY_ATTEMPTS=0x2,SAFE_PREFIXES=Object[_0x32279e(0x22a)]([_0x32279e(0x244),_0x32279e(0x2fb),'grep\x20',_0x32279e(0x3eb),_0x32279e(0x246),_0x32279e(0x265),_0x32279e(0x1f3),_0x32279e(0x1df),_0x32279e(0x15b),_0x32279e(0x146),_0x32279e(0x282),_0x32279e(0x264),_0x32279e(0x13a),_0x32279e(0xcf),'tail\x09',_0x32279e(0xd3),_0x32279e(0x229),_0x32279e(0x9a),_0x32279e(0x321),'pwd',_0x32279e(0x1c8),'du\x20',_0x32279e(0x3b5),_0x32279e(0x3b6),_0x32279e(0x16b),'awk\x20','awk\x09','cut\x20',_0x32279e(0x7e),_0x32279e(0x1aa)]),DANGEROUS_PATTERNS=Object['freeze']([_0x32279e(0x2aa),_0x32279e(0x3f4),_0x32279e(0xcc),_0x32279e(0x118),_0x32279e(0x1c5),_0x32279e(0x391),_0x32279e(0x283),_0x32279e(0x9e),_0x32279e(0x421),'npx\x20',_0x32279e(0x2be),_0x32279e(0x416),_0x32279e(0x2a4),_0x32279e(0x12d),'brew\x20','docker\x20','git\x20push',_0x32279e(0x3ad),_0x32279e(0x360),'git\x20checko'+'ut',_0x32279e(0x39a),_0x32279e(0x37a),'>>','&&',';',_0x32279e(0x42c),_0x32279e(0x73),_0x32279e(0x302),_0x32279e(0x1eb),_0x32279e(0x1e5),_0x32279e(0x7f)+'d']),SAFE_PIPE_TARGETS=Object[_0x32279e(0x22a)]([_0x32279e(0x327),_0x32279e(0x2c7),'tail',_0x32279e(0x188),'wc',_0x32279e(0x291),_0x32279e(0xc2),'uniq','sed',_0x32279e(0x20f),'tee\x20',_0x32279e(0x2ce),_0x32279e(0x1ea),_0x32279e(0x17a),'xargs']),LANG_MAP=Object[_0x32279e(0x22a)]({'js':'JS','ts':'TS','tsx':_0x32279e(0x14e),'jsx':_0x32279e(0x214),'css':_0x32279e(0x3ab),'html':_0x32279e(0xd2),'json':_0x32279e(0x168),'md':'MD','py':_0x32279e(0x114),'go':'Go','rs':_0x32279e(0x136),'vue':_0x32279e(0x343)}),INTENT_AGENT_MAP=Object[_0x32279e(0x22a)]({'explain':'khalid','teach':'khalid','debug':_0x32279e(0x338),'test':_0x32279e(0x338),'review':_0x32279e(0x1d4),'design':_0x32279e(0x3c1),'style':_0x32279e(0x3c1),'plan':_0x32279e(0x1c7),'api':_0x32279e(0x13d),'backend':_0x32279e(0x13d),'security':_0x32279e(0x13d),'frontend':_0x32279e(0x404),'react':_0x32279e(0x404),'css':_0x32279e(0x404),'modify':_0x32279e(0x21d),'build':_0x32279e(0x21d),'search':_0x32279e(0x21d)}),EVT=Object[_0x32279e(0x22a)]({'RESPONSE_CHUNK':_0x32279e(0x2a1)+'hunk','THINKING_CHUNK':'thinking_c'+_0x32279e(0x154),'THINKING_START':'thinking_s'+'tart','THINKING_END':_0x32279e(0x233)+'nd','INTENT_DETECTED':'intent_det'+'ected','AGENT_ACTIVITY':'agent_acti'+'vity','AGENT_ANALYZED':_0x32279e(0x231)+_0x32279e(0x3ba),'AGENT_EDITED':'agent_edit'+'ed','AGENT_CREATED':'agent_crea'+'ted','AGENT_SEARCHED':'agent_sear'+_0x32279e(0x409),'AGENT_WEB_SEARCH':_0x32279e(0x36e)+_0x32279e(0x1e7),'FILE_STREAM_START':_0x32279e(0xc0)+_0x32279e(0x407),'FILE_STREAM_DONE':_0x32279e(0xc0)+_0x32279e(0x269),'CMD_OUTPUT':'cmd_output','TERMINAL_REQUEST':_0x32279e(0x337)+'equest','TERMINAL_RUNNING':'__TERMINAL'+'_RUNNING__','TERMINAL_RESULT':_0x32279e(0x32d)+_0x32279e(0x314),'BUILD_COMPLETE':_0x32279e(0xf5)+_0x32279e(0x2e1),'BROWSER_REPORT':'browser_re'+_0x32279e(0x301),'STREAM_END':_0x32279e(0x34d),'DONE':_0x32279e(0x24f),'ERROR':_0x32279e(0x9c)});function classifyCommand(_0x1d0fd0){const _0x43842d=_0x32279e,_0x5ad2a8=_0x1d0fd0['toLowerCas'+'e']()[_0x43842d(0x36c)]();if(/^(?:cat|head|tail|sed\s+-n)\s/[_0x43842d(0x208)](_0x5ad2a8)){const _0x8db5fe=_0x1d0fd0[_0x43842d(0x35c)](/(?:cat|head|tail|sed\s+-n\s+['"]?\S+['"]?\s+)(?:-n\s+)?['"]?([^'"\s|>]+)/i);return{'kind':'analysis','fileName':_0x8db5fe?_0x8db5fe[0x1]:_0x1d0fd0[_0x43842d(0x22c)](/\s+/)[_0x43842d(0x2cf)]()};}if(/^(?:grep|find)\s/[_0x43842d(0x208)](_0x5ad2a8)){const _0x21845d=_0x1d0fd0[_0x43842d(0x35c)](/(?:grep\s+(?:-[a-zA-Z]+\s+)*)(?:['"]([^'"]+)['"]|([^\s]+))/i);return{'kind':_0x43842d(0x1e7),'query':_0x21845d?_0x21845d[0x1]||_0x21845d[0x2]:_0x1d0fd0[_0x43842d(0x2b2)](0x0,0x28)};}return{'kind':_0x43842d(0x408)};}async function execSafeCommand(_0x2079a5,_0x3eff05){const _0x341dae=_0x32279e,{spawnSync:_0x1d021a}=await import('child_process');try{const _0x248f8a=validateTerminalCommand(_0x2079a5);if(!_0x248f8a['valid'])return{'output':_0x248f8a[_0x341dae(0xba)],'success':_0x248f8a['success']};const _0x133153=_0x1d021a(_0x341dae(0x120),['-c',_0x2079a5],{'cwd':_0x3eff05,'encoding':_0x341dae(0x96),'timeout':CMD_EXEC_TIMEOUT_MS||undefined,'maxBuffer':CMD_MAX_BUFFER_BYTES}),_0x2cef6d=_0x133153[_0x341dae(0xae)]||'',_0x2aa68c=_0x133153[_0x341dae(0xb1)]||'',_0x4a39bc=_0x133153[_0x341dae(0x34e)],_0xdc5aa9=validateTerminalCommand(_0x2079a5,_0x2cef6d,_0x2aa68c);if(!_0xdc5aa9[_0x341dae(0x1b2)])return{'output':_0xdc5aa9[_0x341dae(0xba)],'success':_0xdc5aa9['success']};let _0x46dd8a=_0x2cef6d;_0x2aa68c[_0x341dae(0x36c)]()&&(_0x46dd8a+=(_0x46dd8a?'\x0a':'')+_0x2aa68c);_0x133153[_0x341dae(0x9c)]&&!_0x46dd8a&&(_0x46dd8a=_0x133153['error'][_0x341dae(0xe2)]||'Execution\x20'+'error');const _0x13cbe2=_0x4a39bc===0x0,_0x247dbf=_0x46dd8a[_0x341dae(0x1ec)]>CMD_OUTPUT_MAX_CHARS?_0x46dd8a[_0x341dae(0x2b2)](0x0,CMD_OUTPUT_MAX_CHARS)+(_0x341dae(0x342)+_0x341dae(0x12b)):_0x46dd8a;return{'output':_0x247dbf,'success':_0x13cbe2};}catch(_0x25b56f){const _0x336a0c=_0x25b56f[_0x341dae(0xae)]||'',_0x7ebbe4=_0x25b56f['stderr']||'',_0x3175f6=validateTerminalCommand(_0x2079a5,_0x336a0c,_0x7ebbe4);if(!_0x3175f6[_0x341dae(0x1b2)])return{'output':_0x3175f6[_0x341dae(0xba)],'success':_0x3175f6['success']};const _0x1ca1e0=_0x336a0c+(_0x7ebbe4?'\x0a':'')+_0x7ebbe4||_0x25b56f['message']||_0x341dae(0x3bc)+_0x341dae(0x102);return{'output':_0x1ca1e0[_0x341dae(0x2b2)](0x0,0x1f40),'success':![]};}}function makeSSE(_0x2a42a6){const _0x215096=_0x32279e,_0x596354=_0x5581ba=>{const _0x42b08e=_0x57cd,_0x166f0e=new WeakSet();return JSON[_0x42b08e(0x352)](_0x5581ba,(_0x4b60ad,_0x32db08)=>{const _0x5cdac9=_0x42b08e;if(_0x4b60ad===_0x5cdac9(0x1a5)||_0x4b60ad===_0x5cdac9(0x133)||_0x4b60ad==='timeoutId')return undefined;if(typeof _0x32db08==='function')return undefined;if(_0x32db08&&typeof _0x32db08===_0x5cdac9(0x2c1)){if(_0x166f0e[_0x5cdac9(0x2d8)](_0x32db08))return undefined;_0x166f0e[_0x5cdac9(0xaa)](_0x32db08);const _0x30825d=_0x32db08[_0x5cdac9(0x320)+'r']?.[_0x5cdac9(0x37d)];if(_0x30825d==='Timeout'||_0x30825d===_0x5cdac9(0x381)||_0x30825d===_0x5cdac9(0x1c4))return undefined;}return _0x32db08;});},_0x23f482=_0x16e21c=>{const _0x2e4843=_0x57cd;try{_0x2a42a6[_0x2e4843(0x32b)](_0x2e4843(0x364)+_0x596354(_0x16e21c)+'\x0a\x0a');if(_0x2a42a6[_0x2e4843(0x164)])_0x2a42a6['flush']();}catch(_0x21601f){console[_0x2e4843(0x9c)](_0x2e4843(0x297)+_0x2e4843(0x253)+_0x2e4843(0x3bb)+'t:',_0x21601f?.[_0x2e4843(0xe2)]||_0x21601f),_0x2a42a6['write'](_0x2e4843(0x364)+JSON[_0x2e4843(0x352)]({'type':EVT[_0x2e4843(0xe0)+'VITY'],'label':'Internal\x20s'+_0x2e4843(0x1db)+_0x2e4843(0x35b),'text':_0x2e4843(0x142)+_0x2e4843(0x166)+_0x2e4843(0x260)+_0x2e4843(0xef)+'the\x20chat\x20s'+_0x2e4843(0x21b)+'continue.','success':![]})+'\x0a\x0a');if(_0x2a42a6[_0x2e4843(0x164)])_0x2a42a6[_0x2e4843(0x164)]();}},_0x2e38df=(_0x57d1e1,_0x59993a=EVT[_0x215096(0x322)+'HUNK'])=>{if(!_0x57d1e1)return;_0x23f482({'type':_0x59993a,'content':_0x57d1e1});};return{'send':_0x23f482,'chunk':_0x2e38df};}async function handleLeakedToolCalls(_0x2009ea,_0x415701,_0x121427,_0x180144,_0x57908b,_0x432a06,_0x4df11e,_0x5ab56d,_0x54eac7){const _0x357ae6=_0x32279e;let _0x351573=![];const _0x2a7688=[];for(let _0x3b8667=0x0;_0x3b8667<_0x2009ea['length'];_0x3b8667++){const _0x35ac4d=_0x2009ea[_0x3b8667];if(_0x35ac4d[_0x357ae6(0x424)]===_0x357ae6(0x254)&&_0x35ac4d[_0x357ae6(0xe8)]&&_0x35ac4d[_0x357ae6(0xe8)]['includes'](_0x357ae6(0x6e))){const _0x5e7167=/<tool_call\s+[^>]*name\s*=\s*["']?([^"'\s>]+)["']?[^>]*>([\s\S]*?)<\/tool_call>/gi;let _0xca5ee8;const _0x3fe49c=[];while((_0xca5ee8=_0x5e7167[_0x357ae6(0x3dd)](_0x35ac4d['content']))!==null){_0x3fe49c[_0x357ae6(0x39d)]({'name':_0xca5ee8[0x1],'jsonStr':_0xca5ee8[0x2][_0x357ae6(0x36c)]()});}if(_0x3fe49c[_0x357ae6(0x1ec)]===0x0)continue;let _0x19396f=![];for(let _0x5c7ecc=_0x3b8667+0x1;_0x5c7ecc<_0x2009ea[_0x357ae6(0x1ec)];_0x5c7ecc++){const _0x2a8a46=_0x2009ea[_0x5c7ecc];if(_0x2a8a46['role']===_0x357ae6(0xe3)&&(_0x2a8a46[_0x357ae6(0xe8)][_0x357ae6(0x369)](_0x357ae6(0x70)+_0x357ae6(0x3ee))||_0x2a8a46[_0x357ae6(0xe8)][_0x357ae6(0x369)](_0x357ae6(0x6c)+_0x357ae6(0x1ab))||_0x2a8a46[_0x357ae6(0xe8)]['includes'](_0x357ae6(0x218)+'t')||_0x2a8a46[_0x357ae6(0xe8)]['includes']('✅')||_0x2a8a46[_0x357ae6(0xe8)]['includes']('❌')||_0x2a8a46['content']['includes']('recovered\x20'+_0x357ae6(0x1a9)+'l'))){_0x19396f=!![];break;}}if(!_0x19396f){log('[Stream]\x20🛡️'+'\x20Found\x20lea'+_0x357ae6(0x3c6)+_0x357ae6(0x29f)+'\x20calls\x20in\x20'+'assistant\x20'+_0x357ae6(0x3d1)+_0x357ae6(0x1fd)+_0x3b8667),_0x351573=!![];for(const _0x45cf39 of _0x3fe49c){const _0x5e75e8=_0x45cf39['name'],_0x586ee2=_0x45cf39[_0x357ae6(0x1d7)];log(_0x357ae6(0x8b)+'\x20Auto-exec'+_0x357ae6(0x267)+_0x357ae6(0x191)+_0x5e75e8);const _0x44d97c=_0x357ae6(0x89)+Date['now']()+'_'+Math[_0x357ae6(0x1fa)]()['toString'](0x24)[_0x357ae6(0x294)](0x2,0x7),_0x3e8d9f=_0xe3f1d4=>{const _0x2bb0ec=_0x357ae6,_0x825f51={'id':_0x44d97c,..._0xe3f1d4};_0x121427[_0x2bb0ec(0xc1)](_0x825f51),_0x121427[_0x2bb0ec(0xd9)](_0x2bb0ec(0x144)+'Y__:'+JSON['stringify'](_0x825f51)+'\x0a');};let _0x5019ad;try{_0x5019ad=tryJson(_0x586ee2,_0x5e75e8);}catch(_0xe3f61c){log('[Stream]\x20❌'+_0x357ae6(0xb3)+_0x357ae6(0x3a4)+_0x357ae6(0x245)+'\x20('+_0x5e75e8+_0x357ae6(0x2cb)+_0xe3f61c[_0x357ae6(0xe2)]),_0x2a7688[_0x357ae6(0x39d)]({'name':_0x5e75e8,'output':_0x357ae6(0x2ba)+_0x357ae6(0x18d)+_0xe3f61c[_0x357ae6(0xe2)],'success':![]});continue;}if(!_0x5019ad){_0x2a7688[_0x357ae6(0x39d)]({'name':_0x5e75e8,'output':'JSON\x20parse'+_0x357ae6(0x110)+_0x357ae6(0x232)+'ters','success':![]});continue;}_0x121427[_0x357ae6(0xc1)]({'id':_0x44d97c,'type':EVT[_0x357ae6(0xe0)+_0x357ae6(0x2b8)],'agentId':_0x5ab56d,'agentName':_0x54eac7,'label':_0x357ae6(0x18b)+_0x5e75e8+('\x20(leaked\x20r'+_0x357ae6(0x33c)),'status':_0x357ae6(0x2b9),'file':_0x5019ad[_0x357ae6(0xdd)]||_0x5019ad['file']||_0x5019ad[_0x357ae6(0x3ed)],'query':_0x5019ad['query']||_0x5019ad['Query'],'command':_0x5019ad[_0x357ae6(0x405)]||_0x5019ad[_0x357ae6(0x387)+'e']});try{const _0x5ea763=viewFileGate['check'](_0x5e75e8,_0x5019ad,{'sid':_0x57908b});if(_0x5ea763){_0x2a7688[_0x357ae6(0x39d)]({'name':_0x5e75e8,'output':_0x5ea763,'success':![]}),_0x3e8d9f({'type':EVT['AGENT_ACTI'+_0x357ae6(0x2b8)],'agentId':_0x5ab56d,'agentName':_0x54eac7,'label':_0x357ae6(0x130)+_0x5e75e8+_0x357ae6(0x29b),'text':_0x5ea763,'success':![]});continue;}const _0xa41f6e=await _0x415701[_0x357ae6(0x398)+'l'](_0x5e75e8,{..._0x5019ad,'workspacePath':_0x432a06},{'sendSSE':_0x150309=>_0x121427[_0x357ae6(0xc1)]({'id':_0x44d97c,..._0x150309}),'streamChunk':_0x121427[_0x357ae6(0xd9)],'workspacePath':_0x432a06,'agentId':_0x5ab56d,'agentName':_0x54eac7,'nativeApply':_0x4df11e,'pendingTerminalCommands':_0x180144,'sid':_0x57908b}),_0x41f6d2=_0xa41f6e?.[_0x357ae6(0xba)]||_0xa41f6e?.[_0x357ae6(0xe8)]||JSON[_0x357ae6(0x352)](_0xa41f6e)||'';let _0x3b12f4=typeof _0x41f6d2==='string'&&_0x41f6d2['length']>0x1f40?_0x41f6d2[_0x357ae6(0x2b2)](0x0,0x1f40)+(_0x357ae6(0x342)+'ated)'):String(_0x41f6d2);const _0x324fe9=_0xa41f6e?.[_0x357ae6(0x2c9)]!==![];_0x2a7688[_0x357ae6(0x39d)]({'name':_0x5e75e8,'output':_0x3b12f4,'success':_0x324fe9});const _0xec1ab4=new Set([_0x357ae6(0x226),'view_file_'+_0x357ae6(0x3a2),_0x357ae6(0x419),'grep_searc'+'h','find_by_na'+'me',_0x357ae6(0x323)+_0x357ae6(0x200)]);(!_0xec1ab4[_0x357ae6(0x2d8)](_0x5e75e8)||!_0x324fe9)&&_0x3e8d9f({'type':EVT['AGENT_ACTI'+'VITY'],'agentId':_0x5ab56d,'agentName':_0x54eac7,'label':_0x324fe9?_0x357ae6(0x20c)+_0x5e75e8+_0x357ae6(0x359):_0x357ae6(0x130)+_0x5e75e8+'\x20failed','text':_0x324fe9?_0x357ae6(0x2dd)+_0x357ae6(0x40e)+'y.':String(_0x3b12f4)['slice'](0x0,0x12c),'success':_0x324fe9});}catch(_0xf544f8){log(_0x357ae6(0x344)+_0x357ae6(0xb3)+_0x357ae6(0x3f8)+_0x357ae6(0x21f)+'('+_0x5e75e8+'):\x20'+_0xf544f8[_0x357ae6(0xe2)]),_0x2a7688[_0x357ae6(0x39d)]({'name':_0x5e75e8,'output':_0x357ae6(0x27b)+_0xf544f8['message'],'success':![]}),_0x3e8d9f({'type':EVT[_0x357ae6(0xe0)+_0x357ae6(0x2b8)],'agentId':_0x5ab56d,'agentName':_0x54eac7,'label':_0x357ae6(0x130)+_0x5e75e8+_0x357ae6(0x362),'text':_0xf544f8[_0x357ae6(0xe2)]||_0x357ae6(0x3ae)+_0x357ae6(0x14a),'success':![]});}}}}}if(_0x351573&&_0x2a7688[_0x357ae6(0x1ec)]>0x0){let _0x5d6f4e=_0x357ae6(0x14c)+_0x357ae6(0x234)+_0x357ae6(0x116)+_0x357ae6(0x213)+_0x357ae6(0xab)+_0x357ae6(0x23e);for(const _0x2b2a3e of _0x2a7688){_0x5d6f4e+=(_0x2b2a3e[_0x357ae6(0x2c9)]?'✅':'❌')+'\x20`'+_0x2b2a3e[_0x357ae6(0x37d)]+_0x357ae6(0x162)+_0x2b2a3e[_0x357ae6(0xba)]+_0x357ae6(0x2b7);}_0x2009ea['push']({'role':_0x357ae6(0xe3),'content':_0x5d6f4e});}return _0x351573;}export class TagParser{constructor({sse:_0x366c5c,agentId:_0x3a2ad4,agentName:_0x23cff3,workspacePath:_0xcf0898,toolManager:_0xf7870f,pendingTerminalCommands:_0x4a5f50,sid:_0x27197e,onCmdOutput:_0x5e66de,nativeApply:_0x2dc957,messages:_0x23d9cd}){const _0x7007b=_0x32279e;this[_0x7007b(0xa5)]=_0x366c5c,this[_0x7007b(0x1c3)]=_0x3a2ad4,this['agentName']=_0x23cff3,this['cwd']=_0xcf0898||process[_0x7007b(0x17c)](),this[_0x7007b(0xf6)+'y']=!!_0x2dc957,this[_0x7007b(0x19d)+'r']=_0xf7870f,this[_0x7007b(0x2d5)+'s']=_0x4a5f50,this[_0x7007b(0x2ae)]=_0x27197e,this[_0x7007b(0x3f7)+'t']=_0x5e66de,this[_0x7007b(0x193)+_0x7007b(0x3cc)]=0x0,this['messages']=_0x23d9cd||[],this['_tagBuf']='',this[_0x7007b(0x2c3)+'g']=![],this[_0x7007b(0x336)]=![],this[_0x7007b(0x18e)]='',this[_0x7007b(0x26f)]=![],this[_0x7007b(0x384)]='',this[_0x7007b(0x2e5)]='',this[_0x7007b(0x388)]=![],this[_0x7007b(0x32e)]='',this[_0x7007b(0x41e)]='',this[_0x7007b(0x12f)]=0x1,this[_0x7007b(0x93)]=0xf423f,this[_0x7007b(0x113)]=![],this[_0x7007b(0x273)]='',this[_0x7007b(0x298)]='',this['_toolFailu'+_0x7007b(0x3a9)]=new Map(),this['_toolFailu'+'reTotal']=0x0,this[_0x7007b(0x390)+_0x7007b(0xd5)+_0x7007b(0x19e)]=0x3;}async[_0x32279e(0x2e4)](_0x5a4035){const _0x575acd=_0x32279e;let _0x5bd3f1=this['_tagBuf']+_0x5a4035;this[_0x575acd(0x24c)]='';if(this[_0x575acd(0x113)]){await this['_continueT'+_0x575acd(0x216)](_0x5bd3f1);return;}if(this[_0x575acd(0x336)]){await this[_0x575acd(0x198)+'md'](_0x5bd3f1);return;}if(this[_0x575acd(0x26f)]){await this[_0x575acd(0x192)+'ile'](_0x5bd3f1);return;}if(this[_0x575acd(0x388)]){await this[_0x575acd(0xe6)+_0x575acd(0x237)](_0x5bd3f1);return;}const _0x40a6b0=_0x5bd3f1[_0x575acd(0x35c)](/<[^>]*$/);_0x40a6b0&&(this[_0x575acd(0x24c)]=_0x5bd3f1['slice'](_0x40a6b0[_0x575acd(0x1e1)]),_0x5bd3f1=_0x5bd3f1[_0x575acd(0x2b2)](0x0,_0x40a6b0[_0x575acd(0x1e1)])),await this['_parseNorm'+'al'](_0x5bd3f1);}async[_0x32279e(0x164)](){const _0x5353f6=_0x32279e;if(this['_tagBuf']){const _0xe9a33b=this['_tagBuf'];this[_0x5353f6(0x24c)]='',await this[_0x5353f6(0x26b)+'al'](_0xe9a33b);}if(this[_0x5353f6(0x273)]&&this[_0x5353f6(0x298)]){log(_0x5353f6(0x1fe)+_0x5353f6(0x309)+_0x5353f6(0xdb)+'ffer\x20for\x20\x22'+this['_toolName']+'\x22\x20('+this[_0x5353f6(0x273)]['length']+(_0x5353f6(0x3f0)+_0x5353f6(0x11f)+_0x5353f6(0x363)));const _0xf3a61e=this['_toolBuf']['replace'](/<\/tool_call>\s*$/,'')['trim']();this['_toolBuf']='',this['_inTool']=![],await this[_0x5353f6(0x3e5)+_0x5353f6(0x216)](this[_0x5353f6(0x298)],_0xf3a61e);}else this[_0x5353f6(0x273)]&&(log(_0x5353f6(0x1fe)+']\x20⚠️\x20Orphan'+_0x5353f6(0xdb)+'ffer\x20with\x20'+_0x5353f6(0x174)+_0x5353f6(0xf1)+'\x20'+this[_0x5353f6(0x273)][_0x5353f6(0x1ec)]+_0x5353f6(0x296)),this[_0x5353f6(0x273)]='',this[_0x5353f6(0x113)]=![]);if(this[_0x5353f6(0x18e)])this[_0x5353f6(0xa5)][_0x5353f6(0xd9)](this[_0x5353f6(0x18e)]);if(this[_0x5353f6(0x384)])this[_0x5353f6(0xa5)][_0x5353f6(0xd9)](this['_fileBuf']);if(this['_editBuf'])this['sse'][_0x5353f6(0xd9)](this[_0x5353f6(0x32e)]);this[_0x5353f6(0x2c3)+'g']&&(this[_0x5353f6(0x2c3)+'g']=![],this[_0x5353f6(0xa5)][_0x5353f6(0xc1)]({'type':EVT['THINKING_E'+'ND']}));}async[_0x32279e(0x26b)+'al'](_0x2e5be6){const _0x23820e=_0x32279e;_0x2e5be6=_0x2e5be6[_0x23820e(0x2d0)](/<confidence[^>]*>[^<]*(<\/confidence>)?/gi,'')[_0x23820e(0x2d0)](/<\/?meta[^>]*>/gi,'')[_0x23820e(0x2d0)](/\s*hemisphere_response_placeholder[\w_]*/g,'');while(_0x2e5be6){let _0x5ead0c=null,_0x1fe7b5=null;const _0x44417e=(_0x282059,_0x2d0b03)=>{const _0x2ed74e=_0x23820e,_0x35b6bb=_0x2e5be6[_0x2ed74e(0x35c)](_0x282059);_0x35b6bb&&((!_0x5ead0c||_0x35b6bb['index']<_0x5ead0c[_0x2ed74e(0x1e1)])&&(_0x5ead0c=_0x35b6bb,_0x1fe7b5=_0x2d0b03));};_0x44417e(/<tool_call\s+[^>]*name\s*=\s*["']?([^"'\s>]+)["']?[^>]*>/i,_0x23820e(0x77)),_0x44417e(/<(?:thinking|thought|تفكير)[\s\n]*>/i,'thinkStart'),_0x44417e(/<\/(?:thinking|thought|تفكير)\s*>/i,_0x23820e(0x8e)),_0x44417e(/<file\s+path\s*=\s*["']([^"']+)["']\s*>/i,_0x23820e(0x10e)),_0x44417e(/<edit\s[^>]*?(?:path|file)\s*=\s*["']([^"']+)["'][^>]*?startLine\s*=\s*["']?(\d+)["']?[^>]*?endLine\s*=\s*["']?(\d+)["']?[^>]*?>/i,_0x23820e(0x374)),_0x44417e(/<edit\s[^>]*?startLine\s*=\s*["']?(\d+)["']?[^>]*?endLine\s*=\s*["']?(\d+)["']?[^>]*?(?:path|file)\s*=\s*["']([^"']+)["'][^>]*?>/i,'editStart2'),_0x44417e(/<cmd(?:\s[^>]*)?\s*>/i,_0x23820e(0x7a));!this['_isThinkin'+'g']&&_0x44417e(/(?:🎯 Prioritizing Specific Tools|🔍 Inspecting Specific Files|⚙️ Verifying Dispatch & Logic|🚀 Streamlining Execution)/i,_0x23820e(0x2df)+_0x23820e(0x1f4));const _0x178411=_0x2e5be6[_0x23820e(0x34c)](_0x23820e(0x6e));if(_0x178411!==-0x1){if(!_0x5ead0c||_0x178411<_0x5ead0c['index']){const _0x811dd=/<tool_call\s+[^>]*name\s*=\s*["']?([^"'\s>]+)["']?[^>]*>/i,_0x2e7a3a=_0x2e5be6[_0x23820e(0x35c)](_0x811dd);if(_0x2e7a3a&&_0x2e7a3a['index']===_0x178411)_0x5ead0c=_0x2e7a3a,_0x1fe7b5=_0x23820e(0x77);else{const _0x3b028a=_0x2e5be6[_0x23820e(0x34c)]('>',_0x178411);_0x3b028a!==-0x1&&(_0x5ead0c={'index':_0x178411,0x0:_0x2e5be6['substring'](_0x178411,_0x3b028a+0x1)},_0x1fe7b5=_0x23820e(0x307)+_0x23820e(0x351));}}}if(!_0x5ead0c){this['_emitText'](_0x2e5be6);break;}const _0x579d56=_0x5ead0c[0x0],[_0x25855a,_0x108440]=this[_0x23820e(0x40f)](_0x2e5be6,_0x579d56);_0x2e5be6=_0x108440;if(_0x25855a)this[_0x23820e(0x72)](_0x25855a);if(_0x1fe7b5==='toolCall'){this[_0x23820e(0x2c3)+'g']&&(this[_0x23820e(0x2c3)+'g']=![],this[_0x23820e(0xa5)][_0x23820e(0xc1)]({'type':EVT[_0x23820e(0x2c5)+'ND']}));this[_0x23820e(0x298)]=_0x5ead0c[0x1],this[_0x23820e(0x273)]=_0x2e5be6,this[_0x23820e(0x113)]=!![],await this[_0x23820e(0x33d)+_0x23820e(0x216)]('');return;}else{if(_0x1fe7b5===_0x23820e(0x307)+_0x23820e(0x351))log(_0x23820e(0x1fe)+_0x23820e(0x1cf)+'ing\x20malfor'+_0x23820e(0x165)+_0x23820e(0x27d)+_0x579d56),this[_0x23820e(0x3f7)+'t']({'command':'tool:unkno'+'wn','output':_0x23820e(0x378)+'FUNCTION_C'+'ALL:\x20Inval'+_0x23820e(0x1b0)+_0x23820e(0x23c)+_0x23820e(0xa2)+_0x23820e(0x3d9)+_0x23820e(0x16d)+_0x23820e(0xcb)+_0x23820e(0x1a3)+_0x23820e(0x228)+'e\x22>{\x22param'+'\x22:\x20\x22value\x22'+_0x23820e(0x1f7)+'ll>','success':![]});else{if(_0x1fe7b5===_0x23820e(0x396))this[_0x23820e(0x2c3)+'g']=!![],this['sse']['send']({'type':EVT[_0x23820e(0x13c)+_0x23820e(0x429)],'agentName':this['agentName']||this[_0x23820e(0x1c3)]});else{if(_0x1fe7b5==='thinkEnd')this[_0x23820e(0x2c3)+'g']=![],this[_0x23820e(0xa5)][_0x23820e(0xc1)]({'type':EVT[_0x23820e(0x2c5)+'ND']});else{if(_0x1fe7b5==='missedThin'+'kStart')this['_isThinkin'+'g']=!![],this[_0x23820e(0xa5)][_0x23820e(0xc1)]({'type':EVT[_0x23820e(0x13c)+'TART'],'agentName':this[_0x23820e(0x16c)]||this['agentId']}),_0x2e5be6=_0x579d56+_0x2e5be6;else{if(_0x1fe7b5===_0x23820e(0x10e)){this[_0x23820e(0x2c3)+'g']&&(this[_0x23820e(0x2c3)+'g']=![],this['sse'][_0x23820e(0xc1)]({'type':EVT['THINKING_E'+'ND']}));this[_0x23820e(0x2e5)]=_0x5ead0c[0x1],this[_0x23820e(0x384)]=_0x2e5be6,this[_0x23820e(0x26f)]=!![],await this['_continueF'+_0x23820e(0x2e7)]('');return;}else{if(_0x1fe7b5===_0x23820e(0x374)||_0x1fe7b5==='editStart2'){this[_0x23820e(0x2c3)+'g']&&(this[_0x23820e(0x2c3)+'g']=![],this['sse']['send']({'type':EVT[_0x23820e(0x2c5)+'ND']}));_0x1fe7b5===_0x23820e(0x374)?(this[_0x23820e(0x41e)]=_0x5ead0c[0x1],this[_0x23820e(0x12f)]=parseInt(_0x5ead0c[0x2])||0x1,this['_editEnd']=parseInt(_0x5ead0c[0x3])||0xf423f):(this[_0x23820e(0x12f)]=parseInt(_0x5ead0c[0x1])||0x1,this[_0x23820e(0x93)]=parseInt(_0x5ead0c[0x2])||0xf423f,this[_0x23820e(0x41e)]=_0x5ead0c[0x3]||'');this['_editBuf']=_0x2e5be6,this['_inEdit']=!![],await this[_0x23820e(0xe6)+_0x23820e(0x237)]('');return;}else{if(_0x1fe7b5==='cmdStart'){this[_0x23820e(0x2c3)+'g']&&(this[_0x23820e(0x2c3)+'g']=![],this[_0x23820e(0xa5)]['send']({'type':EVT[_0x23820e(0x2c5)+'ND']}));this[_0x23820e(0x18e)]=_0x2e5be6,this[_0x23820e(0x336)]=!![],await this[_0x23820e(0x198)+'md']('');return;}}}}}}}}}}async[_0x32279e(0x33d)+'ool'](_0x595c8c){const _0x29e81a=_0x32279e;this['_toolBuf']+=_0x595c8c;if(!this[_0x29e81a(0x273)][_0x29e81a(0x369)](_0x29e81a(0xe7)+'l>'))return;const [_0x428562,_0x482b01]=this[_0x29e81a(0x273)][_0x29e81a(0x22c)](_0x29e81a(0xe7)+'l>');this[_0x29e81a(0x273)]='',this[_0x29e81a(0x113)]=![],await this['_dispatchT'+_0x29e81a(0x216)](this['_toolName'],_0x428562[_0x29e81a(0x36c)]());if(_0x482b01)await this['_parseNorm'+'al'](_0x482b01);}async[_0x32279e(0x198)+'md'](_0xfb2db1){const _0x91babd=_0x32279e;this[_0x91babd(0x18e)]+=_0xfb2db1;if(!this[_0x91babd(0x18e)][_0x91babd(0x369)](_0x91babd(0x2a9)))return;const [_0x22863f,_0x724c81]=this['_cmdBuf'][_0x91babd(0x22c)](_0x91babd(0x2a9));this[_0x91babd(0x18e)]='',this[_0x91babd(0x336)]=![],await this[_0x91babd(0x3c3)+'md'](_0x22863f['trim']());if(_0x724c81)await this[_0x91babd(0x26b)+'al'](_0x724c81);}async[_0x32279e(0x192)+_0x32279e(0x2e7)](_0x43e412){const _0x1afbf9=_0x32279e;this[_0x1afbf9(0x384)]+=_0x43e412;if(!this[_0x1afbf9(0x384)][_0x1afbf9(0x369)](_0x1afbf9(0x1cb)))return;const [_0x5afad9,_0x2a329e]=this['_fileBuf']['split'](_0x1afbf9(0x1cb));this[_0x1afbf9(0x384)]='',this['_inFile']=![],this['_emitFile'](this['_filePath'],_0x5afad9);if(_0x2a329e)await this['_parseNorm'+'al'](_0x2a329e);}async[_0x32279e(0xe6)+_0x32279e(0x237)](_0x32e3a0){const _0x31aabe=_0x32279e;this[_0x31aabe(0x32e)]+=_0x32e3a0;if(!this[_0x31aabe(0x32e)][_0x31aabe(0x369)](_0x31aabe(0x156)))return;const [_0xbdf269,_0x3fe33b]=this[_0x31aabe(0x32e)][_0x31aabe(0x22c)](_0x31aabe(0x156));this['_editBuf']='',this['_inEdit']=![],this[_0x31aabe(0x40c)](this['_editPath'],_0xbdf269,this['_editStart'],this[_0x31aabe(0x93)]);if(_0x3fe33b)await this[_0x31aabe(0x26b)+'al'](_0x3fe33b);}['_emitText'](_0x321011){const _0x2bf85c=_0x32279e;if(_0x321011==='')return;this[_0x2bf85c(0x2c3)+'g']?this[_0x2bf85c(0xa5)][_0x2bf85c(0xd9)](_0x321011,EVT[_0x2bf85c(0x81)+_0x2bf85c(0x2ff)]):this[_0x2bf85c(0xa5)][_0x2bf85c(0xd9)](_0x321011,EVT[_0x2bf85c(0x322)+_0x2bf85c(0x2ff)]);}[_0x32279e(0x22f)](_0x8d2818,_0x2f9e2a){const _0x797aa0=_0x32279e,_0x35c4e2=_0x2f9e2a[_0x797aa0(0x22c)]('\x0a')['length'],_0x7c6bae=_0x8d2818[_0x797aa0(0x22c)]('.')[_0x797aa0(0x2cf)]()||'',_0x51fca3=LANG_MAP[_0x7c6bae]||_0x7c6bae[_0x797aa0(0x1a7)+'e']();this[_0x797aa0(0xa5)][_0x797aa0(0xc1)]({'type':EVT[_0x797aa0(0x18a)+'M_START'],'agentName':this['agentName'],'path':_0x8d2818}),this[_0x797aa0(0xa5)][_0x797aa0(0xc1)]({'type':EVT[_0x797aa0(0x266)+_0x797aa0(0xd8)],'path':_0x8d2818,'file':_0x8d2818,'content':_0x2f9e2a,'linesAdded':_0x35c4e2,'linesRemoved':0x0,'language':_0x51fca3,'agentId':this[_0x797aa0(0x1c3)],'agentName':this[_0x797aa0(0x16c)]}),this[_0x797aa0(0xa5)][_0x797aa0(0xc1)]({'type':EVT[_0x797aa0(0x18a)+_0x797aa0(0x28f)],'path':_0x8d2818,'content':_0x2f9e2a,'linesAdded':_0x35c4e2}),this['sse'][_0x797aa0(0xd9)](_0x797aa0(0x163)+_0x51fca3+_0x797aa0(0x190)+_0x8d2818+_0x797aa0(0x11d)+_0x35c4e2+(_0x797aa0(0x3d8)+'d\x0a')),this[_0x797aa0(0x193)+_0x797aa0(0x3cc)]++,log(_0x797aa0(0x1fe)+_0x797aa0(0x236)+_0x797aa0(0x12e)+_0x8d2818+'\x20('+_0x35c4e2+_0x797aa0(0x318));}[_0x32279e(0x40c)](_0x639164,_0x46ea09,_0x2cdef8,_0x2c61b2){const _0x4ec557=_0x32279e,_0x8e01bc=_0x46ea09[_0x4ec557(0x22c)]('\x0a')[_0x4ec557(0x1ec)],_0x32876b=_0x2c61b2-_0x2cdef8+0x1,_0x9c651d=_0x639164[_0x4ec557(0x22c)]('.')[_0x4ec557(0x2cf)]()||'',_0x431fe7=LANG_MAP[_0x9c651d]||_0x9c651d[_0x4ec557(0x1a7)+'e'](),_0x4ad1e9=_0x8e01bc-_0x32876b,_0x2d7e3e=_0x4ad1e9>0x0?'+'+_0x4ad1e9:_0x4ad1e9<0x0?''+_0x4ad1e9:'±0';this['sse'][_0x4ec557(0xc1)]({'type':EVT[_0x4ec557(0x98)+'YZED'],'agentId':this['agentId'],'agentName':this[_0x4ec557(0x16c)],'file':_0x639164,'language':_0x431fe7,'startLine':_0x2cdef8,'endLine':_0x2c61b2,'label':_0x431fe7+'\x20'+_0x639164+'#L'+_0x2cdef8+'-'+_0x2c61b2}),this['sse'][_0x4ec557(0xc1)]({'type':EVT[_0x4ec557(0x153)+'ED'],'path':_0x639164,'file':_0x639164,'content':_0x46ea09,'startLine':_0x2cdef8,'endLine':_0x2c61b2,'linesAdded':_0x8e01bc,'linesRemoved':_0x32876b,'language':_0x431fe7,'agentId':this[_0x4ec557(0x1c3)],'agentName':this[_0x4ec557(0x16c)],'label':_0x431fe7+'\x20'+_0x639164+'\x20+'+_0x8e01bc+'\x20-'+_0x32876b}),this['sse'][_0x4ec557(0xd9)](_0x4ec557(0x2c0)+_0x431fe7+_0x4ec557(0x190)+_0x639164+_0x4ec557(0x3fe)+_0x2cdef8+'-'+_0x2c61b2+'\x20→\x20`+'+_0x8e01bc+'\x20-'+_0x32876b+_0x4ec557(0x100)+_0x2d7e3e+')\x0a'),this[_0x4ec557(0x193)+_0x4ec557(0x3cc)]++,log('[TagParser'+']\x20✏️\x20Edit\x20e'+_0x4ec557(0x12e)+_0x639164+'\x20L'+_0x2cdef8+'-'+_0x2c61b2);}async[_0x32279e(0x3c3)+'md'](_0x1063a1){const _0x57ba43=_0x32279e;if(!_0x1063a1)return;isCommandSafe(_0x1063a1)?await this['_execAndEm'+'it'](_0x1063a1):this[_0x57ba43(0x348)+'proval'](_0x1063a1);}async[_0x32279e(0x277)+'it'](_0x15054f){const _0x32da11=_0x32279e,_0x33e71f=classifyCommand(_0x15054f),_0x2f463f=this[_0x32da11(0x17c)],{output:_0x1fe13a,success:_0x4ea850}=await execSafeCommand(_0x15054f,_0x2f463f);if(_0x33e71f['kind']===_0x32da11(0x242)){const _0x5729c9=_0x33e71f[_0x32da11(0xed)]['split']('.')[_0x32da11(0x2cf)]()||'',_0x184247=_0x1fe13a['split']('\x0a')[_0x32da11(0x1ec)];this['sse'][_0x32da11(0xc1)]({'type':EVT[_0x32da11(0x98)+_0x32da11(0x9f)],'agentId':this[_0x32da11(0x1c3)],'agentName':this[_0x32da11(0x16c)],'file':_0x33e71f[_0x32da11(0xed)],'language':_0x5729c9[_0x32da11(0x1a7)+'e'](),'startLine':0x1,'endLine':_0x184247||0x1,'label':_0x32da11(0x418)});}else{if(_0x33e71f[_0x32da11(0x2d3)]===_0x32da11(0x1e7)){const _0xb550df=_0x1fe13a[_0x32da11(0x22c)]('\x0a')[_0x32da11(0x1ae)](_0x291269=>_0x291269[_0x32da11(0x36c)]())[_0x32da11(0x1ec)];this[_0x32da11(0xa5)]['send']({'type':EVT[_0x32da11(0x1f6)+'CHED'],'agentId':this[_0x32da11(0x1c3)],'agentName':this['agentName'],'query':_0x33e71f[_0x32da11(0x1a8)],'resultsCount':_0xb550df,'label':'Searched'});}}_0x4ea850?this[_0x32da11(0xa5)][_0x32da11(0xd9)](_0x32da11(0xee)+_0x1fe13a+'\x0a```\x0a'):this['sse']['chunk'](_0x32da11(0x401)+_0x1fe13a+'\x0a'),this['sse'][_0x32da11(0xc1)]({'type':EVT[_0x32da11(0x8f)],'command':_0x15054f,'output':_0x1fe13a,'success':_0x4ea850,'agentId':this[_0x32da11(0x1c3)],'agentName':this[_0x32da11(0x16c)]}),this['onCmdOutpu'+'t']({'command':_0x15054f,'output':_0x1fe13a,'success':_0x4ea850}),log(_0x32da11(0x1fe)+']\x20'+(_0x4ea850?'✅':'❌')+_0x32da11(0x199)+_0x15054f[_0x32da11(0x2b2)](0x0,0x3c));}[_0x32279e(0x348)+_0x32279e(0x30c)](_0x3666f1){const _0x6b08=_0x32279e,_0x7e4a=_0x6b08(0x169)+Date[_0x6b08(0x3a5)]()+'_'+Math[_0x6b08(0x1fa)]()[_0x6b08(0x293)](0x24)[_0x6b08(0x2b2)](0x2,0x8);this[_0x6b08(0x2d5)+'s'][_0x6b08(0x148)](_0x7e4a,{'command':_0x3666f1,'cwd':this[_0x6b08(0x17c)],'sessionId':this[_0x6b08(0x2ae)]}),this['sse'][_0x6b08(0xc1)]({'type':EVT[_0x6b08(0xfc)+_0x6b08(0x172)],'command':_0x3666f1,'cmdId':_0x7e4a,'agentId':this[_0x6b08(0x1c3)],'agentName':this[_0x6b08(0x16c)]}),log(_0x6b08(0x1fe)+_0x6b08(0x3a6)+_0x6b08(0x30b)+'ed:\x20'+_0x7e4a+_0x6b08(0x39e)+_0x3666f1[_0x6b08(0x2b2)](0x0,0x3c));}[_0x32279e(0x212)+_0x32279e(0x351)](_0x21fb9f,_0x3edb00,_0x5985ad){const _0x280243=_0x32279e,_0x37deb3=[];try{const _0x3cf01e=this[_0x280243(0x19d)+'r']?.['getToolNam'+'es']?.()||[];Array[_0x280243(0x124)](_0x3cf01e)&&_0x3cf01e[_0x280243(0x1ec)]>0x0&&!_0x3cf01e[_0x280243(0x369)](_0x21fb9f)&&_0x37deb3['push'](_0x280243(0x30e)+_0x280243(0xe4)+_0x21fb9f+('`.\x20Availab'+_0x280243(0xbf))+_0x3cf01e[_0x280243(0x2b2)](0x0,0xa)[_0x280243(0x23a)](',\x20')+(_0x3cf01e[_0x280243(0x1ec)]>0xa?_0x280243(0x305):'')+'.');}catch{}return(!_0x5985ad||typeof _0x5985ad!==_0x280243(0x2c1)||Array[_0x280243(0x124)](_0x5985ad))&&_0x37deb3[_0x280243(0x39d)]('Tool\x20`'+_0x21fb9f+('`\x20params\x20m'+_0x280243(0x238)+_0x280243(0x158)+_0x280243(0x36d))+(Array[_0x280243(0x124)](_0x5985ad)?_0x280243(0x426):typeof _0x5985ad)+'.'),_0x5985ad&&typeof _0x5985ad===_0x280243(0x2f7)&&_0x37deb3[_0x280243(0x39d)](_0x280243(0xd1)+_0x21fb9f+(_0x280243(0x2f1)+_0x280243(0x196)+_0x280243(0x24b)+_0x280243(0xb6)+'uble-encod'+_0x280243(0xfe)+_0x280243(0x1b7)+_0x280243(0x1fc))),_0x37deb3;}[_0x32279e(0x1b6)+'alateToUse'+'r'](_0x144d11){const _0x475dae=_0x32279e,_0x50594b=this['_toolFailu'+_0x475dae(0x3a9)][_0x475dae(0xbe)](_0x144d11)||0x0;return _0x50594b>=this['MAX_SELF_C'+'ORRECTION_'+'ATTEMPTS'];}[_0x32279e(0x1d6)+_0x32279e(0x6f)](_0x43bbfa,_0xef69ae){const _0x15e44b=_0x32279e,_0x239dcf=(this[_0x15e44b(0x380)+_0x15e44b(0x3a9)]['get'](_0x43bbfa)||0x0)+0x1;this['_toolFailu'+_0x15e44b(0x3a9)][_0x15e44b(0x148)](_0x43bbfa,_0x239dcf),this[_0x15e44b(0x380)+_0x15e44b(0x103)]++,log(_0x15e44b(0x1fe)+_0x15e44b(0x347)+_0x43bbfa+('\x20failure\x20s'+_0x15e44b(0x170))+_0x239dcf+'/'+this[_0x15e44b(0x390)+_0x15e44b(0xd5)+_0x15e44b(0x19e)]+_0x15e44b(0x74)+_0xef69ae);}[_0x32279e(0xf3)+'Failure'](_0x42eea9){const _0x4f20d1=_0x32279e;this[_0x4f20d1(0x380)+_0x4f20d1(0x3a9)]['has'](_0x42eea9)&&this[_0x4f20d1(0x380)+_0x4f20d1(0x3a9)][_0x4f20d1(0x12c)](_0x42eea9);}async[_0x32279e(0x3e5)+_0x32279e(0x216)](_0x4e3e8c,_0x42400b){const _0x536c2b=_0x32279e,_0x5b3446='act_'+Date[_0x536c2b(0x3a5)]()+'_'+Math['random']()['toString'](0x24)['substring'](0x2,0x7),_0x57c22b=_0x3d3a0e=>{const _0x39cf09=_0x536c2b,_0xfe02a7={'id':_0x5b3446,..._0x3d3a0e};this[_0x39cf09(0xa5)][_0x39cf09(0xc1)](_0xfe02a7),this[_0x39cf09(0xa5)]['chunk']('\x0a__ACTIVIT'+_0x39cf09(0x25d)+JSON[_0x39cf09(0x352)](_0xfe02a7)+'\x0a');};let _0x36e9ef;try{_0x36e9ef=tryJson(_0x42400b,_0x4e3e8c);if(!_0x36e9ef)throw new Error(_0x536c2b(0x2e0)+_0x536c2b(0x205)+_0x536c2b(0xb0));}catch(_0x6d15eb){log(_0x536c2b(0x1fe)+_0x536c2b(0xb9)+_0x536c2b(0x13e)+_0x536c2b(0x428)+_0x4e3e8c+_0x536c2b(0x2cb)+_0x6d15eb['message']),log('[TagParser'+_0x536c2b(0x1ff)+_0x536c2b(0x128)+_0x536c2b(0x8a)+_0x42400b[_0x536c2b(0x294)](0x0,0x1f4)),this[_0x536c2b(0x1d6)+_0x536c2b(0x6f)](_0x4e3e8c,_0x536c2b(0x2e2)+_0x536c2b(0x3de)+_0x6d15eb['message']);const _0x506349=_0x536c2b(0x23b)+'parse\x20erro'+_0x536c2b(0x3de)+_0x6d15eb[_0x536c2b(0xe2)]+('.\x20The\x20ReAc'+_0x536c2b(0xf8)+'l\x20self-cor'+_0x536c2b(0x68)+_0x536c2b(0x211)+_0x536c2b(0x1bc));this['_shouldEsc'+_0x536c2b(0x274)+'r'](_0x4e3e8c)&&this['sse'][_0x536c2b(0xc1)]({'type':_0x536c2b(0x3a8),'toolName':_0x4e3e8c,'message':_0x506349,'attempts':this['_toolFailu'+'reStreak'][_0x536c2b(0xbe)](_0x4e3e8c)});_0x57c22b({'type':EVT[_0x536c2b(0xe0)+_0x536c2b(0x2b8)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'label':_0x536c2b(0x130)+_0x4e3e8c+(_0x536c2b(0x34a)+_0x536c2b(0x221)+_0x536c2b(0x85)),'text':'Parse\x20erro'+_0x536c2b(0x3de)+_0x6d15eb[_0x536c2b(0xe2)],'success':![]}),this[_0x536c2b(0x3f7)+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':_0x536c2b(0x3fa)+_0x536c2b(0x3de)+_0x6d15eb[_0x536c2b(0xe2)],'success':![]});return;}const _0x3bfcfa=this[_0x536c2b(0x212)+_0x536c2b(0x351)](_0x4e3e8c,_0x42400b,_0x36e9ef);if(_0x3bfcfa[_0x536c2b(0x1ec)]>0x0){const _0x380bdc=_0x3bfcfa[_0x536c2b(0x23a)]('\x20');log(_0x536c2b(0x1fe)+']\x20🛡️\x20Valida'+_0x536c2b(0x16a)+_0x536c2b(0x34b)+_0x4e3e8c+':\x20'+_0x380bdc),this[_0x536c2b(0x1d6)+'lFailure'](_0x4e3e8c,_0x380bdc);this[_0x536c2b(0x1b6)+'alateToUse'+'r'](_0x4e3e8c)&&this['sse']['send']({'type':_0x536c2b(0x3a8),'toolName':_0x4e3e8c,'message':_0x380bdc,'attempts':this['_toolFailu'+_0x536c2b(0x3a9)]['get'](_0x4e3e8c)});_0x57c22b({'type':EVT['AGENT_ACTI'+_0x536c2b(0x2b8)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this['agentName'],'label':_0x536c2b(0x2b1)+_0x4e3e8c+(_0x536c2b(0x186)+_0x536c2b(0x412)),'text':_0x380bdc,'success':![]}),this[_0x536c2b(0x3f7)+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':'VALIDATION'+_0x536c2b(0x2fd)+_0x380bdc,'success':![]});return;}this[_0x536c2b(0xf3)+'Failure'](_0x4e3e8c);const _0x1cb380=new Set([_0x536c2b(0x241)+_0x536c2b(0x2b3),_0x536c2b(0xe9)+_0x536c2b(0x2e7),_0x536c2b(0x226),_0x536c2b(0x249)+'ace_file_c'+_0x536c2b(0x129),_0x536c2b(0x3bf)+_0x536c2b(0x3a2),_0x536c2b(0x292)+'e']),_0x1f84ba=new Set([_0x536c2b(0x15a)+'h',_0x536c2b(0x323)+_0x536c2b(0x200),_0x536c2b(0x3f6)]),_0x2c5169=_0x36e9ef[_0x536c2b(0xdd)]||_0x36e9ef['TargetFile']||_0x36e9ef[_0x536c2b(0x3da)]||_0x36e9ef[_0x536c2b(0x311)]||_0x36e9ef[_0x536c2b(0x26e)+'th']||'',_0xf7ff38=_0x36e9ef['query']||_0x36e9ef['Query']||_0x36e9ef[_0x536c2b(0x1e7)]||'';if(_0x1cb380[_0x536c2b(0x2d8)](_0x4e3e8c)&&!_0x2c5169){const _0x189c20=_0x42400b[_0x536c2b(0x1ec)]>0x1388?_0x536c2b(0x104)+'all\x20JSON\x20w'+'as\x20very\x20la'+_0x536c2b(0x2ed)+_0x42400b[_0x536c2b(0x1ec)]+(_0x536c2b(0x3f0)+_0x536c2b(0x376)+_0x536c2b(0x30a)+'ou\x20tried\x20t'+_0x536c2b(0x42d)+_0x536c2b(0x250)+_0x536c2b(0x2eb)+_0x536c2b(0x256)+'etContent\x20'+_0x536c2b(0x1b4)+_0x536c2b(0x12a)+_0x536c2b(0x1c1)):_0x536c2b(0x155)+_0x536c2b(0x341)+'vided.\x20Mak'+_0x536c2b(0x37b)+'include\x20a\x20'+_0x536c2b(0x27a)+_0x536c2b(0x31d);log('[TagParser'+_0x536c2b(0x1e0)+'D\x20'+_0x4e3e8c+(_0x536c2b(0x3ac)+_0x536c2b(0x7c)+_0x536c2b(0x2f4)+'\x20')+_0x42400b[_0x536c2b(0x1ec)]),log('[TagParser'+_0x536c2b(0x1ff)+_0x536c2b(0x151)+_0x536c2b(0x8a)+_0x42400b['substring'](0x0,0x12c)),_0x57c22b({'type':EVT[_0x536c2b(0xe0)+'VITY'],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'label':_0x536c2b(0x130)+_0x4e3e8c+'\x20failed','text':'Missing\x20or'+'\x20invalid\x20\x22'+_0x536c2b(0x386)+_0x536c2b(0x9d)+_0x189c20,'success':![]}),this[_0x536c2b(0x3f7)+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':_0x536c2b(0xf2)+_0x536c2b(0x280)+_0x536c2b(0x38a)+_0x536c2b(0x1ed)+_0x536c2b(0x3dc)+_0x189c20,'success':![]});return;}if(_0x1f84ba['has'](_0x4e3e8c)&&!_0xf7ff38){log(_0x536c2b(0x1fe)+']\x20🛡️\x20BLOCKE'+'D\x20'+_0x4e3e8c+(':\x20empty\x20qu'+_0x536c2b(0x1f1))),_0x57c22b({'type':EVT[_0x536c2b(0xe0)+'VITY'],'agentId':this['agentId'],'agentName':this[_0x536c2b(0x16c)],'label':_0x536c2b(0x130)+_0x4e3e8c+_0x536c2b(0x362),'text':_0x536c2b(0x10f)+_0x536c2b(0x3fc)+_0x536c2b(0x90),'success':![]}),this[_0x536c2b(0x3f7)+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':_0x536c2b(0xf2)+_0x536c2b(0x280)+_0x536c2b(0x31e)+'ry\x22\x20parame'+'ter.','success':![]});return;}const _0x39674e=await checkPlanAdherence(_0x4e3e8c,_0x36e9ef,this[_0x536c2b(0x39c)],{'sid':this[_0x536c2b(0x2ae)],'workspacePath':this[_0x536c2b(0x17c)]});if(!_0x39674e[_0x536c2b(0xac)]){log(_0x536c2b(0x1fe)+']\x20🛡️\x20Plan\x20d'+_0x536c2b(0x2a8)+_0x536c2b(0xc7)+_0x4e3e8c+':\x20'+_0x39674e['reason']),_0x57c22b({'type':EVT['AGENT_ACTI'+_0x536c2b(0x2b8)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'label':_0x536c2b(0x130)+_0x4e3e8c+'\x20blocked','text':_0x39674e['reason'],'success':![]}),this[_0x536c2b(0x3f7)+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':_0x39674e[_0x536c2b(0x178)],'success':![]});return;}const _0x241aff=await verifyReasoningGate({'toolName':_0x4e3e8c,'params':_0x36e9ef,'messages':this[_0x536c2b(0x39c)],'context':{'sid':this['sid'],'workspacePath':this[_0x536c2b(0x17c)]}});if(!_0x241aff[_0x536c2b(0xfb)]){log('[TagParser'+']\x20🛡️\x20Reason'+_0x536c2b(0x35a)+'locked\x20'+_0x4e3e8c+':\x20'+_0x241aff['reason']),_0x57c22b({'type':EVT['AGENT_ACTI'+_0x536c2b(0x2b8)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'label':'❌\x20Tool\x20'+_0x4e3e8c+_0x536c2b(0x112),'text':_0x241aff['reason'],'success':![]}),this[_0x536c2b(0x3f7)+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':_0x241aff[_0x536c2b(0x178)],'success':![]});return;}await checkAndInstallDeps(_0x4e3e8c,_0x36e9ef,this[_0x536c2b(0x17c)]),log('[TagParser'+']\x20🛠️\x20Execut'+_0x536c2b(0x243)+_0x4e3e8c);const _0x20d94c=_0x4f29bd[_0x4e3e8c]||{'type':EVT[_0x536c2b(0xe0)+_0x536c2b(0x2b8)],'label':_0x536c2b(0x18b)+_0x4e3e8c};this['sse'][_0x536c2b(0xc1)]({'id':_0x5b3446,'type':_0x20d94c[_0x536c2b(0x1c9)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this['agentName'],'label':_0x20d94c[_0x536c2b(0x415)],'status':'pending','file':_0x36e9ef[_0x536c2b(0xdd)]||_0x36e9ef[_0x536c2b(0x311)]||_0x36e9ef[_0x536c2b(0x3ed)],'query':_0x36e9ef[_0x536c2b(0x1a8)]||_0x36e9ef[_0x536c2b(0x2a3)],'command':_0x36e9ef['command']||_0x36e9ef[_0x536c2b(0x387)+'e']});let _0x53910b;try{const _0x125fe9=viewFileGate[_0x536c2b(0x109)](_0x4e3e8c,_0x36e9ef,{'sid':this[_0x536c2b(0x2ae)]});if(_0x125fe9)return{'success':![],'output':_0x125fe9};_0x53910b=await this[_0x536c2b(0x19d)+'r']['executeToo'+'l'](_0x4e3e8c,{..._0x36e9ef,'workspacePath':this['cwd']},{'sendSSE':_0x4df975=>this[_0x536c2b(0xa5)][_0x536c2b(0xc1)]({'id':_0x5b3446,..._0x4df975}),'streamChunk':this[_0x536c2b(0xa5)][_0x536c2b(0xd9)],'workspacePath':this[_0x536c2b(0x17c)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'nativeApply':this[_0x536c2b(0xf6)+'y'],'pendingTerminalCommands':this[_0x536c2b(0x2d5)+'s'],'sid':this[_0x536c2b(0x2ae)]});}catch(_0xd6c07a){log('[TagParser'+']\x20❌\x20Tool\x20e'+_0x536c2b(0x3b7)+_0x536c2b(0x425)+_0x4e3e8c+'):\x20'+_0xd6c07a[_0x536c2b(0xe2)]),_0x57c22b({'type':EVT['AGENT_ACTI'+'VITY'],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'label':'❌\x20Tool\x20'+_0x4e3e8c+_0x536c2b(0x362),'text':_0xd6c07a['message']||_0x536c2b(0x3ae)+_0x536c2b(0x14a),'success':![]}),this[_0x536c2b(0x3f7)+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':_0x536c2b(0x27b)+_0xd6c07a[_0x536c2b(0xe2)],'success':![]});return;}const _0x2f6bda=_0x53910b?.['output']||_0x53910b?.['content']||((()=>{const _0x53eb21=_0x536c2b;try{const _0x307631=new WeakSet();return JSON['stringify'](_0x53910b,(_0x2979b7,_0x4105fd)=>{const _0xa04a24=_0x57cd;if(typeof _0x4105fd===_0xa04a24(0x2c1)&&_0x4105fd!==null){if(_0x307631[_0xa04a24(0x2d8)](_0x4105fd))return _0xa04a24(0x3a3);_0x307631[_0xa04a24(0xaa)](_0x4105fd);}return _0x4105fd;});}catch{return _0x53eb21(0x285)+_0x53eb21(0x16e)+typeof _0x53910b+']\x20'+String(_0x53910b)[_0x53eb21(0x2b2)](0x0,0x1f4);}})());let _0x2a6338=typeof _0x2f6bda===_0x536c2b(0x2f7)&&_0x2f6bda[_0x536c2b(0x1ec)]>CMD_OUTPUT_MAX_CHARS?_0x2f6bda[_0x536c2b(0x2b2)](0x0,CMD_OUTPUT_MAX_CHARS)+(_0x536c2b(0x342)+_0x536c2b(0x12b)):typeof _0x2f6bda===_0x536c2b(0x2f7)?_0x2f6bda:String(_0x2f6bda);_0x2a6338=await verifyStepOutput(_0x4e3e8c,_0x36e9ef,_0x2a6338,{'sid':this['sid'],'workspacePath':this[_0x536c2b(0x17c)]});const _0x48956f=_0x53910b?.[_0x536c2b(0x2c9)]!==![];_0x48956f&&this[_0x536c2b(0xf3)+_0x536c2b(0x271)](_0x4e3e8c);if(!_0x48956f)this['_recordToo'+_0x536c2b(0x6f)](_0x4e3e8c,_0x536c2b(0x1d2)+'failed:\x20'+String(_0x2a6338||_0x536c2b(0x3ce))[_0x536c2b(0x2b2)](0x0,0xc8)),this[_0x536c2b(0x1b6)+'alateToUse'+'r'](_0x4e3e8c)&&this['sse']['send']({'type':_0x536c2b(0x3a8),'toolName':_0x4e3e8c,'message':String(_0x2a6338||_0x536c2b(0x177)+_0x536c2b(0x2d9))[_0x536c2b(0x2b2)](0x0,0x12c),'attempts':this[_0x536c2b(0x380)+'reStreak'][_0x536c2b(0xbe)](_0x4e3e8c)}),_0x57c22b({'type':EVT[_0x536c2b(0xe0)+_0x536c2b(0x2b8)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'label':_0x536c2b(0x130)+_0x4e3e8c+_0x536c2b(0x362),'text':String(_0x2a6338||'Unknown\x20er'+_0x536c2b(0x2d9))[_0x536c2b(0x2b2)](0x0,0x12c),'success':![]});else{['write_to_f'+_0x536c2b(0x2e7),_0x536c2b(0x39f),_0x536c2b(0x241)+_0x536c2b(0x2b3),'edit_file',_0x536c2b(0x92),_0x536c2b(0x249)+_0x536c2b(0x3cf)+_0x536c2b(0x129)][_0x536c2b(0x369)](_0x4e3e8c)&&this[_0x536c2b(0x193)+'tted']++;const _0x350302=_0x47de32=>(_0x47de32||'')['split']('.')[_0x536c2b(0x2cf)]()?.[_0x536c2b(0x1a7)+'e']()||'',_0xdf0ada={'view_file':()=>{},'view_file_outline':()=>{},'web_search':()=>{},'search_web':()=>{},'read_url_content':()=>{},'grep_search':()=>{},'codebase_search':()=>{},'find_by_name':()=>{},'write_file':()=>_0x57c22b({'type':EVT['AGENT_CREA'+_0x536c2b(0xd8)],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'file':_0x36e9ef[_0x536c2b(0xdd)]||'','language':_0x350302(_0x36e9ef[_0x536c2b(0xdd)]),'label':_0x536c2b(0x101)}),'write_to_file':()=>_0x57c22b({'type':EVT[_0x536c2b(0x266)+'TED'],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'file':_0x36e9ef[_0x536c2b(0xdd)]||'','language':_0x350302(_0x36e9ef[_0x536c2b(0xdd)]),'label':_0x536c2b(0x101)}),'edit_file':()=>_0x57c22b({'type':EVT[_0x536c2b(0x153)+'ED'],'agentId':this['agentId'],'agentName':this[_0x536c2b(0x16c)],'file':_0x36e9ef[_0x536c2b(0xdd)]||'','language':_0x350302(_0x36e9ef[_0x536c2b(0xdd)]),'label':_0x536c2b(0x76)}),'replace_file_content':()=>_0x57c22b({'type':EVT[_0x536c2b(0x153)+'ED'],'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)],'file':_0x36e9ef['path']||'','language':_0x350302(_0x36e9ef[_0x536c2b(0xdd)]),'label':'Edited'}),'multi_edit':()=>{},'multi_replace_file_content':()=>{},'delete_file':()=>{},'rename_file':()=>{},'copy_file':()=>{},'diff_files':()=>{},'plan_document':()=>{},'list_dir':()=>_0x57c22b({'type':EVT[_0x536c2b(0x98)+'YZED'],'agentId':this['agentId'],'agentName':this[_0x536c2b(0x16c)],'file':_0x36e9ef['path']||'.','language':_0x536c2b(0xd0),'label':_0x536c2b(0x3b2)+'lder'})};(_0xdf0ada[_0x4e3e8c]||(()=>{}))();}if([_0x536c2b(0x6d)+'d',_0x536c2b(0x6d)+_0x536c2b(0x31b)][_0x536c2b(0x369)](_0x4e3e8c)){const _0x10a4eb=_0x53910b?.[_0x536c2b(0x2c9)]!==![],_0x384c09=_0x36e9ef[_0x536c2b(0x405)]||'';this[_0x536c2b(0xa5)][_0x536c2b(0xc1)]({'id':_0x5b3446,'type':EVT[_0x536c2b(0x8f)],'command':_0x384c09,'output':String(_0x2a6338)[_0x536c2b(0x2b2)](0x0,0x1f4),'success':_0x10a4eb,'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)]}),this['sse'][_0x536c2b(0xd9)]('\x0a'+EVT[_0x536c2b(0xfc)+_0x536c2b(0x235)]+':'+JSON[_0x536c2b(0x352)]({'command':_0x384c09,'agentId':this[_0x536c2b(0x1c3)],'agentName':this[_0x536c2b(0x16c)]})+'\x0a'),this['sse'][_0x536c2b(0xd9)]('\x0a'+EVT[_0x536c2b(0xfc)+'ESULT']+':'+JSON[_0x536c2b(0x352)]({'command':_0x384c09,'output':String(_0x2a6338)[_0x536c2b(0x2b2)](0x0,0x1f4),'success':_0x10a4eb,'agentId':this[_0x536c2b(0x1c3)],'agentName':this['agentName']})+'\x0a');}this['onCmdOutpu'+'t']({'command':_0x536c2b(0x1bf)+_0x4e3e8c,'output':typeof _0x2a6338===_0x536c2b(0x2f7)?_0x2a6338:JSON[_0x536c2b(0x352)](_0x2a6338),'success':_0x48956f});}async[_0x32279e(0xfd)+_0x32279e(0x3fb)](_0x217bb0){const _0x5e4d8e=_0x32279e,_0x35d83d=_0x217bb0[_0x5e4d8e(0x35c)](/<browser\s+url="([^"]+)"(?:\s+task="([^"]*)")?\s*>([^<]*)<\/browser>/);if(!_0x35d83d){this[_0x5e4d8e(0x72)](_0x217bb0);return;}const [_0x2d059e,_0x416923,_0x289961=_0x35d83d[0x3]||'حلل\x20هذه\x20ال'+_0x5e4d8e(0x349)]=_0x35d83d,_0x5b4121=_0x217bb0[_0x5e4d8e(0x2d0)](_0x2d059e,'')[_0x5e4d8e(0x36c)]();this[_0x5e4d8e(0xa5)][_0x5e4d8e(0xd9)]('\x0a🌐\x20**Analy'+_0x5e4d8e(0x147)+_0x5e4d8e(0x190)+_0x416923+_0x5e4d8e(0x413)),this[_0x5e4d8e(0xa5)]['send']({'type':EVT[_0x5e4d8e(0xe0)+_0x5e4d8e(0x2b8)],'agentId':this[_0x5e4d8e(0x1c3)],'agentName':this[_0x5e4d8e(0x16c)],'label':_0x5e4d8e(0x84)+'\x20'+_0x416923}),((async()=>{const _0x2084e6=_0x5e4d8e;try{const {getOrCreateAgent:_0x14e885}=await import('../browser-agent/browser-agent.js'),_0x106734=_0x14e885(this['agentId']),_0x5aff6a=await _0x106734[_0x2084e6(0xa9)+'k'](_0x289961,_0x416923,_0x468319=>{const _0x34f67d=_0x2084e6;this[_0x34f67d(0xa5)]['send']({'type':EVT['AGENT_ACTI'+_0x34f67d(0x2b8)],'agentId':this[_0x34f67d(0x1c3)],'agentName':this[_0x34f67d(0x16c)],'label':_0x34f67d(0x1a4)+_0x468319[_0x34f67d(0x28a)]+':\x20'+(_0x468319[_0x34f67d(0x2b0)]?.[_0x34f67d(0x1c9)]||'...')});});this[_0x2084e6(0xa5)]['send']({'type':EVT[_0x2084e6(0x427)+_0x2084e6(0x1ce)],'report':_0x5aff6a}),this[_0x2084e6(0xa5)][_0x2084e6(0xd9)]('\x0a'+(_0x5aff6a[_0x2084e6(0x2c9)]?'✅':'❌')+(_0x2084e6(0x1be)+_0x2084e6(0x3f3))+_0x5aff6a[_0x2084e6(0x423)]+'\x0a'),_0x5aff6a[_0x2084e6(0xa4)+_0x2084e6(0x3cb)]?.[_0x2084e6(0x1ec)]>0x0&&(this[_0x2084e6(0xa5)][_0x2084e6(0xd9)](_0x2084e6(0x3c4)+_0x2084e6(0x3e3)+_0x5aff6a[_0x2084e6(0xa4)+_0x2084e6(0x3cb)][_0x2084e6(0x1ec)]+'):**\x0a'),_0x5aff6a[_0x2084e6(0xa4)+_0x2084e6(0x3cb)][_0x2084e6(0x2b2)](0x0,0x5)[_0x2084e6(0x2cd)](_0x1bb93e=>this['sse'][_0x2084e6(0xd9)](_0x2084e6(0x3ff)+_0x1bb93e[_0x2084e6(0x134)]['slice'](0x0,0x96)+'`\x0a')));}catch(_0x2d31e6){log('[TagParser'+_0x2084e6(0x315)+_0x2084e6(0x2ef)+_0x2084e6(0x38d)+_0x2d31e6[_0x2084e6(0xe2)]),this[_0x2084e6(0xa5)][_0x2084e6(0xd9)](_0x2084e6(0x1a1)+_0x2084e6(0x383)+_0x2084e6(0x2db)+_0x2d31e6[_0x2084e6(0xe2)]+'\x0a');}})());if(_0x5b4121)this[_0x5e4d8e(0x72)](_0x5b4121);}[_0x32279e(0x40f)](_0x2480cd,_0x596ce9){const _0x4385de=_0x32279e,_0x1a3b74=_0x2480cd[_0x4385de(0x34c)](_0x596ce9);if(_0x1a3b74===-0x1)return[_0x2480cd,''];return[_0x2480cd[_0x4385de(0x2b2)](0x0,_0x1a3b74),_0x2480cd[_0x4385de(0x2b2)](_0x1a3b74+_0x596ce9['length'])];}}const SEARCH_STOPWORDS=new Set(['the','be','to','of',_0x32279e(0x107),'in',_0x32279e(0x335),_0x32279e(0x2de),'it',_0x32279e(0x161),_0x32279e(0x3fd),'on','with','as',_0x32279e(0x3d2),'do','at',_0x32279e(0x95),_0x32279e(0x15c),'by',_0x32279e(0x137),_0x32279e(0x36a),'we',_0x32279e(0x189),'my',_0x32279e(0x3c0),'all','would','there',_0x32279e(0x28b),_0x32279e(0x1fb),'so','up',_0x32279e(0x1a6),'if','about','who',_0x32279e(0xbe),_0x32279e(0x3b9),'go','me',_0x32279e(0x295),'make',_0x32279e(0x1dd),'like',_0x32279e(0x399),'no','just','know',_0x32279e(0x1af),'into',_0x32279e(0x275),_0x32279e(0x2bd),_0x32279e(0x40b),'could',_0x32279e(0x27e),_0x32279e(0xb7),'other',_0x32279e(0x2e9),_0x32279e(0x195),_0x32279e(0x3a5),_0x32279e(0xb4),_0x32279e(0x354),_0x32279e(0x135),_0x32279e(0x3e4),_0x32279e(0x3b3),_0x32279e(0x3f1),_0x32279e(0xa0),_0x32279e(0x2c6),_0x32279e(0x145),_0x32279e(0x2bb),_0x32279e(0x204),_0x32279e(0x173),_0x32279e(0xe5),_0x32279e(0x330),'way','even',_0x32279e(0x1c2),'want',_0x32279e(0x1ee),_0x32279e(0x29a),_0x32279e(0x197),'most','us','is',_0x32279e(0x143),'was','were','been','has',_0x32279e(0x2a0),'did',_0x32279e(0x157),_0x32279e(0x150),_0x32279e(0x24f),_0x32279e(0x28e),_0x32279e(0x1f9),_0x32279e(0x366),_0x32279e(0x3b0),_0x32279e(0x355),_0x32279e(0x3f9),_0x32279e(0x248),_0x32279e(0x345),_0x32279e(0x1ea),_0x32279e(0x41f),'many',_0x32279e(0x3b8),'own','same',_0x32279e(0x3d6),_0x32279e(0x2b4),_0x32279e(0x17d),'both',_0x32279e(0x2cc),'those',_0x32279e(0x38c),_0x32279e(0x42a),'home',_0x32279e(0xe3),_0x32279e(0x311),_0x32279e(0x263),_0x32279e(0x304),'source',_0x32279e(0x32c),'history','conversati'+'on',_0x32279e(0x75),_0x32279e(0x87),_0x32279e(0x127),'open',_0x32279e(0x176),'start',_0x32279e(0x1cd),_0x32279e(0x38b),_0x32279e(0xf4),'set',_0x32279e(0xbd),_0x32279e(0x19c),_0x32279e(0xc5),_0x32279e(0x220),_0x32279e(0x3d5),_0x32279e(0x171),'right',_0x32279e(0x183),_0x32279e(0x3a7),'small',_0x32279e(0x379),_0x32279e(0x1b8),_0x32279e(0x209),_0x32279e(0x119),_0x32279e(0x252),'through',_0x32279e(0x14b),_0x32279e(0x414),'got',_0x32279e(0x329),_0x32279e(0x34f),'found',_0x32279e(0x2ee),'called',_0x32279e(0x353),'last',_0x32279e(0x1a0),_0x32279e(0x82),'plan','point',_0x32279e(0xfa),_0x32279e(0x14d),_0x32279e(0x373),'world','hand',_0x32279e(0xc9),_0x32279e(0x21e),'move',_0x32279e(0x3ca),_0x32279e(0x406),'told',_0x32279e(0x411),_0x32279e(0x3e7),'process',_0x32279e(0x25f),_0x32279e(0x42b)+'n','descriptio'+'n',_0x32279e(0x203)]);function shouldSearchCodebase(_0x475b88,_0x54ff0f){const _0xbe2081=_0x32279e;if(_0x475b88==='build')return![];if(/انترن[تي]|نت|ويب|internet|web|online|google/i['test'](_0x54ff0f))return![];const _0x2e2d67=/[a-zA-Z_][a-zA-Z0-9_\-\.]{2,}/[_0xbe2081(0x208)](_0x54ff0f);if(!_0x2e2d67)return![];if(['modify','debug',_0xbe2081(0x1e7)]['includes'](_0x475b88))return!![];return _0x2e2d67;}function extractSearchTerms(_0x4fb7f1,_0x5146ac=0x5){const _0x1a6c35=_0x32279e,_0x41e196={'تسجيل':['login','auth'],'قاعد':[_0x1a6c35(0xaf),'schema'],'تصميم':['style',_0x1a6c35(0x1ef),_0x1a6c35(0x11c)],'خطأ':[_0x1a6c35(0x9c),_0x1a6c35(0x1cc),_0x1a6c35(0x26a)],'اختبار':[_0x1a6c35(0x208),'jest',_0x1a6c35(0xcd)],'مصادق':[_0x1a6c35(0xd6),_0x1a6c35(0x2f8),_0x1a6c35(0x286)],'أمان':[_0x1a6c35(0x306),_0x1a6c35(0x132),_0x1a6c35(0x424)]},_0x55e68a=[],_0xcd4930=_0x4fb7f1[_0x1a6c35(0x35c)](/[a-zA-Z_][a-zA-Z0-9_\-\.]*[a-zA-Z0-9]/g)||[],_0x5c9637=[],_0x575491=[];for(const _0x4a41aa of _0xcd4930){if(_0x4a41aa[_0x1a6c35(0x1ec)]<0x3||SEARCH_STOPWORDS[_0x1a6c35(0x2d8)](_0x4a41aa[_0x1a6c35(0x139)+'e']()))continue;const _0x27b030=/[A-Z]/[_0x1a6c35(0x208)](_0x4a41aa[_0x1a6c35(0x2b2)](0x1))||/[._-]/[_0x1a6c35(0x208)](_0x4a41aa);(_0x27b030?_0x5c9637:_0x575491)[_0x1a6c35(0x39d)](_0x4a41aa);}_0x55e68a[_0x1a6c35(0x39d)](..._0x5c9637,..._0x575491);const _0x2bd7c9=_0x4fb7f1['toLowerCas'+'e']();for(const [_0x160eec,_0x59daf2]of Object[_0x1a6c35(0x312)](_0x41e196)){if(_0x2bd7c9[_0x1a6c35(0x369)](_0x160eec))_0x55e68a[_0x1a6c35(0x39d)](..._0x59daf2);}return[...new Set(_0x55e68a)]['filter'](_0xe57c1a=>_0xe57c1a['length']>=0x3)[_0x1a6c35(0x2b2)](0x0,_0x5146ac);}async function enrichWithCodebaseSearch(_0x3cefb2,_0x377f37,_0x35a20d){const _0x85278c=_0x32279e;let _0x33f3c9='';const _0x18878b=new Set();for(const _0xd30042 of _0x377f37){const _0x30ded1=await _0x35a20d[_0x85278c(0x1e7)](_0xd30042,0x3);for(const _0x58b8bb of _0x30ded1){const _0x1d1b75=_0x58b8bb[_0x85278c(0x311)]+':'+_0x58b8bb[_0x85278c(0x24a)];if(_0x18878b[_0x85278c(0x2d8)](_0x1d1b75))continue;_0x18878b[_0x85278c(0xaa)](_0x1d1b75);const _0x33a40b=(_0x58b8bb[_0x85278c(0xe8)]||'')[_0x85278c(0x2d0)](/<(\/?[a-zA-Z_]+)/g,_0x85278c(0x41d)),_0x179c99=_0x33a40b['split']('\x0a')[_0x85278c(0x2b2)](0x0,0x28)[_0x85278c(0x372)]((_0x46a74e,_0x52f97b)=>_0x58b8bb[_0x85278c(0x24a)]+_0x52f97b+':\x20'+_0x46a74e)[_0x85278c(0x23a)]('\x0a'),_0x5d0caf=(_0x58b8bb['content']||'')['split']('\x0a')[_0x85278c(0x1ec)]>0x28?_0x85278c(0x239)+_0x85278c(0x206):'';_0x33f3c9+=_0x85278c(0x1e3)+_0x58b8bb[_0x85278c(0x311)]+_0x85278c(0x308)+_0x58b8bb[_0x85278c(0x24a)]+'-L'+_0x58b8bb['endLine']+']\x20('+(_0x58b8bb[_0x85278c(0x37d)]||_0x58b8bb[_0x85278c(0x1c9)])+_0x85278c(0x3c5)+_0x179c99+_0x5d0caf+'\x0a';}}return{'context':_0x33f3c9,'matchCount':_0x18878b[_0x85278c(0xa1)]};}const SEARCH_PROMISE_RE=/سأبحث|هبحث|سأحلل|هحلل|سأفحص|هفحص|سأقرأ|هقرأ|let me search|I'll search|I will search|I'll look|let me look|let me check|I'll analyze|I'll read/i;async function tryAutoSearchFallback({fullResponse:_0x1966f5,message:_0x28c130,cmdOutputs:_0x2c1f44,workspacePath:_0x2b4501,codebaseIntelligence:_0x5c0aae,messagesContext:_0x13b3d4,sse:_0x471028,agentId:_0x12e258,agentName:_0x3bfab1,reactIteration:_0x2a331d}){const _0x54bfc0=_0x32279e;if(_0x2c1f44[_0x54bfc0(0x1ec)]>0x0)return![];if(_0x2a331d>0x0)return![];if(!SEARCH_PROMISE_RE[_0x54bfc0(0x208)](_0x1966f5))return![];if(!_0x2b4501||!_0x5c0aae?.[_0x54bfc0(0x3d4)]()[_0x54bfc0(0x1bb)])return![];log('[ReAct]\x20🔧\x20'+'Auto-searc'+'h\x20fallback'+_0x54bfc0(0x10d));const _0x138e53=extractSearchTerms(_0x28c130,0x3);if(!_0x138e53[_0x54bfc0(0x1ec)])return![];const {context:_0x3d08fc,matchCount:_0x117fbd}=await enrichWithCodebaseSearch(null,_0x138e53,_0x5c0aae);if(!_0x3d08fc)return![];return _0x138e53[_0x54bfc0(0x2cd)](_0x451c17=>_0x471028[_0x54bfc0(0xc1)]({'type':EVT[_0x54bfc0(0x1f6)+_0x54bfc0(0x35e)],'agentId':_0x12e258,'agentName':_0x3bfab1,'query':_0x451c17,'label':'Searched'})),_0x471028[_0x54bfc0(0xd9)](_0x54bfc0(0x431)+_0x54bfc0(0x334)+_0x54bfc0(0x268)+_0x54bfc0(0x1e8)),_0x13b3d4[_0x54bfc0(0x39d)]({'role':_0x54bfc0(0x254),'content':_0x1966f5}),_0x13b3d4[_0x54bfc0(0x39d)]({'role':_0x54bfc0(0xe3),'content':_0x54bfc0(0x2a6)+_0x54bfc0(0x22b)+_0x54bfc0(0x19f)+_0x54bfc0(0x26d)+_0x54bfc0(0x121)+_0x3d08fc+('\x0a\x0aAnalyze\x20'+'these\x20resu'+_0x54bfc0(0x3df)+_0x54bfc0(0x187)+_0x54bfc0(0x340)+_0x54bfc0(0xe1)+_0x54bfc0(0xeb)+_0x54bfc0(0x210)+_0x54bfc0(0x284)+_0x54bfc0(0x375)+'above.')}),!![];}async function handleBuildIntent({message:_0x3b663b,sse:_0x4778f4,path:_0x467a53,projectFiles:_0x1018fa,resumeBuildId:_0x3643a0,sid:_0x499983,loadDB:_0x1ca493,saveDB:_0x1338fb}){const _0x2f0bd2=_0x32279e;log('[Stream]\x20🏗️'+'\x20BUILD\x20INT'+_0x2f0bd2(0x15f)+'king\x20orche'+'strator');const {orchestrator:_0x56a40b}=await import('../systems/multi-agent-orchestrator.js'),_0x4ae6f9=_0x467a53[_0x2f0bd2(0x23a)](process[_0x2f0bd2(0x17c)](),_0x2f0bd2(0x251),_0x2f0bd2(0x8d),'project-'+Date['now']()),_0x2bdeb2=await _0x56a40b[_0x2f0bd2(0x397)+_0x2f0bd2(0x2af)](_0x3b663b,_0x4778f4[_0x2f0bd2(0xc1)],_0x4ae6f9,_0x1018fa||[],_0x3643a0,_0x499983);let _0x463969=_0x2bdeb2[_0x2f0bd2(0x215)]||[];if(_0x463969[_0x2f0bd2(0x1ec)]===0x0&&_0x2bdeb2[_0x2f0bd2(0x2c9)])try{const _0x5a25bb=await import('fs/promises'),_0x19cbd2=async(_0xf6d63c,_0x294ac3='')=>{const _0x143a6a=_0x2f0bd2,_0x3d0df7=await _0x5a25bb[_0x143a6a(0x16f)](_0xf6d63c,{'withFileTypes':!![]}),_0x416882=[];for(const _0xc24758 of _0x3d0df7){const _0x3d337e=_0x467a53[_0x143a6a(0x23a)](_0xf6d63c,_0xc24758[_0x143a6a(0x37d)]),_0x36fad0=_0x294ac3?_0x294ac3+'/'+_0xc24758['name']:_0xc24758[_0x143a6a(0x37d)];if(_0xc24758[_0x143a6a(0x41c)+'y']()&&!_0xc24758['name']['startsWith']('.')&&_0xc24758[_0x143a6a(0x37d)]!==_0x143a6a(0x1d8)+'es')_0x416882[_0x143a6a(0x39d)](...await _0x19cbd2(_0x3d337e,_0x36fad0));else{if(_0xc24758[_0x143a6a(0x3e2)]())try{const _0x11114e=await _0x5a25bb['readFile'](_0x3d337e,_0x143a6a(0x1de));_0x416882[_0x143a6a(0x39d)]({'file':_0x36fad0,'content':_0x11114e});}catch{}}}return _0x416882;};_0x463969=await _0x19cbd2(_0x2bdeb2[_0x2f0bd2(0x20a)+'h']||_0x4ae6f9);}catch(_0xe74555){log('[Stream]\x20⚠️'+'\x20Directory'+_0x2f0bd2(0x368)+_0x2f0bd2(0x152)+_0xe74555[_0x2f0bd2(0xe2)]);}_0x2bdeb2[_0x2f0bd2(0x2c9)]?_0x4778f4[_0x2f0bd2(0xc1)]({'type':EVT[_0x2f0bd2(0x240)+_0x2f0bd2(0x35f)],'projectPath':_0x2bdeb2['projectPat'+'h']||_0x4ae6f9,'files':_0x463969}):_0x4778f4[_0x2f0bd2(0xd9)](_0x2f0bd2(0x385)+'لبناء\x20في:*'+'*\x20'+(_0x2bdeb2[_0x2f0bd2(0x2f6)]||_0x2f0bd2(0x3ce))+_0x2f0bd2(0x2ca)+_0x2bdeb2[_0x2f0bd2(0x9c)],EVT[_0x2f0bd2(0x322)+'HUNK']);const _0x170473=_0x1ca493(),_0x116cf9=_0x170473[_0x2f0bd2(0x75)][_0x499983]??={'id':_0x499983,'title':_0x3b663b['slice'](0x0,0x1e)+'...','chat':{'messages':[]},'createdAt':Date[_0x2f0bd2(0x3a5)]()};_0x116cf9['chat'][_0x2f0bd2(0x39c)][_0x2f0bd2(0x39d)]({'role':_0x2f0bd2(0xe3),'content':_0x3b663b,'timestamp':Date[_0x2f0bd2(0x3a5)]()},{'role':_0x2f0bd2(0x254),'content':'تم\x20بناء\x20ال'+_0x2f0bd2(0xb5)+_0x463969[_0x2f0bd2(0x1ec)]+'\x20ملف)','metadata':{'type':_0x2f0bd2(0x69)},'timestamp':Date[_0x2f0bd2(0x3a5)]()}),_0x116cf9[_0x2f0bd2(0x316)]=Date['now'](),_0x1338fb(_0x170473),_0x4778f4[_0x2f0bd2(0xc1)]({'type':EVT[_0x2f0bd2(0x219)]});}function isComplexTask(_0x445bb6){const _0x3c29c0=_0x32279e;if(!_0x445bb6)return![];const _0x51f782=_0x445bb6[_0x3c29c0(0x36c)]()['split'](/\s+/)[_0x3c29c0(0x1ec)],_0x554785=/^(ابن|اعمل|اصنع|انشئ|اكتب|طور|build|create|implement|develop|make|write)\b/i['test'](_0x445bb6[_0x3c29c0(0x36c)]());return _0x51f782>0x32||_0x554785;}export function setupStreamRoutes(_0x286b1f,{activeStreams:_0x3a0908,intentRouter:_0x45354c,chatHistory:_0x5df483,codebaseIntelligence:_0x37323a,chatAgentStream:_0x2a0414,push:_0x2a5917,loadDB:_0x20af72,saveDB:_0x765f0c,chatWithModel:_0x4238ca,path:_0x15fc71,fs:_0x17940a,pendingTerminalCommands:_0xac3fba,AGENTS:_0x3a3cd6}){const _0x21fc07=_0x32279e,_0x939fda=async(_0x19f890,_0x2a9e1e)=>{const _0x235a09=_0x57cd;_0x2a9e1e[_0x235a09(0x20b)]('Content-Ty'+'pe','text/event'+_0x235a09(0x38f)+_0x235a09(0x1ad)+'-8'),_0x2a9e1e['setHeader'](_0x235a09(0x31f)+_0x235a09(0xb2),_0x235a09(0x25b)),_0x2a9e1e[_0x235a09(0x20b)](_0x235a09(0x370),'keep-alive'),_0x2a9e1e[_0x235a09(0x20b)](_0x235a09(0x31a)+_0x235a09(0x290)+'-Origin','*'),_0x2a9e1e[_0x235a09(0x20b)](_0x235a09(0x281)+_0x235a09(0xad),'no'),_0x2a9e1e['setHeader'](_0x235a09(0x37f)+_0x235a09(0x1c0)+'ns','nosniff');if(_0x2a9e1e[_0x235a09(0x3aa)+'rs'])_0x2a9e1e['flushHeade'+'rs']();_0x2a9e1e[_0x235a09(0x105)]&&(_0x2a9e1e[_0x235a09(0x105)][_0x235a09(0x258)](!![]),_0x2a9e1e[_0x235a09(0x105)][_0x235a09(0x33b)](0x0));const _0xbbe314=makeSSE(_0x2a9e1e),_0x36409e=0x61a8,_0x4acd82=setInterval(()=>{const _0x644905=_0x235a09;try{if(_0x2a9e1e[_0x644905(0x3f5)+'ded']||_0x2a9e1e[_0x644905(0xb8)]){clearInterval(_0x4acd82);return;}_0xbbe314['send']({'type':_0x644905(0x86),'ts':Date[_0x644905(0x3a5)]()});}catch(_0x39c217){log(_0x644905(0x32f)+_0x644905(0x331)+'ailed:\x20'+_0x39c217[_0x644905(0xe2)]),clearInterval(_0x4acd82);}},_0x36409e);let _0x4e8e40=![];const _0x4c65da=()=>{const _0x4fd350=_0x235a09;if(_0x4e8e40)return;_0x4e8e40=!![],clearInterval(_0x4acd82);try{_0xbbe314[_0x4fd350(0xc1)]({'type':EVT['DONE']});}catch(_0x364748){log(_0x4fd350(0x22e)+_0x4fd350(0x201)+_0x4fd350(0x108)+_0x4fd350(0x23f)+_0x364748[_0x4fd350(0xe2)]);}},_0x23e3a7=_0x19f890[_0x235a09(0x18f)]===_0x235a09(0x30f)?_0x19f890[_0x235a09(0x175)]:_0x19f890[_0x235a09(0x1a8)],{message:_0xe9a5bf,agentName:_0x1d4e90,sessionId:_0x438ed2,visionData:_0x5ee3c1,imageData:_0x5165d7,projectFiles:_0x2f0e44,resumeBuildId:_0x386aa4,deepSearch:_0x3ad4aa,workspacePath:_0x55ef47,mode:_0x500063,nativeApply:_0x59b74e}=_0x23e3a7||{},_0x380bb9=_0x59b74e===!![]||_0x59b74e===_0x235a09(0x11b),_0x4d9144=_0x1d4e90||_0x235a09(0x21d),_0x2152fa=_0x438ed2||_0x235a09(0x41b)+Date[_0x235a09(0x3a5)]()+'_'+Math[_0x235a09(0x1fa)]()[_0x235a09(0x293)](0x24)[_0x235a09(0x2b2)](0x2,0x8);let _0x1a62bf=_0x55ef47;_0x1a62bf&&/^[A-Za-z]:[\\\/]/[_0x235a09(0x208)](_0x1a62bf)&&(_0x1a62bf=_0x1a62bf[_0x235a09(0x2d0)](/^([A-Za-z]):[\\\/]/,(_0x3c0827,_0x11d63f)=>_0x235a09(0xa6)+_0x11d63f[_0x235a09(0x139)+'e']()+'/')[_0x235a09(0x2d0)](/\\/g,'/'),log(_0x235a09(0x1ac)+_0x235a09(0xf7)+_0x235a09(0x1d0)+_0x55ef47+_0x235a09(0x91)+_0x1a62bf+'\x22'));log(_0x235a09(0x71)+_0x235a09(0x2f9)+_0x235a09(0x2f0)+(_0x55ef47||_0x235a09(0x3f2))+(_0x235a09(0x1a2)+'\x20')+(_0x2f0e44?.['length']||0x0)+('\x20|\x20nativeA'+_0x235a09(0x319))+_0x380bb9);if(!_0xe9a5bf)return _0xbbe314[_0x235a09(0xc1)]({'type':EVT['ERROR'],'message':'الرسالة\x20مط'+'لوبة'}),_0x2a9e1e[_0x235a09(0x19c)]();_0x3a0908[_0x235a09(0x148)](_0x2152fa,_0x2a9e1e),_0x19f890['on'](_0x235a09(0x176),()=>{const _0x2ff311=_0x235a09;if(_0x3a0908[_0x2ff311(0xbe)](_0x2152fa)===_0x2a9e1e)_0x3a0908[_0x2ff311(0x12c)](_0x2152fa);});try{log(_0x235a09(0x6a)+'\x20'+_0x4d9144+_0x235a09(0x38e)+_0xe9a5bf[_0x235a09(0x2b2)](0x0,0x32)+'…\x22');const _0x352770=_0x386aa4?{'intent':_0x235a09(0x69),'confidence':0x64,'projectType':'resume'}:await _0x45354c[_0x235a09(0x1e4)](_0xe9a5bf);log('[Stream]\x20🎯'+_0x235a09(0x417)+_0x352770['intent']+'\x20('+_0x352770['confidence']+'%)'),_0xbbe314[_0x235a09(0xc1)]({'type':EVT['INTENT_DET'+'ECTED'],'intent':_0x352770[_0x235a09(0x17e)],'confidence':_0x352770['confidence']});if(_0x352770['intent']===_0x235a09(0x69))return await handleBuildIntent({'message':_0xe9a5bf,'sse':_0xbbe314,'path':_0x15fc71,'projectFiles':_0x2f0e44,'resumeBuildId':_0x386aa4,'sid':_0x2152fa,'loadDB':_0x20af72,'saveDB':_0x765f0c}),_0x2a9e1e[_0x235a09(0x19c)]();isComplexTask(_0xe9a5bf)&&!_0x23e3a7[_0x235a09(0x140)+'ng']&&(log(_0x235a09(0xc3)+'omplex\x20tas'+'k\x20-\x20Plan-F'+_0x235a09(0xc8)+'active'),_0xbbe314[_0x235a09(0xc1)]({'type':_0x235a09(0x25c),'message':_0x235a09(0x2f2)+'\x20-\x20جاري\x20ال'+_0x235a09(0x420)}));let _0x1e744b=_0x5ee3c1?_0x235a09(0x3c1):_0x4d9144;if(_0x5ee3c1)log('[Stream]\x20🎨'+_0x235a09(0x2fe)+_0x235a09(0x41a));if(_0x1e744b===_0x235a09(0x21d)||_0x1e744b===_0x4d9144){const _0x59968f=INTENT_AGENT_MAP[_0x352770[_0x235a09(0x17e)]];_0x59968f&&_0x59968f!==_0x1e744b&&(log('[Stream]\x20🔀'+_0x235a09(0x356)+'te:\x20'+_0x352770['intent']+_0x235a09(0x39e)+_0x59968f),_0x1e744b=_0x59968f);}const _0x4f977b=_0x20af72(),_0x2a2bc7=(_0x4f977b[_0x235a09(0x75)][_0x2152fa]?.[_0x235a09(0x194)]?.[_0x235a09(0x39c)]||[])[_0x235a09(0x2b2)](-HISTORY_WINDOW)[_0x235a09(0x372)](({role:_0x428945,content:_0x4d90fc})=>({'role':_0x428945,'content':_0x4d90fc})),_0x5d5c40={'role':_0x235a09(0xe3),'content':_0xe9a5bf,..._0x5165d7&&{'images':[_0x5165d7]}},_0x12ef25=_0x5d5c40;if(_0x2f0e44?.['length']>0x0){const _0x3a3760=_0x2f0e44['map'](_0xabdbe9=>{const _0x158089=_0x235a09,_0x219083=_0xabdbe9[_0x158089(0x149)]?(_0xabdbe9[_0x158089(0x149)]/0x400)[_0x158089(0x259)](0x1)+'KB':'?',_0x12ed5d=_0xabdbe9['totalLines']||(_0xabdbe9[_0x158089(0xe8)]||'')[_0x158089(0x22c)]('\x0a')['length'],_0x4aae22=_0xabdbe9[_0x158089(0x40a)]?_0x158089(0x1ba)+'ED\x20('+(_0xabdbe9['linesInclu'+'ded']||'?')+'/'+_0x12ed5d+')':'';return _0x158089(0x276)+_0xabdbe9['file']+'\x20('+(_0xabdbe9[_0x158089(0x27c)]||'?')+',\x20'+_0x12ed5d+_0x158089(0x7d)+_0x219083+')'+_0x4aae22;})[_0x235a09(0x23a)]('\x0a'),_0x253a01=_0x2f0e44[_0x235a09(0x372)](_0x44dd83=>{const _0x4302bf=_0x235a09,_0xd74c02=(_0x44dd83[_0x4302bf(0xe8)]||'')[_0x4302bf(0x2d0)](/<(\/?[a-zA-Z_]+)/g,_0x4302bf(0x41d)),_0x3f2719=_0xd74c02[_0x4302bf(0x22c)]('\x0a'),_0x392c45=_0x44dd83[_0x4302bf(0x30d)]||_0x3f2719[_0x4302bf(0x1ec)],_0xde27b0=_0x3f2719[_0x4302bf(0x372)]((_0x6193a1,_0x564ab3)=>_0x564ab3+0x1+':\x20'+_0x6193a1)[_0x4302bf(0x23a)]('\x0a'),_0x538598=_0x44dd83[_0x4302bf(0x40a)]?'---\x20'+_0x44dd83['file']+(_0x4302bf(0x2ea)+'1-')+_0x3f2719[_0x4302bf(0x1ec)]+_0x4302bf(0xbc)+_0x392c45+_0x4302bf(0x22d):'---\x20'+_0x44dd83[_0x4302bf(0x311)]+'\x20('+_0x392c45+(_0x4302bf(0x1dc)+'-');return'\x0a'+_0x538598+'\x0a'+_0xde27b0;})[_0x235a09(0x23a)]('\x0a\x0a');_0x5d5c40[_0x235a09(0xe8)]+=_0x235a09(0xdc)+_0x235a09(0x3cd)+_0x235a09(0x2e8)+'المفتوحة\x20('+_0x2f0e44['length']+_0x235a09(0x279)+_0x3a3760+'\x0a'+_0x253a01+(_0x235a09(0x261)+':\x20هذه\x20المل'+'فات\x20للسياق'+_0x235a09(0x1e6)+_0x235a09(0x80)+'تتدخل\x20فيها'+_0x235a09(0x2d1)+_0x235a09(0x1e9)+_0x235a09(0x217));}if(_0x1a62bf&&_0x37323a?.[_0x235a09(0x3d4)]()[_0x235a09(0x1bb)]){const _0x211dee=_0xe9a5bf[_0x235a09(0x35c)](/[a-zA-Z_][a-zA-Z0-9_-]*\.(js|ts|tsx|jsx|css|html|json|py|go|rs|vue|svelte)\b/g);if(_0x211dee?.[_0x235a09(0x1ec)]){const _0x11f55a=[...new Set(_0x211dee)][_0x235a09(0x2b2)](0x0,0x3),{context:_0x4d9ae7,matchCount:_0x3609af}=await enrichWithCodebaseSearch(null,_0x11f55a,_0x37323a);_0x4d9ae7&&(_0x5d5c40['content']+=_0x235a09(0x3e6)+'اق\x20الملفات'+_0x235a09(0xca)+'('+_0x3609af+(_0x235a09(0x33f)+_0x235a09(0x2b5))+_0x4d9ae7+(_0x235a09(0xea)+_0x235a09(0x32a)+'═\x0a'),log(_0x235a09(0x3a0)+_0x235a09(0x326)+_0x235a09(0x2ec)+':\x20'+_0x11f55a[_0x235a09(0x23a)](',\x20')+_0x235a09(0x39e)+_0x3609af+_0x235a09(0x1b1)));}}if(_0x1a62bf&&_0x37323a?.[_0x235a09(0x3d4)]()[_0x235a09(0x1bb)]&&shouldSearchCodebase(_0x352770['intent'],_0xe9a5bf)){const _0x10f6a3=extractSearchTerms(_0xe9a5bf);if(_0x10f6a3['length']){const {context:_0x5cb1fd,matchCount:_0x24da39}=await enrichWithCodebaseSearch(null,_0x10f6a3,_0x37323a);_0x5cb1fd&&(_0x5d5c40[_0x235a09(0xe8)]+='\x0a\x0a🔍\x20═══\x20نت'+'ائج\x20البحث\x20'+_0x235a09(0x367)+_0x235a09(0x26c)+_0x24da39+(_0x235a09(0x33f)+_0x235a09(0x2b5))+_0x5cb1fd+(_0x235a09(0xea)+_0x235a09(0x27f)+_0x235a09(0x422)),log(_0x235a09(0x3a0)+_0x235a09(0x39b)+_0x235a09(0x2c2)+'\x20['+_0x10f6a3['join'](',\x20')+_0x235a09(0x33a)+_0x24da39+_0x235a09(0x1b1)));}}const _0x34f295=[..._0x2a2bc7,_0x5d5c40];let _0x413d27='',_0x512f4f='',_0x553a37=0x0;const _0x26bc81=_0x500063||'planning',_0x10a700=OPENAI_MODEL_ID||MODELS[_0x235a09(0x262)]||MODELS[_0x235a09(0x40d)];let _0x300321=![],_0x285bdd=![],_0x4ed54d=0x0,_0x2accd9=0x0;const _0x5581e5={'agentKey':_0x1e744b,'messages':_0x34f295,'toolManager':_0x19f890[_0x235a09(0x1ca)][_0x235a09(0x3db)][_0x235a09(0x19d)+'r']||_0x48d97d,'context':{'sse':_0xbbe314,'workspacePath':_0x1a62bf,'nativeApply':_0x380bb9,'agentId':_0x1e744b,'agentName':AGENTS[_0x1e744b]?.[_0x235a09(0x37d)]||_0x1e744b,'sid':_0x2152fa,'pendingTerminalCommands':_0xac3fba},'options':{'intent':_0x352770[_0x235a09(0x17e)],'projectFiles':_0x2f0e44||[],'resolvedWorkspacePath':_0x1a62bf||null,'mode':_0x26bc81,'deepSearch':!!_0x3ad4aa,'sessionId':_0x2152fa,'model':_0x10a700,'originalMessage':_0xe9a5bf}};if(isGeminiModel(_0x10a700))try{log(_0x235a09(0x1d1)+_0x235a09(0x3b1)+_0x235a09(0x13b)+_0x235a09(0x37c)+_0x10a700);const _0x378c72=await runGeminiNativeToolLoop(_0x5581e5);_0x413d27=_0x378c72[_0x235a09(0x134)]||'',_0x553a37=_0x378c72[_0x235a09(0x193)+_0x235a09(0x3cc)]||0x0,_0x300321=!![],log(_0x235a09(0x222)+_0x235a09(0x3b1)+'tive\x20done\x20'+_0x235a09(0x1b5)+_0x553a37+_0x235a09(0x42f)+_0x378c72[_0x235a09(0x255)]);}catch(_0xb118ad){log(_0x235a09(0x10a)+_0x235a09(0x3b1)+_0x235a09(0x3c8)+_0x235a09(0x2a2)+_0xb118ad[_0x235a09(0xe2)]+(_0x235a09(0x3d3)+_0x235a09(0x179)+'XML\x20ReAct'));}else{if(supportsNativeFunctionCalling(_0x10a700))try{log(_0x235a09(0x403)+_0x235a09(0x10b)+'\x20native\x20|\x20'+_0x235a09(0x202)+_0x10a700);const _0x2f3ddf=await runNativeToolLoop(_0x5581e5);_0x413d27=_0x2f3ddf[_0x235a09(0x134)]||'',_0x553a37=_0x2f3ddf[_0x235a09(0x193)+_0x235a09(0x3cc)]||0x0,_0x300321=!![],log(_0x235a09(0x222)+_0x235a09(0x10b)+'\x20native\x20do'+_0x235a09(0x257)+'ps='+_0x553a37+_0x235a09(0x42f)+_0x2f3ddf['iterations']);}catch(_0x45e266){log(_0x235a09(0x10a)+'\x20Universal'+_0x235a09(0x317)+_0x235a09(0x3ec)+_0x45e266[_0x235a09(0xe2)]+(_0x235a09(0x3d3)+'g\x20back\x20to\x20'+_0x235a09(0xda)));}}if(!_0x300321)for(let _0x550a1f=0x0;_0x550a1f<MAX_REACT_ITERATIONS;_0x550a1f++){const _0x45d56a=[];await handleLeakedToolCalls(_0x34f295,_0x19f890[_0x235a09(0x1ca)][_0x235a09(0x3db)][_0x235a09(0x19d)+'r']||_0x48d97d,_0xbbe314,_0xac3fba,_0x2152fa,_0x1a62bf,_0x380bb9,_0x1e744b,AGENTS[_0x1e744b]?.['name']||_0x1e744b);const _0x4e0750=new TagParser({'sse':_0xbbe314,'agentId':_0x1e744b,'agentName':AGENTS[_0x1e744b]?.[_0x235a09(0x37d)]||_0x1e744b,'workspacePath':_0x1a62bf,'nativeApply':_0x380bb9,'toolManager':_0x19f890[_0x235a09(0x1ca)][_0x235a09(0x3db)][_0x235a09(0x19d)+'r']||_0x48d97d,'pendingTerminalCommands':_0xac3fba,'sid':_0x2152fa,'onCmdOutput':_0x1cd0e6=>_0x45d56a[_0x235a09(0x39d)](_0x1cd0e6),'messages':_0x34f295});let _0x153b80=await _0x2a0414(_0x1e744b,_0x34f295,{'sessionId':_0x2152fa,'intent':_0x352770[_0x235a09(0x17e)],'projectFiles':_0x2f0e44||[],'visionData':_0x5ee3c1,'onEvent':_0xbbe314['send'],'deepSearch':!!_0x3ad4aa,'resolvedWorkspacePath':_0x1a62bf||null,'mode':_0x26bc81,'enableNativeTools':![],'originalMessage':_0xe9a5bf},async _0x398ec2=>{const _0x1ea67e=_0x235a09;await _0x4e0750[_0x1ea67e(0x2e4)](_0x398ec2);});await _0x4e0750[_0x235a09(0x164)]();while(_0x4e0750[_0x235a09(0x113)]||_0x4e0750[_0x235a09(0x336)]||_0x4e0750['_inFile']||_0x4e0750[_0x235a09(0x388)]||_0x4e0750[_0x235a09(0x24c)]){log(_0x235a09(0x1ac)+_0x235a09(0x3bd)+_0x235a09(0x2bf)+_0x235a09(0x21c)+_0x235a09(0x159)+_0x235a09(0x2fa)+'tected\x20in\x20'+_0x235a09(0x33e)),_0x34f295['push']({'role':_0x235a09(0x254),'content':_0x153b80['text']||''}),_0x34f295[_0x235a09(0x39d)]({'role':_0x235a09(0xe3),'content':_0x235a09(0x394)});const _0x492515=await _0x2a0414(_0x1e744b,_0x34f295,{'sessionId':_0x2152fa,'intent':_0x352770[_0x235a09(0x17e)],'projectFiles':_0x2f0e44||[],'visionData':_0x5ee3c1,'onEvent':_0xbbe314[_0x235a09(0xc1)],'deepSearch':!!_0x3ad4aa,'resolvedWorkspacePath':_0x1a62bf||null,'mode':_0x26bc81,'enableNativeTools':![],'originalMessage':_0xe9a5bf},async _0x4a56c0=>{await _0x4e0750['feed'](_0x4a56c0);});await _0x4e0750[_0x235a09(0x164)](),_0x153b80['text']=(_0x153b80[_0x235a09(0x134)]||'')+(_0x492515['text']||''),_0x153b80[_0x235a09(0x1d5)]=(_0x153b80['thinking']||'')+(_0x492515[_0x235a09(0x1d5)]||''),_0x34f295[_0x235a09(0x2cf)](),_0x34f295[_0x235a09(0x2cf)]();}_0x553a37+=_0x4e0750[_0x235a09(0x193)+_0x235a09(0x3cc)];const _0x2c6316=_0x153b80['text']||'',_0x4b5195=_0x153b80[_0x235a09(0x1d5)]||'';_0x413d27+=(_0x550a1f>0x0?'\x0a\x0a':'')+_0x2c6316,_0x512f4f+=(_0x550a1f>0x0?'\x0a\x0a':'')+_0x4b5195;if(_0x45d56a[_0x235a09(0x1ec)]===0x0){const _0x1bfd41=/```(?:bash|sh)\n([\s\S]*?)\n```/gi;let _0x51ed36;while((_0x51ed36=_0x1bfd41['exec'](_0x2c6316))!==null){const _0x23ba50=_0x51ed36[0x1]['trim']();if(_0x23ba50&&!_0x23ba50[_0x235a09(0x369)]('\x0a')){if(isCommandSafe(_0x23ba50)){log(_0x235a09(0x357)+_0x235a09(0x3e9)+'back:\x20'+_0x23ba50);const {output:_0x273923,success:_0x25d8c7}=await execSafeCommand(_0x23ba50,_0x1a62bf||process[_0x235a09(0x17c)]());_0x45d56a[_0x235a09(0x39d)]({'command':_0x23ba50,'output':_0x273923,'success':_0x25d8c7}),_0xbbe314[_0x235a09(0xc1)]({'type':EVT['CMD_OUTPUT'],'command':_0x23ba50,'output':_0x273923,'success':_0x25d8c7}),_0xbbe314[_0x235a09(0xd9)](_0x235a09(0x270)+_0x235a09(0x2d7)+_0x235a09(0x400)+_0x23ba50+'`\x0a');}else{const _0x3b2768=_0x235a09(0x169)+Date[_0x235a09(0x3a5)]()+'_'+Math['random']()[_0x235a09(0x293)](0x24)[_0x235a09(0x2b2)](0x2,0x8);_0xac3fba['set'](_0x3b2768,{'command':_0x23ba50,'cwd':_0x1a62bf||process['cwd'](),'sessionId':_0x2152fa}),_0xbbe314[_0x235a09(0xc1)]({'type':EVT[_0x235a09(0xfc)+_0x235a09(0x172)],'command':_0x23ba50,'cmdId':_0x3b2768});}}}}const _0x43755d=_0x2c6316[_0x235a09(0x2d0)](/<[^>]+>/g,'')[_0x235a09(0x36c)](),_0x28ceec=_0x43755d[_0x235a09(0x1ec)]>0x32&&/[?؟]|قولي|ما رأيك|هل تريد/[_0x235a09(0x208)](_0x43755d);if(_0x45d56a['length']===0x0){if(_0x28ceec){log(_0x235a09(0x21a)+'Agent\x20is\x20a'+_0x235a09(0x19a)+_0x235a09(0x3c7)+_0x235a09(0x395)+_0x235a09(0x88));break;}if(_0x352770[_0x235a09(0x17e)]===_0x235a09(0x194)){log(_0x235a09(0x313)+_0x235a09(0x117)+_0x235a09(0x29e)+_0x235a09(0xd7)+'eck/verify'+_0x235a09(0x184));break;}if(_0x4ed54d<MAX_SELF_CHECKS){_0x285bdd=!![],_0x4ed54d++,_0x34f295[_0x235a09(0x39d)]({'role':_0x235a09(0xe3),'content':_0x235a09(0x289)+_0x235a09(0x28d)+'\x20task\x20as\x20c'+_0x235a09(0x2c8)+'erform\x20a\x20s'+_0x235a09(0x393)+_0x235a09(0x180)+_0x235a09(0x2d4)+_0x235a09(0x17f)+'est\x20this\x20o'+_0x235a09(0x2f3)+_0x235a09(0x6b)+'.\x20Did\x20I\x20re'+'ad\x20the\x20act'+_0x235a09(0x299)+_0x235a09(0x13f)+_0x235a09(0x358)+'ry?\x0a3.\x20Are'+_0x235a09(0x35d)+_0x235a09(0x1d3)+_0x235a09(0x20d)+'nswer\x20thes'+_0x235a09(0x31c)+_0x235a09(0x24d)+_0x235a09(0x1b9)+_0x235a09(0x2a5)+_0x235a09(0x2a7)+_0x235a09(0x328)+_0x235a09(0x83)+_0x235a09(0x1bd)}),log(_0x235a09(0x2fc)+_0x235a09(0x230)+_0x235a09(0x393)+_0x235a09(0x8c)+_0x235a09(0x123));continue;}if(_0x2accd9>=MAX_VERIFY_ATTEMPTS){log(_0x235a09(0x225)+'OP:\x20Max\x20ve'+_0x235a09(0x332)+'pts\x20reache'+_0x235a09(0x1b3)+_0x235a09(0x389)),_0xbbe314[_0x235a09(0xd9)](_0x235a09(0x382)+_0x235a09(0x288)+_0x235a09(0x78)+_0x235a09(0x2d2)+_0x235a09(0x115)+_0x235a09(0x324));break;}_0x2accd9++,log(_0x235a09(0x3c2)+_0x235a09(0x3e8)+_0x235a09(0x3d7)+'ation\x20chec'+'k');const _0x811349=await verifyTaskCompletion(_0x34f295,{'sid':_0x2152fa,'resolvedWorkspacePath':_0x1a62bf});if(!_0x811349[_0x235a09(0x3e1)]){log('[ReAct]\x20❌\x20'+_0x235a09(0x37e)+_0x235a09(0x3ea)+_0x235a09(0xce)+_0x811349[_0x235a09(0x178)]),_0x34f295['push']({'role':'user','content':_0x235a09(0x3d0)+_0x235a09(0x16a)+_0x235a09(0x23f)+_0x811349[_0x235a09(0x178)]+('.\x20Please\x20r'+_0x235a09(0x29d)+_0x235a09(0x1d9)+_0x235a09(0x3e0)+'\x20')+(_0x811349['suggestedV'+'erificatio'+_0x235a09(0x1f8)]||_0x235a09(0x160)+_0x235a09(0x1e2))+(_0x235a09(0x2c4)+_0x235a09(0x346)+'fore\x20compl'+_0x235a09(0x28c))});continue;}_0xbbe314[_0x235a09(0xc1)]({'type':_0x235a09(0x25e)+_0x235a09(0xa8),'agentId':_0x1e744b,'agentName':AGENTS[_0x1e744b]?.[_0x235a09(0x37d)]||_0x1e744b,'status':_0x235a09(0x2c9)});const _0x1e0236=await tryAutoSearchFallback({'fullResponse':_0x2c6316,'message':_0xe9a5bf,'cmdOutputs':_0x45d56a,'resolvedWorkspacePath':_0x1a62bf,'codebaseIntelligence':_0x37323a,'messagesContext':_0x34f295,'sse':_0xbbe314,'agentId':_0x1e744b,'agentName':AGENTS[_0x1e744b]?.[_0x235a09(0x37d)]||_0x1e744b,'reactIteration':_0x550a1f});if(_0x1e0236)continue;break;}_0x34f295[_0x235a09(0x39d)]({'role':_0x235a09(0x254),'content':_0x2c6316||_0x235a09(0x3af)+_0x235a09(0x2ab)});const _0x558bc4=_0x45d56a[_0x235a09(0x1ae)](_0x43820e=>_0x43820e[_0x235a09(0x405)]?.['includes'](_0x235a09(0x2da))),_0x38c3e8=_0x45d56a[_0x235a09(0x1ae)](_0x2873fc=>!_0x2873fc[_0x235a09(0x405)]?.[_0x235a09(0x369)](_0x235a09(0x2da)));let _0x442838='✅\x20تم\x20تنفيذ'+_0x235a09(0x10c)+_0x235a09(0x3c9)+'ئج:\x0a\x0a';if(_0x558bc4[_0x235a09(0x1ec)]>0x0){_0x442838+=_0x235a09(0x131)+_0x235a09(0x2ad)+_0x235a09(0xf9)+_0x235a09(0x141)+_0x235a09(0x207)+_0x235a09(0x1da)+_0x235a09(0x19b)+_0x235a09(0xa7);for(const _0x1f89d8 of _0x558bc4){_0x442838+=_0x1f89d8['output']+'\x0a\x0a';}_0x442838+=_0x235a09(0x25a)+_0x235a09(0x2e6)+_0x235a09(0x2e3),_0x442838+=_0x235a09(0x3be)+_0x235a09(0x3a1)+_0x235a09(0x350)+'\x0a',_0x442838+=_0x235a09(0x2ac)+_0x235a09(0x29c)+_0x235a09(0x272)+_0x235a09(0x247)+_0x235a09(0x2d6)+'ص\x0a',_0x442838+='-\x20اذكر\x20الم'+_0x235a09(0x182)+'ة\x20فقط\x20كروا'+_0x235a09(0x2bc),_0x442838+=_0x235a09(0x223)+'\x20الإجابة\x20ا'+_0x235a09(0x138)+_0x235a09(0x392)+_0x235a09(0x42e);}for(const _0x549a1c of _0x38c3e8){_0x442838+=(_0x549a1c[_0x235a09(0x2c9)]?'✅':'❌')+'\x20`'+_0x549a1c[_0x235a09(0x405)]+'`:\x0a```\x0a'+_0x549a1c[_0x235a09(0xba)]+_0x235a09(0x2b7);}_0x442838+=_0x235a09(0xf0)+_0x235a09(0x224)+_0x235a09(0x377)+_0x235a09(0x106)+_0x235a09(0xc6)+'م\x20الأدوات\x20'+_0x235a09(0x9b)+_0x235a09(0x18c)+_0x235a09(0x410)+_0x235a09(0x99),_0x34f295[_0x235a09(0x39d)]({'role':_0x235a09(0xe3),'content':_0x442838});}if(_0x553a37===0x0&&_0x413d27){/```(?:html|css|javascript|js|tsx?|jsx)/i[_0x235a09(0x208)](_0x413d27)&&log('[Stream]\x20W'+_0x235a09(0x11e)+_0x235a09(0xc4)+'down\x20code\x20'+_0x235a09(0x402)+_0x235a09(0x36b)+_0x235a09(0x185)+'_to_file\x20t'+'ools');const {created:_0x15ce8f}=await tryMarkdownFileFallback(_0x413d27,{'sendSSE':_0xbbe314['send'],'resolvedWorkspacePath':_0x1a62bf,'agentId':_0x1e744b,'agentName':AGENTS[_0x1e744b]?.[_0x235a09(0x37d)]||_0x1e744b,'nativeApply':_0x380bb9});_0x15ce8f>0x0&&(log('[Stream]\x20📄'+_0x235a09(0x361)+_0x235a09(0x15e)+_0x235a09(0xff)+_0x15ce8f+(_0x235a09(0x3ef)+_0x235a09(0x310))),_0x553a37+=_0x15ce8f);}try{const _0x2e7749=_0x20af72(),_0x2e869c=_0x2e7749[_0x235a09(0x75)][_0x2152fa]??={'id':_0x2152fa,'title':_0xe9a5bf[_0x235a09(0x2b2)](0x0,0x1e)+'...','chat':{'messages':[]},'createdAt':Date[_0x235a09(0x3a5)](),'updatedAt':Date[_0x235a09(0x3a5)]()},_0xd17fa9=_0x235a09(0x111)+Date[_0x235a09(0x3a5)]()+'_u',_0x3acdf3='msg_'+(Date[_0x235a09(0x3a5)]()+0x1)+'_a';_0x2e869c['chat']['messages']['push']({'id':_0xd17fa9,'role':_0x235a09(0xe3),'content':_0xe9a5bf,'image':_0x5165d7||undefined,'timestamp':Date[_0x235a09(0x3a5)]()},{'id':_0x3acdf3,'role':_0x235a09(0x254),'content':_0x413d27,'thinking':_0x512f4f[_0x235a09(0x36c)]()||undefined,'timestamp':Date[_0x235a09(0x3a5)]()+0x1}),_0x2e869c[_0x235a09(0x316)]=Date[_0x235a09(0x3a5)](),_0x765f0c(_0x2e7749),log('[Stream]\x20✅'+_0x235a09(0x2f5)+_0x235a09(0xde)+_0x2152fa);}catch(_0x1419b4){console['error'](_0x235a09(0x344)+'\x20DB\x20save\x20f'+_0x235a09(0x430),_0x1419b4);}setTimeout(async()=>{const _0x9f5e9b=_0x235a09;try{const {agentMemory:_0x2bda33}=await import('../core/agent-memory.js'),_0x4dca57=_0x1a62bf||_0x2152fa;await _0x2bda33[_0x9f5e9b(0x126)+'ize'](_0x1e744b,_0x34f295,_0x4dca57),semanticMemory['extractAnd'+_0x9f5e9b(0x339)](_0x4dca57,[{'role':_0x9f5e9b(0xe3),'content':_0xe9a5bf},{'role':'assistant','content':_0x413d27}]);const {knowledgeIndex:_0x3fa8bd}=await import('../core/knowledge-index.js'),_0x108ff0=[{'role':'user','content':_0xe9a5bf},{'role':'assistant','content':_0x413d27}];await _0x3fa8bd[_0x9f5e9b(0x3b4)+'onversatio'+'n'](_0x2152fa,_0x108ff0,{'agentId':_0x1e744b});const _0x4aec46=await _0x3fa8bd[_0x9f5e9b(0x24e)+'mories'](_0x2152fa,_0x108ff0,_0x1e744b);if(_0x4aec46>0x0)log(_0x9f5e9b(0x23d)+_0x9f5e9b(0x36f)+_0x4aec46+(_0x9f5e9b(0xdf)+_0x9f5e9b(0x15d)+_0x9f5e9b(0x365))+_0x1e744b);}catch(_0x2c38af){log(_0x9f5e9b(0x23d)+_0x9f5e9b(0x347)+_0x2c38af['message']);}},0x1f4),setTimeout(async()=>{const _0x155f26=_0x235a09;try{const _0x9f791e=_0x5df483['getSession'](_0x438ed2);if(_0x9f791e?.[_0x155f26(0x39c)][_0x155f26(0x1ec)]<=0x2){const {MODELS:_0x205e82}=await import('../config/models.config.js'),_0x5689ab=await _0x4238ca(_0x205e82[_0x155f26(0x262)],[{'role':_0x155f26(0x3e7),'content':_0x155f26(0x97)+'ثة\x20التالية'+_0x155f26(0x1f5)+_0x155f26(0x2b6)+_0x155f26(0x300)+'العنوان\x20فق'+'ط.'},{'role':_0x155f26(0xe3),'content':_0x155f26(0x94)+_0xe9a5bf+_0x155f26(0x303)+_0x413d27[_0x155f26(0x2b2)](0x0,0x1f4)}],{'timeout':0xea60});_0x5689ab?.[_0x155f26(0x36c)]()&&(_0x5df483['renameSess'+_0x155f26(0x14f)](_0x438ed2,_0x5689ab['trim']()),_0x2a5917(_0x438ed2,_0x155f26(0x20e)+'dated',{'id':_0x438ed2,'title':_0x5689ab['trim']()}));}}catch(_0x3d3479){log(_0x155f26(0x10a)+_0x155f26(0x2dc)+'eration\x20fa'+_0x155f26(0xce)+_0x3d3479[_0x155f26(0xe2)]);}},0x64),_0x4c65da(),log(_0x235a09(0x222)+_0x235a09(0x278));}catch(_0x48d011){console[_0x235a09(0x9c)]('[Stream]\x20❌',_0x48d011);const _0x2e9712=/rate.limit|429|quota/i['test'](_0x48d011[_0x235a09(0xe2)]),_0x3d2cc9=/timeout|ECONNRESET|ETIMEDOUT/i[_0x235a09(0x208)](_0x48d011[_0x235a09(0xe2)]),_0x50f0dd=/overloaded|503|502/i['test'](_0x48d011[_0x235a09(0xe2)]);_0xbbe314['send']({'type':EVT['ERROR'],'message':_0x48d011[_0x235a09(0xe2)],'recoverable':!![],'errorType':_0x2e9712?_0x235a09(0x333):_0x3d2cc9?'timeout':_0x50f0dd?_0x235a09(0x371)+'y':_0x235a09(0x17b)});}finally{_0x4c65da();if(!_0x2a9e1e['writableEn'+_0x235a09(0x325)])try{_0x2a9e1e['end']();}catch(_0x1179fe){log('[Stream]\x20r'+_0x235a09(0x227)+_0x235a09(0x125)+_0x1179fe['message']);}}};_0x286b1f[_0x21fc07(0xbe)](_0x21fc07(0x79)+_0x21fc07(0x167),_0x939fda),_0x286b1f[_0x21fc07(0x11a)](_0x21fc07(0x79)+_0x21fc07(0x167),_0x939fda);}
+// routes/stream.routes.js
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 STREAM ROUTES — ReAct Loop + Tag Parser + Tool Executor
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+import { AGENT_DEFINITIONS } from '../agents/AgentRegistry.js';
+import { tryJson } from '../utils/json-parser.js';
+import { toolManager as defaultToolManager } from '../tools/index.js';
+import { viewFileGate } from '../tools/viewFileGate.js';  // Phase 38
+import { tryMarkdownFileFallback } from './stream-tools.js';
+import { runGeminiNativeToolLoop, isGeminiModel } from '../core/gemini-native-loop.js';
+import { runNativeToolLoop, supportsNativeFunctionCalling } from '../core/native-tool-loop.js';
+import { MODELS, OPENAI_MODEL_ID } from '../config/models.config.js';
+import { toolPendingMap as sharedToolPendingMap, SELF_EMITTING_TOOLS } from '../utils/tool-mappings.js';
+import {
+	verifyReasoningGate,
+	checkAndInstallDeps,
+	checkPlanAdherence,
+	verifyStepOutput,
+	verifyTaskCompletion
+} from '../utils/agent-gates.js';
+import {
+	isCommandSafe,
+	validateTerminalCommand
+} from '../constants/safety.js';
+// Phase 50: New reliability modules
+import { agentMetrics } from '../monitoring/agent-metrics.js';
+import { circuitBreaker, diagnoseError, buildRecoveryMessage } from '../utils/error-recovery.js';
+import { semanticMemory } from '../memory/semantic-memory.js';
+
+const AGENTS = AGENT_DEFINITIONS;
+
+// ═══════════════════════════════════════════════════════════════════
+// 📌 Constants — Single Source of Truth
+// ═══════════════════════════════════════════════════════════════════
+const MAX_REACT_ITERATIONS = 5; // Restricted to 5 to prevent UI spam and infinite loops
+const CMD_EXEC_TIMEOUT_MS = 0;
+const CMD_MAX_BUFFER_BYTES = 512 * 1024;
+const CMD_OUTPUT_MAX_CHARS = 8_000;
+const HISTORY_WINDOW = 20;
+// MAX 1 self-check per turn - يوقف الـ loop اللانهائي
+const MAX_SELF_CHECKS = 1;
+const MAX_VERIFY_ATTEMPTS = 2;
+
+// ── Safe / Dangerous command sets ──────────────────────────────────
+const SAFE_PREFIXES = Object.freeze([
+	'cat ', 'cat\t', 'grep ', 'grep\t', 'find ', 'find\t',
+	'ls ', 'ls\t', 'ls\n', 'wc ', 'wc\t',
+	'head ', 'head\t', 'tail ', 'tail\t',
+	'sed -n', 'file ', 'stat ', 'tree ',
+	'pwd', 'echo ', 'du ', 'du\t',
+	'sort ', 'sort\t', 'awk ', 'awk\t',
+	'cut ', 'cut\t', 'uniq '
+]);
+
+const DANGEROUS_PATTERNS = Object.freeze([
+	'rm ', 'rm\t', 'rmdir', 'mv ', 'cp ',
+	'chmod', 'chown', 'sudo',
+	'npm ', 'npx ', 'yarn ', 'pnpm ', 'pip ', 'apt', 'brew ',
+	'docker ', 'git push', 'git reset', 'git rebase', 'git checkout',
+	'curl ', 'wget ', '>>', '&&', ';',
+	'kill ', 'pkill',
+	'xargs rm', 'xargs mv', 'xargs cp', 'xargs chmod'
+]);
+
+const SAFE_PIPE_TARGETS = Object.freeze([
+	'sort', 'head', 'tail', 'grep', 'wc',
+	'awk', 'cut', 'uniq', 'sed', 'tr ',
+	'tee ', 'less', 'more', 'cat', 'xargs'
+]);
+
+const LANG_MAP = Object.freeze({
+	js: 'JS', ts: 'TS', tsx: 'TSX', jsx: 'JSX',
+	css: 'CSS', html: 'HTML', json: 'JSON', md: 'MD',
+	py: 'Python', go: 'Go', rs: 'Rust', vue: 'Vue'
+});
+
+// ── Intent → Agent routing map ──────────────────────────────────────
+const INTENT_AGENT_MAP = Object.freeze({
+	explain: 'khalid',
+	teach: 'khalid',
+	debug: 'yasser',
+	test: 'yasser',
+	review: 'huda',
+	design: 'layla',
+	style: 'layla',
+	plan: 'ahmed',
+	api: 'omar',
+	backend: 'omar',
+	security: 'omar',
+	frontend: 'zainab',
+	react: 'zainab',
+	css: 'zainab',
+	modify: 'genius',
+	build: 'genius',
+	search: 'genius',
+});
+
+// ── SSE event types (exhaustive list for IDE autocomplete) ──────────
+const EVT = Object.freeze({
+	RESPONSE_CHUNK: 'response_chunk',
+	THINKING_CHUNK: 'thinking_chunk',
+	THINKING_START: 'thinking_start',
+	THINKING_END: 'thinking_end',
+	INTENT_DETECTED: 'intent_detected',
+	AGENT_ACTIVITY: 'agent_activity',
+	AGENT_ANALYZED: 'agent_analyzed',
+	AGENT_EDITED: 'agent_edited',
+	AGENT_CREATED: 'agent_created',
+	AGENT_SEARCHED: 'agent_searched',
+	AGENT_WEB_SEARCH: 'agent_web_search',
+	FILE_STREAM_START: 'file_stream_start',
+	FILE_STREAM_DONE: 'file_stream_complete',
+	CMD_OUTPUT: 'cmd_output',
+	TERMINAL_REQUEST: 'terminal_request',
+	TERMINAL_RUNNING: '__TERMINAL_RUNNING__',
+	TERMINAL_RESULT: '__TERMINAL_RESULT__',
+	BUILD_COMPLETE: 'build_complete',
+	BROWSER_REPORT: 'browser_report',
+	STREAM_END: 'stream_end',
+	DONE: 'done',
+	ERROR: 'error',
+});
+
+
+
+// ═══════════════════════════════════════════════════════════════════
+// 📊 Command Context Classifier
+// Determines what kind of agent_* event to fire for a given command
+// ═══════════════════════════════════════════════════════════════════
+function classifyCommand(command) {
+	const lower = command.toLowerCase().trim();
+
+	if (/^(?:cat|head|tail|sed\s+-n)\s/.test(lower)) {
+		const m = command.match(
+			/(?:cat|head|tail|sed\s+-n\s+['"]?\S+['"]?\s+)(?:-n\s+)?['"]?([^'"\s|>]+)/i
+		);
+		return { kind: 'analysis', fileName: m ? m[1] : command.split(/\s+/).pop() };
+	}
+
+	if (/^(?:grep|find)\s/.test(lower)) {
+		const m = command.match(/(?:grep\s+(?:-[a-zA-Z]+\s+)*)(?:['"]([^'"]+)['"]|([^\s]+))/i);
+		return { kind: 'search', query: m ? (m[1] || m[2]) : command.slice(0, 40) };
+	}
+
+	return { kind: 'other' };
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// ⚡ Safe Command Executor — returns { output, success }
+// ═══════════════════════════════════════════════════════════════════
+async function execSafeCommand(command, cwd) {
+	const { spawnSync } = await import('child_process');
+	try {
+		// 1. Run early validation (e.g. intercept bare 'npm run')
+		const earlyValidation = validateTerminalCommand(command);
+		if (!earlyValidation.valid) {
+			return { output: earlyValidation.output, success: earlyValidation.success };
+		}
+
+		// 2. Execute command via spawnSync using bash to guarantee stream piping and proper WSL environment loading
+		const result = spawnSync('bash', ['-c', command], {
+			cwd,
+			encoding: 'utf8',
+			timeout: CMD_EXEC_TIMEOUT_MS || undefined,
+			maxBuffer: CMD_MAX_BUFFER_BYTES
+		});
+
+		const stdout = result.stdout || '';
+		const stderr = result.stderr || '';
+		const exitCode = result.status;
+
+		// 3. Post-execution validation (e.g. check for empty outputs on run/test scripts)
+		const validation = validateTerminalCommand(command, stdout, stderr);
+		if (!validation.valid) {
+			return { output: validation.output, success: validation.success };
+		}
+
+		// 4. Combine stdout and stderr to preserve full output details for sub-agents
+		let output = stdout;
+		if (stderr.trim()) {
+			output += (output ? '\n' : '') + stderr;
+		}
+
+		if (result.error && !output) {
+			output = result.error.message || 'Execution error';
+		}
+
+		const success = (exitCode === 0);
+		const finalOutput = output.length > CMD_OUTPUT_MAX_CHARS
+			? output.slice(0, CMD_OUTPUT_MAX_CHARS) + '\n...(truncated)'
+			: output;
+
+		return { output: finalOutput, success };
+	} catch (err) {
+		const stdout = err.stdout || '';
+		const stderr = err.stderr || '';
+
+		const validation = validateTerminalCommand(command, stdout, stderr);
+		if (!validation.valid) {
+			return { output: validation.output, success: validation.success };
+		}
+
+		const combinedOutput = (stdout + (stderr ? '\n' : '') + stderr) || err.message || 'Command failed';
+		return {
+			output: combinedOutput.slice(0, 8000),
+			success: false
+		};
+	}
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📤 SSE Writer — single point for all server-sent events
+// ═══════════════════════════════════════════════════════════════════
+function makeSSE(res) {
+	const safeStringify = (value) => {
+		const seen = new WeakSet();
+		return JSON.stringify(value, (key, val) => {
+			if (key === 'resolve' || key === 'reject' || key === 'timeoutId') return undefined;
+			if (typeof val === 'function') return undefined;
+			if (val && typeof val === 'object') {
+				if (seen.has(val)) return undefined;
+				seen.add(val);
+				const ctorName = val.constructor?.name;
+				if (ctorName === 'Timeout' || ctorName === 'TimersList' || ctorName === 'Socket') return undefined;
+			}
+			return val;
+		});
+	};
+
+	// send(): fires an SSE event object
+	const send = (data) => {
+		try {
+			res.write(`data: ${safeStringify(data)}\n\n`);
+			if (res.flush) res.flush();
+		} catch (err) {
+			console.error('[SSE] Failed to serialize event:', err?.message || err);
+			res.write(`data: ${JSON.stringify({
+				type: EVT.AGENT_ACTIVITY,
+				label: 'Internal stream event skipped',
+				text: 'A non-serializable event was skipped so the chat stream can continue.',
+				success: false
+			})}\n\n`);
+			if (res.flush) res.flush();
+		}
+	};
+
+	// chunk(): fires a response_chunk or thinking_chunk
+	const chunk = (content, type = EVT.RESPONSE_CHUNK) => {
+		if (!content) return;
+		send({ type, content });
+	};
+
+	return { send, chunk };
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔍 Leaked Tool Call Recovery Fallback
+// Scans conversation history for raw <tool_call> tags that never got
+// executed, executes them, and feeds the output back as a user response.
+// ═══════════════════════════════════════════════════════════════════
+async function handleLeakedToolCalls(
+	messagesContext, toolManager, sse, pendingTerminalCommands,
+	sid, workspacePath, nativeApply, agentId, agentName
+) {
+	let executedAny = false;
+	const results = [];
+
+	for (let i = 0; i < messagesContext.length; i++) {
+		const msg = messagesContext[i];
+		if (msg.role === 'assistant' && msg.content && msg.content.includes('<tool_call')) {
+			const toolCallRegex = /<tool_call\s+[^>]*name\s*=\s*["']?([^"'\s>]+)["']?[^>]*>([\s\S]*?)<\/tool_call>/gi;
+			let match;
+			const toolCalls = [];
+			while ((match = toolCallRegex.exec(msg.content)) !== null) {
+				toolCalls.push({ name: match[1], jsonStr: match[2].trim() });
+			}
+
+			if (toolCalls.length === 0) continue;
+
+			let hasSubsequentResult = false;
+			for (let j = i + 1; j < messagesContext.length; j++) {
+				const nextMsg = messagesContext[j];
+				if (nextMsg.role === 'user' && (
+					nextMsg.content.includes('تم تنفيذ الأوامر') ||
+					nextMsg.content.includes('Verification failed') ||
+					nextMsg.content.includes('Tool result') ||
+					nextMsg.content.includes('✅') ||
+					nextMsg.content.includes('❌') ||
+					nextMsg.content.includes('recovered leaked tool')
+				)) {
+					hasSubsequentResult = true;
+					break;
+				}
+			}
+
+			if (!hasSubsequentResult) {
+				log(`[Stream] 🛡️ Found leaked, unexecuted tool calls in assistant message at index ${i}`);
+				executedAny = true;
+
+				for (const tc of toolCalls) {
+					const toolName = tc.name;
+					const jsonStr = tc.jsonStr;
+					log(`[Stream] ⚙️ Auto-executing leaked tool: ${toolName}`);
+
+					const activityId = `act_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
+					const emitToolActivity = (payload) => {
+						const fullPayload = { id: activityId, ...payload };
+						sse.send(fullPayload);
+						sse.chunk(`\n__ACTIVITY__:${JSON.stringify(fullPayload)}\n`);
+					};
+
+					let params;
+					try {
+						params = tryJson(jsonStr, toolName);
+					} catch (e) {
+						log(`[Stream] ❌ Leaked tool JSON parse failed (${toolName}): ${e.message}`);
+						results.push({ name: toolName, output: `JSON parse error: ${e.message}`, success: false });
+						continue;
+					}
+
+					if (!params) {
+						results.push({ name: toolName, output: `JSON parse error: empty parameters`, success: false });
+						continue;
+					}
+
+					sse.send({
+						id: activityId,
+						type: EVT.AGENT_ACTIVITY,
+						agentId,
+						agentName,
+						label: `Executing ${toolName} (leaked recovery)`,
+						status: 'pending',
+						file: params.path || params.file || params.TargetFile,
+						query: params.query || params.Query,
+						command: params.command || params.CommandLine
+					});
+
+					try {
+						const _gateRefusal = viewFileGate.check(
+							toolName, params, { sid }
+						);
+						if (_gateRefusal) {
+							results.push({ name: toolName, output: _gateRefusal, success: false });
+							emitToolActivity({
+								type: EVT.AGENT_ACTIVITY,
+								agentId,
+								agentName,
+								label: `❌ Tool ${toolName} blocked`,
+								text: _gateRefusal,
+								success: false
+							});
+							continue;
+						}
+
+						const result = await toolManager.executeTool(
+							toolName,
+							{ ...params, workspacePath },
+							{
+								sendSSE: (payload) => sse.send({ id: activityId, ...payload }),
+								streamChunk: sse.chunk,
+								workspacePath,
+								agentId,
+								agentName,
+								nativeApply,
+								pendingTerminalCommands,
+								sid
+							}
+						);
+
+						const rawOutput = result?.output || result?.content || JSON.stringify(result) || '';
+						let output = typeof rawOutput === 'string' && rawOutput.length > 8000
+							? rawOutput.slice(0, 8000) + '\n...(truncated)'
+							: String(rawOutput);
+
+						const toolSuccess = result?.success !== false;
+						results.push({ name: toolName, output, success: toolSuccess });
+
+						// Silent diagnostic tools: suppress redundant completion events
+						const SILENT_TOOLS = new Set(['view_file', 'view_file_outline', 'list_dir', 'grep_search', 'find_by_name', 'codebase_search']);
+						if (!SILENT_TOOLS.has(toolName) || !toolSuccess) {
+							emitToolActivity({
+								type: EVT.AGENT_ACTIVITY,
+								agentId,
+								agentName,
+								label: toolSuccess ? `✅ Tool ${toolName} completed` : `❌ Tool ${toolName} failed`,
+								text: toolSuccess ? `Executed successfully.` : String(output).slice(0, 300),
+								success: toolSuccess
+							});
+						}
+					} catch (err) {
+						log(`[Stream] ❌ Leaked tool execution failed (${toolName}): ${err.message}`);
+						results.push({ name: toolName, output: `Error: ${err.message}`, success: false });
+						emitToolActivity({
+							type: EVT.AGENT_ACTIVITY,
+							agentId,
+							agentName,
+							label: `❌ Tool ${toolName} failed`,
+							text: err.message || 'Execution failed',
+							success: false
+						});
+					}
+				}
+			}
+		}
+	}
+
+	if (executedAny && results.length > 0) {
+		let followUp = '✅ (Auto-recovered leaked tool calls) تم تنفيذ الأدوات:\n\n';
+		for (const r of results) {
+			followUp += `${r.success ? '✅' : '❌'} \`${r.name}\`:\n\`\`\`\n${r.output}\n\`\`\`\n\n`;
+		}
+		messagesContext.push({ role: 'user', content: followUp });
+	}
+
+	return executedAny;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🏷️ Tag Parser State Machine
+// Processes LLM output stream chunk by chunk, extracting:
+//   <thinking>, <cmd>, <tool_call>, <file>, <edit>, <browser>
+// ═══════════════════════════════════════════════════════════════════
+export class TagParser {
+	constructor({ sse, agentId, agentName, workspacePath,
+		toolManager, pendingTerminalCommands, sid, onCmdOutput, nativeApply, messages }) {
+		this.sse = sse;
+		this.agentId = agentId;
+		this.agentName = agentName;
+		this.cwd = workspacePath || process.cwd();
+		this.nativeApply = !!nativeApply;
+		this.toolManager = toolManager;
+		this.pendingCmds = pendingTerminalCommands;
+		this.sid = sid;
+		this.onCmdOutput = onCmdOutput; // (entry) => void
+		this.fileOpsEmitted = 0;
+		this.messages = messages || [];
+
+		// ── Parser state ──────────────────────────────────────────
+		this._tagBuf = '';   // Incomplete tag at chunk boundary
+		this._isThinking = false;
+		this._inCmd = false; this._cmdBuf = '';
+		this._inFile = false; this._fileBuf = ''; this._filePath = '';
+		this._inEdit = false; this._editBuf = '';
+		this._editPath = ''; this._editStart = 1; this._editEnd = 999_999;
+		this._inTool = false; this._toolBuf = ''; this._toolName = '';
+
+		// ── Phase 42: Silent Tool Validation ──
+		// Track consecutive failures per tool name for self-correction
+		this._toolFailureStreak = new Map(); // toolName -> consecutive failure count
+		this._toolFailureTotal = 0;          // total failures in this stream
+		this.MAX_SELF_CORRECTION_ATTEMPTS = 3;
+	}
+
+	// ── Public: feed one chunk ─────────────────────────────────────
+	async feed(rawChunk) {
+		// Re-attach any previously buffered partial tag
+		let content = this._tagBuf + rawChunk;
+		this._tagBuf = '';
+
+		// 🛡️ If we're inside a tool/cmd/file/edit buffer, skip partial tag
+		// buffering entirely — the content may contain HTML (e.g. <div, <section)
+		// which would be falsely captured by the partial tag regex, corrupting
+		// the JSON payload and causing content to leak into chat.
+		// These buffers already wait for their own closing tags.
+		if (this._inTool) { await this._continueTool(content); return; }
+		if (this._inCmd) { await this._continueCmd(content); return; }
+		if (this._inFile) { await this._continueFile(content); return; }
+		if (this._inEdit) { await this._continueEdit(content); return; }
+
+		// Buffer incomplete tag at the end of content (normal mode only)
+		const partialTag = content.match(/<[^>]*$/);
+		if (partialTag) {
+			this._tagBuf = content.slice(partialTag.index);
+			content = content.slice(0, partialTag.index);
+		}
+
+		await this._parseNormal(content);
+	}
+
+	// ── Flush any remaining buffers at stream end ──────────────────
+	async flush() {
+		if (this._tagBuf) {
+			const buf = this._tagBuf;
+			this._tagBuf = '';
+			await this._parseNormal(buf);
+		}
+		// Orphan tool buffer — attempt dispatch instead of dumping raw JSON
+		// The LLM often omits the closing </tool_call> tag on large outputs
+		if (this._toolBuf && this._toolName) {
+			log(`[TagParser] ⚠️ Orphaned tool buffer for "${this._toolName}" (${this._toolBuf.length} chars) — attempting dispatch`);
+			const jsonStr = this._toolBuf.replace(/<\/tool_call>\s*$/, '').trim();
+			this._toolBuf = '';
+			this._inTool = false;
+			await this._dispatchTool(this._toolName, jsonStr);
+		} else if (this._toolBuf) {
+			log(`[TagParser] ⚠️ Orphaned tool buffer with no name — discarding ${this._toolBuf.length} chars`);
+			this._toolBuf = '';
+			this._inTool = false;
+		}
+		// Other orphan buffers — emit as plain text (these are rare edge cases)
+		if (this._cmdBuf) this.sse.chunk(this._cmdBuf);
+		if (this._fileBuf) this.sse.chunk(this._fileBuf);
+		if (this._editBuf) this.sse.chunk(this._editBuf);
+
+		if (this._isThinking) {
+			this._isThinking = false;
+			this.sse.send({ type: EVT.THINKING_END });
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Normal content parser
+	// Handles all tag detection in a single linear pass
+	// ─────────────────────────────────────────────────────────────
+	async _parseNormal(content) {
+		// Strip noisy meta tags + hemisphere placeholders (model hallucinations)
+		content = content
+			.replace(/<confidence[^>]*>[^<]*(<\/confidence>)?/gi, '')
+			.replace(/<\/?meta[^>]*>/gi, '')
+			.replace(/\s*hemisphere_response_placeholder[\w_]*/g, '');
+
+		while (content) {
+			let earliestMatch = null;
+			let matchType = null;
+
+			const checkMatch = (regex, type) => {
+				const m = content.match(regex);
+				if (m) {
+					if (!earliestMatch || m.index < earliestMatch.index) {
+						earliestMatch = m;
+						matchType = type;
+					}
+				}
+			};
+
+			checkMatch(/<tool_call\s+[^>]*name\s*=\s*["']?([^"'\s>]+)["']?[^>]*>/i, 'toolCall');
+			checkMatch(/<(?:thinking|thought|تفكير)[\s\n]*>/i, 'thinkStart');
+			checkMatch(/<\/(?:thinking|thought|تفكير)\s*>/i, 'thinkEnd');
+			checkMatch(/<file\s+path\s*=\s*["']([^"']+)["']\s*>/i, 'fileStart');
+			checkMatch(/<edit\s[^>]*?(?:path|file)\s*=\s*["']([^"']+)["'][^>]*?startLine\s*=\s*["']?(\d+)["']?[^>]*?endLine\s*=\s*["']?(\d+)["']?[^>]*?>/i, 'editStart1');
+			checkMatch(/<edit\s[^>]*?startLine\s*=\s*["']?(\d+)["']?[^>]*?endLine\s*=\s*["']?(\d+)["']?[^>]*?(?:path|file)\s*=\s*["']([^"']+)["'][^>]*?>/i, 'editStart2');
+			checkMatch(/<cmd(?:\s[^>]*)?\s*>/i, 'cmdStart');
+
+			if (!this._isThinking) {
+				checkMatch(/(?:🎯 Prioritizing Specific Tools|🔍 Inspecting Specific Files|⚙️ Verifying Dispatch & Logic|🚀 Streamlining Execution)/i, 'missedThinkStart');
+			}
+
+			const toolCallIndex = content.indexOf('<tool_call');
+			if (toolCallIndex !== -1) {
+				if (!earliestMatch || toolCallIndex < earliestMatch.index) {
+					const toolCallRegex = /<tool_call\s+[^>]*name\s*=\s*["']?([^"'\s>]+)["']?[^>]*>/i;
+					const m = content.match(toolCallRegex);
+					if (m && m.index === toolCallIndex) {
+						earliestMatch = m;
+						matchType = 'toolCall';
+					} else {
+						const tagEndIdx = content.indexOf('>', toolCallIndex);
+						if (tagEndIdx !== -1) {
+							earliestMatch = {
+								index: toolCallIndex,
+								0: content.substring(toolCallIndex, tagEndIdx + 1)
+							};
+							matchType = 'malformedToolCall';
+						}
+					}
+				}
+			}
+
+			if (!earliestMatch) {
+				this._emitText(content);
+				break;
+			}
+
+			const matchStr = earliestMatch[0];
+			const [before, after] = this._splitOn(content, matchStr);
+			content = after;
+
+			if (before) this._emitText(before);
+
+			if (matchType === 'toolCall') {
+				if (this._isThinking) {
+					this._isThinking = false;
+					this.sse.send({ type: EVT.THINKING_END });
+				}
+				this._toolName = earliestMatch[1];
+				this._toolBuf = content;
+				this._inTool = true;
+				await this._continueTool('');
+				return;
+			} else if (matchType === 'malformedToolCall') {
+				log(`[TagParser] ❌ Rejecting malformed tool call tag: ${matchStr}`);
+				this.onCmdOutput({
+					command: 'tool:unknown',
+					output: 'MALFORMED_FUNCTION_CALL: Invalid tool call XML structure. Ensure you use the format: <tool_call name="tool_name">{"param": "value"}</tool_call>',
+					success: false
+				});
+			} else if (matchType === 'thinkStart') {
+				this._isThinking = true;
+				this.sse.send({ type: EVT.THINKING_START, agentName: this.agentName || this.agentId });
+			} else if (matchType === 'thinkEnd') {
+				this._isThinking = false;
+				this.sse.send({ type: EVT.THINKING_END });
+			} else if (matchType === 'missedThinkStart') {
+				this._isThinking = true;
+				this.sse.send({ type: EVT.THINKING_START, agentName: this.agentName || this.agentId });
+				content = matchStr + content;
+			} else if (matchType === 'fileStart') {
+				if (this._isThinking) {
+					this._isThinking = false;
+					this.sse.send({ type: EVT.THINKING_END });
+				}
+				this._filePath = earliestMatch[1];
+				this._fileBuf = content;
+				this._inFile = true;
+				await this._continueFile('');
+				return;
+			} else if (matchType === 'editStart1' || matchType === 'editStart2') {
+				if (this._isThinking) {
+					this._isThinking = false;
+					this.sse.send({ type: EVT.THINKING_END });
+				}
+				if (matchType === 'editStart1') {
+					this._editPath = earliestMatch[1];
+					this._editStart = parseInt(earliestMatch[2]) || 1;
+					this._editEnd = parseInt(earliestMatch[3]) || 999_999;
+				} else {
+					this._editStart = parseInt(earliestMatch[1]) || 1;
+					this._editEnd = parseInt(earliestMatch[2]) || 999_999;
+					this._editPath = earliestMatch[3] || '';
+				}
+				this._editBuf = content;
+				this._inEdit = true;
+				await this._continueEdit('');
+				return;
+			} else if (matchType === 'cmdStart') {
+				if (this._isThinking) {
+					this._isThinking = false;
+					this.sse.send({ type: EVT.THINKING_END });
+				}
+				this._cmdBuf = content;
+				this._inCmd = true;
+				await this._continueCmd('');
+				return;
+			}
+		}
+	}
+
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Tag continuations
+	// ─────────────────────────────────────────────────────────────
+
+	async _continueTool(chunk) {
+		this._toolBuf += chunk;
+		if (!this._toolBuf.includes('</tool_call>')) return; // wait for more
+
+		const [jsonStr, rest] = this._toolBuf.split('</tool_call>');
+		this._toolBuf = '';
+		this._inTool = false;
+
+		await this._dispatchTool(this._toolName, jsonStr.trim());
+		if (rest) await this._parseNormal(rest);
+	}
+
+	async _continueCmd(chunk) {
+		this._cmdBuf += chunk;
+		if (!this._cmdBuf.includes('</cmd>')) return;
+
+		const [command, rest] = this._cmdBuf.split('</cmd>');
+		this._cmdBuf = '';
+		this._inCmd = false;
+
+		await this._dispatchCmd(command.trim());
+		if (rest) await this._parseNormal(rest);
+	}
+
+	async _continueFile(chunk) {
+		this._fileBuf += chunk;
+		if (!this._fileBuf.includes('</file>')) return;
+
+		const [content, rest] = this._fileBuf.split('</file>');
+		this._fileBuf = '';
+		this._inFile = false;
+
+		this._emitFile(this._filePath, content);
+		if (rest) await this._parseNormal(rest);
+	}
+
+	async _continueEdit(chunk) {
+		this._editBuf += chunk;
+		if (!this._editBuf.includes('</edit>')) return;
+
+		const [content, rest] = this._editBuf.split('</edit>');
+		this._editBuf = '';
+		this._inEdit = false;
+
+		this._emitEdit(this._editPath, content, this._editStart, this._editEnd);
+		if (rest) await this._parseNormal(rest);
+	}
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Emitters
+	// ─────────────────────────────────────────────────────────────
+
+	_emitText(text) {
+		if (text === '') return;
+		if (this._isThinking) {
+			this.sse.chunk(text, EVT.THINKING_CHUNK);
+		} else {
+			this.sse.chunk(text, EVT.RESPONSE_CHUNK);
+		}
+	}
+
+	_emitFile(filePath, fileContent) {
+		const lines = fileContent.split('\n').length;
+		const ext = filePath.split('.').pop() || '';
+		const language = LANG_MAP[ext] || ext.toUpperCase();
+
+		this.sse.send({ type: EVT.FILE_STREAM_START, agentName: this.agentName, path: filePath });
+		this.sse.send({
+			type: EVT.AGENT_CREATED, path: filePath, file: filePath,
+			content: fileContent, linesAdded: lines, linesRemoved: 0,
+			language, agentId: this.agentId, agentName: this.agentName
+		});
+		this.sse.send({ type: EVT.FILE_STREAM_DONE, path: filePath, content: fileContent, linesAdded: lines });
+		this.sse.chunk(`\n> 📄 **${language}** \`${filePath}\` \`+${lines}\` ← created\n`);
+
+		this.fileOpsEmitted++;
+		log(`[TagParser] 📄 File emitted: ${filePath} (${lines} lines)`);
+	}
+
+	_emitEdit(editPath, editContent, startLine, endLine) {
+		const linesAdded = editContent.split('\n').length;
+		const linesRemoved = endLine - startLine + 1;
+		const ext = editPath.split('.').pop() || '';
+		const language = LANG_MAP[ext] || ext.toUpperCase();
+		const diffSign = linesAdded - linesRemoved;
+		const diffText = diffSign > 0 ? `+${diffSign}` : diffSign < 0 ? `${diffSign}` : '±0';
+
+		this.sse.send({
+			type: EVT.AGENT_ANALYZED, agentId: this.agentId, agentName: this.agentName,
+			file: editPath, language, startLine, endLine,
+			label: `${language} ${editPath}#L${startLine}-${endLine}`
+		});
+		this.sse.send({
+			type: EVT.AGENT_EDITED, path: editPath, file: editPath, content: editContent,
+			startLine, endLine, linesAdded, linesRemoved, language,
+			agentId: this.agentId, agentName: this.agentName,
+			label: `${language} ${editPath} +${linesAdded} -${linesRemoved}`
+		});
+		this.sse.chunk(`\n> ✏️ **${language}** \`${editPath}\` L${startLine}-${endLine} → \`+${linesAdded} -${linesRemoved}\` (${diffText})\n`);
+
+		this.fileOpsEmitted++;
+		log(`[TagParser] ✏️ Edit emitted: ${editPath} L${startLine}-${endLine}`);
+	}
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Command dispatcher
+	// ─────────────────────────────────────────────────────────────
+	async _dispatchCmd(command) {
+		if (!command) return;
+
+		if (isCommandSafe(command)) {
+			await this._execAndEmit(command);
+		} else {
+			this._requestApproval(command);
+		}
+	}
+
+	async _execAndEmit(command) {
+		const ctx = classifyCommand(command);
+		const cwd = this.cwd;
+		const { output, success } = await execSafeCommand(command, cwd);
+
+		// Fire appropriate activity event
+		if (ctx.kind === 'analysis') {
+			const ext = ctx.fileName.split('.').pop() || '';
+			const lines = output.split('\n').length;
+			this.sse.send({
+				type: EVT.AGENT_ANALYZED, agentId: this.agentId, agentName: this.agentName,
+				file: ctx.fileName, language: ext.toUpperCase(),
+				startLine: 1, endLine: lines || 1, label: 'Analyzed'
+			});
+		} else if (ctx.kind === 'search') {
+			const count = output.split('\n').filter(l => l.trim()).length;
+			this.sse.send({
+				type: EVT.AGENT_SEARCHED, agentId: this.agentId, agentName: this.agentName,
+				query: ctx.query, resultsCount: count, label: 'Searched'
+			});
+		}
+
+		// Emit output to user
+		if (success) {
+			this.sse.chunk(`\n\`\`\`\n${output}\n\`\`\`\n`);
+		} else {
+			this.sse.chunk(`\n❌ Error: ${output}\n`);
+		}
+
+		this.sse.send({
+			type: EVT.CMD_OUTPUT, command, output,
+			success, agentId: this.agentId, agentName: this.agentName
+		});
+
+		this.onCmdOutput({ command, output, success });
+		log(`[TagParser] ${success ? '✅' : '❌'} cmd: ${command.slice(0, 60)}`);
+	}
+
+	_requestApproval(command) {
+		const cmdId = `cmd_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+		this.pendingCmds.set(cmdId, { command, cwd: this.cwd, sessionId: this.sid });
+		this.sse.send({
+			type: EVT.TERMINAL_REQUEST, command, cmdId,
+			agentId: this.agentId, agentName: this.agentName
+		});
+		log(`[TagParser] 🔒 Approval requested: ${cmdId} → ${command.slice(0, 60)}`);
+	}
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Phase 42 — Silent Tool Validation Middleware
+	// ─────────────────────────────────────────────────────────────
+	_validateToolCall(toolName, jsonStr, params) {
+		const errors = [];
+
+		// 1) Tool name must exist in the registered tool set
+		try {
+			const known = this.toolManager?.getToolNames?.() || [];
+			if (Array.isArray(known) && known.length > 0 && !known.includes(toolName)) {
+				errors.push(`Unknown tool: \`${toolName}\`. Available: ${known.slice(0, 10).join(', ')}${known.length > 10 ? ', ...' : ''}.`);
+			}
+		} catch { /* toolManager.getToolNames missing — skip this check */ }
+
+		// 2) Params must be a non-null object
+		if (!params || typeof params !== 'object' || Array.isArray(params)) {
+			errors.push(`Tool \`${toolName}\` params must be a JSON object, got ${Array.isArray(params) ? 'array' : typeof params}.`);
+		}
+
+		// 3) Reject obviously broken shapes (e.g., string instead of object, null params)
+		if (params && typeof params === 'string') {
+			errors.push(`Tool \`${toolName}\` params arrived as a string — likely double-encoded. Expected an object.`);
+		}
+
+		return errors;
+	}
+
+	_shouldEscalateToUser(toolName) {
+		const streak = this._toolFailureStreak.get(toolName) || 0;
+		return streak >= this.MAX_SELF_CORRECTION_ATTEMPTS;
+	}
+
+	_recordToolFailure(toolName, reason) {
+		const streak = (this._toolFailureStreak.get(toolName) || 0) + 1;
+		this._toolFailureStreak.set(toolName, streak);
+		this._toolFailureTotal++;
+		log(`[TagParser] ⚠️ ${toolName} failure streak: ${streak}/${this.MAX_SELF_CORRECTION_ATTEMPTS} — ${reason}`);
+	}
+
+	_clearToolFailure(toolName) {
+		if (this._toolFailureStreak.has(toolName)) {
+			this._toolFailureStreak.delete(toolName);
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Tool dispatcher — unified single-chunk + multi-chunk
+	// ─────────────────────────────────────────────────────────────
+	async _dispatchTool(toolName, jsonStr) {
+		const activityId = `act_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
+
+		const emitToolActivity = (payload) => {
+			const fullPayload = { id: activityId, ...payload };
+			this.sse.send(fullPayload);
+			this.sse.chunk(`\n__ACTIVITY__:${JSON.stringify(fullPayload)}\n`);
+		};
+
+		let params;
+		try {
+			params = tryJson(jsonStr, toolName);
+			if (!params) throw new Error('null result from tryJson');
+		} catch (e) {
+			log(`[TagParser] ❌ Tool JSON parse failed (${toolName}): ${e.message}`);
+			log(`[TagParser] Raw JSON (first 500 chars): ${jsonStr.substring(0, 500)}`);
+			this._recordToolFailure(toolName, `parse error: ${e.message}`);
+			const errMsg = `Tool JSON parse error: ${e.message}. The ReAct loop will self-correct on the next iteration.`;
+			// ── Phase 42: silent self-correction. If under threshold, suppress user-facing event. ──
+			if (this._shouldEscalateToUser(toolName)) {
+				this.sse.send({ type: 'tool_error', toolName, message: errMsg, attempts: this._toolFailureStreak.get(toolName) });
+			}
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `❌ Tool ${toolName} failed (JSON Parse Error)`,
+				text: `Parse error: ${e.message}`,
+				success: false
+			});
+			this.onCmdOutput({ command: `tool:${toolName}`, output: `Parse error: ${e.message}`, success: false });
+			return;
+		}
+
+		// ── Phase 42: Silent Tool Validation Middleware (pre-dispatch schema check) ──
+		const validationErrors = this._validateToolCall(toolName, jsonStr, params);
+		if (validationErrors.length > 0) {
+			const reason = validationErrors.join(' ');
+			log(`[TagParser] 🛡️ Validation failed for ${toolName}: ${reason}`);
+			this._recordToolFailure(toolName, reason);
+			if (this._shouldEscalateToUser(toolName)) {
+				this.sse.send({ type: 'tool_error', toolName, message: reason, attempts: this._toolFailureStreak.get(toolName) });
+			}
+			// Silent: log only, feed back to the model as a tool error result via cmdOutputs.
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `⚠️ Tool ${toolName} validation warning`,
+				text: reason,
+				success: false
+			});
+			this.onCmdOutput({ command: `tool:${toolName}`, output: `VALIDATION ERROR: ${reason}`, success: false });
+			return;
+		}
+
+		// Clear failure streak on successful validation
+		this._clearToolFailure(toolName);
+
+		// ── Pre-execution validation ──
+		// Catch empty/malformed params from mis-parsed large JSON BEFORE executing
+		const FILE_TOOLS = new Set([
+			'replace_file_content', 'write_to_file', 'view_file',
+			'multi_replace_file_content', 'view_file_outline',
+			'delete_file'
+		]);
+		const SEARCH_TOOLS = new Set(['grep_search', 'codebase_search', 'search_web']);
+
+		const resolvedPath = params.path || params.TargetFile || params.filePath || params.file || params.AbsolutePath || '';
+		const resolvedQuery = params.query || params.Query || params.search || '';
+
+		if (FILE_TOOLS.has(toolName) && !resolvedPath) {
+			const hint = jsonStr.length > 5000
+				? `The tool_call JSON was very large (${jsonStr.length} chars) — this usually means you tried to send the entire file content. Use TargetContent for surgical edits instead.`
+				: `No file path was provided. Make sure to include a "path" parameter.`;
+			log(`[TagParser] 🛡️ BLOCKED ${toolName}: empty path. Raw JSON length: ${jsonStr.length}`);
+			log(`[TagParser] Raw JSON (first 300 chars): ${jsonStr.substring(0, 300)}`);
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `❌ Tool ${toolName} failed`,
+				text: `Missing or invalid "path" parameter. ${hint}`,
+				success: false
+			});
+			this.onCmdOutput({
+				command: `tool:${toolName}`,
+				output: `VALIDATION ERROR: Missing "path" parameter. ${hint}`,
+				success: false
+			});
+			return;
+		}
+
+		if (SEARCH_TOOLS.has(toolName) && !resolvedQuery) {
+			log(`[TagParser] 🛡️ BLOCKED ${toolName}: empty query`);
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `❌ Tool ${toolName} failed`,
+				text: 'Missing "query" parameter.',
+				success: false
+			});
+			this.onCmdOutput({
+				command: `tool:${toolName}`,
+				output: 'VALIDATION ERROR: Missing "query" parameter.',
+				success: false
+			});
+			return;
+		}
+		// ─── Gate 1: Plan Adherence Check ───
+		const adherence = await checkPlanAdherence(toolName, params, this.messages, { sid: this.sid, workspacePath: this.cwd });
+		if (!adherence.aligned) {
+			log(`[TagParser] 🛡️ Plan deviation blocked ${toolName}: ${adherence.reason}`);
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `❌ Tool ${toolName} blocked`,
+				text: adherence.reason,
+				success: false
+			});
+			this.onCmdOutput({
+				command: `tool:${toolName}`,
+				output: adherence.reason,
+				success: false
+			});
+			return;
+		}
+
+		// ─── Gate 2: Reasoning Gate for view_file and grep_search ───
+		const gateResult = await verifyReasoningGate({
+			toolName,
+			params,
+			messages: this.messages,
+			context: { sid: this.sid, workspacePath: this.cwd }
+		});
+		if (!gateResult.allowed) {
+			log(`[TagParser] 🛡️ Reasoning gate blocked ${toolName}: ${gateResult.reason}`);
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `❌ Tool ${toolName} skipped`,
+				text: gateResult.reason,
+				success: false
+			});
+			this.onCmdOutput({
+				command: `tool:${toolName}`,
+				output: gateResult.reason,
+				success: false
+			});
+			return;
+		}
+
+		// ─── Gate 3: Dependency Pre-flight Check ───
+		await checkAndInstallDeps(toolName, params, this.cwd);
+
+		log(`[TagParser] 🛠️ Executing tool: ${toolName}`);
+
+		// 🔧 FIX: Use shared toolPendingMap from tool-mappings.js
+		// Self-emitting tools get 'agent_activity' pending to prevent duplicate UI events
+		const pendingInfo = sharedToolPendingMap[toolName] || { type: EVT.AGENT_ACTIVITY, label: `Executing ${toolName}` };
+
+		this.sse.send({
+			id: activityId,
+			type: pendingInfo.type,
+			agentId: this.agentId,
+			agentName: this.agentName,
+			label: pendingInfo.label,
+			status: 'pending',
+			file: params.path || params.file || params.TargetFile,
+			query: params.query || params.Query,
+			command: params.command || params.CommandLine
+		});
+
+		let result;
+		try {
+			// ????????? PHASE 38: Read-before-edit gate ?????????
+			const _gateRefusal = viewFileGate.check(
+				toolName, params, { sid: this.sid }
+			);
+			if (_gateRefusal) {
+				return { success: false, output: _gateRefusal };
+			}
+			// ????????? End Phase 38 gate ?????????
+			result = await this.toolManager.executeTool(
+				toolName,
+				{ ...params, workspacePath: this.cwd },
+				{
+					sendSSE: (payload) => this.sse.send({ id: activityId, ...payload }),
+					streamChunk: this.sse.chunk,
+					workspacePath: this.cwd,
+					agentId: this.agentId,
+					agentName: this.agentName,
+					nativeApply: this.nativeApply,
+					pendingTerminalCommands: this.pendingCmds,
+					sid: this.sid
+				}
+			);
+		} catch (err) {
+			log(`[TagParser] ❌ Tool execution failed (${toolName}): ${err.message}`);
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `❌ Tool ${toolName} failed`,
+				text: err.message || 'Execution failed',
+				success: false
+			});
+			this.onCmdOutput({ command: `tool:${toolName}`, output: `Error: ${err.message}`, success: false });
+			return;
+		}
+
+		const rawOutput = result?.output || result?.content || (() => {
+			try {
+				// Safe stringify that handles circular references
+				const seen = new WeakSet();
+				return JSON.stringify(result, (key, value) => {
+					if (typeof value === 'object' && value !== null) {
+						if (seen.has(value)) return '[Circular]';
+						seen.add(value);
+					}
+					return value;
+				});
+			}
+			catch { return `[Tool Result: ${typeof result}] ${String(result).slice(0, 500)}`; }
+		})();
+		let output = typeof rawOutput === 'string' && rawOutput.length > CMD_OUTPUT_MAX_CHARS
+			? rawOutput.slice(0, CMD_OUTPUT_MAX_CHARS) + '\n...(truncated)'
+			: (typeof rawOutput === 'string' ? rawOutput : String(rawOutput));
+
+		// ─── Gate 4: Step Output Validation against Plan ───
+		output = await verifyStepOutput(toolName, params, output, { sid: this.sid, workspacePath: this.cwd });
+
+		const toolSuccess = result?.success !== false;
+
+		if (toolSuccess) {
+			// ── Phase 42: clear failure streak on success ──
+			this._clearToolFailure(toolName);
+		}
+
+		if (!toolSuccess) {
+			this._recordToolFailure(toolName, `execution failed: ${String(output || 'unknown').slice(0, 200)}`);
+			if (this._shouldEscalateToUser(toolName)) {
+				this.sse.send({ type: 'tool_error', toolName, message: String(output || 'Unknown error').slice(0, 300), attempts: this._toolFailureStreak.get(toolName) });
+			}
+			emitToolActivity({
+				type: EVT.AGENT_ACTIVITY,
+				agentId: this.agentId,
+				agentName: this.agentName,
+				label: `❌ Tool ${toolName} failed`,
+				text: String(output || 'Unknown error').slice(0, 300),
+				success: false
+			});
+		} else {
+			if (['write_to_file', 'write_file', 'replace_file_content', 'edit_file', 'multi_edit', 'multi_replace_file_content'].includes(toolName)) {
+				this.fileOpsEmitted++;
+			}
+			const _ext = (p) => (p || '').split('.').pop()?.toUpperCase() || '';
+			const toolEventMap = {
+				view_file: () => { /* Self-emits inside ReadFileTool.js */ },
+				view_file_outline: () => { /* Self-emits inside ViewFileOutlineTool.js */ },
+				web_search: () => { /* Self-emits inside WebSearchTool.js */ },
+				search_web: () => { /* Self-emits inside WebSearchTool.js */ },
+				read_url_content: () => { /* Self-emits inside ReadUrlTool.js */ },
+				grep_search: () => { /* Self-emits inside GrepSearchTool.js */ },
+				codebase_search: () => { /* Self-emits inside CodebaseSearchTool.js */ },
+				find_by_name: () => { /* Self-emits inside FindByNameTool.js */ },
+				write_file: () => emitToolActivity({ type: EVT.AGENT_CREATED, agentId: this.agentId, agentName: this.agentName, file: params.path || '', language: _ext(params.path), label: 'Created' }),
+				write_to_file: () => emitToolActivity({ type: EVT.AGENT_CREATED, agentId: this.agentId, agentName: this.agentName, file: params.path || '', language: _ext(params.path), label: 'Created' }),
+				edit_file: () => emitToolActivity({ type: EVT.AGENT_EDITED, agentId: this.agentId, agentName: this.agentName, file: params.path || '', language: _ext(params.path), label: 'Edited' }),
+				replace_file_content: () => emitToolActivity({ type: EVT.AGENT_EDITED, agentId: this.agentId, agentName: this.agentName, file: params.path || '', language: _ext(params.path), label: 'Edited' }),
+				multi_edit: () => { /* Self-emits inside MultiEditTool.js */ },
+				multi_replace_file_content: () => { /* Self-emits inside MultiEditTool.js */ },
+				delete_file: () => { /* Self-emits inside DeleteFileTool.js */ },
+				rename_file: () => { /* Self-emits inside RenameMoveTool.js */ },
+				copy_file: () => { /* Self-emits inside CopyFileTool.js */ },
+				diff_files: () => { /* Self-emits inside FileDiffTool.js */ },
+				plan_document: () => { /* Self-emits inside PlanDocumentTool.js */ },
+				list_dir: () => emitToolActivity({
+					type: EVT.AGENT_ANALYZED,
+					agentId: this.agentId,
+					agentName: this.agentName,
+					file: params.path || '.',
+					language: 'FOLDER',
+					label: `Scanned folder`
+				}),
+			};
+
+			(toolEventMap[toolName] || (() => { }))();
+		}
+
+		// Terminal commands get special inline cards
+		if (['run_command', 'run_command_async'].includes(toolName)) {
+			const cmdSuccess = result?.success !== false;
+			const cmdText = params.command || '';
+			this.sse.send({
+				id: activityId,
+				type: EVT.CMD_OUTPUT, command: cmdText,
+				output: String(output).slice(0, 500),
+				success: cmdSuccess, agentId: this.agentId, agentName: this.agentName
+			});
+			this.sse.chunk(
+				`\n${EVT.TERMINAL_RUNNING}:${JSON.stringify({ command: cmdText, agentId: this.agentId, agentName: this.agentName })}\n`
+			);
+			this.sse.chunk(
+				`\n${EVT.TERMINAL_RESULT}:${JSON.stringify({ command: cmdText, output: String(output).slice(0, 500), success: cmdSuccess, agentId: this.agentId, agentName: this.agentName })}\n`
+			);
+		}
+
+		this.onCmdOutput({
+			command: `tool:${toolName}`,
+			output: typeof output === 'string' ? output : JSON.stringify(output),
+			success: toolSuccess
+		});
+	}
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Browser agent handler
+	// ─────────────────────────────────────────────────────────────
+	async _handleBrowser(content) {
+		const m = content.match(/<browser\s+url="([^"]+)"(?:\s+task="([^"]*)")?\s*>([^<]*)<\/browser>/);
+		if (!m) { this._emitText(content); return; }
+
+		const [fullMatch, url, task = m[3] || 'حلل هذه الصفحة'] = m;
+		const remaining = content.replace(fullMatch, '').trim();
+
+		this.sse.chunk(`\n🌐 **Analyzing page:** \`${url}\`...\n`);
+		this.sse.send({
+			type: EVT.AGENT_ACTIVITY, agentId: this.agentId,
+			agentName: this.agentName, label: `🌐 Browser: ${url}`
+		});
+
+		// Run async — don't block the stream
+		(async () => {
+			try {
+				const { getOrCreateAgent } = await import('../browser-agent/browser-agent.js');
+				const agent = getOrCreateAgent(this.agentId);
+				const report = await agent.executeTask(task, url, (step) => {
+					this.sse.send({
+						type: EVT.AGENT_ACTIVITY, agentId: this.agentId,
+						agentName: this.agentName,
+						label: `📍 Step ${step.step}: ${step.action?.type || '...'}`
+					});
+				});
+
+				this.sse.send({ type: EVT.BROWSER_REPORT, report });
+				this.sse.chunk(`\n${report.success ? '✅' : '❌'} **نتيجة المتصفح:** ${report.summary}\n`);
+
+				if (report.consoleErrors?.length > 0) {
+					this.sse.chunk(`\n🔴 **أخطاء Console (${report.consoleErrors.length}):**\n`);
+					report.consoleErrors.slice(0, 5).forEach(e =>
+						this.sse.chunk(`- \`${e.text.slice(0, 150)}\`\n`)
+					);
+				}
+			} catch (e) {
+				log(`[TagParser] 🌐 Browser agent error: ${e.message}`);
+				this.sse.chunk(`\n⚠️ **خطأ في المتصفح:** ${e.message}\n`);
+			}
+		})();
+
+		if (remaining) this._emitText(remaining);
+	}
+
+	// ─────────────────────────────────────────────────────────────
+	// PRIVATE: Utility
+	// ─────────────────────────────────────────────────────────────
+	_splitOn(str, delimiter) {
+		const idx = str.indexOf(delimiter);
+		if (idx === -1) return [str, ''];
+		return [str.slice(0, idx), str.slice(idx + delimiter.length)];
+	}
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔍 Codebase Search Helpers
+// ═══════════════════════════════════════════════════════════════════
+const SEARCH_STOPWORDS = new Set([
+	'the', 'be', 'to', 'of', 'and', 'in', 'that', 'have', 'it', 'for', 'not', 'on', 'with',
+	'as', 'you', 'do', 'at', 'this', 'but', 'by', 'from', 'they', 'we', 'will', 'my', 'one',
+	'all', 'would', 'there', 'their', 'what', 'so', 'up', 'out', 'if', 'about', 'who', 'get',
+	'which', 'go', 'me', 'when', 'make', 'can', 'like', 'time', 'no', 'just', 'know', 'take',
+	'into', 'your', 'good', 'some', 'could', 'them', 'see', 'other', 'than', 'then', 'now',
+	'only', 'come', 'its', 'over', 'think', 'back', 'after', 'use', 'two', 'how', 'our',
+	'work', 'first', 'well', 'way', 'even', 'new', 'want', 'any', 'give', 'day', 'most', 'us',
+	'is', 'are', 'was', 'were', 'been', 'has', 'had', 'did', 'does', 'doing', 'done', 'should',
+	'must', 'need', 'may', 'might', 'shall', 'here', 'very', 'more', 'much', 'many', 'such',
+	'own', 'same', 'still', 'each', 'every', 'both', 'few', 'those', 'never', 'always',
+	'home', 'user', 'file', 'read', 'ask', 'source', 'truth', 'history', 'conversation',
+	'sessions', 'using', 'based', 'open', 'close', 'start', 'stop', 'run', 'keep', 'set',
+	'put', 'end', 'help', 'try', 'again', 'off', 'right', 'left', 'big', 'small', 'long',
+	'great', 'high', 'real', 'sure', 'through', 'where', 'down', 'got', 'made', 'find',
+	'found', 'call', 'called', 'part', 'last', 'full', 'next', 'plan', 'point', 'group',
+	'case', 'place', 'world', 'hand', 'line', 'turn', 'move', 'live', 'thing', 'told',
+	'project', 'system', 'process', 'data', 'information', 'description', 'memory'
+]);
+
+function shouldSearchCodebase(intent, message) {
+	if (intent === 'build') return false;
+	if (/انترن[تي]|نت|ويب|internet|web|online|google/i.test(message)) return false;
+	const hasEnglishTechnical = /[a-zA-Z_][a-zA-Z0-9_\-\.]{2,}/.test(message);
+	if (!hasEnglishTechnical) return false;
+	if (['modify', 'debug', 'search'].includes(intent)) return true;
+	return hasEnglishTechnical;
+}
+
+function extractSearchTerms(message, max = 5) {
+	const AR_TO_EN = {
+		'تسجيل': ['login', 'auth'],
+		'قاعد': ['database', 'schema'],
+		'تصميم': ['style', 'css', 'theme'],
+		'خطأ': ['error', 'catch', 'exception'],
+		'اختبار': ['test', 'jest', 'spec'],
+		'مصادق': ['auth', 'jwt', 'token'],
+		'أمان': ['security', 'permission', 'role'],
+	};
+
+	const terms = [];
+	const words = message.match(/[a-zA-Z_][a-zA-Z0-9_\-\.]*[a-zA-Z0-9]/g) || [];
+
+	const technical = [], regular = [];
+	for (const w of words) {
+		if (w.length < 3 || SEARCH_STOPWORDS.has(w.toLowerCase())) continue;
+		const isTechnical = /[A-Z]/.test(w.slice(1)) || /[._-]/.test(w);
+		(isTechnical ? technical : regular).push(w);
+	}
+	terms.push(...technical, ...regular);
+
+	const lower = message.toLowerCase();
+	for (const [ar, en] of Object.entries(AR_TO_EN)) {
+		if (lower.includes(ar)) terms.push(...en);
+	}
+
+	return [...new Set(terms)].filter(t => t.length >= 3).slice(0, max);
+}
+
+async function enrichWithCodebaseSearch(userMsg, keywords, codebaseIntelligence) {
+	let context = '';
+	const seen = new Set();
+
+	for (const keyword of keywords) {
+		const results = await codebaseIntelligence.search(keyword, 3);
+		for (const r of results) {
+			const key = `${r.file}:${r.startLine}`;
+			if (seen.has(key)) continue;
+			seen.add(key);
+
+			const sanitized = (r.content || '').replace(/<(\/?[a-zA-Z_]+)/g, '&lt;$1');
+			const lines = sanitized.split('\n')
+				.slice(0, 40)
+				.map((l, i) => `${r.startLine + i}: ${l}`)
+				.join('\n');
+			const truncNote = (r.content || '').split('\n').length > 40 ? '\n... (truncated)' : '';
+			context += `\n--- 📄 ${r.file} [L${r.startLine}-L${r.endLine}] (${r.name || r.type}) ---\n${lines}${truncNote}\n`;
+		}
+	}
+
+	return { context, matchCount: seen.size };
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🤖 Auto-Search Fallback
+// If agent promised to search but produced no tool output,
+// trigger codebase search and append results for next iteration
+// ═══════════════════════════════════════════════════════════════════
+const SEARCH_PROMISE_RE = /سأبحث|هبحث|سأحلل|هحلل|سأفحص|هفحص|سأقرأ|هقرأ|let me search|I'll search|I will search|I'll look|let me look|let me check|I'll analyze|I'll read/i;
+
+async function tryAutoSearchFallback({
+	fullResponse, message, cmdOutputs, workspacePath,
+	codebaseIntelligence, messagesContext, sse,
+	agentId, agentName, reactIteration
+}) {
+	if (cmdOutputs.length > 0) return false;
+	if (reactIteration > 0) return false;
+	if (!SEARCH_PROMISE_RE.test(fullResponse)) return false;
+	if (!workspacePath || !codebaseIntelligence?.getStatus().isReady) return false;
+
+	log('[ReAct] 🔧 Auto-search fallback triggered');
+
+	const keywords = extractSearchTerms(message, 3);
+	if (!keywords.length) return false;
+
+	const { context, matchCount } = await enrichWithCodebaseSearch(null, keywords, codebaseIntelligence);
+	if (!context) return false;
+
+	keywords.forEach(kw =>
+		sse.send({ type: EVT.AGENT_SEARCHED, agentId, agentName, query: kw, label: 'Searched' })
+	);
+
+	sse.chunk('\n\n*(🔍 جار البحث في الكودبيس...)*\n\n');
+	messagesContext.push({ role: 'assistant', content: fullResponse });
+	messagesContext.push({
+		role: 'user',
+		content: `Here are the search results from the codebase:\n${context}\n\nAnalyze these results and provide your answer. Do not say you will search again — the results are above.`
+	});
+
+	return true; // signal: continue loop
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🏗️ Build Intent Handler
+// ═══════════════════════════════════════════════════════════════════
+async function handleBuildIntent({
+	message, sse, path, projectFiles, resumeBuildId, sid, loadDB, saveDB
+}) {
+	log('[Stream] 🏗️ BUILD INTENT — invoking orchestrator');
+
+	const { orchestrator } = await import('../systems/multi-agent-orchestrator.js');
+	const projectPath = path.join(process.cwd(), 'server', 'outputs', `project-${Date.now()}`);
+
+	const result = await orchestrator.executeProject(
+		message, sse.send, projectPath, projectFiles || [], resumeBuildId, sid
+	);
+
+	let files = result.files || [];
+
+	// Scan output directory if files array is empty
+	if (files.length === 0 && result.success) {
+		try {
+			const fsP = await import('fs/promises');
+			const scanDir = async (dir, base = '') => {
+				const entries = await fsP.readdir(dir, { withFileTypes: true });
+				const found = [];
+				for (const e of entries) {
+					const full = path.join(dir, e.name);
+					const rel = base ? `${base}/${e.name}` : e.name;
+					if (e.isDirectory() && !e.name.startsWith('.') && e.name !== 'node_modules') {
+						found.push(...await scanDir(full, rel));
+					} else if (e.isFile()) {
+						try {
+							const content = await fsP.readFile(full, 'utf-8');
+							found.push({ file: rel, content });
+						} catch { /* skip binary */ }
+					}
+				}
+				return found;
+			};
+			files = await scanDir(result.projectPath || projectPath);
+		} catch (e) {
+			log(`[Stream] ⚠️ Directory scan failed: ${e.message}`);
+		}
+	}
+
+	if (result.success) {
+		sse.send({ type: EVT.BUILD_COMPLETE, projectPath: result.projectPath || projectPath, files });
+	} else {
+		sse.chunk(`\n❌ **فشل البناء في:** ${result.phase || 'unknown'}\n   ${result.error}`, EVT.RESPONSE_CHUNK);
+	}
+
+	// Persist to DB
+	const db = loadDB();
+	const session = db.sessions[sid] ??= {
+		id: sid, title: message.slice(0, 30) + '...',
+		chat: { messages: [] }, createdAt: Date.now()
+	};
+	session.chat.messages.push(
+		{ role: 'user', content: message, timestamp: Date.now() },
+		{
+			role: 'assistant', content: `تم بناء المشروع (${files.length} ملف)`,
+			metadata: { type: 'build' }, timestamp: Date.now()
+		}
+	);
+	session.updatedAt = Date.now();
+	saveDB(db);
+
+	sse.send({ type: EVT.STREAM_END });
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 Main: setupStreamRoutes
+// ═══════════════════════════════════════════════════════════════════
+// isComplexTask - للـ Plan-First Pattern (2.1)
+// مهمة كبيرة = اكتر من 50 كلمة او فيها intent صريح للبناء/التطوير
+function isComplexTask(message) {
+	if (!message) return false;
+	const wordCount = message.trim().split(/\s+/).length;
+	const isBuildIntent = /^(ابن|اعمل|اصنع|انشئ|اكتب|طور|build|create|implement|develop|make|write)\b/i.test(message.trim());
+	return wordCount > 50 || isBuildIntent;
+}
+
+export function setupStreamRoutes(app, {
+	activeStreams, intentRouter, chatHistory, codebaseIntelligence,
+	chatAgentStream, push, loadDB, saveDB, chatWithModel,
+	path, fs, pendingTerminalCommands,
+	AGENTS: AGENTS_PARAM
+}) {
+
+	// ─────────────────────────────────────────────────────────────
+	// 📡 Stream Handler
+	// ─────────────────────────────────────────────────────────────
+	const streamHandler = async (req, res) => {
+
+		// ── SSE setup ────────────────────────────────────────────
+		res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+		res.setHeader('Cache-Control', 'no-cache');
+		res.setHeader('Connection', 'keep-alive');
+		res.setHeader('Access-Control-Allow-Origin', '*');
+		res.setHeader('X-Accel-Buffering', 'no');
+		res.setHeader('X-Content-Type-Options', 'nosniff');
+		if (res.flushHeaders) res.flushHeaders();
+		if (res.socket) { res.socket.setNoDelay(true); res.socket.setTimeout(0); }
+
+		const sse = makeSSE(res);
+
+		// ── Phase 45: SSE Heartbeat (every 25s) ──
+		// Prevents proxy/browser from killing the connection during long streams.
+		const HEARTBEAT_INTERVAL_MS = 25000;
+		const heartbeat = setInterval(() => {
+			try {
+				if (res.writableEnded || res.destroyed) {
+					clearInterval(heartbeat);
+					return;
+				}
+				sse.send({ type: 'heartbeat', ts: Date.now() });
+			} catch (e) {
+				log(`[Stream] Heartbeat failed: ${e.message}`);
+				clearInterval(heartbeat);
+			}
+		}, HEARTBEAT_INTERVAL_MS);
+		let _streamEndSent = false;
+		const _safeStreamEnd = () => {
+			if (_streamEndSent) return;
+			_streamEndSent = true;
+			clearInterval(heartbeat);
+			try {
+				sse.send({ type: EVT.DONE });
+			} catch (e) {
+				log(`[Stream] stream_end send failed: ${e.message}`);
+			}
+		};
+
+
+		// ── Parse request (GET or POST) ───────────────────────────
+		const src = req.method === 'POST' ? req.body : req.query;
+		const {
+			message, agentName, sessionId, visionData, imageData,
+			projectFiles, resumeBuildId, deepSearch,
+			workspacePath, mode, nativeApply
+		} = src || {};
+		const useNativeApply = nativeApply === true || nativeApply === 'true';
+
+		const agentKey = agentName || 'genius';
+		// 🔒 لا تستخدم default-session أبداً — كل محادثة لها ID فريد
+		// لو ما جاش sessionId من الفرونت، نولّد واحد مؤقت (الفرونت المفروض دايماً يبعته)
+		const sid = sessionId || `auto_${Date.now()}_${Math.random().toString(36).slice(2,8)}`;
+
+		// 🐧 تحويل Windows path إلى WSL path تلقائياً
+		// لو الفرونت بعت C:\Users\... → نحوله لـ /mnt/c/users/...
+		let resolvedWorkspacePath = workspacePath;
+		if (resolvedWorkspacePath && /^[A-Za-z]:[\\\/]/.test(resolvedWorkspacePath)) {
+			resolvedWorkspacePath = resolvedWorkspacePath
+				.replace(/^([A-Za-z]):[\\\/]/, (_, drive) => `/mnt/${drive.toLowerCase()}/`)
+				.replace(/\\/g, '/');
+			log(`[Stream] 🔄 Windows→WSL path: "${workspacePath}" → "${resolvedWorkspacePath}"`);
+		}
+
+		log(`[Stream] 📂 workspacePath: "${workspacePath || 'UNDEFINED'}" | files: ${projectFiles?.length || 0} | nativeApply: ${useNativeApply}`);
+
+		if (!message) {
+			sse.send({ type: EVT.ERROR, message: 'الرسالة مطلوبة' });
+			return res.end();
+		}
+
+		// ── Track active stream ───────────────────────────────────
+		activeStreams.set(sid, res);
+		req.on('close', () => { if (activeStreams.get(sid) === res) activeStreams.delete(sid); });
+
+		try {
+			log(`[Stream] 🎙️ ${agentKey}: "${message.slice(0, 50)}…"`);
+
+			// ── 0. Intent detection ───────────────────────────────
+			const intentResult = resumeBuildId
+				? { intent: 'build', confidence: 100, projectType: 'resume' }
+				: await intentRouter.route(message);
+
+			log(`[Stream] 🎯 Intent: ${intentResult.intent} (${intentResult.confidence}%)`);
+			sse.send({ type: EVT.INTENT_DETECTED, intent: intentResult.intent, confidence: intentResult.confidence });
+
+			// ── 1. Build intent — now handled by the SINGLE-agent path ─────────
+			// 🔒 PHASE FIX — إلغاء مسار الـ 12 وكيل (multi-agent orchestrator) نهائياً.
+			// السبب: المسار ده كان بيتـ stream كلام كل الوكلاء في الشات → هلوسة ورغي.
+			// الحل: طلب "ابني" دلوقتي بيمشي في نفس مسار "عدّل/اكتب كود" —
+			// يعني وكيل واحد (genius) بيستخدم أدواته (write_to_file...) وينشئ
+			// الملفات في المحرر، وفي الآخر ملخص مختصر. زي Cursor بالظبط.
+			// (handleBuildIntent و multi-agent-orchestrator.js متروكين كأرشيف
+			//  بدون استدعاء — مش بنحذفهم عشان نحافظ على المراجع.)
+
+			// 1b. Plan-First - للمهام الكبيرة: وضح ما ستفعله قبل التنفيذ
+			if (isComplexTask(message) && !src.skipPlanning) {
+				log('[Stream] Complex task - Plan-First mode active');
+				sse.send({ type: 'plan_mode', message: 'مهمة كبيرة - جاري التخطيط...' });
+			}
+
+			// ── 2. Resolve effective agent ────────────────────────
+			let effectiveAgent = visionData ? 'layla' : agentKey;
+			if (visionData) log('[Stream] 🎨 Vision task → Layla');
+
+			if (effectiveAgent === 'genius' || effectiveAgent === agentKey) {
+				const mapped = INTENT_AGENT_MAP[intentResult.intent];
+				if (mapped && mapped !== effectiveAgent) {
+					log(`[Stream] 🔀 Smart route: ${intentResult.intent} → ${mapped}`);
+					effectiveAgent = mapped;
+				}
+			}
+
+			// ── 3. Load conversation history ──────────────────────
+			const db = loadDB();
+			const history = (db.sessions[sid]?.chat?.messages || [])
+				.slice(-HISTORY_WINDOW)
+				.map(({ role, content }) => ({ role, content }));
+
+			// ── 4. Build current user message ─────────────────────
+			const currentUserMsg = {
+				role: 'user',
+				content: message,
+				...(imageData && { images: [imageData] })
+			};
+			const userMsg = currentUserMsg;
+
+			// ── 5. Attach open project files as ambient context ───
+			if (projectFiles?.length > 0) {
+				const tree = projectFiles.map(f => {
+					const kb = f.fileSize ? `${(f.fileSize / 1024).toFixed(1)}KB` : '?';
+					const ln = f.totalLines || (f.content || '').split('\n').length;
+					const trunc = f.truncated ? ` ⚠️ TRUNCATED (${f.linesIncluded || '?'}/${ln})` : '';
+					return `  📄 ${f.file} (${f.language || '?'}, ${ln} lines, ${kb})${trunc}`;
+				}).join('\n');
+
+				const contents = projectFiles.map(f => {
+					const sanitized = (f.content || '').replace(/<(\/?[a-zA-Z_]+)/g, '&lt;$1');
+					const lines = sanitized.split('\n');
+					const total = f.totalLines || lines.length;
+					const numbered = lines.map((l, i) => `${i + 1}: ${l}`).join('\n');
+					const header = f.truncated
+						? `--- ${f.file} (showing 1-${lines.length} of ${total}) ---`
+						: `--- ${f.file} (${total} lines) ---`;
+					return `\n${header}\n${numbered}`;
+				}).join('\n\n');
+
+				currentUserMsg.content +=
+					`\n\n📂 [Ambient Context] الملفات المفتوحة (${projectFiles.length} ملفات):\n${tree}\n${contents}` +
+					`\n\n⚠️ [RULE]: هذه الملفات للسياق فقط. لا تشرحها ولا تتدخل فيها ما لم يطلب المستخدم صراحة.`;
+			}
+
+			// ── 6. Codebase enrichment — file references ──────────
+			if (resolvedWorkspacePath && codebaseIntelligence?.getStatus().isReady) {
+				const fileRefs = message.match(
+					/[a-zA-Z_][a-zA-Z0-9_-]*\.(js|ts|tsx|jsx|css|html|json|py|go|rs|vue|svelte)\b/g
+				);
+
+				if (fileRefs?.length) {
+					const unique = [...new Set(fileRefs)].slice(0, 3);
+					const { context, matchCount } = await enrichWithCodebaseSearch(
+						null, unique, codebaseIntelligence
+					);
+					if (context) {
+						currentUserMsg.content +=
+							`\n\n🔍 ═══ سياق الملفات المذكورة (${matchCount} matches) ═══\n${context}\n═══ نهاية السياق ═══\n`;
+						log(`[Stream] 🔍 File-ref enrichment: ${unique.join(', ')} → ${matchCount} results`);
+					}
+				}
+			}
+
+			// ── 7. Codebase keyword search ────────────────────────
+			if (resolvedWorkspacePath && codebaseIntelligence?.getStatus().isReady
+				&& shouldSearchCodebase(intentResult.intent, message)) {
+				const keywords = extractSearchTerms(message);
+				if (keywords.length) {
+					const { context, matchCount } = await enrichWithCodebaseSearch(
+						null, keywords, codebaseIntelligence
+					);
+					if (context) {
+						currentUserMsg.content +=
+							`\n\n🔍 ═══ نتائج البحث في الكودبيس (${matchCount} matches) ═══\n${context}\n═══ نهاية نتائج البحث ═══\n`;
+						log(`[Stream] 🔍 Keyword enrichment: [${keywords.join(', ')}] → ${matchCount} results`);
+					}
+				}
+			}
+
+			// ── 8. Agent loop (Gemini native tools OR XML TagParser ReAct) ──
+			const messagesContext = [...history, currentUserMsg];
+			let fullResponseAll = '';
+			let fullThinkingAll = '';
+			let streamFileOps = 0;
+
+			const chatMode = mode || 'planning';
+			// OPENAI_MODEL_ID is live — agent.model strings are stale copies from boot
+			const resolvedModel = OPENAI_MODEL_ID || MODELS.FALLBACK || MODELS.CHAT;
+
+			let usedNative = false;
+			let hasRunSelfCheck = false;
+			let selfCheckCount = 0;
+			let verifyAttempts = 0;
+
+			// Shared options for both native loops
+			const _nativeOpts = {
+				agentKey: effectiveAgent,
+				messages: messagesContext,
+				toolManager: req.app.locals.toolManager || defaultToolManager,
+				context: {
+					sse,
+					workspacePath: resolvedWorkspacePath,
+					nativeApply: useNativeApply,
+					agentId: effectiveAgent,
+					agentName: AGENTS[effectiveAgent]?.name || effectiveAgent,
+					sid,
+					pendingTerminalCommands
+				},
+				options: {
+					intent: intentResult.intent,
+					projectFiles: projectFiles || [],
+					resolvedWorkspacePath: resolvedWorkspacePath || null,
+					mode: chatMode,
+					deepSearch: !!deepSearch,
+					sessionId: sid,
+					model: resolvedModel,
+					originalMessage: message
+				}
+			};
+
+			if (isGeminiModel(resolvedModel)) {
+				// ── Path A: Gemini native (Google Gemini API direct) ──────────
+				try {
+					log(`[Stream] 🔷 Gemini native | model=${resolvedModel}`);
+					const r = await runGeminiNativeToolLoop(_nativeOpts);
+					fullResponseAll = r.text || '';
+					streamFileOps = r.fileOpsEmitted || 0;
+					usedNative = true;
+					log(`[Stream] ✅ Gemini native done | fileOps=${streamFileOps} | iter=${r.iterations}`);
+				} catch (err) {
+					log(`[Stream] ⚠️ Gemini native failed (${err.message}) — falling back to XML ReAct`);
+				}
+			} else if (supportsNativeFunctionCalling(resolvedModel)) {
+				// ── Path B: Universal OpenAI-format native (GPT-5, Claude, Kimi…) ──
+				try {
+					log(`[Stream] 🟢 Universal native | model=${resolvedModel}`);
+					const r = await runNativeToolLoop(_nativeOpts);
+					fullResponseAll = r.text || '';
+					streamFileOps = r.fileOpsEmitted || 0;
+					usedNative = true;
+					log(`[Stream] ✅ Universal native done | fileOps=${streamFileOps} | iter=${r.iterations}`);
+				} catch (err) {
+					log(`[Stream] ⚠️ Universal native failed (${err.message}) — falling back to XML`);
+				}
+			}
+
+			if (!usedNative) for (let iter = 0; iter < MAX_REACT_ITERATIONS; iter++) {
+				const cmdOutputs = [];
+
+				// Check for and auto-execute leaked tool calls in messagesContext
+				await handleLeakedToolCalls(
+					messagesContext,
+					req.app.locals.toolManager || defaultToolManager,
+					sse,
+					pendingTerminalCommands,
+					sid,
+					resolvedWorkspacePath,
+					useNativeApply,
+					effectiveAgent,
+					AGENTS[effectiveAgent]?.name || effectiveAgent
+				);
+
+				const parser = new TagParser({
+					sse,
+					agentId: effectiveAgent,
+					agentName: AGENTS[effectiveAgent]?.name || effectiveAgent,
+					workspacePath: resolvedWorkspacePath,
+					nativeApply: useNativeApply,
+					toolManager: req.app.locals.toolManager || defaultToolManager,
+					pendingTerminalCommands,
+					sid,
+					onCmdOutput: (entry) => cmdOutputs.push(entry),
+					messages: messagesContext
+				});
+
+				let streamResult = await chatAgentStream(
+					effectiveAgent,
+					messagesContext,
+					{
+						sessionId: sid,
+						intent: intentResult.intent,
+						projectFiles: projectFiles || [],
+						visionData,
+						onEvent: sse.send,
+						deepSearch: !!deepSearch,
+						resolvedWorkspacePath: resolvedWorkspacePath || null,
+						mode: chatMode,
+						enableNativeTools: false,
+						originalMessage: message
+					},
+					async (chunk) => { await parser.feed(chunk); }
+				);
+
+				await parser.flush();
+
+				// Auto-continuity hook: check for unclosed TagParser buffers/tags
+				while (parser._inTool || parser._inCmd || parser._inFile || parser._inEdit || parser._tagBuf) {
+					log(`[Stream] 🔄 Auto-continuity triggered. Unclosed tag/buffer detected in TagParser.`);
+
+					messagesContext.push({ role: 'assistant', content: streamResult.text || '' });
+					messagesContext.push({ role: 'user', content: 'continue' });
+
+					const nextStreamResult = await chatAgentStream(
+						effectiveAgent,
+						messagesContext,
+						{
+							sessionId: sid,
+							intent: intentResult.intent,
+							projectFiles: projectFiles || [],
+							visionData,
+							onEvent: sse.send,
+							deepSearch: !!deepSearch,
+							resolvedWorkspacePath: resolvedWorkspacePath || null,
+							mode: chatMode,
+							enableNativeTools: false,
+							originalMessage: message
+						},
+						async (chunk) => { await parser.feed(chunk); }
+					);
+
+					await parser.flush();
+
+					streamResult.text = (streamResult.text || '') + (nextStreamResult.text || '');
+					streamResult.thinking = (streamResult.thinking || '') + (nextStreamResult.thinking || '');
+
+					// Clean up the temporary continue context
+					messagesContext.pop(); // Pop 'continue' user message
+					messagesContext.pop(); // Pop intermediate assistant message
+				}
+
+				streamFileOps += parser.fileOpsEmitted;
+
+				const fullResponse = streamResult.text || '';
+				const fullThinking = streamResult.thinking || '';
+				fullResponseAll += (iter > 0 ? '\n\n' : '') + fullResponse;
+				fullThinkingAll += (iter > 0 ? '\n\n' : '') + fullThinking;
+
+				// ── Markdown bash fallback ───────────────────────
+				if (cmdOutputs.length === 0) {
+					const bashRe = /```(?:bash|sh)\n([\s\S]*?)\n```/gi;
+					let m;
+					while ((m = bashRe.exec(fullResponse)) !== null) {
+						const cmd = m[1].trim();
+						if (cmd && !cmd.includes('\n')) { // single-line only
+							if (isCommandSafe(cmd)) {
+								log(`[Stream] 💻 Bash fallback: ${cmd}`);
+								const { output, success } = await execSafeCommand(cmd, resolvedWorkspacePath || process.cwd());
+								cmdOutputs.push({ command: cmd, output, success });
+								sse.send({ type: EVT.CMD_OUTPUT, command: cmd, output, success });
+								sse.chunk(`\n> 💻 **(Auto-fallback)** \`${cmd}\`\n`);
+							} else {
+								const cmdId = `cmd_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+								pendingTerminalCommands.set(cmdId, { command: cmd, cwd: resolvedWorkspacePath || process.cwd(), sessionId: sid });
+								sse.send({ type: EVT.TERMINAL_REQUEST, command: cmd, cmdId });
+							}
+						}
+					}
+				}
+
+				// ── Auto-search/Verification fallback ──────────────────────────
+				const textOnly = fullResponse.replace(/<[^>]+>/g, '').trim();
+				const isAskingQuestion = textOnly.length > 50 && /[?؟]|قولي|ما رأيك|هل تريد/.test(textOnly);
+
+			if (cmdOutputs.length === 0) {
+				if (isAskingQuestion) {
+					log('[ReAct] 🛑 Agent is asking a question — breaking loop early');
+					break;
+				}
+
+				// Chat-only intent → لا داعي للـ self-check أو verification
+				if (intentResult.intent === 'chat') {
+					log('[ReAct] 💬 Chat intent — skipping self-check/verify loop');
+					break;
+				}
+
+				// MAX_SELF_CHECKS=1 - يوقف الـ loop اللانهائي بعد self-check واحد
+					if (selfCheckCount < MAX_SELF_CHECKS) {
+						hasRunSelfCheck = true;
+							selfCheckCount++;
+						messagesContext.push({
+							role: 'user',
+							content: `Before you mark this task as complete, perform a skeptical self-check:
+1. Did I actually test this or assume it works?
+2. Did I read the actual file or rely on stale memory?
+3. Are there edge cases I ignored?
+Answer these questions honestly and run any necessary tools to verify your assumptions.`
+						});
+						log('[ReAct] 🔍 Injected skeptical self-check prompt');
+						continue;
+					}
+
+					// MAX_VERIFY_ATTEMPTS - يوقف الـ loop لو تجاوز الحد ويخبر المستخدم
+					if (verifyAttempts >= MAX_VERIFY_ATTEMPTS) {
+						log('[ReAct] STOP: Max verify attempts reached - stopping loop');
+						sse.chunk('\n\n⚠️ تعذر التحقق بعد عدة محاولات. يرجى المراجعة يدوياً.\n');
+						break;
+					}
+					verifyAttempts++;
+					log('[ReAct] 🧪 Running task verification check');
+					const verifyResult = await verifyTaskCompletion(messagesContext, { sid, resolvedWorkspacePath });
+					if (!verifyResult.verified) {
+						log(`[ReAct] ❌ Task verification failed: ${verifyResult.reason}`);
+						messagesContext.push({
+							role: 'user',
+							content: `❌ Verification failed: ${verifyResult.reason}. Please run verification commands (e.g. ${verifyResult.suggestedVerificationCommand || 'npm run build'}) or fix the code before completing.`
+						});
+						continue;
+					}
+
+					// Verification passed! Emit task_complete
+					sse.send({
+						type: 'task_complete',
+						agentId: effectiveAgent,
+						agentName: AGENTS[effectiveAgent]?.name || effectiveAgent,
+						status: 'success'
+					});
+
+					const shouldContinue = await tryAutoSearchFallback({
+						fullResponse, message, cmdOutputs, resolvedWorkspacePath,
+						codebaseIntelligence, messagesContext, sse,
+						agentId: effectiveAgent,
+						agentName: AGENTS[effectiveAgent]?.name || effectiveAgent,
+						reactIteration: iter
+					});
+					if (shouldContinue) continue;
+					break; // nothing left to do
+				}
+
+				// ── Feed results back for next iteration ──────────
+				messagesContext.push({ role: 'assistant', content: fullResponse || 'جاري التنفيذ...' });
+
+				// Separate web_search results from other tool outputs for special handling
+				const webSearchOutputs = cmdOutputs.filter(r => r.command?.includes('web_search'));
+				const otherOutputs = cmdOutputs.filter(r => !r.command?.includes('web_search'));
+
+				let followUp = '✅ تم تنفيذ الأوامر. إليك النتائج:\n\n';
+
+				// Web search results: instruct LLM to summarize in Arabic, NOT reproduce verbatim
+				if (webSearchOutputs.length > 0) {
+					followUp += `🌐 **نتائج البحث على الإنترنت** (للاستخدام كمرجع فقط - لا تنسخها حرفياً):\n\n`;
+					for (const r of webSearchOutputs) {
+						followUp += `${r.output}\n\n`;
+					}
+					followUp += `\n⚠️ **تعليمات مهمة جداً:**\n`;
+					followUp += `- لا تنسخ النتائج أعلاه كما هي\n`;
+					followUp += `- لخّص المعلومات المفيدة **بالعربية** بأسلوبك الخاص\n`;
+					followUp += `- اذكر المصادر المهمة فقط كروابط مختصرة\n`;
+					followUp += `- ركّز على الإجابة الفعلية لسؤال المستخدم\n\n`;
+				}
+
+				// Other tool outputs (terminal, file ops, etc.)
+				for (const r of otherOutputs) {
+					followUp += `${r.success ? '✅' : '❌'} \`${r.command}\`:\n\`\`\`\n${r.output}\n\`\`\`\n\n`;
+				}
+
+				followUp += '\nقدم إجابتك النهائية بالعربية، ولا تستمر في استخدام الأدوات إلا إذا كان هناك خطأ يستدعي الإصلاح.';
+				messagesContext.push({ role: 'user', content: followUp });
+			}
+
+			// ── 8b. Markdown code-block fallback (model dumped ```html in chat) ──
+			if (streamFileOps === 0 && fullResponseAll) {
+				if (/```(?:html|css|javascript|js|tsx?|jsx)/i.test(fullResponseAll)) {
+					log('[Stream] WARN: Model used markdown code blocks instead of <file>/write_to_file tools');
+				}
+				const { created } = await tryMarkdownFileFallback(fullResponseAll, {
+					sendSSE: sse.send,
+					resolvedWorkspacePath,
+					agentId: effectiveAgent,
+					agentName: AGENTS[effectiveAgent]?.name || effectiveAgent,
+					nativeApply: useNativeApply
+				});
+				if (created > 0) {
+					log(`[Stream] 📄 Markdown fallback created ${created} file intent(s)`);
+					streamFileOps += created;
+				}
+			}
+
+			// ── 9. Persist to database ────────────────────────────
+			try {
+				const dbSave = loadDB();
+				const sess = dbSave.sessions[sid] ??= {
+					id: sid, title: message.slice(0, 30) + '...',
+					chat: { messages: [] }, createdAt: Date.now(), updatedAt: Date.now()
+				};
+
+				const uMsgId = `msg_${Date.now()}_u`;
+				const aMsgId = `msg_${Date.now() + 1}_a`;
+				sess.chat.messages.push(
+					{
+						id: uMsgId, role: 'user', content: message,
+						image: imageData || undefined, timestamp: Date.now()
+					},
+					{
+						id: aMsgId, role: 'assistant', content: fullResponseAll,
+						thinking: fullThinkingAll.trim() || undefined, timestamp: Date.now() + 1
+					}
+				);
+				sess.updatedAt = Date.now();
+				saveDB(dbSave);
+				log(`[Stream] ✅ db.sessions saved: ${sid}`);
+			} catch (e) {
+				console.error('[Stream] ❌ DB save failed:', e);
+			}
+
+
+				// ── 10. Background: knowledge indexing ───────────────
+				setTimeout(async () => {
+					try {
+						const { agentMemory } = await import('../core/agent-memory.js');
+						// 🔒 PHASE FIX — عزل الذاكرة لكل مشروع: نمرّر projectId
+						// عشان الذاكرة الجديدة تتخزن لمشروع الوكيل الحالي فقط.
+						const projectId = resolvedWorkspacePath || sid;
+						await agentMemory.autoSummarize(effectiveAgent, messagesContext, projectId);
+						// استخراج حقائق المشروع للذاكرة الدلالية
+						semanticMemory.extractAndStore(projectId, [
+						{ role: 'user', content: message },
+						{ role: 'assistant', content: fullResponseAll }
+					]);
+
+					const { knowledgeIndex } = await import('../core/knowledge-index.js');
+					const last = [
+						{ role: 'user', content: message },
+						{ role: 'assistant', content: fullResponseAll }
+					];
+					await knowledgeIndex.summarizeConversation(sid, last, { agentId: effectiveAgent });
+
+					const count = await knowledgeIndex.generateMemories(sid, last, effectiveAgent);
+					if (count > 0) log(`[Knowledge] 🧠 ${count} memories generated for ${effectiveAgent}`);
+				} catch (e) {
+					log(`[Knowledge] ⚠️ ${e.message}`);
+				}
+			}, 500);
+
+			// ── 11. Background: smart session title ───────────────
+			setTimeout(async () => {
+				try {
+					const session = chatHistory.getSession(sessionId);
+					if (session?.messages.length <= 2) {
+						const { MODELS } = await import('../config/models.config.js');
+						const title = await chatWithModel(MODELS.FALLBACK, [
+							{ role: 'system', content: 'لخص المحادثة التالية في عنوان قصير (5 كلمات). رد بالعنوان فقط.' },
+							{ role: 'user', content: `المستخدم: ${message}\nالرد: ${fullResponseAll.slice(0, 500)}` }
+						], { timeout: 60_000 });
+
+						if (title?.trim()) {
+							chatHistory.renameSession(sessionId, title.trim());
+							push(sessionId, 'session_updated', { id: sessionId, title: title.trim() });
+						}
+					}
+				} catch (e) {
+					log(`[Stream] ⚠️ Title generation failed: ${e.message}`);
+				}
+			}, 100);
+
+			// ── 12. End stream ────────────────────────────────────
+			_safeStreamEnd();
+			log('[Stream] ✅ Complete');
+
+		} catch (err) {
+			console.error('[Stream] ❌', err);
+			const isRateLimit = /rate.limit|429|quota/i.test(err.message);
+			const isTimeout = /timeout|ECONNRESET|ETIMEDOUT/i.test(err.message);
+			const isServerBusy = /overloaded|503|502/i.test(err.message);
+			sse.send({
+				type: EVT.ERROR,
+				message: err.message,
+				recoverable: true,
+				errorType: isRateLimit ? 'rate_limit' : isTimeout ? 'timeout' : isServerBusy ? 'server_busy' : 'general'
+			});
+		} finally {
+			// ── Phase 45: Stream Guard — ALWAYS send stream_end, even on exception ──
+			_safeStreamEnd();
+			if (!res.writableEnded) {
+				try { res.end(); } catch (e) { log(`[Stream] res.end failed: ${e.message}`); }
+			}
+		}
+	};
+
+	app.get('/api/chat/stream', streamHandler);
+	app.post('/api/chat/stream', streamHandler);
+}

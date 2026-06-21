@@ -1,1 +1,279 @@
-function _0x2db0(_0xa06943,_0x1bdff4){_0xa06943=_0xa06943-0x15a;const _0x538bce=_0x538b();let _0x2db032=_0x538bce[_0xa06943];if(_0x2db0['sceiBn']===undefined){var _0x48ac70=function(_0x15f8a6){const _0x47ede4='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x114675='',_0x2e2aa3='';for(let _0xac574d=0x0,_0x3621de,_0x3ac3eb,_0x3432ef=0x0;_0x3ac3eb=_0x15f8a6['charAt'](_0x3432ef++);~_0x3ac3eb&&(_0x3621de=_0xac574d%0x4?_0x3621de*0x40+_0x3ac3eb:_0x3ac3eb,_0xac574d++%0x4)?_0x114675+=String['fromCharCode'](0xff&_0x3621de>>(-0x2*_0xac574d&0x6)):0x0){_0x3ac3eb=_0x47ede4['indexOf'](_0x3ac3eb);}for(let _0x259d23=0x0,_0x1f000f=_0x114675['length'];_0x259d23<_0x1f000f;_0x259d23++){_0x2e2aa3+='%'+('00'+_0x114675['charCodeAt'](_0x259d23)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x2e2aa3);};_0x2db0['UkLOHR']=_0x48ac70,_0x2db0['pxccqf']={},_0x2db0['sceiBn']=!![];}const _0x20433d=_0x538bce[0x0],_0x4cf883=_0xa06943+_0x20433d,_0x3474a7=_0x2db0['pxccqf'][_0x4cf883];return!_0x3474a7?(_0x2db032=_0x2db0['UkLOHR'](_0x2db032),_0x2db0['pxccqf'][_0x4cf883]=_0x2db032):_0x2db032=_0x3474a7,_0x2db032;}const _0x221b4f=_0x2db0;(function(_0x3fc0bb,_0x4e5900){const _0x112b52=_0x2db0,_0x140bf5=_0x3fc0bb();while(!![]){try{const _0x3ccb0d=parseInt(_0x112b52(0x206))/0x1+parseInt(_0x112b52(0x1db))/0x2*(-parseInt(_0x112b52(0x1f3))/0x3)+-parseInt(_0x112b52(0x208))/0x4*(-parseInt(_0x112b52(0x1d0))/0x5)+parseInt(_0x112b52(0x161))/0x6+-parseInt(_0x112b52(0x18f))/0x7*(-parseInt(_0x112b52(0x1bf))/0x8)+-parseInt(_0x112b52(0x203))/0x9+-parseInt(_0x112b52(0x17e))/0xa;if(_0x3ccb0d===_0x4e5900)break;else _0x140bf5['push'](_0x140bf5['shift']());}catch(_0x4d8990){_0x140bf5['push'](_0x140bf5['shift']());}}}(_0x538b,0xdd312));const _0x126793=_0x1a8d;(function(_0xac574d,_0x3621de){const _0x45ce5d=_0x2db0,_0x3ac3eb=_0x1a8d,_0x3432ef=_0xac574d();while(!![]){try{const _0x259d23=parseInt(_0x3ac3eb(0x26a))/0x1*(-parseInt(_0x3ac3eb(0x1fd))/0x2)+-parseInt(_0x3ac3eb(0x22a))/0x3+-parseInt(_0x3ac3eb(0x24d))/0x4+parseInt(_0x3ac3eb(0x238))/0x5*(parseInt(_0x3ac3eb(0x261))/0x6)+-parseInt(_0x3ac3eb(0x265))/0x7*(-parseInt(_0x3ac3eb(0x1f1))/0x8)+-parseInt(_0x3ac3eb(0x21e))/0x9+parseInt(_0x3ac3eb(0x227))/0xa;if(_0x259d23===_0x3621de)break;else _0x3432ef[_0x45ce5d(0x1fe)](_0x3432ef[_0x45ce5d(0x1a6)]());}catch(_0x1f000f){_0x3432ef['push'](_0x3432ef['shift']());}}}(_0x3e01,0xb1a20));let puppeteer=null;try{puppeteer=await import('puppeteer');}catch(_0x523a39){console[_0x126793(0x23b)](_0x221b4f(0x1f6)+_0x126793(0x25d)+_0x221b4f(0x1eb)+_0x126793(0x201)+_0x126793(0x1f3)+_0x126793(0x248)+_0x221b4f(0x1f0));}function _0x3e01(){const _0x9d81d=_0x221b4f,_0x1d7484=['DMvYAwz5uh'+_0x9d81d(0x1a4),_0x9d81d(0x17c),_0x9d81d(0x162)+_0x9d81d(0x1ad),_0x9d81d(0x17b)+'LUyW',_0x9d81d(0x1fb)+_0x9d81d(0x216),_0x9d81d(0x160)+'vUCW',_0x9d81d(0x1d1),_0x9d81d(0x1d8),_0x9d81d(0x1a5)+_0x9d81d(0x207),_0x9d81d(0x1bd),'C3bSAxq',_0x9d81d(0x1b5)+_0x9d81d(0x1bb),_0x9d81d(0x1b3)+'rIuNjy',_0x9d81d(0x1ca),_0x9d81d(0x1ef),_0x9d81d(0x217)+'aGia',_0x9d81d(0x1de)+'vYCG',_0x9d81d(0x1d7)+'O',_0x9d81d(0x171),_0x9d81d(0x1af),_0x9d81d(0x15f),_0x9d81d(0x185),_0x9d81d(0x178)+'HK',_0x9d81d(0x1e2),_0x9d81d(0x15b)+'5Nia',_0x9d81d(0x1b6)+_0x9d81d(0x1dc),_0x9d81d(0x1c2),_0x9d81d(0x1b7)+_0x9d81d(0x1ee),'BguP',_0x9d81d(0x19c)+'XHyG',_0x9d81d(0x1cf)+'LKBa',_0x9d81d(0x181),_0x9d81d(0x1d6)+_0x9d81d(0x16f),_0x9d81d(0x187),'nJeZmdzZuh'+_0x9d81d(0x21d),_0x9d81d(0x1da),_0x9d81d(0x1a8)+_0x9d81d(0x15e),_0x9d81d(0x18b)+'iGBG',_0x9d81d(0x165)+'XLza',_0x9d81d(0x21b)+_0x9d81d(0x210),'D2LKDgG','zxjPzNKGBM'+_0x9d81d(0x18d),_0x9d81d(0x20c),_0x9d81d(0x1ae)+_0x9d81d(0x1ed),'Aw5KzxGUAh'+_0x9d81d(0x180),_0x9d81d(0x17a),_0x9d81d(0x1fd),'CgfZC2vK',_0x9d81d(0x1f8)+_0x9d81d(0x1e0),_0x9d81d(0x1a7),_0x9d81d(0x190)+_0x9d81d(0x164),_0x9d81d(0x1b8)+_0x9d81d(0x18e),'Aw5JBhvKzx'+'m',_0x9d81d(0x1c4),_0x9d81d(0x1b2),_0x9d81d(0x1a0)+_0x9d81d(0x19a),_0x9d81d(0x1c8),_0x9d81d(0x1b0)+_0x9d81d(0x1c5),'C2LTDwXHDg'+_0x9d81d(0x1cc),_0x9d81d(0x1b1),_0x9d81d(0x1ff)+'aOua',_0x9d81d(0x1ba)+'nJCG',_0x9d81d(0x16b)+'f0Aq',_0x9d81d(0x1ec),_0x9d81d(0x1f4),_0x9d81d(0x1bc),_0x9d81d(0x1e1),_0x9d81d(0x20b)+_0x9d81d(0x1b9),_0x9d81d(0x1c9)+_0x9d81d(0x177),_0x9d81d(0x196),_0x9d81d(0x18a)+'i',_0x9d81d(0x1d2)+'nHBG',_0x9d81d(0x1ae)+_0x9d81d(0x183),_0x9d81d(0x1f5)+_0x9d81d(0x1c6),_0x9d81d(0x1e8)+_0x9d81d(0x1f7),_0x9d81d(0x16d)+'8','mtuZndu1od'+_0x9d81d(0x1ce),_0x9d81d(0x1e4)+_0x9d81d(0x15d),_0x9d81d(0x20f),_0x9d81d(0x1c0)+_0x9d81d(0x1fa),_0x9d81d(0x21a),'BgvUz3rO',_0x9d81d(0x194),_0x9d81d(0x1e7)+'b0yq',_0x9d81d(0x1ac),_0x9d81d(0x200),_0x9d81d(0x1e3)+_0x9d81d(0x192),_0x9d81d(0x179),_0x9d81d(0x1dd)+'fPDa',_0x9d81d(0x213)+'11Ba',_0x9d81d(0x197),_0x9d81d(0x173)+_0x9d81d(0x1a1),_0x9d81d(0x193),'mZeWuMjfwg'+'PY',_0x9d81d(0x15a),'cIaGicaGic'+'aGia',_0x9d81d(0x176),_0x9d81d(0x19f),_0x9d81d(0x219)+_0x9d81d(0x163),_0x9d81d(0x1d5),'AMvJDa',_0x9d81d(0x218)+_0x9d81d(0x201),'DgLTzq',_0x9d81d(0x1e9)+'u',_0x9d81d(0x16a)+'IXinMf2kRy'+'PW','DhLWzq',_0x9d81d(0x20e),_0x9d81d(0x1ab),_0x9d81d(0x167)+_0x9d81d(0x1e6),_0x9d81d(0x15c)+_0x9d81d(0x19e),_0x9d81d(0x175),_0x9d81d(0x17f),_0x9d81d(0x191)+_0x9d81d(0x204),'icaGicaGnc'+_0x9d81d(0x17d),_0x9d81d(0x184)+_0x9d81d(0x1f2),_0x9d81d(0x1f1),_0x9d81d(0x209)+'nWBW',_0x9d81d(0x18c)+'a',_0x9d81d(0x1c3)+_0x9d81d(0x1f9),_0x9d81d(0x20d),_0x9d81d(0x162)+_0x9d81d(0x170),_0x9d81d(0x212)+'aGia',_0x9d81d(0x172)+_0x9d81d(0x1a9),'Bg9HzfrPBw'+'u',_0x9d81d(0x1c7)+'aGia',_0x9d81d(0x166)+'vK'];return _0x3e01=function(){return _0x1d7484;},_0x3e01();}function _0x1a8d(_0x3c9117,_0x554617){const _0x49dead=_0x221b4f;_0x3c9117=_0x3c9117-0x1f1;const _0x58356f=_0x3e01();let _0x546b05=_0x58356f[_0x3c9117];if(_0x1a8d[_0x49dead(0x202)]===undefined){var _0xcfda2d=function(_0x23e208){const _0x565fb5=_0x49dead,_0xbaf37f=_0x565fb5(0x1cb)+'klmnopqrst'+_0x565fb5(0x1fc)+_0x565fb5(0x215)+_0x565fb5(0x1c1)+'YZ01234567'+'89+/=';let _0x28f938='',_0x102adc='';for(let _0xd9c4d2=0x0,_0x36ae32,_0x57e063,_0x247647=0x0;_0x57e063=_0x23e208['charAt'](_0x247647++);~_0x57e063&&(_0x36ae32=_0xd9c4d2%0x4?_0x36ae32*0x40+_0x57e063:_0x57e063,_0xd9c4d2++%0x4)?_0x28f938+=String['fromCharCo'+'de'](0xff&_0x36ae32>>(-0x2*_0xd9c4d2&0x6)):0x0){_0x57e063=_0xbaf37f[_0x565fb5(0x188)](_0x57e063);}for(let _0x13511e=0x0,_0x62cf55=_0x28f938[_0x565fb5(0x169)];_0x13511e<_0x62cf55;_0x13511e++){_0x102adc+='%'+('00'+_0x28f938[_0x565fb5(0x211)](_0x13511e)['toString'](0x10))[_0x565fb5(0x1e5)](-0x2);}return decodeURIComponent(_0x102adc);};_0x1a8d[_0x49dead(0x186)]=_0xcfda2d,_0x1a8d[_0x49dead(0x1be)]={},_0x1a8d['hLTPQw']=!![];}const _0x27bc5b=_0x58356f[0x0],_0x1c8510=_0x3c9117+_0x27bc5b,_0x3c66ba=_0x1a8d[_0x49dead(0x1be)][_0x1c8510];return!_0x3c66ba?(_0x546b05=_0x1a8d[_0x49dead(0x186)](_0x546b05),_0x1a8d[_0x49dead(0x1be)][_0x1c8510]=_0x546b05):_0x546b05=_0x3c66ba,_0x546b05;}import _0x114675 from'fs';import _0x2e2aa3 from'path';import{fileURLToPath}from'url';const __filename=fileURLToPath(import.meta.url),__dirname=_0x2e2aa3[_0x126793(0x1fe)](__filename);class BrowserAgent{constructor(){const _0x1b0a15=_0x221b4f,_0x385e28=_0x126793;this[_0x385e28(0x220)]=null,this[_0x1b0a15(0x16c)+'on']=!puppeteer,this['screenshot'+_0x385e28(0x249)]=_0x2e2aa3[_0x385e28(0x1f5)](__dirname,_0x385e28(0x202)+_0x1b0a15(0x1cd)+'ts'),this[_0x385e28(0x24b)]=[],!_0x114675['existsSync'](this[_0x385e28(0x224)+_0x385e28(0x249)])&&_0x114675[_0x1b0a15(0x182)](this[_0x385e28(0x224)+_0x385e28(0x249)],{'recursive':!![]});}async[_0x126793(0x267)](_0x33a005,_0x54dd0b,_0x39798b){const _0x104c07=_0x221b4f,_0x1f613e=_0x126793;console[_0x104c07(0x19d)](_0x1f613e(0x212)+_0x1f613e(0x253)+_0x1f613e(0x228)+':\x20'+_0x33a005);if(this[_0x1f613e(0x219)+'on'])return this[_0x1f613e(0x215)+'sk'](_0x33a005,_0x54dd0b,_0x39798b);try{this[_0x1f613e(0x220)]=await puppeteer[_0x1f613e(0x213)][_0x1f613e(0x245)]({'headless':_0x1f613e(0x260),'args':[_0x1f613e(0x1f4)+'ox',_0x1f613e(0x23d)+_0x1f613e(0x222)+_0x1f613e(0x21b)]});const _0x168692=await this[_0x1f613e(0x220)][_0x1f613e(0x26e)](),_0x5a7703=await this[_0x1f613e(0x223)+'k'](_0x168692,_0x54dd0b,_0x39798b);return await this[_0x104c07(0x214)][_0x104c07(0x168)](),this[_0x1f613e(0x220)]=null,_0x5a7703;}catch(_0x1b958d){return console[_0x104c07(0x1df)](_0x104c07(0x1f6)+_0x1f613e(0x20b)+_0x1f613e(0x205),_0x1b958d[_0x1f613e(0x24e)]),this[_0x104c07(0x214)]&&(await this['browser'][_0x1f613e(0x26b)](),this[_0x1f613e(0x220)]=null),{'success':![],'error':_0x1b958d[_0x1f613e(0x24e)],'taskName':_0x33a005};}}async[_0x126793(0x223)+'k'](_0x31948d,_0x213977,_0x5e10c5){const _0x5c6679=_0x221b4f,_0x108651=_0x126793,_0x2a39a2={'success':!![],'screenshots':[],'consoleErrors':[],'loadTime':0x0,'elements':{}};_0x31948d['on'](_0x5c6679(0x21c),_0x4e49ab=>{const _0x5a6a00=_0x5c6679,_0x4deb4b=_0x1a8d;_0x4e49ab[_0x4deb4b(0x244)]()===_0x4deb4b(0x246)&&_0x2a39a2[_0x4deb4b(0x269)+_0x4deb4b(0x237)][_0x5a6a00(0x1fe)](_0x4e49ab[_0x4deb4b(0x21d)]());});const _0x3c1d32=this[_0x5c6679(0x21f)+_0x108651(0x210)](_0x213977);for(const _0x4bcd53 of _0x3c1d32){try{await this[_0x5c6679(0x19b)+'p'](_0x31948d,_0x4bcd53,_0x2a39a2,_0x5e10c5);}catch(_0x5ee680){console[_0x5c6679(0x1df)](_0x108651(0x212)+_0x108651(0x251)+_0x108651(0x250)+_0x4bcd53[_0x108651(0x21c)],_0x5ee680[_0x108651(0x24e)]),_0x2a39a2[_0x108651(0x23c)]=![];}}return _0x2a39a2;}[_0x126793(0x255)+_0x221b4f(0x1a2)](_0x284745){const _0x3727ef=_0x221b4f,_0x2c1bdd=_0x126793,_0x5cd77f=[],_0x2ab601=_0x284745[_0x2c1bdd(0x263)]('\x0a')[_0x2c1bdd(0x1f2)](_0x3a7e9c=>_0x3a7e9c[_0x3727ef(0x1d9)]());for(const _0x1954de of _0x2ab601){const _0x1c3e5f=_0x1954de[_0x2c1bdd(0x21f)+'e']()[_0x2c1bdd(0x266)]();if(_0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x242))||_0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x262))||_0x1c3e5f[_0x2c1bdd(0x20f)](_0x3727ef(0x198))){const _0x41f189=_0x1954de[_0x2c1bdd(0x208)](/(?:file:\/\/|https?:\/\/)[^\s]+/);_0x41f189&&_0x5cd77f['push']({'action':_0x3727ef(0x220),'url':_0x41f189[0x0]});}else{if(_0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x20c))){const _0x29335e=_0x1954de[_0x2c1bdd(0x208)](/(\d+)\s*(ms|sec|second)/i),_0x4ee3d7=_0x29335e?parseInt(_0x29335e[0x1])*(_0x29335e[0x2][_0x3727ef(0x1d3)](_0x2c1bdd(0x26c))?0x3e8:0x1):0x3e8;_0x5cd77f[_0x2c1bdd(0x229)]({'action':_0x2c1bdd(0x20c),'time':_0x4ee3d7});}else{if(_0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x224))||_0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x218)+_0x2c1bdd(0x209)))_0x5cd77f[_0x3727ef(0x1fe)]({'action':_0x3727ef(0x1a3)});else{if(_0x1c3e5f['includes'](_0x3727ef(0x16e))){const _0x2c8a91=_0x1954de[_0x2c1bdd(0x208)](/'([^']+)'|"([^"]+)"/);_0x2c8a91&&_0x5cd77f[_0x2c1bdd(0x229)]({'action':_0x3727ef(0x16e),'selector':_0x2c8a91[0x1]||_0x2c8a91[0x2]});}else{if(_0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x22d))&&_0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x230)))_0x5cd77f[_0x2c1bdd(0x229)]({'action':_0x3727ef(0x21e)+_0x2c1bdd(0x25a)});else _0x1c3e5f[_0x2c1bdd(0x20f)](_0x2c1bdd(0x211))&&_0x1c3e5f[_0x2c1bdd(0x20f)](_0x3727ef(0x189))&&_0x5cd77f[_0x3727ef(0x1fe)]({'action':_0x2c1bdd(0x247)+_0x2c1bdd(0x22b)});}}}}}return _0x5cd77f;}async[_0x126793(0x206)+'p'](_0x4da189,_0x480564,_0x84c51b,_0x4f2ba8){const _0x530be6=_0x221b4f,_0x3dbdc5=_0x126793;switch(_0x480564[_0x3dbdc5(0x21c)]){case _0x3dbdc5(0x242):const _0x1244fc=Date[_0x3dbdc5(0x1fa)]();await _0x4da189[_0x3dbdc5(0x252)](_0x480564[_0x3dbdc5(0x21a)],{'waitUntil':_0x3dbdc5(0x1f9)+'e0','timeout':0x7530}),_0x84c51b[_0x3dbdc5(0x256)]=Date[_0x3dbdc5(0x1fa)]()-_0x1244fc;break;case _0x3dbdc5(0x20c):await new Promise(_0x5240e2=>setTimeout(_0x5240e2,_0x480564[_0x3dbdc5(0x241)]));break;case _0x530be6(0x1a3):const _0x17dd67=_0x2e2aa3[_0x3dbdc5(0x1f5)](this[_0x3dbdc5(0x224)+_0x3dbdc5(0x249)],_0x4f2ba8+'_'+Date[_0x3dbdc5(0x1fa)]()+_0x3dbdc5(0x24a));await _0x4da189[_0x530be6(0x1a3)]({'path':_0x17dd67,'fullPage':!![]}),_0x84c51b[_0x530be6(0x1a3)+'s'][_0x530be6(0x1fe)](_0x17dd67);break;case _0x3dbdc5(0x22f):await _0x4da189[_0x3dbdc5(0x22f)](_0x480564[_0x3dbdc5(0x221)]);break;case _0x3dbdc5(0x225)+_0x3dbdc5(0x25a):_0x84c51b[_0x530be6(0x205)+'orsVerifie'+'d']=!![];break;case _0x3dbdc5(0x247)+_0x530be6(0x199):const _0xd261a6=[{'width':0x780,'height':0x438,'name':_0x3dbdc5(0x23e)},{'width':0x300,'height':0x400,'name':_0x3dbdc5(0x216)},{'width':0x177,'height':0x29b,'name':_0x3dbdc5(0x232)}];for(const _0x1a02bb of _0xd261a6){await _0x4da189[_0x3dbdc5(0x236)+'t']({'width':_0x1a02bb[_0x3dbdc5(0x203)],'height':_0x1a02bb[_0x3dbdc5(0x239)]});const _0x27179c=_0x2e2aa3[_0x3dbdc5(0x1f5)](this[_0x3dbdc5(0x224)+_0x3dbdc5(0x249)],_0x4f2ba8+'_'+_0x1a02bb[_0x3dbdc5(0x25f)]+_0x3dbdc5(0x24a));await _0x4da189[_0x3dbdc5(0x224)]({'path':_0x27179c,'fullPage':!![]}),_0x84c51b[_0x3dbdc5(0x224)+'s'][_0x3dbdc5(0x229)](_0x27179c);}break;}}['simulateTa'+'sk'](_0x1b21e8,_0x34c6f2,_0x272086){const _0x20d34c=_0x221b4f,_0xea19f1=_0x126793;return console[_0x20d34c(0x19d)]('[BrowserAg'+_0xea19f1(0x25b)+_0xea19f1(0x22e)+_0x20d34c(0x1b4)+_0x1b21e8),{'success':!![],'simulated':!![],'message':_0xea19f1(0x234)+'ated\x20succe'+_0xea19f1(0x217)+_0xea19f1(0x200)+_0xea19f1(0x1f8)+_0xea19f1(0x1f7),'taskName':_0x1b21e8,'task':_0x34c6f2,'timestamp':Date[_0xea19f1(0x1fa)]()};}async[_0x126793(0x259)+_0x126793(0x26d)](_0x598126){const _0x1f9f2e=_0x221b4f,_0x47e518=_0x126793,_0x1834b=_0x2e2aa3[_0x1f9f2e(0x1d4)](_0x598126,_0x47e518(0x207));if(!_0x114675[_0x47e518(0x25c)](_0x1834b))return{'success':![],'error':_0x47e518(0x207)+_0x47e518(0x231)};return await this[_0x47e518(0x267)](_0x47e518(0x264)+_0x47e518(0x23f),_0x47e518(0x23a)+_0x47e518(0x240)+_0x47e518(0x1fb)+_0x47e518(0x1fc)+_0x1834b+(_0x47e518(0x23a)+_0x47e518(0x233)+_0x47e518(0x1f6)+_0x47e518(0x23a)+_0x47e518(0x20d)+_0x47e518(0x25e)+_0x47e518(0x254)+_0x47e518(0x24c)+_0x47e518(0x204)+_0x47e518(0x20e)+_0x47e518(0x268)+_0x1f9f2e(0x1aa)+_0x47e518(0x24f)+_0x47e518(0x1ff)+_0x47e518(0x257)+_0x1f9f2e(0x20a)),_0x47e518(0x226)+Date[_0x47e518(0x1fa)]());}[_0x126793(0x214)](_0x3cb999){const _0x519bd7=_0x221b4f,_0x530966=_0x126793;if(_0x3cb999[_0x530966(0x258)])return{'status':_0x530966(0x258),'message':_0x519bd7(0x195)+_0x519bd7(0x1ea)+_0x530966(0x243)+'ح)','timestamp':new Date()['toISOStrin'+'g']()};return{'status':_0x3cb999[_0x530966(0x23c)]?_0x530966(0x20a):_0x530966(0x235),'loadTime':_0x3cb999[_0x530966(0x256)]+'ms','screenshots':_0x3cb999[_0x530966(0x224)+'s'][_0x530966(0x22c)],'consoleErrors':_0x3cb999['consoleErr'+_0x530966(0x237)][_0x519bd7(0x169)],'issues':_0x3cb999[_0x519bd7(0x205)+_0x519bd7(0x174)]};}}export const browserAgent=new BrowserAgent();function _0x538b(){const _0x59bf65=['AwnHr21jneD2mG','Eti5vumYovn6Dq','zxjYB3i','v0DYEgPz','rgD2nerH','EK1mu0rNDLK','AwC1vKrJyK1cmW','q05Yuejnq0DezW','C2XPy2u','DLPdyq','rhDyserNtfv6wq','re12wuf3EJv4mG','qK1MmKf3reHezW','2kKGkfb1ChbLDgu','Cgv0zwvYig5VDa','rhHQuW','BJb6Cq','nuTdvW','qZnIseqYna','Aw9Uie1VzguU','qND2wKmYzK56Cq','EMX0turY','mZC4sgzXELDc','EMDQvKvH','qZjUwxP3DLvdmG','w0jYB3DZzxjbzW','BLzcrW','ENC1mhHZzeLoEq','DLDPyq','BMP6muX5Dhe','ENC1mhHZzeLnuq','Dxz3EhL6qujdra','END2vumYsfzeyq','ChvZAa','qZnUtur3wfnfCW','Eti5vumYovn6Cq','zJjbCq','AeXuuff3','odeWmJi2ohnYDLbRsG','nu5dvW','y29UC29SzuvYCG','mtq1mty0n05Mu2LnsG','CKfZzMe','neneD09qBq','qwD2sKfzyLL6Ea','icaGica','BxrPwg1Kq1LUza','qJnPnG','EJi5mejx','qMDMmujnBK8','q2H2wKfH','DJbdvW','y2HHCKnVzgvbDa','qwC5mgnjyuDPyW','DMDMwKfzyLPbDW','yNjVD3nLCG','ruzhseLks0XntG','zfzvAtHhDwH2vW','qJnQwMnjyuDPyW','AwnHr21ZneD0tq','BhmXs0f4BKH5tq','qJi1wKf4EKW','BeK0vKiZDJbdAa','y29UC29Szq','ue9dDMe','DMvYAwz5x2nVBG','CgfYC2vuyxnRuW','BMf2AwDHDgu','qwD2uhOYsda','BeLIC0r3nvvbDW','qxC0r3uYtfreDW','zLPbvW','DLPbCq','ENDUma','AwDLr0mYBLL6DW','mZm1ntm0ng9MsgLutq','ENC1mhHZzfDona','weXSCq','zLj6Cq','AwDmvumZCKHczW','qZjmver3weHezW','EtjithKYvezdtq','y2XVC2u','BgvUz3rO','ENHPrZjSuNPjva','qxHUDef3mtfczW','AxntAw11Bgf0Aq','q2HQvKfnDKPezG','y2XPy2S','yK1bCq','wxfPzM4WExe','EtjyvKmYDq','q2DMwumYDNv5Ea','qZj2mhznteXemW','B3jZ','qZbYuenh','rdjMwujh','BKHdvW','BKPPmer1ELnbta','qNC5suf3weW','qNDMmhKYrW','ENHiuemZCLP1mW','qZi5u3PX','neD2rW','mtiYoduZmdbcrfnwreC','Be5IvxPx','CLrcyq','qK05mW','BwTKAxjtEw5J','CKHdvW','BNrTv25Kr1D2Dq','qK12m3vNzK56Cq','q1DrAefq','qMD1nMXzoa','Aw5KzxHpzG','CMvZCg9UC2L2zq','qZj2u3P3BJbcmW','rhHIv3P4CKX6Ea','EK1MuejNDKTVsq','oeD5vW','DLLdrW','mJfAr2rxzuS','AwnHr21zneD2zW','q012sKiZAKTbDW','DLv6yq','qJnQwG','re12wuf3EJu','2kRzHsdyP9Me2yxyRDIN2ypyPW','Eu5QvKqZBKXdrW','EK1MuejNDKS','B3bLBG','B25ZAxzL','AMj6vW','zxHLy3v0zvn0zq','qJnXr3L4EKHbDW','Bg9N','weHeyq','qZn2sNKYDLPdvW','DZbQwuiZrfP6Ea','yLzdrW','DgvWCW','C2nYzwvUC2HVDa','ALzbrW','BLPhnw5AsfjYzG','C2HPzNq','rdjMuerH','qK5UuernDuD6zW','BLj1vW','icaGicaGns4GqW','ENHQwuiZAq','EtjyuhKYuW','nLrPzM5qqNe','ENHithKZDJb6DG','qZj2sG','EJj2mhuZDLrcDW','rgDMsujNDJa','EtjithKYuW','BxrLmw1ABvLcAa','C2S6ia','DK12wuf3EJvPzG','BhmXvujzmvP5DW','AwrPr0mYDKPcmG','qJi1wKiYweXPzW','zNf2m2PAqxHP','rgDMuNPZyKHPAa','yLLcvW','ExDUmef3ovu','EJi4r0rNoa','txbYC0jH','mZa5nJa1nKnJrMrQzq','BxrXmg1KAtrVzq','t1bruLnuvvzxwa','qu05uejh','ENC1mhHZyNrezW','rgD2v0nx','zLLfCq','sfzeyq','EJi0A2LJyuDPyW','EMD2txL4DLneyq','rgC5BuiZreXdsW','rgHQuejX','ywjJzgvMz2HPAG','DNv5Cq','l3nJCMvLBNnOBW','yNb0z1HXD3Dx','qK12meqYovLbmG','ndq1ntG5mfDNvK9Yyq','qK1MvhPX','qZj2mer3teTSEa','Aw5JBhvKzxm','AM9PBG','EMD2wKeZCLzdyq','EJjMmhPZyJbcwq','BvPMAhuZAKf6sW','qK12mW','DhjPBq','EMDmwujnzLr6Cq','mtyZmJjlwfHwtu8','nuT5rW'];_0x538b=function(){return _0x59bf65;};return _0x538b();}export{BrowserAgent};
+/**
+ * 🌐 Browser Sub-Agent - وكيل التحقق من الواجهات
+ * 
+ * يستخدم Puppeteer لفتح المتصفح والتحقق من صحة المشاريع المُنشأة.
+ * يأخذ Screenshots ويفحص Console Errors ويتحقق من الـ Responsive Design.
+ */
+
+// ملاحظة: يجب تثبيت puppeteer: npm install puppeteer
+// إذا لم يكن مثبتاً، سيعمل في وضع "Simulation Mode"
+
+let puppeteer = null;
+
+// محاولة استيراد puppeteer
+try {
+    puppeteer = await import('puppeteer');
+} catch (e) {
+    console.warn('[BrowserAgent] ⚠️ Puppeteer not installed. Running in Simulation Mode.');
+}
+
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// ═══════════════════════════════════════════════════════════════════
+// 🌐 BROWSER AGENT
+// ═══════════════════════════════════════════════════════════════════
+
+class BrowserAgent {
+    constructor() {
+        this.browser = null;
+        this.isSimulation = !puppeteer;
+        this.screenshotsDir = path.join(__dirname, '../outputs/screenshots');
+        this.recordings = [];
+
+        // التأكد من وجود مجلد Screenshots
+        if (!fs.existsSync(this.screenshotsDir)) {
+            fs.mkdirSync(this.screenshotsDir, { recursive: true });
+        }
+    }
+
+    /**
+     * 🚀 تنفيذ مهمة في المتصفح
+     * @param {string} taskName - اسم المهمة
+     * @param {string} task - وصف المهمة
+     * @param {string} recordingName - اسم التسجيل
+     */
+    async spawn(taskName, task, recordingName) {
+        console.log(`[BrowserAgent] 🌐 Starting task: ${taskName}`);
+
+        if (this.isSimulation) {
+            return this.simulateTask(taskName, task, recordingName);
+        }
+
+        try {
+            // فتح المتصفح
+            this.browser = await puppeteer.default.launch({
+                headless: 'new',
+                args: ['--no-sandbox', '--disable-setuid-sandbox']
+            });
+
+            const page = await this.browser.newPage();
+
+            // تنفيذ المهمة
+            const result = await this.executeTask(page, task, recordingName);
+
+            // إغلاق المتصفح
+            await this.browser.close();
+            this.browser = null;
+
+            return result;
+        } catch (error) {
+            console.error(`[BrowserAgent] ❌ Error:`, error.message);
+            if (this.browser) {
+                await this.browser.close();
+                this.browser = null;
+            }
+            return {
+                success: false,
+                error: error.message,
+                taskName
+            };
+        }
+    }
+
+    /**
+     * 🎯 تنفيذ المهمة الفعلية
+     */
+    async executeTask(page, task, recordingName) {
+        const results = {
+            success: true,
+            screenshots: [],
+            consoleErrors: [],
+            loadTime: 0,
+            elements: {}
+        };
+
+        // تسجيل أخطاء Console
+        page.on('console', msg => {
+            if (msg.type() === 'error') {
+                results.consoleErrors.push(msg.text());
+            }
+        });
+
+        // تحليل المهمة وتنفيذها
+        const steps = this.parseTaskSteps(task);
+
+        for (const step of steps) {
+            try {
+                await this.executeStep(page, step, results, recordingName);
+            } catch (err) {
+                console.error(`[BrowserAgent] Step failed: ${step.action}`, err.message);
+                results.success = false;
+            }
+        }
+
+        return results;
+    }
+
+    /**
+     * 📝 تحليل خطوات المهمة
+     */
+    parseTaskSteps(task) {
+        const steps = [];
+        const lines = task.split('\n').filter(l => l.trim());
+
+        for (const line of lines) {
+            const l = line.toLowerCase().trim();
+
+            if (l.includes('navigate') || l.includes('go to') || l.includes('open')) {
+                const urlMatch = line.match(/(?:file:\/\/|https?:\/\/)[^\s]+/);
+                if (urlMatch) {
+                    steps.push({ action: 'navigate', url: urlMatch[0] });
+                }
+            }
+            else if (l.includes('wait')) {
+                const timeMatch = line.match(/(\d+)\s*(ms|sec|second)/i);
+                const time = timeMatch ? parseInt(timeMatch[1]) * (timeMatch[2].includes('sec') ? 1000 : 1) : 1000;
+                steps.push({ action: 'wait', time });
+            }
+            else if (l.includes('screenshot') || l.includes('take a screenshot')) {
+                steps.push({ action: 'screenshot' });
+            }
+            else if (l.includes('click')) {
+                const selectorMatch = line.match(/'([^']+)'|"([^"]+)"/);
+                if (selectorMatch) {
+                    steps.push({ action: 'click', selector: selectorMatch[1] || selectorMatch[2] });
+                }
+            }
+            else if (l.includes('verify') && l.includes('console')) {
+                steps.push({ action: 'verify_console' });
+            }
+            else if (l.includes('check') && l.includes('responsive')) {
+                steps.push({ action: 'check_responsive' });
+            }
+        }
+
+        return steps;
+    }
+
+    /**
+     * ⚡ تنفيذ خطوة واحدة
+     */
+    async executeStep(page, step, results, recordingName) {
+        switch (step.action) {
+            case 'navigate':
+                const startTime = Date.now();
+                await page.goto(step.url, { waitUntil: 'networkidle0', timeout: 30000 });
+                results.loadTime = Date.now() - startTime;
+                break;
+
+            case 'wait':
+                await new Promise(r => setTimeout(r, step.time));
+                break;
+
+            case 'screenshot':
+                const screenshotPath = path.join(this.screenshotsDir, `${recordingName}_${Date.now()}.png`);
+                await page.screenshot({ path: screenshotPath, fullPage: true });
+                results.screenshots.push(screenshotPath);
+                break;
+
+            case 'click':
+                await page.click(step.selector);
+                break;
+
+            case 'verify_console':
+                results.consoleErrorsVerified = true;
+                break;
+
+            case 'check_responsive':
+                // فحص الـ Responsive
+                const viewports = [
+                    { width: 1920, height: 1080, name: 'desktop' },
+                    { width: 768, height: 1024, name: 'tablet' },
+                    { width: 375, height: 667, name: 'mobile' }
+                ];
+
+                for (const vp of viewports) {
+                    await page.setViewport({ width: vp.width, height: vp.height });
+                    const screenshotPath = path.join(this.screenshotsDir, `${recordingName}_${vp.name}.png`);
+                    await page.screenshot({ path: screenshotPath, fullPage: true });
+                    results.screenshots.push(screenshotPath);
+                }
+                break;
+        }
+    }
+
+    /**
+     * 🎭 محاكاة المهمة (عندما لا يكون Puppeteer متاحاً)
+     */
+    simulateTask(taskName, task, recordingName) {
+        console.log(`[BrowserAgent] 🎭 Simulating task: ${taskName}`);
+
+        return {
+            success: true,
+            simulated: true,
+            message: 'Task simulated successfully (Puppeteer not available)',
+            taskName,
+            task,
+            timestamp: Date.now()
+        };
+    }
+
+    /**
+     * ✅ فحص مشروع كامل
+     */
+    async verifyProject(projectPath) {
+        const indexPath = path.join(projectPath, 'index.html');
+
+        if (!fs.existsSync(indexPath)) {
+            return {
+                success: false,
+                error: 'index.html not found'
+            };
+        }
+
+        return await this.spawn(
+            'Verify Project',
+            `
+            1. Navigate to file://${indexPath}
+            2. Wait 2 seconds
+            3. Take a screenshot
+            4. Verify no console errors
+            5. Check responsive design
+            `,
+            `project_${Date.now()}`
+        );
+    }
+
+    /**
+     * 📊 الحصول على ملخص الفحوصات
+     */
+    getSummary(results) {
+        if (results.simulated) {
+            return {
+                status: 'simulated',
+                message: 'تم المحاكاة (Puppeteer غير متاح)',
+                timestamp: new Date().toISOString()
+            };
+        }
+
+        return {
+            status: results.success ? 'passed' : 'failed',
+            loadTime: `${results.loadTime}ms`,
+            screenshots: results.screenshots.length,
+            consoleErrors: results.consoleErrors.length,
+            issues: results.consoleErrors
+        };
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+export const browserAgent = new BrowserAgent();
+export { BrowserAgent };

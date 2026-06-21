@@ -1,1 +1,153 @@
-const _0x1c2183=_0x1c88;(function(_0x215124,_0x46e6c3){const _0xe830fd=_0x1c88,_0x185f71=_0x215124();while(!![]){try{const _0x30a3a1=parseInt(_0xe830fd(0x1aa))/0x1+parseInt(_0xe830fd(0x199))/0x2*(parseInt(_0xe830fd(0x19c))/0x3)+parseInt(_0xe830fd(0x1be))/0x4+-parseInt(_0xe830fd(0x18c))/0x5*(parseInt(_0xe830fd(0x1b0))/0x6)+-parseInt(_0xe830fd(0x1c2))/0x7*(-parseInt(_0xe830fd(0x1bd))/0x8)+-parseInt(_0xe830fd(0x1b9))/0x9+-parseInt(_0xe830fd(0x1b1))/0xa;if(_0x30a3a1===_0x46e6c3)break;else _0x185f71['push'](_0x185f71['shift']());}catch(_0x17b0a1){_0x185f71['push'](_0x185f71['shift']());}}}(_0x27c9,0x36680));const _0x4f86ee=_0x168b;(function(_0x38f300,_0x2bd424){const _0x5048f7=_0x1c88,_0x548d37=_0x168b,_0x3e3384=_0x38f300();while(!![]){try{const _0x31314f=parseInt(_0x548d37(0x1d0))/0x1*(-parseInt(_0x548d37(0x1bf))/0x2)+-parseInt(_0x548d37(0x1c3))/0x3*(parseInt(_0x548d37(0x1ea))/0x4)+parseInt(_0x548d37(0x1e7))/0x5*(parseInt(_0x548d37(0x1c1))/0x6)+parseInt(_0x548d37(0x1cf))/0x7*(parseInt(_0x548d37(0x1d7))/0x8)+parseInt(_0x548d37(0x1ba))/0x9+parseInt(_0x548d37(0x1e6))/0xa+parseInt(_0x548d37(0x1be))/0xb*(-parseInt(_0x548d37(0x1ca))/0xc);if(_0x31314f===_0x2bd424)break;else _0x3e3384[_0x5048f7(0x1d8)](_0x3e3384['shift']());}catch(_0x161a0a){_0x3e3384[_0x5048f7(0x1d8)](_0x3e3384['shift']());}}}(_0x3b6e,0x6db01));import{log}from'../utils/logging.js';const TOOL_LIMIT=0x1388,ERROR_LIMIT=0x7d0;function _0x1c88(_0x1cfa18,_0x49a62f){_0x1cfa18=_0x1cfa18-0x18c;const _0x27c9c7=_0x27c9();let _0x1c883e=_0x27c9c7[_0x1cfa18];if(_0x1c88['vRgVHt']===undefined){var _0x486669=function(_0x40374e){const _0x566c01='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x38f300='',_0x2bd424='';for(let _0x548d37=0x0,_0x3e3384,_0x31314f,_0x161a0a=0x0;_0x31314f=_0x40374e['charAt'](_0x161a0a++);~_0x31314f&&(_0x3e3384=_0x548d37%0x4?_0x3e3384*0x40+_0x31314f:_0x31314f,_0x548d37++%0x4)?_0x38f300+=String['fromCharCode'](0xff&_0x3e3384>>(-0x2*_0x548d37&0x6)):0x0){_0x31314f=_0x566c01['indexOf'](_0x31314f);}for(let _0xb11417=0x0,_0x108d00=_0x38f300['length'];_0xb11417<_0x108d00;_0xb11417++){_0x2bd424+='%'+('00'+_0x38f300['charCodeAt'](_0xb11417)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x2bd424);};_0x1c88['iimvMB']=_0x486669,_0x1c88['rSfBHx']={},_0x1c88['vRgVHt']=!![];}const _0x32bd98=_0x27c9c7[0x0],_0x1a8c3e=_0x1cfa18+_0x32bd98,_0x45f2cd=_0x1c88['rSfBHx'][_0x1a8c3e];return!_0x45f2cd?(_0x1c883e=_0x1c88['iimvMB'](_0x1c883e),_0x1c88['rSfBHx'][_0x1a8c3e]=_0x1c883e):_0x1c883e=_0x45f2cd,_0x1c883e;}class RingBuffer{constructor(_0xb11417){const _0x108d00=_0x168b;this[_0x108d00(0x1bc)]=_0xb11417,this['buf']=[];}[_0x4f86ee(0x1e0)](_0x14bcdd){const _0x58a8ba=_0x1c88,_0x51bac4=_0x4f86ee;this[_0x51bac4(0x1ec)][_0x51bac4(0x1e0)](_0x14bcdd);if(this[_0x51bac4(0x1ec)][_0x51bac4(0x1e5)]>this[_0x58a8ba(0x1af)])this[_0x51bac4(0x1ec)][_0x51bac4(0x1d2)]();}[_0x4f86ee(0x1db)](){const _0x2de472=_0x4f86ee;return this[_0x2de472(0x1ec)][_0x2de472(0x1cd)]();}[_0x1c2183(0x1c3)](){const _0x57c277=_0x4f86ee;this[_0x57c277(0x1ec)][_0x57c277(0x1e5)]=0x0;}}const _state={'toolCalls':new RingBuffer(TOOL_LIMIT),'llmCalls':new RingBuffer(TOOL_LIMIT),'errors':new RingBuffer(ERROR_LIMIT),'startedAt':Date[_0x4f86ee(0x1eb)](),'sessions':0x0};export function trackTool({tool:_0x4efd96,success:_0x3699cf,duration:_0x483a39,errorType:errorType=null}){const _0x5b4410=_0x4f86ee;_state[_0x5b4410(0x1de)][_0x5b4410(0x1e0)]({'tool':_0x4efd96,'success':!!_0x3699cf,'duration':Math[_0x5b4410(0x1d8)](_0x483a39||0x0),'errorType':errorType,'ts':Date[_0x5b4410(0x1eb)]()});}export function trackLLM({provider:_0x2621cd,model:_0x413c37,success:_0x50e97b,duration:_0x3ef241,tokens:tokens=null,errorType:errorType=null}){const _0x203059=_0x1c2183,_0x1ff696=_0x4f86ee;_state[_0x203059(0x1c1)][_0x1ff696(0x1e0)]({'provider':_0x2621cd,'model':_0x413c37,'success':!!_0x50e97b,'duration':Math[_0x1ff696(0x1d8)](_0x3ef241||0x0),'tokens':tokens||null,'errorType':errorType,'ts':Date[_0x203059(0x19d)]()});}export function trackError({source:_0x4f320d,message:_0x21937f,stack:stack=null}){const _0x3316af=_0x1c2183,_0x3f3ba0=_0x4f86ee;_state[_0x3f3ba0(0x1e2)][_0x3f3ba0(0x1e0)]({'source':_0x4f320d,'message':String(_0x21937f||'')[_0x3f3ba0(0x1cd)](0x0,0x1f4),'stack':stack||null,'ts':Date[_0x3f3ba0(0x1eb)]()}),log(_0x3f3ba0(0x1c2)+_0x3316af(0x1ca)+'\x20'+_0x4f320d+':\x20'+String(_0x21937f||'')[_0x3f3ba0(0x1cd)](0x0,0xc8));}export function incSession(){const _0x285f32=_0x1c2183;_state[_0x285f32(0x18d)]+=0x1;}function _aggSuccessRate(_0x4087f2){const _0x33845e=_0x4f86ee;if(_0x4087f2[_0x33845e(0x1e5)]===0x0)return 0x1;const _0x261c93=_0x4087f2[_0x33845e(0x1c5)](_0x24b396=>_0x24b396[_0x33845e(0x1dd)])[_0x33845e(0x1e5)];return _0x261c93/_0x4087f2[_0x33845e(0x1e5)];}function _aggAvg(_0x3d7aa5,_0x120e05){const _0x3b6039=_0x1c2183,_0x302fdf=_0x4f86ee;if(_0x3d7aa5[_0x302fdf(0x1e5)]===0x0)return 0x0;return Math[_0x3b6039(0x19f)](_0x3d7aa5[_0x3b6039(0x195)]((_0x19a29b,_0x12f1d6)=>_0x19a29b+_0x120e05(_0x12f1d6),0x0)/_0x3d7aa5[_0x3b6039(0x196)]);}function _topErrors(_0x30f069,_0x5778de){const _0x411d03=_0x1c2183,_0x206353=_0x4f86ee,_0x431803=new Map();for(const _0x5104f7 of _0x30f069){const _0x51645c=_0x5104f7[_0x411d03(0x1a6)]||(_0x5104f7[_0x411d03(0x1a3)]?'OK':_0x206353(0x1d6));_0x431803[_0x206353(0x1b8)](_0x51645c,(_0x431803[_0x411d03(0x19b)](_0x51645c)||0x0)+0x1);}return[..._0x431803[_0x206353(0x1df)]()][_0x206353(0x1b9)]((_0x233058,_0x58ec44)=>_0x58ec44[0x1]-_0x233058[0x1])['slice'](0x0,_0x5778de)[_0x206353(0x1bd)](([_0xd656d6,_0x377d53])=>({'errorType':_0xd656d6,'count':_0x377d53}));}function _0x3b6e(){const _0x4cfb2c=_0x1c2183,_0xadf45e=[_0x4cfb2c(0x1d3)+'m',_0x4cfb2c(0x1c6)+'i',_0x4cfb2c(0x1a0)+_0x4cfb2c(0x1cc),_0x4cfb2c(0x1d4),'zhvYyxrPB2'+'4',_0x4cfb2c(0x194),_0x4cfb2c(0x1d9)+_0x4cfb2c(0x193),'C2vZC2LVBN'+'m','ic9HCgKVBw'+_0x4cfb2c(0x1b3),_0x4cfb2c(0x1dd),'mJrUANHyCe'+'W',_0x4cfb2c(0x1ce)+_0x4cfb2c(0x1cb),'y2fSBhm','C2XPy2u','Dg9gAxHLza',_0x4cfb2c(0x1b6)+'m',_0x4cfb2c(0x1a5)+_0x4cfb2c(0x1de),_0x4cfb2c(0x19a),_0x4cfb2c(0x1a8),_0x4cfb2c(0x1bf),'DMfSDwvZ','zMfPBhvYzx'+'m',_0x4cfb2c(0x1ad),'mZa2nJmYA3'+'nfufPt',_0x4cfb2c(0x1e2),_0x4cfb2c(0x1cd),_0x4cfb2c(0x1df)+_0x4cfb2c(0x1da),_0x4cfb2c(0x1dc),_0x4cfb2c(0x1ab),_0x4cfb2c(0x1e5),'Dg9VBenHBg'+'XZ','zw50CMLLCW',_0x4cfb2c(0x1d2),_0x4cfb2c(0x1db),'zxjYB3jZ','ANnVBG',_0x4cfb2c(0x1d5)+'rO',_0x4cfb2c(0x190),_0x4cfb2c(0x1e1)+_0x4cfb2c(0x1b8),_0x4cfb2c(0x1ae)+'rItfbX',_0x4cfb2c(0x1a7)+'fSDa','zw5KCg9PBN'+_0x4cfb2c(0x1c4),_0x4cfb2c(0x1c9)+'H1qvzb',_0x4cfb2c(0x1e6),_0x4cfb2c(0x1a2),'C2v0','C29YDa',_0x4cfb2c(0x198)+'HUs0jwCq',_0x4cfb2c(0x1cf)+'f0',_0x4cfb2c(0x1c8),_0x4cfb2c(0x1bb),_0x4cfb2c(0x19e)+_0x4cfb2c(0x197),_0x4cfb2c(0x1e3)+'e'];return _0x3b6e=function(){return _0xadf45e;},_0x3b6e();}function _perToolStats(){const _0x13766a=_0x1c2183,_0x37cd34=_0x4f86ee,_0x130abe=new Map();for(const _0x5c5dc8 of _state[_0x37cd34(0x1de)][_0x37cd34(0x1db)]()){if(!_0x130abe[_0x37cd34(0x1c9)](_0x5c5dc8[_0x37cd34(0x1d9)]))_0x130abe[_0x13766a(0x1e0)](_0x5c5dc8[_0x37cd34(0x1d9)],{'tool':_0x5c5dc8[_0x13766a(0x1ba)],'calls':0x0,'failures':0x0,'totalDuration':0x0});const _0x390f41=_0x130abe[_0x13766a(0x19b)](_0x5c5dc8[_0x37cd34(0x1d9)]);_0x390f41[_0x13766a(0x192)]+=0x1,_0x390f41[_0x37cd34(0x1c6)+_0x37cd34(0x1e1)]+=_0x5c5dc8[_0x37cd34(0x1c4)];if(!_0x5c5dc8[_0x37cd34(0x1dd)])_0x390f41[_0x37cd34(0x1d5)]+=0x1;}return[..._0x130abe[_0x37cd34(0x1d4)]()][_0x37cd34(0x1bd)](_0x48eedc=>({'tool':_0x48eedc[_0x37cd34(0x1d9)],'calls':_0x48eedc[_0x37cd34(0x1cc)],'failures':_0x48eedc[_0x37cd34(0x1d5)],'successRate':_0x48eedc['calls']>0x0?+((_0x48eedc[_0x37cd34(0x1cc)]-_0x48eedc[_0x37cd34(0x1d5)])/_0x48eedc[_0x13766a(0x192)])[_0x37cd34(0x1ce)](0x3):0x1,'avgDuration':_0x48eedc[_0x37cd34(0x1cc)]>0x0?Math[_0x37cd34(0x1d8)](_0x48eedc[_0x37cd34(0x1c6)+_0x37cd34(0x1e1)]/_0x48eedc[_0x37cd34(0x1cc)]):0x0}))[_0x37cd34(0x1b9)]((_0x5aa484,_0x5a8192)=>_0x5a8192[_0x37cd34(0x1cc)]-_0x5aa484[_0x37cd34(0x1cc)]);}function _humanDuration(_0x551ae3){const _0x173969=_0x4f86ee,_0xc4c306=Math[_0x173969(0x1d1)](_0x551ae3/0x3e8);if(_0xc4c306<0x3c)return _0xc4c306+'s';const _0x42c6f3=Math[_0x173969(0x1d1)](_0xc4c306/0x3c);if(_0x42c6f3<0x3c)return _0x42c6f3+'m\x20'+_0xc4c306%0x3c+'s';const _0x168fc0=Math[_0x173969(0x1d1)](_0x42c6f3/0x3c);return _0x168fc0+'h\x20'+_0x42c6f3%0x3c+'m';}export function getStats(){const _0x13e589=_0x1c2183,_0x3cafea=_0x4f86ee,_0x515a03=_state[_0x13e589(0x18e)][_0x13e589(0x1d7)](),_0x32dcea=_state[_0x3cafea(0x1c0)][_0x13e589(0x1d7)](),_0x527fa7=_state[_0x3cafea(0x1e2)][_0x3cafea(0x1db)](),_0x36867e=Date[_0x3cafea(0x1eb)](),_0x253295=(_0x31962f,_0x4fdcdd)=>_0x31962f[_0x13e589(0x1d6)](_0x317e4f=>_0x36867e-_0x317e4f['ts']<_0x4fdcdd);return{'uptime':_0x36867e-_state['startedAt'],'uptimeHuman':_humanDuration(_0x36867e-_state[_0x13e589(0x1a1)]),'sessions':_state[_0x3cafea(0x1c7)],'totals':{'toolCalls':_0x515a03[_0x3cafea(0x1e5)],'llmCalls':_0x32dcea[_0x3cafea(0x1e5)],'errors':_0x527fa7[_0x13e589(0x196)]},'last5min':{'toolCalls':_0x253295(_0x515a03,0x5*0xea60)[_0x3cafea(0x1e5)],'llmCalls':_0x253295(_0x32dcea,0x5*0xea60)[_0x3cafea(0x1e5)],'errors':_0x253295(_0x527fa7,0x5*0xea60)[_0x3cafea(0x1e5)]},'toolSuccessRate':+_aggSuccessRate(_0x515a03)[_0x3cafea(0x1ce)](0x3),'llmSuccessRate':+_aggSuccessRate(_0x32dcea)[_0x13e589(0x1b7)](0x3),'avgToolDurationMs':_aggAvg(_0x515a03,_0x50d3e7=>_0x50d3e7[_0x3cafea(0x1c4)]),'avgLLMDurationMs':_aggAvg(_0x32dcea,_0x139784=>_0x139784[_0x3cafea(0x1c4)]),'topToolErrors':_topErrors(_0x515a03,0x5),'topLLMErrors':_topErrors(_0x32dcea,0x5),'perTool':_perToolStats()};}function _0x168b(_0x5b2064,_0x22122a){const _0x1b1cba=_0x1c2183;_0x5b2064=_0x5b2064-0x1b8;const _0x2bd860=_0x3b6e();let _0x231d89=_0x2bd860[_0x5b2064];if(_0x168b['mgjWON']===undefined){var _0x3b1280=function(_0x29007a){const _0x48e921=_0x1c88,_0x42bd5b=_0x48e921(0x1a4)+'klmnopqrst'+_0x48e921(0x1b2)+_0x48e921(0x1bc)+_0x48e921(0x1c0)+_0x48e921(0x1ac)+_0x48e921(0x1b5);let _0x1c91fe='',_0x314068='';for(let _0x3341d9=0x0,_0x3f75d9,_0x4e4719,_0x18c211=0x0;_0x4e4719=_0x29007a[_0x48e921(0x191)](_0x18c211++);~_0x4e4719&&(_0x3f75d9=_0x3341d9%0x4?_0x3f75d9*0x40+_0x4e4719:_0x4e4719,_0x3341d9++%0x4)?_0x1c91fe+=String[_0x48e921(0x1c5)+'de'](0xff&_0x3f75d9>>(-0x2*_0x3341d9&0x6)):0x0){_0x4e4719=_0x42bd5b[_0x48e921(0x1e4)](_0x4e4719);}for(let _0x42e13e=0x0,_0x59e051=_0x1c91fe[_0x48e921(0x196)];_0x42e13e<_0x59e051;_0x42e13e++){_0x314068+='%'+('00'+_0x1c91fe[_0x48e921(0x1d1)](_0x42e13e)[_0x48e921(0x18f)](0x10))[_0x48e921(0x1d0)](-0x2);}return decodeURIComponent(_0x314068);};_0x168b[_0x1b1cba(0x1c7)]=_0x3b1280,_0x168b[_0x1b1cba(0x1b4)]={},_0x168b['mgjWON']=!![];}const _0x5e043f=_0x2bd860[0x0],_0x1a26d1=_0x5b2064+_0x5e043f,_0x1229b9=_0x168b[_0x1b1cba(0x1b4)][_0x1a26d1];return!_0x1229b9?(_0x231d89=_0x168b[_0x1b1cba(0x1c7)](_0x231d89),_0x168b[_0x1b1cba(0x1b4)][_0x1a26d1]=_0x231d89):_0x231d89=_0x1229b9,_0x231d89;}export function reset(){const _0x24c487=_0x1c2183,_0x294bc1=_0x4f86ee;_state[_0x24c487(0x18e)][_0x294bc1(0x1d3)](),_state[_0x294bc1(0x1c0)][_0x24c487(0x1c3)](),_state[_0x294bc1(0x1e2)][_0x294bc1(0x1d3)](),_state[_0x294bc1(0x1bb)]=Date[_0x294bc1(0x1eb)](),_state[_0x294bc1(0x1c7)]=0x0;}function _0x27c9(){const _0x33bb3a=['ChvZAa','rgC5mhL3wgveEa','yKHeyq','qxC5vq','rgC5yKnoAKHfCq','qwDMwG','zM1YCq','qNC5mujoCKX6yW','C2v0','BLPdwg5KqZjTzq','q005mujnCq','BxrisKiXrdj1tG','Aw5KzxHpzG','qZn2sNKYDLPdvW','qK05mW','mZm1Axnkt3nJ','C2vZC2LVBNm','Dg9VBenHBgXZ','Dg9tDhjPBMC','qMD2vxOZCK8','y2HHCKf0','y2fSBhm','AKHeyq','EK1mu0rNDLK','CMvKDwnL','BgvUz3rO','AM10zxzsDLC','BNrXmg10rZfTAa','mta4nJzxt0j3y2e','EK1yvKiZAq','z2v0','mtmYDKf4Effc','BM93','BLPTm21krZjTAa','CM91BMq','DZaXterOALb5mW','C3rHCNrLzef0','Eu52tq','C3vJy2vZCW','ywjJzgvMz2HPAG','BvPhnw91tgH6tG','zxjYB3juExbL','BdjMv0fZou96DW','qZjiuhPoCq','w01LDhjPy3nDia','mta3nZqWqNjXy0fN','EJj2ma','wvOWmtiZndu2nW','DNu1BhrloxH0rW','BLPTww10BtfczG','y2fW','mtiXotHoCNfRqwe','mtq5oteWwMfcthfq','Dxz3EhL6qujdra','DJbdrW','v2HuDKPv','odKRlZ0','BMrmnxjlDKTYzW','Dg9gAxHLza','DLLYsZuWEKC','mJG2oda5m0rZv3nwAG','Dg9VBa','qNDMvW','ruzhseLks0XntG','ndbhqK1vz1a','mti0ndaYmhvKr215sq','EtjythL4Aq','t1bruLnuvvzxwa','BgXTq2fSBhm','ndG5mdjAuuHwDM8','y2XLyxi','CLPPyq','zNjVBunOyxjdBW','BxrQB3j1ugPYzW','v0TTDe1Y','EtjMvW','BMrXnw50Etb5ma','rxjYB3iGzNjVBq','CLLbD25AAwe','BKrPyq','rgC5vKjH','ogORDeLjyM56Ea','qZnYsenoCKX6zq','C2XPy2u','y2HHCKnVzgvbDa','q2H2wKfH','qMDyvheYzLncAa','BtbmA3z4ENnXCq','q2DlvKfNDKHcAa','zMLSDgvY','Dg9bCNjHEq'];_0x27c9=function(){return _0x33bb3a;};return _0x27c9();}export function setupMetricsEndpoint(_0xbf3bc4){const _0x2d95b3=_0x1c2183,_0x1a6b64=_0x4f86ee;_0xbf3bc4[_0x1a6b64(0x1dc)]('/api/metri'+'cs',(_0x16278c,_0x4e73b5)=>{const _0x458824=_0x1a6b64;_0x4e73b5[_0x458824(0x1e3)](getStats());}),_0xbf3bc4[_0x1a6b64(0x1dc)](_0x1a6b64(0x1e8)+'h',(_0x3db72d,_0x32c975)=>{const _0x13ce15=_0x1a6b64;_0x32c975[_0x13ce15(0x1e3)]({'status':'ok','uptime':_humanDuration(Date[_0x13ce15(0x1eb)]()-_state[_0x13ce15(0x1bb)])});}),log(_0x2d95b3(0x1a9)+_0x1a6b64(0x1cb)+_0x1a6b64(0x1e9)+_0x1a6b64(0x1da)+_0x1a6b64(0x1c8)+'ics\x20and\x20/a'+_0x1a6b64(0x1e4));}export const agentMetrics={'trackTool':trackTool,'trackLLM':trackLLM,'trackError':trackError,'incSession':incSession,'getStats':getStats,'reset':reset,'setupMetricsEndpoint':setupMetricsEndpoint};export default agentMetrics;
+// server/monitoring/agent-metrics.js
+// ____________________________________________________________________________
+// [METRICS] AGENT METRICS + OBSERVABILITY
+// ____________________________________________________________________________
+
+import { log } from '../utils/logging.js';
+
+const TOOL_LIMIT = 5000;
+const ERROR_LIMIT = 2000;
+
+class RingBuffer {
+    constructor(cap) { this.cap = cap; this.buf = []; }
+    push(item) {
+        this.buf.push(item);
+        if (this.buf.length > this.cap) this.buf.shift();
+    }
+    toArray() { return this.buf.slice(); }
+    clear() { this.buf.length = 0; }
+}
+
+const _state = {
+    toolCalls: new RingBuffer(TOOL_LIMIT),
+    llmCalls: new RingBuffer(TOOL_LIMIT),
+    errors: new RingBuffer(ERROR_LIMIT),
+    startedAt: Date.now(),
+    sessions: 0,
+};
+
+export function trackTool({ tool, success, duration, errorType = null }) {
+    _state.toolCalls.push({
+        tool, success: !!success, duration: Math.round(duration || 0),
+        errorType, ts: Date.now(),
+    });
+}
+
+export function trackLLM({ provider, model, success, duration, tokens = null, errorType = null }) {
+    _state.llmCalls.push({
+        provider, model, success: !!success, duration: Math.round(duration || 0),
+        tokens: tokens || null, errorType, ts: Date.now(),
+    });
+}
+
+export function trackError({ source, message, stack = null }) {
+    _state.errors.push({ source, message: String(message || '').slice(0, 500), stack: stack || null, ts: Date.now() });
+    log('[Metrics] Error from ' + source + ': ' + String(message || '').slice(0, 200));
+}
+
+export function incSession() { _state.sessions += 1; }
+
+function _aggSuccessRate(entries) {
+    if (entries.length === 0) return 1;
+    const ok = entries.filter(e => e.success).length;
+    return ok / entries.length;
+}
+
+function _aggAvg(items, getter) {
+    if (items.length === 0) return 0;
+    return Math.round(items.reduce((s, x) => s + getter(x), 0) / items.length);
+}
+
+function _topErrors(items, n) {
+    const counts = new Map();
+    for (const it of items) {
+        const k = it.errorType || (it.success ? 'OK' : 'UNKNOWN');
+        counts.set(k, (counts.get(k) || 0) + 1);
+    }
+    return [...counts.entries()]
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, n)
+        .map(([k, v]) => ({ errorType: k, count: v }));
+}
+
+function _perToolStats() {
+    const map = new Map();
+    for (const c of _state.toolCalls.toArray()) {
+        if (!map.has(c.tool)) map.set(c.tool, { tool: c.tool, calls: 0, failures: 0, totalDuration: 0 });
+        const s = map.get(c.tool);
+        s.calls += 1;
+        s.totalDuration += c.duration;
+        if (!c.success) s.failures += 1;
+    }
+    return [...map.values()].map(s => ({
+        tool: s.tool,
+        calls: s.calls,
+        failures: s.failures,
+        successRate: s.calls > 0 ? +((s.calls - s.failures) / s.calls).toFixed(3) : 1,
+        avgDuration: s.calls > 0 ? Math.round(s.totalDuration / s.calls) : 0,
+    })).sort((a, b) => b.calls - a.calls);
+}
+
+function _humanDuration(ms) {
+    const s = Math.floor(ms / 1000);
+    if (s < 60) return s + 's';
+    const m = Math.floor(s / 60);
+    if (m < 60) return m + 'm ' + (s % 60) + 's';
+    const h = Math.floor(m / 60);
+    return h + 'h ' + (m % 60) + 'm';
+}
+
+export function getStats() {
+    const toolArr = _state.toolCalls.toArray();
+    const llmArr = _state.llmCalls.toArray();
+    const errArr = _state.errors.toArray();
+    const now = Date.now();
+    const window = (arr, ms) => arr.filter(x => now - x.ts < ms);
+
+    return {
+        uptime: now - _state.startedAt,
+        uptimeHuman: _humanDuration(now - _state.startedAt),
+        sessions: _state.sessions,
+        totals: {
+            toolCalls: toolArr.length,
+            llmCalls: llmArr.length,
+            errors: errArr.length,
+        },
+        last5min: {
+            toolCalls: window(toolArr, 5 * 60_000).length,
+            llmCalls: window(llmArr, 5 * 60_000).length,
+            errors: window(errArr, 5 * 60_000).length,
+        },
+        toolSuccessRate: +_aggSuccessRate(toolArr).toFixed(3),
+        llmSuccessRate: +_aggSuccessRate(llmArr).toFixed(3),
+        avgToolDurationMs: _aggAvg(toolArr, x => x.duration),
+        avgLLMDurationMs: _aggAvg(llmArr, x => x.duration),
+        topToolErrors: _topErrors(toolArr, 5),
+        topLLMErrors: _topErrors(llmArr, 5),
+        perTool: _perToolStats(),
+    };
+}
+
+export function reset() {
+    _state.toolCalls.clear();
+    _state.llmCalls.clear();
+    _state.errors.clear();
+    _state.startedAt = Date.now();
+    _state.sessions = 0;
+}
+
+export function setupMetricsEndpoint(app) {
+    app.get('/api/metrics', (req, res) => {
+        res.json(getStats());
+    });
+    app.get('/api/health', (req, res) => {
+        res.json({ status: 'ok', uptime: _humanDuration(Date.now() - _state.startedAt) });
+    });
+    log('[Metrics] 📊 Metrics endpoints mounted at /api/metrics and /api/health');
+}
+
+export const agentMetrics = {
+    trackTool, trackLLM, trackError, incSession, getStats, reset, setupMetricsEndpoint,
+};
+
+export default agentMetrics;

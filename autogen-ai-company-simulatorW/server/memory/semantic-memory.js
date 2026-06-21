@@ -1,1 +1,196 @@
-(function(_0x18c59e,_0x385f70){const _0x813a14=_0x1875,_0x22c661=_0x18c59e();while(!![]){try{const _0x91131b=-parseInt(_0x813a14(0x76))/0x1*(-parseInt(_0x813a14(0xe2))/0x2)+parseInt(_0x813a14(0xd3))/0x3*(-parseInt(_0x813a14(0xb9))/0x4)+-parseInt(_0x813a14(0x8a))/0x5+parseInt(_0x813a14(0x91))/0x6*(parseInt(_0x813a14(0xbd))/0x7)+parseInt(_0x813a14(0x9e))/0x8+-parseInt(_0x813a14(0xdc))/0x9+parseInt(_0x813a14(0x6d))/0xa;if(_0x91131b===_0x385f70)break;else _0x22c661['push'](_0x22c661['shift']());}catch(_0x171b6e){_0x22c661['push'](_0x22c661['shift']());}}}(_0x2d05,0xeb9a4));const _0x1df3b9=_0x2b7a;(function(_0x457ca4,_0x364e2d){const _0x48c2c4=_0x1875,_0x40d7a1=_0x2b7a,_0x5cf511=_0x457ca4();while(!![]){try{const _0x4faec2=parseInt(_0x40d7a1(0x213))/0x1*(-parseInt(_0x40d7a1(0x1e4))/0x2)+-parseInt(_0x40d7a1(0x1d0))/0x3*(-parseInt(_0x40d7a1(0x1fc))/0x4)+parseInt(_0x40d7a1(0x1f0))/0x5+parseInt(_0x40d7a1(0x214))/0x6+-parseInt(_0x40d7a1(0x1d9))/0x7*(-parseInt(_0x40d7a1(0x208))/0x8)+-parseInt(_0x40d7a1(0x21c))/0x9*(parseInt(_0x40d7a1(0x211))/0xa)+parseInt(_0x40d7a1(0x20d))/0xb*(-parseInt(_0x40d7a1(0x215))/0xc);if(_0x4faec2===_0x364e2d)break;else _0x5cf511['push'](_0x5cf511[_0x48c2c4(0x7e)]());}catch(_0x342db2){_0x5cf511[_0x48c2c4(0xa0)](_0x5cf511[_0x48c2c4(0x7e)]());}}}(_0x594c,0x1ee8b));import _0x5049dd from'fs';import _0x383166 from'path';function _0x594c(){const _0x43c1c9=_0x1875,_0x143bf0=[_0x43c1c9(0x8e),_0x43c1c9(0x81),_0x43c1c9(0xaa)+'Ts',_0x43c1c9(0xc0)+'rLyW',_0x43c1c9(0xbf)+_0x43c1c9(0xa5),_0x43c1c9(0x68)+_0x43c1c9(0xe4),'zgf0yq',_0x43c1c9(0xe3)+_0x43c1c9(0xc3),'ywDLCG',_0x43c1c9(0xd5)+'jR',_0x43c1c9(0x84)+_0x43c1c9(0x7d),'BgfUz3vHz2'+'vvsq',_0x43c1c9(0xb3)+_0x43c1c9(0x82),'DcbMywn0CY'+_0x43c1c9(0xb7),_0x43c1c9(0xd9)+'vq',_0x43c1c9(0xe1),'DxrMoa',_0x43c1c9(0x83),_0x43c1c9(0x6a),_0x43c1c9(0xe9)+'Pgva',_0x43c1c9(0x6c)+'u',_0x43c1c9(0x9f)+'vZ',_0x43c1c9(0x98),_0x43c1c9(0xa3)+'O',_0x43c1c9(0xd7)+_0x43c1c9(0xb5),'nJeYn3PLue'+_0x43c1c9(0x65),_0x43c1c9(0xde)+_0x43c1c9(0xad),'mtaZmdHhBx'+_0x43c1c9(0xbc),'y29YzgvKih'+_0x43c1c9(0xdd),_0x43c1c9(0xd4)+'LK',_0x43c1c9(0x66)+'LVBG','CMvUyw1Lu3'+_0x43c1c9(0xa6),_0x43c1c9(0xea)+_0x43c1c9(0xe0),_0x43c1c9(0xab),'mZC3odjcv3'+'HhD0S',_0x43c1c9(0x9d)+'u',_0x43c1c9(0xc1),_0x43c1c9(0xda)+_0x43c1c9(0xca),_0x43c1c9(0xd0)+'OG',_0x43c1c9(0x99)+_0x43c1c9(0xce),'Dw50',_0x43c1c9(0x89),_0x43c1c9(0x78)+'Du','y3DK',_0x43c1c9(0x77)+_0x43c1c9(0xc6),'lsbuzxn0ig'+_0x43c1c9(0x92),'yNvTCfnLC3'+_0x43c1c9(0xe4),'BY1LzgL0kq',_0x43c1c9(0x9c)+'q',_0x43c1c9(0x6b)+_0x43c1c9(0xd1),_0x43c1c9(0x87)+_0x43c1c9(0xa7),'nZC0mK9ewu'+_0x43c1c9(0xb2),_0x43c1c9(0x90),_0x43c1c9(0xa1),'lsbG',_0x43c1c9(0x88),'BgvUz3rO',_0x43c1c9(0xa2)+_0x43c1c9(0x67),_0x43c1c9(0xcd),_0x43c1c9(0x7c),_0x43c1c9(0x9a)+_0x43c1c9(0x86),'zw5KC1DPDg'+'G',_0x43c1c9(0xb4)+'u',_0x43c1c9(0xac),'lsbgCMfTzx'+_0x43c1c9(0xb8),'C2vYDMvY',_0x43c1c9(0xc2),_0x43c1c9(0x8f)+_0x43c1c9(0x93),_0x43c1c9(0x71),_0x43c1c9(0xe7)+_0x43c1c9(0x97),_0x43c1c9(0xeb),'B3jR','w1nLBwfUDg'+'LJtq',_0x43c1c9(0x8c)+'LVBG',_0x43c1c9(0x85)+_0x43c1c9(0xb1),_0x43c1c9(0xc8)+_0x43c1c9(0x7f),_0x43c1c9(0xbb),'lsbmyw5NDw'+_0x43c1c9(0xe8),_0x43c1c9(0x70),_0x43c1c9(0xbe)+'f0',_0x43c1c9(0xc4)+'rPBW',_0x43c1c9(0xd8),_0x43c1c9(0xe6)+'1HBG',_0x43c1c9(0x7b)];return _0x594c=function(){return _0x143bf0;},_0x594c();}import{log}from'../utils/logging.js';const STORE_DIR=_0x383166[_0x1df3b9(0x1e1)](process[_0x1df3b9(0x1d1)](),_0x1df3b9(0x1e7),_0x1df3b9(0x200),_0x1df3b9(0x1d7)+_0x1df3b9(0x210));function _ensureDir(){try{_0x5049dd['mkdirSync'](STORE_DIR,{'recursive':!![]});}catch{}}function _0x2d05(){const _0xf06a00=['zJfeyq','C2vZC2LVBNndBW','ruvptxrw','EK5QvKjX','weX1vW','ywDLCG','qNDMvxL3reXdsG','BvrcCq','AM9PBG','ntq4oda5ognmvgLOEa','q2HQvKfnDKPezq','EK5Qsej3DJncmW','AwXLCW','q0LImefNDLrPzW','ExHUwKf3rfu','BLPHmhrnCM15mq','A2u1zNzlDNnPzW','BgvUz3rO','mtyWnZi1mJrnqLDryNm','teXeyq','Bxr1v290sZvTAa','DgvKigzPBgvZia','DLDdvW','q052vurNtfr6Cq','mtaYnZy4ofjez1vcvq','q2HQvKrNDKPezW','BLbcvW','ywjJzgvMz2HPAG','q2DMsKeYzK56Dq','AvLTsMLLBLzctG','zK56Cq','BNr1nw92zLr3tq','ENCXvKnoterPzG','ENHUwKf3ovu','zM5frW','qMDMwKrLzKPezW','muXevW','qMDMwKrMBKXdmW','y2HHCKnVzgvbDa','EK1mu0rNDLK','qZj2vhL3ntbbDW','qMDMvxOZDKH6mG','mZq1mJy1otbHufzbs1G','CMvHzgrPCLn5BG','BM93','qxDytenx','q2H2wKfH','wvOWmtiZndu2nW','BLvis0ni','qwTAr1v5','Ew91ihDVCMSP','mMXsAvbQtG','q012shPLELbczW','B3rhmhn4ANnbEa','yxnZAwDU','zNjVBunOyxjdBW','qNDMvW','qu05uejh','muXVrW','C2HPzNq','CuDdvW','lsbeyxrHyMfZzq','Be1qwKiYna','ueX5vW','qK05mW','BhnIC0r3ntbbDW','BxrLm21ArZbUDG','BKPcm3Pm','AwDysejnrdf5DW','q2DMwumYDq','Be5YvenH','odu2mZe2nxj6q3PNrq','CMvWBgfJzq','Eti5vurnDLvezW','C3vTBwfYEq','qvPprW','BhnIC3P4BLDcmG','qZn2vej3zLLfCq','mtyWmNH4thLMEq','ELL5Cq','nvP6Cq','C3rYAw5NAwz5','Dg9tDhjPBMC','ChjVDgvJDgvKrG','EKXcrW','ENCXvKnosW','rdnQuerNDMDbDW','Aw9RyuXJyKTbEa','BgfZDfnLC3nPBW','AwvUvKjoCKXfAa','EMDMmhL3AKHdmG','mJu0nZa3mKjqDLftyW','qMDMwKrLELbczW','ChvZAa','EMD2txL4DLneyq','rgD2wKrLELL5DW','BuPIzhL4BKf0mG','ruzhseLks0XntG','DKPeyq','tfv5vW','reXVrW','zxj0oIa','t1bruLnuvvzxwa','BLP1mND3nxbfzW','ExHIv0jOsW','EK1MsKrOBq','BM9ezKqYqMe','Aw5KzxHpzG','A2XTBM9WCxjZDa','odKRlZ0','yJz0z1bpENe','EMr3yq','A2C1vMLOyLLcmG','BuPYwufnzMj1mW','zLPPyq','y2HHCKf0','yLL6Cq','rfzdrW','nhfMB2XICG','BJOG','q012v0jNzKP6Cq','DMD2zwK','mZKXnZj3C1njANe','rhHIs3L4CKX6zq','AvLTr3vOALzbtq','AvLTsMLMyLLcmW','rgDmvKjoBq','rxC1sG','DKTYrW','DgDMwKrJyKH5mW','ChjVAMvJDeLK','DNrfCq','Bwv3B3jRoIa','AvLTsMLLweHdmW','BgfZDefJDgLVBG'];_0x2d05=function(){return _0xf06a00;};return _0x2d05();}function _0x2b7a(_0x22723e,_0x15ffef){const _0x584704=_0x1875;_0x22723e=_0x22723e-0x1cc;const _0x4e6434=_0x594c();let _0x5a7e40=_0x4e6434[_0x22723e];if(_0x2b7a[_0x584704(0x74)]===undefined){var _0x29ae68=function(_0x43a6eb){const _0x2e1f62=_0x584704,_0x61f218=_0x2e1f62(0xe5)+_0x2e1f62(0xaf)+'uvwxyzABCD'+_0x2e1f62(0xa4)+_0x2e1f62(0xa9)+_0x2e1f62(0x72)+_0x2e1f62(0xb0);let _0x4d0e4c='',_0x2ed243='';for(let _0x4429fe=0x0,_0x581cf0,_0x216171,_0x54fc26=0x0;_0x216171=_0x43a6eb[_0x2e1f62(0xb6)](_0x54fc26++);~_0x216171&&(_0x581cf0=_0x4429fe%0x4?_0x581cf0*0x40+_0x216171:_0x216171,_0x4429fe++%0x4)?_0x4d0e4c+=String[_0x2e1f62(0x7a)+'de'](0xff&_0x581cf0>>(-0x2*_0x4429fe&0x6)):0x0){_0x216171=_0x61f218[_0x2e1f62(0xae)](_0x216171);}for(let _0x35583c=0x0,_0x11dd2f=_0x4d0e4c[_0x2e1f62(0xdb)];_0x35583c<_0x11dd2f;_0x35583c++){_0x2ed243+='%'+('00'+_0x4d0e4c[_0x2e1f62(0x69)](_0x35583c)[_0x2e1f62(0x95)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x2ed243);};_0x2b7a['nUHKCH']=_0x29ae68,_0x2b7a[_0x584704(0xcc)]={},_0x2b7a[_0x584704(0x74)]=!![];}const _0x39a1b0=_0x4e6434[0x0],_0x401008=_0x22723e+_0x39a1b0,_0x2a20bf=_0x2b7a[_0x584704(0xcc)][_0x401008];return!_0x2a20bf?(_0x5a7e40=_0x2b7a[_0x584704(0x73)](_0x5a7e40),_0x2b7a[_0x584704(0xcc)][_0x401008]=_0x5a7e40):_0x5a7e40=_0x2a20bf,_0x5a7e40;}function _fileFor(_0x2851e7){const _0x35027a=_0x1875,_0x295915=_0x1df3b9,_0x2c8129=String(_0x2851e7||_0x295915(0x1db))[_0x35027a(0x8b)](/[^a-zA-Z0-9_\-.]/g,'_');return _0x383166[_0x295915(0x1e1)](STORE_DIR,_0x2c8129+_0x295915(0x1fb));}function _load(_0x456d75){const _0x13fd24=_0x1df3b9;try{const _0x4317fd=_0x5049dd[_0x13fd24(0x1d2)+'nc'](_fileFor(_0x456d75),_0x13fd24(0x20a));return JSON[_0x13fd24(0x1dd)](_0x4317fd);}catch{return _default();}}function _save(_0x1d0b34,_0x49d74b){const _0x5acdf8=_0x1875,_0x1495e8=_0x1df3b9;_ensureDir();const _0x1d4769=_fileFor(_0x1d0b34),_0x424183=_0x1d4769+_0x1495e8(0x1cf);_0x5049dd[_0x1495e8(0x1cd)+_0x1495e8(0x1e8)](_0x424183,JSON[_0x5acdf8(0x94)](_0x49d74b,null,0x2),_0x1495e8(0x20a)),_0x5049dd[_0x1495e8(0x219)](_0x424183,_0x1d4769);}function _default(){const _0x29afe9=_0x1df3b9;return{'projectId':null,'facts':{'framework':null,'language':null,'packageManager':null,'database':null,'runtime':null,'testFramework':null,'languageUI':'ar'},'conventions':[],'protectedFiles':[],'lastSession':{'summary':'','lastAction':'','lastFiles':[],'updatedAt':0x0},'sessionsCount':0x0,'createdAt':Date[_0x29afe9(0x20b)](),'updatedAt':Date[_0x29afe9(0x20b)]()};}function _0x1875(_0x13ac4c,_0x42918b){_0x13ac4c=_0x13ac4c-0x65;const _0x2d05fd=_0x2d05();let _0x1875cd=_0x2d05fd[_0x13ac4c];if(_0x1875['OTXRXu']===undefined){var _0x3722cf=function(_0x178b07){const _0xe97813='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x5049dd='',_0x383166='';for(let _0x457ca4=0x0,_0x364e2d,_0x40d7a1,_0x5cf511=0x0;_0x40d7a1=_0x178b07['charAt'](_0x5cf511++);~_0x40d7a1&&(_0x364e2d=_0x457ca4%0x4?_0x364e2d*0x40+_0x40d7a1:_0x40d7a1,_0x457ca4++%0x4)?_0x5049dd+=String['fromCharCode'](0xff&_0x364e2d>>(-0x2*_0x457ca4&0x6)):0x0){_0x40d7a1=_0xe97813['indexOf'](_0x40d7a1);}for(let _0x4faec2=0x0,_0x342db2=_0x5049dd['length'];_0x4faec2<_0x342db2;_0x4faec2++){_0x383166+='%'+('00'+_0x5049dd['charCodeAt'](_0x4faec2)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x383166);};_0x1875['UBDeKH']=_0x3722cf,_0x1875['onGEXZ']={},_0x1875['OTXRXu']=!![];}const _0x7f4605=_0x2d05fd[0x0],_0xd23e9d=_0x13ac4c+_0x7f4605,_0x7f114c=_0x1875['onGEXZ'][_0xd23e9d];return!_0x7f114c?(_0x1875cd=_0x1875['UBDeKH'](_0x1875cd),_0x1875['onGEXZ'][_0xd23e9d]=_0x1875cd):_0x1875cd=_0x7f114c,_0x1875cd;}export function getProject(_0x22456d){const _0x39f47e=_0x1875,_0x1dee8d=_0x1df3b9,_0x1fe484=_load(_0x22456d);if(!_0x1fe484[_0x1dee8d(0x217)])_0x1fe484[_0x39f47e(0xc5)]=_0x22456d;return _0x1fe484;}export function upsert(_0x1c5a5d,_0x1eb9f8){const _0x1bd23c=_0x1875,_0x12a8dc=_0x1df3b9,_0x2d3617=_load(_0x1c5a5d),_0x25b0d1=Object[_0x1bd23c(0x79)]({},_0x2d3617,{'facts':Object[_0x12a8dc(0x1f7)]({},_0x2d3617[_0x12a8dc(0x1e5)],_0x1eb9f8&&_0x1eb9f8[_0x12a8dc(0x1e5)]||{}),'conventions':Array[_0x12a8dc(0x1e0)](new Set([..._0x2d3617[_0x12a8dc(0x1ef)+'s']||[],..._0x1eb9f8&&_0x1eb9f8[_0x12a8dc(0x1ef)+'s']||[]])),'protectedFiles':Array[_0x12a8dc(0x1e0)](new Set([..._0x2d3617[_0x1bd23c(0x96)+_0x12a8dc(0x1f4)]||[],..._0x1eb9f8&&_0x1eb9f8[_0x12a8dc(0x201)+_0x12a8dc(0x1f4)]||[]])),'lastSession':Object[_0x1bd23c(0x79)]({},_0x2d3617[_0x12a8dc(0x1ff)+'n'],_0x1eb9f8&&_0x1eb9f8[_0x12a8dc(0x1ff)+'n']||{}),'sessionsCount':(_0x2d3617[_0x1bd23c(0xcb)+_0x12a8dc(0x1ce)]||0x0)+(_0x1eb9f8&&_0x1eb9f8[_0x12a8dc(0x1d4)+'n']?0x1:0x0),'updatedAt':Date[_0x1bd23c(0x6f)]()});if(!_0x25b0d1[_0x12a8dc(0x217)])_0x25b0d1[_0x12a8dc(0x217)]=_0x1c5a5d;return _save(_0x1c5a5d,_0x25b0d1),log(_0x12a8dc(0x1ee)+_0x12a8dc(0x21a)+_0x1bd23c(0xa8)+_0x1c5a5d),_0x25b0d1;}export function updateLastSession(_0xccd828,{summary:_0x55542b,lastAction:_0x42a032,lastFiles:_0x2ace66}){const _0xedceba=_0x1875,_0x350364=_0x1df3b9,_0x33c817=_load(_0xccd828);_0x33c817[_0x350364(0x1ff)+'n']={'summary':_0x55542b||_0x33c817[_0x350364(0x1ff)+'n'][_0xedceba(0x8d)],'lastAction':_0x42a032||_0x33c817[_0x350364(0x1ff)+'n'][_0x350364(0x218)],'lastFiles':_0x2ace66||_0x33c817[_0x350364(0x1ff)+'n'][_0x350364(0x20f)],'updatedAt':Date[_0xedceba(0x6f)]()},_0x33c817[_0x350364(0x1f5)]=Date[_0x350364(0x20b)]();if(!_0x33c817[_0x350364(0x217)])_0x33c817[_0x350364(0x217)]=_0xccd828;return _save(_0xccd828,_0x33c817),_0x33c817;}export function buildContextPrompt(_0x1305a2){const _0x4f630=_0x1875,_0x3c30d6=_0x1df3b9,_0x1497d8=getProject(_0x1305a2),_0x34e727=_0x1497d8[_0x3c30d6(0x1e5)]||{},_0x36f6c9=[];_0x36f6c9[_0x3c30d6(0x1ea)](_0x3c30d6(0x1fe)+_0x3c30d6(0x1d6));const _0x4c97d3=[];if(_0x34e727[_0x3c30d6(0x203)])_0x4c97d3[_0x3c30d6(0x1ea)](_0x3c30d6(0x1e6)+_0x3c30d6(0x1fa)+_0x34e727[_0x3c30d6(0x203)]);if(_0x34e727[_0x3c30d6(0x20e)])_0x4c97d3[_0x4f630(0xa0)](_0x3c30d6(0x1f3)+':\x20'+_0x34e727[_0x3c30d6(0x20e)]);if(_0x34e727[_0x3c30d6(0x1f8)+_0x4f630(0xcf)])_0x4c97d3[_0x4f630(0xa0)]('-\x20Package\x20'+_0x3c30d6(0x1cc)+_0x34e727[_0x3c30d6(0x1f8)+_0x3c30d6(0x202)]);if(_0x34e727[_0x3c30d6(0x21d)])_0x4c97d3[_0x4f630(0xa0)](_0x4f630(0x80)+':\x20'+_0x34e727[_0x3c30d6(0x21d)]);if(_0x34e727[_0x3c30d6(0x209)])_0x4c97d3[_0x3c30d6(0x1ea)](_0x3c30d6(0x204)+'\x20'+_0x34e727[_0x3c30d6(0x209)]);if(_0x34e727[_0x3c30d6(0x1df)+_0x3c30d6(0x1ed)])_0x4c97d3[_0x3c30d6(0x1ea)](_0x3c30d6(0x1d3)+_0x4f630(0xc7)+_0x34e727[_0x3c30d6(0x1df)+_0x3c30d6(0x1ed)]);if(_0x34e727[_0x3c30d6(0x205)])_0x4c97d3[_0x3c30d6(0x1ea)](_0x3c30d6(0x1e9)+_0x3c30d6(0x1d8)+'\x20'+_0x34e727[_0x3c30d6(0x205)]);_0x4c97d3[_0x3c30d6(0x1de)]===0x0?_0x36f6c9[_0x3c30d6(0x1ea)](_0x3c30d6(0x206)+_0x3c30d6(0x207)+_0x3c30d6(0x216)+_0x3c30d6(0x1e2)+_0x3c30d6(0x212)+_0x4f630(0x75)):_0x36f6c9[_0x3c30d6(0x1ea)][_0x3c30d6(0x21b)](_0x36f6c9,_0x4c97d3);if(_0x1497d8[_0x3c30d6(0x1ef)+'s']&&_0x1497d8[_0x3c30d6(0x1ef)+'s'][_0x3c30d6(0x1de)]){_0x36f6c9[_0x3c30d6(0x1ea)](''),_0x36f6c9[_0x4f630(0xa0)](_0x3c30d6(0x1eb)+_0x3c30d6(0x21e));for(const _0x59f9f7 of _0x1497d8[_0x3c30d6(0x1ef)+'s'])_0x36f6c9[_0x4f630(0xa0)]('-\x20'+_0x59f9f7);}if(_0x1497d8[_0x3c30d6(0x201)+_0x4f630(0xd6)]&&_0x1497d8['protectedF'+_0x3c30d6(0x1f4)][_0x3c30d6(0x1de)]){_0x36f6c9[_0x3c30d6(0x1ea)](''),_0x36f6c9[_0x3c30d6(0x1ea)](_0x3c30d6(0x1fd)+_0x4f630(0xdf)+_0x3c30d6(0x21f)+_0x3c30d6(0x1d5));for(const _0x30278b of _0x1497d8[_0x3c30d6(0x201)+_0x4f630(0xd6)])_0x36f6c9[_0x3c30d6(0x1ea)](_0x3c30d6(0x1dc)+_0x30278b+'`');}if(_0x1497d8[_0x3c30d6(0x1ff)+'n']&&_0x1497d8[_0x4f630(0x9b)+'n'][_0x3c30d6(0x1da)]){_0x36f6c9[_0x3c30d6(0x1ea)](''),_0x36f6c9[_0x3c30d6(0x1ea)](_0x3c30d6(0x1f1)+_0x3c30d6(0x1ec)),_0x36f6c9[_0x3c30d6(0x1ea)](_0x1497d8[_0x3c30d6(0x1ff)+'n'][_0x3c30d6(0x1da)]);if(_0x1497d8['lastSessio'+'n'][_0x4f630(0xc9)])_0x36f6c9[_0x3c30d6(0x1ea)](_0x3c30d6(0x1f6)+_0x4f630(0xba)+_0x1497d8[_0x3c30d6(0x1ff)+'n'][_0x3c30d6(0x218)]);}return _0x36f6c9[_0x4f630(0xd2)]('\x0a');}export function listProjects(){const _0x36d986=_0x1875,_0x8bcc50=_0x1df3b9;_ensureDir();try{return _0x5049dd[_0x36d986(0x6e)+'c'](STORE_DIR)[_0x8bcc50(0x20c)](_0x22bd8f=>_0x22bd8f[_0x8bcc50(0x1e3)](_0x8bcc50(0x1fb)))[_0x8bcc50(0x1f9)](_0x574157=>_0x574157[_0x8bcc50(0x1f2)](/\.json$/,''));}catch{return[];}}export const semanticMemory={'getProject':getProject,'upsert':upsert,'updateLastSession':updateLastSession,'buildContextPrompt':buildContextPrompt,'listProjects':listProjects};export default semanticMemory;
+﻿// server/memory/semantic-memory.js
+// ____________________________________________________________________________
+// [SEMANTIC MEMORY] FACTS + PROJECT CONTEXT
+// ____________________________________________________________________________
+// Purpose:
+//   - Persist structured facts about the project across sessions
+//   - Provide project context (framework, language, conventions) to the
+//     system prompt so the agent doesn't have to relearn
+//   - Track last-session summary for "continue where we left off" flow
+//
+// Storage: JSON file at server/data/semantic-memory/<projectId>.json
+//   - Lightweight by design. No external DB. Easy to inspect/edit.
+//
+// Used by:
+//   - server/systems/context.js (to inject project context into system prompt)
+//   - server/routes/stream.routes.js (to load last session on resume)
+// ____________________________________________________________________________
+
+import fs from 'fs';
+import path from 'path';
+import { log } from '../utils/logging.js';
+
+const STORE_DIR = path.join(process.cwd(), 'server', 'data', 'semantic-memory');
+
+function _ensureDir() {
+    try { fs.mkdirSync(STORE_DIR, { recursive: true }); } catch { /* exists */ }
+}
+
+function _fileFor(projectId) {
+    const safe = String(projectId || 'default').replace(/[^a-zA-Z0-9_\-.]/g, '_');
+    return path.join(STORE_DIR, safe + '.json');
+}
+
+function _load(projectId) {
+    try {
+        const raw = fs.readFileSync(_fileFor(projectId), 'utf8');
+        return JSON.parse(raw);
+    } catch {
+        return _default();
+    }
+}
+
+function _save(projectId, data) {
+    _ensureDir();
+    const file = _fileFor(projectId);
+    const tmp = file + '.tmp';
+    fs.writeFileSync(tmp, JSON.stringify(data, null, 2), 'utf8');
+    fs.renameSync(tmp, file);
+}
+
+function _default() {
+    return {
+        projectId: null,
+        facts: {
+            framework: null,        // 'Next.js' | 'Express' | 'React' | ...
+            language: null,         // 'JavaScript' | 'TypeScript' | 'Python' | ...
+            packageManager: null,   // 'npm' | 'pnpm' | 'yarn' | 'pip' | ...
+            database: null,         // 'PostgreSQL' | 'MongoDB' | null
+            runtime: null,          // 'Node.js 22' | 'Deno' | ...
+            testFramework: null,    // 'jest' | 'vitest' | 'pytest' | ...
+            languageUI: 'ar',       // 'ar' | 'en' — used for response language
+        },
+        conventions: [],             // ['TypeScript strict mode', 'Comments in Arabic', ...]
+        protectedFiles: [],          // files the agent should never auto-edit
+        lastSession: {
+            summary: '',
+            lastAction: '',
+            lastFiles: [],
+            updatedAt: 0,
+        },
+        sessionsCount: 0,
+        createdAt: Date.now(),
+        updatedAt: Date.now(),
+    };
+}
+
+// ____________________________________________________________________________
+// CRUD
+// ____________________________________________________________________________
+
+/**
+ * Get the memory record for a project. Always returns a valid object
+ * (creates a new one if missing).
+ * @param {string} projectId
+ */
+export function getProject(projectId) {
+    const m = _load(projectId);
+    if (!m.projectId) m.projectId = projectId;
+    return m;
+}
+
+/**
+ * Update (merge) the project record. Returns the new state.
+ * @param {string} projectId
+ * @param {object} patch - partial fields to merge into facts / lastSession / etc.
+ */
+export function upsert(projectId, patch) {
+    const cur = _load(projectId);
+    const next = Object.assign({}, cur, {
+        facts: Object.assign({}, cur.facts, (patch && patch.facts) || {}),
+        conventions: Array.from(new Set([...(cur.conventions || []), ...((patch && patch.conventions) || [])])),
+        protectedFiles: Array.from(new Set([...(cur.protectedFiles || []), ...((patch && patch.protectedFiles) || [])])),
+        lastSession: Object.assign({}, cur.lastSession, (patch && patch.lastSession) || {}),
+        sessionsCount: (cur.sessionsCount || 0) + ((patch && patch.bumpSession) ? 1 : 0),
+        updatedAt: Date.now(),
+    });
+    if (!next.projectId) next.projectId = projectId;
+    _save(projectId, next);
+    log('[SemanticMemory] Upsert: ' + projectId);
+    return next;
+}
+
+/**
+ * Update only lastSession (cheaper than full upsert).
+ */
+export function updateLastSession(projectId, { summary, lastAction, lastFiles }) {
+    const cur = _load(projectId);
+    cur.lastSession = {
+        summary: summary || cur.lastSession.summary,
+        lastAction: lastAction || cur.lastSession.lastAction,
+        lastFiles: lastFiles || cur.lastSession.lastFiles,
+        updatedAt: Date.now(),
+    };
+    cur.updatedAt = Date.now();
+    if (!cur.projectId) cur.projectId = projectId;
+    _save(projectId, cur);
+    return cur;
+}
+
+/**
+ * Build a system-prompt fragment describing the project context.
+ * Returns an empty string if nothing is known yet.
+ */
+export function buildContextPrompt(projectId) {
+    const m = getProject(projectId);
+    const f = m.facts || {};
+    const lines = [];
+    lines.push('## Project Context');
+    const known = [];
+    if (f.framework) known.push('- Framework: ' + f.framework);
+    if (f.language) known.push('- Language: ' + f.language);
+    if (f.packageManager) known.push('- Package manager: ' + f.packageManager);
+    if (f.database) known.push('- Database: ' + f.database);
+    if (f.runtime) known.push('- Runtime: ' + f.runtime);
+    if (f.testFramework) known.push('- Test framework: ' + f.testFramework);
+    if (f.languageUI) known.push('- Response language: ' + f.languageUI);
+
+    if (known.length === 0) {
+        lines.push('(no project facts recorded yet — discover them as you work)');
+    } else {
+        lines.push.apply(lines, known);
+    }
+    if (m.conventions && m.conventions.length) {
+        lines.push('');
+        lines.push('### Conventions');
+        for (const c of m.conventions) lines.push('- ' + c);
+    }
+    if (m.protectedFiles && m.protectedFiles.length) {
+        lines.push('');
+        lines.push('### Protected files (NEVER auto-edit)');
+        for (const p of m.protectedFiles) lines.push('- `' + p + '`');
+    }
+    if (m.lastSession && m.lastSession.summary) {
+        lines.push('');
+        lines.push('### Last session');
+        lines.push(m.lastSession.summary);
+        if (m.lastSession.lastAction) lines.push('Last action: ' + m.lastSession.lastAction);
+    }
+    return lines.join('\n');
+}
+
+/**
+ * Convenience: get all project IDs that have memory.
+ */
+export function listProjects() {
+    _ensureDir();
+    try {
+        return fs.readdirSync(STORE_DIR)
+            .filter(f => f.endsWith('.json'))
+            .map(f => f.replace(/\.json$/, ''));
+    } catch { return []; }
+}
+
+// ____________________________________________________________________________
+// Singleton
+// ____________________________________________________________________________
+
+export const semanticMemory = {
+    getProject,
+    upsert,
+    updateLastSession,
+    buildContextPrompt,
+    listProjects,
+};
+
+export default semanticMemory;

@@ -1,1 +1,714 @@
-(function(_0xf2bd4c,_0x40f3ed){const _0x142d65=_0x50b7,_0x1d4fbc=_0xf2bd4c();while(!![]){try{const _0x1f7eb9=-parseInt(_0x142d65(0x1c6))/0x1+parseInt(_0x142d65(0x21d))/0x2+parseInt(_0x142d65(0x1fe))/0x3*(parseInt(_0x142d65(0x1fa))/0x4)+-parseInt(_0x142d65(0x252))/0x5*(parseInt(_0x142d65(0x254))/0x6)+parseInt(_0x142d65(0x204))/0x7+parseInt(_0x142d65(0x22e))/0x8*(-parseInt(_0x142d65(0x258))/0x9)+-parseInt(_0x142d65(0x229))/0xa*(-parseInt(_0x142d65(0x208))/0xb);if(_0x1f7eb9===_0x40f3ed)break;else _0x1d4fbc['push'](_0x1d4fbc['shift']());}catch(_0x356bfc){_0x1d4fbc['push'](_0x1d4fbc['shift']());}}}(_0x3fc9,0xdb489),function(_0x3367ec,_0x4c2f20){const _0x31fc4f=_0x50b7,_0x476408=_0x1990,_0x101f6c=_0x3367ec();while(!![]){try{const _0xa98d26=parseInt(_0x476408(0x180))/0x1+parseInt(_0x476408(0x1cf))/0x2*(-parseInt(_0x476408(0x1b3))/0x3)+parseInt(_0x476408(0x1b0))/0x4+-parseInt(_0x476408(0x17f))/0x5*(-parseInt(_0x476408(0x189))/0x6)+-parseInt(_0x476408(0x1b1))/0x7*(-parseInt(_0x476408(0x1c1))/0x8)+-parseInt(_0x476408(0x1ae))/0x9+-parseInt(_0x476408(0x1a3))/0xa*(-parseInt(_0x476408(0x1a2))/0xb);if(_0xa98d26===_0x4c2f20)break;else _0x101f6c[_0x31fc4f(0x251)](_0x101f6c[_0x31fc4f(0x20c)]());}catch(_0x369305){_0x101f6c[_0x31fc4f(0x251)](_0x101f6c[_0x31fc4f(0x20c)]());}}}(_0x3ac3,0x94317));function _0x3fc9(){const _0x4423ba=['y2XHCMLMEq','t1bruLnuvvzxwa','BJrbmw0','C2HPzNq','BNrdwg1KrZr2sW','qZjyuhKYDq','Dg9tDhjPBMC','qNDMvW','Bxrhwxfnsgn3ta','q2C5wKf4CLbetq','q3H2temZCLbcmG','odKRlZ0','CJb6Cq','CMvHy3rPB24','qMD2vxOZCK8','qND2vurNtfzctG','EMD2wKf3rfvZDW','AgT3whfk','C3rHCNq','tfv6yq','mtqYnta3nMvZCvvIuG','EtjiserH','EK05wxj3zKPbyq','BwLU','qND2wKmYzK56Ea','z29Sza','ExHQshLnteO','qxHUC3P3zKPezW','ovL6yq','AxnhCMvLDgLUzW','Cti5vej3zLv6zG','DxnLCG','mtC0mJi4mtb0BK5Otu0','BwvTB3j5','qwDMwNvOALzbtq','ENDytej3DLvezq','CLbcvW','mJuYndHPBgzYugC','C2XPy2u','qZnYueiYna','EK1mu0rNDLK','zwXLBwvUDhm','qxC1tuiZALr5Ea','Aw5KzxHpzG','zNjVBunOyxjdBW','ELzdrW','EJnQthP4CLbctq','qND2veiZAJu','B3r1mM1kztjdta','qxHUBuiYnu4','qxHUDufNzLvbmW','qNDmvq','ExDUmef4EKW','BvPIsenMyNv6DW','tfzcrW','BNfdrW','BgvUz3rO','Eti5vurNDLvezq','sgT5DxPbCLC','rgHQuejX','yNjLywTKB3DU','rgC5wunx','q005mujnCq','qJnIuejntfzctG','Ctjysennte1bDW','C3C1mhP3nta','q012shKZCLbcmG','rgC5BuiZreXdsW','q012s0r3BKW','z2vUzxjHBa','BKPXnw9KCKL0tq','BxrQyNLoue56zq','ChvZAa','mJbivxn3seS','Eti5vurNDLveyq','mJu4odqWnLbsCM5buq','DxH2temZCLbcmG','qZi5vhPX','CMv2AxnL','ndu0nuzxEKv4Eq','qZjmu0rnDLK','qNDmvxeYseHdtG','qK05mW','qKTYtejoBLbeAa','qK12tNL4CLbetq','CM91BMq','qxC5vxjNzJb5Cq','qxHUCKr3DLPezW','q012mKf4BKW','rdj2uhOYsda','qJjqthKZCNvfEa','qNDMmhKYrW','y2HHCKf0','rgC5mhL3vW','D2vPz2H0','ExHUwKf4BJb5DW','teP5Cq','BKXdvW','AxnrDwvZDgLVBG','re12wumYtfzctG','qJnIuejntfzcrW','qMDMwKrLzKPezW','CxvLC3rPB25Z','BNv6Cq','rgHmyNOYDq','BLPbCq','Dg90ywW','qxDYtejoCLbeAa','qMD2vxOZCK9Xtq','qK05Cunnovf6DW','rgD2wKrH','qxHUAennDKXezW','q3H2temZCq','BwvUDgLVBNnqCG','Cgf0DgvYBG','ALzbrW','qxHUB3P4rhr6Ea','qxC5vq','qZnIu0f4Cq','qK12murOAKHcyq','Etjysennte1fCq','odq3nZKYB3LltwvV','C29Tzq','y2XLyxjcDwLSza','ruzhseLks0XntG','shHYD25q','BMrPy2f0B3jZ','EKXdrW','mvr5Cq','wvOWmtiZndu2nW','BMv3','qxDUserNovLdvW','Bwv0ywrHDge','rdjMuerNtfv6vW','Dw5RBM93BG','EMDmsej3ovv6yq','qwPvD1L5','EJi5u3PH','DNHcvW','sgDfAhzYCuC','BLP1nw5kBtnVzG','rgC5vNuYsfzdtG','qZjmvxOYweX2mG','BKXZCq','rgDisejnvfO','ENC1tKjNtfPbyq','rgD2sKfLtfv6zW','BMvNyxrPB24','q2HQvKfnDKPeyq','BMDcvW','Bu1iu3nLouXYCq','CM9Szq','C3rHCNrZv2L0Aa','y2HHDa','ovv6vW','CKj1AwXK','Bxrdmw10BtnUEa','zgvZAwDU','AgfZuhjVAMvJDa','uhjVAMvJDa','AwrLBNrPDhK','EtjMmeiZALO','BhryBgLY','CxvHBgL0Eq','nwXZmLHm','AwnHDg9YCW','y29UDgvUDa','rhHIs3L4CKX6zq','re1MtKr3Dq','qK12m3uYDLPdmG','BKHeyq','rgD2sKfH','qxHUDef3nu5czW','mZG4sxn4uvbQ','rhC1uKjnotncrW','zgvUC2L0EujVBG','CMrqCM9Qzwn0','mJK2ntvZzhvjEg0','qK12tNL4CLbcmG','yw5ZD2vYzwq','DgvZDa','ovveCq','Eu5QthL3veTcmW','mte1nJe4nZLbCxv6swK','BKHdvW','Dg9Vu2HVCNq','q012txP4AKXctq','mtfVzKfABLO'];_0x3fc9=function(){return _0x4423ba;};return _0x3fc9();}const INTENT_PATTERNS={'start':{'diamond':[/^(ابني|أنشئ|اصنع|اعمل|صمم|طور|برمج|كوّد|سوي|سوّي)\s+(لي|لنا|ليا)?\s*(موقع|تطبيق|لعبة|صفحة|نظام|برنامج|مشروع|واجهة|متجر|بورتفوليو|منصة|dashboard|website|app|game|page|system|project|store|portfolio|platform|landing)/i,/^(أريد|اريد|عايز|ابغى|أبي|أبغي|محتاج|نحتاج|نريد|ودي|ودّي)\s+(موقع|تطبيق|لعبة|صفحة|نظام|برنامج|مشروع|متجر|منصة|بورتفوليو)/i,/^(create|build|make|develop|design|code|generate)\s+(me\s+)?(a|an|the)?\s*(website|webapp|web\s*app|application|app|game|page|system|project|store|portfolio|platform|landing\s*page|dashboard)/i,/^(i\s+want|i\s+need|i'd\s+like|can\s+you\s+build|can\s+you\s+create|please\s+build|please\s+create)\s+(a|an|the)?\s*(website|app|game|system|project)/i],'gold':[/^(موقع|تطبيق|لعبة|صفحة|مشروع|متجر|منصة)\s+(ل|عن|لـ|بتاع|حق|خاص\s*بـ?|يعرض|يقدم|فيه|يحتوي)/i,/\b(خلي|خليلي|سوي|سويلي|اعملي|اعمللي)\s+(موقع|تطبيق|لعبة|صفحة|مشروع|متجر)/i,/\b(موقع|تطبيق|لعبة|مشروع|متجر)\b[\s\S]{10,}(يحتوي|فيه|يعرض|يشمل|بـ|مع|contains|with|includes|has|featuring)/i],'silver':[/^(ابني|أنشئ|اصنع|اعمل|صمم|برمج)\s+(?!.*[؟?])/i,/^(build|create|make|design|develop)\s+(?!.*[?])/i,/\b(باستخدام|using|with)\s*(react|vue|angular|html|css|javascript|node|express|tailwind|bootstrap)/i],'techIndicators':[{'pattern':/\b(html|css|javascript|js|typescript|ts)\b/i,'weight':0xf},{'pattern':/\b(react|vue|angular|svelte|next\.?js|nuxt)\b/i,'weight':0x14},{'pattern':/\b(node\.?js|express|fastify|nest\.?js)\b/i,'weight':0x14},{'pattern':/\b(tailwind|bootstrap|sass|scss|styled)/i,'weight':0xf},{'pattern':/\b(mongodb|mysql|postgresql|firebase|supabase)\b/i,'weight':0x14},{'pattern':/\b(api|rest|graphql|websocket)\b/i,'weight':0xf},{'pattern':/\b(responsive|متجاوب|mobile\s*first)\b/i,'weight':0xa},{'pattern':/\b(dark\s*mode|الوضع\s*الداكن|ثيم|theme)\b/i,'weight':0xa}],'designIndicators':[{'pattern':/\b(header|footer|navbar|nav\s*bar|sidebar|hero|section)\b/i,'weight':0xf},{'pattern':/\b(هيدر|فوتر|قائمة|شريط|قسم|بطاقة|كارد)\b/i,'weight':0xf},{'pattern':/\b(button|زر|أزرار|form|فورم|نموذج|input)\b/i,'weight':0xa},{'pattern':/\b(slider|carousel|gallery|معرض|سلايدر)\b/i,'weight':0xf},{'pattern':/\b(animation|أنيميشن|حركة|تأثير|effect)\b/i,'weight':0xa},{'pattern':/\b(color|لون|ألوان|خلفية|background)\b/i,'weight':0x5}],'contentIndicators':[{'pattern':/\b(صفحة\s*(رئيسية|هوم|home|about|contact|خدمات|services))\b/i,'weight':0x14},{'pattern':/\b(قائمة\s*(طعام|منتجات|أسعار|menu|products|pricing))\b/i,'weight':0x14},{'pattern':/\b(سلة|cart|checkout|دفع|payment)\b/i,'weight':0x19},{'pattern':/\b(تسجيل|login|signup|auth|مستخدم|user)\b/i,'weight':0x14},{'pattern':/\b(لوحة\s*تحكم|dashboard|admin|إدارة)\b/i,'weight':0x19}],'negators':[{'pattern':/^(كيف|ليش|لماذا|ما\s*هو|ما\s*هي|ما\s*معنى|شو\s*يعني|ايش\s*يعني|وش\s*يعني)\b/i,'weight':-0x50},{'pattern':/^(what\s*is|what\s*are|what\s*does|how\s*to|how\s*do|how\s*can|why\s*is|why\s*do)\b/i,'weight':-0x50},{'pattern':/\b(explain|اشرح|شرح|فسّر|وضّح|علمني|teach\s*me)\b/i,'weight':-0x46},{'pattern':/\b(الفرق\s*بين|مقارنة|أفضل|أيهما|difference|compare|better|vs)\b/i,'weight':-0x3c},{'pattern':/\b(ما\s*رأيك|رأيك|نصيحة|اقتراح|opinion|advice|suggest|recommend)\b/i,'weight':-0x32},{'pattern':/\b(هل\s*يمكن|هل\s*أستطيع|هل\s*تقدر|can\s*i|can\s*you|could\s*you|is\s*it\s*possible)\b.*[؟?]$/i,'weight':-0x28},{'pattern':/[؟?]$/,'weight':-0x1e}]},'revise':{'diamond':[/^(عدّل|عدل|غيّر|غير|بدّل|بدل|أصلح|صلّح|صحح|حسّن|حسن|طوّر|طور)\s+(ال|لي\s+ال|في\s+ال)?/i,/^(change|modify|update|fix|improve|edit|alter|adjust|tweak)\s+(the|my|this)?/i,/^(أضف|اضف|ضيف|حط|زيد|ضع)\s+(ال|لي\s+)?/i,/^(add|insert|include|put|place)\s+(a|an|the|some)?/i,/^(احذف|امسح|شيل|أزل|ازل|امحي)\s+(ال)?/i,/^(remove|delete|hide|get\s*rid\s*of|take\s*out)\s+(the)?/i,/^(كبّر|كبر|صغّر|صغر|وسّع|وسع|ضيّق|ضيق)\s+(ال)?/i,/^(make\s*(it)?\s*(bigger|smaller|larger|wider|narrower))/i,/^(خلّي|خليه|خلي|اجعل|اجعله)\s+(ال)?[^؟?]+\s+(أكبر|أصغر|أعرض|أضيق|داكن|فاتح|مخفي|ظاهر)/i],'gold':[/\b(غيّر|غير|بدّل|بدل|عدّل|عدل)\s+(ال)?(لون|الخلفية|الخط|الحجم|المكان|الموقع|العرض|الطول|الهامش|الحدود)/i,/\b(change|modify|update)\s+(the)?\s*(color|background|font|size|position|width|height|margin|padding|border)/i,/\b(في|على|بـ|بتاع)\s*(الزر|القائمة|الهيدر|الفوتر|النافبار|الصورة|النص|العنوان|الخلفية|الصفحة)/i,/\b(in|on|at)\s*(the)?\s*(button|menu|header|footer|navbar|image|text|title|background|page)/i],'silver':[/\b(أبي|أريد|عايز|محتاج)\s+(أعدل|اعدل|أغير|اغير|أضيف|اضيف)/i,/\b(i\s*want\s*to|i\s*need\s*to|i'd\s*like\s*to)\s*(change|modify|add|remove|fix)/i,/\b(الزر|القائمة|الهيدر|الفوتر|السايدبار|الصورة|الأيقونة|اللوغو|الشعار)\b/i,/\b(button|menu|header|footer|sidebar|image|icon|logo)\b/i],'elementIndicators':[{'pattern':/\b(header|هيدر|الهيدر|الرأس)\b/i,'weight':0x19},{'pattern':/\b(footer|فوتر|الفوتر|التذييل)\b/i,'weight':0x19},{'pattern':/\b(navbar|nav|قائمة\s*التنقل|النافبار|القائمة)\b/i,'weight':0x19},{'pattern':/\b(button|زر|الزر|أزرار)\b/i,'weight':0x14},{'pattern':/\b(image|صورة|الصورة|صور)\b/i,'weight':0x14},{'pattern':/\b(text|نص|النص|عنوان|العنوان)\b/i,'weight':0xf},{'pattern':/\b(background|خلفية|الخلفية)\b/i,'weight':0x14},{'pattern':/\b(color|لون|اللون|ألوان)\b/i,'weight':0xf},{'pattern':/\b(font|خط|الخط|فونت)\b/i,'weight':0xf},{'pattern':/\b(size|حجم|الحجم)\b/i,'weight':0xf}],'referenceIndicators':[{'pattern':/\b(هذا|هذه|هذي|ذاك|ذيك|ذا|دا|ده|دي)\b/i,'weight':0x1e},{'pattern':/\b(this|that|these|those|the\s+current|the\s+existing)\b/i,'weight':0x1e},{'pattern':/\b(الحالي|الحالية|الموجود|الموجودة|اللي\s+عندي|اللي\s+عندنا)\b/i,'weight':0x23},{'pattern':/\b(في\s+المشروع|في\s+الموقع|في\s+الصفحة|on\s+the\s+page|in\s+the\s+project)\b/i,'weight':0x23}]},'chat':{'greetings':[/^(مرحبا|هلا|السلام\s*عليكم|السلام|صباح\s*الخير|مساء\s*الخير|أهلا|اهلا|هاي|هالو|مرحبتين|أهلين|هلو)[\s!.,]*$/i,/^(hi+|hello+|hey+|good\s*(morning|evening|afternoon|night)|howdy|yo|sup|hola|bonjour)[\s!.,]*$/i,/^(صباحو|مساؤو|صباح\s*النور|مساء\s*النور)[\s!.,]*$/i],'thanks':[/^(شكرا|شكراً|مشكور|يعطيك\s*العافية|تسلم|الله\s*يعطيك\s*العافية|ممتن|جزاك\s*الله)[\s!.,]*$/i,/^(thanks|thank\s*you|thx|ty|appreciated|much\s*appreciated|gracias)[\s!.,]*$/i,/\b(شكرا\s*جزيلا|ألف\s*شكر|thank\s*you\s*so\s*much)\b/i],'reactions':[/^(نعم|لا|أوكي|اوكي|تمام|ماشي|حلو|ممتاز|رائع|جميل|حسناً|حسنا|طيب|زين|حبيبي|يا\s*سلام|واو|يس|نو|يب|ناه)[\s!.,]*$/i,/^(yes|no|ok|okay|sure|great|awesome|nice|cool|perfect|amazing|wonderful|good|fine|alright|yep|nope|yeah|nah)[\s!.,]*$/i,/^[\u{1F600}-\u{1F64F}\u{1F4AA}\u{1F525}\u{2764}\u{1F44D}\u{2728}\u{1F389}]+$/u],'questions':[/^(ما\s*هو|ما\s*هي|ما\s*معنى|ما\s*المقصود|ماذا\s*يعني|ايش\s*يعني|شو\s*يعني|وش\s*يعني|ايش\s*هو|شو\s*هو)\b/i,/^(what\s*is|what\s*are|what\s*does|what's|whats)\b/i,/^(كيف|كيفية|ازاي|إزاي|شلون)\s+(أ|ا)?(عمل|سوي|بني|صمم|أقدر|نقدر|يمكن)/i,/^(how\s*(do|can|to|does|should|would))\b/i,/^(ليش|لماذا|ليه|لية|عشان\s*ايش)\b/i,/^(why\s*(is|are|do|does|did|would|should))\b/i,/^(هل|هلّا)\s+/i,/^(is\s+it|are\s+you|can\s+i|can\s+you|do\s+you|does\s+it|will\s+it|would\s+you)\b/i,/^(أين|وين|فين|where\s+is|where\s+are)\b/i,/^(متى|امتى|when\s+is|when\s+will|when\s+does)\b/i,/^(من\s*هو|من\s*هي|مين|who\s+is|who\s+are)\b/i],'identity':[/\b(من\s*أنت|من\s*انت|مين\s*انت|انت\s*مين|أنت\s*مين|ما\s*اسمك|شو\s*اسمك|ايش\s*اسمك)\b/i,/\b(who\s*are\s*you|what's\s*your\s*name|what\s*are\s*you|tell\s*me\s*about\s*yourself)\b/i,/\b(عرفني\s*عن\s*نفسك|قدم\s*نفسك|introduce\s*yourself)\b/i],'opinions':[/\b(ما\s*رأيك|رأيك\s*(ايش|شو|في)|شو\s*رأيك|ايش\s*رأيك|تنصحني|نصيحتك|اقتراحك)\b/i,/\b(what\s*do\s*you\s*think|your\s*opinion|what's\s*your\s*take|any\s*advice|would\s*you\s*recommend)\b/i,/\b(أفضل\s*طريقة|best\s*way|should\s*i|هل\s*أفضل)\b/i],'learning':[/\b(اشرح|شرح|فسّر|وضّح|علمني|عرفني|فهمني)\s+(لي\s*)?(معنى|كيف|ما|ايش|شو)/i,/\b(explain|describe|tell\s*me\s*about|teach\s*me|help\s*me\s*understand)\b/i,/\b(شرح\s*مفصل|بالتفصيل|step\s*by\s*step|خطوة\s*بخطوة)\b/i],'general':[/\b(أخبار|كيف\s*حالك|كيفك|شخبارك|شلونك|عامل\s*إيه|ازيك)\b/i,/\b(how\s*are\s*you|what's\s*up|how's\s*it\s*going|how\s*are\s*things)\b/i]},'clarify':{'singleWordProject':[/^(موقع|تطبيق|لعبة|صفحة|مشروع|متجر|منصة|بورتفوليو|داشبورد|ويب|آب)\.?!?$/i,/^(website|app|game|page|project|store|platform|portfolio|dashboard|webapp)\.?!?$/i],'tooShort':{'maxChars':0xf,'minCharsForBuild':0x19},'vaguePatterns':[/^(شي|شيء|حاجة|something)\s+(حلو|جميل|زين|cool|nice)$/i,/^(فكرة|idea)\s*(جديدة|new)?$/i,/^(ساعدني|help\s*me)$/i]}};function advancedLinguisticAnalysis(_0x4a5cf3){const _0x52e180=_0x50b7,_0x5ad67d=_0x1990,_0x143a1e=_0x4a5cf3[_0x5ad67d(0x19c)](),_0xed7aad=_0x143a1e[_0x5ad67d(0x1dd)](/\s+/)[_0x5ad67d(0x1d9)](_0x10adec=>_0x10adec[_0x5ad67d(0x199)]>0x0),_0x22951f=_0x143a1e[_0x5ad67d(0x1dd)](/[.!?؟،,]+/)[_0x5ad67d(0x1d9)](_0x2a0c7f=>_0x2a0c7f[_0x5ad67d(0x19c)]()),_0x3e648f=(_0x143a1e[_0x5ad67d(0x1d8)](/[\u0600-\u06FF]/g)||[])[_0x5ad67d(0x199)],_0xc56c17=(_0x143a1e[_0x5ad67d(0x1d8)](/[a-zA-Z]/g)||[])[_0x5ad67d(0x199)],_0x32eb61=_0x3e648f+_0xc56c17,_0x34c2ab={'original':_0x4a5cf3,'trimmed':_0x143a1e,'length':_0x143a1e[_0x5ad67d(0x199)],'wordCount':_0xed7aad[_0x5ad67d(0x199)],'sentenceCount':_0x22951f[_0x5ad67d(0x199)],'avgWordLength':_0xed7aad[_0x5ad67d(0x199)]>0x0?_0xed7aad[_0x5ad67d(0x196)]((_0x56a049,_0x5e98ea)=>_0x56a049+_0x5e98ea[_0x52e180(0x241)],0x0)/_0xed7aad[_0x5ad67d(0x199)]:0x0,'isVeryShort':_0x143a1e[_0x5ad67d(0x199)]<0xa,'isShort':_0x143a1e[_0x5ad67d(0x199)]>=0xa&&_0x143a1e[_0x5ad67d(0x199)]<0x1e,'isMedium':_0x143a1e[_0x5ad67d(0x199)]>=0x1e&&_0x143a1e[_0x5ad67d(0x199)]<0x64,'isLong':_0x143a1e[_0x5ad67d(0x199)]>=0x64&&_0x143a1e[_0x5ad67d(0x199)]<0x12c,'isVeryLong':_0x143a1e[_0x52e180(0x241)]>=0x12c,'language':_0x32eb61===0x0?_0x52e180(0x1d3):_0x3e648f>_0xc56c17?_0x5ad67d(0x1ea):_0x5ad67d(0x179),'arabicRatio':_0x32eb61>0x0?_0x3e648f/_0x32eb61:0x0,'isQuestion':/[?؟]$/[_0x5ad67d(0x18d)](_0x143a1e)||/^(هل|ما|كيف|لماذا|أين|متى|من|is|are|what|how|why|where|when|who|can|could|would|do|does|did)/i[_0x5ad67d(0x18d)](_0x143a1e),'isExclamation':/!$/[_0x5ad67d(0x18d)](_0x143a1e),'isCommand':/^(ابني|اعمل|صمم|غير|عدل|أضف|احذف|build|create|make|change|add|remove|fix)/i[_0x5ad67d(0x18d)](_0x143a1e),'hasEmoji':/[\p{Emoji}]/u[_0x5ad67d(0x18d)](_0x143a1e),'hasNumbers':/\d/[_0x5ad67d(0x18d)](_0x143a1e),'hasUrls':/(https?:\/\/|www\.)/i[_0x5ad67d(0x18d)](_0x143a1e),'hasCode':/[{}()\[\];=<>]/[_0x5ad67d(0x18d)](_0x143a1e)&&_0x143a1e[_0x5ad67d(0x199)]>0x14,'isGreeting':INTENT_PATTERNS[_0x5ad67d(0x190)][_0x5ad67d(0x1d5)][_0x5ad67d(0x1d6)](_0x5b4473=>_0x5b4473[_0x52e180(0x201)](_0x143a1e)),'isThanks':INTENT_PATTERNS[_0x5ad67d(0x190)]['thanks'][_0x5ad67d(0x1d6)](_0x5a79fc=>_0x5a79fc[_0x5ad67d(0x18d)](_0x143a1e)),'isReaction':INTENT_PATTERNS['chat'][_0x5ad67d(0x185)][_0x5ad67d(0x1d6)](_0x1737c5=>_0x1737c5[_0x5ad67d(0x18d)](_0x143a1e)),'isIdentityQuestion':INTENT_PATTERNS['chat'][_0x52e180(0x1ed)][_0x5ad67d(0x1d6)](_0x1254a3=>_0x1254a3[_0x52e180(0x201)](_0x143a1e)),'isSingleWordProject':INTENT_PATTERNS[_0x5ad67d(0x1cc)][_0x5ad67d(0x1e4)+_0x52e180(0x1ec)][_0x5ad67d(0x1d6)](_0x475532=>_0x475532[_0x5ad67d(0x18d)](_0x143a1e)),'startsWithCommandVerb':/^(ابني|أنشئ|اصنع|اعمل|صمم|طور|برمج|عدل|غير|أضف|احذف|build|create|make|design|develop|change|modify|add|remove)/i[_0x5ad67d(0x18d)](_0x143a1e),'mentionsProjectType':/\b(موقع|تطبيق|لعبة|صفحة|مشروع|متجر|منصة|website|app|game|page|project|store|platform|dashboard)\b/i[_0x5ad67d(0x18d)](_0x143a1e),'mentionsTech':/\b(html|css|javascript|react|vue|angular|node|express|mongodb|tailwind|bootstrap)\b/i[_0x5ad67d(0x18d)](_0x143a1e),'keywords':_0xed7aad[_0x5ad67d(0x1d9)](_0x11e941=>_0x11e941[_0x5ad67d(0x199)]>0x3)[_0x5ad67d(0x192)](0x0,0xa),'firstWord':_0xed7aad[0x0]?.[_0x5ad67d(0x19a)+'e']()||'','lastChar':_0x143a1e[_0x5ad67d(0x192)](-0x1)};return _0x34c2ab['informatio'+_0x5ad67d(0x1c4)]=((_0x34c2ab[_0x5ad67d(0x197)+_0x5ad67d(0x1d7)]?0x1e:0x0)+(_0x34c2ab[_0x5ad67d(0x1e3)+'ch']?0x14:0x0)+(_0x34c2ab['wordCount']>0x5?0xf:0x0)+(_0x34c2ab[_0x5ad67d(0x1dc)]>0xa?0xf:0x0)+(_0x34c2ab[_0x5ad67d(0x1a0)]||_0x34c2ab[_0x5ad67d(0x1b6)]?0x14:0x0))/0x64,_0x34c2ab;}function advancedSessionAnalysis(_0x25a6e7){const _0x25403a=_0x50b7,_0x4c78c=_0x1990,_0x3e9576=_0x25a6e7?.[_0x4c78c(0x17c)]?.[_0x4c78c(0x1ec)]||[],_0x1d0a0f=_0x25a6e7?.[_0x4c78c(0x190)]?.[_0x4c78c(0x187)]||[],_0x2d6e68=_0x1d0a0f[_0x4c78c(0x1d9)](_0x14b226=>_0x14b226['role']===_0x25403a(0x228)),_0x17bb1e=_0x1d0a0f[_0x4c78c(0x1d9)](_0x3c8864=>_0x3c8864[_0x25403a(0x1e4)]===_0x4c78c(0x195));return{'hasProject':_0x3e9576[_0x4c78c(0x199)]>0x0,'projectVersion':_0x3e9576[_0x4c78c(0x199)],'projectPath':_0x3e9576[_0x4c78c(0x199)]>0x0?'v'+_0x3e9576[_0x4c78c(0x199)]:null,'lastProjectQuality':_0x3e9576[_0x25403a(0x22f)](-0x1)[0x0]?.[_0x25403a(0x1f0)]||0x0,'lastProjectTime':_0x3e9576[_0x4c78c(0x192)](-0x1)[0x0]?.['createdAt']||0x0,'messageCount':_0x1d0a0f[_0x25403a(0x241)],'userMessageCount':_0x2d6e68[_0x4c78c(0x199)],'isNewSession':_0x1d0a0f[_0x4c78c(0x199)]===0x0,'isFirstMessage':_0x2d6e68[_0x4c78c(0x199)]===0x0,'lastUserMessage':_0x2d6e68[_0x25403a(0x22f)](-0x1)[0x0]?.[_0x4c78c(0x1aa)]||'','lastAssistantMessage':_0x17bb1e[_0x4c78c(0x192)](-0x1)[0x0]?.[_0x4c78c(0x1aa)]||'','last3UserMessages':_0x2d6e68[_0x25403a(0x22f)](-0x3)[_0x4c78c(0x1bf)](_0x3cc680=>_0x3cc680[_0x4c78c(0x1aa)]),'projectType':_0x25a6e7?.[_0x25403a(0x1d1)]?.[_0x4c78c(0x1b7)]||_0x4c78c(0x19d),'waitingForClarification':_0x25a6e7?.[_0x4c78c(0x186)]?.[_0x4c78c(0x1d4)+_0x4c78c(0x1b8)]?.[_0x4c78c(0x1d1)]===!![],'clarificationQuestions':_0x25a6e7?.[_0x4c78c(0x186)]?.[_0x4c78c(0x1d4)+_0x4c78c(0x1b8)]?.[_0x4c78c(0x1c8)]||[],'originalRequest':_0x25a6e7?.[_0x25403a(0x22a)]?.[_0x4c78c(0x1d4)+_0x4c78c(0x1b8)]?.['originalRe'+_0x4c78c(0x1ac)]||'','conversationTone':analyzeConversationTone(_0x1d0a0f),'sessionAge':_0x25a6e7?.[_0x4c78c(0x1af)]?Date[_0x4c78c(0x1de)]()-_0x25a6e7[_0x4c78c(0x1af)]:0x0,'lastActivityAge':_0x25a6e7?.[_0x4c78c(0x1e2)]?Date[_0x4c78c(0x1de)]()-_0x25a6e7[_0x4c78c(0x1e2)]:0x0,'userPace':_0x2d6e68[_0x25403a(0x241)]>0x3?_0x4c78c(0x17a):_0x25403a(0x1cf)};}function analyzeConversationTone(_0x3c0a33){const _0x1a5db4=_0x1990;if(!_0x3c0a33||_0x3c0a33[_0x1a5db4(0x199)]===0x0)return'neutral';const _0x81084a=_0x3c0a33[_0x1a5db4(0x192)](-0x5);let _0x22cc37=0x0,_0x33feb0=0x0;_0x81084a[_0x1a5db4(0x1c5)](_0xce4869=>{const _0x41dbf2=_0x50b7,_0x27ba0a=_0x1a5db4,_0x1763c6=_0xce4869[_0x41dbf2(0x1f3)]?.[_0x27ba0a(0x19a)+'e']()||'';/شكر|ممتاز|رائع|حلو|thanks|great|awesome|perfect|👍|❤️|🔥/[_0x41dbf2(0x201)](_0x1763c6)&&_0x22cc37++,/مشكلة|خطأ|سيء|غلط|error|problem|bad|wrong|😤|😡/[_0x41dbf2(0x201)](_0x1763c6)&&_0x33feb0++;});if(_0x22cc37>_0x33feb0)return _0x1a5db4(0x178);if(_0x33feb0>_0x22cc37)return _0x1a5db4(0x18b);return _0x1a5db4(0x1b2);}function _0x1990(_0x565351,_0x5107a5){const _0x18852d=_0x50b7;_0x565351=_0x565351-0x177;const _0x1b321d=_0x3ac3();let _0x57170f=_0x1b321d[_0x565351];if(_0x1990[_0x18852d(0x1d5)]===undefined){var _0x483632=function(_0x97fa84){const _0x1ff444=_0x18852d,_0x1909b9='abcdefghij'+'klmnopqrst'+'uvwxyzABCD'+_0x1ff444(0x1c9)+_0x1ff444(0x20a)+_0x1ff444(0x1ce)+_0x1ff444(0x214);let _0x570d26='',_0x56333f='';for(let _0x1ffe5f=0x0,_0x2a1be2,_0x564e02,_0x1c1e64=0x0;_0x564e02=_0x97fa84[_0x1ff444(0x265)](_0x1c1e64++);~_0x564e02&&(_0x2a1be2=_0x1ffe5f%0x4?_0x2a1be2*0x40+_0x564e02:_0x564e02,_0x1ffe5f++%0x4)?_0x570d26+=String[_0x1ff444(0x235)+'de'](0xff&_0x2a1be2>>(-0x2*_0x1ffe5f&0x6)):0x0){_0x564e02=_0x1909b9[_0x1ff444(0x234)](_0x564e02);}for(let _0x1cb23a=0x0,_0x1931b3=_0x570d26[_0x1ff444(0x241)];_0x1cb23a<_0x1931b3;_0x1cb23a++){_0x56333f+='%'+('00'+_0x570d26['charCodeAt'](_0x1cb23a)[_0x1ff444(0x20f)](0x10))[_0x1ff444(0x22f)](-0x2);}return decodeURIComponent(_0x56333f);};_0x1990[_0x18852d(0x21a)]=_0x483632,_0x1990[_0x18852d(0x1ef)]={},_0x1990[_0x18852d(0x1d5)]=!![];}const _0x1d0455=_0x1b321d[0x0],_0x481ab5=_0x565351+_0x1d0455,_0x4f12bd=_0x1990['ltXlir'][_0x481ab5];return!_0x4f12bd?(_0x57170f=_0x1990['hkwXqJ'](_0x57170f),_0x1990[_0x18852d(0x1ef)][_0x481ab5]=_0x57170f):_0x57170f=_0x4f12bd,_0x57170f;}function _0x50b7(_0xe9b8b,_0x36840a){_0xe9b8b=_0xe9b8b-0x1b1;const _0x3fc954=_0x3fc9();let _0x50b74e=_0x3fc954[_0xe9b8b];if(_0x50b7['oYeYtv']===undefined){var _0x43d8cc=function(_0x2d01ad){const _0x52a8fb='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3367ec='',_0x4c2f20='';for(let _0x476408=0x0,_0x101f6c,_0xa98d26,_0x369305=0x0;_0xa98d26=_0x2d01ad['charAt'](_0x369305++);~_0xa98d26&&(_0x101f6c=_0x476408%0x4?_0x101f6c*0x40+_0xa98d26:_0xa98d26,_0x476408++%0x4)?_0x3367ec+=String['fromCharCode'](0xff&_0x101f6c>>(-0x2*_0x476408&0x6)):0x0){_0xa98d26=_0x52a8fb['indexOf'](_0xa98d26);}for(let _0x4a5cf3=0x0,_0x5ad67d=_0x3367ec['length'];_0x4a5cf3<_0x5ad67d;_0x4a5cf3++){_0x4c2f20+='%'+('00'+_0x3367ec['charCodeAt'](_0x4a5cf3)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x4c2f20);};_0x50b7['zoYVvM']=_0x43d8cc,_0x50b7['FXJUbH']={},_0x50b7['oYeYtv']=!![];}const _0x19f3e0=_0x3fc954[0x0],_0x3a478a=_0xe9b8b+_0x19f3e0,_0x1a24eb=_0x50b7['FXJUbH'][_0x3a478a];return!_0x1a24eb?(_0x50b74e=_0x50b7['zoYVvM'](_0x50b74e),_0x50b7['FXJUbH'][_0x3a478a]=_0x50b74e):_0x50b74e=_0x1a24eb,_0x50b74e;}function calculateDetailedIntentScores(_0x22b9e8,_0x2c9a7d,_0x29796e){const _0x1634fe=_0x50b7,_0x4ef52f=_0x1990,_0x1c9d7e={'start':{'total':0x0,'breakdown':{}},'revise':{'total':0x0,'breakdown':{}},'chat':{'total':0x0,'breakdown':{}},'clarify':{'total':0x0,'breakdown':{}}};INTENT_PATTERNS[_0x4ef52f(0x1ad)][_0x4ef52f(0x1eb)][_0x4ef52f(0x1d6)](_0xfce545=>_0xfce545[_0x1634fe(0x201)](_0x22b9e8))&&(_0x1c9d7e['start'][_0x4ef52f(0x1ce)][_0x4ef52f(0x1eb)]=0x64,_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]+=0x64),INTENT_PATTERNS[_0x4ef52f(0x1ad)][_0x4ef52f(0x181)][_0x4ef52f(0x1d6)](_0x228d02=>_0x228d02[_0x1634fe(0x201)](_0x22b9e8))&&(_0x1c9d7e[_0x1634fe(0x21b)][_0x1634fe(0x245)]['gold']=0x46,_0x1c9d7e[_0x1634fe(0x21b)][_0x4ef52f(0x19b)]+=0x46),INTENT_PATTERNS[_0x4ef52f(0x1ad)][_0x4ef52f(0x1b4)][_0x4ef52f(0x1d6)](_0x3124d2=>_0x3124d2[_0x4ef52f(0x18d)](_0x22b9e8))&&(_0x1c9d7e[_0x1634fe(0x21b)]['breakdown'][_0x4ef52f(0x1b4)]=0x28,_0x1c9d7e[_0x1634fe(0x21b)][_0x4ef52f(0x19b)]+=0x28);let _0x100da7=0x0;INTENT_PATTERNS[_0x4ef52f(0x1ad)][_0x4ef52f(0x1df)+_0x4ef52f(0x191)][_0x4ef52f(0x1c5)](_0x22fcee=>{const _0xe978b=_0x1634fe,_0x27614a=_0x4ef52f;if(_0x22fcee[_0xe978b(0x1bf)][_0xe978b(0x201)](_0x22b9e8))_0x100da7+=_0x22fcee[_0x27614a(0x1ed)];}),_0x100da7>0x0&&(_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x1ce)][_0x4ef52f(0x18c)]=Math[_0x4ef52f(0x1e1)](0x32,_0x100da7),_0x1c9d7e[_0x1634fe(0x21b)][_0x4ef52f(0x19b)]+=Math[_0x4ef52f(0x1e1)](0x32,_0x100da7));let _0xde8ec3=0x0;INTENT_PATTERNS[_0x4ef52f(0x1ad)][_0x4ef52f(0x18e)+_0x4ef52f(0x1ba)][_0x4ef52f(0x1c5)](_0x5d5d0c=>{const _0x4ecdb6=_0x1634fe,_0x39a7cd=_0x4ef52f;if(_0x5d5d0c[_0x39a7cd(0x19f)][_0x4ecdb6(0x201)](_0x22b9e8))_0xde8ec3+=_0x5d5d0c[_0x4ecdb6(0x267)];}),_0xde8ec3>0x0&&(_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x1ce)][_0x1634fe(0x1ea)]=Math['min'](0x28,_0xde8ec3),_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]+=Math[_0x4ef52f(0x1e1)](0x28,_0xde8ec3));let _0x10d8df=0x0;INTENT_PATTERNS[_0x4ef52f(0x1ad)][_0x4ef52f(0x182)+_0x4ef52f(0x1be)][_0x4ef52f(0x1c5)](_0xcf6583=>{const _0x3dede0=_0x4ef52f;if(_0xcf6583[_0x3dede0(0x19f)][_0x3dede0(0x18d)](_0x22b9e8))_0x10d8df+=_0xcf6583[_0x3dede0(0x1ed)];}),_0x10d8df>0x0&&(_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1aa)]=Math[_0x4ef52f(0x1e1)](0x32,_0x10d8df),_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]+=Math[_0x4ef52f(0x1e1)](0x32,_0x10d8df)),INTENT_PATTERNS[_0x4ef52f(0x1ad)]['negators'][_0x4ef52f(0x1c5)](_0x78dbdc=>{const _0x785c6c=_0x1634fe,_0x3d5579=_0x4ef52f;_0x78dbdc[_0x3d5579(0x19f)][_0x3d5579(0x18d)](_0x22b9e8)&&(_0x1c9d7e[_0x3d5579(0x1ad)][_0x3d5579(0x1ce)][_0x785c6c(0x1e0)]=(_0x1c9d7e[_0x3d5579(0x1ad)]['breakdown'][_0x3d5579(0x193)]||0x0)+_0x78dbdc[_0x3d5579(0x1ed)],_0x1c9d7e[_0x3d5579(0x1ad)][_0x3d5579(0x19b)]+=_0x78dbdc[_0x3d5579(0x1ed)]);}),_0x2c9a7d[_0x4ef52f(0x1a0)]&&_0x1c9d7e[_0x4ef52f(0x1ad)][_0x1634fe(0x1b7)]>0x1e&&(_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x1ce)][_0x4ef52f(0x184)+'s']=0x19,_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]+=0x19),_0x2c9a7d[_0x4ef52f(0x1b6)]&&_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]>0x1e&&(_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x1ce)][_0x4ef52f(0x184)+'s']=0x28,_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]+=0xf),_0x2c9a7d[_0x4ef52f(0x183)+_0x4ef52f(0x1c4)]>0.5&&_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]>0x14&&(_0x1c9d7e[_0x4ef52f(0x1ad)][_0x1634fe(0x245)][_0x1634fe(0x1fc)+'us']=Math[_0x1634fe(0x25e)](_0x2c9a7d[_0x4ef52f(0x183)+_0x4ef52f(0x1c4)]*0x1e),_0x1c9d7e[_0x1634fe(0x21b)][_0x4ef52f(0x19b)]+=Math[_0x4ef52f(0x1cb)](_0x2c9a7d['informatio'+_0x4ef52f(0x1c4)]*0x1e));if(_0x29796e[_0x4ef52f(0x1a1)]){INTENT_PATTERNS[_0x4ef52f(0x17d)][_0x4ef52f(0x1eb)][_0x4ef52f(0x1d6)](_0x528761=>_0x528761[_0x4ef52f(0x18d)](_0x22b9e8))&&(_0x1c9d7e[_0x1634fe(0x257)][_0x1634fe(0x245)][_0x4ef52f(0x1eb)]=0x64,_0x1c9d7e[_0x1634fe(0x257)][_0x4ef52f(0x19b)]+=0x64),INTENT_PATTERNS[_0x4ef52f(0x17d)][_0x1634fe(0x222)][_0x4ef52f(0x1d6)](_0x5f0950=>_0x5f0950[_0x1634fe(0x201)](_0x22b9e8))&&(_0x1c9d7e[_0x4ef52f(0x17d)]['breakdown'][_0x4ef52f(0x181)]=0x46,_0x1c9d7e[_0x4ef52f(0x17d)][_0x1634fe(0x1b7)]+=0x46),INTENT_PATTERNS[_0x4ef52f(0x17d)][_0x4ef52f(0x1b4)][_0x4ef52f(0x1d6)](_0x1e6b29=>_0x1e6b29[_0x4ef52f(0x18d)](_0x22b9e8))&&(_0x1c9d7e[_0x4ef52f(0x17d)][_0x1634fe(0x245)][_0x4ef52f(0x1b4)]=0x2d,_0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x19b)]+=0x2d);let _0x1b02bf=0x0;INTENT_PATTERNS['revise'][_0x4ef52f(0x1a8)+_0x1634fe(0x1f2)]['forEach'](_0x3ad881=>{const _0x294fb3=_0x1634fe,_0x1d0db9=_0x4ef52f;if(_0x3ad881[_0x294fb3(0x1bf)][_0x1d0db9(0x18d)](_0x22b9e8))_0x1b02bf+=_0x3ad881[_0x1d0db9(0x1ed)];}),_0x1b02bf>0x0&&(_0x1c9d7e[_0x4ef52f(0x17d)][_0x1634fe(0x245)][_0x1634fe(0x232)]=Math[_0x4ef52f(0x1e1)](0x3c,_0x1b02bf),_0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x19b)]+=Math[_0x4ef52f(0x1e1)](0x3c,_0x1b02bf));let _0x52b79c=0x0;INTENT_PATTERNS[_0x1634fe(0x257)][_0x4ef52f(0x1d2)+_0x1634fe(0x1cb)][_0x4ef52f(0x1c5)](_0x1742f8=>{const _0x118218=_0x1634fe,_0x1af9ec=_0x4ef52f;if(_0x1742f8[_0x1af9ec(0x19f)][_0x1af9ec(0x18d)](_0x22b9e8))_0x52b79c+=_0x1742f8[_0x118218(0x267)];}),_0x52b79c>0x0&&(_0x1c9d7e[_0x4ef52f(0x17d)][_0x1634fe(0x245)][_0x4ef52f(0x1d3)]=Math[_0x4ef52f(0x1e1)](0x32,_0x52b79c),_0x1c9d7e[_0x1634fe(0x257)][_0x4ef52f(0x19b)]+=Math[_0x1634fe(0x220)](0x32,_0x52b79c)),_0x29796e[_0x4ef52f(0x1da)+_0x4ef52f(0x1c2)]<0x5*0x3c*0x3e8&&(_0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1c6)+_0x4ef52f(0x1d0)]=0x14,_0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x19b)]+=0x14);}else _0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x19b)]=-0x3e7,_0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x1ce)][_0x4ef52f(0x19e)]=-0x3e7;_0x2c9a7d[_0x1634fe(0x226)]&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x1634fe(0x245)][_0x4ef52f(0x1c0)]=0x64,_0x1c9d7e['chat'][_0x4ef52f(0x19b)]+=0x64),_0x2c9a7d[_0x4ef52f(0x1c9)]&&(_0x1c9d7e[_0x1634fe(0x1e6)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1a9)]=0x64,_0x1c9d7e[_0x1634fe(0x1e6)][_0x4ef52f(0x19b)]+=0x64),_0x2c9a7d[_0x4ef52f(0x1a4)]&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x1ce)][_0x1634fe(0x216)]=0x64,_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x19b)]+=0x64),_0x2c9a7d['isIdentity'+_0x4ef52f(0x17e)]&&(_0x1c9d7e[_0x4ef52f(0x190)]['breakdown'][_0x4ef52f(0x1e8)]=0x64,_0x1c9d7e[_0x1634fe(0x1e6)][_0x4ef52f(0x19b)]+=0x64),INTENT_PATTERNS[_0x4ef52f(0x190)][_0x1634fe(0x1b3)][_0x1634fe(0x1c7)](_0x513cd4=>_0x513cd4[_0x1634fe(0x201)](_0x22b9e8))&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x1634fe(0x245)][_0x4ef52f(0x1e0)]=0x50,_0x1c9d7e[_0x4ef52f(0x190)][_0x1634fe(0x1b7)]+=0x50),INTENT_PATTERNS[_0x4ef52f(0x190)][_0x4ef52f(0x1ca)][_0x4ef52f(0x1d6)](_0x3d3c76=>_0x3d3c76[_0x4ef52f(0x18d)](_0x22b9e8))&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1a6)]=0x55,_0x1c9d7e[_0x4ef52f(0x190)][_0x1634fe(0x1b7)]+=0x55),INTENT_PATTERNS[_0x1634fe(0x1e6)][_0x4ef52f(0x1c7)][_0x4ef52f(0x1d6)](_0x672028=>_0x672028[_0x4ef52f(0x18d)](_0x22b9e8))&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1c7)]=0x5a,_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x19b)]+=0x5a),INTENT_PATTERNS[_0x4ef52f(0x190)][_0x4ef52f(0x1bd)][_0x1634fe(0x1c7)](_0x399cf8=>_0x399cf8[_0x4ef52f(0x18d)](_0x22b9e8))&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x1ce)][_0x1634fe(0x24e)]=0x55,_0x1c9d7e['chat'][_0x4ef52f(0x19b)]+=0x55),_0x2c9a7d[_0x4ef52f(0x1e5)]&&_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x19b)]<0x32&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x1634fe(0x245)]['questionMa'+'rk']=0x32,_0x1c9d7e['chat'][_0x4ef52f(0x19b)]+=0x32),_0x2c9a7d[_0x4ef52f(0x17b)+_0x1634fe(0x1fd)]&&(_0x1c9d7e['clarify']['breakdown'][_0x4ef52f(0x1e4)]=0x64,_0x1c9d7e[_0x4ef52f(0x1cc)][_0x1634fe(0x1b7)]+=0x64,_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x1ce)]['singleWord'+'Penalty']=-0x3c,_0x1c9d7e[_0x1634fe(0x21b)][_0x4ef52f(0x19b)]-=0x3c),_0x1c9d7e['start'][_0x4ef52f(0x19b)]>0x1e&&_0x2c9a7d[_0x4ef52f(0x199)]<INTENT_PATTERNS[_0x4ef52f(0x1cc)][_0x4ef52f(0x188)][_0x4ef52f(0x1c3)+_0x1634fe(0x1e8)]&&!_0x2c9a7d[_0x4ef52f(0x1e5)]&&(_0x1c9d7e[_0x1634fe(0x209)]['breakdown'][_0x1634fe(0x206)]=0x46,_0x1c9d7e[_0x4ef52f(0x1cc)][_0x4ef52f(0x19b)]+=0x46),INTENT_PATTERNS['clarify'][_0x4ef52f(0x18a)+_0x4ef52f(0x198)][_0x4ef52f(0x1d6)](_0x323ab5=>_0x323ab5[_0x1634fe(0x201)](_0x22b9e8))&&(_0x1c9d7e[_0x4ef52f(0x1cc)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1bb)]=0x50,_0x1c9d7e[_0x4ef52f(0x1cc)][_0x4ef52f(0x19b)]+=0x50);if(_0x29796e[_0x4ef52f(0x177)+_0x4ef52f(0x1b5)+_0x4ef52f(0x1cd)]){if(_0x2c9a7d[_0x4ef52f(0x1dc)]>=0x5&&!_0x2c9a7d[_0x4ef52f(0x1e5)])_0x1c9d7e[_0x1634fe(0x21b)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1d4)+_0x4ef52f(0x1a5)]=0x50,_0x1c9d7e[_0x1634fe(0x21b)][_0x1634fe(0x1b7)]+=0x50,_0x1c9d7e[_0x1634fe(0x209)][_0x1634fe(0x245)][_0x1634fe(0x200)]=-0x32,_0x1c9d7e[_0x4ef52f(0x1cc)][_0x1634fe(0x1b7)]-=0x32;else _0x2c9a7d[_0x4ef52f(0x1e5)]&&(_0x1c9d7e[_0x4ef52f(0x190)][_0x1634fe(0x245)][_0x4ef52f(0x1ab)+_0x4ef52f(0x1bc)]=0x3c,_0x1c9d7e[_0x4ef52f(0x190)]['total']+=0x3c);}return _0x29796e[_0x4ef52f(0x194)+'on']&&_0x2c9a7d[_0x4ef52f(0x1a7)]&&(_0x1c9d7e[_0x1634fe(0x1e6)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1e6)+_0x4ef52f(0x1e9)]=0x1e,_0x1c9d7e[_0x4ef52f(0x190)][_0x4ef52f(0x19b)]+=0x1e),_0x29796e[_0x1634fe(0x1eb)]&&_0x2c9a7d[_0x4ef52f(0x18f)]&&_0x2c9a7d[_0x1634fe(0x1e5)+_0x4ef52f(0x1db)+'b']&&!_0x2c9a7d[_0x1634fe(0x26b)]&&_0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x19b)]>0x14&&(_0x1c9d7e[_0x1634fe(0x257)][_0x4ef52f(0x1ce)][_0x4ef52f(0x1e7)+'nd']=0x19,_0x1c9d7e[_0x4ef52f(0x17d)][_0x4ef52f(0x19b)]+=0x19),!_0x29796e[_0x4ef52f(0x1a1)]&&_0x2c9a7d[_0x1634fe(0x1e5)+_0x4ef52f(0x1db)+'b']&&_0x2c9a7d[_0x1634fe(0x1be)+_0x4ef52f(0x1d7)]&&!_0x2c9a7d[_0x4ef52f(0x1e5)]&&(_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x1ce)][_0x1634fe(0x1c8)+_0x4ef52f(0x1b9)]=0x1e,_0x1c9d7e[_0x4ef52f(0x1ad)][_0x4ef52f(0x19b)]+=0x1e),_0x1c9d7e;}export{INTENT_PATTERNS,advancedLinguisticAnalysis,advancedSessionAnalysis,analyzeConversationTone,calculateDetailedIntentScores};function _0x3ac3(){const _0x207051=_0x50b7,_0x566d1c=[_0x207051(0x261),_0x207051(0x255)+'4',_0x207051(0x1e9)+_0x207051(0x243),_0x207051(0x239)+_0x207051(0x1ca),_0x207051(0x1d6),_0x207051(0x242)+_0x207051(0x21c),_0x207051(0x233)+_0x207051(0x22d),_0x207051(0x1b9)+_0x207051(0x202),_0x207051(0x24b)+'5Z',_0x207051(0x238),_0x207051(0x221)+'m',_0x207051(0x1da)+'q',_0x207051(0x250)+'0','DMfNDwvqyx'+_0x207051(0x215),_0x207051(0x25d)+'u',_0x207051(0x1f8),_0x207051(0x1bb),_0x207051(0x219)+'5KAq','AxntAg9YDa',_0x207051(0x21e),_0x207051(0x246),_0x207051(0x20e),_0x207051(0x1ff)+'4',_0x207051(0x1c1)+_0x207051(0x1b6),_0x207051(0x268)+'50',_0x207051(0x24d),_0x207051(0x218)+_0x207051(0x240),'CM5Z',_0x207051(0x217),_0x207051(0x24c)+_0x207051(0x205),_0x207051(0x266),_0x207051(0x244),_0x207051(0x1fb),_0x207051(0x1ba)+'n0','Cgf0DgvYBG',_0x207051(0x23a),_0x207051(0x22b)+'vJDa','mJa3nZeWoh'+'DICKLcDa',_0x207051(0x23e)+'0',_0x207051(0x224)+_0x207051(0x23f),'Aw9Uqw5ZD2'+'vY',_0x207051(0x1b1),_0x207051(0x1bc)+'LUzW',_0x207051(0x22c)+_0x207051(0x21c),_0x207051(0x1dd),_0x207051(0x253),'y291BNrLCL'+'f1zq',_0x207051(0x1bd),'C3rHCNq',_0x207051(0x1d9)+_0x207051(0x1d8),'y3jLyxrLze'+'f0',_0x207051(0x20d)+_0x207051(0x1f1),_0x207051(0x211)+'nv',_0x207051(0x1c4),'mZm3oduZn3'+'rQBM5zAa',_0x207051(0x259),_0x207051(0x249)+_0x207051(0x1f7),'Axnwzxj5tg'+_0x207051(0x1e7),'DhLWzq',_0x207051(0x25f),_0x207051(0x24a),_0x207051(0x1ee),_0x207051(0x1f5),_0x207051(0x230),'z2vUzxjHBa',_0x207051(0x1d0),_0x207051(0x210),_0x207051(0x237)+'C',_0x207051(0x24f)+_0x207051(0x20b),_0x207051(0x1b5),_0x207051(0x25a)+_0x207051(0x1e2),_0x207051(0x25c)+'K',_0x207051(0x21f),'CMvJzw50uh'+_0x207051(0x1c0),'BgvHCM5PBM'+'C',_0x207051(0x213)+'5Z',_0x207051(0x23b)+'m',_0x207051(0x248)+'m',_0x207051(0x247),_0x207051(0x1c5),_0x207051(0x1c2),_0x207051(0x203)+'DU',_0x207051(0x1e3),'zwn0',_0x207051(0x1d2),_0x207051(0x207)+_0x207051(0x1dc),'CMvMzxjLBM'+_0x207051(0x26a),'y2XHCMLMAw'+'nHDa',_0x207051(0x237)+'DZ',_0x207051(0x256),_0x207051(0x263)+'bL',_0x207051(0x264),_0x207051(0x231),_0x207051(0x1b2)+'L2Aq',_0x207051(0x227)+_0x207051(0x1cc),'D29YzenVDw'+'50',_0x207051(0x1c3),_0x207051(0x25b),_0x207051(0x1df)+_0x207051(0x269),'CxvLC3rPB2'+'4',_0x207051(0x23c),_0x207051(0x1f4)+'f0','BwvUDgLVBN'+_0x207051(0x1b4),_0x207051(0x1db)+_0x207051(0x225),_0x207051(0x260)+_0x207051(0x23f),_0x207051(0x1f6)+_0x207051(0x23f),'C2HVCNrdB2'+_0x207051(0x1cd),_0x207051(0x1b8)+'K','r3jLzxrPBM'+'C',_0x207051(0x223),_0x207051(0x1d4),_0x207051(0x26c)+'m',_0x207051(0x262),'D2fPDgLUz0'+_0x207051(0x236),_0x207051(0x212)+'u',_0x207051(0x1de),_0x207051(0x23d),_0x207051(0x1f9)+_0x207051(0x1d7),_0x207051(0x1e1)];return _0x3ac3=function(){return _0x566d1c;},_0x3ac3();}
+// server/config/linguistics.js
+// ═══════════════════════════════════════════════════════════════════
+// 👂 LINGUISTICS ENGINE (المحرك اللغوي)
+// ═══════════════════════════════════════════════════════════════════
+//
+// ⚠️ ملف اللغويات كبير جداً (~680 سطر)
+// 📋 تعليمات النسخ الدقيقة:
+//
+// من server.js انسخ التالي:
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 1. const INTENT_PATTERNS = { ... }     → سطر 18519 إلى 18775
+// 2. function advancedLinguisticAnalysis → سطر 18777 إلى 18859
+// 3. function advancedSessionAnalysis    → سطر 18861 إلى 18907
+// 4. function analyzeConversationTone    → سطر 18909 إلى 18932
+// 5. function calculateDetailedIntentScores → سطر 18934 إلى 19196
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+//
+// 💡 نصيحة: استخدم Ctrl+G في VS Code للذهاب لسطر محدد
+//
+// ═══════════════════════════════════════════════════════════════════
+
+// ⬇️⬇️⬇️ الصق هنا (كل الكود من سطر 18519 إلى 19196) ⬇️⬇️⬇️
+const INTENT_PATTERNS = {
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // 🚀 START — أنماط بدء مشروع جديد
+    // ═══════════════════════════════════════════════════════════════════════════
+    start: {
+        // 💎 أنماط ماسية (100% بناء مؤكد)
+        diamond: [
+            // أفعال أمر مباشرة + نوع المشروع
+            /^(ابني|أنشئ|اصنع|اعمل|صمم|طور|برمج|كوّد|سوي|سوّي)\s+(لي|لنا|ليا)?\s*(موقع|تطبيق|لعبة|صفحة|نظام|برنامج|مشروع|واجهة|متجر|بورتفوليو|منصة|dashboard|website|app|game|page|system|project|store|portfolio|platform|landing)/i,
+
+            // "أريد/عايز" + نوع المشروع
+            /^(أريد|اريد|عايز|ابغى|أبي|أبغي|محتاج|نحتاج|نريد|ودي|ودّي)\s+(موقع|تطبيق|لعبة|صفحة|نظام|برنامج|مشروع|متجر|منصة|بورتفوليو)/i,
+
+            // إنجليزي مباشر
+            /^(create|build|make|develop|design|code|generate)\s+(me\s+)?(a|an|the)?\s*(website|webapp|web\s*app|application|app|game|page|system|project|store|portfolio|platform|landing\s*page|dashboard)/i,
+
+            // "I want/need" + project
+            /^(i\s+want|i\s+need|i'd\s+like|can\s+you\s+build|can\s+you\s+create|please\s+build|please\s+create)\s+(a|an|the)?\s*(website|app|game|system|project)/i,
+        ],
+
+        // 🥇 أنماط ذهبية (90% بناء)
+        gold: [
+            // نوع المشروع في البداية + وصف
+            /^(موقع|تطبيق|لعبة|صفحة|مشروع|متجر|منصة)\s+(ل|عن|لـ|بتاع|حق|خاص\s*بـ?|يعرض|يقدم|فيه|يحتوي)/i,
+
+            // "خلي/سوي لي" + مشروع
+            /\b(خلي|خليلي|سوي|سويلي|اعملي|اعمللي)\s+(موقع|تطبيق|لعبة|صفحة|مشروع|متجر)/i,
+
+            // وصف مشروع مفصل (يذكر ميزات)
+            /\b(موقع|تطبيق|لعبة|مشروع|متجر)\b[\s\S]{10,}(يحتوي|فيه|يعرض|يشمل|بـ|مع|contains|with|includes|has|featuring)/i,
+        ],
+
+        // 🥈 أنماط فضية (70% بناء - تحتاج تأكيد من السياق)
+        silver: [
+            // أفعال بناء بدون ذكر نوع المشروع صراحة
+            /^(ابني|أنشئ|اصنع|اعمل|صمم|برمج)\s+(?!.*[؟?])/i,
+            /^(build|create|make|design|develop)\s+(?!.*[?])/i,
+
+            // ذكر تقنيات محددة
+            /\b(باستخدام|using|with)\s*(react|vue|angular|html|css|javascript|node|express|tailwind|bootstrap)/i,
+        ],
+
+        // 🔧 مؤشرات تقنية (تضيف نقاط)
+        techIndicators: [
+            { pattern: /\b(html|css|javascript|js|typescript|ts)\b/i, weight: 15 },
+            { pattern: /\b(react|vue|angular|svelte|next\.?js|nuxt)\b/i, weight: 20 },
+            { pattern: /\b(node\.?js|express|fastify|nest\.?js)\b/i, weight: 20 },
+            { pattern: /\b(tailwind|bootstrap|sass|scss|styled)/i, weight: 15 },
+            { pattern: /\b(mongodb|mysql|postgresql|firebase|supabase)\b/i, weight: 20 },
+            { pattern: /\b(api|rest|graphql|websocket)\b/i, weight: 15 },
+            { pattern: /\b(responsive|متجاوب|mobile\s*first)\b/i, weight: 10 },
+            { pattern: /\b(dark\s*mode|الوضع\s*الداكن|ثيم|theme)\b/i, weight: 10 },
+        ],
+
+        // 🎨 مؤشرات تصميمية (تضيف نقاط)
+        designIndicators: [
+            { pattern: /\b(header|footer|navbar|nav\s*bar|sidebar|hero|section)\b/i, weight: 15 },
+            { pattern: /\b(هيدر|فوتر|قائمة|شريط|قسم|بطاقة|كارد)\b/i, weight: 15 },
+            { pattern: /\b(button|زر|أزرار|form|فورم|نموذج|input)\b/i, weight: 10 },
+            { pattern: /\b(slider|carousel|gallery|معرض|سلايدر)\b/i, weight: 15 },
+            { pattern: /\b(animation|أنيميشن|حركة|تأثير|effect)\b/i, weight: 10 },
+            { pattern: /\b(color|لون|ألوان|خلفية|background)\b/i, weight: 5 },
+        ],
+
+        // 📝 مؤشرات المحتوى (تضيف نقاط)
+        contentIndicators: [
+            { pattern: /\b(صفحة\s*(رئيسية|هوم|home|about|contact|خدمات|services))\b/i, weight: 20 },
+            { pattern: /\b(قائمة\s*(طعام|منتجات|أسعار|menu|products|pricing))\b/i, weight: 20 },
+            { pattern: /\b(سلة|cart|checkout|دفع|payment)\b/i, weight: 25 },
+            { pattern: /\b(تسجيل|login|signup|auth|مستخدم|user)\b/i, weight: 20 },
+            { pattern: /\b(لوحة\s*تحكم|dashboard|admin|إدارة)\b/i, weight: 25 },
+        ],
+
+        // ❌ أنماط تنفي البناء (تخصم نقاط كثيرة)
+        negators: [
+            { pattern: /^(كيف|ليش|لماذا|ما\s*هو|ما\s*هي|ما\s*معنى|شو\s*يعني|ايش\s*يعني|وش\s*يعني)\b/i, weight: -80 },
+            { pattern: /^(what\s*is|what\s*are|what\s*does|how\s*to|how\s*do|how\s*can|why\s*is|why\s*do)\b/i, weight: -80 },
+            { pattern: /\b(explain|اشرح|شرح|فسّر|وضّح|علمني|teach\s*me)\b/i, weight: -70 },
+            { pattern: /\b(الفرق\s*بين|مقارنة|أفضل|أيهما|difference|compare|better|vs)\b/i, weight: -60 },
+            { pattern: /\b(ما\s*رأيك|رأيك|نصيحة|اقتراح|opinion|advice|suggest|recommend)\b/i, weight: -50 },
+            { pattern: /\b(هل\s*يمكن|هل\s*أستطيع|هل\s*تقدر|can\s*i|can\s*you|could\s*you|is\s*it\s*possible)\b.*[؟?]$/i, weight: -40 },
+            { pattern: /[؟?]$/, weight: -30 }, // ينتهي بعلامة استفهام
+        ],
+    },
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // 🔧 REVISE — أنماط تعديل مشروع قائم
+    // ═══════════════════════════════════════════════════════════════════════════
+    revise: {
+        // 💎 أنماط ماسية (100% تعديل مؤكد)
+        diamond: [
+            // أفعال تعديل مباشرة
+            /^(عدّل|عدل|غيّر|غير|بدّل|بدل|أصلح|صلّح|صحح|حسّن|حسن|طوّر|طور)\s+(ال|لي\s+ال|في\s+ال)?/i,
+            /^(change|modify|update|fix|improve|edit|alter|adjust|tweak)\s+(the|my|this)?/i,
+
+            // أفعال إضافة
+            /^(أضف|اضف|ضيف|حط|زيد|ضع)\s+(ال|لي\s+)?/i,
+            /^(add|insert|include|put|place)\s+(a|an|the|some)?/i,
+
+            // أفعال حذف
+            /^(احذف|امسح|شيل|أزل|ازل|امحي)\s+(ال)?/i,
+            /^(remove|delete|hide|get\s*rid\s*of|take\s*out)\s+(the)?/i,
+
+            // أفعال تحجيم
+            /^(كبّر|كبر|صغّر|صغر|وسّع|وسع|ضيّق|ضيق)\s+(ال)?/i,
+            /^(make\s*(it)?\s*(bigger|smaller|larger|wider|narrower))/i,
+
+            // "خلي/اجعل" + صفة
+            /^(خلّي|خليه|خلي|اجعل|اجعله)\s+(ال)?[^؟?]+\s+(أكبر|أصغر|أعرض|أضيق|داكن|فاتح|مخفي|ظاهر)/i,
+        ],
+
+        // 🥇 أنماط ذهبية (90% تعديل)
+        gold: [
+            // تعديلات بصرية محددة
+            /\b(غيّر|غير|بدّل|بدل|عدّل|عدل)\s+(ال)?(لون|الخلفية|الخط|الحجم|المكان|الموقع|العرض|الطول|الهامش|الحدود)/i,
+            /\b(change|modify|update)\s+(the)?\s*(color|background|font|size|position|width|height|margin|padding|border)/i,
+
+            // الإشارة لعناصر موجودة
+            /\b(في|على|بـ|بتاع)\s*(الزر|القائمة|الهيدر|الفوتر|النافبار|الصورة|النص|العنوان|الخلفية|الصفحة)/i,
+            /\b(in|on|at)\s*(the)?\s*(button|menu|header|footer|navbar|image|text|title|background|page)/i,
+        ],
+
+        // 🥈 أنماط فضية (70% تعديل)
+        silver: [
+            // إشارات عامة للتعديل
+            /\b(أبي|أريد|عايز|محتاج)\s+(أعدل|اعدل|أغير|اغير|أضيف|اضيف)/i,
+            /\b(i\s*want\s*to|i\s*need\s*to|i'd\s*like\s*to)\s*(change|modify|add|remove|fix)/i,
+
+            // ذكر عناصر محددة
+            /\b(الزر|القائمة|الهيدر|الفوتر|السايدبار|الصورة|الأيقونة|اللوغو|الشعار)\b/i,
+            /\b(button|menu|header|footer|sidebar|image|icon|logo)\b/i,
+        ],
+
+        // 🎯 مؤشرات العناصر
+        elementIndicators: [
+            { pattern: /\b(header|هيدر|الهيدر|الرأس)\b/i, weight: 25 },
+            { pattern: /\b(footer|فوتر|الفوتر|التذييل)\b/i, weight: 25 },
+            { pattern: /\b(navbar|nav|قائمة\s*التنقل|النافبار|القائمة)\b/i, weight: 25 },
+            { pattern: /\b(button|زر|الزر|أزرار)\b/i, weight: 20 },
+            { pattern: /\b(image|صورة|الصورة|صور)\b/i, weight: 20 },
+            { pattern: /\b(text|نص|النص|عنوان|العنوان)\b/i, weight: 15 },
+            { pattern: /\b(background|خلفية|الخلفية)\b/i, weight: 20 },
+            { pattern: /\b(color|لون|اللون|ألوان)\b/i, weight: 15 },
+            { pattern: /\b(font|خط|الخط|فونت)\b/i, weight: 15 },
+            { pattern: /\b(size|حجم|الحجم)\b/i, weight: 15 },
+        ],
+
+        // 📍 إشارات مرجعية (تشير لشيء موجود)
+        referenceIndicators: [
+            { pattern: /\b(هذا|هذه|هذي|ذاك|ذيك|ذا|دا|ده|دي)\b/i, weight: 30 },
+            { pattern: /\b(this|that|these|those|the\s+current|the\s+existing)\b/i, weight: 30 },
+            { pattern: /\b(الحالي|الحالية|الموجود|الموجودة|اللي\s+عندي|اللي\s+عندنا)\b/i, weight: 35 },
+            { pattern: /\b(في\s+المشروع|في\s+الموقع|في\s+الصفحة|on\s+the\s+page|in\s+the\s+project)\b/i, weight: 35 },
+        ],
+    },
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // 💬 CHAT — أنماط المحادثة العادية
+    // ═══════════════════════════════════════════════════════════════════════════
+    chat: {
+        // 👋 تحيات (100% شات)
+        greetings: [
+            /^(مرحبا|هلا|السلام\s*عليكم|السلام|صباح\s*الخير|مساء\s*الخير|أهلا|اهلا|هاي|هالو|مرحبتين|أهلين|هلو)[\s!.,]*$/i,
+            /^(hi+|hello+|hey+|good\s*(morning|evening|afternoon|night)|howdy|yo|sup|hola|bonjour)[\s!.,]*$/i,
+            /^(صباحو|مساؤو|صباح\s*النور|مساء\s*النور)[\s!.,]*$/i,
+        ],
+
+        // 🙏 شكر وتقدير (100% شات)
+        thanks: [
+            /^(شكرا|شكراً|مشكور|يعطيك\s*العافية|تسلم|الله\s*يعطيك\s*العافية|ممتن|جزاك\s*الله)[\s!.,]*$/i,
+            /^(thanks|thank\s*you|thx|ty|appreciated|much\s*appreciated|gracias)[\s!.,]*$/i,
+            /\b(شكرا\s*جزيلا|ألف\s*شكر|thank\s*you\s*so\s*much)\b/i,
+        ],
+
+        // 👍 ردود فعل بسيطة (100% شات)
+        reactions: [
+            /^(نعم|لا|أوكي|اوكي|تمام|ماشي|حلو|ممتاز|رائع|جميل|حسناً|حسنا|طيب|زين|حبيبي|يا\s*سلام|واو|يس|نو|يب|ناه)[\s!.,]*$/i,
+            /^(yes|no|ok|okay|sure|great|awesome|nice|cool|perfect|amazing|wonderful|good|fine|alright|yep|nope|yeah|nah)[\s!.,]*$/i,
+            /^[\u{1F600}-\u{1F64F}\u{1F4AA}\u{1F525}\u{2764}\u{1F44D}\u{2728}\u{1F389}]+$/u,],
+
+        // ❓ أسئلة عامة (100% شات)
+        questions: [
+            // أسئلة "ما هو"
+            /^(ما\s*هو|ما\s*هي|ما\s*معنى|ما\s*المقصود|ماذا\s*يعني|ايش\s*يعني|شو\s*يعني|وش\s*يعني|ايش\s*هو|شو\s*هو)\b/i,
+            /^(what\s*is|what\s*are|what\s*does|what's|whats)\b/i,
+
+            // أسئلة "كيف"
+            /^(كيف|كيفية|ازاي|إزاي|شلون)\s+(أ|ا)?(عمل|سوي|بني|صمم|أقدر|نقدر|يمكن)/i,
+            /^(how\s*(do|can|to|does|should|would))\b/i,
+
+            // أسئلة "لماذا"
+            /^(ليش|لماذا|ليه|لية|عشان\s*ايش)\b/i,
+            /^(why\s*(is|are|do|does|did|would|should))\b/i,
+
+            // أسئلة "هل"
+            /^(هل|هلّا)\s+/i,
+            /^(is\s+it|are\s+you|can\s+i|can\s+you|do\s+you|does\s+it|will\s+it|would\s+you)\b/i,
+
+            // أسئلة متنوعة
+            /^(أين|وين|فين|where\s+is|where\s+are)\b/i,
+            /^(متى|امتى|when\s+is|when\s+will|when\s+does)\b/i,
+            /^(من\s*هو|من\s*هي|مين|who\s+is|who\s+are)\b/i,
+        ],
+
+        // 🤖 أسئلة عن الهوية (100% شات)
+        identity: [
+            /\b(من\s*أنت|من\s*انت|مين\s*انت|انت\s*مين|أنت\s*مين|ما\s*اسمك|شو\s*اسمك|ايش\s*اسمك)\b/i,
+            /\b(who\s*are\s*you|what's\s*your\s*name|what\s*are\s*you|tell\s*me\s*about\s*yourself)\b/i,
+            /\b(عرفني\s*عن\s*نفسك|قدم\s*نفسك|introduce\s*yourself)\b/i,
+        ],
+
+        // 💭 طلب رأي/نصيحة (100% شات)
+        opinions: [
+            /\b(ما\s*رأيك|رأيك\s*(ايش|شو|في)|شو\s*رأيك|ايش\s*رأيك|تنصحني|نصيحتك|اقتراحك)\b/i,
+            /\b(what\s*do\s*you\s*think|your\s*opinion|what's\s*your\s*take|any\s*advice|would\s*you\s*recommend)\b/i,
+            /\b(أفضل\s*طريقة|best\s*way|should\s*i|هل\s*أفضل)\b/i,
+        ],
+
+        // 📚 طلب شرح/تعليم (100% شات)
+        learning: [
+            /\b(اشرح|شرح|فسّر|وضّح|علمني|عرفني|فهمني)\s+(لي\s*)?(معنى|كيف|ما|ايش|شو)/i,
+            /\b(explain|describe|tell\s*me\s*about|teach\s*me|help\s*me\s*understand)\b/i,
+            /\b(شرح\s*مفصل|بالتفصيل|step\s*by\s*step|خطوة\s*بخطوة)\b/i,
+        ],
+
+        // 🗣️ محادثة عامة
+        general: [
+            /\b(أخبار|كيف\s*حالك|كيفك|شخبارك|شلونك|عامل\s*إيه|ازيك)\b/i,
+            /\b(how\s*are\s*you|what's\s*up|how's\s*it\s*going|how\s*are\s*things)\b/i,
+        ],
+    },
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // ❓ CLARIFY — أنماط تحتاج توضيح
+    // ═══════════════════════════════════════════════════════════════════════════
+    clarify: {
+        // 🔍 كلمة واحدة غامضة
+        singleWordProject: [
+            /^(موقع|تطبيق|لعبة|صفحة|مشروع|متجر|منصة|بورتفوليو|داشبورد|ويب|آب)\.?!?$/i,
+            /^(website|app|game|page|project|store|platform|portfolio|dashboard|webapp)\.?!?$/i,
+        ],
+
+        // 📝 طلب قصير جداً وغامض
+        tooShort: {
+            maxChars: 15,
+            minCharsForBuild: 25,
+        },
+
+        // 🤔 عبارات غامضة
+        vaguePatterns: [
+            /^(شي|شيء|حاجة|something)\s+(حلو|جميل|زين|cool|nice)$/i,
+            /^(فكرة|idea)\s*(جديدة|new)?$/i,
+            /^(ساعدني|help\s*me)$/i,
+        ],
+    },
+};
+
+/**
+ * 📊 تحليل لغوي متقدم للرسالة
+ */
+function advancedLinguisticAnalysis(message) {
+    const trimmed = message.trim();
+    const words = trimmed.split(/\s+/).filter(w => w.length > 0);
+    const sentences = trimmed.split(/[.!?؟،,]+/).filter(s => s.trim());
+
+    // كشف اللغة
+    const arabicChars = (trimmed.match(/[\u0600-\u06FF]/g) || []).length;
+    const englishChars = (trimmed.match(/[a-zA-Z]/g) || []).length;
+    const totalChars = arabicChars + englishChars;
+
+    const analysis = {
+        // النص الأصلي
+        original: message,
+        trimmed: trimmed,
+
+        // إحصائيات أساسية
+        length: trimmed.length,
+        wordCount: words.length,
+        sentenceCount: sentences.length,
+        avgWordLength: words.length > 0 ? words.reduce((sum, w) => sum + w.length, 0) / words.length : 0,
+
+        // تصنيف الطول
+        isVeryShort: trimmed.length < 10,
+        isShort: trimmed.length >= 10 && trimmed.length < 30,
+        isMedium: trimmed.length >= 30 && trimmed.length < 100,
+        isLong: trimmed.length >= 100 && trimmed.length < 300,
+        isVeryLong: trimmed.length >= 300,
+
+        // اللغة
+        language: totalChars === 0 ? 'unknown' : (arabicChars > englishChars ? 'arabic' : 'english'),
+        arabicRatio: totalChars > 0 ? arabicChars / totalChars : 0,
+
+        // نوع الجملة
+        isQuestion: /[?؟]$/.test(trimmed) || /^(هل|ما|كيف|لماذا|أين|متى|من|is|are|what|how|why|where|when|who|can|could|would|do|does|did)/i.test(trimmed),
+        isExclamation: /!$/.test(trimmed),
+        isCommand: /^(ابني|اعمل|صمم|غير|عدل|أضف|احذف|build|create|make|change|add|remove|fix)/i.test(trimmed),
+
+        // محتوى خاص
+        hasEmoji: /[\p{Emoji}]/u.test(trimmed),
+        hasNumbers: /\d/.test(trimmed),
+        hasUrls: /(https?:\/\/|www\.)/i.test(trimmed),
+        hasCode: /[{}()\[\];=<>]/.test(trimmed) && trimmed.length > 20,
+
+        // أنماط خاصة
+        isGreeting: INTENT_PATTERNS.chat.greetings.some(p => p.test(trimmed)),
+        isThanks: INTENT_PATTERNS.chat.thanks.some(p => p.test(trimmed)),
+        isReaction: INTENT_PATTERNS.chat.reactions.some(p => p.test(trimmed)),
+        isIdentityQuestion: INTENT_PATTERNS.chat.identity.some(p => p.test(trimmed)),
+        isSingleWordProject: INTENT_PATTERNS.clarify.singleWordProject.some(p => p.test(trimmed)),
+
+        // هل يبدأ بفعل أمر؟
+        startsWithCommandVerb: /^(ابني|أنشئ|اصنع|اعمل|صمم|طور|برمج|عدل|غير|أضف|احذف|build|create|make|design|develop|change|modify|add|remove)/i.test(trimmed),
+
+        // هل يذكر نوع مشروع؟
+        mentionsProjectType: /\b(موقع|تطبيق|لعبة|صفحة|مشروع|متجر|منصة|website|app|game|page|project|store|platform|dashboard)\b/i.test(trimmed),
+
+        // هل يذكر تقنيات؟
+        mentionsTech: /\b(html|css|javascript|react|vue|angular|node|express|mongodb|tailwind|bootstrap)\b/i.test(trimmed),
+
+        // الكلمات المفتاحية
+        keywords: words.filter(w => w.length > 3).slice(0, 10),
+
+        // أول كلمة (مهمة جداً)
+        firstWord: words[0]?.toLowerCase() || '',
+
+        // آخر حرف
+        lastChar: trimmed.slice(-1),
+    };
+
+    // حساب "كثافة المعلومات" (Information Density)
+    analysis.informationDensity = (
+        (analysis.mentionsProjectType ? 30 : 0) +
+        (analysis.mentionsTech ? 20 : 0) +
+        (analysis.wordCount > 5 ? 15 : 0) +
+        (analysis.wordCount > 10 ? 15 : 0) +
+        (analysis.isLong || analysis.isVeryLong ? 20 : 0)
+    ) / 100;
+
+    return analysis;
+}
+
+/**
+ * 🧭 تحليل سياق الجلسة المتقدم
+ */
+function advancedSessionAnalysis(session) {
+    const versions = session?.project?.versions || [];
+    const messages = session?.chat?.messages || [];
+    const userMessages = messages.filter(m => m.role === 'user');
+    const assistantMessages = messages.filter(m => m.role === 'assistant');
+
+    return {
+        // حالة المشروع
+        hasProject: versions.length > 0,
+        projectVersion: versions.length,
+        projectPath: versions.length > 0 ? `v${versions.length}` : null,
+        lastProjectQuality: versions.slice(-1)[0]?.quality || 0,
+        lastProjectTime: versions.slice(-1)[0]?.createdAt || 0,
+
+        // حالة المحادثة
+        messageCount: messages.length,
+        userMessageCount: userMessages.length,
+        isNewSession: messages.length === 0,
+        isFirstMessage: userMessages.length === 0,
+
+        // آخر الرسائل
+        lastUserMessage: userMessages.slice(-1)[0]?.content || '',
+        lastAssistantMessage: assistantMessages.slice(-1)[0]?.content || '',
+        last3UserMessages: userMessages.slice(-3).map(m => m.content),
+
+        // نوع المشروع
+        projectType: session?.metadata?.type || 'unknown',
+
+        // حالات خاصة
+        waitingForClarification: session?.memory?.clarificationData?.waiting === true,
+        clarificationQuestions: session?.memory?.clarificationData?.questions || [],
+        originalRequest: session?.memory?.clarificationData?.originalRequest || '',
+
+        // تحليل المحادثة
+        conversationTone: analyzeConversationTone(messages),
+
+        // زمن الجلسة
+        sessionAge: session?.createdAt ? Date.now() - session.createdAt : 0,
+        lastActivityAge: session?.updatedAt ? Date.now() - session.updatedAt : 0,
+
+        // هل المستخدم صبور أم سريع؟
+        userPace: userMessages.length > 3 ? 'active' : 'new',
+    };
+}
+
+/**
+ * 🎭 تحليل نبرة المحادثة
+ */
+function analyzeConversationTone(messages) {
+    if (!messages || messages.length === 0) return 'neutral';
+
+    const lastMessages = messages.slice(-5);
+    let positiveCount = 0;
+    let negativeCount = 0;
+
+    lastMessages.forEach(m => {
+        const content = m.content?.toLowerCase() || '';
+        if (/شكر|ممتاز|رائع|حلو|thanks|great|awesome|perfect|👍|❤️|🔥/.test(content)) {
+            positiveCount++;
+        }
+        if (/مشكلة|خطأ|سيء|غلط|error|problem|bad|wrong|😤|😡/.test(content)) {
+            negativeCount++;
+        }
+    });
+
+    if (positiveCount > negativeCount) return 'positive';
+    if (negativeCount > positiveCount) return 'negative';
+    return 'neutral';
+}
+
+/**
+ * 📈 حساب نقاط النية بالتفصيل
+ */
+function calculateDetailedIntentScores(message, ling, ctx) {
+    const scores = {
+        start: { total: 0, breakdown: {} },
+        revise: { total: 0, breakdown: {} },
+        chat: { total: 0, breakdown: {} },
+        clarify: { total: 0, breakdown: {} }
+    };
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // 🚀 حساب نقاط START
+    // ═══════════════════════════════════════════════════════════════════════════
+
+    // أنماط ماسية
+    if (INTENT_PATTERNS.start.diamond.some(p => p.test(message))) {
+        scores.start.breakdown.diamond = 100;
+        scores.start.total += 100;
+    }
+
+    // أنماط ذهبية
+    if (INTENT_PATTERNS.start.gold.some(p => p.test(message))) {
+        scores.start.breakdown.gold = 70;
+        scores.start.total += 70;
+    }
+
+    // أنماط فضية
+    if (INTENT_PATTERNS.start.silver.some(p => p.test(message))) {
+        scores.start.breakdown.silver = 40;
+        scores.start.total += 40;
+    }
+
+    // مؤشرات تقنية
+    let techScore = 0;
+    INTENT_PATTERNS.start.techIndicators.forEach(ind => {
+        if (ind.pattern.test(message)) techScore += ind.weight;
+    });
+    if (techScore > 0) {
+        scores.start.breakdown.tech = Math.min(50, techScore);
+        scores.start.total += Math.min(50, techScore);
+    }
+
+    // مؤشرات تصميمية
+    let designScore = 0;
+    INTENT_PATTERNS.start.designIndicators.forEach(ind => {
+        if (ind.pattern.test(message)) designScore += ind.weight;
+    });
+    if (designScore > 0) {
+        scores.start.breakdown.design = Math.min(40, designScore);
+        scores.start.total += Math.min(40, designScore);
+    }
+
+    // مؤشرات محتوى
+    let contentScore = 0;
+    INTENT_PATTERNS.start.contentIndicators.forEach(ind => {
+        if (ind.pattern.test(message)) contentScore += ind.weight;
+    });
+    if (contentScore > 0) {
+        scores.start.breakdown.content = Math.min(50, contentScore);
+        scores.start.total += Math.min(50, contentScore);
+    }
+
+    // الأنماط النافية (تخصم)
+    INTENT_PATTERNS.start.negators.forEach(neg => {
+        if (neg.pattern.test(message)) {
+            scores.start.breakdown.negation = (scores.start.breakdown.negation || 0) + neg.weight;
+            scores.start.total += neg.weight;
+        }
+    });
+
+    // مكافأة للرسائل الطويلة والمفصلة
+    if (ling.isLong && scores.start.total > 30) {
+        scores.start.breakdown.lengthBonus = 25;
+        scores.start.total += 25;
+    }
+    if (ling.isVeryLong && scores.start.total > 30) {
+        scores.start.breakdown.lengthBonus = 40;
+        scores.start.total += 15; // إضافي
+    }
+
+    // مكافأة لكثافة المعلومات
+    if (ling.informationDensity > 0.5 && scores.start.total > 20) {
+        scores.start.breakdown.densityBonus = Math.round(ling.informationDensity * 30);
+        scores.start.total += Math.round(ling.informationDensity * 30);
+    }
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // 🔧 حساب نقاط REVISE
+    // ═══════════════════════════════════════════════════════════════════════════
+
+    if (ctx.hasProject) {
+        // أنماط ماسية
+        if (INTENT_PATTERNS.revise.diamond.some(p => p.test(message))) {
+            scores.revise.breakdown.diamond = 100;
+            scores.revise.total += 100;
+        }
+
+        // أنماط ذهبية
+        if (INTENT_PATTERNS.revise.gold.some(p => p.test(message))) {
+            scores.revise.breakdown.gold = 70;
+            scores.revise.total += 70;
+        }
+
+        // أنماط فضية
+        if (INTENT_PATTERNS.revise.silver.some(p => p.test(message))) {
+            scores.revise.breakdown.silver = 45;
+            scores.revise.total += 45;
+        }
+
+        // مؤشرات العناصر
+        let elementScore = 0;
+        INTENT_PATTERNS.revise.elementIndicators.forEach(ind => {
+            if (ind.pattern.test(message)) elementScore += ind.weight;
+        });
+        if (elementScore > 0) {
+            scores.revise.breakdown.elements = Math.min(60, elementScore);
+            scores.revise.total += Math.min(60, elementScore);
+        }
+
+        // إشارات مرجعية
+        let refScore = 0;
+        INTENT_PATTERNS.revise.referenceIndicators.forEach(ind => {
+            if (ind.pattern.test(message)) refScore += ind.weight;
+        });
+        if (refScore > 0) {
+            scores.revise.breakdown.references = Math.min(50, refScore);
+            scores.revise.total += Math.min(50, refScore);
+        }
+
+        // مكافأة لوجود مشروع حديث
+        if (ctx.lastActivityAge < 5 * 60 * 1000) { // آخر 5 دقائق
+            scores.revise.breakdown.recentProject = 20;
+            scores.revise.total += 20;
+        }
+    } else {
+        // لا يوجد مشروع = تعديل مستحيل
+        scores.revise.total = -999;
+        scores.revise.breakdown.noProject = -999;
+    }
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // 💬 حساب نقاط CHAT
+    // ═══════════════════════════════════════════════════════════════════════════
+
+    // تحيات
+    if (ling.isGreeting) {
+        scores.chat.breakdown.greeting = 100;
+        scores.chat.total += 100;
+    }
+
+    // شكر
+    if (ling.isThanks) {
+        scores.chat.breakdown.thanks = 100;
+        scores.chat.total += 100;
+    }
+
+    // ردود فعل
+    if (ling.isReaction) {
+        scores.chat.breakdown.reaction = 100;
+        scores.chat.total += 100;
+    }
+
+    // أسئلة عن الهوية
+    if (ling.isIdentityQuestion) {
+        scores.chat.breakdown.identity = 100;
+        scores.chat.total += 100;
+    }
+
+    // أسئلة عامة
+    if (INTENT_PATTERNS.chat.questions.some(p => p.test(message))) {
+        scores.chat.breakdown.question = 80;
+        scores.chat.total += 80;
+    }
+
+    // طلب رأي/نصيحة
+    if (INTENT_PATTERNS.chat.opinions.some(p => p.test(message))) {
+        scores.chat.breakdown.opinion = 85;
+        scores.chat.total += 85;
+    }
+
+    // طلب شرح/تعليم
+    if (INTENT_PATTERNS.chat.learning.some(p => p.test(message))) {
+        scores.chat.breakdown.learning = 90;
+        scores.chat.total += 90;
+    }
+
+    // محادثة عامة
+    if (INTENT_PATTERNS.chat.general.some(p => p.test(message))) {
+        scores.chat.breakdown.general = 85;
+        scores.chat.total += 85;
+    }
+
+    // سؤال (علامة استفهام)
+    if (ling.isQuestion && scores.chat.total < 50) {
+        scores.chat.breakdown.questionMark = 50;
+        scores.chat.total += 50;
+    }
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // ❓ حساب نقاط CLARIFY
+    // ═══════════════════════════════════════════════════════════════════════════
+
+    // كلمة واحدة غامضة
+    if (ling.isSingleWordProject) {
+        scores.clarify.breakdown.singleWord = 100;
+        scores.clarify.total += 100;
+        // تخفيض نقاط البناء
+        scores.start.breakdown.singleWordPenalty = -60;
+        scores.start.total -= 60;
+    }
+
+    // رسالة قصيرة جداً تطلب بناء
+    if (scores.start.total > 30 && ling.length < INTENT_PATTERNS.clarify.tooShort.minCharsForBuild && !ling.isQuestion) {
+        scores.clarify.breakdown.tooShort = 70;
+        scores.clarify.total += 70;
+    }
+
+    // عبارات غامضة
+    if (INTENT_PATTERNS.clarify.vaguePatterns.some(p => p.test(message))) {
+        scores.clarify.breakdown.vague = 80;
+        scores.clarify.total += 80;
+    }
+
+    // لو كنا ننتظر توضيح والمستخدم رد
+    if (ctx.waitingForClarification) {
+        if (ling.wordCount >= 5 && !ling.isQuestion) {
+            // رد مفصل = غالباً جواب على الأسئلة → start
+            scores.start.breakdown.clarificationAnswer = 80;
+            scores.start.total += 80;
+            scores.clarify.breakdown.answered = -50;
+            scores.clarify.total -= 50;
+        } else if (ling.isQuestion) {
+            // سؤال مضاد = chat
+            scores.chat.breakdown.counterQuestion = 60;
+            scores.chat.total += 60;
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    // 🎛️ تعديلات سياقية نهائية
+    // ═══════════════════════════════════════════════════════════════════════════
+
+    // جلسة جديدة + تحية = chat مؤكد
+    if (ctx.isNewSession && ling.isGreeting) {
+        scores.chat.breakdown.newSessionGreeting = 30;
+        scores.chat.total += 30;
+    }
+
+    // يوجد مشروع + رسالة قصيرة + تبدأ بفعل = غالباً revise
+    if (ctx.hasProject && ling.isShort && ling.startsWithCommandVerb && !ling.isQuestion && scores.revise.total > 20) {
+        scores.revise.breakdown.shortCommand = 25;
+        scores.revise.total += 25;
+    }
+
+    // لا يوجد مشروع + فعل أمر + ذكر نوع مشروع = start
+    if (!ctx.hasProject && ling.startsWithCommandVerb && ling.mentionsProjectType && !ling.isQuestion) {
+        scores.start.breakdown.clearBuildIntent = 30;
+        scores.start.total += 30;
+    }
+
+    return scores;
+}
+
+// ⬆️⬆️⬆️ نهاية اللصق ⬆️⬆️⬆️
+
+// ═══════════════════════════════════════════════════════════════════
+// 📤 التصديرات
+// ═══════════════════════════════════════════════════════════════════
+
+export {
+    INTENT_PATTERNS,
+    advancedLinguisticAnalysis,
+    advancedSessionAnalysis,
+    analyzeConversationTone,
+    calculateDetailedIntentScores
+};

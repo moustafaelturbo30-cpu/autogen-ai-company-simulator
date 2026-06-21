@@ -1,1 +1,249 @@
-function _0xb98e(){const _0x40dc55=['Dg9mB3DLCKnHCW','zIbIyxnOigbMAq','8j+tGIbgB3vUzca','iMyIigzVCIbMAq','BwvZigeGzMLSzq','y292zxjHz2u','zwfYy2HGlG','lMnHy2HL','oIaIkI5JB25MAq','BgvUz3rO','AcbMB3iU','zwfYyNKGC3rYDq','iIbPCYbUB3qGyq','rg8GBM90ihvZzq','mJC1uNjvsvvJ','mJHkAvffC04','lM51Ehq','BM9Kzv9TB2r1Ba','ywDLBNrFC2vHCG','igzVCIbIB3rOlG','BMfTzsbVCIbNBa','yxrO','4PQG77IpifvZzsb0AgLZ','igfUzcbKAxjLyW','iMqIicHKAxjLyW','Aw5NigzPBguGqW','ywDLBNrjza','zxrLCI4GuhjVDG','rMfZDcbMAwXLlW','mtbhC053tfi','x2DSB2juB1jLzW','DgfUzgLUzYbZDa','tM8GzMLSzxmGzG','Dg9YAwvZigj5ia','CMvWBgfJzq','icHJyxbWzwqGyq','DhjPBq','C3rYAw5N','phrVB2XFy2fSBa','mti4mZaWoeDyBgDzrW','oIaIy29TCg9Uzq','mtj5tgH1s1e','CxvLCNK','ieLou1rfquqGBW','y2uUifvZzsbHia','DgvZDa','DhrLCM4GDg8GCW','B25SEs4Gt21PDa','w14VxfXD','x2nHBgW+','zMLSzu5HBwu','igzVDw5KoIaI','AxmGB3bLBI4Gua','yNvPBgq','AwvZ','Bg9IihbHDhrLCG','ChvZAa','igzVCIbYzwfKAq','t05uru5uuYWGDq','zsi6icjKiIb9ia','iIbYzxnVBhzLCW','B29RAw5NigzVCG','ihjVB3qGiI4Ikq','zwfYy2GGzM9Yia','pIb7icjUyw1LiG','AcaI','y3qGCgf0Ac4G','C2vHCMnO','Ag91DcbRBM93Aq','twLZC2LUzYaIBG','AgfZ','yNKGBMfTzsbVCG','BNrZiIWGiNr5Ca','odq0nda0CunhDvHo','ig91DhnPzguGDa','ig5HBwu9iMzPBG','AguGD29YA3nWyq','icHMAwXLCYKSia','rM9YihnLyxjJAa','zw50CMLLCW','zMLUzf9IEv9Uyq','AguGDxnLCIbUyq','rMLSzsbUyw1Lia','Dg9YAwvZksWGBW','vxnLihDOzw4GDa','igeGC3bLy2LMAq','BMrGlIa','mtiWnZu0mdHQvNn0tuy','zf9IEv9Uyw1LiG','BgvZig9UBhKSia','AxneAxjLy3rVCG','Aw4GkgrLzMf1Ba','ihrOzsbLzgL0BW','C2vUzfntrq','C2uGygXPC3rFza','nZm1nJfhu2PABK0','yxrOihDPDgHPBG','zwn0B3j5ig5VDa','zgLZDa','AxngAwXL','rM9YihvUzgvYCW','D29YA3nWywnLua','CMvZB2X2zq','AgvUihjLDhj5lG','yw1LiIbWyxjHBq','sw52ywXPzcaIDa','zgLYzwn0B3j5ia','igDSB2iU','CMvSyxrPDMuGCa','CMvSyxrPDMu','zw50CG','AM9PBG','Cgf0Aa','CIbVBwL0lG','CMvJDg9YAwvZia','B2iGCgf0DgvYBG','CYbVCIb1BMrLCG','BMfTzq','x3DHBgS','u2vHCMnOigrPCG','iIKU','odG3neLPBwvTDq','zxHLy3v0zq','Aw5Nici','y2HLza','igzVBgrLCIbPBG','BwfW','igrPCMvJDg9YEq','zMLSzq','BMCGAxrZigv4yq','u2vHCMnOihbHDa','C2uGygDYzxbFCW','yYbMAwXLihDPDa','oIaIqxbWlNrZEa','zw5KC1DPDgG','lM5LEhq','ig5HBwuGB3iGzW','ihrOzsbWCM9Qzq','C3rHCNrZv2L0Aa','Dcb0AguGzxHHyW','rM91BMqG','pc90B29Sx2nHBa','rgLYzwn0B3j5ia','DhLWzq','ndG4nde0ofL6yKXZBG','DdOGChjVAMvJDa','icdWN5oeia','nZy3nta4rfzuww1P','igeGChjVAMvJDa','C3rHBMrPBMCGBG','mtCYnwTRzKTfuq','lMnVBMzPzY5QCW'];_0xb98e=function(){return _0x40dc55;};return _0xb98e();}const _0x3db4a1=_0xeaaa;(function(_0x535188,_0x339f5e){const _0x122336=_0xeaaa,_0x104807=_0x535188();while(!![]){try{const _0x4704e4=-parseInt(_0x122336(0xe6))/0x1*(parseInt(_0x122336(0x148))/0x2)+parseInt(_0x122336(0x11a))/0x3+parseInt(_0x122336(0x117))/0x4+parseInt(_0x122336(0x11d))/0x5*(-parseInt(_0x122336(0x100))/0x6)+parseInt(_0x122336(0x12e))/0x7*(parseInt(_0x122336(0x146))/0x8)+parseInt(_0x122336(0xde))/0x9*(parseInt(_0x122336(0x13c))/0xa)+-parseInt(_0x122336(0x12d))/0xb*(parseInt(_0x122336(0xd0))/0xc);if(_0x4704e4===_0x339f5e)break;else _0x104807['push'](_0x104807['shift']());}catch(_0x1d23cb){_0x104807['push'](_0x104807['shift']());}}}(_0xb98e,0xb6eed));import _0x135fbe from'path';function _0xeaaa(_0x374749,_0x5d917d){_0x374749=_0x374749-0xb7;const _0xb98e28=_0xb98e();let _0xeaaaa7=_0xb98e28[_0x374749];if(_0xeaaa['VxTgdV']===undefined){var _0x401069=function(_0x5641b1){const _0x347c66='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x135fbe='',_0x265d3b='';for(let _0x1af6a5=0x0,_0x51ec3c,_0x140f90,_0x38dcda=0x0;_0x140f90=_0x5641b1['charAt'](_0x38dcda++);~_0x140f90&&(_0x51ec3c=_0x1af6a5%0x4?_0x51ec3c*0x40+_0x140f90:_0x140f90,_0x1af6a5++%0x4)?_0x135fbe+=String['fromCharCode'](0xff&_0x51ec3c>>(-0x2*_0x1af6a5&0x6)):0x0){_0x140f90=_0x347c66['indexOf'](_0x140f90);}for(let _0x53c74b=0x0,_0x5b978e=_0x135fbe['length'];_0x53c74b<_0x5b978e;_0x53c74b++){_0x265d3b+='%'+('00'+_0x135fbe['charCodeAt'](_0x53c74b)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x265d3b);};_0xeaaa['fWVALi']=_0x401069,_0xeaaa['THmagT']={},_0xeaaa['VxTgdV']=!![];}const _0xcf2618=_0xb98e28[0x0],_0x20f234=_0x374749+_0xcf2618,_0xc29da2=_0xeaaa['THmagT'][_0x20f234];return!_0xc29da2?(_0xeaaaa7=_0xeaaa['fWVALi'](_0xeaaaa7),_0xeaaa['THmagT'][_0x20f234]=_0xeaaaa7):_0xeaaaa7=_0xc29da2,_0xeaaaa7;}import{readdir,stat}from'fs/promises';import{BaseTool}from'../BaseTool.js';const SKIP_DIRS=new Set([_0x3db4a1(0x130)+'es','.git',_0x3db4a1(0xe9),_0x3db4a1(0xbc),_0x3db4a1(0x10e),_0x3db4a1(0x12f),_0x3db4a1(0x124),_0x3db4a1(0x126)]),MAX_RESULTS=0x1e,VALID_TYPES=new Set(['f','d','']);export class FindByNameTool extends BaseTool{constructor(){const _0x354d52=_0x3db4a1;super({'name':_0x354d52(0xd7)+'me','description':'Find\x20files'+_0x354d52(0x136)+_0x354d52(0x140)+_0x354d52(0x133)+_0x354d52(0xfa)+'.\x20'+(_0x354d52(0x135)+_0x354d52(0x14a)+_0x354d52(0x120)+_0x354d52(0xdd))+('Use\x20when\x20l'+_0x354d52(0xc4)+_0x354d52(0xdc)+_0x354d52(0x10b)+_0x354d52(0xcb)+_0x354d52(0x108)+_0x354d52(0xc9))+(_0x354d52(0xeb)+_0x354d52(0x13e)+'ructure,\x20u'+_0x354d52(0xe5)+'ir`.\x20')+(_0x354d52(0xd5)+_0x354d52(0x138)+_0x354d52(0xc1)+_0x354d52(0x10a)+_0x354d52(0x125)),'category':_0x354d52(0xca),'capability':_0x354d52(0x13b)+_0x354d52(0xf1)+'discovery\x20'+_0x354d52(0xce)+_0x354d52(0xf2),'whenToUse':_0x354d52(0xdb)+_0x354d52(0xd8)+_0x354d52(0x123)+'/component'+'/config\x20bu'+_0x354d52(0x112)+'t\x20path\x20is\x20'+'unknown.','whenNotToUse':_0x354d52(0x12c)+_0x354d52(0xc0)+'ng\x20content'+_0x354d52(0xfb)+_0x354d52(0x11c)+_0x354d52(0x12a)+'cture.','parameters':{'type':'object','required':[_0x354d52(0xfc)],'properties':{'name':{'type':_0x354d52(0x144),'description':_0x354d52(0xd9)+'or\x20glob\x20pa'+_0x354d52(0x14d)+_0x354d52(0xc6)+'(e.g.,\x20\x22Ap'+'p.tsx\x22,\x20\x22*'+_0x354d52(0x11e)+_0x354d52(0xff)},'path':{'type':_0x354d52(0x144),'description':_0x354d52(0x115)+'to\x20search\x20'+_0x354d52(0xe2)+_0x354d52(0x118)+_0x354d52(0xc5)+'.'},'type':{'type':_0x354d52(0x144),'description':_0x354d52(0x122)+_0x354d52(0xe0)+'\x22d\x22\x20for\x20di'+_0x354d52(0xf9)+_0x354d52(0x14e)+_0x354d52(0x132)}}},'examples':[_0x354d52(0x145)+_0x354d52(0xd2)+'d_by_name\x22'+'>\x20{\x20\x22name\x22'+_0x354d52(0x10c)+'\x22\x20}\x20</tool'+_0x354d52(0xb8),_0x354d52(0x145)+_0x354d52(0xd2)+_0x354d52(0xdf)+_0x354d52(0xc7)+_0x354d52(0x127)+'g.js\x22\x20}\x20</'+'tool_call>',_0x354d52(0x145)+'\x20name=\x22fin'+_0x354d52(0xdf)+_0x354d52(0xc7)+_0x354d52(0x147)+_0x354d52(0xcf)+_0x354d52(0xc2)+_0x354d52(0x114)+'l>']});}['_globToReg'+'ex'](_0x265d3b){const _0x12ff96=_0x3db4a1,_0x1af6a5=_0x265d3b[_0x12ff96(0x141)](/[.+^${}()|[\]\\]/g,'\x5c$&')[_0x12ff96(0x141)](/\*/g,'[^/\x5c\x5c]*')[_0x12ff96(0x141)](/\?/g,_0x12ff96(0xb7));return new RegExp('^'+_0x1af6a5+'$','i');}async[_0x3db4a1(0xfd)](_0x51ec3c,_0x140f90,_0x38dcda,_0x53c74b){const _0x293001=_0x3db4a1;if(_0x53c74b[_0x293001(0x128)]>=MAX_RESULTS)return;let _0x5b978e;try{_0x5b978e=await readdir(_0x51ec3c,{'withFileTypes':!![]});}catch{return;}for(const _0x2f0dff of _0x5b978e){if(_0x53c74b[_0x293001(0x128)]>=MAX_RESULTS)break;if(_0x2f0dff[_0x293001(0xe1)+'y']()&&SKIP_DIRS[_0x293001(0xcd)](_0x2f0dff[_0x293001(0xfc)]))continue;const _0xf446e5=_0x135fbe[_0x293001(0xf6)](_0x51ec3c,_0x2f0dff[_0x293001(0xfc)]),_0x4b6a41=_0x2f0dff[_0x293001(0xe1)+'y'](),_0x28f4e1=_0x2f0dff[_0x293001(0xea)](),_0x1cb9b2=_0x38dcda==='f'?_0x28f4e1:_0x38dcda==='d'?_0x4b6a41:_0x28f4e1||_0x4b6a41;_0x1cb9b2&&_0x140f90[_0x293001(0x14c)](_0x2f0dff[_0x293001(0xfc)])&&_0x53c74b[_0x293001(0xbf)](_0xf446e5),_0x4b6a41&&await this[_0x293001(0xfd)](_0xf446e5,_0x140f90,_0x38dcda,_0x53c74b);}}async[_0x3db4a1(0x101)](_0x1c1a2c,_0x22e43e){const _0x2a02f4=_0x3db4a1,_0x1a5740=(_0x1c1a2c[_0x2a02f4(0xfc)]||_0x1c1a2c[_0x2a02f4(0x149)]||_0x1c1a2c['file']||_0x1c1a2c[_0x2a02f4(0xb9)]||_0x1c1a2c[_0x2a02f4(0xca)]||'')[_0x2a02f4(0x143)]();if(!_0x1a5740)return{'success':![],'output':_0x2a02f4(0xcc)+_0x2a02f4(0xef)+_0x2a02f4(0x13a)+'ide\x20a\x20file'+_0x2a02f4(0x10f)+_0x2a02f4(0xbe)+'n\x20to\x20searc'+_0x2a02f4(0x129)};const _0x1fb689=(_0x1c1a2c[_0x2a02f4(0x116)]||'')[_0x2a02f4(0x143)]()[_0x2a02f4(0x11f)+'e']();if(!VALID_TYPES[_0x2a02f4(0xcd)](_0x1fb689))return{'success':![],'output':_0x2a02f4(0xf0)+'ype\x22\x20value'+'\x20\x22'+_0x1c1a2c['type']+('\x22.\x20Use\x20\x22f\x22'+_0x2a02f4(0xd4)+_0x2a02f4(0x137)+_0x2a02f4(0xda)+_0x2a02f4(0xf8))};const _0x244b5d=_0x22e43e[_0x2a02f4(0xec)+_0x2a02f4(0x134)]||'';if(!_0x244b5d||_0x244b5d[_0x2a02f4(0x143)]()==='')return{'success':![],'output':'No\x20workspa'+'ce\x20folder\x20'+_0x2a02f4(0xbb)+'lease\x20open'+_0x2a02f4(0x11b)+_0x2a02f4(0x104)+_0x2a02f4(0xe3)+'r\x20first,\x20t'+_0x2a02f4(0xee)};let _0x235b8f=(_0x1c1a2c[_0x2a02f4(0xf7)]||'')[_0x2a02f4(0x143)]();if(_0x235b8f===''||_0x235b8f==='.')_0x235b8f='.';const _0x3c35e0=_0x135fbe[_0x2a02f4(0xed)](_0x244b5d,_0x235b8f),_0x2be660=_0x244b5d[_0x2a02f4(0x10d)](_0x135fbe['sep'])?_0x244b5d:_0x244b5d+_0x135fbe['sep'];if(_0x3c35e0!==_0x244b5d&&!_0x3c35e0[_0x2a02f4(0x111)](_0x2be660))return{'success':![],'output':_0x2a02f4(0x109)+_0x2a02f4(0xc8)+_0x1c1a2c[_0x2a02f4(0xf7)]+(_0x2a02f4(0xc3)+_0x2a02f4(0xd1)+_0x2a02f4(0xd3)+_0x2a02f4(0x14b)+_0x2a02f4(0xf3)+_0x2a02f4(0xe7)+_0x2a02f4(0x110)+'ct.')};try{const _0x5c085b=await stat(_0x3c35e0);if(!_0x5c085b[_0x2a02f4(0xe1)+'y']())return{'success':![],'output':'\x22'+_0x1c1a2c[_0x2a02f4(0xf7)]+(_0x2a02f4(0x12b)+_0x2a02f4(0x106)+'.')};}catch{return{'success':![],'output':_0x2a02f4(0xfe)+_0x2a02f4(0xe8)+_0x2a02f4(0xba)+_0x1c1a2c['path']+'\x22.'};}const _0x11faa2=this[_0x2a02f4(0x13d)+'ex'](_0x1a5740),_0x572342=[];await this[_0x2a02f4(0xfd)](_0x3c35e0,_0x11faa2,_0x1fb689,_0x572342);const _0x188635=_0x572342[_0x2a02f4(0x105)](_0x4b1f8d=>_0x135fbe[_0x2a02f4(0xf4)](_0x244b5d,_0x4b1f8d));_0x22e43e[_0x2a02f4(0xe4)]&&_0x22e43e['sendSSE']({'type':_0x2a02f4(0x131)+_0x2a02f4(0x103),'agentId':_0x22e43e[_0x2a02f4(0x139)],'agentName':_0x22e43e['agentName'],'query':_0x1a5740,'resultsCount':_0x188635['length'],'label':_0x2a02f4(0x113)+_0x1a5740});if(_0x188635['length']===0x0)return{'success':!![],'output':_0x2a02f4(0x13f)+'ound\x20match'+_0x2a02f4(0x102)+_0x1a5740+'\x22.'};const _0x39b247=_0x1fb689==='f'?_0x2a02f4(0x107):_0x1fb689==='d'?'director':_0x2a02f4(0xf5),_0x42b287=_0x188635['length']===0x1?'y':_0x2a02f4(0xbd),_0xb5f77d=_0x2a02f4(0x121)+_0x188635[_0x2a02f4(0x128)]+'\x20'+_0x39b247+(_0x42b287===_0x2a02f4(0xbd)&&_0x39b247[_0x2a02f4(0x10d)]('entr')?_0x2a02f4(0xd6):_0x42b287)+('\x20matching\x20'+'\x22')+_0x1a5740+'\x22'+(_0x188635[_0x2a02f4(0x128)]===MAX_RESULTS?_0x2a02f4(0x142)+'t\x20'+MAX_RESULTS+')':'')+':\x0a',_0x424725=_0x188635['map'](_0x1a9e31=>_0x2a02f4(0x119)+_0x1a9e31)[_0x2a02f4(0xf6)]('\x0a');return{'success':!![],'output':_0xb5f77d+'\x0a'+_0x424725};}}
+// server/tools/implementations/FindByNameTool.js
+// ═══════════════════════════════════════════════════════════════════
+// 📂 FIND BY NAME TOOL — Find files/directories by name or glob
+// Pure Node.js implementation — no shell, no platform dependency
+// ═══════════════════════════════════════════════════════════════════
+
+import path from 'path';
+import { readdir, stat } from 'fs/promises';
+import { BaseTool } from '../BaseTool.js';
+
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Directories that are never worth searching inside. */
+const SKIP_DIRS = new Set([
+	'node_modules', '.git', 'dist', 'build',
+	'.next', '.nuxt', 'coverage', '.cache',
+]);
+
+/** Maximum number of results returned to keep output manageable. */
+const MAX_RESULTS = 30;
+
+/** Allowed values for the `type` parameter. */
+const VALID_TYPES = new Set(['f', 'd', '']);
+
+// ─────────────────────────────────────────────────────────────────────────────
+
+export class FindByNameTool extends BaseTool {
+
+	constructor() {
+		super({
+			name: 'find_by_name',
+			description:
+				'Find files and directories by name or glob pattern. ' +
+				'⚠️ Use this INSTEAD of bash `find`. ' +
+				'Use when looking for a specific file without knowing its exact path. ' +
+				'For understanding structure, use `list_dir`. ' +
+				'For searching file CONTENTS, use `grep_search`.',
+			category: 'search',
+			capability: 'Fast file/directory discovery by name or glob.',
+			whenToUse:
+				'Use when the user names a file/component/config but the exact path is unknown.',
+			whenNotToUse:
+				'Do not use for reading contents or understanding nearby structure.',
+			parameters: {
+				type: 'object',
+				required: ['name'],
+				properties: {
+					name: {
+						type: 'string',
+						description: 'File name or glob pattern to search for (e.g., "App.tsx", "*.config.js").',
+					},
+					path: {
+						type: 'string',
+						description: 'Directory to search in (default: project root ".").',
+					},
+					type: {
+						type: 'string',
+						description: '"f" for files only, "d" for directories only. Omit for both.',
+					},
+				},
+			},
+			examples: [
+				'<tool_call name="find_by_name"> { "name": "App.tsx" } </tool_call>',
+				'<tool_call name="find_by_name"> { "name": "*.config.js" } </tool_call>',
+				'<tool_call name="find_by_name"> { "name": "components", "type": "d" } </tool_call>',
+			],
+		});
+	}
+
+	// ─────────────────────────────────────────────────────────────────────────
+	// 🔧 Private Helpers
+	// ─────────────────────────────────────────────────────────────────────────
+
+	/**
+	 * Convert a glob pattern into a RegExp.
+	 * Supports `*` (any chars except `/`) and `?` (single char except `/`).
+	 *
+	 * @param {string} pattern
+	 * @returns {RegExp}
+	 */
+	_globToRegex(pattern) {
+		const escaped = pattern
+			.replace(/[.+^${}()|[\]\\]/g, '\\$&') // escape regex specials
+			.replace(/\*/g, '[^/\\\\]*')            // * → any non-separator chars
+			.replace(/\?/g, '[^/\\\\]');             // ? → single non-separator char
+		return new RegExp(`^${escaped}$`, 'i');
+	}
+
+	/**
+	 * Recursively walk `dir` and collect entries that match `nameRegex`.
+	 * Stops collecting once `MAX_RESULTS` is reached.
+	 *
+	 * @param {string}  dir
+	 * @param {RegExp}  nameRegex  - Compiled pattern from `_globToRegex`
+	 * @param {'f'|'d'|''} typeFilter
+	 * @param {string[]} results   - Accumulator (mutated in place)
+	 * @returns {Promise<void>}
+	 */
+	async _walk(dir, nameRegex, typeFilter, results) {
+		if (results.length >= MAX_RESULTS) return;
+
+		let entries;
+		try {
+			entries = await readdir(dir, { withFileTypes: true });
+		} catch {
+			// Permission denied or unreadable directory — skip silently
+			return;
+		}
+
+		for (const entry of entries) {
+			if (results.length >= MAX_RESULTS) break;
+
+			// Skip noisy/irrelevant directories
+			if (entry.isDirectory() && SKIP_DIRS.has(entry.name)) continue;
+
+			const fullPath = path.join(dir, entry.name);
+			const isDir = entry.isDirectory();
+			const isFile = entry.isFile();
+
+			// Apply type filter
+			const matchesType =
+				typeFilter === 'f' ? isFile :
+					typeFilter === 'd' ? isDir :
+                /* both */          (isFile || isDir);
+
+			if (matchesType && nameRegex.test(entry.name)) {
+				results.push(fullPath);
+			}
+
+			// Recurse into subdirectories regardless of whether the dir itself matched
+			if (isDir) {
+				await this._walk(fullPath, nameRegex, typeFilter, results);
+			}
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────────────────────
+	// ⚙️ Core Execute
+	// ─────────────────────────────────────────────────────────────────────────
+
+	async execute(params, context) {
+		// ── Resolve search name (normalize common LLM param variants) ──
+		const searchName = (
+			params.name ||
+			params.query ||
+			params.file ||
+			params.fileName ||
+			params.search ||
+			''
+		).trim();
+
+		if (!searchName) {
+			return {
+				success: false,
+				output: 'Missing "name" parameter. Provide a file name or glob pattern to search for.',
+			};
+		}
+
+		// ── Validate type filter ──
+		const typeFilter = (params.type || '').trim().toLowerCase();
+		if (!VALID_TYPES.has(typeFilter)) {
+			return {
+				success: false,
+				output: `Invalid "type" value "${params.type}". Use "f" (files), "d" (directories), or omit.`,
+			};
+		}
+
+		// ── Resolve search root ──
+		// 🔒 PHASE FIX — منع الخطأ "Search path resolves outside the workspace"
+		// السبب الجذري: لما workspacePath يكون فاضي (ملفش من الـ extension)،
+		// الـ fallback لـ process.cwd() بيبقى مجلد السيرفر نفسه، وده غير صالح للبحث.
+		// الحل: نتأكد إن workspacePath موجود فعلاً قبل البحث.
+		const workspaceDir = context.workspacePath || '';
+		if (!workspaceDir || workspaceDir.trim() === '') {
+			return {
+				success: false,
+				output: 'No workspace folder is open. Please open a project folder in the editor first, then retry.',
+			};
+		}
+
+		// تنظيف الـ path اللي بيبعته الوكيل: لو فاضي أو "." فقط → استخدم جذر المشروع
+		let rawPath = (params.path || '').trim();
+		if (rawPath === '' || rawPath === '.') rawPath = '.';
+
+		const searchRoot = path.resolve(workspaceDir, rawPath);
+
+		// Guard against searching outside the workspace (مع separator صحيح لمنع الـ prefix bypass)
+		const wsWithSep = workspaceDir.endsWith(path.sep) ? workspaceDir : workspaceDir + path.sep;
+		if (searchRoot !== workspaceDir && !searchRoot.startsWith(wsWithSep)) {
+			return {
+				success: false,
+				output: `Search path "${params.path}" resolves outside the workspace. Use a relative path within the project.`,
+			};
+		}
+
+		// ── Verify the search root exists ──
+		try {
+			const rootStat = await stat(searchRoot);
+			if (!rootStat.isDirectory()) {
+				return {
+					success: false,
+					output: `"${params.path}" is not a directory.`,
+				};
+			}
+		} catch {
+			return {
+				success: false,
+				output: `Search directory not found: "${params.path}".`,
+			};
+		}
+
+		// ── Walk and collect matches ──
+		const nameRegex = this._globToRegex(searchName);
+		const results = [];
+		await this._walk(searchRoot, nameRegex, typeFilter, results);
+
+		// Make paths relative to workspace for cleaner output
+		const relativePaths = results.map(p => path.relative(workspaceDir, p));
+
+		// ── Emit UI activity event ──
+		if (context.sendSSE) {
+			context.sendSSE({
+				type: 'agent_searched',
+				agentId: context.agentId,
+				agentName: context.agentName,
+				query: searchName,
+				resultsCount: relativePaths.length,
+				label: `Found ${searchName}`,
+			});
+		}
+
+		if (relativePaths.length === 0) {
+			return {
+				success: true,
+				output: `No files found matching "${searchName}".`,
+			};
+		}
+
+		const typeLabel = typeFilter === 'f' ? 'file' : typeFilter === 'd' ? 'director' : 'entr';
+		const pluralSuffix = relativePaths.length === 1 ? 'y' : 'ies';
+		const header = `📂 Found ${relativePaths.length} ${typeLabel}${pluralSuffix === 'ies' && typeLabel.endsWith('entr') ? 'entries' : pluralSuffix} matching "${searchName}"` +
+			(relativePaths.length === MAX_RESULTS ? ` (capped at ${MAX_RESULTS})` : '') +
+			':\n';
+
+		const body = relativePaths.map(r => `  📄 ${r}`).join('\n');
+
+		return { success: true, output: header + '\n' + body };
+	}
+}

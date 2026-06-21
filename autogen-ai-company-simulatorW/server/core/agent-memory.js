@@ -1,1 +1,418 @@
-const _0x227c74=_0x3546;function _0x3546(_0x2c533b,_0x1c52fd){_0x2c533b=_0x2c533b-0x1a8;const _0x29cbd3=_0x29cb();let _0x354675=_0x29cbd3[_0x2c533b];if(_0x3546['HVLZUk']===undefined){var _0x48bc42=function(_0xd1ce1c){const _0x385f44='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x2269ad='',_0x5231b1='';for(let _0x15b518=0x0,_0x43a709,_0x22ba22,_0x5c79d6=0x0;_0x22ba22=_0xd1ce1c['charAt'](_0x5c79d6++);~_0x22ba22&&(_0x43a709=_0x15b518%0x4?_0x43a709*0x40+_0x22ba22:_0x22ba22,_0x15b518++%0x4)?_0x2269ad+=String['fromCharCode'](0xff&_0x43a709>>(-0x2*_0x15b518&0x6)):0x0){_0x22ba22=_0x385f44['indexOf'](_0x22ba22);}for(let _0x572dff=0x0,_0xa5c0b3=_0x2269ad['length'];_0x572dff<_0xa5c0b3;_0x572dff++){_0x5231b1+='%'+('00'+_0x2269ad['charCodeAt'](_0x572dff)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5231b1);};_0x3546['IQyCDf']=_0x48bc42,_0x3546['ZhDiUw']={},_0x3546['HVLZUk']=!![];}const _0x50fd63=_0x29cbd3[0x0],_0x4bf48a=_0x2c533b+_0x50fd63,_0x1a0840=_0x3546['ZhDiUw'][_0x4bf48a];return!_0x1a0840?(_0x354675=_0x3546['IQyCDf'](_0x354675),_0x3546['ZhDiUw'][_0x4bf48a]=_0x354675):_0x354675=_0x1a0840,_0x354675;}(function(_0x447c7d,_0x4f6fed){const _0x498820=_0x3546,_0x4aebeb=_0x447c7d();while(!![]){try{const _0x1ae9c8=-parseInt(_0x498820(0x1d7))/0x1*(parseInt(_0x498820(0x253))/0x2)+-parseInt(_0x498820(0x245))/0x3+parseInt(_0x498820(0x25a))/0x4*(parseInt(_0x498820(0x210))/0x5)+parseInt(_0x498820(0x207))/0x6*(-parseInt(_0x498820(0x238))/0x7)+parseInt(_0x498820(0x1d3))/0x8*(-parseInt(_0x498820(0x1bc))/0x9)+parseInt(_0x498820(0x22a))/0xa+parseInt(_0x498820(0x1cb))/0xb;if(_0x1ae9c8===_0x4f6fed)break;else _0x4aebeb['push'](_0x4aebeb['shift']());}catch(_0x7bcac4){_0x4aebeb['push'](_0x4aebeb['shift']());}}}(_0x29cb,0x915f0));import _0x2269ad from'fs/promises';import _0x5231b1 from'path';import _0x15b518 from'crypto';import{chatWithModel}from'./llm.js';import{MODELS}from'../config/models.config.js';const MEMORY_DIR=_0x5231b1['join'](process[_0x227c74(0x21d)](),_0x227c74(0x1e6),_0x227c74(0x1c0),_0x227c74(0x1e7)+_0x227c74(0x23b)),MAX_MEMORIES_PER_AGENT=0xc8,LEGACY_ARCHIVE_DIR=_0x5231b1['join'](process['cwd'](),_0x227c74(0x1e6),_0x227c74(0x1c0),_0x227c74(0x1e7)+_0x227c74(0x233)+'y-archive');function _0x29cb(){const _0x5565da=['ywnYB3nZia','yNLjBxbVCNrHBG','2ypySDIPinIN2ytzInMd2yRzHa','ywnJzxnZq291BG','BM93','4Pwq4Pwq4PwqinMg2yFyP9Mk2kKG','icHbz2vUDcbnzq','BwvTB3jPzxm','nJy4nZC1me93uMDxDG','l2TUB3DUx2vYCG','cLLVDsD2zsbZzq','yw1TyxiUANnVBG','xtOG','ywHTzwqUANnVBG','x21HA2vlzxK','2k3zHnMeinMh2ldzHYdyP9Me','zwqG','CMLLCY1SzwDHyW','2yhyQsdzGDIN2lhyUTIPifS','zwzVCMuGDhj5Aq','DgLTzxn0yw1W','B21HCI5QC29U','mZq2mJGWoxbruxbosq','vu5tt0Xwruq','x2fYy2HPDMvmzq','CMLLCW','zxjYB3iG','CMvWBgfJzq','2kFzHnMf2k3yP9IV2kVyQsaO','2ytyQTMkinMk2kZyQcdyQTIW','y3jLyxrLsgfZAa','cGRWN6EGiokvKokvKokvKcdySnIN','ig1LBw9YAwvZoG','Bg9N','CYKklsdyO9Mg2yxyP9I3','mJKZntKXmxv1yuDqyW','Bg93','C3vIC3rYAw5N','x2XVywrLza','igzHAwXLzcbMBW','BwTKAxi','zw4GDgHLC2uGzq','CgfYC2u','4OcIici','CNLDiokAOo+4JYbbDxrV','BwfW','2iWG2kpyUDIVinMf2lxzGDMi','yNLdyxrLz29YEq','2klyRTIXia','mK5cz1rnAa','EwfZC2vYlMPZBW','z2vUDcbRzxLZ','igXLz2fJEsbTzq','DcbJB250zxH0kq','x2fYy2HPDMveBW','CNLDiokAOo+4JYbmzwDH','ntaWnhnOt3nRza','kqOTinMf2lNzHnMi2yxyPW','C29YDa','Aw5JBhvKzxm','A2HHBgLKlMPZBW','CNLDipcFPjyGqxv0BW','inMd2yJyRYdzHDIQ2yhzGIa','EunVBNrLEhq','CNjVCNmGyMvMBW','sgLZDg9YEvbYBW','kqOTinIJ2k7yT9IN2keG','DMfSDwvZ','zgLNzxn0','z2vUzxjHBa','2ylyTZOkw3SIA2v5','BwLU','ihjLBwvTyMvYzq','z2v0','yw5Jzsi6icjOAq','yxv0B1n1Bw1HCG','rxjYB3iGAw4G','CM9Hy2HLCY4kpa','ygbG','CM9Szq','2kFzHnIW2kFzG9IX2kKG4Pwq4Pwq','BwvKAxvT','iIdIHPiGs25VD24G','CMvMzxjLBMnLCW','DhjPBq','CMuGyw5KigzPEa','CMnOAxrLy3r1CG','CNLDipcFK6yGqxjJAa','A2fYAw0UANnVBG','C2v0','CKzPEa','CMvTzw1IzxjfCG','iIWGiMLTCg9YDa','2kRyRTIX2kWG2kpzH9MfinIN','B3jFzML4zxm+cG','DwDZicyGzML4zq','BNmPcI0G2kRzGDI22yO','BwvZC2fNzq','CMvKDwnL','CMvUyw1L','AgfZ','nZC0rgDXsxLZ','Bg93iIWGiMnHDa','AxngAwXL','zxjYB3i6','zgf0yq','A2v5','zMLUzeLUzgv4','ywWGzgvJAxnPBW','AxzLzca','CYKG4OAsia','2lNzHnMk2yFyPYaOy29K','D3jPDgvgAwXL','CMvJywXSrxjYBW','D2fYBG','2ypySDMh2kCG2ytzHnMf2k3yPW','mJC4ntm3otnsyK5pze4','cKfWCgX5ihrOzq','2yxyUDMf2kFySDMk2kKGkge','DwuIoIaI2kFzHnMi2lu','8j+pL++4JW','2k/zHsaODxnLCIbW','ig1LBw9YAwvZia','2kCG2yJyRDMe2yFyPYaOyG','ntC3nZzdwenVB3q','yNvPBgrfCNjVCG','2yxyRDIN2k/yQ9IPinMi2kFySW','zwqGDg8GC2f2zq','mtaWmJCYnxLyreXluG','Aw1WB3j0yw5Jzq','DxbKyxrL','CMvHzezPBgu','C2XPy2u','DgvYBI9Nzw5LCG','ywWIFv0kcTMe2yGG','C2fTAs5QC29U','Dg9mB3DLCKnHCW','DxrMoa','ihn0ywXLig1LBq','y2f0y2G','Chj1BMvnzw1VCG','zw5KC1DPDgG','CMvTzw1Izxi','C2vYDMvY','ywDLBNqTBwvTBW','2yeG2kFzHnIQ2yhyTDMk2ytzIG','C2L6zq','x3nJB3jL','CNLDipcFK4iGtg9Hza','EMfPBMfIlMPZBW','zMLSDgvY','ChvZAa','2ytzHDI52ytzInMf2kFyQIdyPW','CMvJywXS','2ytzInMf2kFyQIdzHDMh2yxyQq','Bwq1','Bw9YEsKG4Pwq4Pwq4PwqcG','iGPtDgf0Dxm6ia','C3rHDa','DMfSDwu','BMCGBMv3igfWCa','lxn1Bw1HCML6zq','z2GVBwvKAxvTlW','2ytyP9IQinIN2ytzHDIZ2kRyRG','cJXRBM93BL9LCG','rML4oG','z2v0u3rHDhm','zxmGzMLYC3qGyG','oIaI','ihbYB2PLy3qVyq','C3LZDgvT','2ytyPYdyQTMi2kZyRYdzHDI5','CM9Y','q0Hbva','CNLDiokAOo+4JYbgywLS','AwvZ','nNrXvxPKvG','C3rYAw5NAwz5','y2f0zwDVCNK','2kRzHsdyP9Md2kRyTnIN2yhzHW','t04GyxjYyxKG2ye','CMvHzgrPCG','zwDVCNKIoIaIyq','zML4','Bgf5BgeUANnVBG','mtK2nuXpwM95rq','lMPZB24','iGPgAxG6ia','y29UDgvUDa','y29WEuzPBgu','2yJyUsaOChjVAMvJ','igTUB3DUigzPEa','C2f2zufNzw50','cGRySDIVinIO2yaGsLm','BgvUz3rO','DgvZDa','AM9PBG','z2fJEuLMtMvLza','y3DK','cI0G2ylySDIN2lhyP9IQia','w0fNzw50twvTBW','igzHAwXLzdOG','2kRyTDIXiIWGiNzHBa'];_0x29cb=function(){return _0x5565da;};return _0x29cb();}class AgentMemorySystem{constructor(){const _0x40f692=_0x227c74;this[_0x40f692(0x229)]=new Map(),this['_loaded']=![],this['_archiveDo'+'ne']=![];}[_0x227c74(0x230)](_0x43a709,_0x22ba22){const _0x53c4e3=_0x227c74;if(!_0x22ba22)return _0x43a709;const _0x5c79d6=_0x15b518[_0x53c4e3(0x240)](_0x53c4e3(0x1f2))[_0x53c4e3(0x1d9)](String(_0x22ba22))[_0x53c4e3(0x266)]('hex')['slice'](0x0,0x10);return _0x5c79d6+'__'+_0x43a709;}async[_0x227c74(0x23a)+'gacyIfNeed'+'ed'](){const _0x5dc17c=_0x227c74;if(this[_0x5dc17c(0x258)+'ne'])return;this[_0x5dc17c(0x258)+'ne']=!![];try{await _0x2269ad[_0x5dc17c(0x24a)](LEGACY_ARCHIVE_DIR,{'recursive':!![]});const _0x572dff=await _0x2269ad[_0x5dc17c(0x20c)](MEMORY_DIR)[_0x5dc17c(0x1e2)](()=>[]),_0xa5c0b3=new Set(['genius.jso'+'n',_0x5dc17c(0x237),_0x5dc17c(0x1ec)+'n',_0x5dc17c(0x20f),_0x5dc17c(0x1de),_0x5dc17c(0x22d),_0x5dc17c(0x254)+'n','huda.json',_0x5dc17c(0x25e)+'n',_0x5dc17c(0x22f),'nour.json',_0x5dc17c(0x1af)]);let _0x1963ee=0x0;for(const _0x1d264e of _0x572dff){if(_0xa5c0b3['has'](_0x1d264e)||/^([a-z]+)\.json$/i[_0x5dc17c(0x21a)](_0x1d264e)){const _0x7a46a1=_0x5231b1[_0x5dc17c(0x21b)](MEMORY_DIR,_0x1d264e),_0x3e9100=_0x5231b1['join'](LEGACY_ARCHIVE_DIR,_0x1d264e),_0x2caa52=await _0x2269ad[_0x5dc17c(0x1f5)](_0x7a46a1)['catch'](()=>null);_0x2caa52&&_0x2caa52[_0x5dc17c(0x1be)]()&&(await _0x2269ad[_0x5dc17c(0x1ba)](_0x7a46a1,_0x3e9100)[_0x5dc17c(0x1e2)](()=>_0x2269ad[_0x5dc17c(0x214)](_0x7a46a1,_0x3e9100)),_0x1963ee++);}}_0x1963ee>0x0&&console[_0x5dc17c(0x243)](_0x5dc17c(0x21f)+_0x5dc17c(0x1ae)+_0x5dc17c(0x1c4)+_0x1963ee+(_0x5dc17c(0x256)+'mory\x20file('+_0x5dc17c(0x1c5))+LEGACY_ARCHIVE_DIR);}catch(_0x5eb05f){console['warn'](_0x5dc17c(0x21f)+_0x5dc17c(0x259)+'cy\x20archive'+_0x5dc17c(0x220)+_0x5eb05f[_0x5dc17c(0x1b8)]);}}async['loadAll'](){const _0x57cd58=_0x227c74;if(this[_0x57cd58(0x248)])return;await this[_0x57cd58(0x23a)+_0x57cd58(0x21c)+'ed']();try{await _0x2269ad[_0x57cd58(0x24a)](MEMORY_DIR,{'recursive':!![]});const _0x19db5b=await _0x2269ad[_0x57cd58(0x20c)](MEMORY_DIR);for(const _0x414429 of _0x19db5b){if(!_0x414429[_0x57cd58(0x1e4)](_0x57cd58(0x211)))continue;const _0xdb2778=_0x414429[_0x57cd58(0x23d)](_0x57cd58(0x211),''),_0x219a70=await _0x2269ad[_0x57cd58(0x1da)](_0x5231b1[_0x57cd58(0x21b)](MEMORY_DIR,_0x414429),'utf8');this[_0x57cd58(0x229)][_0x57cd58(0x1b0)](_0xdb2778,JSON['parse'](_0x219a70)),this[_0x57cd58(0x1e3)+_0x57cd58(0x206)](_0xdb2778);}this[_0x57cd58(0x248)]=!![];const _0x356abd=[...this[_0x57cd58(0x229)][_0x57cd58(0x265)]()][_0x57cd58(0x1b9)]((_0x4efc5c,_0x38a4d8)=>_0x4efc5c+_0x38a4d8[_0x57cd58(0x219)],0x0);console[_0x57cd58(0x243)](_0x57cd58(0x21f)+_0x57cd58(0x1eb)+_0x57cd58(0x232)+_0x356abd+(_0x57cd58(0x1d1)+_0x57cd58(0x222))+this[_0x57cd58(0x229)][_0x57cd58(0x1e9)]+(_0x57cd58(0x200)+_0x57cd58(0x255)));}catch(_0x563e95){console[_0x57cd58(0x1c9)]('[AgentMemo'+_0x57cd58(0x205)+'ed\x20to\x20load'+_0x57cd58(0x242)+'\x20'+_0x563e95[_0x57cd58(0x1b8)]);}}[_0x227c74(0x1e3)+'ies'](_0x62f7d0){const _0x148452=_0x227c74;if(!this[_0x148452(0x229)][_0x148452(0x1bb)](_0x62f7d0))return;const _0x4c753f=this[_0x148452(0x229)][_0x148452(0x26b)](_0x62f7d0),_0x53fd17=Date[_0x148452(0x226)](),_0x35700d=0x18*0x3c*0x3c*0x3e8,_0x5db2d7=_0x4c753f[_0x148452(0x1ed)](_0x174b2a=>{const _0x4db5bf=_0x148452,_0x5b6eb7=(_0x53fd17-_0x174b2a[_0x4db5bf(0x236)])/_0x35700d;if(_0x174b2a[_0x4db5bf(0x1d8)]===_0x4db5bf(0x246)&&_0x5b6eb7>0x7)return![];if(_0x174b2a['importance']===_0x4db5bf(0x1a8)&&_0x5b6eb7>0x1e)return![];return!![];});_0x5db2d7[_0x148452(0x219)]!==_0x4c753f[_0x148452(0x219)]&&(this[_0x148452(0x229)][_0x148452(0x1b0)](_0x62f7d0,_0x5db2d7),console[_0x148452(0x243)](_0x148452(0x21f)+'ry]\x20🧹\x20Prun'+_0x148452(0x232)+(_0x4c753f[_0x148452(0x219)]-_0x5db2d7['length'])+(_0x148452(0x1e1)+'ories\x20for\x20')+_0x62f7d0));}async[_0x227c74(0x217)](_0x7aa0bb){const _0x2271cf=_0x227c74;try{await _0x2269ad[_0x2271cf(0x24a)](MEMORY_DIR,{'recursive':!![]});const _0x3ab32a=JSON[_0x2271cf(0x208)](this[_0x2271cf(0x229)][_0x2271cf(0x26b)](_0x7aa0bb)||[],null,0x2);await _0x2269ad[_0x2271cf(0x1c7)](_0x5231b1['join'](MEMORY_DIR,_0x7aa0bb+_0x2271cf(0x211)),_0x3ab32a,_0x2271cf(0x1e0));}catch(_0x5c9049){console[_0x2271cf(0x1c9)]('[AgentMemo'+_0x2271cf(0x205)+_0x2271cf(0x1d6)+'\x20'+_0x7aa0bb+(_0x2271cf(0x242)+'\x20')+_0x5c9049[_0x2271cf(0x1b8)]);}}async[_0x227c74(0x1e5)](_0x271e48,_0x5b1b3f,_0x4d0a8d,_0x599206=_0x227c74(0x1a8),_0x1eb4d5=_0x227c74(0x267),_0x463af9=null){const _0x51674a=_0x227c74,_0x27b275=this['_makeKey'](_0x271e48,_0x463af9);if(!this[_0x51674a(0x229)][_0x51674a(0x1bb)](_0x27b275))this[_0x51674a(0x229)]['set'](_0x27b275,[]);const _0x8f68b6=this[_0x51674a(0x229)]['get'](_0x27b275),_0x43740e=_0x8f68b6[_0x51674a(0x1c2)](_0x204ca3=>_0x204ca3[_0x51674a(0x1c1)]===_0x5b1b3f),_0x545a6d={'key':_0x5b1b3f,'value':_0x4d0a8d,'importance':_0x599206,'category':_0x1eb4d5,'timestamp':Date[_0x51674a(0x226)](),'accessCount':0x0};_0x43740e>=0x0?_0x8f68b6[_0x43740e]={..._0x8f68b6[_0x43740e],..._0x545a6d,'accessCount':_0x8f68b6[_0x43740e][_0x51674a(0x225)+'t']}:_0x8f68b6[_0x51674a(0x1ee)](_0x545a6d);if(_0x8f68b6[_0x51674a(0x219)]>MAX_MEMORIES_PER_AGENT){const _0x2c458f={'critical':0x4,'high':0x3,'medium':0x2,'low':0x1};_0x8f68b6[_0x51674a(0x25c)]((_0x244a41,_0x2a47a4)=>{const _0x3fe963=_0x51674a,_0x48075f=(_0x2c458f[_0x2a47a4[_0x3fe963(0x1d8)]]||0x0)-(_0x2c458f[_0x244a41[_0x3fe963(0x1d8)]]||0x0);if(_0x48075f!==0x0)return _0x48075f;return _0x2a47a4[_0x3fe963(0x225)+'t']-_0x244a41['accessCoun'+'t'];}),_0x8f68b6[_0x51674a(0x219)]=MAX_MEMORIES_PER_AGENT;}this[_0x51674a(0x1e3)+'ies'](_0x27b275),await this[_0x51674a(0x217)](_0x27b275),console[_0x51674a(0x243)](_0x51674a(0x21f)+'ry]\x20💾\x20'+_0x27b275+(_0x51674a(0x26a)+'d:\x20\x22')+_0x5b1b3f+'\x22\x20['+_0x599206+'/'+_0x1eb4d5+']');}[_0x227c74(0x1f0)](_0x472be8,_0x35eb30,_0x5c9dc4=0x5,_0x11216b=null){const _0xf5907e=_0x227c74,_0x3dc2be=this[_0xf5907e(0x230)](_0x472be8,_0x11216b),_0x8a7357=this[_0xf5907e(0x229)][_0xf5907e(0x26b)](_0x3dc2be)||[];if(_0x8a7357['length']===0x0)return[];const _0x2001f1=_0x35eb30['toLowerCas'+'e'](),_0x410c3a=_0x8a7357['map'](_0x7e692c=>{const _0x4c35c5=_0xf5907e;let _0x345b97=0x0;const _0x4aa673=_0x7e692c[_0x4c35c5(0x1c1)][_0x4c35c5(0x1df)+'e'](),_0x586325=_0x7e692c['value'][_0x4c35c5(0x1df)+'e'](),_0x532d95=_0x2001f1['split'](/\s+/)[_0x4c35c5(0x1ed)](_0x160aae=>_0x160aae['length']>0x2);for(const _0x121a7a of _0x532d95){if(_0x4aa673[_0x4c35c5(0x25d)](_0x121a7a))_0x345b97+=0x3;if(_0x586325[_0x4c35c5(0x25d)](_0x121a7a))_0x345b97+=0x1;}const _0x5bcc59={'critical':0x2,'high':1.5,'medium':0x1,'low':0.5};_0x345b97*=_0x5bcc59[_0x7e692c[_0x4c35c5(0x1d8)]]||0x1;const _0x19ef06=(Date[_0x4c35c5(0x226)]()-_0x7e692c['timestamp'])/(0x3e8*0x3c*0x3c);if(_0x19ef06<0x1)_0x345b97*=1.3;else{if(_0x19ef06<0x18)_0x345b97*=1.1;}return _0x7e692c[_0x4c35c5(0x225)+'t']=_0x7e692c[_0x4c35c5(0x225)+'t']||0x0,_0x345b97+=_0x7e692c['accessCoun'+'t']*0.1,{..._0x7e692c,'_score':_0x345b97};});_0x410c3a[_0xf5907e(0x25c)]((_0x2ab98b,_0x563453)=>_0x563453[_0xf5907e(0x1ea)]-_0x2ab98b[_0xf5907e(0x1ea)]);const _0x3d4b23=_0x410c3a['filter'](_0x279330=>_0x279330[_0xf5907e(0x1ea)]>0x0)[_0xf5907e(0x1db)](0x0,_0x5c9dc4);for(const _0x2f24e5 of _0x3d4b23){const _0x4861e9=_0x8a7357['find'](_0x9d65f0=>_0x9d65f0['key']===_0x2f24e5[_0xf5907e(0x1c1)]);if(_0x4861e9)_0x4861e9[_0xf5907e(0x225)+'t']=(_0x4861e9[_0xf5907e(0x225)+'t']||0x0)+0x1;}return _0x3d4b23;}async[_0x227c74(0x26d)+'ize'](_0x297705,_0x5b26a4,_0x28aeac=null){const _0x1eaab9=_0x227c74;if(!_0x5b26a4||_0x5b26a4[_0x1eaab9(0x219)]<0x3)return;try{const _0x19a186=await chatWithModel(MODELS[_0x1eaab9(0x204)],[{'role':_0x1eaab9(0x201),'content':_0x1eaab9(0x231)+_0x1eaab9(0x1d5)+_0x1eaab9(0x1b4)+_0x1eaab9(0x1ef)+_0x1eaab9(0x23f)+_0x1eaab9(0x1ca)+'دثات\x20القاد'+'مة.\x0a\x0aأنواع'+'\x20المعلومات'+'\x20المطلوبة:'+_0x1eaab9(0x21e)+_0x1eaab9(0x1cd)+'rchitectur'+_0x1eaab9(0x1c3)+_0x1eaab9(0x1b7)+_0x1eaab9(0x1fa)+_0x1eaab9(0x1d0)+_0x1eaab9(0x1aa)+_0x1eaab9(0x264)+_0x1eaab9(0x20a)+_0x1eaab9(0x1d2)+_0x1eaab9(0x1b6)+_0x1eaab9(0x244)+_0x1eaab9(0x260)+_0x1eaab9(0x1c6)+'e\x20patterns'+_0x1eaab9(0x25b)+'ت\x20عن\x20المشر'+_0x1eaab9(0x215)+_0x1eaab9(0x257)+_0x1eaab9(0x218)+_0x1eaab9(0x20b)+_0x1eaab9(0x268)+'\x22:\x20\x22اسم\x20مخ'+_0x1eaab9(0x221)+_0x1eaab9(0x1ce)+_0x1eaab9(0x1e8)+_0x1eaab9(0x1b3)+_0x1eaab9(0x26c)+_0x1eaab9(0x1f9)+_0x1eaab9(0x1bd)+_0x1eaab9(0x20d)+_0x1eaab9(0x1ad)+'e/preferen'+'ce/bug/pat'+_0x1eaab9(0x1dc)+_0x1eaab9(0x1dd)+_0x1eaab9(0x202)+_0x1eaab9(0x1f1)+_0x1eaab9(0x250)+_0x1eaab9(0x234)+'].'},{'role':'user','content':_0x1eaab9(0x23e)+_0x1eaab9(0x252)+Math[_0x1eaab9(0x269)](_0x5b26a4[_0x1eaab9(0x219)],0xa)+'\x20رسائل):\x0a\x0a'+_0x5b26a4[_0x1eaab9(0x1db)](-0xa)[_0x1eaab9(0x24f)](_0x45bcd6=>'['+_0x45bcd6[_0x1eaab9(0x271)]+_0x1eaab9(0x22e)+_0x45bcd6[_0x1eaab9(0x213)]?.[_0x1eaab9(0x247)](0x0,0xc8))[_0x1eaab9(0x21b)]('\x0a')}],{'temperature':0.2,'format':'json','timeout':0x3a98});let _0x150c77;try{let _0x2b6ac4=_0x19a186[_0x1eaab9(0x1ab)]();if(_0x2b6ac4['startsWith'](_0x1eaab9(0x270)))_0x2b6ac4=_0x2b6ac4[_0x1eaab9(0x23d)](/^```\w*\n?/,'')[_0x1eaab9(0x23d)](/\n?```$/,'');_0x150c77=JSON[_0x1eaab9(0x24c)](_0x2b6ac4);}catch(_0x474cde){return;}if(!Array['isArray'](_0x150c77))return;for(const _0x5a786a of _0x150c77[_0x1eaab9(0x1db)](0x0,0x5)){_0x5a786a['key']&&_0x5a786a[_0x1eaab9(0x1f6)]&&await this[_0x1eaab9(0x1e5)](_0x297705,_0x5a786a['key'],_0x5a786a[_0x1eaab9(0x1f6)],_0x5a786a[_0x1eaab9(0x1d8)]||_0x1eaab9(0x1a8),_0x5a786a[_0x1eaab9(0x209)]||_0x1eaab9(0x267),_0x28aeac);}console['log']('[AgentMemo'+_0x1eaab9(0x25f)+_0x1eaab9(0x1f8)+'d\x20'+_0x150c77[_0x1eaab9(0x219)]+(_0x1eaab9(0x1d1)+'for\x20')+_0x297705);}catch(_0x32dcbf){console[_0x1eaab9(0x1c9)](_0x1eaab9(0x21f)+_0x1eaab9(0x24e)+_0x1eaab9(0x1f8)+_0x1eaab9(0x249)+'r\x20'+_0x297705+':\x20'+_0x32dcbf[_0x1eaab9(0x1b8)]);}}['buildMemor'+_0x227c74(0x261)](_0xf34560,_0x5c98b7,_0x5d2d62=null){const _0x2b6505=_0x227c74,_0x487548=this['recall'](_0xf34560,_0x5c98b7,0x5,_0x5d2d62);if(_0x487548['length']===0x0)return'';let _0x593c13=_0x2b6505(0x241)+_0x2b6505(0x224)+_0x2b6505(0x228)+_0x2b6505(0x1f3);for(const _0x33c1e0 of _0x487548){const _0xcb0772={'architecture':_0x2b6505(0x1cf),'preference':'💎','bug':'🐛','pattern':'📐','general':'📝'};_0x593c13+=(_0xcb0772[_0x33c1e0['category']]||'📝')+'\x20['+_0x33c1e0[_0x2b6505(0x1d8)]+']\x20'+_0x33c1e0[_0x2b6505(0x1c1)]+':\x20'+_0x33c1e0[_0x2b6505(0x1f6)]+'\x0a';}return _0x593c13+=_0x2b6505(0x227)+_0x2b6505(0x272)+'═\x0a',_0x593c13;}[_0x227c74(0x1fd)](){const _0x4c55ce=_0x227c74,_0x29136c={};for(const [_0x28f095,_0x2c1b43]of this['memories']){_0x29136c[_0x28f095]={'total':_0x2c1b43[_0x4c55ce(0x219)],'byCategory':{},'byImportance':{}};for(const _0x10a954 of _0x2c1b43){_0x29136c[_0x28f095][_0x4c55ce(0x251)][_0x10a954[_0x4c55ce(0x209)]]=(_0x29136c[_0x28f095][_0x4c55ce(0x251)][_0x10a954[_0x4c55ce(0x209)]]||0x0)+0x1,_0x29136c[_0x28f095][_0x4c55ce(0x223)+'ce'][_0x10a954[_0x4c55ce(0x1d8)]]=(_0x29136c[_0x28f095][_0x4c55ce(0x223)+'ce'][_0x10a954[_0x4c55ce(0x1d8)]]||0x0)+0x1;}}return _0x29136c;}async[_0x227c74(0x1b2)+_0x227c74(0x203)](_0x42ddec,_0x3f6ea5,_0x4ad006=null,_0x2de71d='',_0x5dce60=null){const _0x287843=_0x227c74,_0x312f24=_0x287843(0x1bf)+_0x3f6ea5[_0x287843(0x247)](0x0,0x50),_0x42c86e=_0x4ad006?_0x287843(0x26e)+_0x2de71d+_0x287843(0x1ff)+_0x3f6ea5[_0x287843(0x247)](0x0,0x64)+_0x287843(0x212)+_0x4ad006['substring'](0x0,0xc8):'Error\x20in\x20'+_0x2de71d+_0x287843(0x1ff)+_0x3f6ea5['substring'](0x0,0x64)+(_0x287843(0x1f4)+_0x287843(0x239));await this[_0x287843(0x1e5)](_0x42ddec,_0x312f24,_0x42c86e,_0x4ad006?'high':_0x287843(0x1a8),'bug',_0x5dce60);}[_0x227c74(0x1c8)+_0x227c74(0x1b1)](_0x3a9908,_0x5b8ed5,_0x1f224c=null){const _0x578335=_0x227c74,_0x5d1509=this[_0x578335(0x1f0)](_0x3a9908,_0x578335(0x23c)+_0x5b8ed5,0x3,_0x1f224c),_0x4617fa=_0x5d1509[_0x578335(0x1ed)](_0x186e64=>_0x186e64[_0x578335(0x209)]==='bug'&&_0x186e64['value'][_0x578335(0x25d)](_0x578335(0x1fc)));if(_0x4617fa[_0x578335(0x219)]>0x0){const _0x2aac9b=_0x4617fa[0x0],_0x3ad4c6=_0x2aac9b['value']['match'](/Fix:\s*(.+)/s);return{'error':_0x2aac9b[_0x578335(0x1c1)],'fix':_0x3ad4c6?_0x3ad4c6[0x1][_0x578335(0x1ab)]():null,'confidence':_0x2aac9b[_0x578335(0x1ea)]};}return null;}[_0x227c74(0x1d4)+_0x227c74(0x263)+'mpt'](_0x30c80d,_0x1b0068=[],_0x10bea7=null){const _0x34d9a6=_0x227c74;if(_0x1b0068[_0x34d9a6(0x219)]===0x0)return'';const _0xf099a4=[];for(const _0x534609 of _0x1b0068[_0x34d9a6(0x1db)](0x0,0x5)){const _0x5eb6e2=this[_0x34d9a6(0x1c8)+_0x34d9a6(0x1b1)](_0x30c80d,_0x534609['message']||_0x534609,_0x10bea7);_0x5eb6e2&&_0x5eb6e2[_0x34d9a6(0x20e)]&&_0xf099a4[_0x34d9a6(0x1ee)](_0x34d9a6(0x24d)+(_0x534609[_0x34d9a6(0x1b8)]||_0x534609)[_0x34d9a6(0x247)](0x0,0x3c)+(_0x34d9a6(0x1a9)+'fix:\x20')+_0x5eb6e2['fix']);}if(_0xf099a4[_0x34d9a6(0x219)]===0x0)return'';return _0x34d9a6(0x1fb)+'ror_fixes>'+_0x34d9a6(0x22c)+_0x34d9a6(0x24b)+_0x34d9a6(0x262)+_0x34d9a6(0x1ac)+'ed\x20them:\x0a'+_0xf099a4['join']('\x0a')+(_0x34d9a6(0x1cc)+_0x34d9a6(0x216)+_0x34d9a6(0x1fe)+_0x34d9a6(0x235)+_0x34d9a6(0x1f7)+_0x34d9a6(0x26f)+_0x34d9a6(0x22b)+_0x34d9a6(0x1b5));}}export const agentMemory=new AgentMemorySystem();export default agentMemory;
+// core/agent-memory.js
+// ═══════════════════════════════════════════════════════════════════
+// 🧠 Phase D: Per-Agent Long-Term Memory System
+// Each agent maintains its own memory store of learned preferences,
+// architectural decisions, bugs encountered, and code patterns.
+//
+// 🔒 PHASE FIX — Project Isolation:
+//   الذاكرة دلوقتي معزولة لكل مشروع (projectId) + وكيل (agentId).
+//   الهدف: منع تسرّب سياق المشاريع القديمة للمشاريع الجديدة.
+//   الـ key الداخلي بقا: `${projectId}__${agentId}` بدل `agentId` بس.
+//   الـ fallback الكامل: لو projectId مش متمرّر → نفس السلوك القديم تماماً.
+// ═══════════════════════════════════════════════════════════════════
+
+import fs from 'fs/promises';
+import path from 'path';
+import crypto from 'crypto';
+import { chatWithModel } from './llm.js';
+import { MODELS } from '../config/models.config.js';
+
+const MEMORY_DIR = path.join(process.cwd(), 'server', 'data', 'agent-memories');
+const MAX_MEMORIES_PER_AGENT = 200;
+
+// 📦 مجلد أرشيف بعيد — للنسخ القديمة من الـ 12 وكيل (مش لهم علاقة بالمشروع النشط)
+const LEGACY_ARCHIVE_DIR = path.join(process.cwd(), 'server', 'data', 'agent-memories-legacy-archive');
+
+class AgentMemorySystem {
+	constructor() {
+		this.memories = new Map(); // memoryKey (projectId__agentId) → Memory[]
+		this._loaded = false;
+		this._archiveDone = false;
+	}
+
+	/**
+	 * 🔧 بناء الـ memoryKey الداخلي المعزول لكل مشروع.
+	 * @param {string} agentId - معرّف الوكيل
+	 * @param {string} [projectId] - مسار المشروع أو sessionId
+	 * @returns {string} - المفتاح الداخلي
+	 */
+	_makeKey(agentId, projectId) {
+		if (!projectId) return agentId; // fallback آمن للسلوك القديم
+		// hash الـ projectId عشان نتجنّب أحرف مسار في اسم الملف
+		const safeProjectId = crypto
+			.createHash('md5')
+			.update(String(projectId))
+			.digest('hex')
+			.slice(0, 16);
+		return `${safeProjectId}__${agentId}`;
+	}
+
+	/**
+	 * 📦 أرشفة الذاكرة القديمة (المشتركة عالمياً) بعيداً عن المسار النشط.
+	 * بتتنفّذ مرة واحدة عند أول boot بعد التحديث.
+	 * الهدف: نقل ملفات `genius.json`, `omar.json` ... للـ archive من غير حذف.
+	 */
+	async _archiveLegacyIfNeeded() {
+		if (this._archiveDone) return;
+		this._archiveDone = true;
+		try {
+			await fs.mkdir(LEGACY_ARCHIVE_DIR, { recursive: true });
+			const files = await fs.readdir(MEMORY_DIR).catch(() => []);
+			const LEGACY_AGENT_FILES = new Set([
+				'genius.json', 'omar.json', 'zainab.json', 'layla.json', 'sami.json',
+				'ammar.json', 'yasser.json', 'huda.json', 'khalid.json', 'ahmed.json',
+				'nour.json', 'karim.json'
+			]);
+			let archived = 0;
+			for (const file of files) {
+				// الملفات المشتركة القديمة = أسماء الوكلاء مباشرة (من غير hash__)
+				if (LEGACY_AGENT_FILES.has(file) || /^([a-z]+)\.json$/i.test(file)) {
+					const src = path.join(MEMORY_DIR, file);
+					const dst = path.join(LEGACY_ARCHIVE_DIR, file);
+					const stat = await fs.stat(src).catch(() => null);
+					if (stat && stat.isFile()) {
+						// انقل (مش نسخ) عشان متبقاش في المسار النشط
+						await fs.rename(src, dst).catch(() => fs.copyFile(src, dst));
+						archived++;
+					}
+				}
+			}
+			if (archived > 0) {
+				console.log(`[AgentMemory] 📦 Archived ${archived} legacy memory file(s) → ${LEGACY_ARCHIVE_DIR}`);
+			}
+		} catch (e) {
+			console.warn(`[AgentMemory] ⚠️ Legacy archive failed: ${e.message}`);
+		}
+	}
+
+	/**
+	 * 🚀 تحميل كل الذكريات من القرص
+	 */
+	async loadAll() {
+		if (this._loaded) return;
+		await this._archiveLegacyIfNeeded();
+		try {
+			await fs.mkdir(MEMORY_DIR, { recursive: true });
+			const files = await fs.readdir(MEMORY_DIR);
+			for (const file of files) {
+				if (!file.endsWith('.json')) continue;
+				const memoryKey = file.replace('.json', '');
+				const data = await fs.readFile(path.join(MEMORY_DIR, file), 'utf8');
+				this.memories.set(memoryKey, JSON.parse(data));
+				this.pruneMemories(memoryKey);
+			}
+			this._loaded = true;
+			const total = [...this.memories.values()].reduce((s, m) => s + m.length, 0);
+			console.log(`[AgentMemory] 📂 Loaded ${total} memories across ${this.memories.size} project/agent keys`);
+		} catch (e) {
+			console.warn(`[AgentMemory] ⚠️ Failed to load memories: ${e.message}`);
+		}
+	}
+
+	/**
+	 * 🧹 Prune old/stale memories based on age and importance
+	 */
+	pruneMemories(memoryKey) {
+		if (!this.memories.has(memoryKey)) return;
+		const memList = this.memories.get(memoryKey);
+		const now = Date.now();
+		const MS_IN_DAY = 24 * 60 * 60 * 1000;
+
+		const pruned = memList.filter(m => {
+			const ageDays = (now - m.timestamp) / MS_IN_DAY;
+			if (m.importance === 'low' && ageDays > 7) return false;
+			if (m.importance === 'medium' && ageDays > 30) return false;
+			return true;
+		});
+
+		if (pruned.length !== memList.length) {
+			this.memories.set(memoryKey, pruned);
+			console.log(`[AgentMemory] 🧹 Pruned ${memList.length - pruned.length} stale memories for ${memoryKey}`);
+		}
+	}
+
+	/**
+	 * 💾 حفظ ذكريات وكيل محدد
+	 */
+	async saveAgent(memoryKey) {
+		try {
+			await fs.mkdir(MEMORY_DIR, { recursive: true });
+			const data = JSON.stringify(this.memories.get(memoryKey) || [], null, 2);
+			// اسم الملف = memoryKey نفسه (projectId__agentId أو agentId لو fallback)
+			await fs.writeFile(path.join(MEMORY_DIR, `${memoryKey}.json`), data, 'utf8');
+		} catch (e) {
+			console.warn(`[AgentMemory] ⚠️ Failed to save ${memoryKey} memories: ${e.message}`);
+		}
+	}
+
+	/**
+	 * 📝 تذكُّر شيء جديد
+	 * @param {string} agentId
+	 * @param {string} key
+	 * @param {string} value
+	 * @param {string} importance
+	 * @param {string} category
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
+	 */
+	async remember(agentId, key, value, importance = 'medium', category = 'general', projectId = null) {
+		const memoryKey = this._makeKey(agentId, projectId);
+		if (!this.memories.has(memoryKey)) this.memories.set(memoryKey, []);
+		const memList = this.memories.get(memoryKey);
+
+		// تحقق من التكرار (لو نفس الـ key موجود → حدّثه)
+		const existing = memList.findIndex(m => m.key === key);
+		const memory = {
+			key,
+			value,
+			importance, // 'critical' | 'high' | 'medium' | 'low'
+			category,   // 'architecture' | 'preference' | 'bug' | 'pattern' | 'general'
+			timestamp: Date.now(),
+			accessCount: 0
+		};
+
+		if (existing >= 0) {
+			memList[existing] = { ...memList[existing], ...memory, accessCount: memList[existing].accessCount };
+		} else {
+			memList.push(memory);
+		}
+
+		// حد أقصى للذكريات (حذف الأقل أهمية)
+		if (memList.length > MAX_MEMORIES_PER_AGENT) {
+			const importanceOrder = { critical: 4, high: 3, medium: 2, low: 1 };
+			memList.sort((a, b) => {
+				const iDiff = (importanceOrder[b.importance] || 0) - (importanceOrder[a.importance] || 0);
+				if (iDiff !== 0) return iDiff;
+				return b.accessCount - a.accessCount; // الأكثر استخداماً أولاً
+			});
+			memList.length = MAX_MEMORIES_PER_AGENT;
+		}
+
+		this.pruneMemories(memoryKey);
+		await this.saveAgent(memoryKey);
+		console.log(`[AgentMemory] 💾 ${memoryKey} remembered: "${key}" [${importance}/${category}]`);
+	}
+
+	/**
+	 * 🔍 استرجاع ذكريات ذات صلة بسؤال/مهمة
+	 * @param {string} agentId
+	 * @param {string} query
+	 * @param {number} [topK]
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
+	 */
+	recall(agentId, query, topK = 5, projectId = null) {
+		const memoryKey = this._makeKey(agentId, projectId);
+		const memList = this.memories.get(memoryKey) || [];
+		if (memList.length === 0) return [];
+
+		const queryLower = query.toLowerCase();
+		const scored = memList.map(m => {
+			let score = 0;
+			const keyLower = m.key.toLowerCase();
+			const valueLower = m.value.toLowerCase();
+
+			// Match keywords in query
+			const queryWords = queryLower.split(/\s+/).filter(w => w.length > 2);
+			for (const word of queryWords) {
+				if (keyLower.includes(word)) score += 3;
+				if (valueLower.includes(word)) score += 1;
+			}
+
+			// Importance bonus
+			const importanceBonus = { critical: 2, high: 1.5, medium: 1, low: 0.5 };
+			score *= (importanceBonus[m.importance] || 1);
+
+			// Recency bonus (newer = higher)
+			const ageHours = (Date.now() - m.timestamp) / (1000 * 60 * 60);
+			if (ageHours < 1) score *= 1.3;
+			else if (ageHours < 24) score *= 1.1;
+
+			// Access count bonus
+			m.accessCount = (m.accessCount || 0);
+			score += m.accessCount * 0.1;
+
+			return { ...m, _score: score };
+		});
+
+		scored.sort((a, b) => b._score - a._score);
+		const results = scored.filter(m => m._score > 0).slice(0, topK);
+
+		// Update access counts
+		for (const r of results) {
+			const original = memList.find(m => m.key === r.key);
+			if (original) original.accessCount = (original.accessCount || 0) + 1;
+		}
+
+		return results;
+	}
+
+	/**
+	 * 🤖 Auto-summarize: بعد كل محادثة، LLM يحلل ويقرر ما يستحق التذكر
+	 * @param {string} agentId
+	 * @param {object[]} conversationMessages
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
+	 */
+	async autoSummarize(agentId, conversationMessages, projectId = null) {
+		if (!conversationMessages || conversationMessages.length < 3) return;
+
+		try {
+			const response = await chatWithModel(MODELS.CHAT, [
+				{
+					role: 'system',
+					content: `حلل هذه المحادثة واستخرج أهم المعلومات التي يجب تذكرها للمحادثات القادمة.
+
+أنواع المعلومات المطلوبة:
+- قرارات معمارية (architectural decisions)
+- تفضيلات المستخدم (user preferences)
+- أخطاء تم اكتشافها وحلها (bugs & fixes)
+- أنماط كود متفق عليها (code patterns)
+- معلومات عن المشروع (project context)
+
+رد بـ JSON array فقط:
+[{"key": "اسم مختصر", "value": "الوصف التفصيلي", "importance": "high/medium/low", "category": "architecture/preference/bug/pattern/general"}]
+
+لو لا توجد معلومات مهمة، أعد مصفوفة فارغة [].`
+				},
+				{
+					role: 'user',
+					content: `المحادثة (آخر ${Math.min(conversationMessages.length, 10)} رسائل):\n\n${conversationMessages.slice(-10).map(m => `[${m.role}]: ${m.content?.substring(0, 200)}`).join('\n')}`
+				}
+			], { temperature: 0.2, format: 'json', timeout: 15000 });
+
+			// Parse memories
+			let newMemories;
+			try {
+				let cleaned = response.trim();
+				if (cleaned.startsWith('```')) cleaned = cleaned.replace(/^```\w*\n?/, '').replace(/\n?```$/, '');
+				newMemories = JSON.parse(cleaned);
+			} catch (e) {
+				return; // Failed to parse — skip
+			}
+
+			if (!Array.isArray(newMemories)) return;
+
+			// Store each memory
+			for (const mem of newMemories.slice(0, 5)) { // Max 5 memories per conversation
+				if (mem.key && mem.value) {
+					await this.remember(agentId, mem.key, mem.value, mem.importance || 'medium', mem.category || 'general', projectId);
+				}
+			}
+
+			console.log(`[AgentMemory] 🤖 Auto-summarized ${newMemories.length} memories for ${agentId}`);
+		} catch (e) {
+			// AutoSummarize is optional — don't crash
+			console.warn(`[AgentMemory] ⚠️ Auto-summarize failed for ${agentId}: ${e.message}`);
+		}
+	}
+
+	/**
+	 * 📋 Build context string to inject into agent prompt
+	 * @param {string} agentId
+	 * @param {string} query
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
+	 */
+	buildMemoryContext(agentId, query, projectId = null) {
+		const memories = this.recall(agentId, query, 5, projectId);
+		if (memories.length === 0) return '';
+
+		let context = '\n\n🧠 ═══ ذاكرة الوكيل (Agent Memory) ═══\n';
+		for (const m of memories) {
+			const icon = { architecture: '🏗️', preference: '💎', bug: '🐛', pattern: '📐', general: '📝' };
+			context += `${icon[m.category] || '📝'} [${m.importance}] ${m.key}: ${m.value}\n`;
+		}
+		context += '═══ نهاية الذاكرة ═══\n';
+		return context;
+	}
+
+	/**
+	 * 📊 إحصائيات
+	 */
+	getStats() {
+		const stats = {};
+		for (const [agentId, mems] of this.memories) {
+			stats[agentId] = {
+				total: mems.length,
+				byCategory: {},
+				byImportance: {}
+			};
+			for (const m of mems) {
+				stats[agentId].byCategory[m.category] = (stats[agentId].byCategory[m.category] || 0) + 1;
+				stats[agentId].byImportance[m.importance] = (stats[agentId].byImportance[m.importance] || 0) + 1;
+			}
+		}
+		return stats;
+	}
+
+	// ═══════════════════════════════════════════════════════════════════
+	// 🐛 Error Pattern Memory — Learn from past failures
+	// ═══════════════════════════════════════════════════════════════════
+
+	/**
+	 * Record an error and its fix (if found)
+	 * @param {string} agentId
+	 * @param {string} errorMessage - The error that was encountered
+	 * @param {string} fix - How it was fixed (null if not fixed yet)
+	 * @param {string} file - Which file had the error
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
+	 */
+	async rememberError(agentId, errorMessage, fix = null, file = '', projectId = null) {
+		const key = `error:${errorMessage.substring(0, 80)}`;
+		const value = fix 
+			? `Error in ${file}: "${errorMessage.substring(0, 100)}"\nFix: ${fix.substring(0, 200)}`
+			: `Error in ${file}: "${errorMessage.substring(0, 100)}"\nStatus: UNSOLVED`;
+		
+		await this.remember(agentId, key, value, fix ? 'high' : 'medium', 'bug', projectId);
+	}
+
+	/**
+	 * Check if we've seen a similar error before and know the fix
+	 * @param {string} agentId
+	 * @param {string} errorMessage
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
+	 * @returns {Object|null} { error, fix } or null
+	 */
+	recallErrorFix(agentId, errorMessage, projectId = null) {
+		const memories = this.recall(agentId, `error ${errorMessage}`, 3, projectId);
+		const errorMems = memories.filter(m => m.category === 'bug' && m.value.includes('Fix:'));
+		
+		if (errorMems.length > 0) {
+			const best = errorMems[0];
+			const fixMatch = best.value.match(/Fix:\s*(.+)/s);
+			return {
+				error: best.key,
+				fix: fixMatch ? fixMatch[1].trim() : null,
+				confidence: best._score
+			};
+		}
+		return null;
+	}
+
+	/**
+	 * Build error history prompt for the agent
+	 * @param {string} agentId
+	 * @param {Array} [currentErrors]
+	 * @param {string} [projectId] - معرّف المشروع لعزل الذاكرة
+	 */
+	buildErrorHistoryPrompt(agentId, currentErrors = [], projectId = null) {
+		if (currentErrors.length === 0) return '';
+
+		const knownFixes = [];
+		for (const err of currentErrors.slice(0, 5)) {
+			const known = this.recallErrorFix(agentId, err.message || err, projectId);
+			if (known && known.fix) {
+				knownFixes.push(`• "${(err.message || err).substring(0, 60)}" → Known fix: ${known.fix}`);
+			}
+		}
+
+		if (knownFixes.length === 0) return '';
+
+		return `\n<known_error_fixes>
+You've seen these errors before and fixed them:
+${knownFixes.join('\n')}
+Apply the known fixes first before trying new approaches.
+</known_error_fixes>\n`;
+	}
+}
+
+// Singleton
+export const agentMemory = new AgentMemorySystem();
+export default agentMemory;

@@ -1,1 +1,248 @@
-const _0x7b95d7=_0x13d2;(function(_0x34691e,_0x16f772){const _0x3e2e1f=_0x13d2,_0x349c93=_0x34691e();while(!![]){try{const _0x434070=-parseInt(_0x3e2e1f(0x211))/0x1*(parseInt(_0x3e2e1f(0x236))/0x2)+parseInt(_0x3e2e1f(0x172))/0x3+parseInt(_0x3e2e1f(0x1e1))/0x4*(parseInt(_0x3e2e1f(0x1c4))/0x5)+parseInt(_0x3e2e1f(0x1f6))/0x6+parseInt(_0x3e2e1f(0x193))/0x7*(-parseInt(_0x3e2e1f(0x195))/0x8)+parseInt(_0x3e2e1f(0x15f))/0x9*(parseInt(_0x3e2e1f(0x20a))/0xa)+-parseInt(_0x3e2e1f(0x1a1))/0xb;if(_0x434070===_0x16f772)break;else _0x349c93['push'](_0x349c93['shift']());}catch(_0x1afd61){_0x349c93['push'](_0x349c93['shift']());}}}(_0x1047,0x46336));function _0x323d(_0x42bd31,_0x528ffd){const _0x4ac61b=_0x13d2;_0x42bd31=_0x42bd31-0xd0;const _0x466963=_0x1a80();let _0x32bb97=_0x466963[_0x42bd31];if(_0x323d['fztUbg']===undefined){var _0x1cb585=function(_0x239c76){const _0x39ee2e=_0x13d2,_0x5a3d9d='abcdefghij'+_0x39ee2e(0x10e)+_0x39ee2e(0x242)+_0x39ee2e(0x18b)+_0x39ee2e(0x23c)+_0x39ee2e(0x21f)+_0x39ee2e(0x202);let _0x528fc5='',_0xaf7f9f='';for(let _0x38ff20=0x0,_0x340aa9,_0x2b2b17,_0x20f0b8=0x0;_0x2b2b17=_0x239c76[_0x39ee2e(0x256)](_0x20f0b8++);~_0x2b2b17&&(_0x340aa9=_0x38ff20%0x4?_0x340aa9*0x40+_0x2b2b17:_0x2b2b17,_0x38ff20++%0x4)?_0x528fc5+=String[_0x39ee2e(0x241)+'de'](0xff&_0x340aa9>>(-0x2*_0x38ff20&0x6)):0x0){_0x2b2b17=_0x5a3d9d[_0x39ee2e(0x15d)](_0x2b2b17);}for(let _0x4c364a=0x0,_0x3ef6b2=_0x528fc5['length'];_0x4c364a<_0x3ef6b2;_0x4c364a++){_0xaf7f9f+='%'+('00'+_0x528fc5[_0x39ee2e(0x25f)](_0x4c364a)['toString'](0x10))[_0x39ee2e(0x234)](-0x2);}return decodeURIComponent(_0xaf7f9f);};_0x323d[_0x4ac61b(0x21a)]=_0x1cb585,_0x323d[_0x4ac61b(0x153)]={},_0x323d[_0x4ac61b(0x1f2)]=!![];}const _0x31d719=_0x466963[0x0],_0x39ea31=_0x42bd31+_0x31d719,_0x1b92ae=_0x323d[_0x4ac61b(0x153)][_0x39ea31];return!_0x1b92ae?(_0x32bb97=_0x323d[_0x4ac61b(0x21a)](_0x32bb97),_0x323d['gwECqC'][_0x39ea31]=_0x32bb97):_0x32bb97=_0x1b92ae,_0x32bb97;}const _0x55eb58=_0x323d;(function(_0x43b9d7,_0x3f6986){const _0x51eb49=_0x13d2,_0x323858=_0x323d,_0x2f2e0a=_0x43b9d7();while(!![]){try{const _0x440c5b=-parseInt(_0x323858(0x144))/0x1+parseInt(_0x323858(0x11b))/0x2+-parseInt(_0x323858(0x169))/0x3*(-parseInt(_0x323858(0x168))/0x4)+-parseInt(_0x323858(0xd2))/0x5*(parseInt(_0x323858(0x157))/0x6)+parseInt(_0x323858(0x16d))/0x7+-parseInt(_0x323858(0x13a))/0x8*(-parseInt(_0x323858(0x13e))/0x9)+-parseInt(_0x323858(0xfe))/0xa*(-parseInt(_0x323858(0xfa))/0xb);if(_0x440c5b===_0x3f6986)break;else _0x2f2e0a[_0x51eb49(0x199)](_0x2f2e0a[_0x51eb49(0x17c)]());}catch(_0x3c8f50){_0x2f2e0a[_0x51eb49(0x199)](_0x2f2e0a[_0x51eb49(0x17c)]());}}}(_0x1a80,0x3be5c));function _0x1047(){const _0x2d0989=['t0CYExb6sw5jvG','twyYA0z6sernAa','t1bruLnuvvzxwa','twSYBgH6suC','mxbYzuS','s0CYA0z6sg5jvW','ExHIua','zNjVBunOyxjdBW','Dxz3EhL6qujdra','CK1Mu0jNAKH5mG','su4YExH6sgnlAW','CNzdr3bZzhPjva','mNLdrW','twyYBhr5u0rnAq','twqYEuP5uLLHtW','mNL4Eve5twvPyW','mNLkEvjx','mNLXrZjRsNPira','t0D6DZvlq2C4','mNLWEva5twyYEq','zhPhve1PmMTgEq','mMXXrW','mNLprZjRrNPiBG','mMTWEKLJyMj1zq','uZzPyq','rgrpr2Lh','2iWG2yxyQ9MeiclyUDMe2yu','CMv2y3z1q0DWCW','y2HHCKf0','psdzITIX2yRyRYdyTnIX2k0','mMTlrZj5sNLqoq','EhLrou1LAwnSEq','Aw5nyG','DLPeCq','DLPdmMO1','mMTp','qMC5tG','y2HHCKnVzgvbDa','qK05mW','mNLsEvnetwSYAW','DMfYiIKklsbcvq','twSYAY96sfLKEq','CNvMC3eWr1u','EMD2wKf3rfu','su4YA09qy0KWrW','2yJyRYdyQnIZ2yRyTYdzGDMk','meD1mhzK','DxrL','A2XTBM9WCxjZDa','iNTnrvntquDfFq','zhPjveLy','mMX0EKLusuHPBG','yuKYBhH6sernzG','mNLWEvfutwSYBa','BhLqou1LmNLWEG','2k3ySDIXinMd2yJyRYdzInI0','mMS4rZjRsNLtoq','s0CYA3b6swnH','zw1PDa','twuYExr6sw5nzW','twKYBeTiA3fpva','BxrMshL3wfH1mG','mMTwEKHJyuKYAW','svqYA1nhmMXoEG','EtnQthL4CKX1tq','yMz3zMjTCxe','mMXoEKHUtwTPBG','twSYA1j5uKrjvG','A25nzJjRvNPiyW','mNL0Eu85svqYEq','mNLsEvjzzhPhra','mMS4rZj5uNPhva','mMTWEKHusvfPBG','AwnkEKHesviYEq','mNL4Evnesu4YAW','twKYBeThmNLWEq','tg9Pyq','Aw5nzJj5AhPioq','uNLry2r6r0rnAW','vurnzq','rgD2wxHZzeLnuq','qNC5s0f3EJu','svqYA0ThqMC5tG','CtbiyNzH','qtj2nuqYovL6yW','EMD2txL4DLneyq','svzPswrjsfbPrW','s2TSC2jLCNe','rgD2shKYrW','su4YExr6serjwG','rNLsveLrmMTkEq','qxC0swTXt1rPzG','q005murNDq','svqYA1nvy0DsEq','svqYAY95uxnKEG','2yxyQ9MeiclyP9IO2k3yQYa','mNLpswTXt1rPzq','mNLWEKLh','BwnHvgLUtwCYBa','mMSVEKHzAvbJsq','mNLsEvjzzhLrBG','mMXOEvvh','mMXoEKHetwuYEq','BuPLnw5krZfVAa','svyYBgvhmNLsEq','zhLpou1P','mMTtrW','A25nzJjSDhLtra','svrjwa','mNLPrW','mMXlrW','twLPzw50DvLH','mMXoEKHJyu8YEq','qZj2sKr4ALbeAa','meDXDMjQ','Eu52uejNCq','2kKG2kpzIcdyRTI32kmGka','z3Dfq3fd','mxbYzuXN','q012mKf3DJm','EtnYthPH','4OAsifrfqunicI0G','BKPhwg50yJf1Dq','C2vJDxjPDhK','AuLKsuHqAuC','u0rnzq','ELP2mhPM','Aw5KzxHpzG','t1rPy2X5udLnza','mtHdv2n5zMy','DZbmvurNDLvezG','svyYA0z6sg5jua','2kFyQI4G2kFzHnMf2lpyP9I5','DhjPBq','2yxyUDMe2yJzHDIPinMf2yyG','DgvHy2G','svmYAY96svrjvG','mMO4swLVA2Dlsq','l3LrC0TRBhnHsq','mvPZvW','y1vRqu9VkZrkwq','zMfSBgjHy2TsBW','qxC0swTXt1rPzq','mNL4EKHUtwjPBG','wNLvreLqAw5nza','mMTgEKHUsvCYEq','EMD2sur3qW','uNLswwr5udLjvq','mty5mdC4nufRs0f3uq','DgvZDa','qLvjteq','rMfSBgjHy2S6ia','yM1XCq','y3qG2kpzIcbJB21W','uuDp','DgvYxsdWN5seiezHBa','B2rhng50ytrYDG','twKYA0z5uKrjvG','C2HPzNq','DJjfDKrt','mMTgEvfjyu8YEq','ovLcyq','svqYAY95uvLKEq','rgD2wKrH','A2v5D29YzcbTyq','q2Dysejh','twyYEvj6shnKEG','sNLqou1MAw5jtG','inIV2yCG2kJzITIV2yOGzq','rufsq0GGpsdzITIX','mNL1rW','mNLdrZj5rNPjyW','meD1vW','ruzhseLks0XntG','rZLnzq','B3HUA3P2DJrYCq','l3LrC2r5uw5nAW','w0LUDgvUDfjVDq','DNzQANzMs0DWCW','BvPHng50Ctr3DW','sw5nAW','mtiWndq5zfLtzKHv','zLPXDNzsDMe','otzPCw1IrvC','mMTdrZj5uNLtra','B21WB25LBNqG2yq','rgDUtW','ChvZAa','r0rnyW','svGYEwX6sernAW','Aw5nzG','vurjvMLUtwG','CuCYA3b6swe','qMDMwKrLtfvezW','su4YExr6rZLnAq','mZu4nJK3oxDLtu9vzq','BhnIDxj1zMrZyW','mNLOEvbx','twKYExvhmMTWEG','cTIN2ytySDIZ2kFzHnIPoGO','sw5jtG','mMXOEvm5su4YEq','2kJzHTMkinMf2ltyP9IX2yRyUq','mNLOEKC5svGYAW','DLv6y2e','EK5QvKjoCKXctq','ChnKEKLusvGYEq','BNHmvhjLBLL0rW','svrnzq','mMS4rZjRuNLura','mNLsEvjzzhLsra','2k7yT9Mi2kKG2kJyRTI32yJyQq','mMTgEvfUtwCYEq','mMS3Evi5twzPBG','mNLsEvjzzhLuBG','ChqIiokgKIburufd','stuYA0z5uJLnAW','seLH','Awnh','mMXdnMLLBMLXDG','mNLWEKLjzhLpoq','yuKYA0m','CNziCxrLzMP0sq','mNLSEva5stuYAW','tu9esuzz','AuDpAZjSAhLswq','DJrYDNe','AwqWrZj5uNLtra','s0DRBK1MmMTwEG','mNLX','mtbNBwr3s1a','Aw50inMe2yaGBg9N','mMTprZj5sNPira','mNL1rZj5sNPjva','uNPiBK1RAw5nzG','q05QvKnjAvbJsq','BKHdvW','rNPiBKKWmMTgEq','mNL5sq','suLH','2ytyO9Mg2yJyP9I5oGOTia','su4GknMe2yRySYbcvq','BNvPyq','CMv2y3z1qW','udLnzq','AvrnyJj5uNPiwq','Aw5nzq','uNPiy2r6rZLnAq','twyYBhr5u3e','2ytzGcbZAwrLyMfY','Aw5nAtj5uNLrBG','mMS4rW','mMTgEKHjzhLpoq','twuYEwvhmNLkEq','2lNzHTMkinMf2ltySDMi2lKG','zNjVBNrLBMq','mNL1r3vOtdbbzW','sNPireLs','styYExfhDu12sa','mty4odiWshfLu2vn','C3rYAw5N','iTIN2lNzHDMeinMf2ytzGsa','mNLkEvvZzhPhoq','yNn6D2zkrge','svGYA0ThmNLOEG','AwnSEva5stuYEq','vdLnzq','mNLprZjSEhPhra','C3vyzwLZs2TSCW','yLr5Cq','2k7yT9Mk2lCG2kpzIcdyQTMg','swnH','2ylyP9I52k/yQsdyS9IX2yRyUq','tNPire1LmNLprW','mMTprW','rLKGpsdzITIX2yRyRYa','zNP0vwjN','EtjiserH','y3jLyxrLuMvZDq','ovvPswe','mtmYodCWme1fDwfhAq','2kFzHnIL2yByQTIX2yByQIaO','inIQ2k3zITIP2iWG2lpyPnIN','twvPBK1MmMX0EG','udLnzG','u3nH','EMnIsejnzLnfEa','rgD2wxHZzfDonG','revcvuCG2kpzIcbt','Bw9KAwz5','ifrfquniinIJ2yGG','mNLkEKDh','odKRlZ0','DeXYzNrlCuDWCW','inIO2yRzHIbSzxqG2yG','DMP0zxfh','Aw5nAW','uNLtre1RmMS4','mMTsEvvesvyYAW','AuLKsuHqAuDXta','mJe5mZC5mgrAwgrzsG','teqHkqOTiclyP9Mk','BMrPwKj3wdjcDW','EhLtC2Lqy0KWrW','mMSVEva5svHPsq','twSYBez5sMnKEG','sgnH','muLzAentAa','twSYBez5sMnKEq','yuKYAZD5vdLjmW','DgnO','twyYAZn6sg5nzq','twyYAZn5ufC','yJrcDNjqDge','zuC0t2n1Aw5nzG','svmYExr5uJLjtG','t0TNC2jl','mNL1','Aw5nyJj5t0CYAW','ENHiv0jNzLbcrW','DhLrC2r6r0rjtG','wvOWmtiZndu2nW','EhPiy2r6sernzq','zNfZC2Lqy0C','2yOGsMf2yvnJCMK','Axfp','Aw5jtJj5DhLuBG','y2HHDa','oeCYA1j5vurnzq','sw5jvG','EMnPrZrpqxnPzq','CMzXthzO','mNL0EKHutwSYAW','qK1MvhPX','BuPhv25Ks1L0zq','ChLqouLiBeLKEG','zgvZAwDU','DeLHowLUtwSYBa','rhHYta','mw1PsuTR','y0KWr3fmDMP0zq','qxC1mhP3ntbYzW','C2XPy2u','BxrXwg5kCtfUmq','otC2mtK2AMHVCgPr','Awnhm2LUsuOYEq','twuYEwH5udLjuq','rgC5BuiZreXdsW'];_0x1047=function(){return _0x2d0989;};return _0x1047();}function _0x13d2(_0x5a390b,_0x4d1f6c){_0x5a390b=_0x5a390b-0x105;const _0x104735=_0x1047();let _0x13d2ec=_0x104735[_0x5a390b];if(_0x13d2['khHIji']===undefined){var _0x5d8048=function(_0x26fbde){const _0x1509f2='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x42bd31='',_0x528ffd='';for(let _0x466963=0x0,_0x32bb97,_0x1cb585,_0x31d719=0x0;_0x1cb585=_0x26fbde['charAt'](_0x31d719++);~_0x1cb585&&(_0x32bb97=_0x466963%0x4?_0x32bb97*0x40+_0x1cb585:_0x1cb585,_0x466963++%0x4)?_0x42bd31+=String['fromCharCode'](0xff&_0x32bb97>>(-0x2*_0x466963&0x6)):0x0){_0x1cb585=_0x1509f2['indexOf'](_0x1cb585);}for(let _0x39ea31=0x0,_0x1b92ae=_0x42bd31['length'];_0x39ea31<_0x1b92ae;_0x39ea31++){_0x528ffd+='%'+('00'+_0x42bd31['charCodeAt'](_0x39ea31)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x528ffd);};_0x13d2['XqPepE']=_0x5d8048,_0x13d2['tvdDSW']={},_0x13d2['khHIji']=!![];}const _0x3e8f30=_0x104735[0x0],_0x160839=_0x5a390b+_0x3e8f30,_0x2919ce=_0x13d2['tvdDSW'][_0x160839];return!_0x2919ce?(_0x13d2ec=_0x13d2['XqPepE'](_0x13d2ec),_0x13d2['tvdDSW'][_0x160839]=_0x13d2ec):_0x13d2ec=_0x2919ce,_0x13d2ec;}import{EventEmitter}from'events';import{chatWithModel}from'../core/llm.js';function _0x1a80(){const _0x239719=_0x13d2,_0x3558fb=[_0x239719(0x16f)+_0x239719(0x22d)+'HDMh',_0x239719(0x1ad),_0x239719(0x190)+_0x239719(0x110),_0x239719(0x12b)+_0x239719(0x1a4)+_0x239719(0x1ed),'Cgf0DgvYBG','iokgKIbdse'+'fuicJzGW',_0x239719(0x12f),'C2vHCMnO','nsiG4OAsie'+_0x239719(0x229),_0x239719(0x170),_0x239719(0x1b0)+_0x239719(0x1f9)+_0x239719(0x18c),_0x239719(0x1c1)+'Mk2k8G2lty'+'UG',_0x239719(0x1b4)+_0x239719(0x1e0),_0x239719(0x24b)+_0x239719(0x238)+_0x239719(0x19c),_0x239719(0x13a),_0x239719(0x160)+'jVDq',_0x239719(0x230),_0x239719(0x16a)+_0x239719(0x24e)+_0x239719(0x19d),_0x239719(0x1b3)+_0x239719(0x121)+_0x239719(0x148),_0x239719(0x239)+_0x239719(0x1ca),_0x239719(0x1d8)+_0x239719(0x13b)+'PW',_0x239719(0x20e)+_0x239719(0x135),_0x239719(0x105)+_0x239719(0x226)+_0x239719(0x188),'qLvjteq',_0x239719(0x1a9)+_0x239719(0x1c2)+_0x239719(0x210),'u0LhtIa9in'+_0x239719(0x23d),'2kFyOsdzHD'+_0x239719(0x1db)+'P9IT','2yRySsdyP9'+_0x239719(0x119)+_0x239719(0x1d4),_0x239719(0x1bf)+'dyQnMd2ytz'+'Hq',_0x239719(0x232)+'qG2yO',_0x239719(0x19f)+'vUDa',_0x239719(0x11e)+_0x239719(0x25b),_0x239719(0x1ba)+_0x239719(0x23b)+_0x239719(0x19c),_0x239719(0x1de)+_0x239719(0x1f5),'2kZzHDI5in'+_0x239719(0x19b)+_0x239719(0x1cc),'2yqG2kJyS9'+_0x239719(0x212)+_0x239719(0x1e8),'iIKklsburv'+_0x239719(0x1d0),_0x239719(0x120)+_0x239719(0x1a0)+_0x239719(0x1d9),_0x239719(0x249)+_0x239719(0x114)+_0x239719(0x227),_0x239719(0x243)+_0x239719(0x252),_0x239719(0x24d)+'qG2kJzHDMe'+_0x239719(0x1a3),_0x239719(0x11b)+'O','rvHqtefjtG','2yxyQsdzIn'+'IN2k3yR9IP'+_0x239719(0x25a),_0x239719(0x25e),_0x239719(0x158)+_0x239719(0x1c0),'2lJzITMfin'+_0x239719(0x247)+_0x239719(0x14c),_0x239719(0x149)+'Mi2lKG2ypy'+'P9Mf','iIdIHPiGA2'+'v5D29Y',_0x239719(0x183),_0x239719(0x198),_0x239719(0x203)+_0x239719(0x110),'knMf2kVzHc'+_0x239719(0x112)+_0x239719(0x1c3),_0x239719(0x14e)+'xyQ9Meicly'+'UG',_0x239719(0x1bc)+_0x239719(0x147),_0x239719(0x22b),'Aw50zw50',_0x239719(0x133),_0x239719(0x131),'2yBzIIbive'+_0x239719(0x231),'2k/yQ9IPin'+_0x239719(0x1b6)+'2kNyJa',_0x239719(0x14f)+'K',_0x239719(0x255)+_0x239719(0x110),_0x239719(0x1ac)+_0x239719(0x171)+_0x239719(0x25d),_0x239719(0x1b2)+_0x239719(0x1c8)+_0x239719(0x201),_0x239719(0x22f)+'hzITIVinIQ','qLvjteqGkn'+_0x239719(0x1d6),'2ylyTY4kcT'+_0x239719(0x137)+_0x239719(0x25d),_0x239719(0x24b)+_0x239719(0x238)+'icG',_0x239719(0x21c)+_0x239719(0x1cb)+_0x239719(0x178),_0x239719(0x1c6)+_0x239719(0x219)+_0x239719(0x1f0),_0x239719(0x1c9)+_0x239719(0x18a),_0x239719(0x108),_0x239719(0x1fd)+'EGihyZlG',_0x239719(0x17a)+_0x239719(0x25c),_0x239719(0x109),'2yCG2kVyUT'+_0x239719(0x1e6)+_0x239719(0x1cd),_0x239719(0x151),'tu9esuzzin'+'IJ2yGG','2k8PcI0GiT'+'I52ytzHDMg',_0x239719(0x156),_0x239719(0x181),'inIS2k/zIT'+_0x239719(0x134)+'tq',_0x239719(0x16c)+'zstW','2yJyP9Mk2k'+'CG2yhyP9IM'+_0x239719(0x14b),'inMf2ltySD'+_0x239719(0x129)+_0x239719(0x1fa),_0x239719(0x126)+_0x239719(0x215)+'inMg',_0x239719(0x15a),_0x239719(0x260),'2kFzHDIPoG'+_0x239719(0x15e),_0x239719(0x111)+_0x239719(0x166)+_0x239719(0x1b8),_0x239719(0x253),_0x239719(0x125)+_0x239719(0x146)+_0x239719(0x12d),_0x239719(0x167)+_0x239719(0x11f),'2kJyP9IXin'+_0x239719(0x248)+_0x239719(0x21b),_0x239719(0x189)+_0x239719(0x1e5),'2lNzHIdyO9'+_0x239719(0x180)+'PDI1',_0x239719(0x1e9)+_0x239719(0x130),_0x239719(0x224)+_0x239719(0x10a),_0x239719(0x250)+_0x239719(0x161)+'inIV',_0x239719(0x245)+'IX2yRyRYa','2kRyQnMe2y'+_0x239719(0x23a)+_0x239719(0x206),'u0vbuKni',_0x239719(0x141)+_0x239719(0x150),_0x239719(0x17e)+_0x239719(0x259)+'PW','mtiXnMf1wM'+_0x239719(0x169),_0x239719(0x1a7)+_0x239719(0x21e)+_0x239719(0x143),'Bwf0y2G','2kGG2ypzIn'+'IVinMc2lxz'+_0x239719(0x14a),_0x239719(0x20c)+'zZ',_0x239719(0x12e)+'eGrMfZ','2yqGyMfJA2'+_0x239719(0x1aa),'2yxyQTMdoI'+'dyRDIV2k8G'+'2yu',_0x239719(0x141)+_0x239719(0x10c),_0x239719(0x16d)+_0x239719(0x17b)+_0x239719(0x223),_0x239719(0x22c)+_0x239719(0x15c),_0x239719(0x208)+_0x239719(0x168),_0x239719(0x1c7)+'I02lhyRsdz'+_0x239719(0x192),_0x239719(0x1ea)+_0x239719(0x1bb),_0x239719(0x21d),_0x239719(0x233)+'v0zq','C3vIC3rYAw'+'5N',_0x239719(0x1f3),_0x239719(0x127)+'qGiTIX2kFy'+'Ra','q0Hbvca9in'+_0x239719(0x216),_0x239719(0x142)+_0x239719(0x11d)+_0x239719(0x1b7),_0x239719(0x258)+_0x239719(0x13c)+_0x239719(0x19a),_0x239719(0x140)+_0x239719(0x185),_0x239719(0x122)+_0x239719(0x213)+_0x239719(0x1c3),_0x239719(0x1fc)+'nPCW','2yJyP9Md2k'+_0x239719(0x12c)+_0x239719(0x246),_0x239719(0x1ab)+'q','2yqGiTIN2l'+_0x239719(0x1ef)+'yW',_0x239719(0x124)+'IT2luG2kpz'+'HDMg',_0x239719(0x145)+_0x239719(0x194),_0x239719(0x132)+_0x239719(0x1eb),'2kFzHnMaie'+_0x239719(0x221),'y29UzMLKzw'+'5Jzq','AgvSBg8GD2'+_0x239719(0x17f),_0x239719(0x250)+_0x239719(0x247)+_0x239719(0x14c),_0x239719(0x228)+_0x239719(0x154),_0x239719(0x1da)+_0x239719(0x14d),_0x239719(0x1a2)+'a9ia',_0x239719(0x21c)+'FzHnIZ2lFy'+_0x239719(0x1fb),_0x239719(0x1af)+_0x239719(0x184)+_0x239719(0x1a6),_0x239719(0x209)+_0x239719(0x205),_0x239719(0x155),'2kRyUDIV2y'+_0x239719(0x1d5)+'2k8G',_0x239719(0x128)+_0x239719(0x16e)+_0x239719(0x24a),_0x239719(0x1b9)+_0x239719(0x19e),_0x239719(0x240),_0x239719(0x191)+_0x239719(0x17d),_0x239719(0x18d),_0x239719(0x196)+_0x239719(0x107)+_0x239719(0x1d2),_0x239719(0x144)+_0x239719(0x24c),_0x239719(0x1bd)+_0x239719(0x18e)+'2kFzHG',_0x239719(0x235)+_0x239719(0x217),_0x239719(0x123)+_0x239719(0x20d),_0x239719(0x1d3)+'bLCNjVCG',_0x239719(0x249)+'lyP9IO2yBz'+_0x239719(0x1ae),'2yOIkqOTif'+'jfvKK','suXeid0G2y'+_0x239719(0x207),'B25LBNrZic'+_0x239719(0x1df),'2yxyUsdzHD'+'IZ2kFyUDIV'+'inIW','vevbq0G',_0x239719(0x11c)+_0x239719(0x138)+_0x239719(0x15b),_0x239719(0x237)+'BzInIN2lKP',_0x239719(0x1e7)+_0x239719(0x220)+'2ye','inMf2ltySD'+_0x239719(0x11a),_0x239719(0x136),'2yOGknMf2k'+'VzHcaI2yhz'+'IG',_0x239719(0x22a)+_0x239719(0x23f)+_0x239719(0x13f),_0x239719(0x113)+_0x239719(0x218)+_0x239719(0x24f),_0x239719(0x251)+_0x239719(0x117),'BgjHy2S6ic'+'i',_0x239719(0x116)+_0x239719(0x20f)+'HDI0',_0x239719(0x1e4)+_0x239719(0x244)+'lq',_0x239719(0x13e)+_0x239719(0x23e),_0x239719(0x1d1),'lsbfwfbmqu'+_0x239719(0x12a),_0x239719(0x139)+_0x239719(0x176)];return _0x1a80=function(){return _0x3558fb;},_0x1a80();}import{MODELS}from'../config/models.config.js';const INTENT_TYPES={'CHAT':_0x7b95d7(0x225),'TEACH':_0x55eb58(0x17a),'EXPLAIN':_0x55eb58(0x148),'BUILD':_0x55eb58(0x11e),'MODIFY':_0x55eb58(0xd7),'DEBUG':_0x55eb58(0xda),'SEARCH':_0x55eb58(0xd8),'DESIGN':'design','PLAN':_0x55eb58(0x102),'API':_0x55eb58(0x167),'FRONTEND':_0x55eb58(0x154),'TEST':_0x55eb58(0x122),'REVIEW':_0x55eb58(0x163),'SECURITY':_0x7b95d7(0x159)},FAST_RULES=[{'pattern':/^(مرحبا|اهلا|أهلا|السلام|صباح|مساء|hi|hello|hey|سلام|هلا|يا هلا|اهلين|مرحب)[^\n]{0,10}$/i,'intent':_0x55eb58(0x14b),'confidence':0x64},{'pattern':/^(شكرا|شكراً|thanks|thank you|مشكور|تسلم|يعطيك العافية|الله يعطيك|ممنون)[^\n]{0,10}$/i,'intent':_0x55eb58(0x14b),'confidence':0x64},{'pattern':/^(من أنت|من انت|who are you|عامل ايه|ازيك|كيفك|كيف حالك|شلونك|وش أخبارك)[^\n]{0,5}$/i,'intent':_0x55eb58(0x14b),'confidence':0x64},{'pattern':/^(تمام|اوكي|ok|okay|حسنا|ماشي|طيب|يب|yep|yup|sure|أكيد|اكيد|نعم|لا|ايوه|اه|آه|لأ)[^\n]{0,5}$/i,'intent':_0x55eb58(0x14b),'confidence':0x64},{'pattern':/^(كمل|استمر|continue|go on|وبعدين|وبعد|ثم|يلا|يالله|هيا|خلاص|تم|done)[^\n]{0,5}$/i,'intent':_0x7b95d7(0x225),'confidence':0x64},{'pattern':/^(هههه|ههه|😂|😅|🤣|lol|haha|nice|cool|عظيم|حلو|جميل|رائع|ممتاز|excellent|great|awesome|amazing)[^\n]{0,5}$/i,'intent':_0x55eb58(0x14b),'confidence':0x64},{'pattern':/^(مع السلامة|باي|bye|goodbye|see you|يلا سلام|مع السلامه)[^\n]{0,5}$/i,'intent':_0x55eb58(0x14b),'confidence':0x64},{'pattern':/^[^a-zA-Z]{1,8}$/i,'intent':_0x55eb58(0x14b),'confidence':0x5a},{'pattern':/(?:علمني|عايز اتعلم|ابي اتعلم|teach me|learn|تعليم)\s/i,'intent':'teach','confidence':0x5f},{'pattern':/(?:دورة|كورس|درس|tutorial|course)\s/i,'intent':_0x55eb58(0x17a),'confidence':0x5a},{'pattern':/(?:ابدا|ابدأ|بداية|beginner|basics|اساسيات|أساسيات)/i,'intent':_0x7b95d7(0x165),'confidence':0x55},{'pattern':/(?:خطوة بخطوة|step by step)/i,'intent':_0x7b95d7(0x165),'confidence':0x5a},{'pattern':/(?:اشرح|اشرحلي|شرح|explain)\s/i,'intent':_0x55eb58(0x148),'confidence':0x5f},{'pattern':/(?:ايه هو|ايه هي|ما هو|ما هي|what is|what are)\s/i,'intent':_0x55eb58(0x148),'confidence':0x5a},{'pattern':/(?:ايه الفرق|الفرق بين|difference between|قارن بين)\s/i,'intent':_0x55eb58(0x148),'confidence':0x5f},{'pattern':/(?:ازاي|كيف|how does|how do|how to)\s.{0,20}(?:يعمل|يشتغل|بيشتغل|work|تعمل)/i,'intent':_0x55eb58(0x148),'confidence':0x5a},{'pattern':/(?:يعني ايه|meaning of|ما معنى)\s/i,'intent':_0x55eb58(0x148),'confidence':0x5f},{'pattern':/(?:اعمل|اعملي|انشئ|انشئلي|create|make|write)\s.{0,15}(?:ملف|file)/i,'intent':_0x55eb58(0xd7),'confidence':0x5f},{'pattern':/(?:اكتب|اكتبلي|write)\s.{0,20}(?:كود|code|سكريبت|script|hello)/i,'intent':_0x7b95d7(0x1ff),'confidence':0x5f},{'pattern':/(?:ابني|ابنيلي|صمم|صمملي|سوي|سويلي|اعمل|اعملي|build|create|make)\s.{0,30}(?:مشروع|موقع|تطبيق|لعبة|نظام|صفحة|site|app|game|website|dashboard|project)/i,'intent':_0x55eb58(0x11e),'confidence':0x5f},{'pattern':/(?:عدل|غير|بدل|change|modify|update|fix)\s.{0,20}(?:الكود|اللون|الزر|الخط|file|code)/i,'intent':_0x55eb58(0xd7),'confidence':0x55},{'pattern':/(?:error|خطأ|مش شغال|مش بيشتغل|بيقع|crash|bug|broken|فيه مشكلة|مشكله)/i,'intent':_0x55eb58(0xda),'confidence':0x5a},{'pattern':/(?:ابحث|دور|search|بحث)\s/i,'intent':'search','confidence':0x5a},{'pattern':/(?:اخر اخبار|آخر أخبار|latest news|ايه الجديد)/i,'intent':_0x55eb58(0xd8),'confidence':0x5a},{'pattern':/(?:صمم|صمملي|design)\s.{0,20}(?:واجه|شكل|لون|ui|ux|page|صفح|button|زر|layout)/i,'intent':_0x55eb58(0x11c),'confidence':0x5a},{'pattern':/(?:ألوان|الوان|colors|palette|ثيم|theme|dark mode|light mode)/i,'intent':_0x7b95d7(0x22e),'confidence':0x55},{'pattern':/(?:css|style|تنسيق|glassmorphism|animation|حركة|hover)/i,'intent':_0x55eb58(0x11c),'confidence':0x55},{'pattern':/(?:خطط|خطة|plan|roadmap|خريطة طريق|مراحل|phases)\s/i,'intent':_0x55eb58(0x102),'confidence':0x5a},{'pattern':/(?:نظم|رتب|organize|قسم|divide|وزع|distribute)\s.{0,20}(?:المشروع|العمل|المهام|project|tasks)/i,'intent':_0x55eb58(0x102),'confidence':0x55},{'pattern':/(?:api|endpoint|route|server|backend|قاعدة بيانات|database|mongodb|sql)/i,'intent':_0x55eb58(0x167),'confidence':0x55},{'pattern':/(?:authentication|auth|login|jwt|token|session|تسجيل دخول|مصادقة)/i,'intent':_0x55eb58(0x167),'confidence':0x55},{'pattern':/(?:component|مكون|react|useState|useEffect|hook|jsx|tsx)\s/i,'intent':_0x7b95d7(0x1dd),'confidence':0x55},{'pattern':/(?:responsive|متجاوب|mobile|grid|flexbox|layout)/i,'intent':_0x7b95d7(0x1dd),'confidence':0x50},{'pattern':/(?:اختبر|اختبار|test|jest|spec|unit test|integration test)/i,'intent':_0x55eb58(0x122),'confidence':0x5a},{'pattern':/(?:coverage|تغطية|e2e|end.to.end|cypress|playwright)/i,'intent':_0x55eb58(0x122),'confidence':0x55},{'pattern':/(?:راجع|مراجعة|review|code review|check|فحص)\s.{0,15}(?:الكود|code|ملف|file)/i,'intent':_0x55eb58(0x163),'confidence':0x5a},{'pattern':/(?:best practice|clean code|refactor|تحسين الكود|تنظيف)/i,'intent':_0x55eb58(0x163),'confidence':0x55},{'pattern':/(?:أمان|أمن|security|vulnerability|ثغر|xss|csrf|injection|حماية)/i,'intent':_0x55eb58(0x10e),'confidence':0x5a}],ANALYZER_PROMPT=_0x55eb58(0x127)+_0x55eb58(0x125)+_0x55eb58(0xd1)+_0x55eb58(0x141)+_0x55eb58(0x16a)+'مستخدم\x20بكل'+_0x55eb58(0xfc)+_0x55eb58(0x114)+_0x55eb58(0xe3)+_0x55eb58(0x174)+_0x55eb58(0xf1)+_0x7b95d7(0x115)+_0x7b95d7(0x162)+_0x55eb58(0x12d)+_0x55eb58(0x146)+_0x7b95d7(0x1a8)+_0x55eb58(0xe5)+_0x7b95d7(0x1ce)+_0x55eb58(0x14d)+_0x55eb58(0x10d)+_0x7b95d7(0x1f8)+_0x55eb58(0xf4)+_0x55eb58(0x13d)+_0x55eb58(0x116)+_0x55eb58(0x15f)+_0x55eb58(0xe7)+_0x55eb58(0x12b)+_0x7b95d7(0x1b1)+_0x7b95d7(0x254)+_0x55eb58(0x10c)+_0x55eb58(0x184)+_0x7b95d7(0x257)+_0x55eb58(0xd4)+_0x55eb58(0xe9)+'\x22ايه\x20الفرق'+_0x7b95d7(0x204)+_0x7b95d7(0x106)+_0x55eb58(0x172)+_0x55eb58(0x126)+_0x55eb58(0x115)+_0x55eb58(0x170)+'ي\x20موقع\x20شخص'+_0x55eb58(0x182)+_0x7b95d7(0x1f1)+_0x55eb58(0x164)+'موجود\x20بالف'+_0x55eb58(0x106)+_0x55eb58(0xec)+_0x55eb58(0x16e)+_0x55eb58(0x10f)+_0x55eb58(0xdb)+_0x7b95d7(0x152)+_0x55eb58(0xf7)+_0x7b95d7(0x186)+_0x55eb58(0x118)+_0x7b95d7(0x187)+_0x55eb58(0x14e)+_0x7b95d7(0x164)+_0x7b95d7(0x1f7)+_0x7b95d7(0x13d)+_0x55eb58(0x131)+_0x55eb58(0xe6)+_0x55eb58(0xea)+_0x55eb58(0x161)+'جهة\x20أو\x20ألو'+_0x55eb58(0x15e)+_0x55eb58(0x105)+_0x55eb58(0x132)+_0x55eb58(0xd0)+_0x55eb58(0x112)+_0x7b95d7(0x1ec)+_0x55eb58(0xff)+_0x55eb58(0x151)+_0x55eb58(0x15c)+_0x55eb58(0x138)+_0x55eb58(0xdc)+_0x55eb58(0x140)+_0x55eb58(0x17e)+_0x55eb58(0x16c)+_0x55eb58(0x139)+_0x55eb58(0x16b)+_0x7b95d7(0x1c5)+_0x55eb58(0x124)+_0x55eb58(0x104)+_0x55eb58(0xdd)+_0x7b95d7(0x177)+_0x55eb58(0x173)+_0x55eb58(0x155)+_0x7b95d7(0x197)+_0x7b95d7(0x1d7)+_0x55eb58(0xf5)+_0x55eb58(0x110)+_0x55eb58(0x12f)+_0x55eb58(0x176)+_0x55eb58(0x134)+_0x55eb58(0x171)+_0x55eb58(0x135)+_0x55eb58(0x165)+_0x55eb58(0x14c)+_0x55eb58(0xf6)+(_0x55eb58(0x142)+_0x55eb58(0xd3)+_0x55eb58(0x156)+_0x55eb58(0x17b)+_0x55eb58(0x11d)+_0x55eb58(0x159)+_0x55eb58(0xe2)+_0x55eb58(0x12a)+_0x55eb58(0x136)+_0x55eb58(0xf3)+_0x55eb58(0xd6)+_0x7b95d7(0x10b)+_0x55eb58(0x133)+_0x7b95d7(0x1e3)+_0x55eb58(0x153)+_0x55eb58(0x15b)+_0x55eb58(0x15d)+'Y\x20(ملف\x20واح'+_0x55eb58(0x180)+_0x55eb58(0x179)+_0x55eb58(0x178)+_0x55eb58(0x123)+'ODIFY\x20(إنش'+_0x55eb58(0xeb)+_0x55eb58(0x120)+_0x7b95d7(0x222)+_0x7b95d7(0x1b5)+'H\x20(ليس\x20BUI'+_0x7b95d7(0x20b)+_0x55eb58(0x130)+_0x55eb58(0x12e)+_0x7b95d7(0x1cf)+_0x55eb58(0x147)+'بنيلي\x20لعبة'+_0x55eb58(0x162)+_0x55eb58(0x100)+_0x55eb58(0xde)+_0x55eb58(0x145)+_0x55eb58(0x111)+'ع\x20شخصي\x22\x20→\x20'+_0x55eb58(0x113)+_0x55eb58(0x181)+'\x20\x22كيف\x20اتعل'+_0x55eb58(0xf2)+_0x7b95d7(0x157)+_0x55eb58(0x16f)+_0x55eb58(0x160)+_0x55eb58(0xd9)+_0x55eb58(0xee)+_0x7b95d7(0x1dc)+_0x55eb58(0xf9)+_0x55eb58(0x117)+_0x55eb58(0x17d)+_0x55eb58(0x143)+_0x7b95d7(0x1a5)+_0x7b95d7(0x10f)+_0x55eb58(0xed)+_0x55eb58(0x14f)+_0x55eb58(0x166)+_0x7b95d7(0x200)+_0x55eb58(0x107)+'\x20BUILD\x20أو\x20'+_0x55eb58(0x11f)+_0x7b95d7(0x1fe)+_0x55eb58(0x119));class IntentRouter extends EventEmitter{constructor(){const _0x529f8a=_0x7b95d7,_0x480d7c=_0x55eb58;super(),this[_0x480d7c(0xef)]=null,console[_0x480d7c(0xfd)](_0x529f8a(0x18f)+_0x480d7c(0x11a)+_0x480d7c(0x150)+_0x480d7c(0x17c)+_0x480d7c(0x177));}async[_0x55eb58(0xdf)](_0x47d666,_0x1f34e5={}){const _0x4ad703=_0x7b95d7,_0x484e6f=_0x55eb58;if(!_0x47d666||typeof _0x47d666!==_0x4ad703(0x1e2))return this[_0x484e6f(0xf0)+'lt'](INTENT_TYPES[_0x484e6f(0x10b)],0x0,_0x484e6f(0x13b)+'ة');const _0x111e35=_0x47d666[_0x4ad703(0x163)]();for(const _0x5addcc of FAST_RULES){if(_0x5addcc[_0x484e6f(0xd5)][_0x484e6f(0x122)](_0x111e35)){console[_0x484e6f(0xfd)](_0x484e6f(0xe0)+_0x484e6f(0x13f)+_0x484e6f(0x12c)+_0x111e35[_0x484e6f(0x14a)](0x0,0x28)+_0x484e6f(0x128)+_0x5addcc[_0x484e6f(0x109)]+'\x20('+_0x5addcc[_0x484e6f(0x15a)]+'%)');const _0x5595ac=this[_0x484e6f(0xf0)+'lt'](_0x5addcc[_0x484e6f(0x109)],_0x5addcc[_0x484e6f(0x15a)],_0x4ad703(0x1ee)+'ة');return this[_0x484e6f(0xef)]=_0x5595ac,this[_0x4ad703(0x118)](_0x484e6f(0x149)+_0x484e6f(0x121),_0x5595ac),_0x5595ac;}}console[_0x484e6f(0xfd)](_0x4ad703(0x18f)+_0x4ad703(0x179)+_0x484e6f(0x17f)+_0x111e35[_0x484e6f(0x14a)](0x0,0x28)+(_0x484e6f(0x101)+_0x484e6f(0x152)));const _0x5cac5b=this[_0x4ad703(0x16b)+_0x484e6f(0xe1)](_0x111e35);return this[_0x484e6f(0xef)]=_0x5cac5b,this[_0x4ad703(0x118)](_0x484e6f(0x149)+_0x484e6f(0x121),_0x5cac5b),_0x5cac5b;}[_0x7b95d7(0x16b)+_0x7b95d7(0x10d)](_0x1a59a1){const _0x36da77=_0x7b95d7,_0x41fdf6=_0x55eb58,_0x1cf45e=_0x1a59a1[_0x41fdf6(0xe4)+'e']();if(/(علمني|اتعلم|teach|learn|كورس|درس)/i[_0x41fdf6(0x122)](_0x1cf45e))return this[_0x41fdf6(0xf0)+'lt'](INTENT_TYPES[_0x41fdf6(0x175)],0x4b,_0x36da77(0x175)+_0x41fdf6(0x158)+_0x41fdf6(0x103));if(/(اشرح|شرح|explain|ايه هو|ما هو)/i[_0x41fdf6(0x122)](_0x1cf45e))return this[_0x41fdf6(0xf0)+'lt'](INTENT_TYPES['EXPLAIN'],0x4b,_0x41fdf6(0xf8)+_0x41fdf6(0x158)+_0x36da77(0x214));if(/(ابني|صمم|build|create|make)/i[_0x41fdf6(0x122)](_0x1cf45e)&&/(موقع|تطبيق|لعبة|app|site|game)/i[_0x41fdf6(0x122)](_0x1cf45e))return this[_0x41fdf6(0xf0)+'lt'](INTENT_TYPES[_0x41fdf6(0xe8)],0x50,_0x41fdf6(0xf8)+_0x36da77(0x182)+_0x41fdf6(0x103));if(/(error|خطأ|مش شغال|bug|crash)/i[_0x36da77(0x173)](_0x1cf45e))return this[_0x36da77(0x1f4)+'lt'](INTENT_TYPES[_0x41fdf6(0x183)],0x4b,_0x36da77(0x175)+_0x41fdf6(0x158)+_0x41fdf6(0x103));if(/(ابحث|دور|search)/i[_0x41fdf6(0x122)](_0x1cf45e))return this[_0x36da77(0x1f4)+'lt'](INTENT_TYPES[_0x41fdf6(0x137)],0x4b,_0x41fdf6(0xf8)+_0x36da77(0x182)+'tch');return this[_0x41fdf6(0xf0)+'lt'](INTENT_TYPES[_0x41fdf6(0x10b)],0x46,_0x41fdf6(0xf8)+_0x41fdf6(0x10a));}[_0x55eb58(0xf0)+'lt'](_0x3335ab,_0x1f81f9,_0x5d8117,_0x36b662={}){const _0x3fb4ce=_0x7b95d7,_0x1e23b5=_0x55eb58;return{'intent':_0x3335ab,'confidence':_0x1f81f9,'reasoning':_0x5d8117,'details':_0x36b662,'timestamp':Date[_0x1e23b5(0x129)](),'isBuild':()=>_0x3335ab===INTENT_TYPES[_0x3fb4ce(0x174)],'isChat':()=>_0x3335ab===INTENT_TYPES[_0x1e23b5(0x10b)],'isTeach':()=>_0x3335ab===INTENT_TYPES['TEACH'],'isExplain':()=>_0x3335ab===INTENT_TYPES[_0x1e23b5(0xfb)],'isDebug':()=>_0x3335ab===INTENT_TYPES[_0x1e23b5(0x183)],'isSearch':()=>_0x3335ab===INTENT_TYPES['SEARCH'],'isModify':()=>_0x3335ab===INTENT_TYPES[_0x3fb4ce(0x1be)]};}}export function extractPersonalInfo(_0xb91faf){const _0x4e7c38=_0x55eb58,_0x4ac384={},_0x2959e3=_0xb91faf[_0x4e7c38(0x13c)](/(?:name is|called|I am|أنا) ([a-zA-Z\u0600-\u06FF]+)/i);if(_0x2959e3)_0x4ac384[_0x4e7c38(0x108)]=_0x2959e3[0x1];return _0x4ac384;}const intentRouter=new IntentRouter();export{IntentRouter,INTENT_TYPES,intentRouter};export default intentRouter;
+/**
+ * 🎯 IntentRouter System v3.0 - نظام توجيه النية الذكي
+ * ═══════════════════════════════════════════════════════════════════
+ * 
+ * v3.0: نظام واعي - 7 أنواع نية بدل 3
+ * الوكيل يتصرف مختلف تماماً حسب نية المستخدم الحقيقية.
+ */
+
+import { EventEmitter } from 'events';
+import { chatWithModel } from '../core/llm.js';
+import { MODELS } from '../config/models.config.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎯 أنواع النوايا (7 أنواع)
+// ═══════════════════════════════════════════════════════════════════
+
+const INTENT_TYPES = {
+    CHAT: 'chat',           // محادثة عادية، تحية، سؤال بسيط
+    TEACH: 'teach',         // طلب تعليم/تعلم (خطوة بخطوة)
+    EXPLAIN: 'explain',     // شرح مفهوم أو تقنية
+    BUILD: 'build',         // بناء مشروع كامل (ملفات ومجلدات)
+    MODIFY: 'modify',       // تعديل مشروع موجود
+    DEBUG: 'debug',         // إصلاح خطأ أو مشكلة
+    SEARCH: 'search',       // بحث عن معلومة محددة
+    // 🆕 أنواع جديدة لتفعيل كل الوكلاء
+    DESIGN: 'design',       // تصميم UI/UX → ليلى
+    PLAN: 'plan',           // تخطيط مشروع → أحمد
+    API: 'api',             // backend/API → عمر
+    FRONTEND: 'frontend',   // frontend/React → زينب
+    TEST: 'test',           // اختبار → ياسر
+    REVIEW: 'review',       // مراجعة كود → هدى
+    SECURITY: 'security'    // أمان → عمر
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// ⚡ Fast Path Rules (قواعد قاطعة بدون LLM)
+// ═══════════════════════════════════════════════════════════════════
+
+const FAST_RULES = [
+    // 🗣️ CHAT - تحيات ومحادثات بسيطة (موسعة — عشان ما نقرأش ملفات عالفاضي)
+    { pattern: /^(مرحبا|اهلا|أهلا|السلام|صباح|مساء|hi|hello|hey|سلام|هلا|يا هلا|اهلين|مرحب)[^\n]{0,10}$/i, intent: 'chat', confidence: 100 },
+    { pattern: /^(شكرا|شكراً|thanks|thank you|مشكور|تسلم|يعطيك العافية|الله يعطيك|ممنون)[^\n]{0,10}$/i, intent: 'chat', confidence: 100 },
+    { pattern: /^(من أنت|من انت|who are you|عامل ايه|ازيك|كيفك|كيف حالك|شلونك|وش أخبارك)[^\n]{0,5}$/i, intent: 'chat', confidence: 100 },
+    { pattern: /^(تمام|اوكي|ok|okay|حسنا|ماشي|طيب|يب|yep|yup|sure|أكيد|اكيد|نعم|لا|ايوه|اه|آه|لأ)[^\n]{0,5}$/i, intent: 'chat', confidence: 100 },
+    { pattern: /^(كمل|استمر|continue|go on|وبعدين|وبعد|ثم|يلا|يالله|هيا|خلاص|تم|done)[^\n]{0,5}$/i, intent: 'chat', confidence: 100 },
+    { pattern: /^(هههه|ههه|😂|😅|🤣|lol|haha|nice|cool|عظيم|حلو|جميل|رائع|ممتاز|excellent|great|awesome|amazing)[^\n]{0,5}$/i, intent: 'chat', confidence: 100 },
+    { pattern: /^(مع السلامة|باي|bye|goodbye|see you|يلا سلام|مع السلامه)[^\n]{0,5}$/i, intent: 'chat', confidence: 100 },
+    // أي رسالة أقل من 8 حروف بدون كلمات تقنية = chat
+    { pattern: /^[^a-zA-Z]{1,8}$/i, intent: 'chat', confidence: 90 },
+
+    // 🎓 TEACH - طلبات تعليم واضحة
+    { pattern: /(?:علمني|عايز اتعلم|ابي اتعلم|teach me|learn|تعليم)\s/i, intent: 'teach', confidence: 95 },
+    { pattern: /(?:دورة|كورس|درس|tutorial|course)\s/i, intent: 'teach', confidence: 90 },
+    { pattern: /(?:ابدا|ابدأ|بداية|beginner|basics|اساسيات|أساسيات)/i, intent: 'teach', confidence: 85 },
+    { pattern: /(?:خطوة بخطوة|step by step)/i, intent: 'teach', confidence: 90 },
+
+    // 📖 EXPLAIN - شرح مفاهيم
+    { pattern: /(?:اشرح|اشرحلي|شرح|explain)\s/i, intent: 'explain', confidence: 95 },
+    { pattern: /(?:ايه هو|ايه هي|ما هو|ما هي|what is|what are)\s/i, intent: 'explain', confidence: 90 },
+    { pattern: /(?:ايه الفرق|الفرق بين|difference between|قارن بين)\s/i, intent: 'explain', confidence: 95 },
+    { pattern: /(?:ازاي|كيف|how does|how do|how to)\s.{0,20}(?:يعمل|يشتغل|بيشتغل|work|تعمل)/i, intent: 'explain', confidence: 90 },
+    { pattern: /(?:يعني ايه|meaning of|ما معنى)\s/i, intent: 'explain', confidence: 95 },
+
+    // 📝 MODIFY - عمليات ملفات بسيطة (لازم تيجي قبل BUILD عشان ما تتصنفش غلط)
+    { pattern: /(?:اعمل|اعملي|انشئ|انشئلي|create|make|write)\s.{0,15}(?:ملف|file)/i, intent: 'modify', confidence: 95 },
+    { pattern: /(?:اكتب|اكتبلي|write)\s.{0,20}(?:كود|code|سكريبت|script|hello)/i, intent: 'modify', confidence: 95 },
+
+    // 🏗️ BUILD - بناء مشروع كامل (لازم يكون فيه كلمة مشروع/موقع/تطبيق/لعبة)
+    { pattern: /(?:ابني|ابنيلي|صمم|صمملي|سوي|سويلي|اعمل|اعملي|build|create|make)\s.{0,30}(?:مشروع|موقع|تطبيق|لعبة|نظام|صفحة|site|app|game|website|dashboard|project)/i, intent: 'build', confidence: 95 },
+
+    // 🔧 MODIFY - تعديل
+    { pattern: /(?:عدل|غير|بدل|change|modify|update|fix)\s.{0,20}(?:الكود|اللون|الزر|الخط|file|code)/i, intent: 'modify', confidence: 85 },
+
+    // 🐛 DEBUG - إصلاح أخطاء
+    { pattern: /(?:error|خطأ|مش شغال|مش بيشتغل|بيقع|crash|bug|broken|فيه مشكلة|مشكله)/i, intent: 'debug', confidence: 90 },
+
+    // 🔍 SEARCH - بحث
+    { pattern: /(?:ابحث|دور|search|بحث)\s/i, intent: 'search', confidence: 90 },
+    { pattern: /(?:اخر اخبار|آخر أخبار|latest news|ايه الجديد)/i, intent: 'search', confidence: 90 },
+
+    // 🎨 DESIGN - تصميم UI/UX → ليلى
+    { pattern: /(?:صمم|صمملي|design)\s.{0,20}(?:واجه|شكل|لون|ui|ux|page|صفح|button|زر|layout)/i, intent: 'design', confidence: 90 },
+    { pattern: /(?:ألوان|الوان|colors|palette|ثيم|theme|dark mode|light mode)/i, intent: 'design', confidence: 85 },
+    { pattern: /(?:css|style|تنسيق|glassmorphism|animation|حركة|hover)/i, intent: 'design', confidence: 85 },
+
+    // 📋 PLAN - تخطيط → أحمد
+    { pattern: /(?:خطط|خطة|plan|roadmap|خريطة طريق|مراحل|phases)\s/i, intent: 'plan', confidence: 90 },
+    { pattern: /(?:نظم|رتب|organize|قسم|divide|وزع|distribute)\s.{0,20}(?:المشروع|العمل|المهام|project|tasks)/i, intent: 'plan', confidence: 85 },
+
+    // 🔧 API/BACKEND - backend → عمر
+    { pattern: /(?:api|endpoint|route|server|backend|قاعدة بيانات|database|mongodb|sql)/i, intent: 'api', confidence: 85 },
+    { pattern: /(?:authentication|auth|login|jwt|token|session|تسجيل دخول|مصادقة)/i, intent: 'api', confidence: 85 },
+
+    // 🌐 FRONTEND - frontend → زينب
+    { pattern: /(?:component|مكون|react|useState|useEffect|hook|jsx|tsx)\s/i, intent: 'frontend', confidence: 85 },
+    { pattern: /(?:responsive|متجاوب|mobile|grid|flexbox|layout)/i, intent: 'frontend', confidence: 80 },
+
+    // 🧪 TEST - اختبار → ياسر
+    { pattern: /(?:اختبر|اختبار|test|jest|spec|unit test|integration test)/i, intent: 'test', confidence: 90 },
+    { pattern: /(?:coverage|تغطية|e2e|end.to.end|cypress|playwright)/i, intent: 'test', confidence: 85 },
+
+    // 📝 REVIEW - مراجعة → هدى
+    { pattern: /(?:راجع|مراجعة|review|code review|check|فحص)\s.{0,15}(?:الكود|code|ملف|file)/i, intent: 'review', confidence: 90 },
+    { pattern: /(?:best practice|clean code|refactor|تحسين الكود|تنظيف)/i, intent: 'review', confidence: 85 },
+
+    // 🔒 SECURITY - أمان → عمر
+    { pattern: /(?:أمان|أمن|security|vulnerability|ثغر|xss|csrf|injection|حماية)/i, intent: 'security', confidence: 90 },
+];
+
+// ═══════════════════════════════════════════════════════════════════
+// 🧠 LLM Analyzer Prompt (للحالات الرمادية)
+// ═══════════════════════════════════════════════════════════════════
+
+const ANALYZER_PROMPT = `أنت محلل نوايا فائق الذكاء. مهمتك: حدد ما يريده المستخدم بكلمة واحدة فقط.
+
+المستخدم يتحدث مع مساعد ذكي أمامه محرر كود وشات. المساعد يقدر يعلم ويشرح ويبني مشاريع ويبحث.
+
+الأنواع:
+- CHAT = محادثة عادية، تحية، سؤال بسيط، طلب كود قصير في الشات
+- TEACH = يريد تعلم شيء جديد (خطوة بخطوة، مثل "علمني HTML")
+- EXPLAIN = يريد شرح مفهوم أو فكرة (مثل "ايه الفرق بين let وvar")
+- BUILD = يريد مشروع كامل بملفات (مثل "ابنيلي موقع شخصي")
+- MODIFY = يريد تعديل كود موجود بالفعل (مثل "غير اللون للأحمر")
+- DEBUG = يريد حل مشكلة أو خطأ (مثل "الكود ده بيدي error")
+- SEARCH = يريد بحث عن معلومة من الإنترنت (مثل "ابحث عن أحدث إصدار")
+- DESIGN = يريد تصميم واجهة أو ألوان أو CSS (مثل "صمملي صفحة login")
+- PLAN = يريد تخطيط أو تنظيم مشروع (مثل "خططلي المشروع ده")
+- API = يريد شغل backend أو API أو قاعدة بيانات (مثل "اعملي endpoint لـ login")
+- FRONTEND = يريد شغل React أو components (مثل "اعملي component للـ sidebar")
+- TEST = يريد اختبار كود (مثل "اختبرلي الدالة دي")
+- REVIEW = يريد مراجعة كود (مثل "راجعلي الكود ده")
+- SECURITY = يريد فحص أمني (مثل "فيه ثغرة في الـ API")
+
+⚠️ قواعد هامة:
+- "اكتبلي كود يجمع رقمين" → CHAT (كود بسيط في الشات)
+- "اعمل ملف واكتب فيه hello world" → MODIFY (ملف واحد بسيط، مش مشروع!)
+- "اعمل ملف جديد" → MODIFY (إنشاء ملف واحد)
+- "علمني JavaScript" → TEACH (ليس BUILD!)
+- "ايه هو React؟" → EXPLAIN (ليس BUILD!)
+- "ابنيلي لعبة" → BUILD (مشروع كامل بملفات متعددة)
+- "ابنيلي موقع شخصي" → BUILD (مشروع كامل)
+- "كيف اتعلم Python" → TEACH
+- "فيه error في السطر 5" → DEBUG
+- BUILD يعني مشروع كامل بملفات ومجلدات كتير — مش ملف واحد!
+
+الرسالة:
+"{MESSAGE}"
+
+رد بكلمة واحدة فقط: CHAT أو TEACH أو EXPLAIN أو BUILD أو MODIFY أو DEBUG أو SEARCH.`;
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎯 INTENT ROUTER CLASS
+// ═══════════════════════════════════════════════════════════════════
+
+class IntentRouter extends EventEmitter {
+    constructor() {
+        super();
+        this.lastIntent = null;
+        console.log('[IntentRouter] 🧠 v3.0 - نظام النية الذكي (7 أنواع)');
+    }
+
+    /**
+     * تحديد النية - هجين (قواعد سريعة + LLM احتياطي)
+     */
+    async route(message, context = {}) {
+        if (!message || typeof message !== 'string') {
+            return this.createResult(INTENT_TYPES.CHAT, 0, 'رسالة فارغة');
+        }
+
+        const msg = message.trim();
+
+        // 1. ⚡ Fast Path — قواعد قاطعة (بدون LLM = فوري)
+        for (const rule of FAST_RULES) {
+            if (rule.pattern.test(msg)) {
+                console.log(`[IntentRouter] ⚡ Fast: "${msg.substring(0, 40)}" → ${rule.intent} (${rule.confidence}%)`);
+                const result = this.createResult(rule.intent, rule.confidence, `قاعدة سريعة`);
+                this.lastIntent = result;
+                this.emit('intentDetected', result);
+                return result;
+            }
+        }
+
+        // 2. 🧠 Fallback Path — keyword-based fallback (no LLM = saves API quota!)
+        console.log(`[IntentRouter] 🔄 Fallback: "${msg.substring(0, 40)}" → keyword analysis`);
+        const result = this.fallbackRoute(msg);
+        this.lastIntent = result;
+        this.emit('intentDetected', result);
+        return result;
+    }
+
+    /**
+     * المسار التقليدي (احتياطي فقط)
+     */
+    fallbackRoute(message) {
+        const lower = message.toLowerCase();
+
+        // Simple keyword checks
+        if (/(علمني|اتعلم|teach|learn|كورس|درس)/i.test(lower)) {
+            return this.createResult(INTENT_TYPES.TEACH, 75, 'Fallback: keyword match');
+        }
+        if (/(اشرح|شرح|explain|ايه هو|ما هو)/i.test(lower)) {
+            return this.createResult(INTENT_TYPES.EXPLAIN, 75, 'Fallback: keyword match');
+        }
+        if (/(ابني|صمم|build|create|make)/i.test(lower) && /(موقع|تطبيق|لعبة|app|site|game)/i.test(lower)) {
+            return this.createResult(INTENT_TYPES.BUILD, 80, 'Fallback: keyword match');
+        }
+        if (/(error|خطأ|مش شغال|bug|crash)/i.test(lower)) {
+            return this.createResult(INTENT_TYPES.DEBUG, 75, 'Fallback: keyword match');
+        }
+        if (/(ابحث|دور|search)/i.test(lower)) {
+            return this.createResult(INTENT_TYPES.SEARCH, 75, 'Fallback: keyword match');
+        }
+
+        return this.createResult(INTENT_TYPES.CHAT, 70, 'Fallback: default');
+    }
+
+    createResult(intent, confidence, reasoning, details = {}) {
+        return {
+            intent,
+            confidence,
+            reasoning,
+            details,
+            timestamp: Date.now(),
+            isBuild: () => intent === INTENT_TYPES.BUILD,
+            isChat: () => intent === INTENT_TYPES.CHAT,
+            isTeach: () => intent === INTENT_TYPES.TEACH,
+            isExplain: () => intent === INTENT_TYPES.EXPLAIN,
+            isDebug: () => intent === INTENT_TYPES.DEBUG,
+            isSearch: () => intent === INTENT_TYPES.SEARCH,
+            isModify: () => intent === INTENT_TYPES.MODIFY
+        };
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 👤 HELPER FUNCTIONS
+// ═══════════════════════════════════════════════════════════════════
+
+export function extractPersonalInfo(message) {
+    const info = {};
+    const nameMatch = message.match(/(?:name is|called|I am|أنا) ([a-zA-Z\u0600-\u06FF]+)/i);
+    if (nameMatch) info.name = nameMatch[1];
+    return info;
+}
+
+const intentRouter = new IntentRouter();
+export { IntentRouter, INTENT_TYPES, intentRouter };
+export default intentRouter;

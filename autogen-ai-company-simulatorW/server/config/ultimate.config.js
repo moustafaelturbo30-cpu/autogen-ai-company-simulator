@@ -1,1 +1,52 @@
-function _0x516e(_0x404cd8,_0x5eead2){_0x404cd8=_0x404cd8-0x1bd;const _0x5f12cb=_0x5f12();let _0x516e4b=_0x5f12cb[_0x404cd8];if(_0x516e['EnOnLa']===undefined){var _0x408831=function(_0x2ac4c9){const _0x34189c='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x2ea64b='',_0x437d03='';for(let _0x4e151d=0x0,_0x22d6ab,_0x3ee986,_0x540a8f=0x0;_0x3ee986=_0x2ac4c9['charAt'](_0x540a8f++);~_0x3ee986&&(_0x22d6ab=_0x4e151d%0x4?_0x22d6ab*0x40+_0x3ee986:_0x3ee986,_0x4e151d++%0x4)?_0x2ea64b+=String['fromCharCode'](0xff&_0x22d6ab>>(-0x2*_0x4e151d&0x6)):0x0){_0x3ee986=_0x34189c['indexOf'](_0x3ee986);}for(let _0x48719d=0x0,_0x457df9=_0x2ea64b['length'];_0x48719d<_0x457df9;_0x48719d++){_0x437d03+='%'+('00'+_0x2ea64b['charCodeAt'](_0x48719d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x437d03);};_0x516e['KRxEKQ']=_0x408831,_0x516e['ngIBHa']={},_0x516e['EnOnLa']=!![];}const _0x2e92da=_0x5f12cb[0x0],_0x5ae772=_0x404cd8+_0x2e92da,_0x236536=_0x516e['ngIBHa'][_0x5ae772];return!_0x236536?(_0x516e4b=_0x516e['KRxEKQ'](_0x516e4b),_0x516e['ngIBHa'][_0x5ae772]=_0x516e4b):_0x516e4b=_0x236536,_0x516e4b;}const _0x40840c=_0x516e;(function(_0x2566a3,_0x25224b){const _0x59bc82=_0x516e,_0x3500c4=_0x2566a3();while(!![]){try{const _0x3a5c78=parseInt(_0x59bc82(0x1c4))/0x1+-parseInt(_0x59bc82(0x1e1))/0x2+parseInt(_0x59bc82(0x1d6))/0x3*(-parseInt(_0x59bc82(0x1ca))/0x4)+-parseInt(_0x59bc82(0x1ce))/0x5+-parseInt(_0x59bc82(0x1bf))/0x6*(-parseInt(_0x59bc82(0x1c6))/0x7)+-parseInt(_0x59bc82(0x1cf))/0x8*(-parseInt(_0x59bc82(0x1dd))/0x9)+-parseInt(_0x59bc82(0x1c0))/0xa*(-parseInt(_0x59bc82(0x1c8))/0xb);if(_0x3a5c78===_0x25224b)break;else _0x3500c4['push'](_0x3500c4['shift']());}catch(_0x369cff){_0x3500c4['push'](_0x3500c4['shift']());}}}(_0x5f12,0x33fa0),function(_0x2ea64b,_0x437d03){const _0x318cdc=_0x516e,_0x4e151d=_0x355c,_0x22d6ab=_0x2ea64b();while(!![]){try{const _0x3ee986=parseInt(_0x4e151d(0xb8))/0x1+parseInt(_0x4e151d(0xbd))/0x2*(parseInt(_0x4e151d(0xb9))/0x3)+-parseInt(_0x4e151d(0xba))/0x4+parseInt(_0x4e151d(0xbb))/0x5*(parseInt(_0x4e151d(0xbe))/0x6)+parseInt(_0x4e151d(0xbc))/0x7+parseInt(_0x4e151d(0xb6))/0x8+-parseInt(_0x4e151d(0xb7))/0x9;if(_0x3ee986===_0x437d03)break;else _0x22d6ab[_0x318cdc(0x1e4)](_0x22d6ab[_0x318cdc(0x1e3)]());}catch(_0x540a8f){_0x22d6ab['push'](_0x22d6ab[_0x318cdc(0x1e3)]());}}}(_0x1105,0xb700c));function _0x355c(_0x48719d,_0x457df9){const _0x973f18=_0x516e;_0x48719d=_0x48719d-0xb6;const _0x194956=_0x1105();let _0x5bd355=_0x194956[_0x48719d];if(_0x355c[_0x973f18(0x1dc)]===undefined){var _0x5cc0ff=function(_0xd6d46f){const _0x4135d4=_0x973f18,_0xe44fb6=_0x4135d4(0x1be)+'klmnopqrst'+_0x4135d4(0x1c9)+_0x4135d4(0x1c3)+'OPQRSTUVWX'+_0x4135d4(0x1cc)+'89+/=';let _0x586182='',_0x1a8140='';for(let _0x1d3bc6=0x0,_0x4afea4,_0x3506d4,_0x197384=0x0;_0x3506d4=_0xd6d46f[_0x4135d4(0x1d3)](_0x197384++);~_0x3506d4&&(_0x4afea4=_0x1d3bc6%0x4?_0x4afea4*0x40+_0x3506d4:_0x3506d4,_0x1d3bc6++%0x4)?_0x586182+=String[_0x4135d4(0x1c5)+'de'](0xff&_0x4afea4>>(-0x2*_0x1d3bc6&0x6)):0x0){_0x3506d4=_0xe44fb6[_0x4135d4(0x1d0)](_0x3506d4);}for(let _0x4b777a=0x0,_0x2e8ab8=_0x586182[_0x4135d4(0x1da)];_0x4b777a<_0x2e8ab8;_0x4b777a++){_0x1a8140+='%'+('00'+_0x586182[_0x4135d4(0x1d8)](_0x4b777a)[_0x4135d4(0x1d5)](0x10))[_0x4135d4(0x1de)](-0x2);}return decodeURIComponent(_0x1a8140);};_0x355c[_0x973f18(0x1c7)]=_0x5cc0ff,_0x355c[_0x973f18(0x1cd)]={},_0x355c['rYrcYd']=!![];}const _0x52189f=_0x194956[0x0],_0x1c1189=_0x48719d+_0x52189f,_0x1fb458=_0x355c[_0x973f18(0x1cd)][_0x1c1189];return!_0x1fb458?(_0x5bd355=_0x355c['kcqYRw'](_0x5bd355),_0x355c[_0x973f18(0x1cd)][_0x1c1189]=_0x5bd355):_0x5bd355=_0x1fb458,_0x5bd355;}function _0x5f12(){const _0x81d40d=['Aw5KzxHpzG','sgjYDZvUqwe','BuPlmg90ytrUza','y2HHCKf0','BuP5ng1KCvDUAa','Dg9tDhjPBMC','ow9fwNL2Da','zNjLzxPL','y2HHCKnVzgvbDa','rgDYCq','BgvUz3rO','B2rlwM51DLjeAa','CLLYy1LK','nJq0mZe5EuTfvhbR','C2XPy2u','tdr0vW','tfP6thjWDtjT','mJm3ntm4BgLyu3bx','B3rdmw5OCLfcDq','C2HPzNq','ChvZAa','BMrlm25MBK5btG','B2rlmhuXEMr6mG','BNr5mw50ztfTtq','ywjJzgvMz2HPAG','nZG5mdzcC2LXzey','mtb1B1HWEwK','rg9ds0S','Bxrdm25kDKT6zq','ruzhseLks0XntG','mZa2otGXrfrSy0Xd','zNjVBunOyxjdBW','mtrmr2Piy2G','A2nXwvj3','mtq3otyXtxfyzxzR','Dxz3EhL6qujdra','odC5ndHvtLnqCvK','BLPPmw90ytvVzq','wvOWmtiZndu2nW','t2XUrKLJ','mtuZntmXnuLrBgDdAG','ndbIvwjxy1i'];_0x5f12=function(){return _0x81d40d;};return _0x5f12();}const ULTIMATE_CONFIG=Object[_0x40840c(0x1d7)]({'singleAgentMode':!![],'teamMode':!![],'hybridMode':!![],'autoMode':!![],'contextMemory':!![],'projectTracking':!![],'intentLearning':!![],'knowledgeGraph':!![],'consciousness':!![],'preventDestructiveRefactors':!![],'smartErrorHealing':!![],'consensusProtocol':!![],'codePreservation':!![],'incrementalBuild':!![],'diffTracking':!![],'versionControl':!![],'autoBackup':!![],'codeAlchemy':!![],'legoArchitecture':!![],'projectOracle':!![],'codeSymphony':!![],'sentinelProtocol':!![],'autoFix':!![],'caching':!![],'parallel':!![],'streaming':!![]});export{ULTIMATE_CONFIG};function _0x1105(){const _0x102303=_0x40840c,_0x50413a=[_0x102303(0x1cb)+'XwCe5WqG',_0x102303(0x1e2)+_0x102303(0x1d9),_0x102303(0x1e5)+'PTqW',_0x102303(0x1bd)+_0x102303(0x1d1),_0x102303(0x1d2)+_0x102303(0x1e0),_0x102303(0x1c2)+_0x102303(0x1c1),_0x102303(0x1e6)+'zg',_0x102303(0x1d4)+'rsvhLOtG',_0x102303(0x1db)+_0x102303(0x1df)];return _0x1105=function(){return _0x50413a;},_0x1105();}
+// config/ultimate.config.js
+// ═══════════════════════════════════════════════════════════════════
+// ⚙️ ULTIMATE CONFIG - انسخ من server.js سطر 2169 → 2208
+// ═══════════════════════════════════════════════════════════════════
+
+// ⬇️⬇️⬇️ الصق الكود هنا (من سطر 2169 إلى 2208) ⬇️⬇️⬇️
+// ✅ 3. الإعدادات الأسطورية النهائية (مُعدلة لمنع التدمير)
+const ULTIMATE_CONFIG = Object.freeze({
+  // 🛡️ Core Features (أساسيات)
+  singleAgentMode: true,
+  teamMode: true,
+  hybridMode: true,
+  autoMode: true,
+
+  // 🧠 Intelligence (الذكاء والسياق)
+  contextMemory: true,         // تذكر السياق السابق
+  projectTracking: true,       // متابعة حالة المشروع
+  intentLearning: true,        // تعلم أسلوب المستخدم
+  knowledgeGraph: true,        // ربط المعلومات ببعضها
+  consciousness: true,         // وعي الوكيل بما فعله سابقاً
+
+  // 🤝 Collaboration & Safety (التناغم والحماية - مهم جداً لك)
+  preventDestructiveRefactors: true, // ⛔ ممنوع مسح الكود القديم عند الخطأ
+  smartErrorHealing: true,           // ✅ إصلاح الخطأ المحدد فقط (Patching)
+  consensusProtocol: true,           // ✅ يجب اتفاق الوكلاء قبل التغيير الكبير
+  codePreservation: true,            // ✅ الاحتفاظ بنسخة قبل أي تعديل
+  incrementalBuild: true,            // ✅ البناء طوبة طوبة وليس هدم وبناء
+
+  // 🏗️ Build System (نظام البناء)
+  diffTracking: true,          // تتبع الفروقات فقط
+  versionControl: true,        // إصدارات تلقائية
+  autoBackup: true,            // نسخ احتياطي تلقائي
+  codeAlchemy: true,           // تحويل الكود بين اللغات بذكاء
+  legoArchitecture: true,      // تركيب قطع جاهزة
+
+  // ✨ Advanced Features (ميزات خارقة)
+  projectOracle: true,         // توقع المشاكل المستقبلية
+  codeSymphony: true,          // تناغم الكود (Styling موحد)
+  sentinelProtocol: true,      // حارس أمني للكود
+  autoFix: true,               // إصلاح تلقائي (غير مدمر)
+
+  // ⚡ Performance (أداء)
+  caching: true,
+  parallel: true,              // عمل متوازي للوكلاء
+  streaming: true,             // ردود مباشرة
+});
+
+
+
+// ⬆️⬆️⬆️ نهاية الكود المنسوخ ⬆️⬆️⬆️
+
+export { ULTIMATE_CONFIG };

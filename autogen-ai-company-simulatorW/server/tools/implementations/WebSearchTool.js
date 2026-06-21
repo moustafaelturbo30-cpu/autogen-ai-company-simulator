@@ -1,1 +1,254 @@
-const _0x28b3b6=_0xb3a0;(function(_0x1bb3b9,_0x270f51){const _0x16d9ba=_0xb3a0,_0x76ca4f=_0x1bb3b9();while(!![]){try{const _0x287538=parseInt(_0x16d9ba(0x1fd))/0x1+-parseInt(_0x16d9ba(0x16d))/0x2*(-parseInt(_0x16d9ba(0x22b))/0x3)+-parseInt(_0x16d9ba(0x231))/0x4+parseInt(_0x16d9ba(0x1d8))/0x5+-parseInt(_0x16d9ba(0x1e3))/0x6*(-parseInt(_0x16d9ba(0x20e))/0x7)+-parseInt(_0x16d9ba(0x17f))/0x8*(parseInt(_0x16d9ba(0x1d6))/0x9)+parseInt(_0x16d9ba(0x194))/0xa;if(_0x287538===_0x270f51)break;else _0x76ca4f['push'](_0x76ca4f['shift']());}catch(_0x4c3658){_0x76ca4f['push'](_0x76ca4f['shift']());}}}(_0x4698,0xb1f30));const _0x22ac3b=_0x2812;(function(_0x44a891,_0x43dc04){const _0x177247=_0xb3a0,_0x3737f5=_0x2812,_0x188525=_0x44a891();while(!![]){try{const _0x54648d=parseInt(_0x3737f5(0x199))/0x1+parseInt(_0x3737f5(0x1c3))/0x2*(-parseInt(_0x3737f5(0x1b7))/0x3)+-parseInt(_0x3737f5(0x1af))/0x4*(-parseInt(_0x3737f5(0x1b8))/0x5)+-parseInt(_0x3737f5(0x1c5))/0x6+parseInt(_0x3737f5(0x186))/0x7*(-parseInt(_0x3737f5(0x173))/0x8)+-parseInt(_0x3737f5(0x1a1))/0x9*(parseInt(_0x3737f5(0x181))/0xa)+parseInt(_0x3737f5(0x151))/0xb;if(_0x54648d===_0x43dc04)break;else _0x188525[_0x177247(0x1d7)](_0x188525[_0x177247(0x244)]());}catch(_0x2e2c17){_0x188525[_0x177247(0x1d7)](_0x188525['shift']());}}}(_0x5b9a,0x9cca2));import{BaseTool}from'../BaseTool.js';function _0x4698(){const _0x18ab9b=['k3riy2frA0C','ywjVCNq','zLnPyq','ihnLyxjJAgvZlG','mtC4nenXBxDzBq','mNLsEKHJzhLqoq','CNKUiejLihnWzq','ovD4vW','BK9bCq','yLvcvW','vhvOzwHr','DxjS','ruzhseLks0XntG','qZn2u0rJyKP5DW','mMTgEKHX','txiYBgvhmMTsEq','rgHTswLUtwSYAW','2lRzITIXinMb2kFySDI6lG','C2XPy2u','yKTcvW','sveYA0z5ufrjuW','wvOWmtiZndu2nW','rgnIuejnELzSyW','EuCYEuj5verjtG','ovnPyq','mta4mZu1nZbYA1jxs3O','mMTlnG','BIiGkg9WDgLVBG','twuYEwfhAuC','qK05mW','EK05wwLNwfz5mG','zJb6Cq','CMH2sKeWrfzPzW','qZj2rKmYDKHdtq','y2HHCKnVzgvbDa','mNLtrW','mMTgEvbusvnPBG','AwnQwer3DLLfCW','yuL6Cq','DxnLvhjHBNnPDa','q012wKr3wdbPzW','2kGG2yJzITIS2kGG2kpzHIa','A0LpA2LJyuC4AG','Au16terNBK94mW','qJjQuxP3BJa','BgvUz3rO','DhjHAw5PBMCGza','qMD2vxOZCK8','BxrYyND3mvzXDW','qNCXsg5JyJbcmG','C2v0','ExDetejoCKz5DW','v0D5Cq','BMrLng1kDtfcDW','ywjJzgvMz2HPAG','qZjmnNPX','twuYBhH6r0rjva','AtzPyq','owveCq','q012v0jNzKP6Cq','BKX5Cq','BeLHsxL4AuLSyW','EtjythL4AMr5DW','BKP1nevODKT2mG','qZj2sennBK8','DNHdtNjID2zX','B0Lp','mNLkEvjUsu8YAW','ovD1yq','zwzHDwX0oIa','DKPbvW','Edj6terNBK92zW','rgnIuejjyJvcmW','y2TeDwnRr28Pia','DgL0Bgu','uKrnzG','rhD2wuvZAuCYEq','AwvmB3zLDNn0sW','Eti5vurNDLveyq','EMD2u3P4CKW','tgXYDZLv','ogORBuTJzhPiva','stuYExLhAuC','qZi1uenOyKXeyq','qNDMnhGZAKXdmW','qND2wKmYzK56Cq','Du12wKr3wdbdwq','zwfYy2GGAw5ZDa','mNLcEvfkt0C','svOYA1j5vurnzq','ANrPyq','ntq2mdnIyMfhteW','ChvZAa','ntq0ndeXmgHLwM1PwG','re1Mu0r3Dq','v1zeyq','yJbcvW','DLneyq','yM9VBgvHBG','A2XTBM9WCxjZDa','Awv2vxOYwfbdmG','ow90zKThEK05wq','BKHcyq','BxrHv290CtbYtG','mtiZodCWCwPwAKHH','BMrPv29KBtrTta','qxC1mNL3wfb6zW','CgHYvKiYwez5mG','DNn0yq','z2v0','AKXcrW','nvb5vW','rgHQuejX','DLLfz3u','qZnYwuf3nu4','q3H2tenosW','ENnItKnnDLD4mW','AwD6vKnjyLncmG','CLbcvW','EK12mhKYsezezW','mNL0EKHZzhPjva','DLP6Cq','k3vmwwe','Dtj2sennBK9PAa','Dg9tDhjPBMC','qJi5u3GYBKHczW','BgnIvxP4rfPSyW','yKPeCq','2yByQTMk2kZyQq','Edn2wujJAtzPAa','otiYnZvYrvnRzwe','zLH0yK9P','EMD2wNKZALbdAa','ExDetejoCKzemG','y0LHr2LH','yKTcmM5A','END1s0X0','q012wKr3wdbdvW','phrVB2XFy2fSBa','qxC5vwLLzNfZCW','Au05u0jNzLr5CW','odKRlZ0','ExDxu2LNsfbctG','qu05uejh','Etjmtuf3BtDPAa','Edn6sejNteT5Ea','y2THz2vZlcbbua','mtmZtNLowfzx','qK12nerH','Dtb2yNvlBMLPzG','mNLtrZjSEhLsra','2kFzHnMf2lNyP9Mf2yqGiNe','zJf6Cq','twSYAZn5udLnBa','ig9UBgLUzsbZzq','uhvcztLIDge','Aw5nzG','ogORDeHJyMD6Ea','AuDgCq','EK1mu3P4Bvu','wNLry2r5tZLnzW','Awv6ChvjyuK','cI4UlIH0CNvUyW','x2zLDgnOvg9Wua','sg5jnq','BMvymuqYzMnbCq','y2fSBgLUzYiSia','Dg9mB3DLCKnHCW','CMnOl2nVzgvIyq','Au16uevJyMr0mq','Cgm5meiYovn4mG','2ytzHsdzITIQ2yuG2kFzHnI5','BJfcyq','DLD4vW','vw5RBM93BG','BvPHnw1kEtrVza','mtu2vwjkCvjv','C3rYAw5N','zNjVBunOyxjdBW','AsTfvW','BLPSrW','ExDetejoCMP6yq','nti3nte2ofzVs3PWAq','EKLImefNDuDezW','C2vHCMnOig9Yia','Aw5nztj5DhLqoq','inMk2ypzInMginI52k/yR9IN','reX5rW','sveYExvhmMTgEG','ENHQwuiZAuDYEa','CLzdyq','DLLPyq','qJnPr0rNDKPbzW','BuPdv0vmDLfdma','CYb0AguGzNvSBa','stuYExr6sxnKEG','su4YExr5uw5jva','mMTsEvnX','qNDmvq','rhHQuW','Aw5KzxHpzG','C2HPzNq','twyYBhH5uJLjwa','mNLsEKC5twKYEq','Bxrdmw10s1DXta','C2LNBMfS','DKL4vW','EJn2shOYDvnPzW','ExHYthPJsW','CuDcvW','Awz2wNPZyK5dtq','Dxz3EhL6qujdra','ovDPyq','BJbbCq','mMTtrW','qZjyuhKYDq','mMTgEvvusvbPBG','AwHeuerNr0DYAa','nfbrrZC3sxbPzq','AuK0rZjRm3Lqoq','AwDUvKjoCKXctG','mNLOEvrUtwvPBG','su4YExr5uernzW','D2vI','ExHYsgLVA2fmyW','Dg9ju09tDhjPBG','otrbtwzq','weHcrW','ENHithKZDJb6Cq','yxHoDLzV','mJG2mdrIuwrqvxu','ignVzguVzMLSzq','AwC1sej3DtLPtG','BgjHy2SGkYbYzq','q00XserNtfzcsq','EdnUthL4AKPbyW','AuLHtZjRrNPiBG','ztvPyq','rgzXrW','zgvSzxrL','yLD5Cq','qK1dvq','qxHUAKjoCKX6mG','mMTwEKLUsvHPBG'];_0x4698=function(){return _0x18ab9b;};return _0x4698();}function _0x5b9a(){const _0x7cc872=_0xb3a0,_0x3e76e0=[_0x7cc872(0x173)+_0x7cc872(0x245)+'oG',_0x7cc872(0x19f)+_0x7cc872(0x197),_0x7cc872(0x1ca),_0x7cc872(0x201),_0x7cc872(0x1f9)+_0x7cc872(0x177),_0x7cc872(0x1f6)+_0x7cc872(0x213),_0x7cc872(0x1eb),_0x7cc872(0x1d1)+_0x7cc872(0x1db),_0x7cc872(0x20a),_0x7cc872(0x1cf)+_0x7cc872(0x1dc),_0x7cc872(0x210)+_0x7cc872(0x175),_0x7cc872(0x24a)+'uUzW',_0x7cc872(0x1ed),_0x7cc872(0x180)+_0x7cc872(0x1b3)+_0x7cc872(0x195),'keDVB2DSzs'+_0x7cc872(0x1b5),_0x7cc872(0x1fc)+'rYDq','ywWGDg9WAw'+_0x7cc872(0x22f),'ywDLBNroyw'+'1L',_0x7cc872(0x247)+_0x7cc872(0x203),'rg8GtK9uih'+_0x7cc872(0x1f4),_0x7cc872(0x21c),'cGOTls0k8j'+_0x7cc872(0x17b),_0x7cc872(0x1c7)+'xyT9Me2yG',_0x7cc872(0x232)+_0x7cc872(0x24f),_0x7cc872(0x206)+_0x7cc872(0x219),_0x7cc872(0x207)+'bNzq',_0x7cc872(0x1e2)+_0x7cc872(0x1cb),'sxmU','BwfW',_0x7cc872(0x230),_0x7cc872(0x238)+'HWCG','2lNzHnMjin'+_0x7cc872(0x165)+_0x7cc872(0x240),_0x7cc872(0x200)+_0x7cc872(0x249),_0x7cc872(0x1ee),'vxnLigzVCI'+_0x7cc872(0x1fa),_0x7cc872(0x1b8)+_0x7cc872(0x1a1),'2kJyRDIRin'+_0x7cc872(0x1cd),'uMvHBc10Aw'+'1Lia',_0x7cc872(0x1c3)+_0x7cc872(0x23a),_0x7cc872(0x178),_0x7cc872(0x220),_0x7cc872(0x1b6),'CMvZDwX0if'+_0x7cc872(0x1e7),_0x7cc872(0x1a0)+_0x7cc872(0x1b4),'y2XLyxi',_0x7cc872(0x188)+_0x7cc872(0x183),_0x7cc872(0x18b)+_0x7cc872(0x21b),_0x7cc872(0x1e6)+'fSBa','nte3mJm5qu'+_0x7cc872(0x169),_0x7cc872(0x1b0)+'XiuNDo','C2vHCMnOx3'+_0x7cc872(0x236),_0x7cc872(0x16f)+_0x7cc872(0x236),'2yxyRDIQ2y'+'JzIsdyP9Me'+'2lhyPW','CNjLBNqGAw'+'5MBW',_0x7cc872(0x179)+'vY',_0x7cc872(0x204),_0x7cc872(0x164)+_0x7cc872(0x23f)+_0x7cc872(0x15d),_0x7cc872(0x162)+'Mi2yqG2lxz'+'IG',_0x7cc872(0x1a3)+_0x7cc872(0x16a),_0x7cc872(0x1ef)+_0x7cc872(0x1b7),_0x7cc872(0x1ab)+'e',_0x7cc872(0x1e5)+_0x7cc872(0x19a),_0x7cc872(0x1e4)+_0x7cc872(0x216),_0x7cc872(0x224)+_0x7cc872(0x1d5),_0x7cc872(0x1d3),'y3mSiefqsx'+'mSia',_0x7cc872(0x1a7),_0x7cc872(0x218)+'rJAgLUzW',_0x7cc872(0x199)+_0x7cc872(0x17d),_0x7cc872(0x1b9)+'nOzq',_0x7cc872(0x1c9),'CYi6idmGFt'+_0x7cc872(0x1da),_0x7cc872(0x19c)+'nOia',_0x7cc872(0x16b),_0x7cc872(0x198),_0x7cc872(0x1f0)+_0x7cc872(0x1e1),'uhjLzMvYCM'+'vKia',_0x7cc872(0x1bb),_0x7cc872(0x15f)+'Mf2k7yQTMe'+'2yhyQq','knIQ2lNySn'+_0x7cc872(0x18a)+_0x7cc872(0x1c6),_0x7cc872(0x1b2),_0x7cc872(0x1c8)+'vuia','swyGDhj1zs'+_0x7cc872(0x1af),_0x7cc872(0x161)+_0x7cc872(0x1e0),'iLjLywn0id'+_0x7cc872(0x174),'B3iGBMv3CY'+'4G',_0x7cc872(0x1a6)+_0x7cc872(0x239),_0x7cc872(0x22a)+_0x7cc872(0x1bc),_0x7cc872(0x1ac)+_0x7cc872(0x193),'BNvTyMvY',_0x7cc872(0x21a),_0x7cc872(0x1f3)+_0x7cc872(0x237)+_0x7cc872(0x21f),_0x7cc872(0x1a5)+_0x7cc872(0x1f5),_0x7cc872(0x171)+_0x7cc872(0x184),_0x7cc872(0x1ce),'lcbTyxG6ia',_0x7cc872(0x246)+_0x7cc872(0x192)+_0x7cc872(0x19e),_0x7cc872(0x225)+'nHBa',_0x7cc872(0x23b)+_0x7cc872(0x1ea),_0x7cc872(0x1d9),_0x7cc872(0x211)+_0x7cc872(0x214)+_0x7cc872(0x217),_0x7cc872(0x1cc)+_0x7cc872(0x18f)+'inIN2yq',_0x7cc872(0x163)+_0x7cc872(0x24c),_0x7cc872(0x20c)+'rL',_0x7cc872(0x1f6)+'rOzq','C2vUzfntrq','2kJyTYdyP9'+'Me2kpzInMe'+_0x7cc872(0x1bd),'ywDL','zsb9pc90B2'+'9SxW',_0x7cc872(0x24d)+_0x7cc872(0x228),_0x7cc872(0x20b)+_0x7cc872(0x1f4),_0x7cc872(0x1f2)+_0x7cc872(0x182),_0x7cc872(0x167)+_0x7cc872(0x202),_0x7cc872(0x1f8)+'W+',_0x7cc872(0x24b),_0x7cc872(0x1d0),_0x7cc872(0x172)+_0x7cc872(0x22e),'zxHWAxjLC0'+'f0',_0x7cc872(0x1df)+'GGzG',_0x7cc872(0x19b)+'zHBa',_0x7cc872(0x17a)+_0x7cc872(0x23e)+'HTIQ','mtG0nZjSq1'+_0x7cc872(0x1ec),_0x7cc872(0x234)+_0x7cc872(0x1d4)+_0x7cc872(0x189),'iM1HEf9Yzx'+_0x7cc872(0x227),_0x7cc872(0x1ff)+_0x7cc872(0x1f1),_0x7cc872(0x1ae)+_0x7cc872(0x250),'zwfKlG',_0x7cc872(0x1c2)+_0x7cc872(0x1bf),_0x7cc872(0x15e),_0x7cc872(0x191)+_0x7cc872(0x18e),_0x7cc872(0x209)+_0x7cc872(0x24c),'zM9Yign1CN'+_0x7cc872(0x1e9),_0x7cc872(0x160)+_0x7cc872(0x1c1),'C291CMnL',_0x7cc872(0x1aa),_0x7cc872(0x23c)+'Hf',_0x7cc872(0x20f),_0x7cc872(0x1be)+'FzIY4',_0x7cc872(0x242),_0x7cc872(0x241),_0x7cc872(0x1ba)+'rh'];return _0x5b9a=function(){return _0x3e76e0;},_0x5b9a();}import{webSearch,webFetch,formatSearchResults}from'../../core/webSearch.js';const DEFAULT_MAX_RESULTS=0x5,MAX_RESULTS_CAP=0x14,SNIPPET_MAX_CHARS=0x12c,CACHE_TTL_MS=0x5*0x3c*0x3e8,FETCH_TIMEOUT_MS=0x3a98,MAX_QUERY_LENGTH=0x1f4,_cache=new Map();function _cacheKey(_0x5dee05,_0x3d9d92){const _0x4622bb=_0xb3a0,_0x299843=_0x2812;return _0x5dee05[_0x4622bb(0x222)+'e']()[_0x299843(0x18d)]()+'::'+_0x3d9d92;}function _getCached(_0xe2e51e,_0x43a655){const _0x4ae762=_0xb3a0,_0x8e8295=_0x2812,_0x1e103f=_cacheKey(_0xe2e51e,_0x43a655),_0x2656dd=_cache[_0x4ae762(0x1e8)](_0x1e103f);if(!_0x2656dd)return null;if(Date[_0x8e8295(0x144)]()>_0x2656dd[_0x8e8295(0x16f)])return _cache[_0x8e8295(0x189)](_0x1e103f),null;return _0x2656dd[_0x8e8295(0x1be)];}function _setCache(_0x35b215,_0x1648ca,_0x19687e){const _0x2db496=_0xb3a0,_0x1f1b00=_0x2812;_cache[_0x2db496(0x1ad)](_cacheKey(_0x35b215,_0x1648ca),{'results':_0x19687e,'expiresAt':Date[_0x1f1b00(0x144)]()+CACHE_TTL_MS});if(_cache[_0x1f1b00(0x14a)]>0x64){const _0x4f229e=_cache['keys']()[_0x1f1b00(0x182)]()[_0x1f1b00(0x15d)];_cache[_0x2db496(0x176)](_0x4f229e);}}function _0x2812(_0x2735b1,_0x120ed6){const _0x351d21=_0xb3a0;_0x2735b1=_0x2735b1-0x13b;const _0x212f12=_0x5b9a();let _0x14f69e=_0x212f12[_0x2735b1];if(_0x2812[_0x351d21(0x16c)]===undefined){var _0x2d3c2d=function(_0x58a159){const _0xa29555=_0x351d21,_0x1d92b8=_0xa29555(0x1b1)+_0xa29555(0x1de)+_0xa29555(0x24e)+_0xa29555(0x187)+'OPQRSTUVWX'+_0xa29555(0x190)+_0xa29555(0x208);let _0x37c716='',_0x2b4204='';for(let _0x8275f5=0x0,_0x3d9adf,_0xbaa913,_0x457735=0x0;_0xbaa913=_0x58a159['charAt'](_0x457735++);~_0xbaa913&&(_0x3d9adf=_0x8275f5%0x4?_0x3d9adf*0x40+_0xbaa913:_0xbaa913,_0x8275f5++%0x4)?_0x37c716+=String[_0xa29555(0x22d)+'de'](0xff&_0x3d9adf>>(-0x2*_0x8275f5&0x6)):0x0){_0xbaa913=_0x1d92b8[_0xa29555(0x243)](_0xbaa913);}for(let _0xd68ed8=0x0,_0x5b7f8c=_0x37c716[_0xa29555(0x1a8)];_0xd68ed8<_0x5b7f8c;_0xd68ed8++){_0x2b4204+='%'+('00'+_0x37c716[_0xa29555(0x19d)](_0xd68ed8)[_0xa29555(0x1f7)](0x10))[_0xa29555(0x18d)](-0x2);}return decodeURIComponent(_0x2b4204);};_0x2812[_0x351d21(0x1fe)]=_0x2d3c2d,_0x2812[_0x351d21(0x185)]={},_0x2812[_0x351d21(0x16c)]=!![];}const _0x5f01cc=_0x212f12[0x0],_0x9edc48=_0x2735b1+_0x5f01cc,_0x114166=_0x2812['TuhehQ'][_0x9edc48];return!_0x114166?(_0x14f69e=_0x2812[_0x351d21(0x1fe)](_0x14f69e),_0x2812[_0x351d21(0x185)][_0x9edc48]=_0x14f69e):_0x14f69e=_0x114166,_0x14f69e;}function _0xb3a0(_0x1f6d6f,_0x2b4d87){_0x1f6d6f=_0x1f6d6f-0x15d;const _0x46988e=_0x4698();let _0xb3a057=_0x46988e[_0x1f6d6f];if(_0xb3a0['GSWaNA']===undefined){var _0x37a2a4=function(_0x3b24ce){const _0x5cc561='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x44a891='',_0x43dc04='';for(let _0x3737f5=0x0,_0x188525,_0x54648d,_0x2e2c17=0x0;_0x54648d=_0x3b24ce['charAt'](_0x2e2c17++);~_0x54648d&&(_0x188525=_0x3737f5%0x4?_0x188525*0x40+_0x54648d:_0x54648d,_0x3737f5++%0x4)?_0x44a891+=String['fromCharCode'](0xff&_0x188525>>(-0x2*_0x3737f5&0x6)):0x0){_0x54648d=_0x5cc561['indexOf'](_0x54648d);}for(let _0x3e76e0=0x0,_0x5dee05=_0x44a891['length'];_0x3e76e0<_0x5dee05;_0x3e76e0++){_0x43dc04+='%'+('00'+_0x44a891['charCodeAt'](_0x3e76e0)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x43dc04);};_0xb3a0['EnTULQ']=_0x37a2a4,_0xb3a0['Bsvrlv']={},_0xb3a0['GSWaNA']=!![];}const _0x1ef1b3=_0x46988e[0x0],_0x3f9132=_0x1f6d6f+_0x1ef1b3,_0x100ff9=_0xb3a0['Bsvrlv'][_0x3f9132];return!_0x100ff9?(_0xb3a057=_0xb3a0['EnTULQ'](_0xb3a057),_0xb3a0['Bsvrlv'][_0x3f9132]=_0xb3a057):_0xb3a057=_0x100ff9,_0xb3a057;}function _sanitizeQuery(_0x1c492b){const _0x741ab8=_0x2812;return _0x1c492b[_0x741ab8(0x18d)]()[_0x741ab8(0x17a)](0x0,MAX_QUERY_LENGTH)[_0x741ab8(0x1b0)](/\s+/g,'\x20');}function _formatResults(_0x4608cb,_0x58cc87,_0xd1fe10){const _0x5b4e51=_0xb3a0,_0x2f6743=_0x2812;if(!_0x58cc87?.[_0x2f6743(0x180)])return _0x5b4e51(0x226)+_0x2f6743(0x172)+_0x2f6743(0x188)+_0x4608cb+'\x22.';const _0x34efdf=_0x58cc87[_0x2f6743(0x1a3)]((_0x5dbaa7,_0x51c829)=>{const _0x4515d9=_0x5b4e51,_0x27afc4=_0x2f6743,_0x139c03=_0x5dbaa7[_0x4515d9(0x1c5)]||_0x4515d9(0x1fb),_0x5ef0e1=_0x5dbaa7[_0x4515d9(0x186)]||'',_0x576d69=(_0x5dbaa7[_0x27afc4(0x158)]||_0x5dbaa7[_0x27afc4(0x176)+'n']||'')[_0x27afc4(0x17a)](0x0,SNIPPET_MAX_CHARS)[_0x27afc4(0x1b0)](/\n+/g,'\x20');return _0x51c829+0x1+'.\x20**'+_0x139c03+_0x27afc4(0x156)+_0x5ef0e1+_0x27afc4(0x18a)+_0x576d69;});return[_0x2f6743(0x15f)+_0x2f6743(0x1ab)+_0x4608cb+(_0x2f6743(0x187)+'\x20')+_0xd1fe10+'):','',..._0x34efdf][_0x2f6743(0x18f)]('\x0a');}function _notifyUI(_0x10fc68,_0x3611f9,_0x140924={}){const _0x2443f7=_0x2812;_0x10fc68[_0x2443f7(0x163)]?.({'type':_0x2443f7(0x1a7)+_0x2443f7(0x147),'agentId':_0x10fc68[_0x2443f7(0x1a4)],'agentName':_0x10fc68[_0x2443f7(0x198)],'query':_0x3611f9,'label':_0x2443f7(0x191)+_0x2443f7(0x19b)+_0x3611f9[_0x2443f7(0x17a)](0x0,0x3c)+'\x22',..._0x140924});}export class WebSearchTool extends BaseTool{constructor(){const _0xfd54e9=_0xb3a0,_0x4df2dc=_0x2812;super({'name':_0x4df2dc(0x1b9),'description':_0x4df2dc(0x162)+_0x4df2dc(0x14b)+_0x4df2dc(0x195)+_0xfd54e9(0x1c4)+_0x4df2dc(0x17d)+_0x4df2dc(0x17b)+_0x4df2dc(0x13b)+_0x4df2dc(0x14f)+(_0x4df2dc(0x14d)+_0xfd54e9(0x215)+'arches.\x20Us'+_0x4df2dc(0x1c2)+_0xfd54e9(0x223)+_0x4df2dc(0x142)+_0x4df2dc(0x13e)+_0x4df2dc(0x154)),'category':_0xfd54e9(0x166),'capability':_0x4df2dc(0x1ac)+'web\x20search'+_0x4df2dc(0x17e)+_0x4df2dc(0x171)+_0xfd54e9(0x170)+_0x4df2dc(0x1b4)+_0x4df2dc(0x1ae),'whenToUse':_0x4df2dc(0x1a9)+_0x4df2dc(0x1bc)+_0x4df2dc(0x157)+_0x4df2dc(0x1ad)+_0xfd54e9(0x1a9)+_0x4df2dc(0x16a)+_0x4df2dc(0x18b)+_0xfd54e9(0x20d)+_0x4df2dc(0x1a2),'whenNotToUse':_0x4df2dc(0x19a)+_0x4df2dc(0x145)+_0xfd54e9(0x16e)+_0xfd54e9(0x17e)+_0x4df2dc(0x167)+_0xfd54e9(0x233)+'codebase_s'+_0xfd54e9(0x1d2)+_0x4df2dc(0x178),'parameters':{'type':_0x4df2dc(0x13c),'required':[_0x4df2dc(0x1a8)],'properties':{'query':{'type':_0xfd54e9(0x22c),'description':_0x4df2dc(0x18c)+_0xfd54e9(0x181)+_0x4df2dc(0x168)+_0x4df2dc(0x170)+_0x4df2dc(0x15c)+_0x4df2dc(0x197)},'max_results':{'type':_0x4df2dc(0x153),'description':_0x4df2dc(0x18e)+'\x20return\x20(d'+_0xfd54e9(0x1c0)+DEFAULT_MAX_RESULTS+_0x4df2dc(0x159)+MAX_RESULTS_CAP+')'},'fetch_top_url':{'type':_0xfd54e9(0x1dd),'description':_0x4df2dc(0x14c)+'lso\x20fetche'+_0xfd54e9(0x23d)+_0x4df2dc(0x160)+_0x4df2dc(0x19e)+_0x4df2dc(0x1b1)+'.'},'language':{'type':_0x4df2dc(0x193),'description':_0x4df2dc(0x146)+_0x4df2dc(0x1c1)+_0x4df2dc(0x192)+_0x4df2dc(0x1aa)+_0xfd54e9(0x196)+_0x4df2dc(0x17c)+'nly).'}}},'examples':[_0xfd54e9(0x205)+_0x4df2dc(0x1ba)+_0x4df2dc(0x16e)+_0x4df2dc(0x1b2)+_0x4df2dc(0x14e)+_0xfd54e9(0x1a2)+_0x4df2dc(0x19f)+_0x4df2dc(0x15b)+'l>',_0x4df2dc(0x1b6)+_0x4df2dc(0x1ba)+_0x4df2dc(0x16e)+_0x4df2dc(0x1b2)+_0x4df2dc(0x1c6)+_0x4df2dc(0x1a5)+'ess.js\x22,\x20\x22'+_0x4df2dc(0x190)+_0x4df2dc(0x141)+_0x4df2dc(0x16b),_0x4df2dc(0x1b6)+'\x20name=\x22web'+_0x4df2dc(0x16e)+_0x4df2dc(0x1b2)+_0x4df2dc(0x1a0)+_0x4df2dc(0x152)+_0xfd54e9(0x221)+_0x4df2dc(0x150)+_0x4df2dc(0x196)+_0x4df2dc(0x166)+'call>']});}[_0x22ac3b(0x161)](_0x36c2f2){const _0x43348c=_0xb3a0,_0x2f4cba=_0x22ac3b;if(!_0x36c2f2[_0x2f4cba(0x1a8)]||typeof _0x36c2f2[_0x2f4cba(0x1a8)]!==_0x43348c(0x22c)||!_0x36c2f2[_0x2f4cba(0x1a8)][_0x2f4cba(0x18d)]())return _0x43348c(0x212)+_0x2f4cba(0x19d)+_0x43348c(0x1a4)+_0x2f4cba(0x15a)+_0x43348c(0x18c);if(_0x36c2f2[_0x2f4cba(0x190)+'s']!==undefined){const _0x5e21d=Number(_0x36c2f2[_0x2f4cba(0x190)+'s']);if(!Number[_0x2f4cba(0x1bd)](_0x5e21d)||_0x5e21d<0x1)return _0x2f4cba(0x175)+_0x2f4cba(0x1b5)+_0x43348c(0x235)+_0x2f4cba(0x15e)+_0x2f4cba(0x183);}return null;}async[_0x22ac3b(0x143)](_0x5abeb8,_0x514d92={}){const _0x33b9ce=_0xb3a0,_0x5c277d=_0x22ac3b,_0x1f8854=this[_0x5c277d(0x161)](_0x5abeb8);if(_0x1f8854)return{'success':![],'output':_0x1f8854};const _0x120479=_sanitizeQuery(_0x5abeb8[_0x5c277d(0x1a8)]),_0x4809bf=Math[_0x5c277d(0x185)](Number(_0x5abeb8[_0x5c277d(0x190)+'s'])||DEFAULT_MAX_RESULTS,MAX_RESULTS_CAP),_0x565fe4=!!_0x5abeb8[_0x5c277d(0x169)+_0x5c277d(0x184)],_0x27a0e4=_getCached(_0x120479,_0x4809bf);if(_0x27a0e4)return _notifyUI(_0x514d92,_0x120479,{'cached':!![]}),{'success':!![],'output':_0x27a0e4,'cached':!![]};_notifyUI(_0x514d92,_0x120479);let _0x20ab3c;try{_0x20ab3c=await webSearch(_0x120479,_0x4809bf);}catch(_0xa1d17a){return{'success':![],'output':_0x5c277d(0x1bf)+_0x5c277d(0x1a6)+_0x5c277d(0x1c7)+_0xa1d17a[_0x5c277d(0x16d)]};}if(!_0x20ab3c?.[_0x5c277d(0x1be)]?.[_0x33b9ce(0x1a8)])return{'success':![],'output':_0x5c277d(0x155)+_0x5c277d(0x172)+_0x5c277d(0x188)+_0x120479+(_0x5c277d(0x1c0)+_0x5c277d(0x148)+_0x5c277d(0x174)+'.')};const _0x31bbf7=_0x20ab3c[_0x5c277d(0x1be)][_0x5c277d(0x17a)](0x0,_0x4809bf),_0x1082ff=_0x20ab3c[_0x5c277d(0x17f)]||_0x33b9ce(0x229);let _0x4169fb='';_0x565fe4&&_0x31bbf7[0x0]?.[_0x5c277d(0x184)]&&(_0x4169fb=await this[_0x5c277d(0x179)+_0x5c277d(0x165)](_0x31bbf7[0x0][_0x33b9ce(0x186)],_0x514d92));let _0xd76f25=_formatResults(_0x120479,_0x31bbf7,_0x1082ff);return _0x4169fb&&(_0xd76f25+=_0x5c277d(0x19c)+_0x5c277d(0x1bb)+_0x5c277d(0x164)+'*\x0a'+_0x4169fb),_setCache(_0x120479,_0x4809bf,_0xd76f25),{'success':!![],'output':_0xd76f25,'meta':{'source':_0x1082ff,'totalResults':_0x31bbf7['length'],'query':_0x120479,'cachedUntil':new Date(Date['now']()+CACHE_TTL_MS)[_0x33b9ce(0x168)+'g']()}};}async[_0x28b3b6(0x21e)+_0x22ac3b(0x165)](_0x50b822,_0x4005df){const _0xe57c13=_0x28b3b6,_0x2a27f1=_0x22ac3b;try{_0x4005df[_0x2a27f1(0x163)]?.({'type':_0x2a27f1(0x177)+'vity','agentId':_0x4005df[_0x2a27f1(0x1a4)],'agentName':_0x4005df[_0x2a27f1(0x198)],'label':_0x2a27f1(0x13d)+':\x20'+_0x50b822[_0x2a27f1(0x17a)](0x0,0x3c)});const _0x30f3a6=new AbortController(),_0xd3caa7=setTimeout(()=>_0x30f3a6[_0xe57c13(0x17c)](),FETCH_TIMEOUT_MS);let _0x2eefb1;try{_0x2eefb1=await webFetch(_0x50b822,{'signal':_0x30f3a6[_0xe57c13(0x248)]});}finally{clearTimeout(_0xd3caa7);}if(!_0x2eefb1?.[_0x2a27f1(0x140)])return'';const _0x5527ce=_0x2eefb1[_0x2a27f1(0x140)]['slice'](0x0,0xfa0);return _0x5527ce[_0x2a27f1(0x180)]<_0x2eefb1[_0x2a27f1(0x140)][_0x2a27f1(0x180)]?_0x5527ce+(_0xe57c13(0x21d)+_0x2a27f1(0x16c)):_0x5527ce;}catch(_0x2f1787){return _0x2a27f1(0x149)+_0x2a27f1(0x194)+'\x20'+_0x2f1787[_0x2a27f1(0x16d)]+')';}}static[_0x22ac3b(0x13f)](){const _0x4e6ea3=_0x22ac3b;_cache[_0x4e6ea3(0x1b3)]();}static['getCacheSi'+'ze'](){const _0x28eb23=_0x22ac3b;return _cache[_0x28eb23(0x14a)];}static[_0x22ac3b(0x1c4)](_0x119198,_0x4b410a){const _0x2844fe=_0x22ac3b;_cache[_0x2844fe(0x189)](_cacheKey(_0x119198,_0x4b410a??DEFAULT_MAX_RESULTS));}}
+// server/tools/implementations/WebSearchTool.js
+// ═══════════════════════════════════════════════════════════════════
+// 🌐 WEB SEARCH TOOL — Multi-Provider with Retry + Cache
+// ═══════════════════════════════════════════════════════════════════
+
+import { BaseTool } from '../BaseTool.js';
+import { webSearch, webFetch, formatSearchResults } from '../../core/webSearch.js';
+
+// ── Constants ───────────────────────────────────────────────────────
+const DEFAULT_MAX_RESULTS = 5;
+const MAX_RESULTS_CAP = 20;
+const SNIPPET_MAX_CHARS = 300;
+const CACHE_TTL_MS = 5 * 60 * 1000; // 5 دقائق
+const FETCH_TIMEOUT_MS = 15_000;
+const MAX_QUERY_LENGTH = 500;
+
+// ── In-memory result cache ──────────────────────────────────────────
+const _cache = new Map(); // Map<cacheKey, { results, expiresAt }>
+
+function _cacheKey(query, maxResults) {
+	return `${query.toLowerCase().trim()}::${maxResults}`;
+}
+
+function _getCached(query, maxResults) {
+	const key = _cacheKey(query, maxResults);
+	const entry = _cache.get(key);
+	if (!entry) return null;
+	if (Date.now() > entry.expiresAt) { _cache.delete(key); return null; }
+	return entry.results;
+}
+
+function _setCache(query, maxResults, results) {
+	_cache.set(_cacheKey(query, maxResults), {
+		results,
+		expiresAt: Date.now() + CACHE_TTL_MS
+	});
+	// Evict oldest entries if cache grows too large
+	if (_cache.size > 100) {
+		const firstKey = _cache.keys().next().value;
+		_cache.delete(firstKey);
+	}
+}
+
+// ── Query sanitizer ─────────────────────────────────────────────────
+function _sanitizeQuery(raw) {
+	return raw
+		.trim()
+		.slice(0, MAX_QUERY_LENGTH)
+		.replace(/\s+/g, ' ');
+}
+
+// ── Result formatter ────────────────────────────────────────────────
+function _formatResults(query, results, source) {
+	if (!results?.length) return `لم يتم العثور على نتائج لـ "${query}".`;
+
+	const lines = results.map((r, i) => {
+		const title = r.title || 'نتيجة';
+		const url = r.url || '';
+		const snippet = (r.snippet || r.description || '')
+			.slice(0, SNIPPET_MAX_CHARS)
+			.replace(/\n+/g, ' ');
+		return `${i + 1}. **${title}**\n   🔗 ${url}\n   ${snippet}`;
+	});
+
+	return [
+		`🌐 نتائج البحث عن "${query}" (المصدر: ${source}):`,
+		'',
+		...lines
+	].join('\n');
+}
+
+// ── SSE notifier ────────────────────────────────────────────────────
+function _notifyUI(context, query, extra = {}) {
+	context.sendSSE?.({
+		type: 'agent_web_search',
+		agentId: context.agentId,
+		agentName: context.agentName,
+		query,
+		label: `SEARCH WEB FOR "${query.slice(0, 60)}"`,
+		...extra
+	});
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🌐 WebSearchTool
+// ═══════════════════════════════════════════════════════════════════
+export class WebSearchTool extends BaseTool {
+	constructor() {
+		super({
+			name: 'search_web',
+			description: 'Search the INTERNET (Google/DuckDuckGo) for current info, docs, APIs, or news. ' +
+				'⚠️ ONLY for online searches. Use grep_search/codebase_search for local files.',
+			category: 'web',
+			capability: 'Real-time web search with DuckDuckGo fallback + result caching.',
+			whenToUse: 'Use for current information not in your training data — docs, news, packages, APIs.',
+			whenNotToUse: 'Do NOT use for local code/file searches. Use grep_search or codebase_search instead.',
+			parameters: {
+				type: 'object',
+				required: ['query'],
+				properties: {
+					query: {
+						type: 'string',
+						description: 'Search query. Be specific; use English for technical topics.'
+					},
+					max_results: {
+						type: 'number',
+						description: `Results to return (default: ${DEFAULT_MAX_RESULTS}, max: ${MAX_RESULTS_CAP})`
+					},
+					fetch_top_url: {
+						type: 'boolean',
+						description: 'If true, also fetches the full content of the top result URL.'
+					},
+					language: {
+						type: 'string',
+						description: 'Preferred result language, e.g. "ar", "en" (optional, hint only).'
+					}
+				}
+			},
+			examples: [
+				'<tool_call name="web_search">{ "query": "React 19 useTransition API" }</tool_call>',
+				'<tool_call name="web_search">{ "query": "fix CORS error Express.js", "max_results": 3 }</tool_call>',
+				'<tool_call name="web_search">{ "query": "ollama gemma4 tool calling", "fetch_top_url": true }</tool_call>'
+			]
+		});
+	}
+
+	// ── Validate parameters ────────────────────────────────────────
+	_validate(params) {
+		if (!params.query || typeof params.query !== 'string' || !params.query.trim()) {
+			return 'المعامل "query" مطلوب ويجب أن يكون نصاً غير فارغ.';
+		}
+		if (params.max_results !== undefined) {
+			const n = Number(params.max_results);
+			if (!Number.isInteger(n) || n < 1) {
+				return '"max_results" يجب أن يكون عدداً صحيحاً موجباً.';
+			}
+		}
+		return null; // valid
+	}
+
+	// ── Main execute ───────────────────────────────────────────────
+	async execute(params, context = {}) {
+
+		// 1. Validate
+		const validationError = this._validate(params);
+		if (validationError) {
+			return { success: false, output: validationError };
+		}
+
+		const query = _sanitizeQuery(params.query);
+		const maxResults = Math.min(
+			Number(params.max_results) || DEFAULT_MAX_RESULTS,
+			MAX_RESULTS_CAP
+		);
+		const fetchTopUrl = !!params.fetch_top_url;
+
+		// 2. Check cache
+		const cached = _getCached(query, maxResults);
+		if (cached) {
+			_notifyUI(context, query, { cached: true });
+			return { success: true, output: cached, cached: true };
+		}
+
+		// 3. Notify UI — search is starting
+		_notifyUI(context, query);
+
+		// 4. Execute search
+		let searchData;
+		try {
+			searchData = await webSearch(query, maxResults);
+		} catch (err) {
+			return {
+				success: false,
+				output: `فشل البحث على الإنترنت: ${err.message}`
+			};
+		}
+
+		// 5. Validate results
+		if (!searchData?.results?.length) {
+			return {
+				success: false,
+				output: `لم يتم العثور على نتائج لـ "${query}". حاول صياغة مختلفة للاستعلام.`
+			};
+		}
+
+		const topResults = searchData.results.slice(0, maxResults);
+		const source = searchData.source || 'Unknown';
+
+		// 6. Optionally fetch top URL content
+		let topPageContent = '';
+		if (fetchTopUrl && topResults[0]?.url) {
+			topPageContent = await this._fetchTopPage(topResults[0].url, context);
+		}
+
+		// 7. Format output
+		let output = _formatResults(query, topResults, source);
+		if (topPageContent) {
+			output += `\n\n---\n📄 **محتوى الرابط الأول:**\n${topPageContent}`;
+		}
+
+		// 8. Cache and return
+		_setCache(query, maxResults, output);
+
+		return {
+			success: true,
+			output,
+			meta: {
+				source,
+				totalResults: topResults.length,
+				query,
+				cachedUntil: new Date(Date.now() + CACHE_TTL_MS).toISOString()
+			}
+		};
+	}
+
+	// ── Fetch top page with timeout ────────────────────────────────
+	async _fetchTopPage(url, context) {
+		try {
+			context.sendSSE?.({
+				type: 'agent_activity',
+				agentId: context.agentId,
+				agentName: context.agentName,
+				label: `📄 Fetching: ${url.slice(0, 60)}`
+			});
+
+			const controller = new AbortController();
+			const timeoutId = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+
+			let page;
+			try {
+				page = await webFetch(url, { signal: controller.signal });
+			} finally {
+				clearTimeout(timeoutId);
+			}
+
+			if (!page?.content) return '';
+
+			// Trim to a reasonable size for LLM context
+			const trimmed = page.content.slice(0, 4_000);
+			return trimmed.length < page.content.length
+				? trimmed + '\n...(truncated)'
+				: trimmed;
+
+		} catch (err) {
+			// Non-critical — just skip page content
+			return `(تعذّر تحميل الصفحة: ${err.message})`;
+		}
+	}
+
+	// ── Cache management helpers (for external use / tests) ────────
+	static clearCache() { _cache.clear(); }
+	static getCacheSize() { return _cache.size; }
+	static invalidate(query, n) { _cache.delete(_cacheKey(query, n ?? DEFAULT_MAX_RESULTS)); }
+}

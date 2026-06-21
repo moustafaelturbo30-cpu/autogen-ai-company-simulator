@@ -1,1 +1,262 @@
-const _0x323240=_0x2168;(function(_0x42afa8,_0xf4a64b){const _0x47748c=_0x2168,_0x3c9bbe=_0x42afa8();while(!![]){try{const _0x1d88e2=-parseInt(_0x47748c(0x96))/0x1+-parseInt(_0x47748c(0x85))/0x2+-parseInt(_0x47748c(0x91))/0x3*(-parseInt(_0x47748c(0x66))/0x4)+parseInt(_0x47748c(0xe0))/0x5*(-parseInt(_0x47748c(0xc4))/0x6)+parseInt(_0x47748c(0xa1))/0x7+parseInt(_0x47748c(0xc6))/0x8*(-parseInt(_0x47748c(0x101))/0x9)+-parseInt(_0x47748c(0xb4))/0xa*(-parseInt(_0x47748c(0xb2))/0xb);if(_0x1d88e2===_0xf4a64b)break;else _0x3c9bbe['push'](_0x3c9bbe['shift']());}catch(_0x3bf9d3){_0x3c9bbe['push'](_0x3c9bbe['shift']());}}}(_0x4008,0xa8b5c));const _0x3cf834=_0x104f;(function(_0x54c528,_0x16eef9){const _0x4a51e4=_0x2168,_0x44d5a=_0x104f,_0x2f76fe=_0x54c528();while(!![]){try{const _0x41e8bf=-parseInt(_0x44d5a(0xed))/0x1*(parseInt(_0x44d5a(0x102))/0x2)+-parseInt(_0x44d5a(0xe1))/0x3+-parseInt(_0x44d5a(0x110))/0x4+-parseInt(_0x44d5a(0xfc))/0x5+parseInt(_0x44d5a(0x103))/0x6+-parseInt(_0x44d5a(0x121))/0x7*(-parseInt(_0x44d5a(0xfb))/0x8)+parseInt(_0x44d5a(0x12e))/0x9*(parseInt(_0x44d5a(0x122))/0xa);if(_0x41e8bf===_0x16eef9)break;else _0x2f76fe['push'](_0x2f76fe['shift']());}catch(_0x2f2e55){_0x2f76fe[_0x4a51e4(0xbe)](_0x2f76fe[_0x4a51e4(0xb1)]());}}}(_0x1e52,0x53254));import _0xee7b50 from'./shared-mind.system.js';import _0x50370a,{ORGAN_DEFINITIONS}from'./task-router.system.js';import _0x5aa7a7 from'./conflict-resolver.system.js';import _0x10f7aa from'./health-monitor.system.js';function _0x2168(_0x63a057,_0x529542){_0x63a057=_0x63a057-0x65;const _0x400835=_0x4008();let _0x2168c9=_0x400835[_0x63a057];if(_0x2168['HcWpzZ']===undefined){var _0xc99101=function(_0x4c0311){const _0x5e69fe='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0xee7b50='',_0x50370a='';for(let _0x5aa7a7=0x0,_0x10f7aa,_0x34b8a8,_0x1dc44e=0x0;_0x34b8a8=_0x4c0311['charAt'](_0x1dc44e++);~_0x34b8a8&&(_0x10f7aa=_0x5aa7a7%0x4?_0x10f7aa*0x40+_0x34b8a8:_0x34b8a8,_0x5aa7a7++%0x4)?_0xee7b50+=String['fromCharCode'](0xff&_0x10f7aa>>(-0x2*_0x5aa7a7&0x6)):0x0){_0x34b8a8=_0x5e69fe['indexOf'](_0x34b8a8);}for(let _0x54c528=0x0,_0x16eef9=_0xee7b50['length'];_0x54c528<_0x16eef9;_0x54c528++){_0x50370a+='%'+('00'+_0xee7b50['charCodeAt'](_0x54c528)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x50370a);};_0x2168['aPxLGj']=_0xc99101,_0x2168['YwEANd']={},_0x2168['HcWpzZ']=!![];}const _0x5a9093=_0x400835[0x0],_0x4278e2=_0x63a057+_0x5a9093,_0x22e041=_0x2168['YwEANd'][_0x4278e2];return!_0x22e041?(_0x2168c9=_0x2168['aPxLGj'](_0x2168c9),_0x2168['YwEANd'][_0x4278e2]=_0x2168c9):_0x2168c9=_0x22e041,_0x2168c9;}import _0x34b8a8 from'./unified-body.system.js';import _0x1dc44e from'./intent-router.system.js';function _0x104f(_0x36f620,_0x47010f){const _0x42cc57=_0x2168;_0x36f620=_0x36f620-0xde;const _0x576a09=_0x1e52();let _0x21ac91=_0x576a09[_0x36f620];if(_0x104f[_0x42cc57(0xaa)]===undefined){var _0x9c8cf0=function(_0x1b790f){const _0x5e55a4=_0x42cc57,_0xfd31ac=_0x5e55a4(0xc7)+'klmnopqrst'+'uvwxyzABCD'+_0x5e55a4(0x9e)+_0x5e55a4(0xf2)+_0x5e55a4(0xe3)+_0x5e55a4(0x6a);let _0x1e8ef5='',_0x10a493='';for(let _0x2f8a5f=0x0,_0x456b87,_0x5149ec,_0xb110c1=0x0;_0x5149ec=_0x1b790f[_0x5e55a4(0xc5)](_0xb110c1++);~_0x5149ec&&(_0x456b87=_0x2f8a5f%0x4?_0x456b87*0x40+_0x5149ec:_0x5149ec,_0x2f8a5f++%0x4)?_0x1e8ef5+=String['fromCharCo'+'de'](0xff&_0x456b87>>(-0x2*_0x2f8a5f&0x6)):0x0){_0x5149ec=_0xfd31ac[_0x5e55a4(0xa9)](_0x5149ec);}for(let _0x532b06=0x0,_0x865b55=_0x1e8ef5['length'];_0x532b06<_0x865b55;_0x532b06++){_0x10a493+='%'+('00'+_0x1e8ef5[_0x5e55a4(0x9f)](_0x532b06)[_0x5e55a4(0x8e)](0x10))[_0x5e55a4(0xd9)](-0x2);}return decodeURIComponent(_0x10a493);};_0x104f[_0x42cc57(0xfe)]=_0x9c8cf0,_0x104f[_0x42cc57(0xc1)]={},_0x104f[_0x42cc57(0xaa)]=!![];}const _0x480557=_0x576a09[0x0],_0x3f2311=_0x36f620+_0x480557,_0x3156bb=_0x104f['LVpihD'][_0x3f2311];return!_0x3156bb?(_0x21ac91=_0x104f[_0x42cc57(0xfe)](_0x21ac91),_0x104f[_0x42cc57(0xc1)][_0x3f2311]=_0x21ac91):_0x21ac91=_0x3156bb,_0x21ac91;}function _0x1e52(){const _0x2601fd=_0x2168,_0x8917a0=[_0x2601fd(0xd4)+'nR',_0x2601fd(0x87),_0x2601fd(0xad)+'H5',_0x2601fd(0xc2)+_0x2601fd(0xdc),'AxndAgf0uM'+'vXDq','B25DiokDJc'+_0x2601fd(0x70),_0x2601fd(0xc0),_0x2601fd(0x94)+_0x2601fd(0xe8),_0x2601fd(0xb5)+'rjBG',_0x2601fd(0x6c)+'L6zq',_0x2601fd(0xf6)+_0x2601fd(0xcc),'DgfZA1jVDx'+_0x2601fd(0xcf),_0x2601fd(0x6b)+_0x2601fd(0xa6),'B25DipcFJQ'+_0x2601fd(0xbf)+_0x2601fd(0xd1),_0x2601fd(0xea),'AxnmB2nRzw'+'q','ic0G',_0x2601fd(0xe7)+_0x2601fd(0xa7),'Bgvbz2vUDh'+'m',_0x2601fd(0x97),'CMvJB3jKu3'+_0x2601fd(0xb9),_0x2601fd(0x7e)+_0x2601fd(0x8f),_0x2601fd(0xfc)+'IN2yuG2kFz'+_0x2601fd(0xc9),_0x2601fd(0xfb)+_0x2601fd(0xac),_0x2601fd(0xb7)+_0x2601fd(0xec),'zgv0zwn0sw'+'50zq','sgfUzgXLCN'+'m',_0x2601fd(0xff)+_0x2601fd(0x9a),_0x2601fd(0xe4)+_0x2601fd(0xa8),_0x2601fd(0xd6)+_0x2601fd(0xf0),_0x2601fd(0x89)+_0x2601fd(0xee),_0x2601fd(0x90),_0x2601fd(0xb3),_0x2601fd(0xa5)+_0x2601fd(0xcd),_0x2601fd(0xe2)+'91Da',_0x2601fd(0xd2)+_0x2601fd(0xd8),_0x2601fd(0xab)+_0x2601fd(0x76),_0x2601fd(0x98)+_0x2601fd(0xa4),_0x2601fd(0xbc)+_0x2601fd(0xb8)+_0x2601fd(0xf9),'2kOG2yxzH9'+'Mf2kK6ia','mJDTCwrut1'+'m',_0x2601fd(0x95),_0x2601fd(0xeb)+_0x2601fd(0xbb),_0x2601fd(0x88)+'n0yq',_0x2601fd(0x73)+_0x2601fd(0x8a),_0x2601fd(0xf7)+_0x2601fd(0xf4),_0x2601fd(0x6f)+_0x2601fd(0xdd),_0x2601fd(0xa3),'DwvZDa','C2v0DxbfDM'+_0x2601fd(0x86),_0x2601fd(0x74)+_0x2601fd(0xda),_0x2601fd(0x67),_0x2601fd(0xae),_0x2601fd(0x99),_0x2601fd(0xd7)+'dyP9Mg2kRz'+'HW',_0x2601fd(0xf5)+_0x2601fd(0xe9),_0x2601fd(0x65),'otD3A2r3Au'+'u','y2HHDa',_0x2601fd(0xbd),_0x2601fd(0xf8)+_0x2601fd(0x83)+'2lJzHq',_0x2601fd(0x8c),_0x2601fd(0xc8)+_0x2601fd(0x7d),_0x2601fd(0xa2),_0x2601fd(0x79),_0x2601fd(0x77)+_0x2601fd(0xdf)+'2yRyPG',_0x2601fd(0xef)+_0x2601fd(0x92),_0x2601fd(0x8d)+'XVyW',_0x2601fd(0x9c)+'ZyP9IX2yOG'+'2kRzHW',_0x2601fd(0x7a),_0x2601fd(0xce)+'dyP9Me2kpz'+_0x2601fd(0xa0),_0x2601fd(0x6d),_0x2601fd(0xaf)+_0x2601fd(0x81),_0x2601fd(0xd3)+'aG2kRzHsdy'+'QG','z2v0u3rHDg'+'u','z2v0u3LZDg'+'vTsa','CM91Dgu','CMvJB3jKrg'+'vJAq','mta3ndHyqN'+'npwhO',_0x2601fd(0xd0)+_0x2601fd(0x100),_0x2601fd(0xfa)+_0x2601fd(0x7c)+_0x2601fd(0xba),_0x2601fd(0x69)+_0x2601fd(0x78)];return _0x1e52=function(){return _0x8917a0;},_0x1e52();}class SystemsIntegration{constructor(){const _0x5d52f5=_0x2168,_0x9dbeb5=_0x104f;this[_0x9dbeb5(0xeb)]=_0xee7b50,this[_0x9dbeb5(0x111)]=_0x50370a,this[_0x9dbeb5(0xe2)+_0x9dbeb5(0xf9)]=_0x5aa7a7,this[_0x9dbeb5(0x123)+_0x9dbeb5(0x12f)]=_0x10f7aa,this[_0x9dbeb5(0x11d)+'y']=_0x34b8a8,this[_0x9dbeb5(0x128)+'er']=_0x1dc44e,this[_0x5d52f5(0xb6)+'d']=![],console[_0x9dbeb5(0xe7)](_0x9dbeb5(0xde)+_0x9dbeb5(0x105)+_0x9dbeb5(0xf5)+_0x9dbeb5(0x11c)+_0x5d52f5(0x93));}[_0x3cf834(0x10f)](){const _0x235e82=_0x2168,_0x213a40=_0x3cf834;if(this[_0x213a40(0x10f)+'d'])return;console[_0x213a40(0xe7)](_0x235e82(0x102)+_0x213a40(0x105)+_0x213a40(0xf8)+_0x213a40(0xf0)+_0x235e82(0x71)),this[_0x213a40(0xe5)+_0x213a40(0x120)](),this[_0x213a40(0x10f)+'d']=!![],console[_0x213a40(0xe7)](_0x213a40(0xde)+_0x213a40(0x105)+_0x213a40(0x104)+_0x213a40(0xfa)+'مة');}[_0x3cf834(0xe5)+_0x3cf834(0x120)](){const _0x518db3=_0x2168,_0x3d2a76=_0x3cf834;this[_0x3d2a76(0xeb)]['on'](_0x3d2a76(0x10d)+'d',_0x3a4279=>{const _0x22ce26=_0x2168,_0x4fdb5d=_0x3d2a76;console[_0x4fdb5d(0xe7)](_0x4fdb5d(0x12b)+_0x4fdb5d(0x113)+_0x22ce26(0xe1)+_0x3a4279['id']);}),this[_0x3d2a76(0xeb)]['on'](_0x3d2a76(0x109)+_0x518db3(0xca),_0xb1b7ec=>{const _0x343e93=_0x518db3,_0x3d16c7=_0x3d2a76;console[_0x343e93(0xe6)](_0x343e93(0xfd)+_0x3d16c7(0xea)+_0x3d16c7(0x12d)+_0xb1b7ec['id']+'\x20('+_0xb1b7ec['status']+')');}),this[_0x3d2a76(0xeb)]['on'](_0x3d2a76(0x129)+'d',_0x23e340=>{const _0x2a648d=_0x518db3,_0x2ee631=_0x3d2a76;console[_0x2ee631(0x126)](_0x2ee631(0x12b)+_0x2ee631(0x10b)+'\x20'+_0x23e340[_0x2a648d(0xed)]+_0x2ee631(0x116)+_0x23e340['error']),this[_0x2ee631(0x123)+_0x2ee631(0x12f)][_0x2ee631(0xf2)+_0x2ee631(0x119)](_0x23e340[_0x2a648d(0xed)],_0x23e340['id'],_0x23e340[_0x2ee631(0x126)]);}),this[_0x3d2a76(0x111)]['on'](_0x3d2a76(0xf6),_0x10456a=>{const _0x4e1628=_0x518db3,_0x5d2b3c=_0x3d2a76;console[_0x5d2b3c(0xe7)](_0x5d2b3c(0x12b)+_0x5d2b3c(0xfd)+_0x5d2b3c(0xe0)+_0x10456a[_0x4e1628(0xf1)+'gan']);});}[_0x3cf834(0x11f)+'nt'](_0x211a41){const _0x3333fc=_0x3cf834;return this['intentRout'+'er'][_0x3333fc(0x100)](_0x211a41);}[_0x323240(0x6e)+_0x3cf834(0xe4)](_0x261809){const _0x5e039f=_0x323240,_0x245d06=_0x3cf834,_0x270b89=this[_0x245d06(0x11f)+'nt'](_0x261809);return _0x270b89[_0x5e039f(0x82)]===_0x245d06(0xf4);}[_0x3cf834(0x10a)+_0x3cf834(0xe3)](_0x3c9842){const _0x1eab10=_0x3cf834,_0x228a12=this[_0x1eab10(0x11f)+'nt'](_0x3c9842);return _0x228a12[_0x1eab10(0xef)]===_0x1eab10(0xee);}['routeTask'](_0x58c2d7){const _0x48a792=_0x3cf834;return this['taskRouter'][_0x48a792(0x100)](_0x58c2d7);}[_0x3cf834(0x124)+_0x3cf834(0x118)](){const _0x9f7a36=_0x323240,_0x5c10fb=_0x3cf834;return this[_0x5c10fb(0xeb)][_0x9f7a36(0x84)+_0x9f7a36(0xc3)]();}[_0x3cf834(0x10e)+'fo'](_0xc74476){return ORGAN_DEFINITIONS[_0xc74476]||null;}[_0x3cf834(0x106)](_0x3887ba,_0x272b8d,_0x2e8ba8){const _0x9cd1eb=_0x323240,_0x4c96a4=_0x3cf834;return this[_0x4c96a4(0xeb)][_0x9cd1eb(0x9b)](_0x3887ba,_0x272b8d,_0x2e8ba8);}[_0x3cf834(0xe6)+'sk'](_0xfbafa5=!![]){const _0x413005=_0x3cf834;return this[_0x413005(0xeb)]['completeTa'+'sk'](_0xfbafa5);}[_0x3cf834(0x101)+_0x3cf834(0xec)](_0x391a0a,_0x332a14,_0xb268ad){const _0x235d24=_0x3cf834;return this[_0x235d24(0xeb)][_0x235d24(0x101)+_0x235d24(0xec)](_0x391a0a,_0x332a14,_0xb268ad);}[_0x3cf834(0xf1)](_0x14dab3,_0x24025f){const _0x3f8703=_0x323240;return this[_0x3f8703(0xb0)][_0x3f8703(0x8b)](_0x14dab3,_0x24025f);}[_0x323240(0x68)+'s'](){const _0x1776a2=_0x3cf834;return this[_0x1776a2(0xeb)][_0x1776a2(0x11b)+'s']();}[_0x3cf834(0xff)+_0x3cf834(0xe9)](){const _0x450c0e=_0x323240,_0x2e8210=_0x3cf834;return this[_0x2e8210(0x123)+_0x450c0e(0xdb)][_0x2e8210(0xff)+_0x2e8210(0xe9)]();}[_0x3cf834(0x108)](){const _0x58be6a=_0x3cf834;return this[_0x58be6a(0x11d)+'y'][_0x58be6a(0x108)]();}[_0x3cf834(0x11a)+_0x323240(0xe5)](_0x53043f,_0x5e6628){const _0x1ef868=_0x3cf834;this[_0x1ef868(0x123)+'tor'][_0x1ef868(0xf2)+_0x1ef868(0x125)](_0x53043f,_0x5e6628);}[_0x3cf834(0x127)+_0x3cf834(0xe8)](_0x32fbb6,_0x116fad,_0x236c3e){const _0x1afd71=_0x323240,_0x746ba7=_0x3cf834;this[_0x746ba7(0x123)+_0x1afd71(0xdb)][_0x1afd71(0xde)+_0x1afd71(0x72)](_0x32fbb6,_0x116fad,_0x236c3e);}async[_0x323240(0x7b)+'ce'](_0x1ca28a,_0x34b9b2){const _0x1aaff3=_0x3cf834;return this[_0x1aaff3(0xe2)+_0x1aaff3(0xf9)][_0x1aaff3(0xf7)+'k'](_0x1ca28a,_0x34b9b2);}[_0x3cf834(0x117)+_0x3cf834(0xf3)](_0x443e82,_0x15db1e){const _0xd0d43b=_0x323240,_0x3b25f4=_0x3cf834;return this[_0xd0d43b(0xd5)+_0x3b25f4(0xf9)][_0x3b25f4(0x12a)+'k'](_0x443e82,_0x15db1e);}[_0x3cf834(0x115)](_0x654399){const _0x108d6a=_0x323240,_0x7462b8=_0x3cf834;return this[_0x7462b8(0xe2)+_0x108d6a(0x75)][_0x7462b8(0x115)](_0x654399);}[_0x3cf834(0xdf)+_0x3cf834(0x114)](){const _0x4be8cb=_0x323240,_0x1f1492=_0x3cf834;return{'initialized':this[_0x1f1492(0x10f)+'d'],'sharedMind':this[_0x1f1492(0xeb)][_0x1f1492(0x112)](),'taskRouter':this[_0x4be8cb(0x80)][_0x1f1492(0x112)](),'conflictResolver':this[_0x1f1492(0xe2)+_0x1f1492(0xf9)][_0x1f1492(0x112)](),'healthMonitor':this[_0x1f1492(0x123)+'tor'][_0x1f1492(0xff)+_0x1f1492(0xe9)](),'unifiedBody':this[_0x4be8cb(0x9d)+'y'][_0x1f1492(0xfe)]()};}[_0x3cf834(0x107)](){const _0x47fd72=_0x323240,_0x239877=_0x3cf834;this[_0x239877(0xeb)][_0x239877(0x10c)](),this[_0x239877(0xe2)+'solver'][_0x239877(0x10c)](),this[_0x239877(0x123)+_0x239877(0x12f)][_0x239877(0x10c)](),this[_0x47fd72(0x9d)+'y'][_0x47fd72(0x7f)](),console['log'](_0x47fd72(0x102)+_0x47fd72(0xf3)+_0x47fd72(0xcb)+_0x239877(0x12c)+_0x239877(0x11e));}}const systems=new SystemsIntegration();systems[_0x3cf834(0x10f)]();export{SystemsIntegration,systems};export default systems;function _0x4008(){const _0x3b4f6f=['odKRlZ0','EJj2mhuZDLrcDW','qxC1uerNteHczW','B2Dms3jLCMTdyq','AxncDwLSzfjLCq','Eti5vxPnwfb5mW','zhLsveKZmMTTnG','2kKUlI4','rMfPBhvYzq','mNLkEvnutwSYBa','Eti5venNweXezW','C29SDMvY','wfz5vW','AxbJrKXPv0CYAW','ovv4Cq','Eu52uejNCq','qZi5u0rnDLK','Bg9JA1jLC291CG','twzPBKLrmNLgEG','zLPbvW','EJj2mhf3wfnYtq','CMvZzxq','DgfZA1jVDxrLCG','CLH3zNPZC2e','Aw50zw50','su4YExr5tZLnzW','z2v0qxzHAwXHyG','mJm3nda1nMrvtuPmyG','DLveyq','q012wNP4Cq','EJj2mhjoDLnczG','EJj2mhf4EKHbDW','s0C0t0fZAwe','ywrKrMLSzq','ExDYs3jntfn6Cq','ExDUwer3tfL6Dq','Dg9tDhjPBMC','tfn6Cq','Dtn2sNKYDLPdvW','m0nfENPsvG','CKX6yq','2ypyP9Mf2yq','rgDMwKeXBJb5Ea','rgC5wq','otK4odu0u0rgCwLZ','CK1MuejODLL6Cq','DZbmvurNDK5dtq','ENDMu0rNrW','muX1mNzYCvC','C3rHCNruyxnR','AxbJrK1pyuCYAW','Dw5PzMLLzejVza','ruzhseLks0XntG','y2HHCKnVzgvbDa','sfrjna','nJC4ndyZmwHrwfHqDq','rhHQsNPX','ENHUma','zJbbCq','q012sKiZAKTYtq','zLLfCq','DLPcvW','AM10AhP2Dxe','Aw5KzxHpzG','ELr4t1jP','q012u3P3zLP6Dq','ALz6yq','qxHUAxP3zLnezW','rhHQta','BvPLww9KDtfUDq','C2HHCMvKtwLUza','C2HPzNq','mtfvvMHOv28','ENHQwuiZAq','mZu2mJq1mZbjBwHbwKW','EJj2mhf3reXctG','Aw5PDgLHBgL6zq','Aw5jtJj5DhLpoq','twSYEvj6seLKEG','DKP5vW','svrjtq','BMPcrW','mMTlrZjRuNLvra','qxC1mhP3nta','ChvZAa','oeCYA0P5uJLjsG','EtjythL4Aq','tfzWAwHe','rgDMwKeWBLzcEa','BgvpCMDHBNm','mtmYD2rSrKry','y2HHCKf0','ofzkCwflBq','ywjJzgvMz2HPAG','q012sKiZAKT2zW','sg5juq','DgvK','ipcFLiqG2kRzHsdyPDI52kFyRW','rgPes0H5EuC','zLbcyq','mMTlrZj5ChPiyW','CKXdrW','BMrHng1KAvLVAa','mMTp','ENHQwuiZAM1cmG','qJi1rgLWy0zmAq','qZnYsenoCNv5Ea','y29UzMXPy3rszq','qwD2sejOCK90DW','qJi1rgLVA0niCW','re56Cq','C2XPy2u','DNv5Cq','Dg9Y','yLn6Cq','CNn6Cq','CMvJB3jKvgfZAW','uNPiC2r5uvrnAa','mJKYmdG1z2HOCvLP','inMf2yFzHDIPoIa','qxC1mhP3ntb1tq','wvOWmtiZndu2nW','BNrHwM5KyvPTzW','zxnZ','Bg9N','rhC1u0iYBLj1tq','AJb6Cq','tfv6yq','rgH2wG','DZfUnumZCKXcEa','twCYBeP6serjua','B3jNyw4','weH5rW','rgDMwKeXALzeEa','ovvbCq','C2vSzwn0zwrpCG','t1bruLnuvvzxwa','DgvNCMf0Aw9Uxq','CKT1DZfS','qZjisennDKT0DW','BuPTm21KCvDUzW','B2rXv21KBtvZma','mNLsEvbusvbPBG','rZLnzq','Aw9Rq0HZzhLrva','rhC1uhPnteX6zq','mMTlrZj5qNLvBG','w0LUDgvNCMf0Aq','ELvLC05r','BxrLng90CtbTzW','EKH3z0rND2e','nZa1mdaZm0Ley0HfDW','w1n5C3rLBxnjBG','qZjmvKjh','mty1ndK3mKLRt2DYEG','qMC5tG','z2v0qwXSrMLSzq','rgD2tKnnzJbbDW'];_0x4008=function(){return _0x3b4f6f;};return _0x4008();}
+/**
+ * 🔌 Systems Integration - تكامل الأنظمة
+ * ═══════════════════════════════════════════════════════════════════
+ * 
+ * يربط كل الأنظمة الجديدة (SharedMind, TaskRouter, etc.) بالنظام الموجود.
+ * يوفر واجهة موحدة للاستخدام في المشروع.
+ */
+
+import sharedMind from './shared-mind.system.js';
+import taskRouter, { ORGAN_DEFINITIONS } from './task-router.system.js';
+import conflictResolver from './conflict-resolver.system.js';
+import healthMonitor from './health-monitor.system.js';
+import unifiedBody from './unified-body.system.js';
+import intentRouter from './intent-router.system.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔌 SYSTEMS INTEGRATION CLASS
+// ═══════════════════════════════════════════════════════════════════
+
+class SystemsIntegration {
+    constructor() {
+        this.sharedMind = sharedMind;
+        this.taskRouter = taskRouter;
+        this.conflictResolver = conflictResolver;
+        this.healthMonitor = healthMonitor;
+        this.unifiedBody = unifiedBody;
+        this.intentRouter = intentRouter;
+
+        this.initialized = false;
+
+        console.log('[SystemsIntegration] 🔌 تم تهيئة نظام التكامل');
+    }
+
+    /**
+     * تهيئة كل الأنظمة
+     */
+    initialize() {
+        if (this.initialized) return;
+
+        console.log('[SystemsIntegration] 🚀 جاري تهيئة الأنظمة...');
+
+        // ربط الأحداث
+        this.setupEventHandlers();
+
+        this.initialized = true;
+        console.log('[SystemsIntegration] ✅ تم تهيئة كل الأنظمة');
+    }
+
+    /**
+     * إعداد معالجات الأحداث
+     */
+    setupEventHandlers() {
+        // عند بدء مهمة
+        this.sharedMind.on('taskStarted', (task) => {
+            console.log(`[Integration] 🎯 بدأت مهمة: ${task.id}`);
+        });
+
+        // عند انتهاء مهمة
+        this.sharedMind.on('taskCompleted', (task) => {
+            console.log(`[Integration] ✅ انتهت مهمة: ${task.id} (${task.status})`);
+        });
+
+        // عند حدوث خطأ
+        this.sharedMind.on('errorLogged', (error) => {
+            console.error(`[Integration] ❌ خطأ: ${error.organ} - ${error.error}`);
+            this.healthMonitor.recordTaskFailure(error.organ, error.id, error.error);
+        });
+
+        // عند توزيع مهمة
+        this.taskRouter.on('taskRouted', (routing) => {
+            console.log(`[Integration] 🔀 تم توزيع → ${routing.selectedOrgan}`);
+        });
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🎯 واجهة كشف النية (Intent Detection)
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * كشف نية المستخدم
+     */
+    detectIntent(message) {
+        return this.intentRouter.route(message);
+    }
+
+    /**
+     * هل هذا طلب بناء؟
+     */
+    isBuildRequest(message) {
+        const intent = this.detectIntent(message);
+        return intent.intent === 'build';
+    }
+
+    /**
+     * هل هذا طلب شات؟
+     */
+    isChatRequest(message) {
+        const intent = this.detectIntent(message);
+        return intent.intent === 'chat';
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔀 واجهة توزيع المهام
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * توزيع مهمة على عضو
+     */
+    routeTask(task) {
+        return this.taskRouter.route(task);
+    }
+
+    /**
+     * الحصول على الأعضاء المتاحين
+     */
+    getAvailableAgents() {
+        return this.sharedMind.getAvailableOrgans();
+    }
+
+    /**
+     * الحصول على معلومات وكيل
+     */
+    getAgentInfo(agentKey) {
+        return ORGAN_DEFINITIONS[agentKey] || null;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🧠 واجهة الذاكرة المشتركة
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * بدء مهمة جديدة
+     */
+    startTask(taskId, request, sessionId) {
+        return this.sharedMind.startTask(taskId, request, sessionId);
+    }
+
+    /**
+     * إنهاء المهمة
+     */
+    completeTask(success = true) {
+        return this.sharedMind.completeTask(success);
+    }
+
+    /**
+     * تسجيل قرار
+     */
+    recordDecision(agent, decision, reasoning) {
+        return this.sharedMind.recordDecision(agent, decision, reasoning);
+    }
+
+    /**
+     * إضافة ملف
+     */
+    addFile(filename, content) {
+        return this.sharedMind.addFile(filename, content);
+    }
+
+    /**
+     * الحصول على كل الملفات
+     */
+    getAllFiles() {
+        return this.sharedMind.getAllFiles();
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 💓 واجهة صحة النظام
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * الحصول على صحة النظام
+     */
+    getSystemHealth() {
+        return this.healthMonitor.getSystemHealth();
+    }
+
+    /**
+     * هل النظام صحي؟
+     */
+    isHealthy() {
+        return this.unifiedBody.isHealthy();
+    }
+
+    /**
+     * تسجيل نجاح عضو
+     */
+    recordSuccess(agent, taskId) {
+        this.healthMonitor.recordTaskSuccess(agent, taskId);
+    }
+
+    /**
+     * تسجيل فشل عضو
+     */
+    recordFailure(agent, taskId, error) {
+        this.healthMonitor.recordTaskFailure(agent, taskId, error);
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🛡️ واجهة التعارضات
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * قفل مورد
+     */
+    async lockResource(resource, agent) {
+        return this.conflictResolver.acquireLock(resource, agent);
+    }
+
+    /**
+     * تحرير مورد
+     */
+    unlockResource(resource, agent) {
+        return this.conflictResolver.releaseLock(resource, agent);
+    }
+
+    /**
+     * هل المورد مقفول؟
+     */
+    isLocked(resource) {
+        return this.conflictResolver.isLocked(resource);
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📊 واجهة الحالة والتقارير
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * الحصول على حالة النظام الكاملة
+     */
+    getFullStatus() {
+        return {
+            initialized: this.initialized,
+            sharedMind: this.sharedMind.getSummary(),
+            taskRouter: this.taskRouter.getSummary(),
+            conflictResolver: this.conflictResolver.getSummary(),
+            healthMonitor: this.healthMonitor.getSystemHealth(),
+            unifiedBody: this.unifiedBody.getState()
+        };
+    }
+
+    /**
+     * إعادة تعيين كل شيء
+     */
+    reset() {
+        this.sharedMind.clear();
+        this.conflictResolver.clear();
+        this.healthMonitor.clear();
+        this.unifiedBody.reset();
+
+        console.log('[SystemsIntegration] 🔄 تم إعادة تعيين كل الأنظمة');
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+const systems = new SystemsIntegration();
+systems.initialize();
+
+export { SystemsIntegration, systems };
+export default systems;

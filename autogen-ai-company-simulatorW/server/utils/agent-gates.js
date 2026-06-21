@@ -1,1 +1,289 @@
-const _0x35e218=_0x1996;(function(_0x50c5c6,_0x339301){const _0xb8b8bb=_0x1996,_0x112177=_0x50c5c6();while(!![]){try{const _0x325862=parseInt(_0xb8b8bb(0x282))/0x1+-parseInt(_0xb8b8bb(0x300))/0x2*(parseInt(_0xb8b8bb(0x286))/0x3)+parseInt(_0xb8b8bb(0x2a8))/0x4*(-parseInt(_0xb8b8bb(0x2eb))/0x5)+-parseInt(_0xb8b8bb(0x2ef))/0x6+-parseInt(_0xb8b8bb(0x26a))/0x7*(-parseInt(_0xb8b8bb(0x254))/0x8)+parseInt(_0xb8b8bb(0x1ac))/0x9*(parseInt(_0xb8b8bb(0x211))/0xa)+-parseInt(_0xb8b8bb(0x1c3))/0xb*(-parseInt(_0xb8b8bb(0x26b))/0xc);if(_0x325862===_0x339301)break;else _0x112177['push'](_0x112177['shift']());}catch(_0x5134ab){_0x112177['push'](_0x112177['shift']());}}}(_0x5a47,0x75050));const _0x144ba4=_0x5e84;(function(_0x22f67e,_0x20947b){const _0xa26ca6=_0x1996,_0x5b1163=_0x5e84,_0x1d8cf7=_0x22f67e();while(!![]){try{const _0x1974e6=parseInt(_0x5b1163(0x201))/0x1*(-parseInt(_0x5b1163(0x218))/0x2)+-parseInt(_0x5b1163(0x1e6))/0x3+-parseInt(_0x5b1163(0x1a6))/0x4+-parseInt(_0x5b1163(0x1d6))/0x5*(parseInt(_0x5b1163(0x221))/0x6)+-parseInt(_0x5b1163(0x1f8))/0x7+parseInt(_0x5b1163(0x20d))/0x8*(parseInt(_0x5b1163(0x19f))/0x9)+-parseInt(_0x5b1163(0x173))/0xa*(-parseInt(_0x5b1163(0x185))/0xb);if(_0x1974e6===_0x20947b)break;else _0x1d8cf7[_0xa26ca6(0x1e5)](_0x1d8cf7[_0xa26ca6(0x1fa)]());}catch(_0x56164b){_0x1d8cf7[_0xa26ca6(0x1e5)](_0x1d8cf7[_0xa26ca6(0x1fa)]());}}}(_0x18e3,0x5bb44));import{stat}from'fs/promises';import _0x3a07be from'fs/promises';import _0x510c74 from'path';function _0x1996(_0x29f72b,_0x96e3ac){_0x29f72b=_0x29f72b-0x1aa;const _0x5a47c8=_0x5a47();let _0x199650=_0x5a47c8[_0x29f72b];if(_0x1996['oDloaJ']===undefined){var _0x2c79ab=function(_0x412dab){const _0x48a92f='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3a07be='',_0x510c74='';for(let _0x22f67e=0x0,_0x20947b,_0x5b1163,_0x1d8cf7=0x0;_0x5b1163=_0x412dab['charAt'](_0x1d8cf7++);~_0x5b1163&&(_0x20947b=_0x22f67e%0x4?_0x20947b*0x40+_0x5b1163:_0x5b1163,_0x22f67e++%0x4)?_0x3a07be+=String['fromCharCode'](0xff&_0x20947b>>(-0x2*_0x22f67e&0x6)):0x0){_0x5b1163=_0x48a92f['indexOf'](_0x5b1163);}for(let _0x1974e6=0x0,_0x56164b=_0x3a07be['length'];_0x1974e6<_0x56164b;_0x1974e6++){_0x510c74+='%'+('00'+_0x3a07be['charCodeAt'](_0x1974e6)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x510c74);};_0x1996['dUSHrO']=_0x2c79ab,_0x1996['cfRbcW']={},_0x1996['oDloaJ']=!![];}const _0x2e8a09=_0x5a47c8[0x0],_0xa8821c=_0x29f72b+_0x2e8a09,_0x39deeb=_0x1996['cfRbcW'][_0xa8821c];return!_0x39deeb?(_0x199650=_0x1996['dUSHrO'](_0x199650),_0x1996['cfRbcW'][_0xa8821c]=_0x199650):_0x199650=_0x39deeb,_0x199650;}function _0x18e3(){const _0x19a825=_0x1996,_0x5d3589=[_0x19a825(0x1f7)+_0x19a825(0x1c6),_0x19a825(0x293),_0x19a825(0x21c),_0x19a825(0x2df)+_0x19a825(0x1d6),'C2vHCMnO',_0x19a825(0x2fa)+_0x19a825(0x311),'zwrPDf9MAw'+'XL',_0x19a825(0x24c),_0x19a825(0x23f)+_0x19a825(0x1e6),_0x19a825(0x241)+_0x19a825(0x22a),'CIbKAwfNBM'+_0x19a825(0x1ec),_0x19a825(0x2fd)+_0x19a825(0x1f9),'y29KzwjHC2'+_0x19a825(0x26c),_0x19a825(0x1db)+'bMyq',_0x19a825(0x315)+_0x19a825(0x31b),'yxzLigfSBc'+_0x19a825(0x266),_0x19a825(0x203),_0x19a825(0x21f)+'XL',_0x19a825(0x247)+_0x19a825(0x26d),_0x19a825(0x296),_0x19a825(0x2a9)+'n1Da','EgvJDxrL',_0x19a825(0x2cd)+'jVBq',_0x19a825(0x1ee)+_0x19a825(0x2a3),'yxnZzxj0',_0x19a825(0x252)+_0x19a825(0x2e7),'zMLSzq',_0x19a825(0x2f5)+_0x19a825(0x2d5),_0x19a825(0x20e),_0x19a825(0x299)+_0x19a825(0x249),'DwLYzw1LBN'+_0x19a825(0x2cf),_0x19a825(0x1d7)+'LSzq',_0x19a825(0x305)+'vUyW','Bw1LzgLHDg'+_0x19a825(0x226),_0x19a825(0x2b8)+_0x19a825(0x264),'CYWGDMvYAw'+_0x19a825(0x24b),_0x19a825(0x21b)+_0x19a825(0x20a),_0x19a825(0x2d8),_0x19a825(0x1d4)+'vqyq',_0x19a825(0x28b)+_0x19a825(0x2f4),'igLUiePtt0'+'4GzG',_0x19a825(0x316)+_0x19a825(0x261),_0x19a825(0x1f2)+_0x19a825(0x21e),'zgvSzxrLx2'+_0x19a825(0x22a),'zwrPDc9TB2'+_0x19a825(0x319),_0x19a825(0x20c)+_0x19a825(0x245),_0x19a825(0x2c6)+_0x19a825(0x234),_0x19a825(0x219)+_0x19a825(0x321),_0x19a825(0x291),_0x19a825(0x2f1)+_0x19a825(0x269),_0x19a825(0x27a)+'H0CvPX',_0x19a825(0x2d2),'C2XPy2u',_0x19a825(0x27b),_0x19a825(0x2b9)+_0x19a825(0x280),_0x19a825(0x220)+'1LBG',_0x19a825(0x2f3)+_0x19a825(0x2b1),_0x19a825(0x306)+'bVCG',_0x19a825(0x271),_0x19a825(0x1f8)+'uGBW',_0x19a825(0x2f0),_0x19a825(0x2b2),'CgfJA2fNzs'+_0x19a825(0x2fc),_0x19a825(0x1e8)+'DODa',_0x19a825(0x31c)+'HHCW',_0x19a825(0x1e1),_0x19a825(0x2c2)+_0x19a825(0x1ab),_0x19a825(0x217)+_0x19a825(0x1ea),'mZaWnJq0ne'+_0x19a825(0x1cd),_0x19a825(0x295)+'9UDG','zYaNBNbTig'+_0x19a825(0x1ad),_0x19a825(0x1ae)+_0x19a825(0x2c5),_0x19a825(0x1b8)+_0x19a825(0x25b),_0x19a825(0x2ff)+'OGwq',_0x19a825(0x31a)+_0x19a825(0x1cb),_0x19a825(0x207)+'9FzG',_0x19a825(0x24f)+_0x19a825(0x2d7),'mZiWmZy5uM'+_0x19a825(0x263),_0x19a825(0x1c4)+_0x19a825(0x2b7),_0x19a825(0x22c),_0x19a825(0x279),'BM9KztO',_0x19a825(0x2bc)+_0x19a825(0x259),_0x19a825(0x31e)+_0x19a825(0x223),_0x19a825(0x2e1),'BIaOzs5NlI'+_0x19a825(0x255),_0x19a825(0x1ce)+_0x19a825(0x1f5),_0x19a825(0x2c9),_0x19a825(0x242)+_0x19a825(0x1d9),'mtaXnJuYof'+_0x19a825(0x1b0),'yNvMzMvY','C3rHCNrZv2'+_0x19a825(0x1ff),_0x19a825(0x30a),_0x19a825(0x1bb)+_0x19a825(0x1d5),_0x19a825(0x28c)+_0x19a825(0x298),_0x19a825(0x2a0)+_0x19a825(0x1ed),_0x19a825(0x262)+_0x19a825(0x212),_0x19a825(0x2e2)+_0x19a825(0x266),_0x19a825(0x297)+'nLia',_0x19a825(0x304),_0x19a825(0x27f),_0x19a825(0x2a6)+_0x19a825(0x237),_0x19a825(0x230)+_0x19a825(0x274),_0x19a825(0x284)+'5L',_0x19a825(0x1eb)+_0x19a825(0x287),_0x19a825(0x24e)+_0x19a825(0x1c1),_0x19a825(0x24a),_0x19a825(0x2e0),'zsbLEgvJDx'+_0x19a825(0x1c6),_0x19a825(0x25c)+'jrzG',_0x19a825(0x28f)+'i6ia',_0x19a825(0x231)+'qSia',_0x19a825(0x313)+_0x19a825(0x277),_0x19a825(0x246)+_0x19a825(0x302),_0x19a825(0x228)+_0x19a825(0x1cc),_0x19a825(0x1bc)+'5LCW','AwDPBMfSih'+_0x19a825(0x25d),_0x19a825(0x1d2)+_0x19a825(0x2bf),_0x19a825(0x229)+'mGyq',_0x19a825(0x31d),_0x19a825(0x1e9),_0x19a825(0x1b5),'Awz5igeGzM'+_0x19a825(0x274),_0x19a825(0x1c2)+_0x19a825(0x301),_0x19a825(0x292),'BMnPzxm',_0x19a825(0x24d)+_0x19a825(0x31f),_0x19a825(0x2f2),_0x19a825(0x23b)+_0x19a825(0x318),'z2v0',_0x19a825(0x235)+_0x19a825(0x2ab),_0x19a825(0x2ce),_0x19a825(0x2b6),'DMuGywXYzw'+_0x19a825(0x1f0),'CgvYzL9OB2'+'9RCW',_0x19a825(0x1d8)+_0x19a825(0x2f6),'Awf0zwX5ih'+_0x19a825(0x210),'uxvLCNK',_0x19a825(0x204),_0x19a825(0x221)+_0x19a825(0x1e3),_0x19a825(0x244),_0x19a825(0x2ac)+_0x19a825(0x267),_0x19a825(0x312)+'rsqq',_0x19a825(0x27d)+'rHBa','zcbMAwXLCY'+'bLEa',_0x19a825(0x2a4)+'4GzG',_0x19a825(0x2c1)+_0x19a825(0x28e),_0x19a825(0x2b5)+_0x19a825(0x28d),'z2uUifLVDs'+_0x19a825(0x1bf),_0x19a825(0x25a)+_0x19a825(0x240),_0x19a825(0x2cb)+_0x19a825(0x243),_0x19a825(0x26f)+_0x19a825(0x1b3),_0x19a825(0x28a),_0x19a825(0x2d6),_0x19a825(0x2be),_0x19a825(0x285)+'LZia','DenVBNrLBN'+'q',_0x19a825(0x22b)+'jXvef5vG',_0x19a825(0x1b6),_0x19a825(0x260)+_0x19a825(0x1e4),_0x19a825(0x26e)+'OGia','ChjVy2vZCW','yxnRihrOzs'+'b1CW',_0x19a825(0x30e),_0x19a825(0x320)+'rZlG',_0x19a825(0x258)+_0x19a825(0x215),'ihjLywqGiG','DMvYAwzPzw'+_0x19a825(0x240),_0x19a825(0x1b9)+'LUCW',_0x19a825(0x1cf)+_0x19a825(0x2e3),_0x19a825(0x288)+'rLBG',_0x19a825(0x2f9)+_0x19a825(0x208),_0x19a825(0x30c)+_0x19a825(0x2ea),'iGPjCYb0Ag'+_0x19a825(0x2dc),_0x19a825(0x233),_0x19a825(0x2ee)+'O',_0x19a825(0x2b0)+'b0Aa',_0x19a825(0x1b7)+_0x19a825(0x1f3),_0x19a825(0x2c0)+_0x19a825(0x268),_0x19a825(0x1f6)+_0x19a825(0x2ba),'CxvLCNLZDh'+_0x19a825(0x1ba),_0x19a825(0x2d3)+'XL',_0x19a825(0x2c4)+_0x19a825(0x23a),_0x19a825(0x310)+_0x19a825(0x237),'Axn0lcbLDg'+'mUkq',_0x19a825(0x30f)+_0x19a825(0x1e2),_0x19a825(0x290)+_0x19a825(0x22f),_0x19a825(0x250)+_0x19a825(0x276),_0x19a825(0x1fb)+_0x19a825(0x1d1),'CM9Tigz1CN'+_0x19a825(0x1fd),_0x19a825(0x213)+_0x19a825(0x1de),_0x19a825(0x270),_0x19a825(0x2d9)+_0x19a825(0x1dc),_0x19a825(0x1c8)+_0x19a825(0x25e),_0x19a825(0x30b)+'mSia',_0x19a825(0x2e6)+_0x19a825(0x205),'Cg0GCNvUig'+_0x19a825(0x27e),'CMLMAwnHDg'+_0x19a825(0x20f),_0x19a825(0x29c),'DxnLCG',_0x19a825(0x1ef)+_0x19a825(0x257),_0x19a825(0x239)+'O',_0x19a825(0x1ca),_0x19a825(0x2dd)+_0x19a825(0x25f),_0x19a825(0x253),_0x19a825(0x1af),_0x19a825(0x27c)+_0x19a825(0x2af),_0x19a825(0x307),_0x19a825(0x2e8)+'PZy0zitG','B3uGBxvZDc'+'bJAa','y2HPBgrFCh'+_0x19a825(0x2bb),_0x19a825(0x317),_0x19a825(0x202)+_0x19a825(0x2aa),_0x19a825(0x206)+'bHCa','BgvUz3rO','DwLSzc90zx'+'n0ia',_0x19a825(0x1b1)+_0x19a825(0x1f1),_0x19a825(0x283)+'9Yzq',_0x19a825(0x236)+_0x19a825(0x1f5),'zxrLigfUzc'+_0x19a825(0x223),_0x19a825(0x2fe),_0x19a825(0x1c7)+_0x19a825(0x1b4)];return _0x18e3=function(){return _0x5d3589;},_0x18e3();}import{execSync}from'child_process';import{chatWithModel}from'../core/llm.js';import{MODELS}from'../config/models.config.js';const sessionReadCaches=new Map(),sessionPlans=new Map(),sessionViewCounts=new Map(),sessionConsecutiveDiagnosticCounts=new Map(),sessionLastSearchQuery=new Map(),sessionLastDiagnosticTimestamps=new Map(),DECISIVE_MUTATION_THRESHOLD=0xa,DIAGNOSTIC_COUNTER_DECAY_MS=0x3c*0x3e8,EDIT_TOOLS=new Set([_0x144ba4(0x1ff)+_0x144ba4(0x1a5),_0x35e218(0x22e),_0x144ba4(0x1cb)+_0x35e218(0x1fe),_0x144ba4(0x1ba),_0x144ba4(0x17f),_0x35e218(0x256)+_0x144ba4(0x202)+'ontent',_0x144ba4(0x1df)+'e',_0x144ba4(0x1bd)+'e']),DIAGNOSTIC_TOOLS=new Set([_0x144ba4(0x1c5),_0x144ba4(0x18b),_0x144ba4(0x1b9)+'h',_0x35e218(0x232),_0x144ba4(0x1b8),_0x35e218(0x2d4),_0x144ba4(0x1b6),_0x144ba4(0x1bf)]),SEARCH_TOOLS=new Set([_0x144ba4(0x1b9)+'h',_0x144ba4(0x1c0)+_0x35e218(0x1c0),_0x144ba4(0x1b8),'web_search']),NODE_BUILTINS=new Set(['fs',_0x144ba4(0x179),_0x144ba4(0x237),'os',_0x144ba4(0x1a8)+'ess',_0x144ba4(0x21f),_0x144ba4(0x204),_0x144ba4(0x1f1),_0x144ba4(0x18a)+'g',_0x144ba4(0x1c4),_0x144ba4(0x22d),_0x144ba4(0x1e4),_0x35e218(0x29f),_0x144ba4(0x1cc),_0x144ba4(0x20e),_0x144ba4(0x21e),_0x35e218(0x218),_0x144ba4(0x1d9),_0x35e218(0x1be),_0x144ba4(0x1a0),_0x144ba4(0x1f0),_0x144ba4(0x210),'vm','v8','worker_thr'+_0x35e218(0x281),_0x144ba4(0x23a),_0x144ba4(0x191)+'s',_0x144ba4(0x177),_0x144ba4(0x1de)+'s']);export function recordPlan(_0x4b683b,_0x3788a3,_0x25ba0f){const _0x244872=_0x144ba4;sessionPlans[_0x244872(0x238)](_0x4b683b+'_'+_0x3788a3,_0x25ba0f);}export function getPlan(_0xdea367,_0x298dc6){const _0x269ffc=_0x144ba4;return sessionPlans[_0x269ffc(0x235)](_0xdea367+'_'+_0x298dc6)||null;}function _0x5a47(){const _0x3b93e7=['B2yGzMLSzxmGAq','rxzIwxP3ELnbDW','EMD2u3P4CKW','yJb6Cq','qxDythPJv0DcmW','ovPeyq','yLbcCq','q012v0jNzKP6DG','ENHPr3PnovLPzW','zKTfCq','ovvPyq','EK5TvKnOALzcDW','CMzPyq','ihf1zxjPzxmGyW','DLveyq','qJnQvhL4CtzJtG','Au5UmxOYreXdmW','qxHYthGYELbczW','weXdvW','C2HPzNq','AwHet3L4CuDctq','Dxz3EhL6qujdra','CK96Cq','BgvFy29UDgvUDa','tdbbyq','ihjLlxjLywrPBG','zwrPDgLUzYb0BW','qxHUmeiZAJvPzW','ru1yuhLh','ENHithLx','zLbcz3zl','qxC1tMLOCK96CW','rdnQuerNDKzezW','yKHPyq','iJOGDhj1zsbVCG','nuTPrW','DcbPBMzPBML0zq','ENHTr0f4CuDemG','iIbPBIb0AguGCa','qZnIu0f4Cq','tfzcrW','CLzPyq','mJC1mJuWwurywxPT','neDevW','qLLIshKZCLbcmG','vZOGww91igHHDG','yKPcvW','zxjPzMLLzd8kwq','q1LImejzyKL6CW','zg5Z','AJnTr0qYovLbwq','AgfZ','qJi1zeiYmvr5DW','EK1mvxPH','zxHLyW','tfP6Cq','re1mteqXou1bDW','Du12v0jNzKP6DW','CtfQANzLtgrXDq','vMvYAwzPy2f0Aq','yJj6Cq','y2HHCKnVzgvbDa','BgvUz3rO','DLnfCq','ChjVChjPyxrLia','AwzYvMLOyLL6Ea','qxHQtej3DLveAa','ELbcyq','BvPTwg5kDtnTAa','qZjmsW','ig1LDcbHBMqGDG','D3jPDgvFzMLSzq','ALzeCq','DMDMwxOYDJbYtq','ExC0r3LoDLbczW','BgLZDf9KAxi','ALK0vwXh','AKHcrW','D3C5mwLLmxz1mq','qMD2rNKYovvezW','teP5Cq','A2LUzYbHBNKGzG','BxrinNvLzLj6mW','wdvPyq','qJi1wNP3BJfezW','BM93','C3rHCNrmAw5L','y2HHCKf0','qMHlr0f4BuD6tq','CuDeyq','q012vxL3muX4mG','qxDTr0nnDKH6Aa','DuDdyq','EtjimujnvfO','ovLbvW','EhnKsu5PDuD1mW','re12wuf3EJvbDW','zwnRigLMihrOzq','oeD1tNzvqK1mvq','EtjymumZCKXdrW','ELb6Cq','EK1mu0rNDLK','EtnXr0nnDKH6Aa','q012shPOs0DdmG','qNCXsejnCuDbDW','ExHUnujnBKzbzW','DgHPCYb0DxjUlG','qwD1r0mYovneEa','qK05mW','mtaYngLRBeTdzq','v0DdrW','BxvSDgLFCMvWBa','BLn5Cq','AwDLr3OZAKXdyW','AuDPrW','DtfXr0nNtdjcmW','yJndrW','BNrLwg9NCNv3Dq','AKXdCq','yK95Cq','tfL6Cq','DK12wuf3ELb5mG','DLHeCq','AuT2nenNweHbDW','ugH1zZLN','tfz3rW','y29UDgvUDa','yLzdrW','teX6yq','wfPPyq','DKHeyq','nde1nZnkEM94D2G','nJK2EwPzt3nN','DKzdvW','nu5Syq','AwD6sejOBKXSyq','EJj2vurJyKHdmW','ENHQwuiZAq','ExDYsW','BwvZC2fNzq','oIaIzs5NlIaNBG','tfn6Cq','zNjVBunOyxjdBW','ovzbvW','CKXcrW','C2XPy2u','qwHYmenOBq','BNrPm21KDvLemq','qu5UvKjh','q012mKf3otfdwq','AwHYvMLNtfvdmW','AJfbCq','BuXUven4sdn1vW','mvbdm25qqKC','zwfKCW','ntiXndGWBxLICe54','AwHUthL4AKPbyW','DtnYsenoCM1bDW','rgnIm0fNzJbPzW','m0jlswjKyW','AuDbCq','Cti5s3P1BLzctG','CYb3AxrOB3v0ia','qtj2nunx','rgDmvKjjyLPfEa','qwHlr0f4CuDdzW','v0D1rW','nxvZCq','Au5QthL4BLzcsq','Etjmtuf3BuD5DW','rhHYuejH','qZnmwKrNDLq','qxDevuiZAKW','rw5KtgLUzq','ENnImefNDuD5mG','qJi1mhP3nta','BgnIv0nnovDcmW','zLPdvW','EhnKsu1qtLzvAq','AxzVDcbPBw1Lza','ruzhseLks0XntG','rgvUt0r3nvjdvW','Dg9tDhjPBMC','vvrbveLptIbmqq','zxzLBNrZ','qJjywMXJyLzdsq','ihr3AwnLigLUia','y2HHBMDLCYb1CW','ou1bCq','qJnQsuf3CKT6DW','DhjPBq','BgnImNP4ALb6tq','zxf1zxn0oIaI','ntG2mJqWyMTKzvDZ','ENHHvwLLDJr6DW','zLv6yq','CuDdyq','AwnQmNP4ALb6tq','revdsvnjvKuGtq','Ew91igfYzsbIBa','yLPeyq','AwHYvMLNELbfyW','wfb5vW','rhHQuW','t1bruLnuvvzxwa','z2v0','DdnQuhOYtfv5DW','qZj2ma','DKz5vW','BuPHm21NvhzZmW','EhnKv041B01Pzq','u2TPyq','ALz5vW','EtjithPJyK1cmW','zwz5uvfv','rhHYtw9H','u0D6rW','rgDmsMLOCLzcmG','DwnICxvlDNDYDq','BeDqANPjyJbbzW','xsdWN5QRiejSB2nRzq','qND2s0f3zJb6DW','nvzdvW','ELLImefNtfPPAa','BgqNig9YicDUCa','ig9YigLMigeGyG','rgDMu0jNDKTPyq','D2L0Ag91DcbTyq','EMnImujoBKH6tq','zsbPC3n1zs4','qJjUuNP3CuD6tG','EtnQnunOCLy','CLPPyq','CMLMAwvKiGP9','zNjVBq','qwDMwG','q012shPMou1bDW','z3jLCa','mvDcyq','qMC5tG','EuDcrW','qK12ma','ENDXr0iZAuD6tq','yMvLBIbMDwXSEq','AM9PBG','tfPPyq','qJnXr0rNoeD6zW','C3rYAwn0ihrHCW','ENHQuhPos1nPzW','qwHYmenH','ENC1sKf3DLO','qNDmwKmYtfv6wq','CLbeyq','zwqUiejLihnWzq','zw5KtgLUzq','EhnKsu55v0DYtq','CLbcvW','BxrHwM1kCtbTzq','ywjJzgvMz2HPAG','DJbbCq','mJb3zfvYtwe','z3jLCcWGDgvZDa','ywLSzwqGDg8Gzq','BNr2D0fmzJfeAa','ndi5nZi3mKPJuuLxEG','rgDywG','qNm0A3j4EKHcAa','rgDMu0jJyq','qxC1tMLNCJfdzW','BJb6Cq','rgDMwKfzyKPcmG','ovv6yq','Bsb0zxn0jYbVCG','zgvWzw5Kzw5JAq','D3C5mwLNzLL6CW','EJnQtenMovP6DW','yxrLihnLyxjJAa','nvfdvW','qMDmwKrMou1bDW','ENrpr2Lh','DKT2B3zLthb0sG','ntC5otq2B1zkyvfJ','yKHcyq','DKP5mNzA','zxjZyxrPB24GAa','q01mtuf3DKTWvW','DZbYtenNDLv6zW','EKLItuf3weXdwq','qxDyta','rLnIBLn3','odKRlZ0','EMDewxL3ma','ExDXr0jNovzdAa','AwDUvKjoBKX5mW','DgvZDa','q2DMmefH','ExDUuNL3reXPzW','qvLImNP4ALb6tq','zLL5vW','Dda1Dxj2shvPzG','ELLIs3P4yKXctq','wvOWmtiZndu2nW','qxDYs3P3nfvPzG','EKLImefNDuDdtq','qu05uejh','tdj6Cq','CLb6rW','rgDmvKjjyK15DW','yLberW','AwDMtNP3ntbPzW','q2DMwumYDq','qK52u0jJyLb6sq','BuDcvW','qxDytgLNDKTbEa','ngTZyq','y2LLCZOG','CxvLCNK','DuD5Cq','mtCXAwL4zLzW','tfvdvW','re11r3PNteH6mG','Eti5vurNDLveyq','teP2DNztELC','AwCXmurNzJbbDW','C2v0','BJfcCq','DLv6yq','qZnYwxP3zLq','qNDMvW','CMz2CxrLtgrXDG','ExDUmef3ovvVsq','qZj6mujNwdvPzW','ALbcrW','qZnYthPJneLSyq','AuLIserJyLnbDW','ifLVDsbHCMuGzG','CMvHzgXPBMu','yM52Cq','zwfYy2G','DKHdrW','qJn1r0fNzJj6CW','nta2ntvHC3rHquO','ExDUthGYELbczW','C3bSAxq','CKX6yq','q2D2tenlCKXdzW','Dda0nMLMtfzeCW','zxjYB3i','q012v0jH','tfndvW','EKXcrW','zLb3z2zqDge','AwHYt3PZyKH6mG','qNH2u0rNtez6DW','q0Hbva','DKX6yq','qJi0r3KYseX5mG','ywrK','CxDQwKiYwdfezW','t0DPyq','ovLPyq','rxnImefNDuD6tq','BeDpA3vnDLPdzW','BvvPyq','C2LK','Eti5vej3zLv6yW','zLbcyq','zgv2rgvWzw5Kzq','ndzPyq','CefKzxLu','CMuGBM90ig1LDa','q012v0jNzKP6Cq','nuHcCq','v0DXvW','zJbbCq','ChvZAa','ovL5rW'];_0x5a47=function(){return _0x3b93e7;};return _0x5a47();}function _0x5e84(_0x4b0142,_0x417868){const _0x3284f8=_0x35e218;_0x4b0142=_0x4b0142-0x15f;const _0x4d9d11=_0x18e3();let _0x5b7dd6=_0x4d9d11[_0x4b0142];if(_0x5e84[_0x3284f8(0x2bd)]===undefined){var _0x19145e=function(_0x2569bb){const _0xca9bf8=_0x3284f8,_0x42513=_0xca9bf8(0x2e9)+'klmnopqrst'+_0xca9bf8(0x1fc)+_0xca9bf8(0x29b)+_0xca9bf8(0x2b3)+_0xca9bf8(0x314)+_0xca9bf8(0x309);let _0xbbdd68='',_0x58e3f1='';for(let _0x130e03=0x0,_0x34bfc8,_0x408317,_0x60cc=0x0;_0x408317=_0x2569bb[_0xca9bf8(0x23e)](_0x60cc++);~_0x408317&&(_0x34bfc8=_0x130e03%0x4?_0x34bfc8*0x40+_0x408317:_0x408317,_0x130e03++%0x4)?_0xbbdd68+=String[_0xca9bf8(0x275)+'de'](0xff&_0x34bfc8>>(-0x2*_0x130e03&0x6)):0x0){_0x408317=_0x42513['indexOf'](_0x408317);}for(let _0x145ce7=0x0,_0x549b2e=_0xbbdd68[_0xca9bf8(0x225)];_0x145ce7<_0x549b2e;_0x145ce7++){_0x58e3f1+='%'+('00'+_0xbbdd68[_0xca9bf8(0x224)](_0x145ce7)[_0xca9bf8(0x29d)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x58e3f1);};_0x5e84[_0x3284f8(0x1df)]=_0x19145e,_0x5e84[_0x3284f8(0x308)]={},_0x5e84[_0x3284f8(0x2bd)]=!![];}const _0x4f95a7=_0x4d9d11[0x0],_0x29b563=_0x4b0142+_0x4f95a7,_0x284778=_0x5e84[_0x3284f8(0x308)][_0x29b563];return!_0x284778?(_0x5b7dd6=_0x5e84[_0x3284f8(0x1df)](_0x5b7dd6),_0x5e84['FSbnSw'][_0x29b563]=_0x5b7dd6):_0x5b7dd6=_0x284778,_0x5b7dd6;}export function extractImportedModules(_0x555918){const _0x360439=_0x35e218,_0x2a3628=_0x144ba4;if(!_0x555918)return[];const _0x4365ea=new Set(),_0x451af1=/import\s+(?:[\w*\s{},]+from\s+)?['"]([^'"\s.\/]+[^'"]*)['"]/g,_0x38adec=/require\s*\(\s*['"]([^'"\s.\/]+[^'"]*)['"]\s*\)/g;let _0x44d0c3;while((_0x44d0c3=_0x451af1[_0x2a3628(0x160)](_0x555918))!==null){let _0xd1de30=_0x44d0c3[0x1];if(_0xd1de30[_0x2a3628(0x20f)](_0x2a3628(0x205)))_0xd1de30=_0xd1de30[_0x2a3628(0x1e8)](0x5);!_0xd1de30[_0x2a3628(0x20f)]('.')&&!_0xd1de30[_0x2a3628(0x20f)]('/')&&!NODE_BUILTINS['has'](_0xd1de30)&&_0x4365ea[_0x360439(0x1d3)](getPkgName(_0xd1de30));}while((_0x44d0c3=_0x38adec[_0x360439(0x21d)](_0x555918))!==null){let _0x280d00=_0x44d0c3[0x1];if(_0x280d00[_0x2a3628(0x20f)](_0x2a3628(0x205)))_0x280d00=_0x280d00[_0x360439(0x278)](0x5);!_0x280d00[_0x2a3628(0x20f)]('.')&&!_0x280d00[_0x2a3628(0x20f)]('/')&&!NODE_BUILTINS[_0x2a3628(0x1e7)](_0x280d00)&&_0x4365ea[_0x2a3628(0x1ee)](getPkgName(_0x280d00));}return Array[_0x360439(0x2d1)](_0x4365ea);}function getPkgName(_0x399dc1){const _0x1b8075=_0x35e218,_0x238a26=_0x144ba4;if(_0x399dc1[_0x238a26(0x20f)]('@')){const _0x8e030b=_0x399dc1[_0x238a26(0x1d0)]('/');return _0x8e030b[_0x238a26(0x1e8)](0x0,0x2)[_0x238a26(0x1a9)]('/');}return _0x399dc1[_0x1b8075(0x1c5)]('/')[0x0];}export function resetDiagnosticCounter(_0x3e5445){const _0x10c3bc=_0x144ba4;_0x3e5445&&(sessionConsecutiveDiagnosticCounts[_0x10c3bc(0x22c)](_0x3e5445),sessionLastDiagnosticTimestamps[_0x10c3bc(0x22c)](_0x3e5445));}const SAFE_PKG_NAME=/^(@[a-z0-9\-~][a-z0-9\-._~]*\/)?[a-z0-9\-~][a-z0-9\-._~]*$/;export async function checkAndInstallDeps(_0x44a998,_0x23377e,_0x1a9597){const _0x336819=_0x35e218,_0x4150c7=_0x144ba4;if(!_0x1a9597)return;let _0x3f541e='';if(_0x44a998===_0x4150c7(0x1ff)+_0x4150c7(0x1a5)||_0x44a998===_0x336819(0x22e))_0x3f541e=_0x23377e[_0x4150c7(0x1a3)]||_0x23377e[_0x4150c7(0x180)+'t']||'';else{if(_0x44a998===_0x4150c7(0x1cb)+_0x4150c7(0x1b0)||_0x44a998==='edit_file')_0x3f541e=_0x23377e[_0x4150c7(0x1a3)]||_0x23377e[_0x4150c7(0x1eb)+_0x4150c7(0x172)]||'';else{if(_0x44a998===_0x336819(0x256)+_0x4150c7(0x202)+_0x4150c7(0x1c7)||_0x44a998===_0x4150c7(0x17f)){const _0x3e71f8=_0x23377e[_0x4150c7(0x1eb)+_0x4150c7(0x19c)]||_0x23377e[_0x4150c7(0x162)]||[];_0x3f541e=_0x3e71f8[_0x4150c7(0x174)](_0xd323dd=>_0xd323dd[_0x4150c7(0x1eb)+_0x4150c7(0x172)]||_0xd323dd[_0x336819(0x265)]||'')[_0x336819(0x2db)]('\x0a');}}}if(!_0x3f541e)return;const _0x2cb567=extractImportedModules(_0x3f541e),_0x5017d7=_0x2cb567[_0x4150c7(0x1bb)](_0x1c41f6=>!NODE_BUILTINS[_0x336819(0x21a)](_0x1c41f6));if(_0x5017d7[_0x336819(0x225)]===0x0)return;const _0x5ffcb8=_0x510c74['resolve'](_0x1a9597,_0x4150c7(0x1f2)+'on');let _0x3712c6;try{const _0x26f53a=await _0x3a07be['readFile'](_0x5ffcb8,_0x4150c7(0x170));_0x3712c6=JSON[_0x4150c7(0x22b)](_0x26f53a);}catch(_0x82360e){return;}const _0x4cc279={..._0x3712c6[_0x336819(0x2f8)+'es']||{},..._0x3712c6[_0x336819(0x1dd)+_0x4150c7(0x231)]||{},..._0x3712c6[_0x4150c7(0x1b3)+_0x4150c7(0x208)]||{}},_0x1e86e7=_0x5017d7[_0x4150c7(0x1bb)](_0x16c058=>!_0x4cc279[_0x16c058]);if(_0x1e86e7[_0x4150c7(0x1ac)]===0x0)return;console[_0x4150c7(0x16f)](_0x4150c7(0x1d4)+_0x4150c7(0x1f3)+_0x4150c7(0x1ea)+_0x4150c7(0x224)+_0x336819(0x322)+_0x1e86e7[_0x4150c7(0x1a9)](',\x20'));for(const _0x348b6d of _0x1e86e7){if(!SAFE_PKG_NAME[_0x336819(0x30d)](_0x348b6d)){console[_0x4150c7(0x195)](_0x4150c7(0x1d4)+_0x4150c7(0x1f3)+_0x336819(0x2c3)+_0x4150c7(0x16c)+_0x4150c7(0x18f)+_0x4150c7(0x1b2)+_0x348b6d+'\x22');continue;}try{console[_0x4150c7(0x16f)](_0x4150c7(0x1d4)+_0x4150c7(0x1f3)+_0x4150c7(0x1d1)+_0x4150c7(0x1fa)+_0x4150c7(0x233)+_0x348b6d+_0x4150c7(0x184)),execSync('npm\x20instal'+'l\x20'+_0x348b6d,{'cwd':_0x1a9597,'stdio':_0x4150c7(0x1b5),'timeout':0x1d4c0}),console[_0x4150c7(0x16f)](_0x4150c7(0x1d4)+_0x4150c7(0x1f3)+_0x4150c7(0x225)+_0x4150c7(0x17e)+_0x4150c7(0x20b)+_0x348b6d);}catch(_0x8440f6){console[_0x336819(0x1c9)](_0x4150c7(0x1d4)+_0x4150c7(0x1f3)+_0x4150c7(0x199)+_0x4150c7(0x165)+'l\x20'+_0x348b6d+':\x20'+_0x8440f6[_0x336819(0x272)]);}}}export async function verifyReasoningGate({toolName:_0x248614,params:_0x21c634,messages:_0x28c67b,context:_0x192706}){const _0x19f4fb=_0x35e218,_0x4e43f1=_0x144ba4;if(!_0x192706||!_0x192706[_0x4e43f1(0x203)])return{'allowed':!![]};if(SEARCH_TOOLS[_0x4e43f1(0x1e7)](_0x248614)){const _0x12f751=_0x21c634[_0x19f4fb(0x1aa)]||_0x21c634[_0x4e43f1(0x15f)]||'';if(_0x12f751){const _0x26b611=sessionLastSearchQuery[_0x4e43f1(0x235)](_0x192706[_0x4e43f1(0x203)]);if(_0x26b611===_0x12f751)return{'allowed':![],'reason':_0x4e43f1(0x187)+'SEARCH\x20PRE'+_0x4e43f1(0x1fd)+_0x4e43f1(0x22f)+_0x4e43f1(0x21d)+_0x4e43f1(0x206)+_0x12f751+(_0x19f4fb(0x20d)+_0x4e43f1(0x1a4)+_0x4e43f1(0x1c8)+_0x4e43f1(0x1ec)+_0x19f4fb(0x2fb)+_0x19f4fb(0x1f4)+_0x4e43f1(0x234)+_0x4e43f1(0x1bc)+_0x4e43f1(0x1c2)+_0x4e43f1(0x1a1)+_0x4e43f1(0x232)+_0x4e43f1(0x1ed)+_0x4e43f1(0x1ae)+_0x19f4fb(0x1e7)+_0x4e43f1(0x1d5)+'.')};sessionLastSearchQuery[_0x4e43f1(0x238)](_0x192706['sid'],_0x12f751);}}else sessionLastSearchQuery[_0x4e43f1(0x22c)](_0x192706[_0x19f4fb(0x1da)]);if(DIAGNOSTIC_TOOLS[_0x19f4fb(0x21a)](_0x248614)){!sessionConsecutiveDiagnosticCounts[_0x4e43f1(0x1e7)](_0x192706[_0x4e43f1(0x203)])&&(sessionConsecutiveDiagnosticCounts[_0x19f4fb(0x1b2)](_0x192706[_0x4e43f1(0x203)],0x0),sessionLastDiagnosticTimestamps[_0x4e43f1(0x238)](_0x192706[_0x19f4fb(0x1da)],Date[_0x19f4fb(0x23c)]()));const _0x3105a3=sessionLastDiagnosticTimestamps[_0x19f4fb(0x2b4)](_0x192706[_0x4e43f1(0x203)])||0x0,_0x19d407=Date['now']()-_0x3105a3;_0x19d407>DIAGNOSTIC_COUNTER_DECAY_MS&&sessionConsecutiveDiagnosticCounts[_0x4e43f1(0x238)](_0x192706[_0x4e43f1(0x203)],0x0);let _0x2f0b0f=sessionConsecutiveDiagnosticCounts[_0x4e43f1(0x235)](_0x192706[_0x4e43f1(0x203)]);if(_0x2f0b0f>=DECISIVE_MUTATION_THRESHOLD)return{'allowed':![],'reason':_0x19f4fb(0x2ad)+_0x19f4fb(0x29e)+_0x19f4fb(0x214)+_0x4e43f1(0x220)+'\x20'+DECISIVE_MUTATION_THRESHOLD+(_0x4e43f1(0x182)+_0x4e43f1(0x1fb)+_0x4e43f1(0x188)+_0x19f4fb(0x2ca)+_0x19f4fb(0x238)+_0x4e43f1(0x17a)+_0x19f4fb(0x1bd)+_0x4e43f1(0x167)+_0x4e43f1(0x193)+_0x4e43f1(0x1be)+_0x4e43f1(0x20c)+_0x4e43f1(0x236)+_0x19f4fb(0x29a)+_0x4e43f1(0x23c)+_0x4e43f1(0x1fc)+_0x4e43f1(0x1ef)+'r\x20edit/mod'+_0x4e43f1(0x22e)+_0x4e43f1(0x186)+_0x19f4fb(0x2cc))};sessionConsecutiveDiagnosticCounts[_0x4e43f1(0x238)](_0x192706[_0x19f4fb(0x1da)],_0x2f0b0f+0x1),sessionLastDiagnosticTimestamps[_0x4e43f1(0x238)](_0x192706['sid'],Date[_0x4e43f1(0x1a2)]());}else EDIT_TOOLS[_0x4e43f1(0x1e7)](_0x248614)&&sessionConsecutiveDiagnosticCounts[_0x4e43f1(0x238)](_0x192706[_0x19f4fb(0x1da)],0x0);if(_0x248614===_0x4e43f1(0x1c5)||_0x248614===_0x4e43f1(0x18b)){const _0x48c9dc=_0x21c634[_0x4e43f1(0x179)]||_0x21c634[_0x4e43f1(0x21a)]||_0x21c634[_0x4e43f1(0x1da)+'th']||_0x21c634[_0x4e43f1(0x1ce)]||'';if(_0x48c9dc){const _0x28bb25=_0x21c634[_0x19f4fb(0x23d)]||_0x21c634[_0x4e43f1(0x21b)]||0x1,_0x43ae7d=_0x21c634[_0x19f4fb(0x2e5)]||_0x21c634[_0x19f4fb(0x294)]||0xf423f,_0x163900=_0x48c9dc+':'+_0x28bb25+':'+_0x43ae7d;!sessionViewCounts[_0x4e43f1(0x1e7)](_0x192706[_0x4e43f1(0x203)])&&sessionViewCounts[_0x4e43f1(0x238)](_0x192706[_0x4e43f1(0x203)],new Map());const _0x228e3d=sessionViewCounts[_0x4e43f1(0x235)](_0x192706[_0x4e43f1(0x203)]),_0x106fa2=_0x228e3d[_0x4e43f1(0x235)](_0x163900)||0x0;if(_0x106fa2>=0x2)return{'allowed':![],'reason':_0x4e43f1(0x161)+_0x4e43f1(0x164)+_0x4e43f1(0x168)+_0x4e43f1(0x197)+_0x4e43f1(0x239)+_0x4e43f1(0x17c)+_0x48c9dc+(_0x4e43f1(0x227)+'\x20')+_0x28bb25+'-'+_0x43ae7d+(_0x19f4fb(0x2a1)+_0x19f4fb(0x251)+_0x4e43f1(0x226)+_0x19f4fb(0x20b)+_0x4e43f1(0x1af)+_0x4e43f1(0x198)+_0x19f4fb(0x2ae)+_0x4e43f1(0x1ca)+_0x19f4fb(0x200)+_0x4e43f1(0x1e2)+_0x4e43f1(0x16a)+_0x4e43f1(0x16b)+_0x4e43f1(0x194)+_0x4e43f1(0x1e0)+_0x4e43f1(0x1d3)+_0x4e43f1(0x216)+_0x19f4fb(0x2a2)+_0x4e43f1(0x1ab)+_0x19f4fb(0x227)+_0x19f4fb(0x201)+_0x4e43f1(0x213)+_0x4e43f1(0x18c)+_0x4e43f1(0x178)+_0x4e43f1(0x19e)+_0x4e43f1(0x19b)+'.')};_0x228e3d[_0x4e43f1(0x238)](_0x163900,_0x106fa2+0x1);}}else{if(EDIT_TOOLS[_0x4e43f1(0x1e7)](_0x248614)){const _0xfe8938=_0x21c634[_0x4e43f1(0x179)]||_0x21c634[_0x4e43f1(0x21a)]||_0x21c634[_0x4e43f1(0x1da)+'th']||_0x21c634['file']||'';if(_0xfe8938&&sessionViewCounts[_0x4e43f1(0x1e7)](_0x192706[_0x4e43f1(0x203)])){const _0x21bdfd=sessionViewCounts[_0x4e43f1(0x235)](_0x192706[_0x4e43f1(0x203)]);for(const _0x5ebc60 of _0x21bdfd[_0x4e43f1(0x16e)]()){_0x5ebc60[_0x4e43f1(0x20f)](_0xfe8938+':')&&_0x21bdfd[_0x4e43f1(0x22c)](_0x5ebc60);}}}}return{'allowed':!![]};}export async function checkPlanAdherence(_0x4286ac,_0x465d91,_0xce3dfe,_0x181f2c){return{'aligned':!![]};}export async function verifyStepOutput(_0x720fce,_0x1089e7,_0x109483,_0x446cef){return _0x109483;}export async function verifyTaskCompletion(_0xd2b77c,_0x2ca649){const _0x1c5321=_0x35e218,_0x5b1e63=_0x144ba4,_0x5e600a=_0xd2b77c[0x0]?.[_0x5b1e63(0x1a3)]||'',_0x25cc3c=[{'role':_0x5b1e63(0x230),'content':_0x5b1e63(0x181)+_0x1c5321(0x2de)+_0x5b1e63(0x18d)+_0x5b1e63(0x1db)+_0x5b1e63(0x1e5)+_0x5b1e63(0x1f9)+_0x1c5321(0x303)+_0x5b1e63(0x1aa)+_0x5b1e63(0x20a)+_0x5b1e63(0x1e3)+_0x5b1e63(0x1c3)+_0x5b1e63(0x228)+_0x5b1e63(0x1d2)+_0x1c5321(0x2da)+_0x1c5321(0x22d)+_0x1c5321(0x216)+_0x5b1e63(0x1a7)+_0x1c5321(0x248)+_0x5b1e63(0x1f4)+'\x20actually\x20'+_0x5b1e63(0x17d)+_0x5b1e63(0x1cd)+_0x5b1e63(0x209)+_0x5b1e63(0x223)+_0x1c5321(0x2ec)+_0x5b1e63(0x1d7)+_0x5b1e63(0x166)+_0x5b1e63(0x18e)+_0x5b1e63(0x1f6)+_0x5b1e63(0x16d)+_0x5b1e63(0x1e1)+_0x1c5321(0x289)+_0x5b1e63(0x1c6)+_0x1c5321(0x2c8)+_0x5b1e63(0x1ad)+_0x5b1e63(0x1c1)+_0x5b1e63(0x21c)+_0x5b1e63(0x1dd)+_0x5b1e63(0x22a)+_0x1c5321(0x1e0)+_0x5b1e63(0x219)+_0x5b1e63(0x1fe)+_0x5b1e63(0x23b)+_0x5b1e63(0x1dc)+_0x5b1e63(0x189)+_0x5b1e63(0x163)+_0x1c5321(0x209)+_0x5b1e63(0x176)+_0x5b1e63(0x222)+_0x5b1e63(0x214)+_0x5b1e63(0x212)+_0x5b1e63(0x196)+_0x1c5321(0x2e4)+_0x5b1e63(0x190)+_0x5b1e63(0x171)+_0x5b1e63(0x215)+_0x5b1e63(0x192)+_0x5b1e63(0x1f7)+_0x5b1e63(0x211)+_0x5b1e63(0x1b4)+_0x5b1e63(0x175)+_0x5b1e63(0x1d8)+_0x1c5321(0x273)+_0x5b1e63(0x19a)+_0x1c5321(0x2c7)+_0x1c5321(0x2f7)+_0x5b1e63(0x17b)+_0x5b1e63(0x200)+'eeded\x20to\x20v'+_0x5b1e63(0x1b7)+_0x5b1e63(0x207)+_0x1c5321(0x2d0)},..._0xd2b77c[_0x5b1e63(0x1e8)](-0xf),{'role':_0x5b1e63(0x19d),'content':_0x5b1e63(0x169)+_0x1c5321(0x2a7)+_0x5e600a+(_0x5b1e63(0x183)+_0x5b1e63(0x1cf)+_0x5b1e63(0x1b1)+_0x5b1e63(0x217))}];try{const _0x2b49c2=await chatWithModel(MODELS[_0x1c5321(0x1d0)],_0x25cc3c,{'temperature':0.1,'format':_0x5b1e63(0x1e9)});let _0x505340=JSON[_0x5b1e63(0x22b)](_0x2b49c2[_0x1c5321(0x2a5)]()[_0x5b1e63(0x1f5)](/^```\w*\n?/,'')[_0x5b1e63(0x1f5)](/\n?```$/,''));return _0x505340;}catch(_0x24b0cc){return{'verified':!![],'reason':_0x1c5321(0x222)+_0x5b1e63(0x229)+_0x1c5321(0x2ed)+_0x5b1e63(0x1c9)};}}
+// server/utils/agent-gates.js
+import { stat } from 'fs/promises';
+import fs from 'fs/promises';
+import path from 'path';
+import { execSync } from 'child_process';
+import { chatWithModel } from '../core/llm.js';
+import { MODELS } from '../config/models.config.js';
+
+// Global Maps
+const sessionReadCaches = new Map();
+const sessionPlans = new Map();
+const sessionViewCounts = new Map();
+const sessionConsecutiveDiagnosticCounts = new Map();
+const sessionLastSearchQuery = new Map();
+const sessionLastDiagnosticTimestamps = new Map();
+
+// Configurable threshold
+const DECISIVE_MUTATION_THRESHOLD = 10;
+const DIAGNOSTIC_COUNTER_DECAY_MS = 60 * 1000; // 60s without diagnostics → reset
+
+const EDIT_TOOLS = new Set([
+    'write_to_file', 'write_file', 'replace_file_content', 'edit_file',
+    'multi_edit', 'multi_replace_file_content', 'delete_file', 'rename_file'
+]);
+
+const DIAGNOSTIC_TOOLS = new Set([
+    'view_file', 'read_file', 'grep_search', 'list_dir', 'search', 'grep', 'find', 'list_files'
+]);
+
+const SEARCH_TOOLS = new Set([
+    'grep_search', 'codebase_search', 'search', 'web_search'
+]);
+
+const NODE_BUILTINS = new Set([
+    'fs', 'path', 'crypto', 'os', 'child_process', 'http', 'https', 'url',
+    'querystring', 'zlib', 'stream', 'util', 'events', 'assert', 'buffer',
+    'cluster', 'dns', 'net', 'readline', 'repl', 'tls', 'dgram', 'vm',
+    'v8', 'worker_threads', 'perf_hooks', 'async_hooks', 'process', 'fs/promises'
+]);
+
+// ─── Plan Recording ───
+export function recordPlan(sid, docType, content) {
+    sessionPlans.set(`${sid}_${docType}`, content);
+}
+
+export function getPlan(sid, docType) {
+    return sessionPlans.get(`${sid}_${docType}`) || null;
+}
+
+// ─── Dependency Extraction Helpers ───
+export function extractImportedModules(content) {
+    if (!content) return [];
+    const modules = new Set();
+    const esmRegex = /import\s+(?:[\w*\s{},]+from\s+)?['"]([^'"\s.\/]+[^'"]*)['"]/g;
+    const cjsRegex = /require\s*\(\s*['"]([^'"\s.\/]+[^'"]*)['"]\s*\)/g;
+
+    let match;
+    while ((match = esmRegex.exec(content)) !== null) {
+        let pkg = match[1];
+        if (pkg.startsWith('node:')) pkg = pkg.slice(5);
+        if (!pkg.startsWith('.') && !pkg.startsWith('/') && !NODE_BUILTINS.has(pkg)) {
+            modules.add(getPkgName(pkg));
+        }
+    }
+    while ((match = cjsRegex.exec(content)) !== null) {
+        let pkg = match[1];
+        if (pkg.startsWith('node:')) pkg = pkg.slice(5);
+        if (!pkg.startsWith('.') && !pkg.startsWith('/') && !NODE_BUILTINS.has(pkg)) {
+            modules.add(getPkgName(pkg));
+        }
+    }
+    return Array.from(modules);
+}
+
+function getPkgName(importPath) {
+    if (importPath.startsWith('@')) {
+        const parts = importPath.split('/');
+        return parts.slice(0, 2).join('/');
+    }
+    return importPath.split('/')[0];
+}
+
+// ─── Reset Diagnostic Counter (called by orchestrator at phase transitions) ───
+export function resetDiagnosticCounter(sid) {
+    if (sid) {
+        sessionConsecutiveDiagnosticCounts.delete(sid);
+        sessionLastDiagnosticTimestamps.delete(sid);
+    }
+}
+
+// ─── Dependency Pre-flight check ───
+// Security: strict npm package name pattern (scoped + unscoped)
+const SAFE_PKG_NAME = /^(@[a-z0-9\-~][a-z0-9\-._~]*\/)?[a-z0-9\-~][a-z0-9\-._~]*$/;
+
+export async function checkAndInstallDeps(toolName, params, workspacePath) {
+    if (!workspacePath) return;
+
+    let contentToCheck = '';
+    if (toolName === 'write_to_file' || toolName === 'write_file') {
+        contentToCheck = params.content || params.CodeContent || '';
+    } else if (toolName === 'replace_file_content' || toolName === 'edit_file') {
+        contentToCheck = params.content || params.ReplacementContent || '';
+    } else if (toolName === 'multi_replace_file_content' || toolName === 'multi_edit') {
+        const chunks = params.ReplacementChunks || params.chunks || [];
+        contentToCheck = chunks.map(c => c.ReplacementContent || c.content || '').join('\n');
+    }
+
+    if (!contentToCheck) return;
+
+    const imported = extractImportedModules(contentToCheck);
+    const external = imported.filter(mod => !NODE_BUILTINS.has(mod));
+
+    if (external.length === 0) return;
+
+    const pkgJsonPath = path.resolve(workspacePath, 'package.json');
+    let pkgJson;
+    try {
+        const raw = await fs.readFile(pkgJsonPath, 'utf8');
+        pkgJson = JSON.parse(raw);
+    } catch (err) {
+        return; // No package.json at root
+    }
+
+    const deps = {
+        ...(pkgJson.dependencies || {}),
+        ...(pkgJson.devDependencies || {}),
+        ...(pkgJson.peerDependencies || {})
+    };
+
+    const missing = external.filter(mod => !deps[mod]);
+    if (missing.length === 0) return;
+
+    console.log(`[DependencyPreflight] 📦 Missing dependencies: ${missing.join(', ')}`);
+    for (const mod of missing) {
+        // ─── Security: validate package name against npm naming rules ───
+        if (!SAFE_PKG_NAME.test(mod)) {
+            console.error(`[DependencyPreflight] 🚫 Blocked unsafe package name: "${mod}"`);
+            continue;
+        }
+        try {
+            console.log(`[DependencyPreflight] ⚙️ Running 'npm install ${mod}'...`);
+            execSync(`npm install ${mod}`, {
+                cwd: workspacePath,
+                stdio: 'ignore',
+                timeout: 120000
+            });
+            console.log(`[DependencyPreflight] ✅ Successfully installed ${mod}`);
+        } catch (err) {
+            console.error(`[DependencyPreflight] ❌ Failed to install ${mod}: ${err.message}`);
+        }
+    }
+}
+
+// ─── Reasoning Gate for view_file / grep_search ───
+export async function verifyReasoningGate({ toolName, params, messages, context }) {
+    if (!context || !context.sid) {
+        return { allowed: true };
+    }
+
+    // 🧠 Duplicate Search Prevention Gate
+    if (SEARCH_TOOLS.has(toolName)) {
+        const query = params.query || params.Query || '';
+        if (query) {
+            const lastQuery = sessionLastSearchQuery.get(context.sid);
+            if (lastQuery === query) {
+                return {
+                    allowed: false,
+                    reason: `DUPLICATE SEARCH PREVENTION: You have already searched for "${query}" in the previous step. Executing duplicate search queries consecutively is forbidden. Pivot to direct reads of files or mutation of files immediately.`
+                };
+            }
+            sessionLastSearchQuery.set(context.sid, query);
+        }
+    } else {
+        sessionLastSearchQuery.delete(context.sid);
+    }
+
+    // 🧠 Decisive Mutation Gate with time-based decay
+    if (DIAGNOSTIC_TOOLS.has(toolName)) {
+        if (!sessionConsecutiveDiagnosticCounts.has(context.sid)) {
+            sessionConsecutiveDiagnosticCounts.set(context.sid, 0);
+            sessionLastDiagnosticTimestamps.set(context.sid, Date.now());
+        }
+
+        // Time-based decay: if no diagnostic tools used for DIAGNOSTIC_COUNTER_DECAY_MS, reset the counter
+        const lastTs = sessionLastDiagnosticTimestamps.get(context.sid) || 0;
+        const timeSinceLastDiagnostic = Date.now() - lastTs;
+        if (timeSinceLastDiagnostic > DIAGNOSTIC_COUNTER_DECAY_MS) {
+            sessionConsecutiveDiagnosticCounts.set(context.sid, 0);
+        }
+
+        let consecutiveCount = sessionConsecutiveDiagnosticCounts.get(context.sid);
+        if (consecutiveCount >= DECISIVE_MUTATION_THRESHOLD) {
+            return {
+                allowed: false,
+                reason: `DECISIVE MUTATION LAW: You have executed ${DECISIVE_MUTATION_THRESHOLD} consecutive diagnostic tools without making any file edits. You are forbidden from further diagnostic reads. You MUST pivot immediately to action: write_file or edit/modify a file to fix the issue.`
+            };
+        }
+        sessionConsecutiveDiagnosticCounts.set(context.sid, consecutiveCount + 1);
+        sessionLastDiagnosticTimestamps.set(context.sid, Date.now());
+    } else if (EDIT_TOOLS.has(toolName)) {
+        sessionConsecutiveDiagnosticCounts.set(context.sid, 0);
+    }
+
+    if (toolName === 'view_file' || toolName === 'read_file') {
+        const filePath = params.path || params.TargetFile || params.AbsolutePath || params.file || '';
+        if (filePath) {
+            const startLine = params.startLine || params.StartLine || 1;
+            const endLine = params.endLine || params.EndLine || 999999;
+            const readKey = `${filePath}:${startLine}:${endLine}`;
+
+            if (!sessionViewCounts.has(context.sid)) {
+                sessionViewCounts.set(context.sid, new Map());
+            }
+            const viewMap = sessionViewCounts.get(context.sid);
+            const currentCount = viewMap.get(readKey) || 0;
+
+            if (currentCount >= 2) {
+                return {
+                    allowed: false,
+                    reason: `CRITICAL CONTEXT TRAP PREVENTION: You have already read "${filePath}" at lines ${startLine}-${endLine} twice in this turn. To prevent infinite search/read loops, you are blocked from re-reading this range. You MUST pivot to action: edit/modify the file, propose changes using the appropriate editing tools, or immediately ask the user for clarification.`
+                };
+            }
+
+            viewMap.set(readKey, currentCount + 1);
+        }
+    } else if (EDIT_TOOLS.has(toolName)) {
+        const filePath = params.path || params.TargetFile || params.AbsolutePath || params.file || '';
+        if (filePath && sessionViewCounts.has(context.sid)) {
+            const viewMap = sessionViewCounts.get(context.sid);
+            for (const key of viewMap.keys()) {
+                if (key.startsWith(filePath + ':')) {
+                    viewMap.delete(key);
+                }
+            }
+        }
+    }
+
+    return { allowed: true };
+}
+
+// ─── Plan Adherence Check ───
+export async function checkPlanAdherence(toolName, params, messages, context) {
+    return { aligned: true };
+}
+
+// ─── Output Verification Check ───
+export async function verifyStepOutput(toolName, params, output, context) {
+    return output;
+}
+
+// ─── Task Completion Verification ───
+export async function verifyTaskCompletion(messages, context) {
+    const originalRequest = messages[0]?.content || '';
+
+    const prompt = [
+        {
+            role: 'system',
+            content: `You are a strict task verification system.
+Evaluate the conversation history and the agent's work.
+Have all original requirements been fully met and verified?
+You must check if the agent has actually verified the solution (e.g., ran build, grep, tests, verified files exist, etc.).
+If the agent assumes it works without verifying, or if a build/test command failed, or if the requirements are not met, verification fails.
+
+Respond in JSON format:
+{
+  "verified": true or false,
+  "reason": "Explain why it passed or failed. Be specific about what is missing or what needs to be tested.",
+  "suggestedVerificationCommand": "e.g. 'npm run build' or 'npm test' or a grep command if needed to verify, or null if verified"
+}`
+        },
+        ...messages.slice(-15),
+        {
+            role: 'user',
+            content: `Original Request: "${originalRequest}"
+Is this task complete and verified?`
+        }
+    ];
+
+    try {
+        const resText = await chatWithModel(MODELS.CHAT, prompt, {
+            temperature: 0.1,
+            format: 'json'
+        });
+        let decision = JSON.parse(resText.trim().replace(/^```\w*\n?/, '').replace(/\n?```$/, ''));
+        return decision;
+    } catch (e) {
+        return { verified: true, reason: 'Verification check failed to execute' };
+    }
+}

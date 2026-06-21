@@ -1,1 +1,1232 @@
-const _0x2a9aa0=_0x3285;(function(_0x33f734,_0x1d1221){const _0x44c3a1=_0x3285,_0x44c8aa=_0x33f734();while(!![]){try{const _0x19ed60=-parseInt(_0x44c3a1(0x1d4))/0x1*(-parseInt(_0x44c3a1(0xe3))/0x2)+parseInt(_0x44c3a1(0x119))/0x3+-parseInt(_0x44c3a1(0x1ae))/0x4*(-parseInt(_0x44c3a1(0x195))/0x5)+-parseInt(_0x44c3a1(0x160))/0x6*(parseInt(_0x44c3a1(0x176))/0x7)+-parseInt(_0x44c3a1(0x1c5))/0x8*(parseInt(_0x44c3a1(0xc2))/0x9)+-parseInt(_0x44c3a1(0xa3))/0xa*(-parseInt(_0x44c3a1(0x174))/0xb)+-parseInt(_0x44c3a1(0x1b4))/0xc;if(_0x19ed60===_0x1d1221)break;else _0x44c8aa['push'](_0x44c8aa['shift']());}catch(_0x529d0b){_0x44c8aa['push'](_0x44c8aa['shift']());}}}(_0x255b,0xd5e36));import{log}from'../utils/logging.js';import{MODELS,USE_OPENAI_COMPATIBLE,OPENAI_BASE_URL,OPENAI_MODEL_ID,rotateAPIKey,rotateOpenRouterKey,rotateModel,resolveProvider,CUSTOM_PROVIDERS,state}from'../config/models.config.js';import{AGENT_DEFINITIONS}from'../agents/AgentRegistry.js';import{smartSearch,isWebSearchConfigured,webFetch,webSearch}from'./webSearch.js';import{buildModularSystemPrompt}from'../prompts/index.js';import{compressForLLM}from'./context-compressor.js';import _0x33164a from'../systems/time_awareness.js';const AGENTS=AGENT_DEFINITIONS,MAX_RETRY_ATTEMPTS=0x5,STREAM_TIMEOUT_MS=0xf*0x3c*0x3e8,REQUEST_TIMEOUT_MS=0x927c0,CACHE_TTL_MS=0x5*0x3c*0x3e8,CIRCUIT_BREAKER_THRESHOLD=0x3,CIRCUIT_BREAKER_RESET_MS=0xea60;export class LLMError extends Error{constructor(_0x2a9e63,_0xa332eb,_0x24dbeb=![]){const _0x3a664a=_0x3285;super(_0x2a9e63),this['name']=_0x3a664a(0x9f),this[_0x3a664a(0xc5)]=_0xa332eb,this[_0x3a664a(0x157)]=_0x24dbeb,this['timestamp']=Date[_0x3a664a(0xdb)]();}}export class RateLimitError extends LLMError{constructor(_0x5f304f){const _0x4c1cd3=_0x3285;super(_0x4c1cd3(0x1ef)+_0x4c1cd3(0x109)+_0x4c1cd3(0x147)+'..'+_0x5f304f+']',_0x4c1cd3(0x131),!![]),this[_0x4c1cd3(0x1b0)]='RateLimitE'+_0x4c1cd3(0x173);}}export class QuotaExhaustedError extends LLMError{constructor(){const _0x5190c5=_0x3285;super(_0x5190c5(0x1b6)+'ys\x20exhaust'+'ed',_0x5190c5(0xb0)+_0x5190c5(0x1d2),![]),this['name']=_0x5190c5(0x1c1)+_0x5190c5(0x152);}}export class ModelUnavailableError extends LLMError{constructor(_0x41a405){const _0x4b2b16=_0x3285;super(_0x4b2b16(0x13a)+'ailable:\x20'+_0x41a405,_0x4b2b16(0x185)+'AILABLE',!![]),this[_0x4b2b16(0x1b0)]='ModelUnava'+_0x4b2b16(0xcd)+'r';}}class CircuitBreaker{constructor(){const _0x98a8cb=_0x3285;this[_0x98a8cb(0xd1)]=new Map();}[_0x2a9aa0(0x1b8)+'t'](_0x215982){const _0xe3b0d7=_0x2a9aa0;return!this['_circuits'][_0xe3b0d7(0xa5)](_0x215982)&&this[_0xe3b0d7(0xd1)][_0xe3b0d7(0xc9)](_0x215982,{'failures':0x0,'openedAt':null,'state':'closed'}),this[_0xe3b0d7(0xd1)]['get'](_0x215982);}[_0x2a9aa0(0x186)](_0x501711){const _0x1b50bf=_0x2a9aa0,_0x3624ac=this[_0x1b50bf(0x1b8)+'t'](_0x501711);if(_0x3624ac[_0x1b50bf(0x13e)]===_0x1b50bf(0x1c2)){if(Date[_0x1b50bf(0xdb)]()-_0x3624ac['openedAt']>CIRCUIT_BREAKER_RESET_MS)return _0x3624ac['state']=_0x1b50bf(0x121),log(_0x1b50bf(0x1c8)+_0x1b50bf(0x92)+'alf-open:\x20'+_0x501711),![];return!![];}return![];}[_0x2a9aa0(0x1b9)+'ess'](_0x2fbc27){const _0x189a62=_0x2a9aa0,_0x2ad339=this[_0x189a62(0x1b8)+'t'](_0x2fbc27);_0x2ad339[_0x189a62(0x13c)]=0x0,_0x2ad339[_0x189a62(0x13e)]='closed';}['recordFail'+_0x2a9aa0(0x1ac)](_0x195607){const _0x74b593=_0x2a9aa0,_0x3f480b=this[_0x74b593(0x1b8)+'t'](_0x195607);_0x3f480b[_0x74b593(0x13c)]++,_0x3f480b[_0x74b593(0x13c)]>=CIRCUIT_BREAKER_THRESHOLD&&(_0x3f480b[_0x74b593(0x13e)]=_0x74b593(0x1c2),_0x3f480b[_0x74b593(0x19e)]=Date[_0x74b593(0xdb)](),log('[CircuitBr'+_0x74b593(0x12b)+_0x74b593(0x18c)+'N\x20for:\x20'+_0x195607+'\x20('+_0x3f480b[_0x74b593(0x13c)]+_0x74b593(0x198)));}[_0x2a9aa0(0x1e3)](){const _0x4d1db3={};for(const [_0x4e23c6,_0x1a21a2]of this['_circuits']){_0x4d1db3[_0x4e23c6]={..._0x1a21a2};}return _0x4d1db3;}}export const circuitBreaker=new CircuitBreaker();class ResponseCache{constructor(){const _0x1036b3=_0x2a9aa0;this[_0x1036b3(0x15f)]=new Map(),this[_0x1036b3(0x1da)]=0x0,this['_misses']=0x0;}[_0x2a9aa0(0x122)](_0x4de26f,_0x12a6d6){const _0x74b55a=_0x2a9aa0,_0x481e7e=JSON[_0x74b55a(0x188)]({'messages':_0x4de26f,'options':_0x12a6d6});let _0xa3bf79=0x0;for(let _0x3aa6b1=0x0;_0x3aa6b1<_0x481e7e[_0x74b55a(0x117)];_0x3aa6b1++){_0xa3bf79=Math[_0x74b55a(0x9c)](0x1f,_0xa3bf79)+_0x481e7e[_0x74b55a(0x87)](_0x3aa6b1)|0x0;}return _0xa3bf79['toString'](0x24);}[_0x2a9aa0(0xc8)](_0x43082d,_0x4bb616){const _0x4ea0d6=_0x2a9aa0,_0x3c6793=this[_0x4ea0d6(0x122)](_0x43082d,_0x4bb616),_0x444dfb=this[_0x4ea0d6(0x15f)][_0x4ea0d6(0xc8)](_0x3c6793);if(!_0x444dfb)return this[_0x4ea0d6(0x1a5)]++,null;if(Date[_0x4ea0d6(0xdb)]()>_0x444dfb[_0x4ea0d6(0x1f0)])return this[_0x4ea0d6(0x15f)][_0x4ea0d6(0x13f)](_0x3c6793),this[_0x4ea0d6(0x1a5)]++,null;return this[_0x4ea0d6(0x1da)]++,log(_0x4ea0d6(0x105)+'HIT\x20(ratio'+':\x20'+(this[_0x4ea0d6(0x1da)]/(this[_0x4ea0d6(0x1da)]+this['_misses'])*0x64)[_0x4ea0d6(0x167)](0x1)+'%)'),_0x444dfb[_0x4ea0d6(0xf7)];}['set'](_0x17f390,_0x1467e7,_0xf641,_0x53feb9=CACHE_TTL_MS){const _0x5b40a9=_0x2a9aa0;if(_0xf641?.[_0x5b40a9(0x117)]>0x2710||_0x1467e7?.[_0x5b40a9(0x103)])return;const _0x539309=this[_0x5b40a9(0x122)](_0x17f390,_0x1467e7);this[_0x5b40a9(0x15f)][_0x5b40a9(0xc9)](_0x539309,{'value':_0xf641,'expiresAt':Date[_0x5b40a9(0xdb)]()+_0x53feb9});}[_0x2a9aa0(0x194)](){const _0x2d8e5e=_0x2a9aa0;this['_store'][_0x2d8e5e(0xfb)](),log('[Cache]\x20🗑️\x20'+_0x2d8e5e(0x17c)+_0x2d8e5e(0x124));}get['stats'](){const _0x3ba32b=_0x2a9aa0;return{'size':this[_0x3ba32b(0x15f)][_0x3ba32b(0x187)],'hits':this['_hits'],'misses':this[_0x3ba32b(0x1a5)],'hitRate':this[_0x3ba32b(0x1da)]+this['_misses']>0x0?(this[_0x3ba32b(0x1da)]/(this[_0x3ba32b(0x1da)]+this['_misses'])*0x64)['toFixed'](0x1)+'%':'0%'};}}export const responseCache=new ResponseCache();class HealthMonitor{constructor(){const _0x40921c=_0x2a9aa0;this[_0x40921c(0xad)]=new Map();}[_0x2a9aa0(0xfe)](_0x24f045){const _0x196655=_0x2a9aa0;return!this[_0x196655(0xad)][_0x196655(0xa5)](_0x24f045)&&this[_0x196655(0xad)][_0x196655(0xc9)](_0x24f045,{'requests':0x0,'successes':0x0,'failures':0x0,'totalLatency':0x0,'avgLatency':0x0,'lastUsed':null}),this[_0x196655(0xad)][_0x196655(0xc8)](_0x24f045);}['record'](_0x5773c9,{success:_0x4061c7,latencyMs:_0x494d1b}){const _0x2cc7ff=_0x2a9aa0,_0xca27b0=this[_0x2cc7ff(0xfe)](_0x5773c9);_0xca27b0[_0x2cc7ff(0x1b7)]++,_0xca27b0['lastUsed']=Date['now'](),_0x4061c7?(_0xca27b0['successes']++,_0xca27b0[_0x2cc7ff(0x183)+'cy']+=_0x494d1b,_0xca27b0[_0x2cc7ff(0x10d)]=Math['round'](_0xca27b0[_0x2cc7ff(0x183)+'cy']/_0xca27b0[_0x2cc7ff(0x1ce)])):_0xca27b0[_0x2cc7ff(0x13c)]++;}[_0x2a9aa0(0x112)](){const _0x3a365a=_0x2a9aa0,_0x383c35={};for(const [_0x466e15,_0x3dd8b2]of this[_0x3a365a(0xad)]){_0x383c35[_0x466e15]={..._0x3dd8b2,'successRate':_0x3dd8b2['requests']>0x0?(_0x3dd8b2[_0x3a365a(0x1ce)]/_0x3dd8b2[_0x3a365a(0x1b7)]*0x64)[_0x3a365a(0x167)](0x1)+'%':'N/A'};}return _0x383c35;}}export const healthMonitor=new HealthMonitor();const TOOL_CAPABLE_MODELS=new Set([_0x2a9aa0(0x1e4),_0x2a9aa0(0x98),_0x2a9aa0(0x196),_0x2a9aa0(0x1a8),_0x2a9aa0(0xe2),'llama3.2','llama3.3','mistral','mistral-ne'+'mo','mistral-sm'+_0x2a9aa0(0x1f1),_0x2a9aa0(0xe7)+'3','deepseek-r'+'1',_0x2a9aa0(0x1bb),_0x2a9aa0(0x12e),_0x2a9aa0(0x1af)+'on',_0x2a9aa0(0x1f2),_0x2a9aa0(0xab),_0x2a9aa0(0x1e8),_0x2a9aa0(0x169)]);export function isToolCapable(_0x328f05){const _0x12ad97=_0x2a9aa0;if(!_0x328f05)return![];const _0x4a0840=_0x328f05[_0x12ad97(0x129)+'e']();return[...TOOL_CAPABLE_MODELS][_0x12ad97(0x148)](_0x5d25c0=>_0x4a0840[_0x12ad97(0x1a1)](_0x5d25c0));}export function isGeminiModel(_0x10836a){const _0xcc2fbe=_0x2a9aa0;if(!_0x10836a)return![];const _0x39e846=_0x10836a[_0xcc2fbe(0x129)+'e']();return _0x39e846[_0xcc2fbe(0x1a1)](_0xcc2fbe(0x159))||_0x39e846[_0xcc2fbe(0x132)](_0xcc2fbe(0x1f2));}export function mapMessagesForOpenAI(_0x7a0fd5){const _0x563a58=_0x2a9aa0;return(_0x7a0fd5||[])[_0x563a58(0x158)](_0x318f8c=>{const _0x346598=_0x563a58;if(_0x318f8c[_0x346598(0x12d)]===_0x346598(0xe5))return{'role':_0x346598(0xe5),'tool_call_id':_0x318f8c[_0x346598(0xdd)+'id'],'content':typeof _0x318f8c[_0x346598(0xf5)]===_0x346598(0x180)?_0x318f8c[_0x346598(0xf5)]:JSON['stringify'](_0x318f8c['content']??'')};if(_0x318f8c[_0x346598(0x16b)]?.[_0x346598(0x117)])return{'role':_0x346598(0x155),'content':_0x318f8c[_0x346598(0xf5)]??null,'tool_calls':_0x318f8c[_0x346598(0x16b)]};let _0x52f23a=_0x318f8c[_0x346598(0xf5)]??'';return _0x318f8c[_0x346598(0xc3)]&&_0x318f8c[_0x346598(0xc3)]['length']>0x0&&(_0x52f23a=[{'type':_0x346598(0x1f6),'text':_0x318f8c[_0x346598(0xf5)]??''},..._0x318f8c[_0x346598(0xc3)]['map'](_0x2dc624=>{const _0x56c808=_0x346598,_0x2493db=_0x2dc624[_0x56c808(0x132)](_0x56c808(0x143))?_0x2dc624:_0x56c808(0x1cf)+_0x56c808(0x108)+'64,'+_0x2dc624;return{'type':_0x56c808(0x17e),'image_url':{'url':_0x2493db}};})]),{'role':_0x318f8c[_0x346598(0x12d)],'content':_0x52f23a};});}async function withRetry(_0x3eeece,_0x5bf5d8=MAX_RETRY_ATTEMPTS,_0x30a756=''){const _0x102f10=_0x2a9aa0;let _0x49e3d7;for(let _0x5b1283=0x1;_0x5b1283<=_0x5bf5d8;_0x5b1283++){try{return await _0x3eeece(_0x5b1283);}catch(_0x53464d){_0x49e3d7=_0x53464d;if(_0x53464d instanceof LLMError&&!_0x53464d[_0x102f10(0x157)])throw _0x53464d;const _0x1566a1=_0x5b1283===_0x5bf5d8;if(_0x1566a1)break;let _0x2a03d1;if(_0x53464d instanceof RateLimitError)_0x2a03d1=0xc8+Math['random']()*0x64,log(_0x102f10(0x14f)+_0x30a756+(_0x102f10(0x1ea)+_0x102f10(0x14b)+_0x102f10(0x99)+'t\x20')+_0x5b1283+'/'+_0x5bf5d8+(_0x102f10(0x89)+_0x102f10(0x8c))+Math['round'](_0x2a03d1)+_0x102f10(0x17d));else{const _0x2eeffd=Math[_0x102f10(0x12a)](0x3e8*Math[_0x102f10(0x1f7)](0x2,_0x5b1283-0x1),0x3e80),_0x2a4c73=Math['random']()*0x1f4;_0x2a03d1=Math[_0x102f10(0x178)](_0x2eeffd+_0x2a4c73),log(_0x102f10(0x9d)+_0x30a756+'\x20attempt\x20'+_0x5b1283+'/'+_0x5bf5d8+(_0x102f10(0x11c)+_0x102f10(0x123)+'\x20')+_0x2a03d1+'ms…');}await new Promise(_0x4520b0=>setTimeout(_0x4520b0,_0x2a03d1));}}throw _0x49e3d7;}async function keyAwareFetch(_0x2c2555,_0x47be3e,_0x16b4a6){const _0x278191=_0x2a9aa0,_0x214db3=_0x47be3e?.['headers']?.[_0x278191(0x1ca)+_0x278191(0x1ad)]||'',_0x263e86=state[_0x278191(0x16d)+_0x278191(0xbc)]&&(_0x214db3[_0x278191(0x1a1)](state[_0x278191(0x16d)+_0x278191(0xbc)])||_0x47be3e?.[_0x278191(0xca)]?.[_0x278191(0xa6)+_0x278191(0x107)]===state[_0x278191(0x16d)+'_KEY']),_0x1b5b47=_0x2c2555[_0x278191(0x1a1)](_0x278191(0x1a4)+_0x278191(0x1e5)),_0x513182=_0x263e86?state['OPENAI_API'+_0x278191(0xbc)]?.[_0x278191(0x1d7)](-0x6)??'N/A':_0x1b5b47?_0x278191(0x111):'Custom',_0x230026=_0x263e86?_0x278191(0x11e)+_0x513182:_0x1b5b47?'openrouter':_0x278191(0x15d)+_0x278191(0x168);if(_0x263e86&&circuitBreaker[_0x278191(0x186)](_0x230026)){log(_0x278191(0x1c8)+_0x278191(0x128)+_0x278191(0x1c3)+'en\x20circuit'+'\x20for\x20key:\x20'+_0x278191(0x88)+_0x513182);const _0xa8765=rotateAPIKey('circuit_br'+'eaker');if(!_0xa8765)throw new QuotaExhaustedError();_0x47be3e?.[_0x278191(0xca)]?.['Authorizat'+_0x278191(0x1ad)]&&(_0x47be3e[_0x278191(0xca)]['Authorizat'+_0x278191(0x1ad)]=_0x278191(0x134)+state[_0x278191(0x16d)+_0x278191(0xbc)]),_0x47be3e?.['headers']?.[_0x278191(0xa6)+_0x278191(0x107)]&&(_0x47be3e['headers'][_0x278191(0xa6)+'-key']=state[_0x278191(0x16d)+_0x278191(0xbc)]);}if(_0x1b5b47&&circuitBreaker[_0x278191(0x186)](_0x230026)){log(_0x278191(0x1c8)+'eaker]\x20⛔\x20O'+_0x278191(0x17f)+_0x278191(0xac)+'en\x20—\x20rotat'+_0x278191(0xf8));const _0x3ce415=rotateOpenRouterKey(_0x278191(0x130)+'eaker');if(!_0x3ce415)throw new QuotaExhaustedError();_0x47be3e?.[_0x278191(0xca)]?.['Authorizat'+_0x278191(0x1ad)]&&(_0x47be3e[_0x278191(0xca)]['Authorizat'+'ion']=_0x278191(0x134)+CUSTOM_PROVIDERS[_0x278191(0x1a4)][_0x278191(0x1a6)]);}const _0x56caa7=new AbortController(),_0x33fe73=setTimeout(()=>_0x56caa7[_0x278191(0x190)](),REQUEST_TIMEOUT_MS);let _0x492bc9;try{_0x492bc9=await fetch(_0x2c2555,{..._0x47be3e,'signal':_0x56caa7[_0x278191(0xf6)]});}catch(_0x558c73){if(_0x558c73['name']===_0x278191(0x104)){log(_0x278191(0x8e)+_0x278191(0x1d9)+_0x278191(0xc6)+_0x16b4a6+(_0x278191(0x110)+_0x278191(0x18e)));throw new LLMError(_0x278191(0x125)+_0x278191(0xa4)+_0x278191(0x133),'TIMEOUT',!![]);}if(_0x263e86){circuitBreaker[_0x278191(0x1df)+_0x278191(0x1ac)](_0x230026),log(_0x278191(0x1d8)+_0x278191(0x137)+_0x278191(0x163)+'\x20'+_0x16b4a6+'):\x20'+_0x558c73['message']);const _0xa66190=rotateAPIKey(_0x278191(0x156)+'ror');if(!_0xa66190)throw new LLMError(_0x558c73[_0x278191(0x1cd)],_0x278191(0x9e)+_0x278191(0x18b),![]);}if(_0x1b5b47){circuitBreaker['recordFail'+_0x278191(0x1ac)](_0x230026),log('[LLM]\x20⚠️\x20Op'+_0x278191(0xcf)+_0x278191(0x17b)+_0x278191(0xa7)+'t\x20'+_0x16b4a6+_0x278191(0x1e1)+_0x558c73[_0x278191(0x1cd)]);const _0x102ca3=rotateOpenRouterKey(_0x278191(0x156)+_0x278191(0x1e9));_0x102ca3&&_0x47be3e?.[_0x278191(0xca)]?.[_0x278191(0x1ca)+_0x278191(0x1ad)]&&(_0x47be3e[_0x278191(0xca)][_0x278191(0x1ca)+'ion']=_0x278191(0x134)+CUSTOM_PROVIDERS[_0x278191(0x1a4)][_0x278191(0x1a6)]);}throw new LLMError(_0x558c73['message'],'NETWORK_ER'+'ROR',!![]);}finally{clearTimeout(_0x33fe73);}if(_0x492bc9[_0x278191(0x93)]===0x1ad||_0x492bc9['status']===0x193){if(_0x263e86){const _0x12591a=await _0x492bc9[_0x278191(0x1f6)](),_0x4dff39=_0x12591a[_0x278191(0x129)+'e'](),_0x9a41d2=_0x4dff39['includes'](_0x278191(0x17a))||_0x4dff39[_0x278191(0x1a1)]('quota')&&!_0x4dff39[_0x278191(0x1a1)]('minute'),_0x4977b6=_0x9a41d2?'quota_exce'+'eded':_0x278191(0xdf)+'ed';log(_0x278191(0x8a)+'r]\x20⚠️\x20Key\x20['+_0x278191(0x88)+_0x513182+(_0x278191(0x1ec)+_0x278191(0x1c9)+_0x278191(0x90))+_0x4977b6+(_0x278191(0x1e6)+'ng'));const _0x5d1252=rotateAPIKey(_0x4977b6);if(!_0x5d1252)throw new QuotaExhaustedError();throw new RateLimitError(_0x513182);}else{if(_0x1b5b47){const _0x4f7bbc=await _0x492bc9[_0x278191(0x1f6)](),_0x5f19a6=_0x4f7bbc[_0x278191(0x129)+'e'](),_0x2cd178=_0x5f19a6['includes'](_0x278191(0x17a))||_0x5f19a6[_0x278191(0x1a1)](_0x278191(0x118))&&!_0x5f19a6['includes'](_0x278191(0x164))||_0x5f19a6[_0x278191(0x1a1)]('credit'),_0x3c1735=_0x2cd178?_0x278191(0xf2)+_0x278191(0xec):_0x278191(0xdf)+'ed';log('[OpenRoute'+_0x278191(0x177)+'ate-limite'+_0x278191(0x11d)+_0x3c1735+(_0x278191(0x1e6)+'ng')),circuitBreaker[_0x278191(0x1df)+_0x278191(0x1ac)](_0x230026);const _0x5d8a9f=rotateOpenRouterKey(_0x3c1735);_0x5d8a9f&&_0x47be3e?.[_0x278191(0xca)]?.[_0x278191(0x1ca)+_0x278191(0x1ad)]&&(_0x47be3e[_0x278191(0xca)][_0x278191(0x1ca)+_0x278191(0x1ad)]='Bearer\x20'+CUSTOM_PROVIDERS[_0x278191(0x1a4)]['apiKey']);if(!_0x5d8a9f)throw new QuotaExhaustedError();throw new RateLimitError(_0x278191(0x111));}else{const _0x3b09bf=await _0x492bc9[_0x278191(0x1f6)]();throw new LLMError('Custom\x20pro'+_0x278191(0x1d5)+_0x278191(0xed)+_0x278191(0x1aa)+_0x492bc9['status']+_0x278191(0x1e1)+_0x3b09bf,_0x278191(0x131),!![]);}}}if(_0x492bc9[_0x278191(0x93)]===0x1f6||_0x492bc9[_0x278191(0x93)]===0x1f7)throw new LLMError(_0x278191(0xc1)+_0x492bc9[_0x278191(0x93)],_0x278191(0x11f)+'OR',!![]);if(!_0x492bc9['ok']){const _0x276c63=await _0x492bc9['text'](),_0xb15b53=_0x276c63['includes'](_0x278191(0xf3))?_0x278191(0x1dc)+_0x278191(0x14e)+_0x278191(0x154)+_0x278191(0xce):_0x276c63;_0x263e86&&_0x492bc9['status']>=0x1f4&&circuitBreaker['recordFail'+'ure'](_0x230026);throw new LLMError('HTTP\x20'+_0x492bc9[_0x278191(0x93)]+':\x20'+_0xb15b53,_0x278191(0x16c),![]);}return _0x263e86&&circuitBreaker[_0x278191(0x1b9)+'ess'](_0x230026),_0x1b5b47&&circuitBreaker['recordSucc'+'ess'](_0x230026),_0x492bc9;}function _0x255b(){const _0x15bb5b=['Dg9gAxHLza','DMLKzxi','z2vTBwe0','zxH0CMfizwfKzq','Dg9VBf9JywXSCW','sfruuf9fuLjpuG','t1bftKfjx0fqsq','z29Vz2XLlwDLBq','Dg9vChbLCKnHCW','zMLUAxnOx3jLyq','ifn0CMvHBv0','D29YA3nWywnLua','CNjVCG','mtfTq3nvwfa','w0Xmtv0G8j+xNo+4JYbiAq','nZDsre5RuuC','CKTLExnDiokAOo+4JYbs','CM91BMq','CgfYDhm','zgfPBhK','zxr3B3jRigvYCG','q2fJAguGy2XLyq','BxpIGky','Aw1Hz2vFDxjS','CgvUuM91DgvYia','C3rYAw5N','zM9YBwf0DgvK','C2TPBgXZ','Dg90ywXmyxrLBG','C3nPB24','tu9eruXFvu5bvG','AxnpCgvU','C2L6zq','C3rYAw5NAwz5','CMvWBgfJzq','DgvTCgvYyxr1CG','uK9s','AxjJDwL0ie9qrq','z2vUzxjHDgvuAq','BMCU','yMfZzvvYBa','ywjVCNq','zcbtA2LSBhmGjG','zYbJyxbHyMLSAq','B25uAgLUA2LUzW','Aw52ywXPzgf0zq','mtm1vKTjqNvO','CxDLBJi','rLvoq1rjt05FqW','igzHAwX1CMvZkq','yM9KEq','AMvJDgLVBG','yxj0ignVBNrLEa','zxH0oIa','yxrO','B3bLBMvKqxq','zw50CMLLCW','DcbPBMPLy3rPBW','Aw5JBhvKzxm','BMD1ywDLlMDVBW','CMvXDwLYzwq','B3bLBNjVDxrLCG','x21PC3nLCW','yxbPs2v5','Aw50zw50','BgXHBweZ','Dgf0zv0','sfruuca','oMDLBMvYyxrLqW','DxjL','Aw9U','mte1ndG0B0P6Bevj','zMLYzwz1BMn0Aq','BMfTzq','w0Xmtv0G4PQG77IpifrV','BMvYyxrPDMvSyq','ue9tva','mtuYnJC0mZjYu3zAEKG','CgfYyw1LDgvYCW','qwXSiefqssbRzq','CMvXDwvZDhm','x2DLDenPCMn1Aq','CMvJB3jKu3vJyW','u2vSzwn0zwqGva','AgvYBwvZmW','C2vZC2LVBKLK','CgfYC2u','DgHPBMTPBMC','iL0k','C3bLy2LHBhrPzq','uxvVDgffEgHHDq','B3bLBG','A2LWCgLUzYbVCa','DgHVDwDODf9ZAq','odHgB3HRvLC','zxjYB3i','A25VD24GywDLBG','w0nPCMn1AxrcCG','AxrLzc9MB3jIAq','qxv0Ag9YAxPHDa','AM9PBG','ywDLBNrdDxn0BW','BwvZC2fNzq','C3vJy2vZC2vZ','zgf0ytPPBwfNzq','AxrLBxm','Dw5RBM93BL90BW','vvnuruq','ywn0Aw9UihnRAq','mZm1n1LnDur3uW','DMLKzxiGCMf0zq','C3nPz25Lzcb0Aa','C2XPy2u','w0Xmtv0G4PQG77Ipie5L','BwvVDxqGkgf0Da','x2HPDhm','rKfmtejbq0S','vw5LEhbLy3rLza','ChjVCgvYDgLLCW','z2v0uMvHzgvY','CMvJB3jKrMfPBa','z29Vz2XL','ktOG','zgvSDge','z2v0u3rHDhm','CxDLBJm','lMfP','ksdIHPiGCM90yxrP','ywXSigzYB20GrW','z2vTBweZ','CM9Y','ihn3AxrJAgvKia','Ahr0Chm6lY9Nzq','xsbYyxrLlwXPBq','zgvZy3jPChrPBW','ytOG','uMf0zsbSAw1PDa','zxHWAxjLC0f0','ywXS','z2vTBwe','w0Xmtv0G4PQG77IpieHP','yNvPBgrnzw1VCG','zMLUAxnOuMvHCW','Dgv4Da','Cg93','Bgv0Aw9UCW','DxnLCG','y2HHCKnVzgvbDa','lI4U','ks4GuMv0CNLPBG','w0TLEvjVDgf0BW','B2rLBhmV','zYbPBIa','ievoqujmruqGzG','w0Xmtv0G4O+X77IpifrP','Aw5P','zgrLBIaO','EunVBNrLEhq','zwfRzxjDipcFN6eGsa','C3rHDhvZ','Cg9W','zNvUy3rPB25dyq','ChjVDMLKzxi','ihWGtw9KzwW6ia','CxDLBJiUnq','zxKGkgf0DgvTCa','zw51Bq','BMvLzgvK','Aw11Ba','w1jLDhj5xsdIJ7mG','tKvuv09ss19fuG','teXnrxjYB3i','quXm','C3nHz2u','DgLLCY9ZA2LSBa','mty0ntKXmdb1vvzYshO','BwvKig91DcdIGjqG','AgfZ','Ec1NB29NlwfWAq','B3iGkgf0DgvTCa','l2nOyxqVy29TCa','iokgKIa','BgzVCM1LzcbMDq','z2vTBweY','y2LYy3vPDcbVCa','x21LDhjPy3m','y3rLzcaOAgfZuW','DcaI','uvvpvefFrvHiqq','tufmrK9stuvexW','qvbjx0vsuK9s','yxrbz2vUDcbMyq','BMn0Aw9UignHBa','y2fSBf8','DgvZDa','Dg9VBf9JAg9PyW','yxbWBgLJyxrPBW','w0Xmtv0G4PQG77IpifvU','cGRWN5snifTtzwfYyW','t3bLBIbgAwXLoG','x0Tfwq','yIbZzwfYy2GGzG','yxjNDw1LBNrZ','B250zxH0','C3rHDhm','u2vYDMvYia','mJm5nJyXBgzREuze','Aw1Hz2vZ','AwXLzcbMB3iGiG','y29Kzq','zw1WDca','BMf0DxjL','z2v0','C2v0','AgvHzgvYCW','C29U','BcbMAw5PC2GGCG','AwXHyMXLrxjYBW','C2vYDMvY','zw5sB3v0zxiGBG','CMvHBwLUzYb2Aq','x2nPCMn1AxrZ','yNvPBgrgBg93qW','DhLWzq','ig1LC3nHz2vZ','zYbIywnR','CxvLCNK','w0rptKvD','ifrVB2XZxq','Bw9KzwW','C3rYzwfTt3b0CW','BM93','BsbZDgfYDgLUzW','Dg9VBf9JywXSxW','B3jPz2LUywXnzq','CMf0zv9SAw1PDa','iIdIGjqGzMfSBgLU','zNvUy3rPB24','BgXHBweZlJe','ntaYCw9UrwrX','C01Vzgu','Dg9VBa','zMLSDgvY','zgvLChnLzwSTDG','ChbLzdOG','y2HVAwnLCW','zgvMyxvSDc1Zzq','zw50q29UDgvUDa','zwrLza','lwXPBwL0zwqGka','C3LZDgvT','w0Xmtv0G8j+uPYboyq','Dg9tDhjPBMC','y2HHDa','CxvVDgfFzxHJzq','pgH0BwW','t0jkrunu','y29UDgvUDa','C2LNBMfS','DMfSDwu','Aw5NigTLEq','BI9QC29U','CMfUzg9T','y2XLyxi','CgXHBM5PBMC','z2f0zxDHEq','x2DLDa','q0Hbva','DgL2zsb0B29SCW','CMvHC29UAw5NxW','C3rVCNKGy29TCa','Dg9VBhm','qwjVCNrfCNjVCG','w0nHy2HLxsdINiuG','C3LZDgvTuhjVBq','lwTLEq','l2PWzwC7yMfZzq','igv4y2vLzgvKia','w0DLBwLUAsboyq','Aw5Nign1C3rVBq','BwL6yxrPB25Z','yxzNtgf0zw5JEq','CZOG','A2vUig9WDgLTAq','ksdIGjqGCMv0CNLP','t1iTs2v5','z2v0qwXS','BwvqCM9TChrjBG','cLTfzgL0B3iGuW','B250zw50','Cgf0Aa','BgvUz3rO','CxvVDge','mJaZmJeYnvLozvjAuq','zwfZB24Gzgv0zq','C2TPCenVBxbYzq','igzHAwXLzc4GuG','zc9XDw90ysaO','A2v5oG','u0vsvKvsx0vsuG','DgHVDwDODfnPzW','AgfSzI1VCgvU','x2HHC2G','zxrYEwLUzYbPBG','CMvK','uMvXDwvZDcb0Aq','w0Xmtv0G4P2mignO','Aw5LxtO','zwfRzxjDiokBLcbt','Dg9mB3DLCKnHCW','BwLU','zwfRzxjDipcFLlqGqW','u1rssu5h','CM9Szq','y29TBwfUzc1Y','q2H1BMS','y2LYy3vPDf9ICG','uKfurv9msu1jva','C3rHCNrZv2L0Aa','CMv0CNLPBMC','qMvHCMvYia','x2n1C3rVBu1Vza','qvjsqvK','DhDVCMSGzxjYBW','zsbMB2XSB3DPBG','yxjNCW','tw9KzwWGDw5HDG','DgL2zsbuB29SCW','zMfPBhvYzxm','ChjVAMvJDezPBa','C3rHDgu','zgvSzxrL','DhjPBq','zMfZDa','ChvZAa','zgf0ytO','w0Xmtv0G8j+mKcbvCW','ifn5BMnD','yxv0BW','zM9YigTLEsbBlG','C29Tzq','z25HDhvYzq','B2jQzwn0','Dg8GzNjLC2GGAW','rgLYzwn0AxzLCW','BIbZA2LWCgvKoG','ieHutuWGCMvZCa','w1jLDhj5xsdWN5seia','Bwf4x3rVA2vUCW','AdOGiG','C3rLzevYCM9Y','CMvHza','B25ZzsbMCM9Tia','yxnZAxn0yw50','BMv0D29YA19LCG','CMv0CNLHyMXL','BwfW','z2vTAw5P','Aw1Hz2u','DMvuB29SCW','BMf0AxzLvg9VBa','y3vZDg9TlxbYBW','z2XLyxbPCY5JBW','x3n0B3jL','odiWndi4y1nLq1rz','CMvJB3jK','zw5HyMXLtMf0Aq','CIaOyxr0zw1WDa','BwLUDxrL','ANnVBG','AwvZxqPzB3uGAa'];_0x255b=function(){return _0x15bb5b;};return _0x255b();}export async function chatWithModel(_0x5ac98f,_0x34ccbc,_0x4bbff7={}){return _chatOpenAISync(_0x5ac98f,_0x34ccbc,_0x4bbff7);}async function _chatOpenAISync(_0x33d985,_0x31b55f,_0x531078={}){const _0x1ef990=_0x2a9aa0,_0x136f10=responseCache[_0x1ef990(0xc8)](_0x31b55f,_0x531078);if(_0x136f10)return _0x136f10;const _0x2c593d=compressForLLM(_0x31b55f),_0x47090b=_0x33d985||_0x531078[_0x1ef990(0x135)+'el']||OPENAI_MODEL_ID,_0x145616=resolveProvider(_0x47090b),_0x465d09=_0x145616[_0x1ef990(0x96)]!==_0x1ef990(0x1e0),_0x460d26=_0x145616[_0x1ef990(0x96)]===_0x1ef990(0x1e0),_0x9f8182=_0x2c593d,_0xbfdaa3=mapMessagesForOpenAI(_0x9f8182),_0x3d1fa4=_0x145616['baseUrl']+(_0x1ef990(0xa8)+_0x1ef990(0x85));_0x465d09&&log(_0x1ef990(0x144)+_0x1ef990(0x10b)+'\x20provider:'+'\x20'+_0x145616['provider']+_0x1ef990(0x97)+_0x145616['model']);const _0x3c4a62=Date[_0x1ef990(0xdb)](),_0x51f211=await withRetry(_0x393b30=>{const _0x5c5425=_0x1ef990,_0x2e2067=JSON[_0x5c5425(0x188)]({'model':_0x145616[_0x5c5425(0xd9)],'messages':_0xbfdaa3,'stream':![],'max_tokens':_0x531078[_0x5c5425(0x150)]??0x10000,'temperature':_0x531078['temperatur'+'e']??0.7}),_0x46f706={'Content-Type':_0x5c5425(0xb8)+_0x5c5425(0xf9),'Authorization':_0x5c5425(0x134)+(_0x465d09?_0x145616[_0x5c5425(0x1a6)]:state[_0x5c5425(0x16d)+_0x5c5425(0xbc)]),..._0x145616[_0x5c5425(0x16a)+'rs']};return keyAwareFetch(_0x3d1fa4,{'method':_0x5c5425(0x1b3),'headers':_0x46f706,'body':_0x2e2067},_0x393b30);},_0x465d09?0x5:MAX_RETRY_ATTEMPTS,'['+_0x145616[_0x1ef990(0x96)]+_0x1ef990(0x145)),_0x397272=await _0x51f211[_0x1ef990(0x165)](),_0x57200e=_0x397272[_0x1ef990(0xe9)]?.[0x0]?.[_0x1ef990(0x1cd)]??{},_0x3a9d41=_0x57200e[_0x1ef990(0xf5)]??_0x57200e[_0x1ef990(0x101)+_0x1ef990(0xf5)]??'';return healthMonitor[_0x1ef990(0x161)](_0x145616[_0x1ef990(0xd9)],{'success':!![],'latencyMs':Date[_0x1ef990(0xdb)]()-_0x3c4a62}),responseCache[_0x1ef990(0xc9)](_0x31b55f,_0x531078,_0x3a9d41),_0x3a9d41;}export async function chatCompletionWithTools(_0x3c913d,_0x368517,_0x5ac007,_0x2750cb={}){const _0x900d2c=_0x2a9aa0,_0x250f92=_0x2750cb[_0x900d2c(0x11b)+'ss']?_0x368517:compressForLLM(_0x368517),_0x37fc1f=mapMessagesForOpenAI(_0x250f92),_0x4df8f0=_0x3c913d||_0x2750cb[_0x900d2c(0x135)+'el']||OPENAI_MODEL_ID,_0x5117eb=resolveProvider(_0x4df8f0),_0x14987d=_0x5117eb['provider']!==_0x900d2c(0x1e0),_0x124e1a=_0x5117eb['baseUrl']+('/chat/comp'+_0x900d2c(0x85)),_0x1c2a50=Date[_0x900d2c(0xdb)](),_0x5330bf=await withRetry(_0x286453=>{const _0x333d78=_0x900d2c,_0x2fc6ff=JSON[_0x333d78(0x188)]({'model':_0x5117eb[_0x333d78(0xd9)],'messages':_0x37fc1f,'stream':![],'max_tokens':_0x2750cb[_0x333d78(0x150)]??0x10000,'temperature':_0x2750cb[_0x333d78(0x18a)+'e']??0.7,'tools':_0x5ac007??[],'tool_choice':_0x2750cb[_0x333d78(0xb7)+'e']??_0x333d78(0x146)}),_0x6aef7e={'Content-Type':_0x333d78(0xb8)+_0x333d78(0xf9),'Authorization':_0x333d78(0x134)+(_0x14987d?_0x5117eb[_0x333d78(0x1a6)]:state[_0x333d78(0x16d)+_0x333d78(0xbc)]),..._0x5117eb[_0x333d78(0x16a)+'rs']};return keyAwareFetch(_0x124e1a,{'method':_0x333d78(0x1b3),'headers':_0x6aef7e,'body':_0x2fc6ff},_0x286453);},_0x14987d?0x5:MAX_RETRY_ATTEMPTS,'['+_0x5117eb[_0x900d2c(0x96)]+_0x900d2c(0xd8)),_0x24adbc=await _0x5330bf[_0x900d2c(0x165)]();if(_0x24adbc[_0x900d2c(0x1c6)]){const _0x1ba5a5=_0x24adbc[_0x900d2c(0x1c6)][_0x900d2c(0x1cd)]||JSON['stringify'](_0x24adbc[_0x900d2c(0x1c6)]),_0x5989b7=/MALFORMED_FUNCTION_CALL/i[_0x900d2c(0xb6)](_0x1ba5a5);throw new LLMError(_0x1ba5a5,_0x5989b7?_0x900d2c(0xb1)+'FUNCTION_C'+_0x900d2c(0xa0):_0x900d2c(0xb2),_0x5989b7);}const _0x457928=_0x24adbc[_0x900d2c(0xe9)]?.[0x0];if(!_0x457928?.['message']&&_0x457928?.['finish_rea'+'son']==='MALFORMED_'+'FUNCTION_C'+'ALL')throw new LLMError(_0x900d2c(0xb1)+_0x900d2c(0x197)+_0x900d2c(0xa0),_0x900d2c(0xb1)+_0x900d2c(0x197)+_0x900d2c(0xa0),!![]);return healthMonitor[_0x900d2c(0x161)](_0x5117eb[_0x900d2c(0xd9)],{'success':!![],'latencyMs':Date[_0x900d2c(0xdb)]()-_0x1c2a50}),_0x24adbc;}export async function chatWithModelStream(_0x4f198c,_0x80e133,_0x363507,_0x33d419={}){return _chatOpenAIStream(_0x4f198c,_0x80e133,_0x363507,_0x33d419);}async function _chatOpenAIStream(_0x2864e3,_0x1ccc23,_0xc144d7,_0x40604a={}){const _0x1952c6=_0x2a9aa0,_0x568816=compressForLLM(_0x1ccc23),_0x198286=_0x2864e3||_0x40604a[_0x1952c6(0x135)+'el']||OPENAI_MODEL_ID,_0x2c979e=resolveProvider(_0x198286),_0x534040=_0x2c979e[_0x1952c6(0x96)]!==_0x1952c6(0x1e0),_0x1689d1=_0x2c979e[_0x1952c6(0x96)]===_0x1952c6(0x1e0),_0x149477=_0x568816,_0x3f893e=mapMessagesForOpenAI(_0x149477),_0x2fab3e=_0x2c979e[_0x1952c6(0x18f)]+(_0x1952c6(0xa8)+_0x1952c6(0x85));return _0x534040?log('[LLM]\x20🌐\x20St'+_0x1952c6(0xd0)+_0x1952c6(0x1ee)+_0x2c979e[_0x1952c6(0x96)]+_0x1952c6(0x97)+_0x2c979e[_0x1952c6(0xd9)]):log('[LLM]\x20🪄\x20Op'+'enAI\x20strea'+_0x1952c6(0xdc)+'…'),await withRetry(async _0x5aeddc=>{const _0x4827d1=_0x1952c6,_0x1e37f3=JSON[_0x4827d1(0x188)]({'model':_0x2c979e['model'],'messages':_0x3f893e,'stream':!![],'max_tokens':_0x40604a[_0x4827d1(0x150)]??0x10000,'temperature':_0x40604a[_0x4827d1(0x18a)+'e']??0.7}),_0x5afd98={'Content-Type':'applicatio'+_0x4827d1(0xf9),'Authorization':_0x4827d1(0x134)+(_0x534040?_0x2c979e['apiKey']:state[_0x4827d1(0x16d)+_0x4827d1(0xbc)]),..._0x2c979e[_0x4827d1(0x16a)+'rs']},_0x11b2d3=await keyAwareFetch(_0x2fab3e,{'method':_0x4827d1(0x1b3),'headers':_0x5afd98,'body':_0x1e37f3},_0x5aeddc);return await _consumeOpenAIStream(_0x11b2d3,_0xc144d7,_0x40604a);},_0x534040?0x5:MAX_RETRY_ATTEMPTS,'['+_0x2c979e['provider']+_0x1952c6(0x171));}async function _consumeOpenAIStream(_0x183cc6,_0x56467a,_0x2fed8a={}){const _0x406e9d=_0x2a9aa0,_0x5abdb8=_0x183cc6[_0x406e9d(0x199)][_0x406e9d(0x1de)](),_0x29dcd0=new TextDecoder('utf-8');let _0x377b0f='',_0x1c0fe4='',_0x110824='';try{while(!![]){const {done:_0x3e79d4,value:_0xa21a4}=await _0x5abdb8[_0x406e9d(0x153)]();if(_0x3e79d4)break;_0x110824+=_0x29dcd0['decode'](_0xa21a4,{'stream':!![]});const _0x10cdb=_0x110824['split']('\x0a');_0x110824=_0x10cdb[_0x406e9d(0x94)]()??'';for(const _0x498bf9 of _0x10cdb){const _0x59fbe7=_0x498bf9[_0x406e9d(0x140)]();if(!_0x59fbe7)continue;console['log']('[Raw\x20SSE\x20L'+_0x406e9d(0x127),_0x59fbe7);if(!_0x59fbe7[_0x406e9d(0x132)](_0x406e9d(0x143)))continue;const _0x211cb9=_0x59fbe7['slice'](0x5)['trim']();if(_0x211cb9===_0x406e9d(0xd7))continue;let _0x1685fa;try{_0x1685fa=JSON[_0x406e9d(0x1bd)](_0x211cb9);}catch{continue;}const _0x566bcb=_0x1685fa[_0x406e9d(0xe9)]?.[0x0];if(_0x566bcb?.['finish_rea'+_0x406e9d(0xcb)]&&_0x566bcb[_0x406e9d(0x170)+_0x406e9d(0xcb)][_0x406e9d(0x1a1)](_0x406e9d(0xb1)+_0x406e9d(0x197)+'ALL')){const _0x4cb643=_0x377b0f['length']>0x0||_0x1c0fe4[_0x406e9d(0x117)]>0x0;log('[LLM]\x20⚠️\x20Ma'+_0x406e9d(0xaa)+_0x406e9d(0xb4)+_0x406e9d(0xcc)+_0x406e9d(0x11a)+_0x406e9d(0xae)+_0x406e9d(0xeb)+':\x20'+_0x4cb643+').');throw new LLMError('Malformed\x20'+'function\x20c'+_0x406e9d(0x1e7)+'emini\x20API\x20'+_0x406e9d(0xfd),'MALFORMED_'+_0x406e9d(0x197)+_0x406e9d(0xa0),!_0x4cb643);}const _0x481545=_0x566bcb?.[_0x406e9d(0x1e2)];if(!_0x481545)continue;_0x481545[_0x406e9d(0x1be)]&&(_0x1c0fe4+=_0x481545[_0x406e9d(0x1be)],_0x2fed8a[_0x406e9d(0x193)+_0x406e9d(0x12f)]?.(_0x481545[_0x406e9d(0x1be)])),_0x481545[_0x406e9d(0xf5)]&&(_0x377b0f+=_0x481545[_0x406e9d(0xf5)],await _0x56467a?.(_0x481545[_0x406e9d(0xf5)]));}}}finally{_0x5abdb8['releaseLoc'+'k']();}return{'text':_0x377b0f,'thinking':_0x1c0fe4};}async function _prepareAgentContext(_0x3ddb47,_0x188a4c,_0x2787c5){const _0x402516=_0x2a9aa0;let _0x53ecf5={...AGENTS[_0x3ddb47]};const _0x3a1113=globalThis[_0x402516(0x1cc)+_0x402516(0x10c)]?.[_0x3ddb47];if(_0x3a1113){if(_0x3a1113[_0x402516(0xd9)])_0x53ecf5[_0x402516(0xd9)]=_0x3a1113[_0x402516(0xd9)];_0x3a1113[_0x402516(0x106)+'pt']&&(_0x53ecf5[_0x402516(0x106)+'pt']=_0x53ecf5[_0x402516(0x106)+'pt']+('\x0a\x0a[Custom\x20'+_0x402516(0x14c)+']\x0a')+_0x3a1113[_0x402516(0x106)+'pt']),_0x3a1113[_0x402516(0x182)]&&_0x3a1113[_0x402516(0x182)][_0x402516(0x117)]>0x0&&(_0x53ecf5[_0x402516(0x1c0)+'s']=[...new Set([..._0x53ecf5[_0x402516(0x1c0)+'s']||[],..._0x3a1113['skills']])],_0x53ecf5['systemProm'+'pt']=_0x53ecf5['systemProm'+'pt']+('\x0a\x0a[Assigne'+_0x402516(0x191)+'\x20Capabilit'+_0x402516(0x166)+'ave\x20been\x20a'+_0x402516(0x1d6)+_0x402516(0x138)+_0x402516(0x192)+_0x402516(0xa2)+_0x402516(0x10e))+_0x3a1113[_0x402516(0x182)][_0x402516(0x1cb)](',\x20'));}const _0x395dd3=_0x2787c5[_0x402516(0x1a7)]||_0x402516(0xf1),_0x427d28=_0x2787c5['mode']||_0x402516(0xfc);let _0x4e9b5b=_0x188a4c['map'](_0x1ece3a=>{const _0x2a19be=_0x402516;if(_0x1ece3a[_0x2a19be(0xf5)]&&typeof _0x1ece3a[_0x2a19be(0xf5)]==='string'){let _0x4026a3=_0x1ece3a['content'];return _0x4026a3=_0x4026a3[_0x2a19be(0x189)](/<tool_code>[\s\S]*?<\/tool_code>/gi,''),_0x4026a3=_0x4026a3[_0x2a19be(0x189)](/<tool_output>[\s\S]*?<\/tool_output>/gi,''),_0x4026a3=_0x4026a3[_0x2a19be(0x189)](/<\/?tool_code>/gi,''),_0x4026a3=_0x4026a3[_0x2a19be(0x189)](/<\/?tool_output>/gi,''),{..._0x1ece3a,'content':_0x4026a3};}return _0x1ece3a;}),_0x344cfd=![],_0x2f0470='';const _0x53d9e4=!!(_0x2787c5['workspaceP'+_0x402516(0x19d)]||_0x2787c5['projectFil'+'es']?.['length']>0x0);if(isWebSearchConfigured()&&(!_0x53d9e4||_0x2787c5['deepSearch']))try{const _0x3ada15=_0x4e9b5b[_0x402516(0xe6)](_0x5011fb=>_0x5011fb[_0x402516(0x12d)]===_0x402516(0x86))[_0x402516(0x94)]();if(_0x3ada15){const _0x8a1c0b=await smartSearch(_0x3ada15[_0x402516(0xf5)],_0x2787c5['deepSearch']);if(_0x8a1c0b[_0x402516(0x9b)]&&_0x8a1c0b[_0x402516(0x181)]){_0x344cfd=!![],_0x2f0470=_0x8a1c0b[_0x402516(0xd6)]??'';const _0x48a795=_0x4e9b5b['map']((_0x595a22,_0x322162)=>_0x595a22[_0x402516(0x12d)]===_0x402516(0x86)?_0x322162:-0x1)[_0x402516(0xe6)](_0x15020f=>_0x15020f!==-0x1)['pop']();_0x48a795!==undefined&&(_0x4e9b5b[_0x48a795]={..._0x4e9b5b[_0x48a795],'content':_0x4e9b5b[_0x48a795][_0x402516(0xf5)]+(_0x402516(0xba)+_0x402516(0x151))+_0x2f0470+_0x402516(0x1bf)+_0x8a1c0b['formatted'],..._0x8a1c0b[_0x402516(0x15a)]&&{'images':[..._0x4e9b5b[_0x48a795][_0x402516(0xc3)]??[],_0x8a1c0b[_0x402516(0x15a)]]}});}}}catch(_0x36eef4){log('[LLM]\x20⚠️\x20We'+_0x402516(0xbd)+'ailed:\x20'+_0x36eef4[_0x402516(0x1cd)]);}let _0x272913='',_0x469f76='',_0x924ef0='';const _0x34034a=_0x4e9b5b[_0x402516(0xe6)](_0x1ef8b0=>_0x1ef8b0['role']===_0x402516(0x86))['pop']()?.['content']??'';try{const [{agentMemory:_0x2a0f6a},{flowAwareness:_0x1e5c9f}]=await Promise['all']([import('./agent-memory.js'),import('./flow-awareness.js')]),{editorState:_0x43c364}=await import('../state/editor-state.js'),_0x58264e=_0x2787c5[_0x402516(0x172)+_0x402516(0x19d)]||_0x2787c5[_0x402516(0x1bc)]||null;_0x272913=_0x2a0f6a[_0x402516(0x1f4)+_0x402516(0x91)](_0x3ddb47,_0x34034a,_0x58264e);const _0x57e9c2=_0x2787c5[_0x402516(0x1bc)]||_0x2787c5['sid']||_0x402516(0xea)+_0x402516(0x184);_0x469f76=_0x1e5c9f[_0x402516(0xd2)+_0x402516(0xbf)](_0x57e9c2),_0x43c364['openFile']&&(_0x924ef0=[_0x402516(0x114)+_0x402516(0x1a9),_0x402516(0xbb)+'\x20'+_0x43c364['openFile'],'Cursor\x20Lin'+'e:\x20'+_0x43c364['cursorLine'],_0x402516(0x1ba)+_0x402516(0x19c)+_0x43c364['selectedTe'+'xt']][_0x402516(0x1cb)]('\x0a')+'\x0a');}catch{}let _0x4f467b='';try{const {buildSmartContext:_0x29dca8}=await import('./smart-context-injector.js');_0x4f467b=await _0x29dca8(_0x3ddb47,_0x2787c5[_0x402516(0xde)+_0x402516(0xa1)]||_0x34034a,{'intent':_0x2787c5[_0x402516(0x1a7)],'workspacePath':_0x2787c5[_0x402516(0x172)+_0x402516(0x19d)]});}catch(_0x349b8a){log('[LLM]\x20⚠️\x20Sm'+_0x402516(0x19b)+_0x402516(0x1a0)+_0x402516(0x14d)+'\x20'+_0x349b8a[_0x402516(0x1cd)]);}const _0x49dc3f=_0x2787c5[_0x402516(0x15c)+_0x402516(0xe4)]===!![];let _0x4b5017=(_0x2787c5['knowledgeC'+_0x402516(0xbf)]??'')+_0x924ef0+_0x4f467b,_0x5e49c1=_0x2787c5['ambientCon'+_0x402516(0x1f6)]??null;try{const {deduplicateContext:_0x10ad74,optimizeCodeContext:_0x336dbb}=await import('./intelligent-token-optimizer.js');_0x4b5017=_0x10ad74(_0x4b5017);if(_0x2787c5[_0x402516(0x13d)+'es'])for(const _0x28a639 of _0x2787c5['projectFil'+'es']){_0x28a639[_0x402516(0xf5)]&&(_0x28a639[_0x402516(0xf5)]=_0x336dbb(_0x28a639[_0x402516(0x116)],_0x28a639[_0x402516(0xf5)]));}_0x5e49c1&&typeof _0x5e49c1===_0x402516(0x180)&&(_0x5e49c1=_0x10ad74(_0x5e49c1));}catch(_0x240744){log(_0x402516(0x1b1)+_0x402516(0x10f)+'zation\x20fai'+'led:\x20'+_0x240744[_0x402516(0x1cd)]);}let _0x94339=await buildModularSystemPrompt(_0x53ecf5,_0x3ddb47,{'intent':_0x395dd3,'searchHappened':_0x344cfd,'searchQuery':_0x2f0470,'projectFiles':_0x2787c5[_0x402516(0x13d)+'es']??[],'knowledgeContext':_0x4b5017,'workspacePath':_0x2787c5['workspaceP'+_0x402516(0x19d)]??'','ambientContext':_0x5e49c1,'diagnostics':_0x2787c5['diagnostic'+'s']??null,'memoryContext':_0x272913,'flowContext':_0x469f76,'mode':_0x427d28,'userMessage':_0x2787c5[_0x402516(0xde)+_0x402516(0xa1)]||_0x34034a,'nativeToolsMode':_0x49dc3f});_0x94339+='\x0a'+_0x33164a[_0x402516(0x18d)+_0x402516(0x113)+_0x402516(0x19a)]();try{const {shouldCompact:_0x5bf7d3,compactHistory:_0x395871}=await import('./history-compactor.js');if(_0x5bf7d3(_0x4e9b5b)){const _0x6b453d=_0x4e9b5b[_0x402516(0x117)];_0x4e9b5b=await _0x395871(_0x4e9b5b,_0x3ddb47),log(_0x402516(0x175)+_0x402516(0x102)+'acted:\x20'+_0x6b453d+_0x402516(0xa9)+_0x4e9b5b[_0x402516(0x117)]+_0x402516(0xd4));}}catch(_0x2ba478){log(_0x402516(0x1f3)+_0x402516(0x102)+_0x402516(0x1d3)+_0x402516(0xe8)+_0x2ba478['message']);}return _0x4e9b5b=[{'role':_0x402516(0xee),'content':_0x94339},..._0x4e9b5b],{'finalMessages':_0x4e9b5b,'chatMode':_0x427d28};}export async function chatAgentStream(_0x48f46d,_0x291877,_0x434d1d={},_0x476437){const _0x30002b=_0x2a9aa0,_0x2bd49b=AGENTS[_0x48f46d];if(!_0x2bd49b)return log(_0x30002b(0xb9)+_0x30002b(0x1c7)+_0x30002b(0xaf)+_0x48f46d+(_0x30002b(0xe0)+_0x30002b(0xd5))),chatWithModelStream(MODELS[_0x30002b(0x1db)],_0x291877,_0x476437);const {finalMessages:_0x3bf748,chatMode:_0x25bed4}=await _prepareAgentContext(_0x48f46d,_0x291877,{..._0x434d1d,'isStream':!![]}),_0x12609a=OPENAI_MODEL_ID||MODELS[_0x30002b(0x1db)]||MODELS[_0x30002b(0xff)]||_0x2bd49b[_0x30002b(0xd9)],_0x4d1336=isToolCapable(_0x12609a)&&_0x434d1d[_0x30002b(0x162)+_0x30002b(0x15b)]!==![],_0x36d12d={'temperature':_0x25bed4===_0x30002b(0x141)?0.7:0.3,..._0x434d1d[_0x30002b(0xda)],..._0x4d1336&&{'tools':AGENT_TOOLS}};return _0x4d1336&&log(_0x30002b(0xef)+_0x30002b(0x100)+_0x30002b(0x8d)+'or:\x20'+_0x12609a),chatWithModelStream(_0x12609a,_0x3bf748,_0x476437,_0x36d12d);}export async function prepareAgentContext(_0x442607,_0x19d856,_0x1fb234={}){return _prepareAgentContext(_0x442607,_0x19d856,_0x1fb234);}export async function chatAgent(_0x1c0281,_0xd81d7a,_0x1c39f9={}){const _0x8647ad=_0x2a9aa0,_0x25466d=AGENTS[_0x1c0281];if(!_0x25466d)return log(_0x8647ad(0xb9)+'known\x20agen'+'t\x20\x22'+_0x1c0281+(_0x8647ad(0xe0)+_0x8647ad(0xd5))),chatWithModel(MODELS[_0x8647ad(0x1db)],_0xd81d7a,_0x1c39f9);const {finalMessages:_0x152a13}=await _prepareAgentContext(_0x1c0281,_0xd81d7a,_0x1c39f9),_0x35650b=OPENAI_MODEL_ID||MODELS[_0x8647ad(0x1db)]||MODELS['CHAT']||_0x25466d[_0x8647ad(0xd9)];try{return await chatWithModel(_0x35650b,_0x152a13,{..._0x1c39f9,'temperature':_0x1c39f9[_0x8647ad(0x18a)+'e']??_0x25466d['temperatur'+'e']});}catch(_0x44a1e4){log(_0x8647ad(0x126)+_0x8647ad(0xb3)+_0x8647ad(0xc4)+_0x1c0281+'\x22:\x20'+_0x44a1e4[_0x8647ad(0x1cd)]);throw _0x44a1e4;}}export function getLLMDiagnostics(){const _0x2a1a2b=_0x2a9aa0;return{'timestamp':new Date()['toISOStrin'+'g'](),'cache':responseCache[_0x2a1a2b(0xc0)],'circuitBreaker':circuitBreaker[_0x2a1a2b(0x1e3)](),'models':healthMonitor[_0x2a1a2b(0x112)](),'config':{'provider':_0x2a1a2b(0x16e)+_0x2a1a2b(0x8f),'model':OPENAI_MODEL_ID||MODELS[_0x2a1a2b(0x1db)],'maxRetries':MAX_RETRY_ATTEMPTS}};}export function convertToGeminiSchema(_0xf82145){const _0x1051ae=_0x2a9aa0;if(!_0xf82145||typeof _0xf82145!==_0x1051ae(0x14a))return{'type':_0x1051ae(0xf4),'properties':{}};const _0x21bd9={'type':(_0xf82145[_0x1051ae(0xd3)]||_0x1051ae(0x14a))[_0x1051ae(0x16f)+'e']()};_0xf82145['descriptio'+'n']&&(_0x21bd9['descriptio'+'n']=_0xf82145[_0x1051ae(0x1ed)+'n']);if(_0xf82145[_0x1051ae(0x1dd)]){_0x21bd9[_0x1051ae(0x1dd)]={};for(const [_0x2307c8,_0xfce9db]of Object[_0x1051ae(0x19f)](_0xf82145[_0x1051ae(0x1dd)])){_0x21bd9[_0x1051ae(0x1dd)][_0x2307c8]=convertToGeminiSchema(_0xfce9db);}}_0xf82145[_0x1051ae(0x1a3)]&&(_0x21bd9[_0x1051ae(0x1a3)]=_0xf82145['required']);if(_0x21bd9[_0x1051ae(0xd3)]===_0x1051ae(0x136))_0x21bd9[_0x1051ae(0x1d0)]=_0xf82145['items']?convertToGeminiSchema(_0xf82145[_0x1051ae(0x1d0)]):{'type':_0x1051ae(0x12c)};else _0xf82145['items']&&(_0x21bd9['items']=convertToGeminiSchema(_0xf82145[_0x1051ae(0x1d0)]));return _0xf82145[_0x1051ae(0x9a)]&&(_0x21bd9[_0x1051ae(0x9a)]=_0xf82145[_0x1051ae(0x9a)]),_0x21bd9;}function _0x3285(_0x227b46,_0x700b94){_0x227b46=_0x227b46-0x85;const _0x255b93=_0x255b();let _0x328545=_0x255b93[_0x227b46];if(_0x3285['LyLvzi']===undefined){var _0x5bf76c=function(_0x3e04d1){const _0x2a816a='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x33164a='',_0x2a9e63='';for(let _0xa332eb=0x0,_0x24dbeb,_0x5f304f,_0x41a405=0x0;_0x5f304f=_0x3e04d1['charAt'](_0x41a405++);~_0x5f304f&&(_0x24dbeb=_0xa332eb%0x4?_0x24dbeb*0x40+_0x5f304f:_0x5f304f,_0xa332eb++%0x4)?_0x33164a+=String['fromCharCode'](0xff&_0x24dbeb>>(-0x2*_0xa332eb&0x6)):0x0){_0x5f304f=_0x2a816a['indexOf'](_0x5f304f);}for(let _0x215982=0x0,_0x501711=_0x33164a['length'];_0x215982<_0x501711;_0x215982++){_0x2a9e63+='%'+('00'+_0x33164a['charCodeAt'](_0x215982)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x2a9e63);};_0x3285['fAzhBZ']=_0x5bf76c,_0x3285['kBAVhf']={},_0x3285['LyLvzi']=!![];}const _0x26b4d3=_0x255b93[0x0],_0x17f001=_0x227b46+_0x26b4d3,_0x117181=_0x3285['kBAVhf'][_0x17f001];return!_0x117181?(_0x328545=_0x3285['fAzhBZ'](_0x328545),_0x3285['kBAVhf'][_0x17f001]=_0x328545):_0x328545=_0x117181,_0x328545;}export function mapMessagesToGeminiNative(_0x2134f8){const _0x36e955=_0x2a9aa0,_0x1eca03=[];let _0x2cefda=null;const _0x425b5d=new Map();for(const _0x153ce0 of _0x2134f8){if(_0x153ce0[_0x36e955(0x16b)]?.[_0x36e955(0x117)])for(const _0x40d212 of _0x153ce0['tool_calls']){_0x40d212['id']&&_0x40d212[_0x36e955(0xe1)]?.[_0x36e955(0x1b0)]&&_0x425b5d[_0x36e955(0xc9)](_0x40d212['id'],_0x40d212[_0x36e955(0xe1)][_0x36e955(0x1b0)]);}}let _0x5af9e9=[];for(let _0xe364d8=0x0;_0xe364d8<_0x2134f8['length'];_0xe364d8++){const _0x586a46=_0x2134f8[_0xe364d8];if(_0x586a46[_0x36e955(0x12d)]===_0x36e955(0xee)){_0x2cefda={'parts':[{'text':typeof _0x586a46[_0x36e955(0xf5)]===_0x36e955(0x180)?_0x586a46[_0x36e955(0xf5)]:String(_0x586a46[_0x36e955(0xf5)]??'')}]};continue;}if(_0x586a46[_0x36e955(0x12d)]===_0x36e955(0xe5)){let _0x23efdf={};try{_0x23efdf=typeof _0x586a46[_0x36e955(0xf5)]===_0x36e955(0x180)?JSON['parse'](_0x586a46['content']):_0x586a46[_0x36e955(0xf5)]??{};}catch(_0x3220b0){_0x23efdf={'output':String(_0x586a46[_0x36e955(0xf5)])};}(typeof _0x23efdf!==_0x36e955(0x14a)||_0x23efdf===null||Array['isArray'](_0x23efdf))&&(_0x23efdf={'output':_0x23efdf});const _0x58d77f=_0x425b5d['get'](_0x586a46['tool_call_'+'id'])||_0x586a46[_0x36e955(0x1b0)]||_0x36e955(0x1d1)+'ol';_0x5af9e9[_0x36e955(0x142)]({'functionResponse':{'name':_0x58d77f,'response':_0x23efdf}});const _0x46e558=_0x2134f8[_0xe364d8+0x1];(!_0x46e558||_0x46e558[_0x36e955(0x12d)]!==_0x36e955(0xe5))&&(_0x1eca03['push']({'role':_0x36e955(0xe1),'parts':_0x5af9e9}),_0x5af9e9=[]);continue;}const _0x489c00=[],_0x259bf0=_0x586a46[_0x36e955(0x120)+_0x36e955(0xc7)]||_0x586a46[_0x36e955(0x1c4)+'gnature'];if(_0x586a46[_0x36e955(0x16b)]?.['length']){if(_0x586a46['content']){const _0x180611={'text':_0x586a46[_0x36e955(0xf5)]};_0x259bf0&&(_0x180611[_0x36e955(0x1c4)+'gnature']=_0x259bf0,_0x180611[_0x36e955(0x120)+_0x36e955(0xc7)]=_0x259bf0),_0x489c00[_0x36e955(0x142)](_0x180611);}for(let _0x27fb22=0x0;_0x27fb22<_0x586a46[_0x36e955(0x16b)][_0x36e955(0x117)];_0x27fb22++){const _0x40a9fa=_0x586a46[_0x36e955(0x16b)][_0x27fb22];let _0x2fde1e={};try{_0x2fde1e=typeof _0x40a9fa['function']?.[_0x36e955(0xbe)]===_0x36e955(0x180)?JSON['parse'](_0x40a9fa[_0x36e955(0xe1)]['arguments']):_0x40a9fa['function']?.[_0x36e955(0xbe)]??{};}catch(_0x89258d){_0x2fde1e={};}const _0x16d8c5={'functionCall':{'name':_0x40a9fa[_0x36e955(0xe1)]?.['name'],'args':_0x2fde1e}};_0x259bf0&&!_0x586a46[_0x36e955(0xf5)]&&_0x27fb22===0x0&&(_0x16d8c5[_0x36e955(0x1c4)+_0x36e955(0x149)]=_0x259bf0,_0x16d8c5[_0x36e955(0x120)+_0x36e955(0xc7)]=_0x259bf0),_0x489c00[_0x36e955(0x142)](_0x16d8c5);}_0x1eca03[_0x36e955(0x142)]({'role':_0x36e955(0xd9),'parts':_0x489c00});continue;}const _0x3bd71f=_0x586a46['role']===_0x36e955(0x155)?'model':_0x36e955(0x86),_0x4d9cfc={'text':typeof _0x586a46[_0x36e955(0xf5)]===_0x36e955(0x180)?_0x586a46[_0x36e955(0xf5)]:String(_0x586a46[_0x36e955(0xf5)]??'')};_0x3bd71f===_0x36e955(0xd9)&&_0x259bf0&&(_0x4d9cfc[_0x36e955(0x1c4)+_0x36e955(0x149)]=_0x259bf0,_0x4d9cfc[_0x36e955(0x120)+_0x36e955(0xc7)]=_0x259bf0),_0x489c00['push'](_0x4d9cfc),_0x1eca03['push']({'role':_0x3bd71f,'parts':_0x489c00});}return{'contents':_0x1eca03,'systemInstruction':_0x2cefda};}export async function chatCompletionWithGeminiNative(_0x8f04d,_0x269479,_0x241226,_0x532d4c={}){const _0x4dc9d7=_0x2a9aa0,{contents:_0xe4d8ae,systemInstruction:_0x4e94df}=mapMessagesToGeminiNative(_0x269479),_0x23ca8e=[];if(_0x241226?.[_0x4dc9d7(0x117)]){const _0x25067c=_0x241226[_0x4dc9d7(0x158)](_0x234bb1=>{const _0x194022=_0x4dc9d7,_0x32b27a=_0x234bb1[_0x194022(0xe1)]||_0x234bb1;return{'name':_0x32b27a[_0x194022(0x1b0)],'description':_0x32b27a[_0x194022(0x1ed)+'n']||'','parameters':convertToGeminiSchema(_0x32b27a[_0x194022(0x1b5)])};});_0x23ca8e[_0x4dc9d7(0x142)]({'functionDeclarations':_0x25067c});}const _0x368188=_0x8f04d||OPENAI_MODEL_ID,_0x33d529=_0x4dc9d7(0x1eb)+_0x4dc9d7(0x1b2)+_0x4dc9d7(0x1a2)+_0x4dc9d7(0x15e)+'m/v1beta/m'+_0x4dc9d7(0x8b)+_0x368188+(_0x4dc9d7(0x1ab)+_0x4dc9d7(0x115)),_0x20cef4=Date['now'](),_0x3aa14f=await withRetry(_0x48c734=>{const _0x1323fc=_0x4dc9d7,_0x3ff2b9=JSON[_0x1323fc(0x188)]({'contents':_0xe4d8ae,..._0x4e94df&&{'systemInstruction':_0x4e94df},..._0x23ca8e[_0x1323fc(0x117)]>0x0&&{'tools':_0x23ca8e}}),_0x4f8b6a={'Content-Type':'applicatio'+_0x1323fc(0xf9),'x-goog-api-key':state[_0x1323fc(0x16d)+_0x1323fc(0xbc)]};return keyAwareFetch(_0x33d529,{'method':_0x1323fc(0x1b3),'headers':_0x4f8b6a,'body':_0x3ff2b9},_0x48c734);},MAX_RETRY_ATTEMPTS,_0x4dc9d7(0x10a)+_0x4dc9d7(0x13b)+']'),_0x31765=await _0x3aa14f['json']();if(_0x31765[_0x4dc9d7(0x1c6)]){const _0x1c49fe=_0x31765[_0x4dc9d7(0x1c6)][_0x4dc9d7(0x1cd)]||JSON['stringify'](_0x31765['error']);throw new LLMError(_0x1c49fe,_0x4dc9d7(0xb2),![]);}const _0x4f0575=_0x31765['candidates']?.[0x0],_0x511787=_0x4f0575?.[_0x4dc9d7(0xf5)],_0x99e572=_0x511787?.[_0x4dc9d7(0x179)]||[];let _0xd7e349='';const _0x230f35=[];let _0x120c4d=null;for(const _0x16ecbb of _0x99e572){_0x16ecbb[_0x4dc9d7(0x1f6)]&&(_0xd7e349+=_0x16ecbb[_0x4dc9d7(0x1f6)]);_0x16ecbb[_0x4dc9d7(0x120)+_0x4dc9d7(0xc7)]&&(_0x120c4d=_0x16ecbb[_0x4dc9d7(0x120)+_0x4dc9d7(0xc7)]);_0x16ecbb[_0x4dc9d7(0x1c4)+_0x4dc9d7(0x149)]&&(_0x120c4d=_0x16ecbb['thought_si'+'gnature']);if(_0x16ecbb[_0x4dc9d7(0x95)+'ll']){const _0x444fa6=_0x16ecbb[_0x4dc9d7(0x95)+'ll'];_0x230f35[_0x4dc9d7(0x142)]({'id':_0x4dc9d7(0xb5)+Date[_0x4dc9d7(0xdb)]()+'_'+Math[_0x4dc9d7(0xfa)]()[_0x4dc9d7(0xf0)](0x24)[_0x4dc9d7(0x1d7)](0x2,0x8),'type':_0x4dc9d7(0xe1),'function':{'name':_0x444fa6[_0x4dc9d7(0x1b0)],'arguments':JSON[_0x4dc9d7(0x188)](_0x444fa6[_0x4dc9d7(0x139)]||{})}});}}let _0x6735db='stop';if(_0x230f35['length']>0x0)_0x6735db=_0x4dc9d7(0x16b);else _0x4f0575?.['finishReas'+'on']&&(_0x6735db=_0x4f0575[_0x4dc9d7(0x1f5)+'on'][_0x4dc9d7(0x129)+'e']());return healthMonitor['record'](_0x368188,{'success':!![],'latencyMs':Date[_0x4dc9d7(0xdb)]()-_0x20cef4}),{'choices':[{'message':{'role':_0x4dc9d7(0x155),'content':_0xd7e349||null,..._0x230f35['length']>0x0&&{'tool_calls':_0x230f35},..._0x120c4d&&{'thoughtSignature':_0x120c4d}},'finish_reason':_0x6735db}]};}
+// core/llm.js
+// ═══════════════════════════════════════════════════════════════════
+// 🧠 LLM COMMUNICATION — Ollama or OpenAI-Compatible
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+import {
+	MODELS, USE_OPENAI_COMPATIBLE,
+	OPENAI_BASE_URL, OPENAI_MODEL_ID,
+	rotateAPIKey, rotateOpenRouterKey, rotateModel, resolveProvider, CUSTOM_PROVIDERS,
+	state
+} from '../config/models.config.js';
+import { AGENT_DEFINITIONS } from '../agents/AgentRegistry.js';
+import { smartSearch, isWebSearchConfigured, webFetch, webSearch } from './webSearch.js';
+import { buildModularSystemPrompt } from '../prompts/index.js';
+import { compressForLLM } from './context-compressor.js';
+import timeAwareness from '../systems/time_awareness.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 📌 Constants
+// ═══════════════════════════════════════════════════════════════════
+const AGENTS = AGENT_DEFINITIONS;
+const MAX_RETRY_ATTEMPTS = 5; // 🔧 Reduced from 25
+const STREAM_TIMEOUT_MS = 15 * 60 * 1000; // 🔧 Increased to 15 minutes
+const REQUEST_TIMEOUT_MS = 600_000; // 🔧 Increased to 10 minutes — Puter API proxy needs more time
+const CACHE_TTL_MS = 5 * 60 * 1000;        // 5 دقائق
+const CIRCUIT_BREAKER_THRESHOLD = 3;        // 3 فشل → افتح الدائرة
+const CIRCUIT_BREAKER_RESET_MS = 60_000;   // دقيقة ثم أعد المحاولة
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔴 Custom Error Types
+// ═══════════════════════════════════════════════════════════════════
+export class LLMError extends Error {
+	constructor(message, code, retryable = false) {
+		super(message);
+		this.name = 'LLMError';
+		this.code = code;
+		this.retryable = retryable;
+		this.timestamp = Date.now();
+	}
+}
+
+export class RateLimitError extends LLMError {
+	constructor(keyHint) {
+		super(`Rate limit exceeded for key [...${keyHint}]`, 'RATE_LIMIT', true);
+		this.name = 'RateLimitError';
+	}
+}
+
+export class QuotaExhaustedError extends LLMError {
+	constructor() {
+		super('All API keys exhausted', 'QUOTA_EXHAUSTED', false);
+		this.name = 'QuotaExhaustedError';
+	}
+}
+
+export class ModelUnavailableError extends LLMError {
+	constructor(model) {
+		super(`Model unavailable: ${model}`, 'MODEL_UNAVAILABLE', true);
+		this.name = 'ModelUnavailableError';
+	}
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔌 Circuit Breaker
+// يمنع إرسال طلبات لمفاتيح/نماذج فاشلة مراراً
+// ═══════════════════════════════════════════════════════════════════
+class CircuitBreaker {
+	constructor() {
+		// Map<key, { failures, openedAt, state: 'closed'|'open'|'half-open' }>
+		this._circuits = new Map();
+	}
+
+	_getCircuit(key) {
+		if (!this._circuits.has(key)) {
+			this._circuits.set(key, { failures: 0, openedAt: null, state: 'closed' });
+		}
+		return this._circuits.get(key);
+	}
+
+	isOpen(key) {
+		const c = this._getCircuit(key);
+		if (c.state === 'open') {
+			// هل انتهت فترة الانتظار؟
+			if (Date.now() - c.openedAt > CIRCUIT_BREAKER_RESET_MS) {
+				c.state = 'half-open';
+				log(`[CircuitBreaker] 🟡 Half-open: ${key}`);
+				return false;
+			}
+			return true;
+		}
+		return false;
+	}
+
+	recordSuccess(key) {
+		const c = this._getCircuit(key);
+		c.failures = 0;
+		c.state = 'closed';
+	}
+
+	recordFailure(key) {
+		const c = this._getCircuit(key);
+		c.failures++;
+		if (c.failures >= CIRCUIT_BREAKER_THRESHOLD) {
+			c.state = 'open';
+			c.openedAt = Date.now();
+			log(`[CircuitBreaker] 🔴 Circuit OPEN for: ${key} (${c.failures} failures)`);
+		}
+	}
+
+	getStats() {
+		const stats = {};
+		for (const [key, val] of this._circuits) {
+			stats[key] = { ...val };
+		}
+		return stats;
+	}
+}
+
+export const circuitBreaker = new CircuitBreaker();
+
+// ═══════════════════════════════════════════════════════════════════
+// 💾 Response Cache — تخزين مؤقت للردود المتكررة
+// ═══════════════════════════════════════════════════════════════════
+class ResponseCache {
+	constructor() {
+		this._store = new Map(); // Map<hash, { value, expiresAt }>
+		this._hits = 0;
+		this._misses = 0;
+	}
+
+	_hash(messages, options) {
+		const key = JSON.stringify({ messages, options });
+		// بسيط وسريع — يمكن استبداله بـ murmurhash لاحقاً
+		let hash = 0;
+		for (let i = 0; i < key.length; i++) {
+			hash = (Math.imul(31, hash) + key.charCodeAt(i)) | 0;
+		}
+		return hash.toString(36);
+	}
+
+	get(messages, options) {
+		const key = this._hash(messages, options);
+		const entry = this._store.get(key);
+		if (!entry) { this._misses++; return null; }
+		if (Date.now() > entry.expiresAt) {
+			this._store.delete(key);
+			this._misses++;
+			return null;
+		}
+		this._hits++;
+		log(`[Cache] ✅ HIT (ratio: ${(this._hits / (this._hits + this._misses) * 100).toFixed(1)}%)`);
+		return entry.value;
+	}
+
+	set(messages, options, value, ttl = CACHE_TTL_MS) {
+		// لا نخزّن الردود الطويلة جداً أو التي تحتوي أدوات
+		if (value?.length > 10_000 || options?.tools) return;
+		const key = this._hash(messages, options);
+		this._store.set(key, { value, expiresAt: Date.now() + ttl });
+	}
+
+	invalidate() {
+		this._store.clear();
+		log('[Cache] 🗑️ Cache cleared');
+	}
+
+	get stats() {
+		return {
+			size: this._store.size,
+			hits: this._hits,
+			misses: this._misses,
+			hitRate: this._hits + this._misses > 0
+				? `${(this._hits / (this._hits + this._misses) * 100).toFixed(1)}%`
+				: '0%'
+		};
+	}
+}
+
+export const responseCache = new ResponseCache();
+
+// ═══════════════════════════════════════════════════════════════════
+// 📊 Health Monitor — يتابع أداء النماذج
+// ═══════════════════════════════════════════════════════════════════
+class HealthMonitor {
+	constructor() {
+		this._metrics = new Map();
+	}
+
+	_get(model) {
+		if (!this._metrics.has(model)) {
+			this._metrics.set(model, {
+				requests: 0, successes: 0, failures: 0,
+				totalLatency: 0, avgLatency: 0, lastUsed: null
+			});
+		}
+		return this._metrics.get(model);
+	}
+
+	record(model, { success, latencyMs }) {
+		const m = this._get(model);
+		m.requests++;
+		m.lastUsed = Date.now();
+		if (success) {
+			m.successes++;
+			m.totalLatency += latencyMs;
+			m.avgLatency = Math.round(m.totalLatency / m.successes);
+		} else {
+			m.failures++;
+		}
+	}
+
+	getAll() {
+		const result = {};
+		for (const [model, data] of this._metrics) {
+			result[model] = {
+				...data,
+				successRate: data.requests > 0
+					? `${(data.successes / data.requests * 100).toFixed(1)}%`
+					: 'N/A'
+			};
+		}
+		return result;
+	}
+}
+
+export const healthMonitor = new HealthMonitor();
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔍 Tool-Capable Model Detection
+// NOTE: Only list models that support NATIVE OpenAI-style function
+// calling (JSON schema). Do NOT add Gemini/OpenAI-compatible models
+// here — our system uses XML <tool_call> tags parsed by TagParser,
+// not native tool calling. Adding them causes MALFORMED_FUNCTION_CALL.
+// ═══════════════════════════════════════════════════════════════════
+const TOOL_CAPABLE_MODELS = new Set([
+	'qwen3', 'qwen2.5', 'qwen2',
+	'llama3', 'llama3.1', 'llama3.2', 'llama3.3',
+	'mistral', 'mistral-nemo', 'mistral-small',
+	'deepseek-v3', 'deepseek-r1',
+	'hermes3', 'command-r', 'firefunction',
+	'gemma', 'gemma2', 'gemma3', 'gemma4',
+	// ⛔ Gemini models intentionally excluded — they go through the
+	// OpenAI-compatible endpoint which uses XML <tool_call> tags.
+	// Enabling native tools for them triggers MALFORMED_FUNCTION_CALL.
+]);
+
+export function isToolCapable(modelName) {
+	if (!modelName) return false;
+	const lower = modelName.toLowerCase();
+	return [...TOOL_CAPABLE_MODELS].some(m => lower.includes(m));
+}
+
+/** True when the model ID routes through Google Gemini (native tools path). */
+export function isGeminiModel(modelName) {
+	if (!modelName) return false;
+	const lower = modelName.toLowerCase();
+	return lower.includes('gemini') || lower.startsWith('gemma');
+}
+
+/** Map internal message objects to OpenAI chat/completions format (incl. tool rounds). */
+export function mapMessagesForOpenAI(messages) {
+	return (messages || []).map(m => {
+		if (m.role === 'tool') {
+			return {
+				role: 'tool',
+				tool_call_id: m.tool_call_id,
+				content: typeof m.content === 'string' ? m.content : JSON.stringify(m.content ?? '')
+			};
+		}
+		if (m.tool_calls?.length) {
+			return {
+				role: 'assistant',
+				content: m.content ?? null,
+				tool_calls: m.tool_calls
+			};
+		}
+		let content = m.content ?? '';
+		if (m.images && m.images.length > 0) {
+			content = [
+				{ type: 'text', text: m.content ?? '' },
+				...m.images.map(img => {
+					const base64Data = img.startsWith('data:') ? img : `data:image/jpeg;base64,${img}`;
+					return {
+						type: 'image_url',
+						image_url: { url: base64Data }
+					};
+				})
+			];
+		}
+		return { role: m.role, content };
+	});
+}
+
+
+// ═══════════════════════════════════════════════════════════════════
+// 🛡️ Retry Helper — Exponential backoff with jitter
+// ═══════════════════════════════════════════════════════════════════
+async function withRetry(fn, maxAttempts = MAX_RETRY_ATTEMPTS, label = '') {
+	let lastError;
+	for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+		try {
+			return await fn(attempt);
+		} catch (err) {
+			lastError = err;
+			// لا نعيد المحاولة للأخطاء غير القابلة للإعادة
+			if (err instanceof LLMError && !err.retryable) throw err;
+
+			const isLast = attempt === maxAttempts;
+			if (isLast) break;
+
+			let delay;
+			if (err instanceof RateLimitError) {
+				// We rotated to a fresh key, so retry quickly without exponential backoff penalty!
+				delay = 200 + Math.random() * 100;
+				log(`[Retry] 🔄 ${label} switched to fresh key (attempt ${attempt}/${maxAttempts}). Retrying in ${Math.round(delay)}ms…`);
+			} else {
+				// Exponential backoff + jitter for server errors / network errors
+				const base = Math.min(1000 * Math.pow(2, attempt - 1), 16_000);
+				const jitter = Math.random() * 500;
+				delay = Math.round(base + jitter);
+				log(`[Retry] ⏳ ${label} attempt ${attempt}/${maxAttempts} failed. Retrying in ${delay}ms…`);
+			}
+			await new Promise(r => setTimeout(r, delay));
+		}
+	}
+	throw lastError;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔑 Key-Aware Fetch — فحص Circuit Breaker + تدوير المفاتيح
+// ═══════════════════════════════════════════════════════════════════
+async function keyAwareFetch(url, fetchOptions, attempt) {
+	const authHeader = fetchOptions?.headers?.Authorization || '';
+	const isGoogleKey = state.OPENAI_API_KEY && (authHeader.includes(state.OPENAI_API_KEY) || fetchOptions?.headers?.['x-goog-api-key'] === state.OPENAI_API_KEY);
+	const isOpenRouterKey = url.includes('openrouter.ai');
+
+	const keyHint = isGoogleKey ? (state.OPENAI_API_KEY?.slice(-6) ?? 'N/A') : (isOpenRouterKey ? 'OR-Key' : 'Custom');
+	const cbKey = isGoogleKey ? `key:${keyHint}` : (isOpenRouterKey ? 'openrouter' : 'custom-provider');
+
+	if (isGoogleKey && circuitBreaker.isOpen(cbKey)) {
+		log(`[CircuitBreaker] ⛔ Skipping open circuit for key: ...${keyHint}`);
+		const rotated = rotateAPIKey('circuit_breaker');
+		if (!rotated) throw new QuotaExhaustedError();
+		if (fetchOptions?.headers?.Authorization) {
+			fetchOptions.headers.Authorization = `Bearer ${state.OPENAI_API_KEY}`;
+		}
+		if (fetchOptions?.headers?.['x-goog-api-key']) {
+			fetchOptions.headers['x-goog-api-key'] = state.OPENAI_API_KEY;
+		}
+	}
+
+	if (isOpenRouterKey && circuitBreaker.isOpen(cbKey)) {
+		log(`[CircuitBreaker] ⛔ OpenRouter circuit open — rotating key`);
+		const rotated = rotateOpenRouterKey('circuit_breaker');
+		if (!rotated) throw new QuotaExhaustedError();
+		if (fetchOptions?.headers?.Authorization) {
+			fetchOptions.headers.Authorization = `Bearer ${CUSTOM_PROVIDERS.openrouter.apiKey}`;
+		}
+	}
+
+	const controller = new AbortController();
+	const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+
+	let response;
+	try {
+		response = await fetch(url, { ...fetchOptions, signal: controller.signal });
+	} catch (netErr) {
+		if (netErr.name === 'AbortError') {
+			log(`[LLM] ⏱️ Timeout (attempt ${attempt}) — retrying.`);
+			throw new LLMError('Request timed out — retrying', 'TIMEOUT', true);
+		}
+		if (isGoogleKey) {
+			circuitBreaker.recordFailure(cbKey);
+			log(`[LLM] ⚠️ Network error (attempt ${attempt}): ${netErr.message}`);
+			const rotated = rotateAPIKey('network_error');
+			if (!rotated) throw new LLMError(netErr.message, 'NETWORK_ERROR', false);
+		}
+		if (isOpenRouterKey) {
+			circuitBreaker.recordFailure(cbKey);
+			log(`[LLM] ⚠️ OpenRouter network error (attempt ${attempt}): ${netErr.message}`);
+			const rotated = rotateOpenRouterKey('network_error');
+			if (rotated && fetchOptions?.headers?.Authorization) {
+				fetchOptions.headers.Authorization = `Bearer ${CUSTOM_PROVIDERS.openrouter.apiKey}`;
+			}
+		}
+		throw new LLMError(netErr.message, 'NETWORK_ERROR', true);
+	} finally {
+		clearTimeout(timeoutId);
+	}
+
+	if (response.status === 429 || response.status === 403) {
+		if (isGoogleKey) {
+			const body = await response.text();
+			const bodyLower = body.toLowerCase();
+			const isDailyQuota = bodyLower.includes('daily') || (bodyLower.includes('quota') && !bodyLower.includes('minute'));
+			const reason = isDailyQuota ? 'quota_exceeded' : 'rate_limited';
+			log(`[KeyRotator] ⚠️ Key [...${keyHint}] rate-limited/forbidden (${reason}) → rotating`);
+			const rotated = rotateAPIKey(reason);
+			if (!rotated) throw new QuotaExhaustedError();
+			throw new RateLimitError(keyHint);
+		} else if (isOpenRouterKey) {
+			const body = await response.text();
+			const bodyLower = body.toLowerCase();
+			const isDailyQuota = bodyLower.includes('daily') || (bodyLower.includes('quota') && !bodyLower.includes('minute')) || bodyLower.includes('credit');
+			const orReason = isDailyQuota ? 'quota_exceeded' : 'rate_limited';
+			log(`[OpenRouterKeys] ⚠️ Rate-limited/quota (${orReason}) → rotating`);
+			circuitBreaker.recordFailure(cbKey);
+			const rotated = rotateOpenRouterKey(orReason);
+			if (rotated && fetchOptions?.headers?.Authorization) {
+				fetchOptions.headers.Authorization = `Bearer ${CUSTOM_PROVIDERS.openrouter.apiKey}`;
+			}
+			if (!rotated) throw new QuotaExhaustedError();
+			throw new RateLimitError('OR-Key');
+		} else {
+			const body = await response.text();
+			throw new LLMError(`Custom provider rate-limited (HTTP ${response.status}): ${body}`, 'RATE_LIMIT', true);
+		}
+	}
+
+	if (response.status === 502 || response.status === 503) {
+		throw new LLMError(`Server ${response.status}`, 'SERVER_ERROR', true);
+	}
+
+	if (!response.ok) {
+		const body = await response.text();
+		const clean = body.includes('<html') ? 'Unexpected HTML response from server' : body;
+		if (isGoogleKey && response.status >= 500) {
+			circuitBreaker.recordFailure(cbKey);
+		}
+		throw new LLMError(`HTTP ${response.status}: ${clean}`, 'HTTP_ERROR', false);
+	}
+
+	if (isGoogleKey) {
+		circuitBreaker.recordSuccess(cbKey);
+	}
+	if (isOpenRouterKey) {
+		circuitBreaker.recordSuccess(cbKey);
+	}
+	return response;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📨 chatWithModel — Non-streaming (full response)
+// ═══════════════════════════════════════════════════════════════════
+export async function chatWithModel(model, messages, options = {}) {
+	// Gemini-only: always route through Google AI Studio (OpenAI-compatible endpoint)
+	return _chatOpenAISync(model, messages, options);
+}
+
+// ── OpenAI-compatible sync ──────────────────────────────────────────
+async function _chatOpenAISync(model, messages, options = {}) {
+	// Cache check
+	const cached = responseCache.get(messages, options);
+	if (cached) return cached;
+
+	const compressedMessages = compressForLLM(messages);
+
+	// 🔀 Resolve provider based on model ID
+	const requestModel = model || options._customModel || OPENAI_MODEL_ID;
+	const resolved = resolveProvider(requestModel);
+	const isCustom = resolved.provider !== 'google';
+	const isGemini = resolved.provider === 'google';
+
+	// Gemini models fully support image_url via the OpenAI-compatible endpoint in AI Studio
+	const cleanMessages = compressedMessages;
+
+	const oaiMessages = mapMessagesForOpenAI(cleanMessages);
+
+	const chatUrl = `${resolved.baseUrl}/chat/completions`;
+
+	if (isCustom) {
+		log(`[LLM] 🌐 Using custom provider: ${resolved.provider} | Model: ${resolved.model}`);
+	}
+
+	const startTime = Date.now();
+
+	const response = await withRetry(
+		(attempt) => {
+			const payload = JSON.stringify({
+				model: resolved.model,
+				messages: oaiMessages,
+				stream: false,
+				max_tokens: options.max_tokens ?? 65536,
+				temperature: options.temperature ?? 0.7
+			});
+
+			const headers = {
+				'Content-Type': 'application/json',
+				'Authorization': `Bearer ${isCustom ? resolved.apiKey : state.OPENAI_API_KEY}`,
+				...resolved.extraHeaders
+			};
+
+			return keyAwareFetch(
+				chatUrl,
+				{ method: 'POST', headers, body: payload },
+				attempt
+			);
+		},
+		isCustom ? 5 : MAX_RETRY_ATTEMPTS,
+		`[${resolved.provider} Sync]`
+	);
+
+	const data = await response.json();
+	const msg = data.choices?.[0]?.message ?? {};
+	// Thinking models (e.g. kimi-k2.6) return response in reasoning_content when content is null
+	const content = msg.content ?? msg.reasoning_content ?? '';
+
+	healthMonitor.record(resolved.model, { success: true, latencyMs: Date.now() - startTime });
+	responseCache.set(messages, options, content);
+	return content;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔧 chatCompletionWithTools — Non-streaming with native function calling
+// ═══════════════════════════════════════════════════════════════════
+export async function chatCompletionWithTools(model, messages, tools, options = {}) {
+	const compressedMessages = options.skipCompress
+		? messages
+		: compressForLLM(messages);
+	const oaiMessages = mapMessagesForOpenAI(compressedMessages);
+
+	const requestModel = model || options._customModel || OPENAI_MODEL_ID;
+	const resolved = resolveProvider(requestModel);
+	const isCustom = resolved.provider !== 'google';
+	const chatUrl = `${resolved.baseUrl}/chat/completions`;
+	const startTime = Date.now();
+
+	const response = await withRetry(
+		(attempt) => {
+			const payload = JSON.stringify({
+				model: resolved.model,
+				messages: oaiMessages,
+				stream: false,
+				max_tokens: options.max_tokens ?? 65536,
+				temperature: options.temperature ?? 0.7,
+				tools: tools ?? [],
+				tool_choice: options.tool_choice ?? 'auto'
+			});
+
+			const headers = {
+				'Content-Type': 'application/json',
+				'Authorization': `Bearer ${isCustom ? resolved.apiKey : state.OPENAI_API_KEY}`,
+				...resolved.extraHeaders
+			};
+
+			return keyAwareFetch(chatUrl, { method: 'POST', headers, body: payload }, attempt);
+		},
+		isCustom ? 5 : MAX_RETRY_ATTEMPTS,
+		`[${resolved.provider} Tools]`
+	);
+
+	const data = await response.json();
+
+	if (data.error) {
+		const errMsg = data.error.message || JSON.stringify(data.error);
+		const isMalformed = /MALFORMED_FUNCTION_CALL/i.test(errMsg);
+		throw new LLMError(errMsg, isMalformed ? 'MALFORMED_FUNCTION_CALL' : 'API_ERROR', isMalformed);
+	}
+
+	const choice = data.choices?.[0];
+	if (!choice?.message && choice?.finish_reason === 'MALFORMED_FUNCTION_CALL') {
+		throw new LLMError('MALFORMED_FUNCTION_CALL', 'MALFORMED_FUNCTION_CALL', true);
+	}
+
+	healthMonitor.record(resolved.model, { success: true, latencyMs: Date.now() - startTime });
+	return data;
+}
+
+
+
+// ═══════════════════════════════════════════════════════════════════
+// 📡 chatWithModelStream — Streaming
+// ═══════════════════════════════════════════════════════════════════
+export async function chatWithModelStream(model, messages, onChunk, streamOpts = {}) {
+	// Gemini-only: always route through Google AI Studio (OpenAI-compatible endpoint)
+	return _chatOpenAIStream(model, messages, onChunk, streamOpts);
+}
+
+// ── OpenAI stream ──────────────────────────────────────────────────
+async function _chatOpenAIStream(model, messages, onChunk, streamOpts = {}) {
+	const compressedMessages = compressForLLM(messages);
+
+	// 🔀 Resolve provider based on model ID
+	const requestModel = model || streamOpts._customModel || OPENAI_MODEL_ID;
+	const resolved = resolveProvider(requestModel);
+	const isCustom = resolved.provider !== 'google';
+	const isGemini = resolved.provider === 'google';
+
+	// Gemini models fully support image_url via the OpenAI-compatible endpoint in AI Studio
+	const cleanMessages = compressedMessages;
+
+	const oaiMessages = mapMessagesForOpenAI(cleanMessages);
+
+	const chatUrl = `${resolved.baseUrl}/chat/completions`;
+
+	if (isCustom) {
+		log(`[LLM] 🌐 Streaming via: ${resolved.provider} | Model: ${resolved.model}`);
+	} else {
+		log('[LLM] 🪄 OpenAI stream starting…');
+	}
+
+	return await withRetry(
+		async (attempt) => {
+			const payload = JSON.stringify({
+				model: resolved.model,
+				messages: oaiMessages,
+				stream: true,
+				max_tokens: streamOpts.max_tokens ?? 65536,
+				temperature: streamOpts.temperature ?? 0.7
+			});
+
+			const headers = {
+				'Content-Type': 'application/json',
+				'Authorization': `Bearer ${isCustom ? resolved.apiKey : state.OPENAI_API_KEY}`,
+				...resolved.extraHeaders
+			};
+
+			const response = await keyAwareFetch(
+				chatUrl,
+				{ method: 'POST', headers, body: payload },
+				attempt
+			);
+			return await _consumeOpenAIStream(response, onChunk, streamOpts);
+		},
+		isCustom ? 5 : MAX_RETRY_ATTEMPTS,
+		`[${resolved.provider} Stream]`
+	);
+}
+
+// ── SSE consumer (reusable) ────────────────────────────────────────
+async function _consumeOpenAIStream(response, onChunk, streamOpts = {}) {
+	const reader = response.body.getReader();
+	const decoder = new TextDecoder('utf-8');
+
+	let fullText = '';
+	let fullThinking = '';
+	let buffer = '';
+
+	try {
+		while (true) {
+			const { done, value } = await reader.read();
+			if (done) break;
+
+			buffer += decoder.decode(value, { stream: true });
+			const lines = buffer.split('\n');
+			buffer = lines.pop() ?? '';
+
+			for (const line of lines) {
+				const trimmed = line.trim();
+				if (!trimmed) continue;
+				console.log("[Raw SSE Line]:", trimmed);
+				if (!trimmed.startsWith('data:')) continue;
+
+				const jsonStr = trimmed.slice(5).trim();
+				if (jsonStr === '[DONE]') continue;
+
+				let json;
+				try { json = JSON.parse(jsonStr); } catch { continue; }
+
+				const choice = json.choices?.[0];
+				if (choice?.finish_reason && choice.finish_reason.includes('MALFORMED_FUNCTION_CALL')) {
+					const hasSentContent = fullText.length > 0 || fullThinking.length > 0;
+					log(`[LLM] ⚠️ Malformed function call finish reason detected (hasSentContent: ${hasSentContent}).`);
+					throw new LLMError(
+						'Malformed function call from Gemini API gateway',
+						'MALFORMED_FUNCTION_CALL',
+						!hasSentContent
+					);
+				}
+
+				const delta = choice?.delta;
+				if (!delta) continue;
+
+				if (delta.thinking) {
+					fullThinking += delta.thinking;
+					streamOpts.onThinkingChunk?.(delta.thinking);
+				}
+
+				if (delta.content) {
+					fullText += delta.content;
+					await onChunk?.(delta.content);
+				}
+			}
+		}
+	} finally {
+		reader.releaseLock();
+	}
+
+	return { text: fullText, thinking: fullThinking };
+}
+
+
+
+// ═══════════════════════════════════════════════════════════════════
+// 🧩 Agent Context Builder
+// ═══════════════════════════════════════════════════════════════════
+async function _prepareAgentContext(agentKey, messages, options) {
+	let agent = { ...AGENTS[agentKey] };
+	const custom = globalThis.agentCustomizations?.[agentKey];
+	if (custom) {
+		if (custom.model) agent.model = custom.model;
+		if (custom.systemPrompt) {
+			agent.systemPrompt = `${agent.systemPrompt}\n\n[Custom Directives]\n${custom.systemPrompt}`;
+		}
+		if (custom.skills && custom.skills.length > 0) {
+			agent.specialties = [...new Set([...(agent.specialties || []), ...custom.skills])];
+			agent.systemPrompt = `${agent.systemPrompt}\n\n[Assigned Skills & Capabilities]\nYou have been assigned the following capabilities/skills: ${custom.skills.join(', ')}`;
+		}
+	}
+	const intent = options.intent || 'chat';
+	const chatMode = options.mode || 'planning';
+
+	let finalMessages = messages.map(m => {
+		if (m.content && typeof m.content === 'string') {
+			let content = m.content;
+			// Strip legacy <tool_code> and <tool_output> blocks and tags
+			content = content.replace(/<tool_code>[\s\S]*?<\/tool_code>/gi, '');
+			content = content.replace(/<tool_output>[\s\S]*?<\/tool_output>/gi, '');
+			content = content.replace(/<\/?tool_code>/gi, '');
+			content = content.replace(/<\/?tool_output>/gi, '');
+			return { ...m, content };
+		}
+		return m;
+	});
+	let searchHappened = false;
+	let searchQuery = '';
+
+	const hasWorkspaceContext = !!(
+		options.workspacePath || options.projectFiles?.length > 0
+	);
+
+	// ── Web search enrichment
+	if (isWebSearchConfigured() && (!hasWorkspaceContext || options.deepSearch)) {
+		try {
+			const lastUserMsg = finalMessages.filter(m => m.role === 'user').pop();
+			if (lastUserMsg) {
+				const searchResult = await smartSearch(lastUserMsg.content, options.deepSearch);
+				if (searchResult.needed && searchResult.formatted) {
+					searchHappened = true;
+					searchQuery = searchResult.query ?? '';
+
+					// أدخل نتائج البحث في آخر رسالة مستخدم
+					const lastIdx = finalMessages
+						.map((m, i) => m.role === 'user' ? i : -1)
+						.filter(i => i !== -1)
+						.pop();
+
+					if (lastIdx !== undefined) {
+						finalMessages[lastIdx] = {
+							...finalMessages[lastIdx],
+							content: `${finalMessages[lastIdx].content}\n\n🔍 [Search: "${searchQuery}"]\n${searchResult.formatted}`,
+							...(searchResult.image && {
+								images: [...(finalMessages[lastIdx].images ?? []), searchResult.image]
+							})
+						};
+					}
+				}
+			}
+		} catch (e) {
+			log(`[LLM] ⚠️ Web search failed: ${e.message}`);
+		}
+	}
+
+	// ── Memory / flow / editor context
+	let memoryCtx = '', flowCtx = '', editorCtx = '';
+	const userMsg = finalMessages.filter(m => m.role === 'user').pop()?.content ?? '';
+	try {
+		const [{ agentMemory }, { flowAwareness }] = await Promise.all([
+			import('./agent-memory.js'),
+			import('./flow-awareness.js')
+		]);
+
+		// Import editorState from dedicated module (avoids circular dependency with server.js)
+		const { editorState } = await import('../state/editor-state.js');
+
+		// 🔒 PHASE FIX — عزل الذاكرة لكل مشروع:
+		// نمرّر projectId (مسار الـ workspace) لـ buildMemoryContext عشان
+		// الوكيل يجيب ذاكرته من المشروع الحالي فقط، مش من مشاريع قديمة.
+		const projectId = options.workspacePath || options.sessionId || null;
+		memoryCtx = agentMemory.buildMemoryContext(agentKey, userMsg, projectId);
+		const sid = options.sessionId || options.sid || 'default-session';
+		flowCtx = flowAwareness.buildFlowContext(sid);
+
+		if (editorState.openFile) {
+			editorCtx = [
+				'\n[Editor State]',
+				`Open File: ${editorState.openFile}`,
+				`Cursor Line: ${editorState.cursorLine}`,
+				`Selected Text: ${editorState.selectedText}`
+			].join('\n') + '\n';
+		}
+	} catch { /* non-critical */ }
+
+
+	// ── Phase 44: Smart Context Injection (CLAUDE.md pattern)
+	// Pulls the most relevant sections from PROJECT_MEMORY.md based on
+	// the user's message and (optionally) recent errors from logs/errors.log.
+	let smartContext = '';
+	try {
+		const { buildSmartContext } = await import('./smart-context-injector.js');
+		smartContext = await buildSmartContext(agentKey, options.originalMessage || userMsg, {
+			intent: options.intent,
+			workspacePath: options.workspacePath
+		});
+	} catch (e) {
+		log(`[LLM] ⚠️ Smart context injection skipped: ${e.message}`);
+	}
+
+	// ── System prompt
+	const nativeToolsMode = options.nativeToolsMode === true;
+
+	// Phase 46: Intelligent Context Pruning and Deduplication
+	let optimizedKnowledgeCtx = (options.knowledgeContext ?? '') + editorCtx + smartContext;
+	let optimizedAmbientCtx = options.ambientContext ?? null;
+	try {
+		const { deduplicateContext, optimizeCodeContext } = await import('./intelligent-token-optimizer.js');
+		optimizedKnowledgeCtx = deduplicateContext(optimizedKnowledgeCtx);
+		if (options.projectFiles) {
+			for (const file of options.projectFiles) {
+				if (file.content) {
+					file.content = optimizeCodeContext(file.path, file.content);
+				}
+			}
+		}
+		if (optimizedAmbientCtx && typeof optimizedAmbientCtx === 'string') {
+			optimizedAmbientCtx = deduplicateContext(optimizedAmbientCtx);
+		}
+	} catch (optErr) {
+		log(`[LLM] ⚠️ Token optimization failed: ${optErr.message}`);
+	}
+
+	let systemContent = await buildModularSystemPrompt(agent, agentKey, {
+		intent, searchHappened, searchQuery,
+		projectFiles: options.projectFiles ?? [],
+		knowledgeContext: optimizedKnowledgeCtx,
+		workspacePath: options.workspacePath ?? '',
+		ambientContext: optimizedAmbientCtx,
+		diagnostics: options.diagnostics ?? null,
+		memoryContext: memoryCtx,
+		flowContext: flowCtx,
+		mode: chatMode,
+		userMessage: options.originalMessage || userMsg,
+		nativeToolsMode
+	});
+
+	// Inject dynamic real-time host system clock time context
+	systemContent += '\n' + timeAwareness.generateTimePromptInjection();
+
+	// ── Phase 41: Intelligent History Compaction
+	// Compress old messages into a summary if the history has grown too large.
+	try {
+		const { shouldCompact, compactHistory } = await import('./history-compactor.js');
+		if (shouldCompact(finalMessages)) {
+			const before = finalMessages.length;
+			finalMessages = await compactHistory(finalMessages, agentKey);
+			log(`[LLM] 🗜️ History compacted: ${before} → ${finalMessages.length} messages`);
+		}
+	} catch (compactErr) {
+		log(`[LLM] ⚠️ History compaction skipped: ${compactErr.message}`);
+	}
+
+	finalMessages = [{ role: 'system', content: systemContent }, ...finalMessages];
+	return { finalMessages, chatMode };
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 Public Agent APIs
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Stream response from an agent.
+ * @param {string}   agentKey   - Agent identifier
+ * @param {object[]} messages   - Conversation history
+ * @param {object}   options    - { intent, mode, enableNativeTools, streamOpts, … }
+ * @param {Function} onChunk    - Called for each text chunk
+ */
+export async function chatAgentStream(agentKey, messages, options = {}, onChunk) {
+	const agent = AGENTS[agentKey];
+	if (!agent) {
+		log(`[LLM] ⚠️ Unknown agent "${agentKey}" — falling back`);
+		return chatWithModelStream(MODELS.FALLBACK, messages, onChunk);
+	}
+
+	const { finalMessages, chatMode } = await _prepareAgentContext(
+		agentKey, messages, { ...options, isStream: true }
+	);
+
+	const model = OPENAI_MODEL_ID || MODELS.FALLBACK || MODELS.CHAT || agent.model;
+
+	const useNativeTools = isToolCapable(model) && options.enableNativeTools !== false;
+
+	const streamOpts = {
+		temperature: chatMode === 'fast' ? 0.7 : 0.3,
+		...options.streamOpts,
+		...(useNativeTools && { tools: AGENT_TOOLS })
+	};
+
+	if (useNativeTools) {
+		log(`[LLM] 🔧 Native tools ENABLED for: ${model}`);
+	}
+
+	return chatWithModelStream(model, finalMessages, onChunk, streamOpts);
+}
+
+/** Build agent system prompt + message array (exported for native tool loop). */
+export async function prepareAgentContext(agentKey, messages, options = {}) {
+	return _prepareAgentContext(agentKey, messages, options);
+}
+
+/**
+ * Non-streaming response from an agent.
+ * @param {string}   agentKey - Agent identifier
+ * @param {object[]} messages - Conversation history
+ * @param {object}   options  - Extra options
+ */
+export async function chatAgent(agentKey, messages, options = {}) {
+	const agent = AGENTS[agentKey];
+	if (!agent) {
+		log(`[LLM] ⚠️ Unknown agent "${agentKey}" — falling back`);
+		return chatWithModel(MODELS.FALLBACK, messages, options);
+	}
+
+	const { finalMessages } = await _prepareAgentContext(agentKey, messages, options);
+
+	const model = OPENAI_MODEL_ID || MODELS.FALLBACK || MODELS.CHAT || agent.model;
+
+	try {
+		return await chatWithModel(model, finalMessages, {
+			...options,
+			temperature: options.temperature ?? agent.temperature
+		});
+	} catch (error) {
+		log(`[LLM] ❌ chatAgent failed for "${agentKey}": ${error.message}`);
+		throw error;
+	}
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📊 Diagnostics — لعرض حالة النظام عبر API
+// ═══════════════════════════════════════════════════════════════════
+export function getLLMDiagnostics() {
+	return {
+		timestamp: new Date().toISOString(),
+		cache: responseCache.stats,
+		circuitBreaker: circuitBreaker.getStats(),
+		models: healthMonitor.getAll(),
+		config: {
+			provider: 'google-gemini',
+			model: OPENAI_MODEL_ID || MODELS.FALLBACK,
+			maxRetries: MAX_RETRY_ATTEMPTS
+		}
+	};
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🔧 Gemini Native REST API Helpers
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Convert OpenAPI parameter schema (lowercase type names)
+ * to strict Gemini native format (uppercase type names, recursive).
+ */
+export function convertToGeminiSchema(openAISchema) {
+	if (!openAISchema || typeof openAISchema !== 'object') {
+		return { type: 'OBJECT', properties: {} };
+	}
+
+	const geminiSchema = {
+		type: (openAISchema.type || 'object').toUpperCase()
+	};
+
+	if (openAISchema.description) {
+		geminiSchema.description = openAISchema.description;
+	}
+
+	if (openAISchema.properties) {
+		geminiSchema.properties = {};
+		for (const [key, prop] of Object.entries(openAISchema.properties)) {
+			geminiSchema.properties[key] = convertToGeminiSchema(prop);
+		}
+	}
+
+	if (openAISchema.required) {
+		geminiSchema.required = openAISchema.required;
+	}
+
+	if (geminiSchema.type === 'ARRAY') {
+		geminiSchema.items = openAISchema.items ? convertToGeminiSchema(openAISchema.items) : { type: 'STRING' };
+	} else if (openAISchema.items) {
+		geminiSchema.items = convertToGeminiSchema(openAISchema.items);
+	}
+
+	if (openAISchema.enum) {
+		geminiSchema.enum = openAISchema.enum;
+	}
+
+	return geminiSchema;
+}
+
+/**
+ * Translate standard OpenAI-format messages into native Gemini content structures.
+ * Also parses out the system instruction from system messages.
+ */
+export function mapMessagesToGeminiNative(messages) {
+	const contents = [];
+	let systemInstruction = null;
+
+	const toolCallIdMap = new Map();
+
+	// First pass: scan for tool call definitions to match call IDs to function names
+	for (const msg of messages) {
+		if (msg.tool_calls?.length) {
+			for (const tc of msg.tool_calls) {
+				if (tc.id && tc.function?.name) {
+					toolCallIdMap.set(tc.id, tc.function.name);
+				}
+			}
+		}
+	}
+
+	let pendingFunctionParts = [];
+
+	for (let i = 0; i < messages.length; i++) {
+		const msg = messages[i];
+
+		if (msg.role === 'system') {
+			systemInstruction = {
+				parts: [{ text: typeof msg.content === 'string' ? msg.content : String(msg.content ?? '') }]
+			};
+			continue;
+		}
+
+		// Group consecutive function responses into a single message
+		if (msg.role === 'tool') {
+			let responseData = {};
+			try {
+				responseData = typeof msg.content === 'string' ? JSON.parse(msg.content) : (msg.content ?? {});
+			} catch (e) {
+				responseData = { output: String(msg.content) };
+			}
+			if (typeof responseData !== 'object' || responseData === null || Array.isArray(responseData)) {
+				responseData = { output: responseData };
+			}
+
+			const resolvedToolName = toolCallIdMap.get(msg.tool_call_id) || msg.name || 'unknown_tool';
+
+			pendingFunctionParts.push({
+				functionResponse: {
+					name: resolvedToolName,
+					response: responseData
+				}
+			});
+
+			const nextMsg = messages[i + 1];
+			if (!nextMsg || nextMsg.role !== 'tool') {
+				contents.push({
+					role: 'function',
+					parts: pendingFunctionParts
+				});
+				pendingFunctionParts = [];
+			}
+			continue;
+		}
+
+		const parts = [];
+		const sig = msg.thoughtSignature || msg.thought_signature;
+
+		if (msg.tool_calls?.length) {
+			// Preserve assistant reasoning/thought content if present
+			if (msg.content) {
+				const textPart = { text: msg.content };
+				if (sig) {
+					textPart.thought_signature = sig;
+					textPart.thoughtSignature = sig;
+				}
+				parts.push(textPart);
+			}
+
+			for (let idx = 0; idx < msg.tool_calls.length; idx++) {
+				const tc = msg.tool_calls[idx];
+				let args = {};
+				try {
+					args = typeof tc.function?.arguments === 'string'
+						? JSON.parse(tc.function.arguments)
+						: (tc.function?.arguments ?? {});
+				} catch (e) {
+					args = {};
+				}
+				const part = {
+					functionCall: {
+						name: tc.function?.name,
+						args
+					}
+				};
+				if (sig && !msg.content && idx === 0) {
+					part.thought_signature = sig;
+					part.thoughtSignature = sig;
+				}
+				parts.push(part);
+			}
+			contents.push({
+				role: 'model',
+				parts
+			});
+			continue;
+		}
+
+		const role = msg.role === 'assistant' ? 'model' : 'user';
+		const part = {
+			text: typeof msg.content === 'string' ? msg.content : String(msg.content ?? '')
+		};
+		if (role === 'model' && sig) {
+			part.thought_signature = sig;
+			part.thoughtSignature = sig;
+		}
+		parts.push(part);
+
+		contents.push({
+			role,
+			parts
+		});
+	}
+
+	return { contents, systemInstruction };
+}
+
+/**
+ * Execute native generateContent REST call for Gemini.
+ * Converts input schemas to uppercase parameters and translates output back to standard OpenAI choices format.
+ */
+export async function chatCompletionWithGeminiNative(model, messages, tools, options = {}) {
+	const { contents, systemInstruction } = mapMessagesToGeminiNative(messages);
+
+	const geminiTools = [];
+	if (tools?.length) {
+		const functionDeclarations = tools.map(t => {
+			const fn = t.function || t;
+			return {
+				name: fn.name,
+				description: fn.description || '',
+				parameters: convertToGeminiSchema(fn.parameters)
+			};
+		});
+		geminiTools.push({ functionDeclarations });
+	}
+
+	const requestModel = model || OPENAI_MODEL_ID;
+	const nativeUrl = `https://generativelanguage.googleapis.com/v1beta/models/${requestModel}:generateContent`;
+	const startTime = Date.now();
+
+	const response = await withRetry(
+		(attempt) => {
+			const payload = JSON.stringify({
+				contents,
+				...(systemInstruction && { systemInstruction }),
+				...(geminiTools.length > 0 && { tools: geminiTools })
+			});
+
+			const headers = {
+				'Content-Type': 'application/json',
+				'x-goog-api-key': state.OPENAI_API_KEY
+			};
+
+			return keyAwareFetch(nativeUrl, { method: 'POST', headers, body: payload }, attempt);
+		},
+		MAX_RETRY_ATTEMPTS,
+		`[Gemini Native Tools]`
+	);
+
+	const data = await response.json();
+
+	if (data.error) {
+		const errMsg = data.error.message || JSON.stringify(data.error);
+		throw new LLMError(errMsg, 'API_ERROR', false);
+	}
+
+	const candidate = data.candidates?.[0];
+	const nativeContent = candidate?.content;
+	const parts = nativeContent?.parts || [];
+
+	let content = '';
+	const toolCalls = [];
+	let thoughtSignature = null;
+
+	for (const part of parts) {
+		if (part.text) {
+			content += part.text;
+		}
+		if (part.thoughtSignature) {
+			thoughtSignature = part.thoughtSignature;
+		}
+		if (part.thought_signature) {
+			thoughtSignature = part.thought_signature;
+		}
+		if (part.functionCall) {
+			const fc = part.functionCall;
+			toolCalls.push({
+				id: `call_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
+				type: 'function',
+				function: {
+					name: fc.name,
+					arguments: JSON.stringify(fc.args || {})
+				}
+			});
+		}
+	}
+
+	let finishReason = 'stop';
+	if (toolCalls.length > 0) {
+		finishReason = 'tool_calls';
+	} else if (candidate?.finishReason) {
+		finishReason = candidate.finishReason.toLowerCase();
+	}
+
+	healthMonitor.record(requestModel, { success: true, latencyMs: Date.now() - startTime });
+
+	return {
+		choices: [
+			{
+				message: {
+					role: 'assistant',
+					content: content || null,
+					...(toolCalls.length > 0 && { tool_calls: toolCalls }),
+					...(thoughtSignature && { thoughtSignature })
+				},
+				finish_reason: finishReason
+			}
+		]
+	};
+}
+

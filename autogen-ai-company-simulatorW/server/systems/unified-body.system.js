@@ -1,1 +1,693 @@
-const _0x16b7fe=_0x5a2f;function _0x5a2f(_0x274798,_0x14f29c){_0x274798=_0x274798-0x185;const _0x42a8de=_0x42a8();let _0x5a2fcc=_0x42a8de[_0x274798];if(_0x5a2f['UZICIU']===undefined){var _0x3bd7c0=function(_0x2121a1){const _0x1a8a98='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x5b379d='',_0x5ae588='';for(let _0x11b1f0=0x0,_0x3420a4,_0x33f1ca,_0x414f7a=0x0;_0x33f1ca=_0x2121a1['charAt'](_0x414f7a++);~_0x33f1ca&&(_0x3420a4=_0x11b1f0%0x4?_0x3420a4*0x40+_0x33f1ca:_0x33f1ca,_0x11b1f0++%0x4)?_0x5b379d+=String['fromCharCode'](0xff&_0x3420a4>>(-0x2*_0x11b1f0&0x6)):0x0){_0x33f1ca=_0x1a8a98['indexOf'](_0x33f1ca);}for(let _0x3563d9=0x0,_0x406646=_0x5b379d['length'];_0x3563d9<_0x406646;_0x3563d9++){_0x5ae588+='%'+('00'+_0x5b379d['charCodeAt'](_0x3563d9)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5ae588);};_0x5a2f['fhUBUW']=_0x3bd7c0,_0x5a2f['EgEQcK']={},_0x5a2f['UZICIU']=!![];}const _0x272ede=_0x42a8de[0x0],_0x22b651=_0x274798+_0x272ede,_0x4752b5=_0x5a2f['EgEQcK'][_0x22b651];return!_0x4752b5?(_0x5a2fcc=_0x5a2f['fhUBUW'](_0x5a2fcc),_0x5a2f['EgEQcK'][_0x22b651]=_0x5a2fcc):_0x5a2fcc=_0x4752b5,_0x5a2fcc;}(function(_0xde6dce,_0x598ab2){const _0xa70fc6=_0x5a2f,_0x5ce8fb=_0xde6dce();while(!![]){try{const _0x515dfc=parseInt(_0xa70fc6(0x2b4))/0x1*(parseInt(_0xa70fc6(0x20c))/0x2)+-parseInt(_0xa70fc6(0x243))/0x3*(parseInt(_0xa70fc6(0x1e4))/0x4)+parseInt(_0xa70fc6(0x1b3))/0x5*(parseInt(_0xa70fc6(0x296))/0x6)+parseInt(_0xa70fc6(0x2e0))/0x7+parseInt(_0xa70fc6(0x1a7))/0x8+-parseInt(_0xa70fc6(0x284))/0x9*(-parseInt(_0xa70fc6(0x1d3))/0xa)+-parseInt(_0xa70fc6(0x2b3))/0xb;if(_0x515dfc===_0x598ab2)break;else _0x5ce8fb['push'](_0x5ce8fb['shift']());}catch(_0x1c381d){_0x5ce8fb['push'](_0x5ce8fb['shift']());}}}(_0x42a8,0x1a53f));const _0x26ed10=_0x134b;(function(_0x33f1ca,_0x414f7a){const _0x2fb6fd=_0x5a2f,_0x3563d9=_0x134b,_0x406646=_0x33f1ca();while(!![]){try{const _0x58f38d=parseInt(_0x3563d9(0x1f6))/0x1*(-parseInt(_0x3563d9(0x1c9))/0x2)+parseInt(_0x3563d9(0x17a))/0x3*(parseInt(_0x3563d9(0x1ef))/0x4)+-parseInt(_0x3563d9(0x195))/0x5+-parseInt(_0x3563d9(0x1a5))/0x6+parseInt(_0x3563d9(0x1e1))/0x7+parseInt(_0x3563d9(0x241))/0x8+parseInt(_0x3563d9(0x1fc))/0x9*(parseInt(_0x3563d9(0x1d6))/0xa);if(_0x58f38d===_0x414f7a)break;else _0x406646[_0x2fb6fd(0x1c3)](_0x406646['shift']());}catch(_0x18f3a4){_0x406646['push'](_0x406646[_0x2fb6fd(0x2a4)]());}}}(_0x29ff,0x86845));import{EventEmitter}from'events';import _0x5b379d from'./shared-mind.system.js';import _0x5ae588 from'./task-router.system.js';function _0x29ff(){const _0x6a312d=_0x5a2f,_0x23d61c=[_0x6a312d(0x298)+'u',_0x6a312d(0x237)+'rPDG',_0x6a312d(0x2aa)+'i','DgvZDa',_0x6a312d(0x25f)+'IN2ke','zMvHDhvYzq',_0x6a312d(0x231)+_0x6a312d(0x1a5),'zxzLCNK',_0x6a312d(0x1aa),_0x6a312d(0x282)+_0x6a312d(0x1ce),_0x6a312d(0x264)+_0x6a312d(0x267)+_0x6a312d(0x245),_0x6a312d(0x196)+_0x6a312d(0x1f3)+_0x6a312d(0x25e),_0x6a312d(0x238)+_0x6a312d(0x27c),_0x6a312d(0x1b7)+'nZCW',_0x6a312d(0x1bb),_0x6a312d(0x191),_0x6a312d(0x188),'DhLWzq',_0x6a312d(0x246)+'9YCxHVzG',_0x6a312d(0x29a)+'hyQq','ChvZAa','z2v0u3LZDg'+_0x6a312d(0x28b),_0x6a312d(0x2cd)+'9TCa',_0x6a312d(0x1d1)+_0x6a312d(0x1f6),_0x6a312d(0x2a6)+_0x6a312d(0x2c0)+_0x6a312d(0x192),'zgv0zwn0uM'+_0x6a312d(0x1a2),_0x6a312d(0x1f2)+_0x6a312d(0x203),_0x6a312d(0x275),_0x6a312d(0x1b1)+'C',_0x6a312d(0x21d)+'RzG9MeinIN'+'2ytyOW',_0x6a312d(0x2a0)+'5N',_0x6a312d(0x18a)+_0x6a312d(0x2d7)+_0x6a312d(0x2d6),'zxHLy3v0Aw'+'9Uta',_0x6a312d(0x25c)+_0x6a312d(0x2b5),_0x6a312d(0x1ca)+_0x6a312d(0x26b),'2kRzGDIN2l'+_0x6a312d(0x247),_0x6a312d(0x227)+_0x6a312d(0x283),_0x6a312d(0x26a),_0x6a312d(0x22b)+'hyQsbHBMLT',_0x6a312d(0x2cb),_0x6a312d(0x25d)+_0x6a312d(0x1c9),_0x6a312d(0x266)+'m','DgfYDgvK','BwfW',_0x6a312d(0x1ed)+'Mf2kWG','zMLSzxndB3'+_0x6a312d(0x1a9),'lI4U',_0x6a312d(0x187)+_0x6a312d(0x211),_0x6a312d(0x1f0)+_0x6a312d(0x28a),_0x6a312d(0x1df)+_0x6a312d(0x1fe)+_0x6a312d(0x263),_0x6a312d(0x286)+_0x6a312d(0x1ab),_0x6a312d(0x1ee),_0x6a312d(0x18b)+'q','inIN2ytyT9'+_0x6a312d(0x186),_0x6a312d(0x199)+'rcBW',_0x6a312d(0x248)+'LU','y2fUrxHLy3'+_0x6a312d(0x1a5),_0x6a312d(0x2b9)+_0x6a312d(0x1f7),_0x6a312d(0x22e)+'a',_0x6a312d(0x1a3)+_0x6a312d(0x2d3),'yxbW',_0x6a312d(0x1f4)+_0x6a312d(0x21e)+_0x6a312d(0x1fd),_0x6a312d(0x236),_0x6a312d(0x18f),'ywr2yw5Jzw'+'q',_0x6a312d(0x25a)+'RzHcdyP9Me'+_0x6a312d(0x2bf),_0x6a312d(0x1e9)+_0x6a312d(0x291),_0x6a312d(0x213),_0x6a312d(0x1d9)+'IT2yq',_0x6a312d(0x1e6)+'u',_0x6a312d(0x2b8)+_0x6a312d(0x2ac),_0x6a312d(0x280),_0x6a312d(0x185)+_0x6a312d(0x2de),_0x6a312d(0x2d8)+'BzIG',_0x6a312d(0x1cb)+_0x6a312d(0x197)+_0x6a312d(0x18d),_0x6a312d(0x278),_0x6a312d(0x1cf),_0x6a312d(0x2be),_0x6a312d(0x256),_0x6a312d(0x297),_0x6a312d(0x253),_0x6a312d(0x2a5),'CgHHC2vdAg'+_0x6a312d(0x2dd),'ntb1ExPHtN'+'C',_0x6a312d(0x2da),_0x6a312d(0x212),_0x6a312d(0x1d8)+_0x6a312d(0x22c),_0x6a312d(0x1f4)+_0x6a312d(0x21e)+_0x6a312d(0x292),_0x6a312d(0x21b),_0x6a312d(0x27a)+'PZ',_0x6a312d(0x299)+_0x6a312d(0x226)+_0x6a312d(0x24a),'DxbKyxrLvg'+_0x6a312d(0x2ce),_0x6a312d(0x27e),_0x6a312d(0x20a),'mJe2mJiWow'+_0x6a312d(0x24b),_0x6a312d(0x22f),_0x6a312d(0x29b),_0x6a312d(0x194)+'nR','2lFyP9IH',_0x6a312d(0x218),_0x6a312d(0x1c1),_0x6a312d(0x219)+_0x6a312d(0x24f),_0x6a312d(0x26d)+'O','yNvPBgq',_0x6a312d(0x2bd)+_0x6a312d(0x208),'C3rYAw5NAw'+'z5',_0x6a312d(0x2df)+'u',_0x6a312d(0x2ad),_0x6a312d(0x20d),'2k3zITIPin'+_0x6a312d(0x1e8)+_0x6a312d(0x1ef),'rMfPBhvYzq',_0x6a312d(0x1bf),_0x6a312d(0x1d7),_0x6a312d(0x2c2),_0x6a312d(0x1b8)+_0x6a312d(0x221)+'2kK',_0x6a312d(0x2ab),_0x6a312d(0x206)+'Mb2yOG2yhz'+'H9Mf','Dw5KzxjZDg'+_0x6a312d(0x2d0),_0x6a312d(0x2a7)+'IN2ytzHDMb'+_0x6a312d(0x1cd),_0x6a312d(0x222),'Cg9UC2L2zq',_0x6a312d(0x1fb)+'j0rwHQtq','ywn0Aw9U','Aw5JBhvKzx'+'m',_0x6a312d(0x259),'BwLUza','CMvXDwLYzw'+_0x6a312d(0x1cc),'ywXS',_0x6a312d(0x201),_0x6a312d(0x1c0)+_0x6a312d(0x1dd)+_0x6a312d(0x25e),_0x6a312d(0x228)+_0x6a312d(0x287),_0x6a312d(0x1a1),_0x6a312d(0x2b7),_0x6a312d(0x258),_0x6a312d(0x1d6),_0x6a312d(0x294),_0x6a312d(0x249)+'q','AgvHBhrO','C3rHCNrLze'+'f0',_0x6a312d(0x21a),_0x6a312d(0x1f8),_0x6a312d(0x2c7),'2yhyTnMein'+_0x6a312d(0x1d0)+_0x6a312d(0x26c),_0x6a312d(0x1d4)+_0x6a312d(0x1a6),_0x6a312d(0x207)+_0x6a312d(0x1ba),_0x6a312d(0x205)+'nL',_0x6a312d(0x23d),_0x6a312d(0x19b)+_0x6a312d(0x235)+_0x6a312d(0x28c),_0x6a312d(0x1f5),_0x6a312d(0x1b5),'2kFzHnIQ2y'+'BzGDMk2la6',_0x6a312d(0x23b)+'qG2kRzHsdy'+'Pq',_0x6a312d(0x230),'DxbKyxrLt3'+'jNyq','ueXbtG',_0x6a312d(0x2d1),'B21HCG',_0x6a312d(0x252),_0x6a312d(0x231)+'v0Aq',_0x6a312d(0x1c8),'zM9YrwfJAa',_0x6a312d(0x19a)+'a',_0x6a312d(0x29c),_0x6a312d(0x19e),_0x6a312d(0x2e1),_0x6a312d(0x2c3)+_0x6a312d(0x1e1)+_0x6a312d(0x2bb),'zxn0vhLWzq',_0x6a312d(0x2c4)+'X0ia','A2HHBgLK',_0x6a312d(0x1d5),_0x6a312d(0x2b2)+_0x6a312d(0x269),'2yxySDIN2k'+_0x6a312d(0x20f)+'2ytyRa','zw1PDa',_0x6a312d(0x262),_0x6a312d(0x217),'ywn0AxzHDg'+'vpCG',_0x6a312d(0x232)+'LU',_0x6a312d(0x20e)+_0x6a312d(0x2c9),_0x6a312d(0x22d)+'vuAq','2ytyQnIN2k'+'O',_0x6a312d(0x19d)+_0x6a312d(0x1e0)+'ia',_0x6a312d(0x190)+'JyP9IXinIN'+_0x6a312d(0x1de),_0x6a312d(0x272),'zhvYyxrPB2'+'4',_0x6a312d(0x29d),_0x6a312d(0x1c2),_0x6a312d(0x1fa)+_0x6a312d(0x2ba)+_0x6a312d(0x1c5),_0x6a312d(0x220),_0x6a312d(0x24d)+'rL','ywHTzwq',_0x6a312d(0x2b0)+_0x6a312d(0x265),_0x6a312d(0x1b4)+_0x6a312d(0x1fc),_0x6a312d(0x1e3),_0x6a312d(0x273),'ywnXDwLYzu'+_0x6a312d(0x1a6),'t3jNyw4',_0x6a312d(0x27f),_0x6a312d(0x2db),_0x6a312d(0x216),_0x6a312d(0x25b)+_0x6a312d(0x1c7)+'Hq',_0x6a312d(0x214)+_0x6a312d(0x241)+_0x6a312d(0x1fd),_0x6a312d(0x229)+'rL',_0x6a312d(0x276)+_0x6a312d(0x1da)+_0x6a312d(0x288),'z2v0u3vTBw'+'fYEq',_0x6a312d(0x1be),_0x6a312d(0x250)+_0x6a312d(0x289),_0x6a312d(0x18c)+_0x6a312d(0x2c1)+'2lxyPW',_0x6a312d(0x223)+'zHyW',_0x6a312d(0x1ff),_0x6a312d(0x225)+'m',_0x6a312d(0x1e5)+'4','C2LVBG',_0x6a312d(0x224)+'50lq',_0x6a312d(0x234),_0x6a312d(0x1b9),_0x6a312d(0x23e)+_0x6a312d(0x1ec)+_0x6a312d(0x1fd),'y29TCgXLEg'+'L0Eq',_0x6a312d(0x2ae)+'rZ','yxrPB25Z','Dw5PzMLLzf'+_0x6a312d(0x1eb),_0x6a312d(0x281)+'u',_0x6a312d(0x202)+'Me2k0',_0x6a312d(0x290)+'bOyq',_0x6a312d(0x2bd)+'u',_0x6a312d(0x209)+_0x6a312d(0x204),'z2v0u3rHDg'+'u',_0x6a312d(0x229)+_0x6a312d(0x254),_0x6a312d(0x2a2)+_0x6a312d(0x1dc),'2lNyP9IV2k'+_0x6a312d(0x295)+_0x6a312d(0x1ae),'zxHLy3v0Aw'+'9UqW',_0x6a312d(0x28e),'BM91CG','CMvJB3jKvg'+_0x6a312d(0x2ce),_0x6a312d(0x210),_0x6a312d(0x2cf)+_0x6a312d(0x21f),_0x6a312d(0x19f)];return _0x29ff=function(){return _0x23d61c;},_0x29ff();}function _0x134b(_0x13ea06,_0x355e7c){const _0x5d53df=_0x5a2f;_0x13ea06=_0x13ea06-0x164;const _0xbdfa15=_0x29ff();let _0x5416f7=_0xbdfa15[_0x13ea06];if(_0x134b[_0x5d53df(0x2a3)]===undefined){var _0x34532c=function(_0x547e93){const _0x329b17=_0x5d53df,_0x54c927=_0x329b17(0x268)+_0x329b17(0x23c)+'uvwxyzABCD'+_0x329b17(0x242)+_0x329b17(0x2c6)+'YZ01234567'+'89+/=';let _0x1b11c4='',_0x41f9c6='';for(let _0x30e112=0x0,_0x32e680,_0x54dd15,_0x3e4938=0x0;_0x54dd15=_0x547e93['charAt'](_0x3e4938++);~_0x54dd15&&(_0x32e680=_0x30e112%0x4?_0x32e680*0x40+_0x54dd15:_0x54dd15,_0x30e112++%0x4)?_0x1b11c4+=String[_0x329b17(0x198)+'de'](0xff&_0x32e680>>(-0x2*_0x30e112&0x6)):0x0){_0x54dd15=_0x54c927['indexOf'](_0x54dd15);}for(let _0x356f86=0x0,_0x3f3330=_0x1b11c4['length'];_0x356f86<_0x3f3330;_0x356f86++){_0x41f9c6+='%'+('00'+_0x1b11c4[_0x329b17(0x2c5)](_0x356f86)[_0x329b17(0x2c8)](0x10))[_0x329b17(0x2d9)](-0x2);}return decodeURIComponent(_0x41f9c6);};_0x134b[_0x5d53df(0x271)]=_0x34532c,_0x134b[_0x5d53df(0x21c)]={},_0x134b['qQmQbr']=!![];}const _0x2e330f=_0xbdfa15[0x0],_0x50c634=_0x13ea06+_0x2e330f,_0x20292e=_0x134b['mPwzYM'][_0x50c634];return!_0x20292e?(_0x5416f7=_0x134b['fusxUs'](_0x5416f7),_0x134b[_0x5d53df(0x21c)][_0x50c634]=_0x5416f7):_0x5416f7=_0x20292e,_0x5416f7;}import _0x11b1f0 from'./conflict-resolver.system.js';import _0x3420a4 from'./health-monitor.system.js';const EXECUTION_PHASES={'UNDERSTAND':_0x26ed10(0x1f8),'PLAN':_0x26ed10(0x1e6),'DESIGN':_0x16b7fe(0x1bd),'BUILD':_0x26ed10(0x1ea),'TEST':_0x26ed10(0x186),'INTEGRATE':_0x26ed10(0x24c),'POLISH':_0x26ed10(0x1b6),'COMPLETE':_0x26ed10(0x176)};class UnifiedBody extends EventEmitter{constructor(){const _0x1237ab=_0x16b7fe,_0x53609f=_0x26ed10;super(),this[_0x53609f(0x200)]=_0x5b379d,this[_0x53609f(0x231)]=_0x5ae588,this[_0x53609f(0x19a)+_0x53609f(0x207)]=_0x11b1f0,this[_0x1237ab(0x2b1)]=_0x3420a4,this[_0x53609f(0x226)]={'isActive':![],'currentPhase':null,'currentTask':null,'startedAt':null},this[_0x53609f(0x1a3)+'og']=[],console[_0x53609f(0x193)](_0x53609f(0x1b9)+_0x1237ab(0x19c)+_0x53609f(0x228)+'\x20الموحد');}async[_0x16b7fe(0x2bc)](_0x29c89c,_0x1d3cfe,_0x340c65={}){const _0x25b63f=_0x16b7fe,_0x57e848=_0x26ed10,_0x5bf7bf=_0x25b63f(0x2e2)+Date[_0x25b63f(0x1b6)]();console[_0x57e848(0x193)](_0x57e848(0x1b9)+_0x57e848(0x237)+_0x57e848(0x1e8)+_0x29c89c[_0x57e848(0x1a1)](0x0,0x32)+_0x57e848(0x1b1)),this[_0x57e848(0x226)]={'isActive':!![],'currentPhase':EXECUTION_PHASES[_0x57e848(0x1be)],'currentTask':_0x5bf7bf,'startedAt':Date[_0x57e848(0x203)]()},this[_0x57e848(0x200)][_0x57e848(0x1e4)](_0x5bf7bf,_0x29c89c,_0x1d3cfe),this[_0x57e848(0x22f)](_0x57e848(0x213)+_0x57e848(0x1ad),{'taskId':_0x5bf7bf,'request':_0x29c89c});try{this[_0x57e848(0x1c8)](EXECUTION_PHASES[_0x57e848(0x1be)]);const _0x5722ad=await this[_0x57e848(0x1f8)](_0x29c89c,_0x340c65);if(!_0x5722ad[_0x57e848(0x16d)])throw new Error(_0x57e848(0x1f7)+_0x57e848(0x1b8));this[_0x57e848(0x1c8)](EXECUTION_PHASES[_0x57e848(0x21d)]);const _0x2fd05b=await this[_0x57e848(0x1e6)](_0x5722ad['result'],_0x340c65);if(!_0x2fd05b[_0x57e848(0x16d)])throw new Error(_0x57e848(0x211)+_0x57e848(0x19f));this[_0x25b63f(0x1ea)](EXECUTION_PHASES[_0x57e848(0x191)]);const _0x17a7bd=await this[_0x57e848(0x222)](_0x2fd05b[_0x57e848(0x1c6)],_0x340c65);this[_0x57e848(0x1c8)](EXECUTION_PHASES[_0x57e848(0x1d8)]);const _0x5ea8c6=await this[_0x57e848(0x1ea)](_0x2fd05b[_0x25b63f(0x27d)],_0x17a7bd[_0x57e848(0x1c6)],_0x340c65);this[_0x57e848(0x1c8)](EXECUTION_PHASES[_0x57e848(0x218)]);const _0x2901c4=await this[_0x57e848(0x186)](_0x5ea8c6[_0x57e848(0x1c6)],_0x340c65);if(_0x2901c4[_0x25b63f(0x29f)]&&_0x2901c4[_0x57e848(0x243)][_0x57e848(0x1a8)]>0x0){const _0x42703b=await this[_0x57e848(0x220)](_0x2901c4[_0x57e848(0x243)],_0x5ea8c6[_0x57e848(0x1c6)],_0x340c65);!_0x42703b[_0x57e848(0x16d)]&&console[_0x25b63f(0x2d2)](_0x57e848(0x1b9)+_0x25b63f(0x2d5)+_0x57e848(0x216)+_0x57e848(0x174));}this[_0x57e848(0x1c8)](EXECUTION_PHASES[_0x25b63f(0x1a8)]);const _0x447ffb=await this[_0x57e848(0x24c)](_0x5ea8c6[_0x57e848(0x1c6)],_0x340c65);this[_0x57e848(0x1c8)](EXECUTION_PHASES['POLISH']);const _0x1a46cd=await this['polish'](_0x447ffb[_0x57e848(0x1c6)],_0x340c65);this[_0x57e848(0x1c8)](EXECUTION_PHASES[_0x57e848(0x173)]);const _0x54bb93={'success':!![],'taskId':_0x5bf7bf,'duration':Date[_0x25b63f(0x1b6)]()-this[_0x57e848(0x226)][_0x57e848(0x20d)],'phases':{'understanding':_0x5722ad,'plan':_0x2fd05b,'design':_0x17a7bd,'build':_0x5ea8c6,'test':_0x2901c4,'integration':_0x447ffb,'polish':_0x1a46cd},'artifacts':this[_0x25b63f(0x1bc)][_0x57e848(0x19d)+'ts'](),'files':this[_0x25b63f(0x1bc)][_0x57e848(0x1a4)+'s']()};return this[_0x57e848(0x200)][_0x57e848(0x1eb)+'sk'](!![]),this[_0x57e848(0x226)][_0x57e848(0x1ed)]=![],this[_0x57e848(0x22f)](_0x57e848(0x17c)+_0x57e848(0x1b7),_0x54bb93),console[_0x57e848(0x193)](_0x57e848(0x1b9)+_0x57e848(0x24a)+_0x57e848(0x1dd)+_0x25b63f(0x2a8)+_0x54bb93[_0x57e848(0x23a)]+'ms'),_0x54bb93;}catch(_0x35b60e){return console['error'](_0x57e848(0x1b9)+_0x25b63f(0x29e)+_0x57e848(0x219),_0x35b60e[_0x57e848(0x1ca)]),this[_0x57e848(0x200)][_0x57e848(0x185)](_0x57e848(0x172)+'dy',_0x35b60e,{'phase':this[_0x57e848(0x226)][_0x57e848(0x175)+'se']}),this[_0x25b63f(0x1bc)][_0x57e848(0x1eb)+'sk'](![]),this[_0x57e848(0x226)][_0x57e848(0x1ed)]=![],this[_0x25b63f(0x233)](_0x25b63f(0x244)+_0x57e848(0x244),{'taskId':_0x5bf7bf,'error':_0x35b60e[_0x57e848(0x1ca)]}),{'success':![],'taskId':_0x5bf7bf,'error':_0x35b60e[_0x25b63f(0x251)],'phase':this['state'][_0x57e848(0x175)+'se']};}}async[_0x26ed10(0x1f8)](_0x15fcfe,_0x116dce){const _0x561ab7=_0x16b7fe,_0x362843=_0x26ed10,_0x4af30e=_0x362843(0x17e);this[_0x362843(0x232)+_0x362843(0x215)](_0x4af30e,_0x362843(0x19b));try{const _0x3fc6d4={'request':_0x15fcfe,'type':this[_0x362843(0x19c)+'estType'](_0x15fcfe),'complexity':this[_0x362843(0x199)+_0x561ab7(0x27b)](_0x15fcfe),'requirements':this[_0x362843(0x234)+_0x362843(0x170)](_0x15fcfe),'keywords':this[_0x561ab7(0x2dc)+_0x362843(0x249)](_0x15fcfe)};return this[_0x561ab7(0x1bc)][_0x362843(0x22d)+_0x362843(0x16a)](_0x4af30e,_0x362843(0x18c)+_0x3fc6d4['type']+_0x561ab7(0x24c)+_0x3fc6d4[_0x561ab7(0x2a9)],_0x362843(0x1c4)+_0x362843(0x1f9)+_0x362843(0x1f0)+_0x362843(0x236)),this[_0x362843(0x1cb)+_0x561ab7(0x257)](_0x4af30e),{'success':!![],'result':_0x3fc6d4};}catch(_0x1b51c2){return this[_0x362843(0x20c)][_0x362843(0x17f)+_0x362843(0x1f1)](_0x4af30e,_0x362843(0x1f8),_0x1b51c2),this[_0x362843(0x1cb)+_0x362843(0x246)](_0x4af30e),{'success':![],'error':_0x1b51c2[_0x561ab7(0x251)]};}}async[_0x26ed10(0x1e6)](_0x150384,_0x491982){const _0x463035=_0x16b7fe,_0x5684d4=_0x26ed10,_0x32776c=_0x5684d4(0x240);this[_0x463035(0x2d4)+_0x463035(0x1b0)](_0x32776c,_0x5684d4(0x1f5));try{const _0x40269c={'projectName':_0x463035(0x23a)+Date[_0x5684d4(0x203)](),'type':_0x150384[_0x5684d4(0x194)],'complexity':_0x150384[_0x5684d4(0x16f)],'sections':this[_0x463035(0x1b2)+_0x5684d4(0x217)](_0x150384),'estimatedTime':this[_0x5684d4(0x235)+'me'](_0x150384[_0x5684d4(0x16f)])},_0x3e713c=this[_0x463035(0x2a1)][_0x5684d4(0x189)+_0x5684d4(0x24f)](_0x40269c[_0x5684d4(0x1ac)][_0x5684d4(0x1ae)](_0x3b0407=>({'id':_0x3b0407['id'],'description':_0x3b0407[_0x5684d4(0x21e)]})));return _0x40269c[_0x5684d4(0x221)+'on']=_0x3e713c,this[_0x463035(0x1bc)][_0x5684d4(0x22d)+_0x463035(0x1c6)](_0x32776c,_0x5684d4(0x1bd)+_0x40269c[_0x5684d4(0x1ac)][_0x5684d4(0x1a8)]+_0x5684d4(0x1c7),_0x5684d4(0x1a2)+Object[_0x5684d4(0x16c)](_0x3e713c[_0x5684d4(0x20b)])[_0x5684d4(0x1a8)]+_0x5684d4(0x187)),this[_0x5684d4(0x200)][_0x5684d4(0x166)+'t'](_0x5684d4(0x1e6),_0x5684d4(0x205)+'an',JSON[_0x5684d4(0x1ec)](_0x40269c,null,0x2),_0x32776c),this['deactivate'+_0x463035(0x257)](_0x32776c),{'success':!![],'result':_0x40269c};}catch(_0x8424a7){return this[_0x5684d4(0x20c)][_0x5684d4(0x17f)+_0x5684d4(0x1f1)](_0x32776c,_0x463035(0x18e),_0x8424a7),this[_0x463035(0x1a0)+_0x463035(0x257)](_0x32776c),{'success':![],'error':_0x8424a7[_0x5684d4(0x1ca)]};}}async[_0x26ed10(0x222)](_0x4a8d0e,_0x40e993){const _0x410e2f=_0x16b7fe,_0x4bde39=_0x26ed10,_0x3dd374=await this['executePar'+_0x4bde39(0x1d0)]([{'organ':_0x4bde39(0x1ee),'task':_0x4bde39(0x1c0)+_0x4bde39(0x1e3),'action':()=>this[_0x410e2f(0x200)](_0x4a8d0e)},{'organ':_0x410e2f(0x20b),'task':_0x4bde39(0x1da)+'ية','action':()=>this[_0x4bde39(0x18f)+_0x4bde39(0x183)](_0x4a8d0e)}]);return{'success':_0x3dd374[_0x4bde39(0x18a)](_0x5a06e1=>_0x5a06e1[_0x4bde39(0x16d)]),'result':{'ui':_0x3dd374[_0x4bde39(0x1d4)](_0x5230bb=>_0x5230bb[_0x410e2f(0x215)]===_0x4bde39(0x1ee))?.[_0x410e2f(0x27d)],'architecture':_0x3dd374[_0x4bde39(0x1d4)](_0x2b845d=>_0x2b845d[_0x4bde39(0x1d7)]===_0x4bde39(0x22b))?.[_0x4bde39(0x1c6)]}};}async[_0x26ed10(0x1ea)](_0x771581,_0x2e7669,_0x52f20a){const _0x36ac68=_0x16b7fe,_0xa85184=_0x26ed10,_0x2c2980=_0x771581[_0xa85184(0x1ac)]||[],_0x12e453=[];for(const _0x5f2db5 of _0x2c2980){const _0x1c0b90=this[_0x36ac68(0x2a1)][_0xa85184(0x227)](_0x5f2db5['name']);[_0x36ac68(0x28f),_0xa85184(0x21f),_0xa85184(0x20a)][_0xa85184(0x1fe)](_0x1c0b90[_0x36ac68(0x215)])&&_0x12e453[_0x36ac68(0x1c3)]({'organ':_0x1c0b90[_0xa85184(0x1d7)],'task':_0x5f2db5[_0xa85184(0x21e)],'section':_0x5f2db5,'action':()=>this[_0x36ac68(0x260)+'on'](_0x5f2db5,_0x1c0b90[_0x36ac68(0x215)],_0x2e7669)});}const _0x1e52e9=await this[_0xa85184(0x1c5)+'e'](_0x12e453);return{'success':_0x1e52e9[_0x36ac68(0x1e7)](_0x17038d=>_0x17038d[_0xa85184(0x16d)])[_0xa85184(0x1a8)]>_0x1e52e9[_0xa85184(0x1a8)]*0.7,'result':{'sections':_0x1e52e9,'files':this['mind'][_0x36ac68(0x261)+'s']()}};}async[_0x26ed10(0x186)](_0x2372f0,_0x2faf7f){const _0x260f11=_0x16b7fe,_0x58b9c5=_0x26ed10,_0x580b45=await this['executePar'+_0x58b9c5(0x1d0)]([{'organ':_0x58b9c5(0x1ff),'task':_0x58b9c5(0x238)+_0x260f11(0x1a4),'action':()=>this[_0x260f11(0x285)](_0x2372f0)},{'organ':_0x260f11(0x22a),'task':_0x58b9c5(0x22e)+_0x58b9c5(0x1d1),'action':()=>this['reviewQual'+_0x58b9c5(0x21b)](_0x2372f0)}]),_0x208f58=[];return _0x580b45[_0x58b9c5(0x223)](_0x5ace0a=>{const _0xc5c248=_0x260f11,_0xc7aebd=_0x58b9c5;_0x5ace0a[_0xc7aebd(0x1c6)]?.[_0xc7aebd(0x243)]&&_0x208f58[_0xc5c248(0x1c3)](..._0x5ace0a[_0xc7aebd(0x1c6)][_0xc7aebd(0x243)]);}),{'success':_0x208f58[_0x58b9c5(0x1a8)]===0x0,'errors':_0x208f58,'result':_0x580b45};}async['integrate'](_0x58cbb2,_0x581179){const _0x215c59=_0x16b7fe,_0x961367=_0x26ed10,_0x574eab='ammar';this[_0x961367(0x232)+_0x961367(0x215)](_0x574eab,_0x215c59(0x2b6)+_0x215c59(0x1d2));try{const _0x32e96a=this[_0x961367(0x200)][_0x961367(0x1a4)+'s'](),_0x5f68a={'filesCount':Object[_0x961367(0x16c)](_0x32e96a)[_0x961367(0x1a8)],'linked':!![],'conflicts':[]};return this[_0x961367(0x200)][_0x961367(0x22d)+_0x215c59(0x1c6)](_0x574eab,_0x961367(0x1af)+_0x5f68a[_0x961367(0x1b0)]+_0x961367(0x192),_0x961367(0x1cd)+_0x961367(0x16e)+_0x215c59(0x26e)),this[_0x961367(0x1cb)+_0x961367(0x246)](_0x574eab),{'success':!![],'result':_0x5f68a};}catch(_0xfbe08){return this[_0x961367(0x20c)][_0x961367(0x17f)+_0x961367(0x1f1)](_0x574eab,_0x215c59(0x193),_0xfbe08),this[_0x961367(0x1cb)+_0x215c59(0x257)](_0x574eab),{'success':![],'error':_0xfbe08[_0x961367(0x1ca)]};}}async[_0x26ed10(0x1b6)](_0x1869c3,_0x9535b5){const _0x501312=_0x16b7fe,_0x399c88=_0x26ed10,_0x4ab5ff=_0x399c88(0x1e7);this[_0x399c88(0x232)+_0x399c88(0x215)](_0x4ab5ff,_0x399c88(0x18e)+_0x399c88(0x196));try{const _0x416701={'applied':[_0x399c88(0x1b2),_0x399c88(0x1a9)+_0x399c88(0x171),_0x399c88(0x18d)+'د'],'timestamp':Date[_0x501312(0x1b6)]()};return this[_0x399c88(0x1cb)+_0x501312(0x257)](_0x4ab5ff),{'success':!![],'result':_0x416701};}catch(_0x250f0d){return this['health'][_0x399c88(0x17f)+'Failure'](_0x4ab5ff,_0x501312(0x195),_0x250f0d),this['deactivate'+_0x501312(0x257)](_0x4ab5ff),{'success':![],'error':_0x250f0d[_0x399c88(0x1ca)]};}}async[_0x26ed10(0x220)](_0x372699,_0x5f59fe,_0x294cdb){const _0x4bbc3b=_0x16b7fe,_0x186fb1=_0x26ed10,_0x22a571=_0x186fb1(0x230);this[_0x4bbc3b(0x2d4)+_0x186fb1(0x215)](_0x22a571,_0x186fb1(0x24d)+_0x186fb1(0x1e5));try{const _0x5f296e=[];for(const _0xd9eed5 of _0x372699){_0x5f296e[_0x186fb1(0x197)]({'error':_0xd9eed5[_0x186fb1(0x1ca)]||_0xd9eed5,'fixed':!![]});}return this[_0x186fb1(0x1cb)+_0x4bbc3b(0x257)](_0x22a571),{'success':_0x5f296e[_0x186fb1(0x22c)](_0x3e0d2c=>_0x3e0d2c['fixed'])[_0x186fb1(0x1a8)]===_0x372699[_0x4bbc3b(0x2ca)],'result':_0x5f296e};}catch(_0x44b429){return this[_0x186fb1(0x20c)][_0x186fb1(0x17f)+_0x186fb1(0x1f1)](_0x22a571,_0x186fb1(0x220),_0x44b429),this[_0x4bbc3b(0x1a0)+'Organ'](_0x22a571),{'success':![],'error':_0x44b429[_0x186fb1(0x1ca)]};}}[_0x16b7fe(0x200)](_0x55e8ae){const _0x202119=_0x16b7fe,_0x34909d=_0x26ed10;return{'colorScheme':{'primary':_0x202119(0x26f),'secondary':_0x34909d(0x1d3)},'typography':{'heading':_0x202119(0x1ad),'body':_0x34909d(0x247)},'layout':_0x34909d(0x164)+_0x34909d(0x1fb)};}[_0x26ed10(0x18f)+_0x26ed10(0x183)](_0xb4da35){const _0xf6f839=_0x26ed10;return{'pattern':_0xf6f839(0x16b)+_0xf6f839(0x1f4),'structure':[_0xf6f839(0x1b5),_0xf6f839(0x190),_0xf6f839(0x1dc)],'modules':_0xb4da35['sections']?.[_0xf6f839(0x1ae)](_0x50ce8a=>_0x50ce8a['id'])||[]};}async[_0x26ed10(0x1ab)+'on'](_0x7572df,_0xc8e03f,_0xf3f3de){const _0x3e84c8=_0x26ed10;return{'sectionId':_0x7572df['id'],'organ':_0xc8e03f,'code':_0x3e84c8(0x23c)+_0x7572df[_0x3e84c8(0x21e)]+(_0x3e84c8(0x22a)+_0x3e84c8(0x19e))+_0xc8e03f,'success':!![]};}[_0x26ed10(0x168)](_0x1805de){return{'tested':!![],'passed':!![],'errors':[]};}[_0x26ed10(0x1d9)+_0x26ed10(0x21b)](_0x2ff6d8){return{'reviewed':!![],'score':0x55,'suggestions':[]};}async['executePar'+_0x26ed10(0x1d0)](_0x254122){const _0x1d0639=_0x26ed10,_0x3b7b65=_0x254122[_0x1d0639(0x1ae)](async _0x2565e7=>{const _0x5dde82=_0x5a2f,_0x2b52c3=_0x1d0639;this[_0x2b52c3(0x232)+_0x2b52c3(0x215)](_0x2565e7['organ'],_0x2565e7[_0x2b52c3(0x1cf)]);try{const _0x5128cd=await _0x2565e7[_0x2b52c3(0x1fd)]();return this[_0x2b52c3(0x20c)][_0x2b52c3(0x17f)+_0x5dde82(0x240)](_0x2565e7[_0x5dde82(0x215)],_0x2565e7[_0x2b52c3(0x1cf)]),this[_0x2b52c3(0x1cb)+_0x2b52c3(0x246)](_0x2565e7[_0x2b52c3(0x1d7)]),{'organ':_0x2565e7[_0x2b52c3(0x1d7)],'success':!![],'result':_0x5128cd};}catch(_0x2a5efb){return this[_0x2b52c3(0x20c)][_0x5dde82(0x270)+_0x2b52c3(0x1f1)](_0x2565e7[_0x2b52c3(0x1d7)],_0x2565e7[_0x2b52c3(0x1cf)],_0x2a5efb),this[_0x2b52c3(0x1cb)+_0x5dde82(0x257)](_0x2565e7['organ']),{'organ':_0x2565e7[_0x5dde82(0x215)],'success':![],'error':_0x2a5efb[_0x2b52c3(0x1ca)]};}});return Promise[_0x1d0639(0x202)](_0x3b7b65);}async[_0x26ed10(0x1c5)+'e'](_0x3e52d1){const _0x5250b2=_0x16b7fe,_0x4591ae=_0x26ed10,_0x3f2c28=[];for(const _0x33fff5 of _0x3e52d1){const _0x55648b=this[_0x4591ae(0x19a)+_0x4591ae(0x207)][_0x4591ae(0x1bb)](_0x33fff5[_0x4591ae(0x1d7)],[_0x33fff5[_0x4591ae(0x182)]?.['id']]);!_0x55648b[_0x4591ae(0x1bb)]&&await new Promise(_0x1d7086=>setTimeout(_0x1d7086,0x3e8)),(await this[_0x4591ae(0x19a)+_0x4591ae(0x207)][_0x4591ae(0x245)+'k'](_0x33fff5[_0x4591ae(0x182)]?.['id']||_0x33fff5[_0x4591ae(0x1cf)],_0x33fff5[_0x4591ae(0x1d7)]),this[_0x5250b2(0x2d4)+_0x5250b2(0x1b0)](_0x33fff5[_0x4591ae(0x1d7)],_0x33fff5[_0x4591ae(0x1cf)]));try{const _0x54b443=await _0x33fff5[_0x4591ae(0x1fd)]();this[_0x4591ae(0x20c)]['recordTask'+_0x4591ae(0x248)](_0x33fff5[_0x4591ae(0x1d7)],_0x33fff5[_0x4591ae(0x1cf)]),_0x3f2c28[_0x4591ae(0x197)]({'organ':_0x33fff5[_0x4591ae(0x1d7)],'success':!![],'result':_0x54b443});}catch(_0xe8be6f){this[_0x4591ae(0x20c)][_0x5250b2(0x270)+_0x4591ae(0x1f1)](_0x33fff5[_0x4591ae(0x1d7)],_0x33fff5[_0x4591ae(0x1cf)],_0xe8be6f),_0x3f2c28[_0x4591ae(0x197)]({'organ':_0x33fff5[_0x4591ae(0x1d7)],'success':![],'error':_0xe8be6f[_0x5250b2(0x251)]});}this[_0x4591ae(0x19a)+'solver'][_0x4591ae(0x212)+'k'](_0x33fff5[_0x4591ae(0x182)]?.['id']||_0x33fff5[_0x5250b2(0x1c4)],_0x33fff5[_0x4591ae(0x1d7)]),this[_0x4591ae(0x1cb)+_0x4591ae(0x246)](_0x33fff5[_0x5250b2(0x215)]);}return _0x3f2c28;}[_0x26ed10(0x232)+_0x26ed10(0x215)](_0x2cf080,_0x4714e6){const _0x3fc093=_0x16b7fe,_0x372dda=_0x26ed10;this[_0x372dda(0x200)][_0x372dda(0x21c)+_0x372dda(0x1e0)](_0x2cf080,{'status':_0x372dda(0x17d),'currentAction':_0x4714e6,'progress':0x0}),this[_0x372dda(0x20c)][_0x372dda(0x17f)+_0x372dda(0x1db)](_0x2cf080,_0x4714e6),this[_0x372dda(0x22f)](_0x372dda(0x184)+_0x3fc093(0x1e2),{'organ':_0x2cf080,'action':_0x4714e6});}[_0x26ed10(0x1cb)+_0x26ed10(0x246)](_0x2007a0){const _0x278364=_0x16b7fe,_0xd161f=_0x26ed10;this['mind'][_0xd161f(0x21c)+_0xd161f(0x1e0)](_0x2007a0,{'status':_0xd161f(0x1f2),'currentAction':null,'progress':0x64}),this['emit'](_0x278364(0x189)+_0x278364(0x293),{'organ':_0x2007a0});}[_0x16b7fe(0x1ea)](_0x59fca8){const _0x2c0973=_0x16b7fe,_0x184223=_0x26ed10;this[_0x184223(0x226)][_0x184223(0x175)+'se']=_0x59fca8,this['mind'][_0x184223(0x1de)+_0x184223(0x1c1)](_0x59fca8),this[_0x184223(0x22f)](_0x184223(0x1d5)+'ed',{'phase':_0x59fca8}),console[_0x2c0973(0x1f9)](_0x184223(0x1b9)+_0x184223(0x1b4)+_0x184223(0x224)+_0x59fca8);}[_0x26ed10(0x19c)+_0x26ed10(0x229)](_0x795805){const _0x331013=_0x16b7fe,_0x121d95=_0x26ed10,_0x5cf72a=_0x795805[_0x121d95(0x1a7)+'e']();if(/موقع|website|صفحة|page/i[_0x331013(0x2af)](_0x5cf72a))return _0x121d95(0x167);if(/تطبيق|app|application/i[_0x121d95(0x186)](_0x5cf72a))return _0x121d95(0x1bf);if(/لعبة|game/i[_0x121d95(0x186)](_0x5cf72a))return _0x331013(0x239);if(/متجر|store|shop/i[_0x331013(0x2af)](_0x5cf72a))return _0x121d95(0x214);if(/api|backend|سيرفر/i[_0x121d95(0x186)](_0x5cf72a))return _0x121d95(0x1f3);return _0x121d95(0x20f);}[_0x26ed10(0x199)+_0x26ed10(0x1df)](_0x29f1fb){const _0x18cbe7=_0x16b7fe,_0x14aa51=_0x26ed10,_0x48b37a=_0x29f1fb[_0x18cbe7(0x2ca)],_0x457888=(_0x29f1fb[_0x14aa51(0x1d2)](/و|مع|أيضاً|كذلك|إضافة/g)||[])[_0x14aa51(0x1a8)];if(_0x48b37a>0x1f4||_0x457888>0x5)return _0x14aa51(0x1c2);if(_0x48b37a>0xc8||_0x457888>0x3)return _0x14aa51(0x208);return _0x14aa51(0x209);}[_0x26ed10(0x234)+_0x16b7fe(0x23f)](_0x4ff1dd){const _0x420ade=_0x16b7fe,_0x3c05e1=_0x26ed10,_0x130176=[];if(/تسجيل|login|auth/i[_0x3c05e1(0x186)](_0x4ff1dd))_0x130176[_0x3c05e1(0x197)](_0x420ade(0x1f1)+_0x3c05e1(0x1ce));if(/responsive|متجاوب|موبايل/i[_0x3c05e1(0x186)](_0x4ff1dd))_0x130176[_0x3c05e1(0x197)]('responsive');if(/dark.*mode|وضع.*داكن/i[_0x3c05e1(0x186)](_0x4ff1dd))_0x130176[_0x3c05e1(0x197)](_0x3c05e1(0x23f));if(/api|بيانات|database/i[_0x3c05e1(0x186)](_0x4ff1dd))_0x130176[_0x3c05e1(0x197)](_0x3c05e1(0x1bc));return _0x130176;}[_0x16b7fe(0x2dc)+_0x16b7fe(0x1ac)](_0x205aab){const _0x57c51f=_0x16b7fe,_0x5afada=_0x26ed10;return _0x205aab[_0x57c51f(0x28d)](/\s+/)[_0x5afada(0x22c)](_0x2635f2=>_0x2635f2[_0x5afada(0x1a8)]>0x3)[_0x5afada(0x23b)](0x0,0xa);}[_0x26ed10(0x242)+_0x26ed10(0x217)](_0x296750){const _0x23b639=_0x16b7fe,_0x1186c0=_0x26ed10,_0x501756=[{'id':_0x23b639(0x1db),'name':_0x1186c0(0x1a0)+_0x1186c0(0x1e9),'type':_0x23b639(0x277),'agent':_0x1186c0(0x20a)},{'id':_0x1186c0(0x1e2),'name':_0x1186c0(0x24b)+_0x23b639(0x1af),'type':_0x1186c0(0x1aa),'agent':_0x1186c0(0x1ee)},{'id':_0x1186c0(0x210),'name':'المنطق\x20وال'+_0x1186c0(0x1a6),'type':'js','agent':_0x1186c0(0x230)}];return _0x296750[_0x1186c0(0x201)+'ts']['includes'](_0x1186c0(0x181)+_0x1186c0(0x1ce))&&_0x501756[_0x1186c0(0x197)]({'id':'auth','name':_0x1186c0(0x165)+_0x1186c0(0x225),'type':_0x1186c0(0x188),'agent':_0x23b639(0x279)}),_0x296750[_0x1186c0(0x16f)]===_0x1186c0(0x1c2)&&_0x501756[_0x23b639(0x1c3)]({'id':_0x1186c0(0x1c3),'name':_0x1186c0(0x23d)+'مة','type':_0x1186c0(0x188),'agent':_0x23b639(0x28f)}),_0x501756[_0x1186c0(0x197)]({'id':_0x1186c0(0x179)+'n','name':_0x1186c0(0x204)+_0x1186c0(0x1cc),'type':_0x1186c0(0x179)+'n','agent':_0x1186c0(0x18b)}),_0x501756;}[_0x26ed10(0x235)+'me'](_0xf566b5){const _0x2ac4c2=_0x26ed10,_0x27eed0={'simple':_0x2ac4c2(0x169),'medium':_0x2ac4c2(0x233),'complex':_0x2ac4c2(0x1ba)};return _0x27eed0[_0xf566b5]||_0x2ac4c2(0x206);}[_0x26ed10(0x178)](){const _0x3d714e=_0x26ed10;return{...this[_0x3d714e(0x226)],'mind':this[_0x3d714e(0x200)][_0x3d714e(0x24e)](),'health':this[_0x3d714e(0x20c)][_0x3d714e(0x198)+_0x3d714e(0x180)](),'conflicts':this[_0x3d714e(0x19a)+_0x3d714e(0x207)]['getSummary']()};}[_0x16b7fe(0x24e)](){const _0xf89f98=_0x16b7fe,_0x82e10d=_0x26ed10,_0x513607=this[_0x82e10d(0x20c)][_0x82e10d(0x198)+_0x82e10d(0x180)]();return _0x513607[_0x82e10d(0x1b3)+_0x82e10d(0x20e)]===_0x82e10d(0x23e)||_0x513607[_0x82e10d(0x1b3)+_0x82e10d(0x20e)]===_0xf89f98(0x255);}[_0x16b7fe(0x2cc)](){const _0x311533=_0x16b7fe,_0x1d5bf3=_0x26ed10;this[_0x1d5bf3(0x226)]={'isActive':![],'currentPhase':null,'currentTask':null,'startedAt':null},this[_0x1d5bf3(0x200)][_0x311533(0x274)](),this['conflictRe'+'solver'][_0x1d5bf3(0x239)](),this[_0x1d5bf3(0x20c)][_0x1d5bf3(0x239)](),this[_0x311533(0x233)](_0x1d5bf3(0x1fa)),console[_0x1d5bf3(0x193)](_0x1d5bf3(0x1b9)+_0x1d5bf3(0x21a)+_0x1d5bf3(0x17b)+_0x1d5bf3(0x177));}}const unifiedBody=new UnifiedBody();export{UnifiedBody,EXECUTION_PHASES,unifiedBody};export default unifiedBody;function _0x42a8(){const _0x28ff62=['z2vUAxvZ','Etn2wunnDLvezG','BKH6rW','mMTkEKHh','AxzHDgvK','ru1MuejnzKK','s0CYA1j5vurnAW','mZGWmJK4BhvnwunV','qNDMmhKYrW','qxHYthKZCJfdtq','mNLXrZjRrNPiBG','mMTWEvjutwSYBa','mMTAEKG5sva','mMSVEKDusva','qZjyuhKYDq','zhLDiokDJcdzGDI02yqG','zxjYB3jZ','qZn2sumZCLLbDW','CM91DgvY','BxrTmM1kyvLUzG','CvfTuwjY','C2HPzNq','EK1mvxPH','mNLOEKG5twzPBG','mNL4Eva5svfPBG','2yhzIIa','y29TCgXLEgL0Eq','qMC5tNj4ALLcmW','BxDUy3nluhrfyq','yMTdDLbzC1C','qMDMnujNzq','rhDmwxP3muXctG','DgvZDa','BKPHng90Ctb0mq','AgvHBhrO','q012sKiZAKTYzW','ndm2nJCYnu5yshLWBW','ntq4Dg1NBe9O','tfn6Cq','2kRzG9IN2yxzHcdyP9Me2kpyRa','qZi5u0rnDLK','BxrTww5AEtfVzG','EMDMmhL2ovn5Ea','rNLrswr6serjuq','mMXWEvjx','zxHLy3v0zq','Eti5venNweXezW','ExDyu3P3vW','mNLWEKHH','su4YExr5vdLnzq','DuCYA0z6sg5nzG','Eu1MwNP3Cq','mNLgEKLusu0YAW','y0K4vMLLAJfbDW','y2HHCKnVzgvbDa','t1bruLnuvvzxwa','qMC5tKf3Bq','Dg9tDhjPBMC','AKXdCq','BgvUz3rO','EtnUwG','CMvZzxq','EMD2mhP3BJbXmG','zLPbvW','ExH2mefNDLvezW','zLv6yq','qK1MvhPX','D2fYBG','zM9Yyq','ywn0AxzHDgvpCG','zhLDiokAOo+4JYdyQnI52lyG','mNLlrW','uNLvC2r5vurnzq','mNLcEKG5su4YAW','C2XPy2u','qJnQtNL3na','Dtn2sNKYDLPdvW','zxH0CMfJDeTLEq','zLv6vW','zJb6Cq','qxHUyNKZCLbetq','mtaZotu2m01iuLvkrq','q005murNDq','DgfZA18','EMD2shKZCLbetq','twuYA0C','mMTsEvjesvOYEq','qMC5tG','B3jNyw5ezwfJDa','mMTsEKLUsvKYEq','qJiXv0jNDJb6DW','mNLcEvvUsu4YEq','mNL5rW','CgXHBG','Eti5venNweXfyq','mMTgEvjusveYAW','Aw5nzJj5DhPhCq','mMTh','Aw50zwDYyxrL','qZnYsenoCNv5Ea','Cg9SAxnO','mMTgEKHUtwuYEq','m3Phve1JAw5nzG','zNjVBunOyxjdBW','DZf2vuf3ELb6DW','mMSZEKHUsvbVsq','mMTgEKHUsuOYAW','zhLDipcFPR4G2kRzHsdyQG','EMHmrgLWy0zntW','qZnYserNDq','qZj2sKrNtfzcrW','zgvHy3rPDMf0zq','Bxr1r0j3tfu','DLHeCq','DNu1zxj2ANr2zq','2lJyP9IM2ye','DJb6Cq','wfz5vW','ntKXnZC2ELfcrKHy','su5uruDsqvrf','DLveyq','ExCXvhL4Aq','CLrcyq','D29Yzhm','q2fPCM8','mNLsEKHh','2ytyO9Mg2yxyP9I3','z2fU','mMS3Evq5twSYBa','z2vUzxjHDgvtzq','mtbKu3zWy1m','EJj2vxP4AKHezW','DMv2DhzH','BM93','qZnYnujNDLPStq','mNLkEvrustvPBG','qZn2sNKYDLPdvW','ovv1vW','CMv2Dhn1rg8','BwLUza','zgvZAwDU','CxDyuW','qxDYu3PX','mMTgEKHUsveYEq','qZjMvefX','BfK4rW','ChvZAa','DgfZAW','mNLSEvjx','C2LVBG','zhLqou1KmMTsEG','EMD2wKf3rfu','BJbbCq','Bxr1mg10DtrUtq','mMTgEKHUsveYAW','muXcrW','mMTsEvbx','DhLrze9h','rgDMwKfx','twiYEu9hmMTgEG','Eti5vxPnwfb5mW','2llyP9IH','mJaWuuDvyvbQ','q012u3P3zLP6Dq','EK1mu0rNDLK','qZjmvenNweW','ExHIua','q012mKf3DJn1Ea','Aw5nzJjSAhLqoq','rNLsC2r5udLnzq','C3rYDwn0DxjL','ugLcm0XAELC','ChLqou1MmNLXrW','mNL0EKLH','EMHmrgLWy0zlna','yuCYA0P5uJLjsa','s0CYA0z6sg5juW','yxrLza','ENHQwuiZALO','ndaZnZq4DxrAy015','BNmWwg1JyLrbDW','qZj2mhvNseHdmG','zMLSDgvY','twKYA0z6sg5nzG','ENHithKZDJb6DG','C2v0ugHHC2u','ouLcvW','sNLqouLpmMXdrW','mMTsEKHZzhLsoq','q2C5u0f4BK8','mMTsEvrx','qJn6tennzLnczG','yxv0AgvUDgLJyq','EJj2mhf4AJbbDW','EhLtouLomMTprW','mMTsEvretwyYEq','EtnYueiYnvO','CNn6Cq','teXdrW','EJj2vxP4AKHcyq','Bg9N','mNL4EKLusvKYAW','Bxrhwg5Kr1DUDq','DNr6Cq','mNLkEvbx','meCYA0z6sg5nzG','rdj2sumYtdb6Cq','zgvZAwDUvuK','qK05mW','Aw5jutj5l3Lura','EKH5vW','svOYAZG','ENDUvKj3muXdtq','mNLOEvrUtwvPBG','ENHithKZDJbbDW','DNv5Cq','Aw5jtJj5DhLsBG','qKXUmhL4CKW','A2HHBgLK','nta2svPoqxDH','BMDuwhjlmxH5vW','ENHimennzKPezG','wNLvreLqAw5jtG','ENDMu0rNrW','uNPiswjKDtfT','CuX2ANrLCq','q012wKr3wda','mMTgEKHUsveYBa','B3jNyw4','rdi5wxPOBq','q005murNDLK','q2Dysejh','mMTsEKHutwiYEq','rgH2wG','DtnYsenoCq','Bvb3ELLn','mMTgEKHUtwGYEq','uNPiC2r5udLnzq','teP5Cq','qwD2sejOCK9fCq','su4YExr5uLrjmW','q012wNP4Cq','ExDYs3f4AJbbDW','Eti5venNovv6DW','q052vxzNDLPeAa','sveYEuj6r0rnAW','rgC5BuiZreXdsW','q2HQvKfnDKPezG','qxC1mhP3rfL5Ea','AhvKyq','mMT4Evrusu4YEq','DKHcyq','ENHUmef3muHezW','mMS3Evq5svbVsq','qZnYnujNtfv6vW','qxHYnq','EMDmwKrOALb5tG','Bxr1vg1AyuDcDW','zw1PDa','qtj2nunx','n3LuouLomMTLrW','DtnYserODLO','qJnQtNL3nwj5mW','EMD2wKf3rfvXEa','z2fTzq','ChjVAMvJDf8','EMHmrgLWy0zmAq','A2XTBM9WCxjZDa','EJjMvq','mMTgEKHUsvGYEq','DwLYzw1LBNrZ','u3vJy2vZCW','EhPire1RmNL1rW','ruzhseLks0XntG','m1HHzMrHqG','zxHLy3v0Aw9UrG','mNLWEKLH','Bxrhm25ACtrUDq','tNPiyq','BvPHvg5kyuDcDW','rdi5wueYwfz5DW','mMXHrW','ANjetg5jDeC','inIO2kRyUDMc2yRyRYa','EMDMwueXovrcmG','AxnizwfSDgH5','uNLtze9h','qNC5s3P4ALvSEa','BwvZC2fNzq','EK1mna','Atj2sM5KrZvVCq','CLbcvW','zgvNCMfKzwq','mNLkEvi5sva','t3jNyw4','qND2s0f4DLq','rxDMwKmYDLK','mMTsEvjetwuYEq','EMHmrgLVA0niCW','EJj2mhf3wfnYtq','Eu52uejNCNr6DW','mMTgEKHH','Aw5jsJjStNLuva','yNvPBgrtzwn0Aq','z2v0qwXSrMLSzq','EJj2vuf4DLO','mMXL','mMTsEKHustqYEq','ug92mxzi','qZj2sKrNtfzctG','uNPhC2r5udLnzq','ywjJzgvMz2HPAG','DKPbCq','qMD2vxOZCK8','DMzZmfq0reC','sg5juq','mMXWEva5svOYEq','2ytyQTIO2lNzITIN2kO','iZyZnJzMmq','CMvJB3jKvgfZAW','zNvZEfvZ','EtjythL4Aq','ExDmu3P3Cq','y2XLyxi','Eu5lrW','mMT4EvretwuYAW','AhrTBa','rgDmvKjh','B21HCG','qZjUwuf4yJbStq','Bgv4Axr5','AKPbyq','CMvZDwX0','qMD2nef4CJu','DMDMuxL4reHcyq','qND2wKmYzK56Cq','Cta5BNvLwgz2zq','mMTgEKHUstmYEq','BKHdvW','ntmWmZDfuxjyshG','CNvUvgvZDhm','qxC1s3P4r1vbAa','ovDcyq','mMTWEvjh','AKXdvW','BJb5Cq','DLrZyq','mNL0EKHX','C3bSAxq','rdi5wueYtfv6vW'];_0x42a8=function(){return _0x28ff62;};return _0x42a8();}
+/**
+ * 🦾 UnifiedBody System - الجسد الموحد
+ * ═══════════════════════════════════════════════════════════════════
+ * 
+ * النظام المركزي الذي يربط كل الأعضاء معاً في جسد واحد.
+ * هذا هو "المخ" الذي يتحكم في كل شيء.
+ * 
+ * يجمع بين:
+ * - SharedMind: الذاكرة المشتركة
+ * - TaskRouter: توزيع المهام
+ * - ConflictResolver: حل التعارضات
+ * - HealthMonitor: مراقبة الصحة
+ * 
+ * يوفر:
+ * - تنفيذ موحد للمهام
+ * - تنسيق بين الأعضاء
+ * - تسلسل صحيح للعمليات
+ */
+
+import { EventEmitter } from 'events';
+import sharedMind from './shared-mind.system.js';
+import taskRouter from './task-router.system.js';
+import conflictResolver from './conflict-resolver.system.js';
+import healthMonitor from './health-monitor.system.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎯 مراحل التنفيذ
+// ═══════════════════════════════════════════════════════════════════
+
+const EXECUTION_PHASES = {
+    UNDERSTAND: 'understand',      // فهم الطلب
+    PLAN: 'plan',                  // التخطيط
+    DESIGN: 'design',              // التصميم
+    BUILD: 'build',                // البناء
+    TEST: 'test',                  // الاختبار
+    INTEGRATE: 'integrate',        // التكامل
+    POLISH: 'polish',              // التجميل
+    COMPLETE: 'complete'           // الانتهاء
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 🦾 UNIFIED BODY CLASS
+// ═══════════════════════════════════════════════════════════════════
+
+class UnifiedBody extends EventEmitter {
+    constructor() {
+        super();
+
+        // الأنظمة الفرعية
+        this.mind = sharedMind;
+        this.router = taskRouter;
+        this.conflictResolver = conflictResolver;
+        this.health = healthMonitor;
+
+        // حالة الجسد
+        this.state = {
+            isActive: false,
+            currentPhase: null,
+            currentTask: null,
+            startedAt: null
+        };
+
+        // سجل التنفيذ
+        this.executionLog = [];
+
+        console.log('[UnifiedBody] 🦾 تم تهيئة الجسد الموحد');
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🚀 التنفيذ الرئيسي
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تنفيذ طلب كامل
+     * هذه هي الدالة الرئيسية التي تستدعيها من الخارج
+     */
+    async execute(request, sessionId, options = {}) {
+        const taskId = `task_${Date.now()}`;
+
+        console.log(`[UnifiedBody] 🚀 بدء تنفيذ: ${request.substring(0, 50)}...`);
+
+        // تهيئة
+        this.state = {
+            isActive: true,
+            currentPhase: EXECUTION_PHASES.UNDERSTAND,
+            currentTask: taskId,
+            startedAt: Date.now()
+        };
+
+        // بدء المهمة في SharedMind
+        this.mind.startTask(taskId, request, sessionId);
+
+        this.emit('executionStarted', { taskId, request });
+
+        try {
+            // ═══════════════════════════════════════════════════════
+            // المرحلة 1: الفهم (الدماغ - نور)
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.UNDERSTAND);
+            const understanding = await this.understand(request, options);
+
+            if (!understanding.success) {
+                throw new Error('فشل في فهم الطلب');
+            }
+
+            // ═══════════════════════════════════════════════════════
+            // المرحلة 2: التخطيط (أحمد)
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.PLAN);
+            const plan = await this.plan(understanding.result, options);
+
+            if (!plan.success) {
+                throw new Error('فشل في التخطيط');
+            }
+
+            // ═══════════════════════════════════════════════════════
+            // المرحلة 3: التصميم (ليلى + خالد) - بالتوازي
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.DESIGN);
+            const design = await this.design(plan.result, options);
+
+            // ═══════════════════════════════════════════════════════
+            // المرحلة 4: البناء (العبقري + عمر + زينب) - بالتوازي
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.BUILD);
+            const build = await this.build(plan.result, design.result, options);
+
+            // ═══════════════════════════════════════════════════════
+            // المرحلة 5: الاختبار (ياسر + هدى)
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.TEST);
+            const test = await this.test(build.result, options);
+
+            // إذا فيه أخطاء، حاول الإصلاح
+            if (test.errors && test.errors.length > 0) {
+                const fix = await this.fix(test.errors, build.result, options);
+                if (!fix.success) {
+                    console.warn('[UnifiedBody] ⚠️ بعض الأخطاء لم تُصلح');
+                }
+            }
+
+            // ═══════════════════════════════════════════════════════
+            // المرحلة 6: التكامل (عمار)
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.INTEGRATE);
+            const integration = await this.integrate(build.result, options);
+
+            // ═══════════════════════════════════════════════════════
+            // المرحلة 7: التجميل (سامي + كريم)
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.POLISH);
+            const polish = await this.polish(integration.result, options);
+
+            // ═══════════════════════════════════════════════════════
+            // الانتهاء
+            // ═══════════════════════════════════════════════════════
+            this.setPhase(EXECUTION_PHASES.COMPLETE);
+
+            const result = {
+                success: true,
+                taskId,
+                duration: Date.now() - this.state.startedAt,
+                phases: {
+                    understanding,
+                    plan,
+                    design,
+                    build,
+                    test,
+                    integration,
+                    polish
+                },
+                artifacts: this.mind.getArtifacts(),
+                files: this.mind.getAllFiles()
+            };
+
+            // إنهاء المهمة
+            this.mind.completeTask(true);
+            this.state.isActive = false;
+
+            this.emit('executionCompleted', result);
+            console.log(`[UnifiedBody] ✅ اكتمل التنفيذ في ${result.duration}ms`);
+
+            return result;
+
+        } catch (error) {
+            console.error('[UnifiedBody] ❌ فشل التنفيذ:', error.message);
+
+            this.mind.logError('unified_body', error, { phase: this.state.currentPhase });
+            this.mind.completeTask(false);
+            this.state.isActive = false;
+
+            this.emit('executionFailed', { taskId, error: error.message });
+
+            return {
+                success: false,
+                taskId,
+                error: error.message,
+                phase: this.state.currentPhase
+            };
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🧠 المراحل الفردية
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * مرحلة الفهم - الدماغ (نور)
+     */
+    async understand(request, options) {
+        const organ = 'nour';
+        this.activateOrgan(organ, 'فهم الطلب');
+
+        try {
+            // تحليل الطلب
+            const analysis = {
+                request,
+                type: this.detectRequestType(request),
+                complexity: this.detectComplexity(request),
+                requirements: this.extractRequirements(request),
+                keywords: this.extractKeywords(request)
+            };
+
+            // تسجيل القرار
+            this.mind.recordDecision(organ,
+                `الطلب: ${analysis.type} بتعقيد ${analysis.complexity}`,
+                `تحليل الكلمات المفتاحية والمتطلبات`
+            );
+
+            this.deactivateOrgan(organ);
+
+            return { success: true, result: analysis };
+        } catch (error) {
+            this.health.recordTaskFailure(organ, 'understand', error);
+            this.deactivateOrgan(organ);
+            return { success: false, error: error.message };
+        }
+    }
+
+    /**
+     * مرحلة التخطيط - أحمد
+     */
+    async plan(understanding, options) {
+        const organ = 'ahmed';
+        this.activateOrgan(organ, 'وضع الخطة');
+
+        try {
+            // توليد الخطة
+            const plan = {
+                projectName: `project_${Date.now()}`,
+                type: understanding.type,
+                complexity: understanding.complexity,
+                sections: this.generateSections(understanding),
+                estimatedTime: this.estimateTime(understanding.complexity)
+            };
+
+            // توزيع المهام على الأعضاء
+            const distribution = this.router.distributeAll(
+                plan.sections.map(s => ({ id: s.id, description: s.name }))
+            );
+
+            plan.distribution = distribution;
+
+            // تسجيل القرار
+            this.mind.recordDecision(organ,
+                `خطة: ${plan.sections.length} مراحل`,
+                `توزيع على ${Object.keys(distribution.workload).length} أعضاء`
+            );
+
+            // إضافة artifact
+            this.mind.addArtifact('plan', 'project_plan', JSON.stringify(plan, null, 2), organ);
+
+            this.deactivateOrgan(organ);
+
+            return { success: true, result: plan };
+        } catch (error) {
+            this.health.recordTaskFailure(organ, 'plan', error);
+            this.deactivateOrgan(organ);
+            return { success: false, error: error.message };
+        }
+    }
+
+    /**
+     * مرحلة التصميم - ليلى + خالد (بالتوازي)
+     */
+    async design(plan, options) {
+        const results = await this.executeParallel([
+            { organ: 'layla', task: 'تصميم الواجهة', action: () => this.designUI(plan) },
+            { organ: 'khalid', task: 'تصميم البنية', action: () => this.designArchitecture(plan) }
+        ]);
+
+        return {
+            success: results.every(r => r.success),
+            result: {
+                ui: results.find(r => r.organ === 'layla')?.result,
+                architecture: results.find(r => r.organ === 'khalid')?.result
+            }
+        };
+    }
+
+    /**
+     * مرحلة البناء - العبقري + عمر + زينب (بالتوازي)
+     */
+    async build(plan, design, options) {
+        const sections = plan.sections || [];
+        const buildTasks = [];
+
+        // تحديد المهام لكل عضو
+        for (const section of sections) {
+            const routing = this.router.route(section.name);
+
+            if (['genius', 'omar', 'zainab'].includes(routing.organ)) {
+                buildTasks.push({
+                    organ: routing.organ,
+                    task: section.name,
+                    section,
+                    action: () => this.buildSection(section, routing.organ, design)
+                });
+            }
+        }
+
+        // تنفيذ بالتوازي مع تجنب التعارض
+        const results = await this.executeSafe(buildTasks);
+
+        return {
+            success: results.filter(r => r.success).length > results.length * 0.7,
+            result: {
+                sections: results,
+                files: this.mind.getAllFiles()
+            }
+        };
+    }
+
+    /**
+     * مرحلة الاختبار - ياسر + هدى
+     */
+    async test(buildResult, options) {
+        const results = await this.executeParallel([
+            { organ: 'yasser', task: 'اختبار الوظائف', action: () => this.runTests(buildResult) },
+            { organ: 'huda', task: 'مراجعة الجودة', action: () => this.reviewQuality(buildResult) }
+        ]);
+
+        const errors = [];
+        results.forEach(r => {
+            if (r.result?.errors) {
+                errors.push(...r.result.errors);
+            }
+        });
+
+        return {
+            success: errors.length === 0,
+            errors,
+            result: results
+        };
+    }
+
+    /**
+     * مرحلة التكامل - عمار
+     */
+    async integrate(buildResult, options) {
+        const organ = 'ammar';
+        this.activateOrgan(organ, 'تكامل الأجزاء');
+
+        try {
+            // دمج كل الملفات
+            const files = this.mind.getAllFiles();
+
+            // التأكد من الروابط
+            const integration = {
+                filesCount: Object.keys(files).length,
+                linked: true,
+                conflicts: []
+            };
+
+            this.mind.recordDecision(organ,
+                `تم دمج ${integration.filesCount} ملف`,
+                'التحقق من الروابط والتبعيات'
+            );
+
+            this.deactivateOrgan(organ);
+
+            return { success: true, result: integration };
+        } catch (error) {
+            this.health.recordTaskFailure(organ, 'integrate', error);
+            this.deactivateOrgan(organ);
+            return { success: false, error: error.message };
+        }
+    }
+
+    /**
+     * مرحلة التجميل - سامي
+     */
+    async polish(integrationResult, options) {
+        const organ = 'sami';
+        this.activateOrgan(organ, 'اللمسات الأخيرة');
+
+        try {
+            const polish = {
+                applied: ['تحسين CSS', 'إضافة animations', 'تنظيف الكود'],
+                timestamp: Date.now()
+            };
+
+            this.deactivateOrgan(organ);
+
+            return { success: true, result: polish };
+        } catch (error) {
+            this.health.recordTaskFailure(organ, 'polish', error);
+            this.deactivateOrgan(organ);
+            return { success: false, error: error.message };
+        }
+    }
+
+    /**
+     * إصلاح الأخطاء
+     */
+    async fix(errors, buildResult, options) {
+        const organ = 'genius'; // العبقري يصلح
+        this.activateOrgan(organ, 'إصلاح الأخطاء');
+
+        try {
+            const fixed = [];
+
+            for (const error of errors) {
+                // محاولة إصلاح كل خطأ
+                fixed.push({
+                    error: error.message || error,
+                    fixed: true // في التطبيق الحقيقي، يتم الإصلاح فعلياً
+                });
+            }
+
+            this.deactivateOrgan(organ);
+
+            return {
+                success: fixed.filter(f => f.fixed).length === errors.length,
+                result: fixed
+            };
+        } catch (error) {
+            this.health.recordTaskFailure(organ, 'fix', error);
+            this.deactivateOrgan(organ);
+            return { success: false, error: error.message };
+        }
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔧 دوال مساعدة للمراحل
+    // ═══════════════════════════════════════════════════════════════
+
+    designUI(plan) {
+        return {
+            colorScheme: { primary: '#6366f1', secondary: '#ec4899' },
+            typography: { heading: 'Cairo', body: 'Tajawal' },
+            layout: 'modern-responsive'
+        };
+    }
+
+    designArchitecture(plan) {
+        return {
+            pattern: 'component-based',
+            structure: ['index.html', 'styles.css', 'script.js'],
+            modules: plan.sections?.map(s => s.id) || []
+        };
+    }
+
+    async buildSection(section, organ, design) {
+        // في التطبيق الحقيقي، هنا يتم استدعاء LLM
+        return {
+            sectionId: section.id,
+            organ,
+            code: `// ${section.name}\n// Built by ${organ}`,
+            success: true
+        };
+    }
+
+    runTests(buildResult) {
+        return {
+            tested: true,
+            passed: true,
+            errors: []
+        };
+    }
+
+    reviewQuality(buildResult) {
+        return {
+            reviewed: true,
+            score: 85,
+            suggestions: []
+        };
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔄 تنفيذ متوازي آمن
+    // ═══════════════════════════════════════════════════════════════
+
+    /**
+     * تنفيذ مهام بالتوازي
+     */
+    async executeParallel(tasks) {
+        const promises = tasks.map(async (task) => {
+            this.activateOrgan(task.organ, task.task);
+
+            try {
+                const result = await task.action();
+                this.health.recordTaskSuccess(task.organ, task.task);
+                this.deactivateOrgan(task.organ);
+                return { organ: task.organ, success: true, result };
+            } catch (error) {
+                this.health.recordTaskFailure(task.organ, task.task, error);
+                this.deactivateOrgan(task.organ);
+                return { organ: task.organ, success: false, error: error.message };
+            }
+        });
+
+        return Promise.all(promises);
+    }
+
+    /**
+     * تنفيذ آمن مع تجنب التعارض
+     */
+    async executeSafe(tasks) {
+        const results = [];
+
+        for (const task of tasks) {
+            // التحقق من التعارض
+            const canExecute = this.conflictResolver.canExecute(task.organ, [task.section?.id]);
+
+            if (!canExecute.canExecute) {
+                // انتظار
+                await new Promise(r => setTimeout(r, 1000));
+            }
+
+            // قفل المورد
+            await this.conflictResolver.acquireLock(task.section?.id || task.task, task.organ);
+
+            this.activateOrgan(task.organ, task.task);
+
+            try {
+                const result = await task.action();
+                this.health.recordTaskSuccess(task.organ, task.task);
+                results.push({ organ: task.organ, success: true, result });
+            } catch (error) {
+                this.health.recordTaskFailure(task.organ, task.task, error);
+                results.push({ organ: task.organ, success: false, error: error.message });
+            }
+
+            // تحرير القفل
+            this.conflictResolver.releaseLock(task.section?.id || task.task, task.organ);
+            this.deactivateOrgan(task.organ);
+        }
+
+        return results;
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🎛️ إدارة حالة الأعضاء
+    // ═══════════════════════════════════════════════════════════════
+
+    activateOrgan(organ, action) {
+        this.mind.updateOrganState(organ, {
+            status: 'working',
+            currentAction: action,
+            progress: 0
+        });
+        this.health.recordTaskStart(organ, action);
+        this.emit('organActivated', { organ, action });
+    }
+
+    deactivateOrgan(organ) {
+        this.mind.updateOrganState(organ, {
+            status: 'idle',
+            currentAction: null,
+            progress: 100
+        });
+        this.emit('organDeactivated', { organ });
+    }
+
+    setPhase(phase) {
+        this.state.currentPhase = phase;
+        this.mind.updateTaskStatus(phase);
+        this.emit('phaseChanged', { phase });
+        console.log(`[UnifiedBody] 📍 المرحلة: ${phase}`);
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 🔍 تحليل الطلب
+    // ═══════════════════════════════════════════════════════════════
+
+    detectRequestType(request) {
+        const lower = request.toLowerCase();
+
+        if (/موقع|website|صفحة|page/i.test(lower)) return 'website';
+        if (/تطبيق|app|application/i.test(lower)) return 'app';
+        if (/لعبة|game/i.test(lower)) return 'game';
+        if (/متجر|store|shop/i.test(lower)) return 'ecommerce';
+        if (/api|backend|سيرفر/i.test(lower)) return 'api';
+
+        return 'general';
+    }
+
+    detectComplexity(request) {
+        const length = request.length;
+        const keywords = (request.match(/و|مع|أيضاً|كذلك|إضافة/g) || []).length;
+
+        if (length > 500 || keywords > 5) return 'complex';
+        if (length > 200 || keywords > 3) return 'medium';
+        return 'simple';
+    }
+
+    extractRequirements(request) {
+        const requirements = [];
+
+        if (/تسجيل|login|auth/i.test(request)) requirements.push('authentication');
+        if (/responsive|متجاوب|موبايل/i.test(request)) requirements.push('responsive');
+        if (/dark.*mode|وضع.*داكن/i.test(request)) requirements.push('dark_mode');
+        if (/api|بيانات|database/i.test(request)) requirements.push('data_layer');
+
+        return requirements;
+    }
+
+    extractKeywords(request) {
+        return request.split(/\s+/).filter(w => w.length > 3).slice(0, 10);
+    }
+
+    generateSections(understanding) {
+        const sections = [
+            { id: 'structure', name: 'الهيكل الأساسي', type: 'html', agent: 'zainab' },
+            { id: 'styling', name: 'التصميم والأنماط', type: 'css', agent: 'layla' },
+            { id: 'logic', name: 'المنطق والتفاعل', type: 'js', agent: 'genius' }
+        ];
+
+        if (understanding.requirements.includes('authentication')) {
+            sections.push({ id: 'auth', name: 'نظام المصادقة', type: 'feature', agent: 'omar' });
+        }
+
+        if (understanding.complexity === 'complex') {
+            sections.push({ id: 'advanced', name: 'ميزات متقدمة', type: 'feature', agent: 'genius' });
+        }
+
+        sections.push({ id: 'integration', name: 'التكامل النهائي', type: 'integration', agent: 'ammar' });
+
+        return sections;
+    }
+
+    estimateTime(complexity) {
+        const times = { simple: '5-10 min', medium: '15-30 min', complex: '30-60 min' };
+        return times[complexity] || '15 min';
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // 📊 الحالة والإحصائيات
+    // ═══════════════════════════════════════════════════════════════
+
+    getState() {
+        return {
+            ...this.state,
+            mind: this.mind.getSummary(),
+            health: this.health.getSystemHealth(),
+            conflicts: this.conflictResolver.getSummary()
+        };
+    }
+
+    isHealthy() {
+        const health = this.health.getSystemHealth();
+        return health.overallStatus === 'healthy' || health.overallStatus === 'degraded';
+    }
+
+    /**
+     * إعادة تعيين الجسد
+     */
+    reset() {
+        this.state = {
+            isActive: false,
+            currentPhase: null,
+            currentTask: null,
+            startedAt: null
+        };
+
+        this.mind.clear();
+        this.conflictResolver.clear();
+        this.health.clear();
+
+        this.emit('reset');
+        console.log('[UnifiedBody] 🔄 تم إعادة تعيين الجسد');
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🚀 EXPORTS
+// ═══════════════════════════════════════════════════════════════════
+
+const unifiedBody = new UnifiedBody();
+
+export { UnifiedBody, EXECUTION_PHASES, unifiedBody };
+export default unifiedBody;

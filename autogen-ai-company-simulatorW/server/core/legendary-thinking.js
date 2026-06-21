@@ -1,1 +1,988 @@
-(function(_0x1ee6a1,_0x1ec000){const _0x2c6f63=_0x3cf0,_0x202134=_0x1ee6a1();while(!![]){try{const _0x5ee2e7=parseInt(_0x2c6f63(0x245))/0x1+-parseInt(_0x2c6f63(0x201))/0x2*(parseInt(_0x2c6f63(0x2ae))/0x3)+-parseInt(_0x2c6f63(0x20d))/0x4+parseInt(_0x2c6f63(0x216))/0x5+parseInt(_0x2c6f63(0x281))/0x6*(-parseInt(_0x2c6f63(0x23e))/0x7)+parseInt(_0x2c6f63(0x26f))/0x8*(-parseInt(_0x2c6f63(0xd3))/0x9)+parseInt(_0x2c6f63(0x11e))/0xa;if(_0x5ee2e7===_0x1ec000)break;else _0x202134['push'](_0x202134['shift']());}catch(_0x429ac1){_0x202134['push'](_0x202134['shift']());}}}(_0x1148,0xe3af8));const _0x36de36=_0x3102;(function(_0x15aeae,_0xb1a8e6){const _0x783e1e=_0x3cf0,_0x1a9449=_0x3102,_0x5342d1=_0x15aeae();while(!![]){try{const _0x42c7c8=-parseInt(_0x1a9449(0x272))/0x1*(-parseInt(_0x1a9449(0x2fe))/0x2)+parseInt(_0x1a9449(0x2d3))/0x3+-parseInt(_0x1a9449(0x326))/0x4*(-parseInt(_0x1a9449(0x260))/0x5)+-parseInt(_0x1a9449(0x2e5))/0x6+parseInt(_0x1a9449(0x322))/0x7*(-parseInt(_0x1a9449(0x211))/0x8)+parseInt(_0x1a9449(0x28c))/0x9+-parseInt(_0x1a9449(0x286))/0xa;if(_0x42c7c8===_0xb1a8e6)break;else _0x5342d1[_0x783e1e(0x27d)](_0x5342d1[_0x783e1e(0x166)]());}catch(_0x1c3d6b){_0x5342d1[_0x783e1e(0x27d)](_0x5342d1['shift']());}}}(_0x4bf3,0x30545));import{log}from'../utils/logging.js';import{chatAgent}from'./llm.js';export function analyzeRequest(_0x31b13e){const _0x530fe3=_0x3cf0,_0x5ad608=_0x3102,_0x22e00a={'original':_0x31b13e,'timestamp':Date[_0x5ad608(0x2fd)](),'projectType':detectProjectType(_0x31b13e),'complexity':detectComplexity(_0x31b13e),'explicitRequirements':extractExplicitRequirements(_0x31b13e),'implicitRequirements':inferImplicitRequirements(_0x31b13e),'technologies':detectTechnologies(_0x31b13e),'features':extractFeatures(_0x31b13e),'constraints':detectConstraints(_0x31b13e),'priorities':detectPriorities(_0x31b13e),'targetAudience':detectTargetAudience(_0x31b13e)};return log(_0x5ad608(0x2aa)+_0x5ad608(0x1c0)+_0x5ad608(0x234)+_0x530fe3(0x287)+_0x22e00a[_0x530fe3(0x173)+'e'][_0x5ad608(0x2ef)]+'\x20('+_0x22e00a[_0x5ad608(0x1e7)][_0x5ad608(0x24d)]+')'),_0x22e00a;}export function detectProjectType(_0x102214){const _0x4fa58d=_0x3cf0,_0x16f3b4=_0x3102,_0x27903e=_0x102214['toLowerCas'+'e'](),_0x1cb142=[{'patterns':/منصة\s*(تعليم|تعلم|كورسات|دورات)|coursera|udemy|learning\s*platform/i,'type':_0x16f3b4(0x2c8)+_0x4fa58d(0x1b7),'name':_0x4fa58d(0x23a)+'ية','complexity':_0x16f3b4(0x318),'requiredFeatures':['auth',_0x16f3b4(0x296),_0x16f3b4(0x247),_0x16f3b4(0x1e3),_0x16f3b4(0x284)+'es',_0x16f3b4(0x1fd),_0x16f3b4(0x32c)]},{'patterns':/منصة\s*(تواصل|اجتماعي)|social\s*(media|network)|facebook|twitter/i,'type':_0x16f3b4(0x31d)+_0x16f3b4(0x1d0),'name':_0x16f3b4(0x1ac)+_0x16f3b4(0x1ed),'complexity':_0x16f3b4(0x318),'requiredFeatures':['auth',_0x16f3b4(0x21e),_0x16f3b4(0x23d),_0x16f3b4(0x1cd),_0x16f3b4(0x1be),_0x4fa58d(0x1d1),_0x16f3b4(0x222),_0x4fa58d(0x25e)+_0x16f3b4(0x1bd)]},{'patterns':/متجر|ستور|e-?commerce|shop|online\s*store|سوق|marketplace/i,'type':_0x16f3b4(0x285),'name':_0x16f3b4(0x2ed)+_0x4fa58d(0xfd),'complexity':_0x16f3b4(0x303),'requiredFeatures':['auth',_0x16f3b4(0x31e),_0x16f3b4(0x1c2),_0x16f3b4(0x331),_0x16f3b4(0x1fd),_0x16f3b4(0x237),_0x4fa58d(0x6f)]},{'patterns':/dashboard|لوحة\s*(تحكم|قيادة)|admin\s*panel|إدارة/i,'type':_0x16f3b4(0x32c),'name':_0x16f3b4(0x337),'complexity':_0x4fa58d(0x20e),'requiredFeatures':[_0x16f3b4(0x2f9),_0x16f3b4(0x2e1),_0x16f3b4(0x236),_0x16f3b4(0x332),_0x16f3b4(0x257),_0x16f3b4(0x231)]},{'patterns':/crm|إدارة\s*(عملاء|علاقات)/i,'type':_0x16f3b4(0x2b0),'name':_0x16f3b4(0x204)+_0x16f3b4(0x2d4),'complexity':_0x16f3b4(0x303),'requiredFeatures':[_0x16f3b4(0x2f9),_0x16f3b4(0x33e),_0x16f3b4(0x2d7),_0x16f3b4(0x1e8),_0x16f3b4(0x287),_0x16f3b4(0x257)]},{'patterns':/لعبة|game|gaming|play/i,'type':_0x4fa58d(0x250),'name':_0x16f3b4(0x1b8),'complexity':_0x16f3b4(0x303),'requiredFeatures':[_0x16f3b4(0x2f3),_0x16f3b4(0x1e1),_0x16f3b4(0x224),_0x4fa58d(0x29b),_0x4fa58d(0x8e),_0x16f3b4(0x227)]},{'patterns':/تطبيق\s*(موبايل|جوال|هاتف)|mobile\s*app|android|ios/i,'type':_0x16f3b4(0x1f6),'name':_0x16f3b4(0x317)+'يل','complexity':_0x16f3b4(0x303),'requiredFeatures':[_0x4fa58d(0x225),_0x16f3b4(0x2dd),_0x16f3b4(0x27f),_0x16f3b4(0x31c)+'ications']},{'patterns':/تطبيق|app|application|برنامج/i,'type':_0x16f3b4(0x32d),'name':_0x16f3b4(0x1d2),'complexity':_0x16f3b4(0x269),'requiredFeatures':[_0x4fa58d(0x1a9),_0x16f3b4(0x27b),'responsive']},{'patterns':/مدونة|blog|بلوق/i,'type':_0x16f3b4(0x219),'name':_0x16f3b4(0x1d7),'complexity':_0x16f3b4(0x269),'requiredFeatures':[_0x16f3b4(0x23d),_0x16f3b4(0x334),_0x4fa58d(0x1e4),_0x4fa58d(0x1b2)]},{'patterns':/محفظة|portfolio|أعمالي|معرض/i,'type':_0x16f3b4(0x254),'name':_0x16f3b4(0x23e)+'ل','complexity':'simple','requiredFeatures':[_0x4fa58d(0x1db),_0x4fa58d(0x2c2),_0x16f3b4(0x277),_0x16f3b4(0x215)]},{'patterns':/landing\s*page|صفحة\s*(هبوط|تسويق)/i,'type':_0x16f3b4(0x246)+'ge','name':_0x16f3b4(0x1bc),'complexity':_0x16f3b4(0x2a3),'requiredFeatures':[_0x16f3b4(0x1df),_0x16f3b4(0x268),_0x16f3b4(0x2ce),_0x16f3b4(0x312)+'ls']},{'patterns':/موقع|website|web\s*site|صفحة/i,'type':_0x16f3b4(0x233),'name':_0x16f3b4(0x2b2),'complexity':_0x16f3b4(0x269),'requiredFeatures':[_0x16f3b4(0x1ae),_0x16f3b4(0x24f),_0x16f3b4(0x228)]},{'patterns':/آلة\s*حاسبة|calculator|حاسبة/i,'type':_0x4fa58d(0x159),'name':_0x16f3b4(0x1d5),'complexity':_0x4fa58d(0x29d),'requiredFeatures':[_0x16f3b4(0x2f1),_0x16f3b4(0x1a5)+'n',_0x4fa58d(0x1d5)]},{'patterns':/api|واجهة\s*برمج|backend|خادم|server/i,'type':_0x16f3b4(0x250),'name':_0x16f3b4(0x304)+'ية','complexity':_0x16f3b4(0x303),'requiredFeatures':[_0x16f3b4(0x305),_0x16f3b4(0x2d8),'auth',_0x16f3b4(0x244)]}];for(const _0x8bac62 of _0x1cb142){if(_0x8bac62[_0x16f3b4(0x319)][_0x16f3b4(0x223)](_0x27903e))return _0x8bac62;}return{'type':_0x16f3b4(0x33a),'name':_0x4fa58d(0x28e),'complexity':_0x16f3b4(0x269),'requiredFeatures':[_0x16f3b4(0x1ae),_0x4fa58d(0x28c)+_0x16f3b4(0x2a7)]};}export function detectComplexity(_0x252ec6){const _0x4810a5=_0x3cf0,_0x523a4d=_0x3102,_0x14eec6=_0x252ec6[_0x523a4d(0x2b4)+'e'](),_0x1722e1=_0x252ec6[_0x523a4d(0x2f0)](/\s+/)[_0x523a4d(0x1a2)];let _0x26a572=0x0;const _0x114546=[],_0x513350={'legendary':[/منصة/,/نظام\s*متكامل/,/شامل/,/كامل/,/مثل\s*(facebook|google|amazon|netflix)/i],'complex':[/متجر/,/dashboard/,/admin/,/إدارة/,/auth/,/login/,/database/],'medium':[/تطبيق/,/موقع/,/صفحات/,/responsive/],'simple':[/بسيط/,/سهل/,/صغير/,/واحد/]};for(const _0x2628b1 of _0x513350[_0x4810a5(0x176)]){_0x2628b1[_0x523a4d(0x223)](_0x14eec6)&&(_0x26a572+=0x64,_0x114546[_0x4810a5(0x27d)](_0x4810a5(0xd4)+_0x523a4d(0x22b)));}for(const _0x3ea064 of _0x513350['complex']){_0x3ea064[_0x523a4d(0x223)](_0x14eec6)&&(_0x26a572+=0x32,_0x114546[_0x523a4d(0x19d)](_0x4810a5(0xe1)));}for(const _0x144f06 of _0x513350[_0x4810a5(0x1a7)]){_0x144f06[_0x523a4d(0x223)](_0x14eec6)&&(_0x26a572+=0x14);}for(const _0x3c71bd of _0x513350[_0x523a4d(0x2a3)]){_0x3c71bd[_0x523a4d(0x223)](_0x14eec6)&&(_0x26a572-=0x1e,_0x114546[_0x523a4d(0x19d)](_0x523a4d(0x20a)));}if(_0x1722e1>0x32)_0x26a572+=0x1e,_0x114546[_0x523a4d(0x19d)](_0x523a4d(0x2cd));else _0x1722e1>0x14&&(_0x26a572+=0xf);let _0x367821,_0x5c42a2,_0x2a93df,_0x54f85c;if(_0x26a572>=0x96)_0x367821=_0x523a4d(0x318),_0x5c42a2=_0x523a4d(0x253),_0x2a93df=_0x523a4d(0x31b),_0x54f85c=_0x4810a5(0x24a)+'0';else{if(_0x26a572>=0x50)_0x367821=_0x523a4d(0x303),_0x5c42a2=_0x523a4d(0x21f),_0x2a93df=_0x523a4d(0x245),_0x54f85c=_0x523a4d(0x23a);else _0x26a572>=0x1e?(_0x367821=_0x523a4d(0x269),_0x5c42a2=_0x523a4d(0x1db),_0x2a93df=_0x523a4d(0x27d),_0x54f85c=_0x523a4d(0x255)):(_0x367821=_0x523a4d(0x2a3),_0x5c42a2=_0x523a4d(0x1b0),_0x2a93df=_0x523a4d(0x1a4),_0x54f85c=_0x4810a5(0x15b));}return{'level':_0x367821,'score':_0x26a572,'factors':_0x114546,'estimatedHours':_0x5c42a2,'estimatedFiles':_0x2a93df,'estimatedLines':_0x54f85c};}function _0x3102(_0x4843b4,_0x15d32a){const _0x3ba340=_0x3cf0;_0x4843b4=_0x4843b4-0x199;const _0x26493b=_0x4bf3();let _0x58db9f=_0x26493b[_0x4843b4];if(_0x3102['tNNGWl']===undefined){var _0x47b5d0=function(_0x249d6f){const _0x15f5cf=_0x3cf0,_0x1aef0f='abcdefghij'+_0x15f5cf(0x127)+_0x15f5cf(0x2a5)+'EFGHIJKLMN'+_0x15f5cf(0x1fb)+'YZ01234567'+_0x15f5cf(0x299);let _0x48c201='',_0x1e54ca='';for(let _0x136af1=0x0,_0x5186b9,_0x13871d,_0x219b60=0x0;_0x13871d=_0x249d6f[_0x15f5cf(0x18c)](_0x219b60++);~_0x13871d&&(_0x5186b9=_0x136af1%0x4?_0x5186b9*0x40+_0x13871d:_0x13871d,_0x136af1++%0x4)?_0x48c201+=String[_0x15f5cf(0x197)+'de'](0xff&_0x5186b9>>(-0x2*_0x136af1&0x6)):0x0){_0x13871d=_0x1aef0f[_0x15f5cf(0x25b)](_0x13871d);}for(let _0x17d272=0x0,_0x28d842=_0x48c201[_0x15f5cf(0x2c4)];_0x17d272<_0x28d842;_0x17d272++){_0x1e54ca+='%'+('00'+_0x48c201[_0x15f5cf(0x16e)](_0x17d272)[_0x15f5cf(0x206)](0x10))[_0x15f5cf(0x123)](-0x2);}return decodeURIComponent(_0x1e54ca);};_0x3102[_0x3ba340(0xfe)]=_0x47b5d0,_0x3102[_0x3ba340(0xa9)]={},_0x3102[_0x3ba340(0xa0)]=!![];}const _0x153179=_0x26493b[0x0],_0x3fd258=_0x4843b4+_0x153179,_0x2b4e89=_0x3102[_0x3ba340(0xa9)][_0x3fd258];return!_0x2b4e89?(_0x58db9f=_0x3102[_0x3ba340(0xfe)](_0x58db9f),_0x3102['zZzHdH'][_0x3fd258]=_0x58db9f):_0x58db9f=_0x2b4e89,_0x58db9f;}function extractExplicitRequirements(_0x7abe92){const _0x316588=_0x3cf0,_0x378861=_0x3102,_0x65611=[],_0x3a7613=_0x7abe92[_0x316588(0x224)+'e'](),_0x5542f9=[{'regex':/أريد|اريد|عايز|بدي|محتاج/g,'type':_0x316588(0x18f)},{'regex':/يجب|لازم|ضروري|must|should/gi,'type':_0x378861(0x293)},{'regex':/مع\s+(\S+)/g,'type':_0x316588(0x7d)},{'regex':/بدون\s+(\S+)/g,'type':_0x378861(0x2c3)},{'regex':/يحتوي|يشمل|فيه|contains|includes/gi,'type':'contains'}],_0x4b1b25=[{'pattern':/تسجيل\s*(دخول|خروج)|login|sign\s*(in|up)/i,'feature':_0x378861(0x2e0)+_0x378861(0x266)},{'pattern':/dark\s*mode|وضع\s*(داكن|ليلي)/i,'feature':_0x378861(0x274)},{'pattern':/متجاوب|responsive|موبايل/i,'feature':_0x316588(0x225)},{'pattern':/سلة|cart|عربة/i,'feature':_0x378861(0x2ae)+_0x378861(0x32a)},{'pattern':/دفع|payment|checkout/i,'feature':_0x316588(0x143)},{'pattern':/بحث|search/i,'feature':_0x316588(0x1b2)},{'pattern':/تعليقات|comments/i,'feature':_0x316588(0x1e4)},{'pattern':/إشعارات|notifications/i,'feature':_0x378861(0x2da)+_0x378861(0x1bd)},{'pattern':/رسائل|messaging|chat/i,'feature':_0x378861(0x222)},{'pattern':/ملفات|files|upload/i,'feature':_0x378861(0x280)+'d'},{'pattern':/خريطة|map/i,'feature':_0x378861(0x1d9)},{'pattern':/فيديو|video/i,'feature':_0x378861(0x1af)},{'pattern':/صوت|audio/i,'feature':_0x378861(0x2a1)},{'pattern':/انيميشن|animation|متحرك/i,'feature':_0x378861(0x2c0)},{'pattern':/api|واجهة\s*برمج/i,'feature':_0x378861(0x250)},{'pattern':/قاعدة\s*بيانات|database/i,'feature':_0x378861(0x244)}];for(const _0x54b9dd of _0x4b1b25){_0x54b9dd[_0x378861(0x2d5)][_0x378861(0x223)](_0x3a7613)&&_0x65611[_0x378861(0x19d)]({'type':_0x378861(0x1f2),'name':_0x54b9dd[_0x378861(0x1f2)],'explicit':!![]});}return _0x65611;}function inferImplicitRequirements(_0x5df51a){const _0x3c2504=_0x3cf0,_0x2ec7da=_0x3102,_0x11cab7=[],_0x54770f=_0x5df51a[_0x2ec7da(0x2b4)+'e'](),_0x39fcac=[{'condition':/متجر|shop|store/i,'infers':[_0x2ec7da(0x22d)+_0x2ec7da(0x229),_0x2ec7da(0x19c),_0x2ec7da(0x1a8)+_0x2ec7da(0x22c),_0x2ec7da(0x1e9)+_0x2ec7da(0x314),_0x2ec7da(0x2cf)]},{'condition':/منصة\s*تعليم/i,'infers':[_0x2ec7da(0x29e)+_0x2ec7da(0x1b4),_0x2ec7da(0x309)+_0x2ec7da(0x2d1),_0x3c2504(0x24e)+'es',_0x2ec7da(0x1e3),_0x3c2504(0xbc)]},{'condition':/تواصل\s*اجتماعي|social/i,'infers':[_0x2ec7da(0x2e8)+_0x2ec7da(0x1ab),_0x2ec7da(0x19e)+_0x2ec7da(0x278),_0x2ec7da(0x221),_0x2ec7da(0x2c5),_0x2ec7da(0x2ba)+'ad']},{'condition':/dashboard|لوحة\s*تحكم/i,'infers':[_0x2ec7da(0x2de)+_0x3c2504(0x295),_0x2ec7da(0x1c6)+'a',_0x2ec7da(0x240)+_0x2ec7da(0x1b5),_0x3c2504(0xea)+_0x2ec7da(0x1d1)]},{'condition':/لعبة|game/i,'infers':[_0x3c2504(0x24f),_0x2ec7da(0x22f)+_0x2ec7da(0x29c),_0x2ec7da(0x24c)+_0x2ec7da(0x2b7),'high_score'+'s',_0x2ec7da(0x227)]},{'condition':/مدونة|blog/i,'infers':['rich_text_'+'editor',_0x2ec7da(0x334),_0x2ec7da(0x1c3),_0x2ec7da(0x1ca),_0x2ec7da(0x1dc)]}];for(const _0xf924f3 of _0x39fcac){if(_0xf924f3[_0x2ec7da(0x30b)]['test'](_0x54770f))for(const _0x11b6c9 of _0xf924f3[_0x2ec7da(0x207)]){_0x11cab7[_0x2ec7da(0x19d)]({'type':_0x2ec7da(0x316),'name':_0x11b6c9,'reason':_0x2ec7da(0x2fc)+'\x20'+_0xf924f3[_0x2ec7da(0x30b)][_0x2ec7da(0x307)]});}}return _0x11cab7[_0x2ec7da(0x19d)]({'type':_0x2ec7da(0x28f),'name':_0x2ec7da(0x325)+_0x2ec7da(0x288),'reason':_0x2ec7da(0x259)}),_0x11cab7[_0x2ec7da(0x19d)]({'type':_0x2ec7da(0x28f),'name':_0x2ec7da(0x270)+_0x2ec7da(0x2ca),'reason':'UX'}),_0x11cab7[_0x3c2504(0x27d)]({'type':'standard','name':_0x2ec7da(0x225)+'es','reason':'UX'}),_0x11cab7[_0x2ec7da(0x19d)]({'type':_0x2ec7da(0x28f),'name':_0x2ec7da(0x335)+'ity','reason':_0x2ec7da(0x2a4)}),_0x11cab7;}function detectTechnologies(_0x49d619){const _0xe3a2ee=_0x3cf0,_0xa09cf2=_0x3102,_0x2d9530=_0x49d619[_0xa09cf2(0x2b4)+'e'](),_0x25f769={'frontend':[_0xe3a2ee(0x298),'CSS3',_0xa09cf2(0x24e)],'styling':[_0xa09cf2(0x2ff)+_0xa09cf2(0x323),_0xe3a2ee(0x28a),_0xa09cf2(0x1b9)],'features':[],'libraries':[]};if(/react/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x1da)][_0xa09cf2(0x19d)](_0xa09cf2(0x1aa));if(/vue/i['test'](_0x2d9530))_0x25f769[_0xa09cf2(0x1da)][_0xa09cf2(0x19d)](_0xe3a2ee(0x2d7));if(/angular/i[_0xe3a2ee(0x112)](_0x2d9530))_0x25f769[_0xa09cf2(0x1da)][_0xa09cf2(0x19d)](_0xa09cf2(0x2b6));if(/typescript|ts/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x1da)][_0xa09cf2(0x19d)](_0xa09cf2(0x263));if(/node|express/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x235)]=[_0xa09cf2(0x1eb),_0xa09cf2(0x19b)];if(/python|django|flask/i[_0xe3a2ee(0x112)](_0x2d9530))_0x25f769[_0xa09cf2(0x235)]=[_0xa09cf2(0x2be)];if(/php|laravel/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x235)]=['PHP'];if(/mongodb|mongo/i[_0xe3a2ee(0x112)](_0x2d9530))_0x25f769[_0xe3a2ee(0x230)]=_0xa09cf2(0x208);if(/mysql|sql/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xe3a2ee(0x230)]=_0xe3a2ee(0x79);if(/postgres/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x244)]=_0xa09cf2(0x2f2);if(/firebase/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x244)]=_0xa09cf2(0x1b6);if(/انيميشن|animation/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x294)][_0xa09cf2(0x19d)](_0xa09cf2(0x27a)+_0xa09cf2(0x32e));if(/glass|زجاج/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x294)][_0xe3a2ee(0x27d)](_0xa09cf2(0x20e)+_0xa09cf2(0x265));if(/gradient|تدرج/i[_0xe3a2ee(0x112)](_0x2d9530))_0x25f769[_0xa09cf2(0x294)][_0xa09cf2(0x19d)]('Gradients');if(/shadow|ظل/i[_0xa09cf2(0x223)](_0x2d9530))_0x25f769[_0xa09cf2(0x294)][_0xa09cf2(0x19d)](_0xa09cf2(0x330)+'s');return _0x25f769;}function extractFeatures(_0x12ec14){const _0x2c9e75=_0x3cf0,_0x1f8a89=_0x3102,_0x88bcee=[],_0x53f090=_0x12ec14[_0x1f8a89(0x2b4)+'e'](),_0x299b2c=[{'pattern':/تسجيل|register|sign\s*up/i,'name':_0x1f8a89(0x1de)+'on','category':_0x1f8a89(0x2f9)},{'pattern':/دخول|login|sign\s*in/i,'name':_0x1f8a89(0x2f8),'category':'auth'},{'pattern':/نسيت.*كلمة|forgot.*password|reset/i,'name':_0x2c9e75(0x17f)+_0x1f8a89(0x1fc),'category':_0x1f8a89(0x2f9)},{'pattern':/ملف.*شخصي|profile/i,'name':_0x1f8a89(0x24a)+'le','category':_0x1f8a89(0x2f9)},{'pattern':/صلاحيات|roles|permissions/i,'name':_0x1f8a89(0x26d)+_0x1f8a89(0x1b5),'category':_0x1f8a89(0x2f9)},{'pattern':/مقالات|articles|posts/i,'name':_0x2c9e75(0x1e8),'category':_0x1f8a89(0x336)},{'pattern':/صور|images|gallery/i,'name':_0x2c9e75(0x29f)+_0x1f8a89(0x20b),'category':_0x1f8a89(0x336)},{'pattern':/فيديو|videos/i,'name':_0x1f8a89(0x1b3)+'er','category':_0x1f8a89(0x336)},{'pattern':/ملفات|files|documents/i,'name':_0x1f8a89(0x252)+_0x2c9e75(0x1e5),'category':_0x1f8a89(0x336)},{'pattern':/منتجات|products/i,'name':_0x1f8a89(0x27c)+_0x2c9e75(0x1ed),'category':_0x1f8a89(0x285)},{'pattern':/سلة|cart/i,'name':_0x1f8a89(0x2ae)+_0x2c9e75(0x268),'category':_0x1f8a89(0x285)},{'pattern':/دفع|payment|checkout/i,'name':'payment','category':_0x1f8a89(0x285)},{'pattern':/طلبات|orders/i,'name':_0x1f8a89(0x2e3)+_0x1f8a89(0x1c7),'category':_0x2c9e75(0x19e)},{'pattern':/شحن|shipping/i,'name':_0x1f8a89(0x2cf),'category':_0x2c9e75(0x19e)},{'pattern':/كوبون|coupon|خصم/i,'name':_0x2c9e75(0x2a4),'category':_0x1f8a89(0x285)},{'pattern':/متابعة|follow/i,'name':_0x2c9e75(0x292)+_0x1f8a89(0x23f),'category':_0x1f8a89(0x308)},{'pattern':/إعجاب|like/i,'name':_0x2c9e75(0x272),'category':_0x2c9e75(0x2ab)},{'pattern':/تعليق|comment/i,'name':'comments','category':_0x1f8a89(0x308)},{'pattern':/مشاركة|share/i,'name':_0x1f8a89(0x2ea),'category':_0x2c9e75(0x2ab)},{'pattern':/رسائل|messages|chat/i,'name':_0x2c9e75(0x27c),'category':'social'},{'pattern':/dark\s*mode|وضع.*داكن/i,'name':'dark_mode','category':'ui'},{'pattern':/متجاوب|responsive/i,'name':'responsive','category':'ui'},{'pattern':/انيميشن|animation/i,'name':_0x1f8a89(0x2c0),'category':'ui'},{'pattern':/بحث|search/i,'name':'search','category':'ui'},{'pattern':/فلترة|filter/i,'name':_0x1f8a89(0x28b),'category':'ui'},{'pattern':/ترتيب|sort/i,'name':_0x1f8a89(0x333),'category':'ui'},{'pattern':/صفحات|pagination/i,'name':'pagination','category':'ui'}];for(const _0x31dc8b of _0x299b2c){_0x31dc8b[_0x1f8a89(0x2d5)][_0x2c9e75(0x112)](_0x53f090)&&_0x88bcee[_0x1f8a89(0x19d)]({'name':_0x31dc8b[_0x1f8a89(0x2ef)],'category':_0x31dc8b[_0x2c9e75(0x1e6)],'priority':_0x1f8a89(0x2f4)});}return _0x88bcee;}function detectConstraints(_0x4786b7){const _0x37055a=_0x3cf0,_0x2ea533=_0x3102,_0x36da92=[],_0x36de76=_0x4786b7['toLowerCas'+'e']();return/بدون\s*(backend|خادم|سيرفر)/i[_0x2ea533(0x223)](_0x36de76)&&_0x36da92[_0x2ea533(0x19d)]({'type':_0x37055a(0x1af),'constraint':_0x2ea533(0x2a2)+_0x2ea533(0x2bb)}),/vanilla|صافي|بدون\s*framework/i[_0x2ea533(0x223)](_0x36de76)&&_0x36da92[_0x37055a(0x27d)]({'type':_0x2ea533(0x2a0),'constraint':_0x2ea533(0x20d)+'rks'}),/بسيط|سهل|minimal/i[_0x37055a(0x112)](_0x36de76)&&_0x36da92[_0x37055a(0x27d)]({'type':_0x2ea533(0x26a),'constraint':_0x2ea533(0x2a5)+'e'}),/سريع|بسرعة|urgently/i[_0x2ea533(0x223)](_0x36de76)&&_0x36da92[_0x2ea533(0x19d)]({'type':_0x2ea533(0x2f6),'constraint':_0x2ea533(0x33d)+_0x2ea533(0x20b)}),_0x36da92;}function detectPriorities(_0x4ab839){const _0x8772c7=_0x3cf0,_0x177e2c=_0x3102,_0x37e354=_0x4ab839[_0x177e2c(0x2b4)+'e'](),_0x4891e0=[];if(/أهم|مهم|أولاً|priority/i[_0x177e2c(0x223)](_0x37e354)){const _0x30e5a7=_0x4ab839['match'](/أهم.*?(?:هو|هي)?\s*(\S+)/i);_0x30e5a7&&_0x4891e0[_0x8772c7(0x27d)]({'item':_0x30e5a7[0x1],'level':_0x177e2c(0x20f)});}return _0x4891e0[_0x177e2c(0x19d)]({'item':_0x177e2c(0x1fe)+'ity','level':_0x177e2c(0x2f4)}),_0x4891e0[_0x177e2c(0x19d)]({'item':_0x177e2c(0x1e6),'level':_0x177e2c(0x2f4)}),_0x4891e0[_0x177e2c(0x19d)]({'item':'performanc'+'e','level':_0x177e2c(0x269)}),_0x4891e0;}function detectTargetAudience(_0x1254a4){const _0x529867=_0x3cf0,_0x4ddb26=_0x3102,_0x139d26=_0x1254a4[_0x4ddb26(0x2b4)+'e']();if(/أطفال|kids|children/i[_0x4ddb26(0x223)](_0x139d26))return _0x4ddb26(0x261);if(/شباب|youth|young/i[_0x529867(0x112)](_0x139d26))return'youth';if(/أعمال|business|b2b/i[_0x4ddb26(0x223)](_0x139d26))return _0x4ddb26(0x2b8);if(/مطورين|developers/i[_0x529867(0x112)](_0x139d26))return _0x4ddb26(0x1f0);if(/طلاب|students/i[_0x4ddb26(0x223)](_0x139d26))return _0x4ddb26(0x2f7);return _0x4ddb26(0x33a);}function _0x4bf3(){const _0x4b529a=_0x3cf0,_0x16eab7=[_0x4b529a(0x12c)+'rTBa',_0x4b529a(0x144)+'FyRsdyP9Me'+_0x4b529a(0x21a),'Cg9ZDhm',_0x4b529a(0xd2)+'JyQsdyO9I5'+_0x4b529a(0x192),_0x4b529a(0xa2),_0x4b529a(0xe6)+_0x4b529a(0xa4),_0x4b529a(0x9f),'C3rHCNruAw'+'1L',_0x4b529a(0xe2)+'qGBq',_0x4b529a(0x145)+'u',_0x4b529a(0x1df),_0x4b529a(0x2b2)+_0x4b529a(0xaf),_0x4b529a(0x26c),_0x4b529a(0x235)+'vK',_0x4b529a(0x1c1)+'RySsdyP9Me'+_0x4b529a(0x1d0),_0x4b529a(0x70)+_0x4b529a(0x284),_0x4b529a(0x1f3),_0x4b529a(0x242)+_0x4b529a(0x21b),'Bgv2zwW',_0x4b529a(0x256)+_0x4b529a(0x1c5),'BMf2AwDHDg'+_0x4b529a(0xf6),_0x4b529a(0x161),_0x4b529a(0xce)+'IN2ytyUDMf'+'2yRzGG',_0x4b529a(0x8f)+_0x4b529a(0xa4),_0x4b529a(0x273),'Cg9YDgzVBg'+'LV','mtaWmc01md'+'aW','CMvFCgXHBG',_0x4b529a(0x20b),'zML4zxm',_0x4b529a(0x14f)+_0x4b529a(0x131)+_0x4b529a(0x2bb),_0x4b529a(0x2ce)+_0x4b529a(0x99),_0x4b529a(0x1d6)+'4',_0x4b529a(0x1e0),_0x4b529a(0x129)+_0x4b529a(0x1d8),_0x4b529a(0x2b3)+'tySq',_0x4b529a(0x1ea)+'FyOsdzHDMe'+_0x4b529a(0x1dd),'nwDuBenRza',_0x4b529a(0xde)+'4',_0x4b529a(0xd1),_0x4b529a(0x7f)+_0x4b529a(0x1c5),_0x4b529a(0x221),_0x4b529a(0x149),_0x4b529a(0x1e9),'yxjJAgL0zw'+_0x4b529a(0xb3),'zMvHDhvYzx'+'m',_0x4b529a(0xf7),_0x4b529a(0x25f),_0x4b529a(0x2c0)+'9W',_0x4b529a(0xfc)+'Mf2yRyQG',_0x4b529a(0xa7)+'5HzW','B3v0ihrYEs'+_0x4b529a(0x2d5),_0x4b529a(0xf8)+_0x4b529a(0x1de),_0x4b529a(0x1b1)+_0x4b529a(0x84),'q29SBgLZAw'+'9Uia','mJi5Ee5NAv'+'DU','ieL0zw1Z',_0x4b529a(0xc8)+'rL',_0x4b529a(0x1c2)+'DZ',_0x4b529a(0x2b7),_0x4b529a(0xc5),_0x4b529a(0x14e),_0x4b529a(0x18a),_0x4b529a(0x219)+_0x4b529a(0x283),_0x4b529a(0x262),_0x4b529a(0x74)+_0x4b529a(0xbe),_0x4b529a(0x14b),_0x4b529a(0x1bf)+'L2zq',_0x4b529a(0x2ac),_0x4b529a(0x67)+_0x4b529a(0x266),_0x4b529a(0xf3)+_0x4b529a(0x190),'B25LBNrZ',_0x4b529a(0x1c3)+_0x4b529a(0x168),_0x4b529a(0x1fa)+_0x4b529a(0x187),'zwnVBw1LCM'+'nL',_0x4b529a(0x1cc)+_0x4b529a(0x271),'y2fSzw5Kyx'+'i',_0x4b529a(0x13f),_0x4b529a(0xdf),_0x4b529a(0xac),_0x4b529a(0x73)+'5N',_0x4b529a(0x2bd)+'LfAen0sG',_0x4b529a(0xf2)+_0x4b529a(0x251)+_0x4b529a(0x1dd),_0x4b529a(0xe2)+'q',_0x4b529a(0x9a)+'q',_0x4b529a(0x86)+'RzGIdyP9Me'+_0x4b529a(0x1d0),_0x4b529a(0x9d)+'dyP9Me2yFz'+_0x4b529a(0x85),_0x4b529a(0x209)+'fSyW','BxvZDa','C3r5BgLUzW',_0x4b529a(0xfb)+'LVBG',_0x4b529a(0x81),_0x4b529a(0x15a)+'1m',_0x4b529a(0x1c0)+_0x4b529a(0xed)+'2kFzHa',_0x4b529a(0x1ad)+_0x4b529a(0x172),_0x4b529a(0x1c4)+_0x4b529a(0x120)+_0x4b529a(0x91),_0x4b529a(0x231)+_0x4b529a(0x9b),_0x4b529a(0x165)+'9U',_0x4b529a(0x178),_0x4b529a(0x148)+_0x4b529a(0x84),_0x4b529a(0xf1)+'Me2kRyRDI2'+'2yRySsa',_0x4b529a(0x25c)+'fS',_0x4b529a(0xab),'zNjVBNrLBM'+'rFBW',_0x4b529a(0x1ba),_0x4b529a(0x14f)+_0x4b529a(0x116)+_0x4b529a(0x6d),_0x4b529a(0xda)+'1WBa',_0x4b529a(0x2be)+_0x4b529a(0xeb)+_0x4b529a(0x162),_0x4b529a(0x12e),_0x4b529a(0x297)+'JyP9IXinIN'+_0x4b529a(0x100),_0x4b529a(0x27b),_0x4b529a(0x208)+'fYEq',_0x4b529a(0x2b1),_0x4b529a(0x269),_0x4b529a(0xb6)+_0x4b529a(0x2a9),'C2HVChbPBM'+'DFyW',_0x4b529a(0x1a6)+'jZ',_0x4b529a(0x1aa),'8j+oQcdyP9'+_0x4b529a(0x1b8)+_0x4b529a(0x2bc),'2yxzInMc2l'+_0x4b529a(0x157),_0x4b529a(0xc3)+_0x4b529a(0x28b),_0x4b529a(0x16a)+_0x4b529a(0x264),_0x4b529a(0x23c)+_0x4b529a(0x248),_0x4b529a(0x101),_0x4b529a(0x20a),'yNvZAw5LC3'+'m',_0x4b529a(0x2af),_0x4b529a(0x154)+_0x4b529a(0x170),_0x4b529a(0x10b),'C2nYAxb0lM'+'PZ',_0x4b529a(0x291),'uhL0Ag9U',_0x4b529a(0x2bf)+'vUDa',_0x4b529a(0xbb)+_0x4b529a(0x122),_0x4b529a(0x2c7)+'Me2kRzG9IN'+_0x4b529a(0x90),_0x4b529a(0x2a7)+_0x4b529a(0x114),_0x4b529a(0x126),_0x4b529a(0x1f1),_0x4b529a(0x241)+'5N','2yJyP9Me2y'+_0x4b529a(0x11b),_0x4b529a(0x203),_0x4b529a(0x228)+_0x4b529a(0x175),'2kKG2kFzHn'+_0x4b529a(0xef)+_0x4b529a(0x279),_0x4b529a(0xe3),_0x4b529a(0xf9)+_0x4b529a(0x20f)+_0x4b529a(0x121),_0x4b529a(0x289)+_0x4b529a(0x15f)+_0x4b529a(0x66),_0x4b529a(0x15d)+_0x4b529a(0x164),'y3rH',_0x4b529a(0xb8)+'C',_0x4b529a(0x103),_0x4b529a(0xb0),_0x4b529a(0x94),'mtiWmJC2Ch'+_0x4b529a(0xd5),'inIN2ytyUD'+_0x4b529a(0x19a),_0x4b529a(0x2b9),_0x4b529a(0x1e1),_0x4b529a(0xa5),_0x4b529a(0x293)+_0x4b529a(0xf6),_0x4b529a(0x239)+_0x4b529a(0x23b),_0x4b529a(0x1c8)+_0x4b529a(0x19c),_0x4b529a(0x171),_0x4b529a(0x1eb),'ChDH',_0x4b529a(0x111)+_0x4b529a(0x1de),_0x4b529a(0x76)+'RyRYdzHTI3'+_0x4b529a(0x110),_0x4b529a(0xcb)+_0x4b529a(0x252),_0x4b529a(0x185),'2kxzHTIQ2k'+_0x4b529a(0x290),_0x4b529a(0x2d6)+_0x4b529a(0x9e),_0x4b529a(0x24b)+'r5Ca',_0x4b529a(0x220)+_0x4b529a(0x153),_0x4b529a(0x155)+'RzHIdyP9Me'+_0x4b529a(0x137),'BNrZ',_0x4b529a(0xe0)+_0x4b529a(0x2c5),_0x4b529a(0x139)+_0x4b529a(0x122),'C2HHCMLUzW',_0x4b529a(0x288)+_0x4b529a(0x141),_0x4b529a(0x2b5),_0x4b529a(0x10e)+_0x4b529a(0x107)+'2kRySq','qwrKl1jLBw'+_0x4b529a(0x19f),_0x4b529a(0x222),_0x4b529a(0x205),_0x4b529a(0x2c3),_0x4b529a(0x2cc)+_0x4b529a(0x191),_0x4b529a(0x2cb),_0x4b529a(0x22c),_0x4b529a(0x1ec)+_0x4b529a(0x1f9),_0x4b529a(0x2a1),_0x4b529a(0x247)+'m','Bg9NAw4',_0x4b529a(0x25a),'B21HCG','Bgf5Bge',_0x4b529a(0x280)+_0x4b529a(0x8c)+_0x4b529a(0x296),_0x4b529a(0xd0),_0x4b529a(0x18d)+_0x4b529a(0x71),'q1ntifzHCM'+'LHyG',_0x4b529a(0x29e)+'e','yw5KBgLUzY'+_0x4b529a(0x95),_0x4b529a(0xd6)+_0x4b529a(0x22f),_0x4b529a(0x8b),_0x4b529a(0x226)+_0x4b529a(0x198)+_0x4b529a(0x258),_0x4b529a(0x1f7)+'rZ',_0x4b529a(0x2c1)+'m',_0x4b529a(0x1f0),_0x4b529a(0x1ae),_0x4b529a(0x10a)+_0x4b529a(0xc0),_0x4b529a(0x76)+'RyRYdyQnMg'+'2yRyQq',_0x4b529a(0x135)+'9U',_0x4b529a(0x184)+_0x4b529a(0x16c),'tcdyP9Me2k'+_0x4b529a(0x27a)+'IG','2kZySTIN2k'+_0x4b529a(0x1cb)+_0x4b529a(0x9c),'2kRyRDIZ2y'+_0x4b529a(0x13b)+'2lxzIa','8j+uJsdyP9'+_0x4b529a(0xc2)+_0x4b529a(0x11a),_0x4b529a(0x147)+_0x4b529a(0xf4),'DgvZDgLTB2'+_0x4b529a(0x2a8),_0x4b529a(0x7c)+'i','DgvNCMf0Aw'+'9U',_0x4b529a(0x17a)+'NzGTMk2k86'+'ia',_0x4b529a(0xb9)+'q',_0x4b529a(0x16b)+_0x4b529a(0x11c)+_0x4b529a(0x270),_0x4b529a(0x1f2)+'j5',_0x4b529a(0xcf)+'m',_0x4b529a(0x277),_0x4b529a(0xdd),_0x4b529a(0x27f)+_0x4b529a(0x2c6),_0x4b529a(0x15c)+_0x4b529a(0x282),'ChjVzhvJDh'+'m','DhLWzq','2yxyQTMi2y'+_0x4b529a(0xbf),_0x4b529a(0x257)+_0x4b529a(0xcd),_0x4b529a(0x202)+'C',_0x4b529a(0xa6),_0x4b529a(0x1a5)+'f0zq',_0x4b529a(0x210)+_0x4b529a(0x2a9),_0x4b529a(0xcc)+_0x4b529a(0x17e),_0x4b529a(0x1fd)+'rPBW','8j+uKcdzHT'+'I42kFzHsdy'+_0x4b529a(0x1f6),_0x4b529a(0x152),_0x4b529a(0x1d9),_0x4b529a(0x8d),_0x4b529a(0x255)+'jK','D2vIx2fWCa',_0x4b529a(0x1bc),'2kxyUDIV2k'+_0x4b529a(0x1ee)+_0x4b529a(0x227),_0x4b529a(0x16d)+_0x4b529a(0x1c7),_0x4b529a(0x115)+'q','zMLSDgvYCW',_0x4b529a(0xb1),_0x4b529a(0x6e)+'LLCW','ywnJzxnZAw'+_0x4b529a(0x275),_0x4b529a(0x261),_0x4b529a(0x189)+_0x4b529a(0xa8)+'2yu',_0x4b529a(0x87)+'DPBG',_0x4b529a(0xb5)+_0x4b529a(0x10f)+'ia',_0x4b529a(0x181),_0x4b529a(0x218)+'Mg2ltyP9IH'+_0x4b529a(0x211),_0x4b529a(0x113)+_0x4b529a(0x72)+_0x4b529a(0xad),'zMfZDf9Kzw'+_0x4b529a(0x236),_0x4b529a(0x260)+'m',_0x4b529a(0xc3)+_0x4b529a(0x28f),_0x4b529a(0xff)+'PL',_0x4b529a(0x2d4),'Aw52zw50B3'+'j5',_0x4b529a(0x82),'ChjPDMfJEv'+_0x4b529a(0x134),_0x4b529a(0x1a3),'2kRyRDIV2y'+_0x4b529a(0x234)+_0x4b529a(0x26a),_0x4b529a(0x12f)+'RyTYdyP9Me'+_0x4b529a(0x227),'BgvUz3rO',_0x4b529a(0x1cd)+_0x4b529a(0x200),'mY01',_0x4b529a(0x246)+_0x4b529a(0x174),'Aw1WB3j0yw'+_0x4b529a(0x2d2),_0x4b529a(0xd7),_0x4b529a(0x233)+_0x4b529a(0x25d),'C3r5BguUy3'+'nZ','uMvHy3q',_0x4b529a(0x253),_0x4b529a(0x132)+_0x4b529a(0x1a4)+_0x4b529a(0x2a0),_0x4b529a(0x1e7)+'C',_0x4b529a(0x13c)+_0x4b529a(0x105),_0x4b529a(0x133),_0x4b529a(0x117),_0x4b529a(0x12d)+'vZ','2ypzHcdyP9'+_0x4b529a(0x98)+_0x4b529a(0x138),_0x4b529a(0x160)+'XHEq',_0x4b529a(0x6b),_0x4b529a(0x1b0),_0x4b529a(0x11f)+'u',_0x4b529a(0x1a1),_0x4b529a(0x142)+'K','r3jPza','zMLUza','yw5Hz2vTzw'+'50','2lxzGDIT2k'+'KG2yFyQnMi'+'2lC',_0x4b529a(0x125),'BgLRzxm',_0x4b529a(0x285)+_0x4b529a(0x26d),'vgHPBMTPBM'+_0x4b529a(0x1a0),_0x4b529a(0x21e),_0x4b529a(0x21f),_0x4b529a(0xd8),_0x4b529a(0x193)+_0x4b529a(0x1f8),_0x4b529a(0x19d),_0x4b529a(0x1e2)+'rHDa',_0x4b529a(0x10c),_0x4b529a(0x232),'yw5HBhL6Aw'+'5N',_0x4b529a(0x130),'uxvHBNrPDh'+_0x4b529a(0x1d4),'pcfKB2n0Ex'+_0x4b529a(0x83),_0x4b529a(0xc4)+'m',_0x4b529a(0x1cf)+_0x4b529a(0x1be),_0x4b529a(0x151),_0x4b529a(0x1f4),_0x4b529a(0x26e),_0x4b529a(0x16b)+_0x4b529a(0x1ac)+_0x4b529a(0x6d),_0x4b529a(0x11d)+'n5CW',_0x4b529a(0x182)+'IJ2ytzInIN'+'2yy',_0x4b529a(0x26b)+_0x4b529a(0x22d)+_0x4b529a(0xc6),_0x4b529a(0x24d),_0x4b529a(0x29a)+'ByQq','C3rHCNrLza',_0x4b529a(0xca),_0x4b529a(0x2b4)+'q',_0x4b529a(0x196),_0x4b529a(0xec),_0x4b529a(0x128)+'LWDa',_0x4b529a(0x106)+_0x4b529a(0x19c),'AgvYBW',_0x4b529a(0x21c)+'fUyq',_0x4b529a(0x169)+'9W',_0x4b529a(0x113)+_0x4b529a(0x72)+'2yaG','CxvPENPLCW',_0x4b529a(0xf0)+'tyQTIT2lpz'+_0x4b529a(0x104),_0x4b529a(0xfa)+_0x4b529a(0x237)+_0x4b529a(0x1d0),_0x4b529a(0x88),_0x4b529a(0x163)+'L0Eq',_0x4b529a(0xe4),_0x4b529a(0x1ca)+_0x4b529a(0xa3),_0x4b529a(0x2c8)+'4','tM9Kzs5QCW',_0x4b529a(0x80)+_0x4b529a(0x183)+'u1m',_0x4b529a(0x2c9)+_0x4b529a(0x1d3),_0x4b529a(0x223),_0x4b529a(0x13a)+_0x4b529a(0x119)+'DG',_0x4b529a(0x102)+'vYCW',_0x4b529a(0xb4)+'LVBG',_0x4b529a(0x78),_0x4b529a(0x179),_0x4b529a(0x17b)+_0x4b529a(0x294)+_0x4b529a(0x2b0),'yxr1CMvZ',_0x4b529a(0x18e)+_0x4b529a(0x1f5),_0x4b529a(0x2d8),_0x4b529a(0x199)+_0x4b529a(0x109)+_0x4b529a(0x204),_0x4b529a(0xc1)+'rgzq',_0x4b529a(0x2d0),_0x4b529a(0xe8)+_0x4b529a(0x89),_0x4b529a(0xf5),_0x4b529a(0x180)+'m',_0x4b529a(0x2ad)+_0x4b529a(0xee),'Aw50zwDYyx'+'rLza',_0x4b529a(0xdb),'qvbj',_0x4b529a(0x6c)+'IP','C3rHDhvZ',_0x4b529a(0x1c6)+'uG2kxyR9IN'+_0x4b529a(0x1fe),'z2fTzq',_0x4b529a(0x108),'Aw5MzxjZ',_0x4b529a(0xb2),_0x4b529a(0x1fc)+_0x4b529a(0x186),_0x4b529a(0x1c9)+_0x4b529a(0x1d2)+_0x4b529a(0x22e),_0x4b529a(0x217),'BwLZC2LUzW',_0x4b529a(0x278)+'v3BW',_0x4b529a(0x195)+_0x4b529a(0xa1),_0x4b529a(0xd9)+'W',_0x4b529a(0x1a8),_0x4b529a(0x17c)+_0x4b529a(0x1bd),'z2vUAxvZ','DgnO',_0x4b529a(0xf2)+'Md2yqG2kFz'+_0x4b529a(0x7e),'y29UDgfJDa',_0x4b529a(0xe5)+'m',_0x4b529a(0x146)+'IV2keG2kFz'+_0x4b529a(0x150),'BwL4zwq',_0x4b529a(0x213),_0x4b529a(0x240)+_0x4b529a(0xba)+'ia',_0x4b529a(0x2d3)+_0x4b529a(0x243),_0x4b529a(0x93),'rgv0zwn0Aw'+'9U',_0x4b529a(0x21d)+'m',_0x4b529a(0xaa),_0x4b529a(0x155)+_0x4b529a(0x22b)+_0x4b529a(0x2b0),_0x4b529a(0xe9)+'C',_0x4b529a(0x188)+'5N','DgvZDa',_0x4b529a(0x28d),_0x4b529a(0x2cf)+_0x4b529a(0x1ef),_0x4b529a(0x1b9)+'I02lhzInI5','Bgv2zwXZ',_0x4b529a(0x238),_0x4b529a(0x13e)+'q',_0x4b529a(0x1ea)+_0x4b529a(0x1dc)+_0x4b529a(0x207),'2yxyQTMd2k'+_0x4b529a(0x1b4),_0x4b529a(0x2cd),_0x4b529a(0x74)+_0x4b529a(0x118),_0x4b529a(0x68)+_0x4b529a(0xbd),_0x4b529a(0x249)+_0x4b529a(0x177),_0x4b529a(0x23f),_0x4b529a(0x19b)+'m',_0x4b529a(0x1b6),_0x4b529a(0x1ab),_0x4b529a(0x6a)+_0x4b529a(0x75)+_0x4b529a(0x1a2),_0x4b529a(0x194),'DgfIBgvZ',_0x4b529a(0x259),_0x4b529a(0x286),_0x4b529a(0x136)+_0x4b529a(0x12b)+_0x4b529a(0x1ff),_0x4b529a(0x16f)+'aWma'];return _0x4bf3=function(){return _0x16eab7;},_0x4bf3();}export function createMultiStagePlan(_0x50d285){const _0x19da44=_0x3cf0,_0x18d0fa=_0x3102,{projectType:_0x4b2b1c,complexity:_0x56fca3,features:_0x56d904,technologies:_0x1bfa28}=_0x50d285;log(_0x18d0fa(0x2aa)+_0x18d0fa(0x1c0)+_0x18d0fa(0x33b)+'ة\x20'+_0x56fca3[_0x18d0fa(0x24d)]+_0x18d0fa(0x1b7)+_0x4b2b1c[_0x19da44(0x156)]);const _0x7d2727=[createAnalysisStage(_0x50d285),createDesignStage(_0x50d285),createStructureStage(_0x50d285),...createBuildStages(_0x50d285),createIntegrationStage(_0x50d285),createTestingStage(_0x50d285),createOptimizationStage(_0x50d285),createDeploymentStage(_0x50d285)];return{'projectName':_0x4b2b1c[_0x18d0fa(0x2ef)],'complexity':_0x56fca3[_0x19da44(0x14d)],'totalStages':_0x7d2727[_0x19da44(0x2c4)],'estimatedTime':_0x56fca3[_0x18d0fa(0x2b3)+_0x18d0fa(0x206)],'stages':_0x7d2727,'metadata':{'createdAt':Date[_0x18d0fa(0x2fd)](),'technologies':_0x1bfa28,'features':_0x56d904[_0x18d0fa(0x19f)](_0x4c8a35=>_0x4c8a35[_0x19da44(0x156)])}};}function createAnalysisStage(_0x52104e){const _0x4a3d28=_0x3cf0,_0x1a96df=_0x3102;return{'id':0x1,'name':_0x1a96df(0x310)+_0x1a96df(0x2c6),'type':_0x1a96df(0x216),'agent':_0x1a96df(0x279),'tasks':[_0x1a96df(0x29a)+_0x4a3d28(0x2aa)+'ل',_0x1a96df(0x2df)+_0x1a96df(0x226),_0x1a96df(0x1a0)+_0x4a3d28(0x263)+'لة',_0x1a96df(0x2cc)+_0x1a96df(0x2eb)],'output':_0x4a3d28(0xae)+_0x4a3d28(0x2b8)+'t','estimatedMinutes':0x5};}function createDesignStage(_0x3120f1){const _0x518f8c=_0x3cf0,_0x3aab9d=_0x3102;return{'id':0x2,'name':_0x3aab9d(0x2b1),'type':_0x3aab9d(0x1e6),'agent':_0x3aab9d(0x2fb),'tasks':[_0x518f8c(0x2b6)+_0x3aab9d(0x1d4),_0x3aab9d(0x1e2)+_0x518f8c(0x267),_0x3aab9d(0x1a1)+_0x3aab9d(0x329),_0x3aab9d(0x33c)+_0x3aab9d(0x239)+_0x518f8c(0x2a3)],'output':_0x3aab9d(0x1d3)+_0x3aab9d(0x23f),'estimatedMinutes':0xa};}function createStructureStage(_0x4fb8ef){const _0x48cabd=_0x3cf0,_0x1e46cb=_0x3102;return{'id':0x3,'name':_0x1e46cb(0x291),'type':_0x1e46cb(0x267)+'re','agent':_0x1e46cb(0x2d0),'tasks':[_0x1e46cb(0x30a)+_0x48cabd(0x124),_0x48cabd(0x1da)+_0x1e46cb(0x2c9),_0x1e46cb(0x1a1)+_0x1e46cb(0x201),_0x48cabd(0x77)+_0x48cabd(0x20c)],'output':_0x1e46cb(0x267)+_0x1e46cb(0x256),'estimatedMinutes':0x8};}function _0x1148(){const _0x3173ef=['ENC1s0nNovbctG','DLv5vW','BKXeyq','Etj2wurNte1bDW','t1bruLnuvvzxwa','mMX4Eva5svyYEq','qxC1mhP3rfL5Ea','mMXOEvfX','mMXWEvbx','BJb6Cq','mZrMuxDXAuG','BuPMwKeXCNj3tG','mNLXnMLH','mNL1rZjRqW','qZnIu0f4Cq','Dg9tDhjPBMC','mNLgEKLh','DZbythOYDLv6zW','DMC5mhL3v0DXmG','EtnYwG','q012v0iZAJbdvW','2lNzITIN2kO','mZi3nJCZmKTrtMXPqW','y29TCgXLEa','twuYA0ThmMTgEG','ENHQwuiZAKzbzW','Aw5jvtjSqW','q29TCg9Uzw50CW','Eu1yvNPx','q1ntifzHCMLHyG','uM91DgvZ','oti1ndyZnwvgvufpsq','ENHQnq','ogORDeLzzhLqra','CtfUDgLLzLvbDW','mMTsEvvX','EK16Cq','DtnYserNDuD0DW','q2HQvNPntfn6Ea','rgHQnq','EtjMwurH','B3r5nw5Aytrcma','EtjythL3ntfdyq','qK1MvhPX','DNHIs3L4CKXdvW','Dg9mB3DLCKnHCW','CMvZCg9UC2L2zq','mNLkEva5svmYEq','mNLHrW','qMD2sennnvbctq','2yJyP9Mb2yi','B3vYCW','uNPiveLomMTprW','qwDmtKfH','svqYA0z5uZLjtW','mMXgEvfX','DK5drW','zgf0ywjHC2u','CgnMzxqWBNv3DG','qwHYvejKna','qJnQs3P4AKzeAa','uNLswwr5udLnzq','Eti5venNweXezW','wfberW','DhLrC2r5udLnzq','q2DMtNP4Bq','CtjisenoCuDXmG','2yxzHTI12kKG2kRyUDMe2yRzHq','ovrdyq','Dtj2wKmYtfzcsq','y2fYDf9ZExn0zq','mtGYvwjYyujV','qxDytenx','mMTsEKDetwqYEq','q012v0iZAJbbDW','qZi5mujnCKz6DW','DLr6Cq','Dg90ywXtDgfNzq','ntuYodK2CLrvswDk','EtjMu3KZDLn5Ea','qZnYmxPNDLveAa','yM55Cq','Eti5u0jNtfPbDW','mtaWmdaTmZaWma','q2HQvKfnDKPezG','ignVBNnVBguUBa','DtjUvKnntfv6vW','y2vYDgLMAwnHDa','z2fTzv9ZDgf0zq','z2fTzq','su4YExr6sernzq','teP5Cq','qxHYt0jX','AhrTBd4k','EMDMwKfNALz5Ea','C01MmNL2BKPdtq','rgDmvKjoBuDemG','mNL4EvjH','qJnQs3P4ALO','ExH2mefH','Aw5KzxHpzG','rgD2sKfNnvb5mG','AKH5vW','BM90AwzPy2f0Aq','qZjUvKnNDq','Eti5vurNzKPeAa','Eti5vurNDLveyq','EtnQmxPH','2kFyT9IXinIN2ytzHDIT2kRzHq','BKHdvW','Aw5JBhvKzxm','wfz5Cq','vhLWB2DYyxbOEq','yxj0','mMXoEvfUsva','mNL4Evjh','mMTSEKHUsvbPBG','re1ms3P3ovO','rNPive1RmMTl','qJjewG','nZGXmZzlDMnMwve','mMTkEvbx','sg1emhiZqvC','BgLRzxm','BMrHvg9Kyq','y29TCgXLDgvK','ALbcyq','2kFzHnIQ2kpzG9IVinMf2yyG','mMSVEvn0t0C','qK05rNPoAKHcDW','mMTgEvfh','ChLtouLomMXWEG','ExzUsKnntfDeyq','BwvZC2fNAw5N','ChvZAa','EwfZC2vY','q2H2wKfMovvcmW','mNL4Evm5sveYEq','mZa4mtmWtwjqzwDN','yLn5Cq','muHeyq','ou1bCq','mNL0EvfUtwSYAW','CMu5zhzMthfYCq','2lFzHnIOoIa','Aw5jtJj5DhPiva','mNLkEvrustvPBG','rMXLEgjVEa','DKTZyq','Bw9KzxjUx2rLCW','qZnIwuf4CKXdvW','2yxyTnIX2yJyUsdyUDIN2yu','DKTYrW','rNLsyq','qxHUwKr3DLO','zM9SBg93x3n5CW','re1Mu0f3CKHezW','DhPhreLomMTprW','BgL6yxrPB24','mNL5nG','mMTgEvjusveYAW','sfrntdu','odKRlZ0','mNL4Evi5twKYEq','y29SBgLZAw9U','A2HHBgLK','C2LTCgXL','mMXkEva5su0YEq','Aw1Hz2vFz2fSBa','mMX4EKHH','rgDmvhPX','8j+NQIdyP9Me2kFyRTIQ2kJyP9IX','2lpzITIP','y291Cg9UCW','Dxz3EhL6qujdra','AhrTBd4','qMDMvxPzyKHeAa','nvb5Cq','zLv6yq','2kJyP9IQinIO2kFzHnMd2kFzHq','C29JAwfS','qJj6tujNtfv6Cq','EK52vxKZCLbcmG','mJqXodK5D2vUDMXH','mMSVEva5suG','mMTgEKHH','qZnYtenOBq','qMDMvxPNtfv6mq','mNL0EKHUtwCYBa','EK5QvKjoCKXctq','qNDMmhKYrW','2kFyRTIQ2yRyP9IXinMg2lJyPW','rgD2wKrNtfv6vW','DhnFzg9JDw1LBG','q2DMmerNDLLcrW','vgHPBMTPBMDDia','mMSVEvfX','mNLsEKHX','BvP1v250EtnTDq','mMTgEKHUtwKYEq','EMD2v0jNotvcDW','CJjMvhPZyM1cmG','qxC1sKjODKT6Ea','ChjVAMvJDhm','qxC1v0r4Cq','BgvUz3rO','rfzdrW','CLb6rW','ogORDuXzzhLqoq','qMDmnNL4CLbcmG','Aw5jtJjRwNLrva','x2j1AwXK','EtjMvurnzLO','DwC5wKrNrfL6DG','qtjmvxPx','mMTgEvnestiYAW','ENCXv0rOtezdmW','ExCXvhL4Aq','DgHVDxqGywX0','ntbPyq','qJjdr0mZCKHezW','CNHiv0nnDLPdvW','muP5Cq','qJnQs3P4AKzcDW','vNvLlMPZ','ru1MuejnzKK','mNLsEvnX','EK1mu3P2otfdzW','AwDmvhL3reXdwq','B3b0Aw1PEMvKxW','ogORDuPZzhLrva','qxC1tG','Aw5jwJjRrNLvra','mMTh','EtjMmhP3rfzdtq','CMv2Awv3CW','rhHUtenmovDdtq','AK16rW','uNPiC2r5udLnzq','EK1mu0rNDLLbDW','q2HQvNPODKPezG','svqYExr6svrnzq','mMTsEvjesvyYEq','2kRyRDIV2yRyRYdyP9Me2kRyQa','EK12serODLL6Cq','txLtuuW','y3nZ','y2f0y2G','EMnIvNPjyJj5Ea','Aw5JBhvKzq','sg5jsG','DMHmv3P2BKPdtq','ogORB1fJzhLrBG','Eti5munoBKXdvW','q2H2wKfH','yKXPyq','ovPeyq','svrnzdj5DhLrCq','mMTsEKHusvOYEq','EJjMvhP2ouXctq','EMD2wKf3rfu','BJbSvW','yxbWzw5K','Eti5venNweXfyq','qNLrveLtAw5nzG','BeK0vq','C2nVCMLUzW','EK1mu3P2ovr5DW','mNL4EKHH','mMXgEKHH','2lNyR9IVinIN2ytzHDIX2kFyRq','rhDyserNtfzcrW','qJnQva','yK1cvW','qMfZzsbtDhLSzq','pcfet0nuwvbfia','twuYA3b5uZLjtG','rNLrrW','qZnYsejnCKHdtq','yMzPyq','mNLt','ogORCeWRkZrkwq','zLv5Cq','qMDMvxPAma','De5or1DS','ALDbyq','rgD2va','ovbcrW','nuH6vW','EMD2sejOBq','qMD2wG','q005u3P2ovr5DW','s0CYA1j5uKrnza','ELP6sgri','BuPHvg5Kyq','ExH2s0f3oa','Eu52mhPX','mNL4EKDx','CMvXDwLYzw1LBG','ovD5Cq','q01MsKeYtfv6vW','qZi5wurNtfv6vW','DhC5vxOYowvXrW','BJbeCq','qZn2tNOYDLPezW','mMTgEKHUtwyYBa','CNH6tejoCuDZzW','uMvNAxn0zxiGrG','qZjiuenOyLbctq','qxC1txP4ALL6DW','uNLtC2r6r0rnAW','ExC1uej3zJbbDW','zw5YB2XSBwvUDa','yJnbCq','ovnbCq','BhLvreLqB0LH','BKzeyq','q012wer3tfL6DW','twuYA1j5uKrnzq','ENHUmef3muHezW','Eti5vej3DLveAa','ExDQvKr4Cq','mMTl','C3rHCNrLza','EMDMwueXovrcmG','AxnZDwvZ','qNDMv0nx','ExH2mefNDLvezW','BxrPwM50ytjVzq','tdbbyq','mNLWEKLusvHPBG','q2DMmerNDLLctG','qK05mW','ExHYueiYna','mNL4EvjetwiYBa','odaXuxfMthHX','2yxzHTI12kKV2yByUnIN2yuG','BMr2z3zU','CxzIAMLLtfvezW','EtnUwG','rgDMtKnx','EtnQuerNteP5DW','qtj2tenMovPbDW','qwH2s3LX','8j+tHcdyQnMg2kFyOsbive0','BvPHvg50yq','EtjiuejNCLL6DW','q012v0jNzKP6Cq','EK12thPMouHczW','2yxzITIY2kKG2yxyUDMc2k/yQq','re1mteqZyLzdtG','ExHYtenx','rgDMwKeZBq','ExC1sejOtfPbEa','rhHUtenmovr5DW','zML4zxm','DNHUtgLNBLzctG','Eu1yvNKYvfbctq','ywn0AxzPDhLFBa','BhLrswr5udLnzq','q05UwG','ChLrve1MmNLXrW','nuHcyq','su8YEvj5udLnzW','nfbrsgLUsu4YEq','ogORquDJzhLqoq','mMXOEvfUstnPBG','mMT4Evrusu4YEq','s0DPCq','ENHUterH','tfzcrW','qND2s0f4DLq','CMDMmhLZyNDbEa','ogORqKTjzhLtoq','mMT4Evnusu4YEq','q2HQvNPODKPezW','mMS4rZjRrNPiBG','2yJzHTMk','zxrWqNrP','qNC5s3P4ALvbEa','mNL0Eu9x','CxC1tKr3weHdrW','EMD2mNP3wfzdzW','qtjisejNteS','svrnzW','tdj6Cq','q012tKf4BJbdtq','zuCYA3H6sg5nza','qJn2wunx','twuYBgH5uZLnAq','q2HQvNOZAKXdmW','qK1ynq','EJj2vhP3nta','DgvZDf9YzxbVCG','mNL4EvfusvmYBa','DhLtre1PmMXlnG','mMTgEKDh','EMDMmhL2otjbEa','DgvZDa','mMTsEvretwyYEq','CLLbCq','EtjithKYvfzeEa','rNLtC2r6sw5nAW','BuKWna','ovr5Cq','qNLqouLiAwvqsa','mNLsEKHJyq','AhPiou1M','uNPhswr6sernAq','EMD2wKf3rfv4mW','mJKYmZiXndbtsMPJq1a','CK1mwxP3AKHdmG','su4YExr6serjuq','sg5jutjSBq','ovvdvW','C2XPy2u','inIN2ytzHDMe2yhyP9IQ','qJi1wG','ENHisKjODKT6Cq','A2XTBM9WCxjZDa','qu1MmNL4BKPdtq','mMTgEKHUtwfPzW','uMvHBc10Aw1Lia','t0CYA0z6sg5jsG','qxC1s3P4r1vbAa','DNHYuejNtdbbDW','qxDevq','mMTsEvjustmYEq','qZj2vG','rNLtC2r5uM5nAq','mNL4EKHusteYAW','re1ms3P3oa','ovP6Cq','Eti5vxPNtdbbDW','mNLkEKHusu4YAW','mMTWEvjx','mMXWEKLh','CxC1uej3zJbbDW','nfbrsgLUsu8YEq','uNPiswr5udLnzq','q012wKnNovvdmG','zMvHDhvYzxm','qK1MtNP3muXctG','qMDmvxPx','8j+oRIdzHDIT2lhzGYdyP9Me2yq','svmYA0z5uNe','mNL0Evvesu8YAW','Cgf5BwvUDhm','mMT4EvretwuYAW','EMDMmhL3AKHdmG','ogORtK9JzhLrBG','DMC5vMLNmuHctG','re1ms3P3ouzbzW','qxHUva','yNvPBgq','BNmWwg5X','zxjYB3jFAgfUza','Bgv2zwW','rgHYuejnrfO','mNL4EvvetwSYAW','sg5jutj5zq','DtnIwuf4CKXdvW','DgDMnuiZDJa','thDbm2i1','qND2s0f3zKzeEa','mMTsEvjesvOYEq','BMfTzq','s0CYEuP6svrjtW','Bgv0igLUC3rLyq','y2fSy3vSyxrVCG','qK5YuhLzyML2zq','mJaWlteWmda','qZi5sKf3zLn4mW','mNLkEvretwjPBG','zMvHDhvYzq','twyYBe55udLnAW','re1ms3P3ouzdzW','ExHIua','mNL4EKDh','Eti5venNweXfzW','twyYEwH5vernzq','EMD2mhP3BJbbDW','C2HPzNq','tM8GzxjYB3iGAa','DKTPyq','EJjMvhP2ovncmG','rgC5BuiZreXdsW','mMTsEvq5su8YEq','BuDerW','Cu05ngLMBK95DW','y2HHCKnVzgvbDa','BNrHv21JmfHTza','yLncvW','qMD2wunx','BLberW','ChjVAMvJDfr5Ca','CLbcvW','rezdyq','BgvNzw5Kyxj5','ovv4vW','q2HQtenNDLv6yq','Eti5s3PX','mMTgEKHUsveYBa','mMTgEKHUtwyYEq','BvP5m21AEtreDG','zw5KvgLTzq','AKX2z1qZDLC','CgfZC3DVCMrFCG','q2DMnuj3DLveAa','EJj2vxP4AKHcyq','mNL1rZjRrNPiBG','twCYA0z5t3nIza','qZjmvxPzyMr1mq','EtjisenoCLO','BhLrCq','BKHeyq','qND2wKmYzK5bDW','mNL0EKLUsvqYAW','ExDivhP3Cq','q29UC2LKzxiGDq','y2HHCKf0','BuPlng5MELH0sW','qNC5suf3weX4mG','D2fUDa','AhLrC2jAENCXsa','BNj0yq','mNL4Evbx','CxHUnujnBuD6tG','Eu1MsKeYDLv6yq','CJjysemZBLrcmW','B2mWww1H','zNjVBunOyxjdBW','rNLrC2r5uw5jwa','ogORDeLjzhLqoq','twyYExr5udLjsa','qZj2merNtfv6mW','zJbbCq','rdjMwujntfv6vW','zwnVBw1LCMnL','otj6Cq','rerPyq','Aw5nztj5yuC','Aw5jtJj5Cq','qNDMvW','s0CYA1j6sw5jtG','CtjMwurJyNrezW','qJnPr3KYovncmW','BwvKAxvT','Eu52uejNCq','yxv0Aa','EtnQva','rdj2sumYtdb6Cq','uNPhswr6sw5nAW','AwHQtemZyLzctG','qZi5sKf3zLm','DgvJAg5Py2fS','ENCXtejoCq','qMC5shPNtfv6mq','C2vHCMnO','y29Uy2X1C2LVBG','rNPire1L','BwL4zwq','rhC1sW','Bgf0zM9YBq','twuYA1j5vernzG','Aw5jtJj5DhPira','qZjmvenNweW','2kFyRTIQ2kJyP9IXinIN2ytyQG','qxC5vunx','CM16tNjL','uNLswwjAqxHYta','Du12wKnNovvdmG','nfbzzMLUsu4YEq','mMTsEvrestyYEq','qND2mhLZyJb5DW','DwHQvKrNDKPezW','mNLOEKG5twzPBG','tfDeyq','mNLcEvvUsu4YEq','CLzevW','qK05mef3ELb5mG','mNL4EvbUstaYBa','q2DMnuj3DLvezG','zuCYExH5vurjtG','BNrhww5AytrTAa','ExH2mefMovPfEa','tg9NAw4GrM9YBq','mMTsEKLUtwuYEq','mNLWEKLH','zM9SBg93zxjZ','zuCYA0P5uZLjtG','twyYA0z5vurnAW','s0D0Cq','zgLZCgXHEq','EMH2wxL4CLbcmG','2kOG2kFzHnIO2yByP9IH','tfrdzZLzrge','ExHQma','2kRyTDMf2yRzHsdzGTIN2lNyRW','AgvYBW','rNLpC2r5udLnzq','mNLOEvbx','BJf5Cq','Bxr1vg1Ayq','ENHYsa','qwHYvejH','ENHiv0iZAJb4mG','yxjPywjSzxmGzG','y29TBwvUDhm','zw1LBNq','y2f0zwDVCNK','q2Dysejnnvbctq','yxj0AwnSzxm','rgDmvKjh','mMT4EKHustaYAW','EdjUvNPNDq','CtjMvurnzLPPzG','C3rPBMC','rNLswwr5udLnzq','CKHeyq','qZi5munnBKW','qxHYnq','qMD2tNP3nuT5Ea','q012wKr3wda','rgD6vKnnma','zLDdyq','udLnztj5Dq'];_0x1148=function(){return _0x3173ef;};return _0x1148();}function createBuildStages(_0x3455c7){const _0x39148d=_0x3cf0,_0x5ad67d=_0x3102,_0x45d332=[],{projectType:_0x2c20ce,features:_0x244f03}=_0x3455c7;let _0x48f1cd=0x4;_0x45d332[_0x5ad67d(0x19d)]({'id':_0x48f1cd++,'name':_0x39148d(0xdc)+_0x5ad67d(0x30d),'type':_0x39148d(0x14a),'agent':_0x5ad67d(0x1f7),'tasks':[_0x5ad67d(0x22a)+_0x5ad67d(0x1b2),_0x5ad67d(0x281)+_0x5ad67d(0x297),_0x5ad67d(0x28d)+'ت'],'output':_0x5ad67d(0x23b),'estimatedMinutes':0xa}),_0x45d332['push']({'id':_0x48f1cd++,'name':_0x5ad67d(0x1ec),'type':_0x5ad67d(0x210),'agent':_0x5ad67d(0x2fb),'tasks':[_0x39148d(0x214)+_0x5ad67d(0x323),_0x39148d(0x96)+'s',_0x39148d(0x212),_0x5ad67d(0x27e),_0x5ad67d(0x2e9)],'output':_0x5ad67d(0x1a9),'estimatedMinutes':0xf}),_0x45d332[_0x5ad67d(0x19d)]({'id':_0x48f1cd++,'name':_0x5ad67d(0x1ef)+_0x5ad67d(0x2a9),'type':_0x39148d(0x14a),'agent':'genius','tasks':[_0x5ad67d(0x1e0)+_0x5ad67d(0x1c7),_0x5ad67d(0x2ad)+_0x5ad67d(0x2db),_0x5ad67d(0x302)+_0x5ad67d(0x262),_0x5ad67d(0x1b1)],'output':_0x5ad67d(0x2bc),'estimatedMinutes':0x14});const _0x2bd3b5=_0x244f03[_0x5ad67d(0x19f)](_0x1088d3=>_0x1088d3['name']);return(_0x2bd3b5[_0x39148d(0x265)](_0x5ad67d(0x2e0)+_0x5ad67d(0x266))||_0x2c20ce[_0x5ad67d(0x1f9)+_0x5ad67d(0x1f5)]?.[_0x39148d(0x265)](_0x5ad67d(0x2f9)))&&_0x45d332[_0x5ad67d(0x19d)]({'id':_0x48f1cd++,'name':_0x5ad67d(0x328)+_0x5ad67d(0x209),'type':_0x5ad67d(0x1f2),'agent':_0x5ad67d(0x2fa),'tasks':[_0x39148d(0x1ce),_0x39148d(0xb7)+_0x5ad67d(0x2d2),_0x5ad67d(0x2b5)+_0x5ad67d(0x229),_0x5ad67d(0x283)+_0x39148d(0x215)],'output':_0x5ad67d(0x1a3)+'m','estimatedMinutes':0xf}),(_0x2bd3b5[_0x39148d(0x265)](_0x5ad67d(0x2ae)+_0x5ad67d(0x32a))||_0x2c20ce[_0x5ad67d(0x1f9)+_0x5ad67d(0x1f5)]?.[_0x5ad67d(0x306)](_0x5ad67d(0x1c2)))&&_0x45d332[_0x39148d(0x27d)]({'id':_0x48f1cd++,'name':_0x5ad67d(0x2cb)+'وق','type':_0x39148d(0x15e),'agent':_0x5ad67d(0x212),'tasks':[_0x5ad67d(0x324),_0x5ad67d(0x2ee)+_0x5ad67d(0x273),_0x5ad67d(0x1cb)+_0x5ad67d(0x1bb),_0x5ad67d(0x292)+_0x5ad67d(0x21c)],'output':_0x39148d(0x23d)+'m','estimatedMinutes':0xc}),_0x2c20ce[_0x5ad67d(0x31f)]===_0x5ad67d(0x205)&&_0x45d332[_0x5ad67d(0x19d)]({'id':_0x48f1cd++,'name':_0x39148d(0x140)+_0x5ad67d(0x2ac),'type':_0x39148d(0x15e),'agent':_0x5ad67d(0x212),'tasks':[_0x5ad67d(0x26b),_0x5ad67d(0x2f5)+'up',_0x5ad67d(0x1cf),_0x5ad67d(0x271)+_0x5ad67d(0x21d),_0x5ad67d(0x1d6)],'output':_0x5ad67d(0x338)+'e','estimatedMinutes':0x19}),_0x2c20ce[_0x5ad67d(0x31f)]===_0x5ad67d(0x32c)&&_0x45d332[_0x5ad67d(0x19d)]({'id':_0x48f1cd++,'name':_0x5ad67d(0x1f8)+_0x5ad67d(0x1bf),'type':_0x5ad67d(0x1f2),'agent':_0x5ad67d(0x212),'tasks':[_0x5ad67d(0x2d9)+_0x5ad67d(0x282),_0x5ad67d(0x26f)+_0x5ad67d(0x1ea),_0x39148d(0x12a)+_0x5ad67d(0x1ee)],'output':'charts_sys'+_0x5ad67d(0x23f),'estimatedMinutes':0xf}),_0x45d332;}function createIntegrationStage(_0x1961a5){const _0xf52bd4=_0x3cf0,_0x116757=_0x3102,_0x45d9f0=0x6+(_0x1961a5[_0xf52bd4(0x13d)][_0x116757(0x1a2)]>0x0?_0x1961a5[_0x116757(0x268)][_0xf52bd4(0x2c4)]:0x0);return{'id':_0x45d9f0+0x1,'name':_0x116757(0x2c1),'type':_0x116757(0x327)+'n','agent':_0x116757(0x1fa),'tasks':[_0x116757(0x214)+_0x116757(0x30e),_0xf52bd4(0x276)+_0x116757(0x25d)+'s',_0x116757(0x23c)+_0x116757(0x25a),_0x116757(0x290)+'د'],'output':_0x116757(0x1ff)+_0x116757(0x2dc),'estimatedMinutes':0xa};}function createTestingStage(_0x148d93){const _0x47dbbf=_0x3cf0,_0x4f4566=_0x3102;return{'id':0x62,'name':_0x47dbbf(0x2a2),'type':_0x4f4566(0x276),'agent':_0x47dbbf(0x27e),'tasks':['اختبار\x20الو'+_0x4f4566(0x300),'اختبار\x20الـ'+_0x4f4566(0x299)+'e',_0x4f4566(0x2a8)+_0x4f4566(0x2b9),_0x47dbbf(0x1bb)+_0x47dbbf(0x229)],'output':_0x47dbbf(0x10d)+'t','estimatedMinutes':0x8};}function createOptimizationStage(_0x276cd1){const _0x18579d=_0x3cf0,_0x40e5d6=_0x3102;return{'id':0x63,'name':_0x40e5d6(0x1e4),'type':'optimizati'+'on','agent':_0x40e5d6(0x200),'tasks':[_0x40e5d6(0x2e6)+'اء',_0x40e5d6(0x249)+'د',_0x40e5d6(0x30f)+'ر',_0x40e5d6(0x1e5)+_0x40e5d6(0x26c)],'output':_0x18579d(0x69)+_0x40e5d6(0x1f3),'estimatedMinutes':0x5};}function createDeploymentStage(_0x5ea5fd){const _0x5167e0=_0x3cf0,_0x99f1e5=_0x3102;return{'id':0x64,'name':_0x99f1e5(0x29f)+_0x99f1e5(0x25e),'type':_0x99f1e5(0x2bf),'agent':_0x5167e0(0x29c),'tasks':[_0x99f1e5(0x25f)+_0x5167e0(0x1d7),_0x99f1e5(0x220)+_0x99f1e5(0x2e2),_0x99f1e5(0x32f)+_0x99f1e5(0x275),_0x99f1e5(0x1ce)+_0x99f1e5(0x19f)],'output':_0x99f1e5(0x295)+_0x5167e0(0x2ca),'estimatedMinutes':0x5};}export function selfDebug(_0x1a66f5,_0x204cce=_0x36de36(0x218)){const _0x509429=_0x3cf0,_0x215da4=_0x36de36,_0x5e20c3=[],_0x48c6cd=[];if(_0x204cce===_0x215da4(0x2d6)||_0x204cce===_0x215da4(0x218)){const _0xb15160=checkHTML(_0x1a66f5[_0x215da4(0x2d6)]||_0x1a66f5);_0x5e20c3[_0x509429(0x27d)](..._0xb15160[_0x509429(0xc9)]),_0x48c6cd[_0x215da4(0x19d)](..._0xb15160[_0x509429(0xe7)]);}if(_0x204cce===_0x215da4(0x1a7)||_0x204cce===_0x509429(0x1b5)){const _0x36234d=checkCSS(_0x1a66f5[_0x509429(0x7a)]||_0x1a66f5);_0x5e20c3[_0x215da4(0x19d)](..._0x36234d[_0x509429(0xc9)]),_0x48c6cd[_0x215da4(0x19d)](..._0x36234d[_0x215da4(0x258)]);}if(_0x204cce===_0x215da4(0x1dd)||_0x204cce===_0x215da4(0x218)){const _0x58b07e=checkJavaScript(_0x1a66f5[_0x215da4(0x1dd)]||_0x1a66f5);_0x5e20c3[_0x509429(0x27d)](..._0x58b07e[_0x215da4(0x2bd)]),_0x48c6cd[_0x509429(0x27d)](..._0x58b07e[_0x215da4(0x258)]);}return{'hasIssues':_0x5e20c3[_0x215da4(0x1a2)]>0x0,'issueCount':_0x5e20c3[_0x509429(0x2c4)],'issues':_0x5e20c3,'fixes':_0x48c6cd,'fixedCode':applyFixes(_0x1a66f5,_0x48c6cd)};}function checkHTML(_0x515d3e){const _0x180156=_0x3cf0,_0x1d71b8=_0x36de36,_0x4d3795=[],_0x2fda23=[];if(!_0x515d3e)return{'issues':_0x4d3795,'fixes':_0x2fda23};!_0x515d3e['includes'](_0x1d71b8(0x29b)+_0x180156(0x2a6))&&!_0x515d3e[_0x1d71b8(0x306)](_0x1d71b8(0x1cc)+_0x1d71b8(0x1c8))&&(_0x4d3795[_0x1d71b8(0x19d)]({'type':_0x1d71b8(0x20c),'item':_0x1d71b8(0x238)}),_0x2fda23[_0x1d71b8(0x19d)]({'type':_0x1d71b8(0x29d),'content':_0x180156(0x97)+_0x180156(0x254)})),!_0x515d3e[_0x1d71b8(0x306)](_0x1d71b8(0x241))&&_0x4d3795[_0x1d71b8(0x19d)]({'type':_0x1d71b8(0x20c),'item':_0x1d71b8(0x2c2)+_0x1d71b8(0x28a)}),!_0x515d3e[_0x1d71b8(0x306)](_0x1d71b8(0x28e))&&_0x4d3795[_0x1d71b8(0x19d)]({'type':_0x1d71b8(0x20c),'item':_0x1d71b8(0x243)+_0x1d71b8(0x25c)});const _0x3036a3=_0x515d3e['match'](/<img(?![^>]*alt)[^>]*>/gi);return _0x3036a3&&_0x4d3795[_0x1d71b8(0x19d)]({'type':_0x1d71b8(0x335)+_0x1d71b8(0x2c4),'item':_0x3036a3[_0x1d71b8(0x1a2)]+(_0x1d71b8(0x22e)+_0x180156(0x2d1))}),{'issues':_0x4d3795,'fixes':_0x2fda23};}function checkCSS(_0x10f4f5){const _0x4ee243=_0x3cf0,_0x40927b=_0x36de36,_0x1b9c87=[],_0x4a0bbb=[];if(!_0x10f4f5)return{'issues':_0x1b9c87,'fixes':_0x4a0bbb};const _0x443afd=(_0x10f4f5[_0x40927b(0x2ec)](/!important/g)||[])[_0x40927b(0x1a2)];_0x443afd>0xa&&_0x1b9c87[_0x40927b(0x19d)]({'type':_0x40927b(0x1c5),'item':_0x40927b(0x311)+_0x40927b(0x1a6)+'('+_0x443afd+')'});const _0x1764e0=(_0x10f4f5[_0x40927b(0x2ec)](/#[0-9a-f]{3,6}/gi)||[])[_0x4ee243(0x2c4)];return _0x1764e0>0x14&&!_0x10f4f5[_0x40927b(0x306)]('--')&&_0x1b9c87[_0x40927b(0x19d)]({'type':_0x40927b(0x1f1),'item':_0x4ee243(0x18b)+_0x40927b(0x30c)+_0x4ee243(0x1e3)+_0x40927b(0x2af)}),{'issues':_0x1b9c87,'fixes':_0x4a0bbb};}function checkJavaScript(_0x3e5990){const _0x2f1826=_0x3cf0,_0x5931f0=_0x36de36,_0x5cdb08=[],_0x7cff19=[];if(!_0x3e5990)return{'issues':_0x5cdb08,'fixes':_0x7cff19};/\bvar\s+/g[_0x2f1826(0x112)](_0x3e5990)&&_0x5cdb08[_0x2f1826(0x27d)]({'type':_0x5931f0(0x19a),'item':_0x5931f0(0x1fb)+_0x2f1826(0x158)+_0x5931f0(0x313)});const _0x5e7804=(_0x3e5990[_0x5931f0(0x2ec)](/console\.log/g)||[])[_0x5931f0(0x1a2)];return _0x5e7804>0x5&&_0x5cdb08[_0x5931f0(0x19d)]({'type':_0x5931f0(0x264),'item':_0x5e7804+(_0x2f1826(0x24c)+_0x5931f0(0x21b)+_0x5931f0(0x2e7))}),_0x3e5990[_0x5931f0(0x1a2)]>0x1f4&&!_0x3e5990[_0x5931f0(0x306)](_0x5931f0(0x1c1))&&!_0x3e5990[_0x5931f0(0x306)](_0x2f1826(0x7b))&&_0x5cdb08[_0x2f1826(0x27d)]({'type':_0x5931f0(0x325)+_0x5931f0(0x288),'item':_0x2f1826(0x167)+_0x5931f0(0x301)+_0x5931f0(0x232)}),/async\s+function|async\s*\(/[_0x5931f0(0x223)](_0x3e5990)&&!_0x3e5990['includes'](_0x5931f0(0x1c1))&&_0x5cdb08[_0x5931f0(0x19d)]({'type':_0x2f1826(0x14c)+_0x5931f0(0x288),'item':_0x5931f0(0x1c4)+_0x5931f0(0x321)+_0x5931f0(0x26e)+_0x5931f0(0x213)}),{'issues':_0x5cdb08,'fixes':_0x7cff19};}function applyFixes(_0x2abe47,_0x37e904){const _0x14cc1d=_0x3cf0,_0x566105=_0x36de36;let _0x380985=_0x2abe47;for(const _0x32f2b7 of _0x37e904){if(_0x32f2b7[_0x566105(0x31f)]===_0x566105(0x29d))_0x380985=_0x32f2b7[_0x566105(0x336)]+_0x380985;else{if(_0x32f2b7[_0x566105(0x31f)]===_0x14cc1d(0x8a))_0x380985=_0x380985+_0x32f2b7['content'];else _0x32f2b7[_0x566105(0x31f)]===_0x566105(0x289)&&(_0x380985=_0x380985[_0x566105(0x289)](_0x32f2b7[_0x566105(0x1ba)],_0x32f2b7[_0x566105(0x289)]));}}return _0x380985;}function _0x3cf0(_0x569db4,_0x5821b5){_0x569db4=_0x569db4-0x66;const _0x114846=_0x1148();let _0x3cf071=_0x114846[_0x569db4];if(_0x3cf0['tXyFac']===undefined){var _0x358916=function(_0x7c27ac){const _0x510b0a='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x15aeae='',_0xb1a8e6='';for(let _0x1a9449=0x0,_0x5342d1,_0x42c7c8,_0x1c3d6b=0x0;_0x42c7c8=_0x7c27ac['charAt'](_0x1c3d6b++);~_0x42c7c8&&(_0x5342d1=_0x1a9449%0x4?_0x5342d1*0x40+_0x42c7c8:_0x42c7c8,_0x1a9449++%0x4)?_0x15aeae+=String['fromCharCode'](0xff&_0x5342d1>>(-0x2*_0x1a9449&0x6)):0x0){_0x42c7c8=_0x510b0a['indexOf'](_0x42c7c8);}for(let _0x31b13e=0x0,_0x5ad608=_0x15aeae['length'];_0x31b13e<_0x5ad608;_0x31b13e++){_0xb1a8e6+='%'+('00'+_0x15aeae['charCodeAt'](_0x31b13e)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xb1a8e6);};_0x3cf0['xcTlib']=_0x358916,_0x3cf0['WMeUgi']={},_0x3cf0['tXyFac']=!![];}const _0x2176d8=_0x114846[0x0],_0xaa3989=_0x569db4+_0x2176d8,_0x40516f=_0x3cf0['WMeUgi'][_0xaa3989];return!_0x40516f?(_0x3cf071=_0x3cf0['xcTlib'](_0x3cf071),_0x3cf0['WMeUgi'][_0xaa3989]=_0x3cf071):_0x3cf071=_0x40516f,_0x3cf071;}export async function thinkDeeply(_0x97dcc1,_0x388cb8){const _0x3f3fba=_0x3cf0,_0x48fdaf=_0x36de36;log(_0x48fdaf(0x2aa)+_0x48fdaf(0x1c0)+_0x48fdaf(0x217)+_0x48fdaf(0x251)+_0x48fdaf(0x32b));const _0x589658={'request':_0x97dcc1,'sessionId':_0x388cb8,'startTime':Date[_0x48fdaf(0x2fd)](),'steps':[],'conclusions':[]};_0x589658[_0x48fdaf(0x2ab)][_0x3f3fba(0x27d)]({'step':_0x48fdaf(0x1c9),'status':_0x3f3fba(0xc7)});const _0x4be40e=analyzeRequest(_0x97dcc1);_0x589658[_0x48fdaf(0x2ab)][0x0][_0x48fdaf(0x203)]=_0x3f3fba(0x274),_0x589658['steps'][0x0][_0x48fdaf(0x24b)]=_0x4be40e,_0x589658[_0x48fdaf(0x2ab)][_0x48fdaf(0x19d)]({'step':_0x48fdaf(0x1ad),'status':_0x48fdaf(0x1d8)});const _0x43daa7=createMultiStagePlan(_0x4be40e);return _0x589658[_0x48fdaf(0x2ab)][0x1][_0x48fdaf(0x203)]=_0x48fdaf(0x248),_0x589658[_0x48fdaf(0x2ab)][0x1][_0x48fdaf(0x24b)]=_0x43daa7,_0x589658[_0x3f3fba(0x1b3)+'s']=[_0x48fdaf(0x339)+_0x4be40e[_0x48fdaf(0x2e4)+'e'][_0x3f3fba(0x156)],_0x48fdaf(0x315)+_0x4be40e[_0x48fdaf(0x1e7)][_0x48fdaf(0x24d)],_0x3f3fba(0x92)+_0x48fdaf(0x2c7)+_0x43daa7[_0x3f3fba(0x244)+'s'],_0x48fdaf(0x2a6)+_0x48fdaf(0x31a)+_0x4be40e[_0x48fdaf(0x1e7)][_0x48fdaf(0x2b3)+_0x3f3fba(0x22a)]+_0x48fdaf(0x202),_0x48fdaf(0x1f4)+_0x48fdaf(0x320)+_0x4be40e[_0x48fdaf(0x1e7)][_0x48fdaf(0x199)+_0x48fdaf(0x230)]],_0x589658['endTime']=Date[_0x48fdaf(0x2fd)](),_0x589658[_0x48fdaf(0x25b)]=_0x589658[_0x3f3fba(0x17d)]-_0x589658[_0x48fdaf(0x242)],log(_0x48fdaf(0x2aa)+_0x3f3fba(0x2ba)+_0x48fdaf(0x298)+_0x48fdaf(0x21a)+_0x589658[_0x48fdaf(0x25b)]+'ms'),{'analysis':_0x4be40e,'plan':_0x43daa7,'thinking':_0x589658};}export default{'analyzeRequest':analyzeRequest,'createMultiStagePlan':createMultiStagePlan,'selfDebug':selfDebug,'thinkDeeply':thinkDeeply,'detectProjectType':detectProjectType,'detectComplexity':detectComplexity};
+// server/core/legendary-thinking.js
+// ═══════════════════════════════════════════════════════════════════════════
+// 🧠 LEGENDARY THINKING ENGINE - محرك التفكير الأسطوري
+// ═══════════════════════════════════════════════════════════════════════════
+// يقوم بتحليل عميق، بحث، تفكير متعدد المراحل
+
+import { log } from '../utils/logging.js';
+import { chatAgent } from './llm.js';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 🔍 REQUEST ANALYZER - محلل الطلبات المتقدم
+// ═══════════════════════════════════════════════════════════════════════════
+
+/**
+ * 🔍 تحليل طلب المستخدم بعمق
+ * يستخرج كل المعلومات الممكنة من الطلب
+ */
+export function analyzeRequest(userRequest) {
+    const analysis = {
+        original: userRequest,
+        timestamp: Date.now(),
+
+        // نوع المشروع
+        projectType: detectProjectType(userRequest),
+
+        // مستوى التعقيد
+        complexity: detectComplexity(userRequest),
+
+        // المتطلبات الصريحة
+        explicitRequirements: extractExplicitRequirements(userRequest),
+
+        // المتطلبات الضمنية
+        implicitRequirements: inferImplicitRequirements(userRequest),
+
+        // التقنيات المطلوبة
+        technologies: detectTechnologies(userRequest),
+
+        // الميزات المطلوبة
+        features: extractFeatures(userRequest),
+
+        // قيود المشروع
+        constraints: detectConstraints(userRequest),
+
+        // أولويات
+        priorities: detectPriorities(userRequest),
+
+        // الجمهور المستهدف
+        targetAudience: detectTargetAudience(userRequest)
+    };
+
+    log(`[LegendaryThinking] 🔍 تحليل الطلب: ${analysis.projectType.name} (${analysis.complexity.level})`);
+
+    return analysis;
+}
+
+/**
+ * 🎯 تحديد نوع المشروع بدقة عالية
+ */
+export function detectProjectType(request) {
+    const lower = request.toLowerCase();
+
+    const projectTypes = [
+        // منصات معقدة
+        {
+            patterns: /منصة\s*(تعليم|تعلم|كورسات|دورات)|coursera|udemy|learning\s*platform/i,
+            type: 'learning_platform',
+            name: 'منصة تعليمية',
+            complexity: 'legendary',
+            requiredFeatures: ['auth', 'courses', 'videos', 'quizzes', 'certificates', 'payments', 'dashboard']
+        },
+        {
+            patterns: /منصة\s*(تواصل|اجتماعي)|social\s*(media|network)|facebook|twitter/i,
+            type: 'social_platform',
+            name: 'منصة تواصل اجتماعي',
+            complexity: 'legendary',
+            requiredFeatures: ['auth', 'profiles', 'posts', 'comments', 'likes', 'followers', 'messaging', 'notifications']
+        },
+        {
+            patterns: /متجر|ستور|e-?commerce|shop|online\s*store|سوق|marketplace/i,
+            type: 'ecommerce',
+            name: 'متجر إلكتروني',
+            complexity: 'complex',
+            requiredFeatures: ['auth', 'products', 'cart', 'checkout', 'payments', 'orders', 'reviews']
+        },
+        {
+            patterns: /dashboard|لوحة\s*(تحكم|قيادة)|admin\s*panel|إدارة/i,
+            type: 'dashboard',
+            name: 'لوحة تحكم',
+            complexity: 'complex',
+            requiredFeatures: ['auth', 'charts', 'tables', 'filters', 'reports', 'settings']
+        },
+        {
+            patterns: /crm|إدارة\s*(عملاء|علاقات)/i,
+            type: 'crm',
+            name: 'نظام إدارة العملاء',
+            complexity: 'complex',
+            requiredFeatures: ['auth', 'contacts', 'deals', 'tasks', 'calendar', 'reports']
+        },
+
+        // ألعاب
+        {
+            patterns: /لعبة|game|gaming|play/i,
+            type: 'game',
+            name: 'لعبة',
+            complexity: 'complex',
+            requiredFeatures: ['canvas', 'game_loop', 'sprites', 'collision', 'scoring', 'levels']
+        },
+
+        // تطبيقات
+        {
+            patterns: /تطبيق\s*(موبايل|جوال|هاتف)|mobile\s*app|android|ios/i,
+            type: 'mobile_app',
+            name: 'تطبيق موبايل',
+            complexity: 'complex',
+            requiredFeatures: ['responsive', 'pwa', 'offline', 'push_notifications']
+        },
+        {
+            patterns: /تطبيق|app|application|برنامج/i,
+            type: 'web_app',
+            name: 'تطبيق ويب',
+            complexity: 'medium',
+            requiredFeatures: ['auth', 'crud', 'responsive']
+        },
+
+        // مواقع
+        {
+            patterns: /مدونة|blog|بلوق/i,
+            type: 'blog',
+            name: 'مدونة',
+            complexity: 'medium',
+            requiredFeatures: ['posts', 'categories', 'comments', 'search']
+        },
+        {
+            patterns: /محفظة|portfolio|أعمالي|معرض/i,
+            type: 'portfolio',
+            name: 'محفظة أعمال',
+            complexity: 'simple',
+            requiredFeatures: ['hero', 'projects', 'about', 'contact']
+        },
+        {
+            patterns: /landing\s*page|صفحة\s*(هبوط|تسويق)/i,
+            type: 'landing_page',
+            name: 'صفحة هبوط',
+            complexity: 'simple',
+            requiredFeatures: ['hero', 'features', 'cta', 'testimonials']
+        },
+        {
+            patterns: /موقع|website|web\s*site|صفحة/i,
+            type: 'website',
+            name: 'موقع ويب',
+            complexity: 'medium',
+            requiredFeatures: ['responsive', 'navigation', 'pages']
+        },
+
+        // أدوات
+        {
+            patterns: /آلة\s*حاسبة|calculator|حاسبة/i,
+            type: 'calculator',
+            name: 'آلة حاسبة',
+            complexity: 'simple',
+            requiredFeatures: ['input', 'calculation', 'display']
+        },
+        {
+            patterns: /api|واجهة\s*برمج|backend|خادم|server/i,
+            type: 'api',
+            name: 'واجهة برمجية',
+            complexity: 'complex',
+            requiredFeatures: ['endpoints', 'validation', 'auth', 'database']
+        }
+    ];
+
+    for (const pt of projectTypes) {
+        if (pt.patterns.test(lower)) {
+            return pt;
+        }
+    }
+
+    // افتراضي
+    return {
+        type: 'general',
+        name: 'مشروع عام',
+        complexity: 'medium',
+        requiredFeatures: ['responsive', 'modern_design']
+    };
+}
+
+/**
+ * 📊 تحديد مستوى التعقيد
+ */
+export function detectComplexity(request) {
+    const lower = request.toLowerCase();
+    const wordCount = request.split(/\s+/).length;
+
+    let score = 0;
+    const factors = [];
+
+    // كلمات تدل على التعقيد
+    const complexityIndicators = {
+        legendary: [/منصة/, /نظام\s*متكامل/, /شامل/, /كامل/, /مثل\s*(facebook|google|amazon|netflix)/i],
+        complex: [/متجر/, /dashboard/, /admin/, /إدارة/, /auth/, /login/, /database/],
+        medium: [/تطبيق/, /موقع/, /صفحات/, /responsive/],
+        simple: [/بسيط/, /سهل/, /صغير/, /واحد/]
+    };
+
+    // فحص المؤشرات
+    for (const pattern of complexityIndicators.legendary) {
+        if (pattern.test(lower)) {
+            score += 100;
+            factors.push('منصة/نظام متكامل');
+        }
+    }
+    for (const pattern of complexityIndicators.complex) {
+        if (pattern.test(lower)) {
+            score += 50;
+            factors.push('ميزة معقدة');
+        }
+    }
+    for (const pattern of complexityIndicators.medium) {
+        if (pattern.test(lower)) {
+            score += 20;
+        }
+    }
+    for (const pattern of complexityIndicators.simple) {
+        if (pattern.test(lower)) {
+            score -= 30;
+            factors.push('مؤشر بساطة');
+        }
+    }
+
+    // طول الوصف يدل على تفاصيل أكثر
+    if (wordCount > 50) {
+        score += 30;
+        factors.push('وصف مفصل');
+    } else if (wordCount > 20) {
+        score += 15;
+    }
+
+    // تحديد المستوى
+    let level, estimatedHours, estimatedFiles, estimatedLines;
+
+    if (score >= 150) {
+        level = 'legendary';
+        estimatedHours = '40-80';
+        estimatedFiles = '30-50';
+        estimatedLines = '10000-30000';
+    } else if (score >= 80) {
+        level = 'complex';
+        estimatedHours = '20-40';
+        estimatedFiles = '15-30';
+        estimatedLines = '5000-10000';
+    } else if (score >= 30) {
+        level = 'medium';
+        estimatedHours = '8-20';
+        estimatedFiles = '5-15';
+        estimatedLines = '1000-5000';
+    } else {
+        level = 'simple';
+        estimatedHours = '2-8';
+        estimatedFiles = '3-5';
+        estimatedLines = '200-1000';
+    }
+
+    return {
+        level,
+        score,
+        factors,
+        estimatedHours,
+        estimatedFiles,
+        estimatedLines
+    };
+}
+
+/**
+ * 📝 استخراج المتطلبات الصريحة
+ */
+function extractExplicitRequirements(request) {
+    const requirements = [];
+    const lower = request.toLowerCase();
+
+    // أنماط المتطلبات الصريحة
+    const patterns = [
+        { regex: /أريد|اريد|عايز|بدي|محتاج/g, type: 'want' },
+        { regex: /يجب|لازم|ضروري|must|should/gi, type: 'must' },
+        { regex: /مع\s+(\S+)/g, type: 'include' },
+        { regex: /بدون\s+(\S+)/g, type: 'exclude' },
+        { regex: /يحتوي|يشمل|فيه|contains|includes/gi, type: 'contains' }
+    ];
+
+    // استخراج الميزات المذكورة صراحة
+    const featurePatterns = [
+        { pattern: /تسجيل\s*(دخول|خروج)|login|sign\s*(in|up)/i, feature: 'authentication' },
+        { pattern: /dark\s*mode|وضع\s*(داكن|ليلي)/i, feature: 'dark_mode' },
+        { pattern: /متجاوب|responsive|موبايل/i, feature: 'responsive' },
+        { pattern: /سلة|cart|عربة/i, feature: 'shopping_cart' },
+        { pattern: /دفع|payment|checkout/i, feature: 'payments' },
+        { pattern: /بحث|search/i, feature: 'search' },
+        { pattern: /تعليقات|comments/i, feature: 'comments' },
+        { pattern: /إشعارات|notifications/i, feature: 'notifications' },
+        { pattern: /رسائل|messaging|chat/i, feature: 'messaging' },
+        { pattern: /ملفات|files|upload/i, feature: 'file_upload' },
+        { pattern: /خريطة|map/i, feature: 'maps' },
+        { pattern: /فيديو|video/i, feature: 'video' },
+        { pattern: /صوت|audio/i, feature: 'audio' },
+        { pattern: /انيميشن|animation|متحرك/i, feature: 'animations' },
+        { pattern: /api|واجهة\s*برمج/i, feature: 'api' },
+        { pattern: /قاعدة\s*بيانات|database/i, feature: 'database' }
+    ];
+
+    for (const fp of featurePatterns) {
+        if (fp.pattern.test(lower)) {
+            requirements.push({
+                type: 'feature',
+                name: fp.feature,
+                explicit: true
+            });
+        }
+    }
+
+    return requirements;
+}
+
+/**
+ * 💡 استنتاج المتطلبات الضمنية
+ */
+function inferImplicitRequirements(request) {
+    const implicit = [];
+    const lower = request.toLowerCase();
+
+    // قواعد الاستنتاج
+    const inferenceRules = [
+        {
+            condition: /متجر|shop|store/i,
+            infers: ['product_management', 'inventory', 'order_tracking', 'payment_integration', 'shipping']
+        },
+        {
+            condition: /منصة\s*تعليم/i,
+            infers: ['video_hosting', 'progress_tracking', 'certificates', 'quizzes', 'enrollment']
+        },
+        {
+            condition: /تواصل\s*اجتماعي|social/i,
+            infers: ['feed_algorithm', 'privacy_settings', 'blocking', 'reporting', 'media_upload']
+        },
+        {
+            condition: /dashboard|لوحة\s*تحكم/i,
+            infers: ['data_visualization', 'export_data', 'user_management', 'activity_logs']
+        },
+        {
+            condition: /لعبة|game/i,
+            infers: ['game_state', 'collision_detection', 'sound_effects', 'high_scores', 'levels']
+        },
+        {
+            condition: /مدونة|blog/i,
+            infers: ['rich_text_editor', 'categories', 'tags', 'seo', 'rss']
+        }
+    ];
+
+    for (const rule of inferenceRules) {
+        if (rule.condition.test(lower)) {
+            for (const inf of rule.infers) {
+                implicit.push({
+                    type: 'inferred',
+                    name: inf,
+                    reason: `مستنتج من: ${rule.condition.source}`
+                });
+            }
+        }
+    }
+
+    // دائماً نستنتج هذه لأي مشروع
+    implicit.push({ type: 'standard', name: 'error_handling', reason: 'معيار جودة' });
+    implicit.push({ type: 'standard', name: 'loading_states', reason: 'UX' });
+    implicit.push({ type: 'standard', name: 'empty_states', reason: 'UX' });
+    implicit.push({ type: 'standard', name: 'accessibility', reason: 'معيار ويب' });
+
+    return implicit;
+}
+
+/**
+ * 🔧 تحديد التقنيات المطلوبة
+ */
+function detectTechnologies(request) {
+    const lower = request.toLowerCase();
+    const techs = {
+        frontend: ['HTML5', 'CSS3', 'JavaScript'],
+        styling: ['CSS Variables', 'Flexbox', 'Grid'],
+        features: [],
+        libraries: []
+    };
+
+    // تقنيات frontend
+    if (/react/i.test(lower)) techs.frontend.push('React');
+    if (/vue/i.test(lower)) techs.frontend.push('Vue.js');
+    if (/angular/i.test(lower)) techs.frontend.push('Angular');
+    if (/typescript|ts/i.test(lower)) techs.frontend.push('TypeScript');
+
+    // تقنيات backend
+    if (/node|express/i.test(lower)) techs.backend = ['Node.js', 'Express'];
+    if (/python|django|flask/i.test(lower)) techs.backend = ['Python'];
+    if (/php|laravel/i.test(lower)) techs.backend = ['PHP'];
+
+    // قواعد بيانات
+    if (/mongodb|mongo/i.test(lower)) techs.database = 'MongoDB';
+    if (/mysql|sql/i.test(lower)) techs.database = 'MySQL';
+    if (/postgres/i.test(lower)) techs.database = 'PostgreSQL';
+    if (/firebase/i.test(lower)) techs.database = 'Firebase';
+
+    // ميزات CSS
+    if (/انيميشن|animation/i.test(lower)) techs.styling.push('CSS Animations');
+    if (/glass|زجاج/i.test(lower)) techs.styling.push('Glassmorphism');
+    if (/gradient|تدرج/i.test(lower)) techs.styling.push('Gradients');
+    if (/shadow|ظل/i.test(lower)) techs.styling.push('Box Shadows');
+
+    return techs;
+}
+
+/**
+ * ✨ استخراج الميزات المطلوبة
+ */
+function extractFeatures(request) {
+    const features = [];
+    const lower = request.toLowerCase();
+
+    // قائمة شاملة بالميزات
+    const featureDatabase = [
+        // Auth & Users
+        { pattern: /تسجيل|register|sign\s*up/i, name: 'registration', category: 'auth' },
+        { pattern: /دخول|login|sign\s*in/i, name: 'login', category: 'auth' },
+        { pattern: /نسيت.*كلمة|forgot.*password|reset/i, name: 'password_reset', category: 'auth' },
+        { pattern: /ملف.*شخصي|profile/i, name: 'user_profile', category: 'auth' },
+        { pattern: /صلاحيات|roles|permissions/i, name: 'role_management', category: 'auth' },
+
+        // Content
+        { pattern: /مقالات|articles|posts/i, name: 'articles', category: 'content' },
+        { pattern: /صور|images|gallery/i, name: 'image_gallery', category: 'content' },
+        { pattern: /فيديو|videos/i, name: 'video_player', category: 'content' },
+        { pattern: /ملفات|files|documents/i, name: 'file_management', category: 'content' },
+
+        // E-commerce
+        { pattern: /منتجات|products/i, name: 'product_listing', category: 'ecommerce' },
+        { pattern: /سلة|cart/i, name: 'shopping_cart', category: 'ecommerce' },
+        { pattern: /دفع|payment|checkout/i, name: 'payment', category: 'ecommerce' },
+        { pattern: /طلبات|orders/i, name: 'order_management', category: 'ecommerce' },
+        { pattern: /شحن|shipping/i, name: 'shipping', category: 'ecommerce' },
+        { pattern: /كوبون|coupon|خصم/i, name: 'coupons', category: 'ecommerce' },
+
+        // Social
+        { pattern: /متابعة|follow/i, name: 'follow_system', category: 'social' },
+        { pattern: /إعجاب|like/i, name: 'likes', category: 'social' },
+        { pattern: /تعليق|comment/i, name: 'comments', category: 'social' },
+        { pattern: /مشاركة|share/i, name: 'sharing', category: 'social' },
+        { pattern: /رسائل|messages|chat/i, name: 'messaging', category: 'social' },
+
+        // UI/UX
+        { pattern: /dark\s*mode|وضع.*داكن/i, name: 'dark_mode', category: 'ui' },
+        { pattern: /متجاوب|responsive/i, name: 'responsive', category: 'ui' },
+        { pattern: /انيميشن|animation/i, name: 'animations', category: 'ui' },
+        { pattern: /بحث|search/i, name: 'search', category: 'ui' },
+        { pattern: /فلترة|filter/i, name: 'filtering', category: 'ui' },
+        { pattern: /ترتيب|sort/i, name: 'sorting', category: 'ui' },
+        { pattern: /صفحات|pagination/i, name: 'pagination', category: 'ui' }
+    ];
+
+    for (const f of featureDatabase) {
+        if (f.pattern.test(lower)) {
+            features.push({
+                name: f.name,
+                category: f.category,
+                priority: 'high'
+            });
+        }
+    }
+
+    return features;
+}
+
+/**
+ * ⚠️ اكتشاف القيود
+ */
+function detectConstraints(request) {
+    const constraints = [];
+    const lower = request.toLowerCase();
+
+    // قيود تقنية
+    if (/بدون\s*(backend|خادم|سيرفر)/i.test(lower)) {
+        constraints.push({ type: 'technical', constraint: 'frontend_only' });
+    }
+    if (/vanilla|صافي|بدون\s*framework/i.test(lower)) {
+        constraints.push({ type: 'technical', constraint: 'no_frameworks' });
+    }
+    if (/بسيط|سهل|minimal/i.test(lower)) {
+        constraints.push({ type: 'scope', constraint: 'keep_simple' });
+    }
+
+    // قيود زمنية
+    if (/سريع|بسرعة|urgently/i.test(lower)) {
+        constraints.push({ type: 'time', constraint: 'fast_delivery' });
+    }
+
+    return constraints;
+}
+
+/**
+ * 🎯 تحديد الأولويات
+ */
+function detectPriorities(request) {
+    const lower = request.toLowerCase();
+    const priorities = [];
+
+    if (/أهم|مهم|أولاً|priority/i.test(lower)) {
+        // استخراج ما بعد "أهم شيء" مثلاً
+        const match = request.match(/أهم.*?(?:هو|هي)?\s*(\S+)/i);
+        if (match) {
+            priorities.push({ item: match[1], level: 'critical' });
+        }
+    }
+
+    // أولويات افتراضية
+    priorities.push({ item: 'functionality', level: 'high' });
+    priorities.push({ item: 'design', level: 'high' });
+    priorities.push({ item: 'performance', level: 'medium' });
+
+    return priorities;
+}
+
+/**
+ * 👥 تحديد الجمهور المستهدف
+ */
+function detectTargetAudience(request) {
+    const lower = request.toLowerCase();
+
+    if (/أطفال|kids|children/i.test(lower)) return 'children';
+    if (/شباب|youth|young/i.test(lower)) return 'youth';
+    if (/أعمال|business|b2b/i.test(lower)) return 'business';
+    if (/مطورين|developers/i.test(lower)) return 'developers';
+    if (/طلاب|students/i.test(lower)) return 'students';
+
+    return 'general';
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 📋 MULTI-STAGE PLANNER - المخطط متعدد المراحل
+// ═══════════════════════════════════════════════════════════════════════════
+
+/**
+ * 📋 إنشاء خطة بناء متعددة المراحل
+ */
+export function createMultiStagePlan(analysis) {
+    const { projectType, complexity, features, technologies } = analysis;
+
+    log(`[LegendaryThinking] 📋 إنشاء خطة ${complexity.level} لـ ${projectType.name}`);
+
+    // المراحل الأساسية لكل مشروع
+    const stages = [
+        createAnalysisStage(analysis),
+        createDesignStage(analysis),
+        createStructureStage(analysis),
+        ...createBuildStages(analysis),
+        createIntegrationStage(analysis),
+        createTestingStage(analysis),
+        createOptimizationStage(analysis),
+        createDeploymentStage(analysis)
+    ];
+
+    return {
+        projectName: projectType.name,
+        complexity: complexity.level,
+        totalStages: stages.length,
+        estimatedTime: complexity.estimatedHours,
+        stages,
+        metadata: {
+            createdAt: Date.now(),
+            technologies,
+            features: features.map(f => f.name)
+        }
+    };
+}
+
+function createAnalysisStage(analysis) {
+    return {
+        id: 1,
+        name: '🔍 التحليل والفهم',
+        type: 'analysis',
+        agent: 'ahmed',
+        tasks: [
+            'فهم المتطلبات بالكامل',
+            'تحديد نطاق المشروع',
+            'تحديد المخاطر المحتملة',
+            'وضع معايير النجاح'
+        ],
+        output: 'requirements_document',
+        estimatedMinutes: 5
+    };
+}
+
+function createDesignStage(analysis) {
+    return {
+        id: 2,
+        name: '🎨 التصميم',
+        type: 'design',
+        agent: 'layla',
+        tasks: [
+            'اختيار نظام الألوان',
+            'تصميم الـ Typography',
+            'تخطيط الـ Layout',
+            'تصميم المكونات الأساسية'
+        ],
+        output: 'design_system',
+        estimatedMinutes: 10
+    };
+}
+
+function createStructureStage(analysis) {
+    return {
+        id: 3,
+        name: '🏗️ الهيكلة',
+        type: 'architecture',
+        agent: 'khalid',
+        tasks: [
+            'تحديد بنية الملفات',
+            'تصميم قاعدة البيانات',
+            'تخطيط الـ API',
+            'تحديد التبعيات'
+        ],
+        output: 'architecture_plan',
+        estimatedMinutes: 8
+    };
+}
+
+function createBuildStages(analysis) {
+    const stages = [];
+    const { projectType, features } = analysis;
+    let stageId = 4;
+
+    // مرحلة HTML الأساسية
+    stages.push({
+        id: stageId++,
+        name: '📄 بناء HTML الأساسي',
+        type: 'build',
+        agent: 'zainab',
+        tasks: ['إنشاء الهيكل الأساسي', 'إضافة semantic HTML', 'ربط الملفات'],
+        output: 'index.html',
+        estimatedMinutes: 10
+    });
+
+    // مرحلة CSS
+    stages.push({
+        id: stageId++,
+        name: '🎨 بناء CSS',
+        type: 'build',
+        agent: 'layla',
+        tasks: ['CSS Variables', 'Base Styles', 'Components', 'Responsive', 'Animations'],
+        output: 'style.css',
+        estimatedMinutes: 15
+    });
+
+    // مرحلة JavaScript
+    stages.push({
+        id: stageId++,
+        name: '⚡ بناء JavaScript',
+        type: 'build',
+        agent: 'genius',
+        tasks: ['State Management', 'Event Handlers', 'API Integration', 'Utilities'],
+        output: 'script.js',
+        estimatedMinutes: 20
+    });
+
+    // مراحل إضافية حسب الميزات
+    const featureNames = features.map(f => f.name);
+
+    if (featureNames.includes('authentication') || projectType.requiredFeatures?.includes('auth')) {
+        stages.push({
+            id: stageId++,
+            name: '🔐 نظام المصادقة',
+            type: 'feature',
+            agent: 'omar',
+            tasks: ['Login Form', 'Register Form', 'Session Management', 'Protected Routes'],
+            output: 'auth_system',
+            estimatedMinutes: 15
+        });
+    }
+
+    if (featureNames.includes('shopping_cart') || projectType.requiredFeatures?.includes('cart')) {
+        stages.push({
+            id: stageId++,
+            name: '🛒 سلة التسوق',
+            type: 'feature',
+            agent: 'genius',
+            tasks: ['Cart State', 'Add/Remove Items', 'Quantity Management', 'Total Calculation'],
+            output: 'cart_system',
+            estimatedMinutes: 12
+        });
+    }
+
+    if (projectType.type === 'game') {
+        stages.push({
+            id: stageId++,
+            name: '🎮 محرك اللعبة',
+            type: 'feature',
+            agent: 'genius',
+            tasks: ['Game Loop', 'Canvas Setup', 'Sprites', 'Collision Detection', 'Scoring'],
+            output: 'game_engine',
+            estimatedMinutes: 25
+        });
+    }
+
+    if (projectType.type === 'dashboard') {
+        stages.push({
+            id: stageId++,
+            name: '📊 الرسوم البيانية',
+            type: 'feature',
+            agent: 'genius',
+            tasks: ['Chart Components', 'Data Visualization', 'Real-time Updates'],
+            output: 'charts_system',
+            estimatedMinutes: 15
+        });
+    }
+
+    return stages;
+}
+
+function createIntegrationStage(analysis) {
+    const lastBuildStageId = 6 + (analysis.features.length > 0 ? analysis.features.length : 0);
+    return {
+        id: lastBuildStageId + 1,
+        name: '🔗 التكامل',
+        type: 'integration',
+        agent: 'ammar',
+        tasks: [
+            'ربط كل الأجزاء معاً',
+            'التأكد من الـ imports',
+            'إصلاح التعارضات',
+            'تنسيق الكود'
+        ],
+        output: 'integrated_code',
+        estimatedMinutes: 10
+    };
+}
+
+function createTestingStage(analysis) {
+    return {
+        id: 98,
+        name: '🧪 الاختبار',
+        type: 'testing',
+        agent: 'yasser',
+        tasks: [
+            'اختبار الوظائف',
+            'اختبار الـ responsive',
+            'اختبار الأداء',
+            'اختبار التوافق'
+        ],
+        output: 'test_report',
+        estimatedMinutes: 8
+    };
+}
+
+function createOptimizationStage(analysis) {
+    return {
+        id: 99,
+        name: '⚡ التحسين',
+        type: 'optimization',
+        agent: 'huda',
+        tasks: [
+            'تحسين الأداء',
+            'تصغير الكود',
+            'تحسين الصور',
+            'إزالة الكود الميت'
+        ],
+        output: 'optimized_code',
+        estimatedMinutes: 5
+    };
+}
+
+function createDeploymentStage(analysis) {
+    return {
+        id: 100,
+        name: '🚀 التحضير للنشر',
+        type: 'deployment',
+        agent: 'khalid',
+        tasks: [
+            'إنشاء ملفات البناء',
+            'تحسينات الإنتاج',
+            'إعداد الـ meta tags',
+            'توليد sitemap'
+        ],
+        output: 'production_build',
+        estimatedMinutes: 5
+    };
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 🔧 SELF-DEBUGGER - نظام الإصلاح الذاتي
+// ═══════════════════════════════════════════════════════════════════════════
+
+/**
+ * 🔧 فحص وإصلاح الكود تلقائياً
+ */
+export function selfDebug(code, type = 'mixed') {
+    const issues = [];
+    const fixes = [];
+
+    if (type === 'html' || type === 'mixed') {
+        const htmlIssues = checkHTML(code.html || code);
+        issues.push(...htmlIssues.issues);
+        fixes.push(...htmlIssues.fixes);
+    }
+
+    if (type === 'css' || type === 'mixed') {
+        const cssIssues = checkCSS(code.css || code);
+        issues.push(...cssIssues.issues);
+        fixes.push(...cssIssues.fixes);
+    }
+
+    if (type === 'javascript' || type === 'mixed') {
+        const jsIssues = checkJavaScript(code.javascript || code);
+        issues.push(...jsIssues.issues);
+        fixes.push(...jsIssues.fixes);
+    }
+
+    return {
+        hasIssues: issues.length > 0,
+        issueCount: issues.length,
+        issues,
+        fixes,
+        fixedCode: applyFixes(code, fixes)
+    };
+}
+
+function checkHTML(html) {
+    const issues = [];
+    const fixes = [];
+
+    if (!html) return { issues, fixes };
+
+    // فحص DOCTYPE
+    if (!html.includes('<!DOCTYPE html>') && !html.includes('<!doctype html>')) {
+        issues.push({ type: 'missing', item: 'DOCTYPE' });
+        fixes.push({ type: 'prepend', content: '<!DOCTYPE html>\n' });
+    }
+
+    // فحص lang
+    if (!html.includes('lang=')) {
+        issues.push({ type: 'missing', item: 'lang attribute' });
+    }
+
+    // فحص viewport
+    if (!html.includes('viewport')) {
+        issues.push({ type: 'missing', item: 'viewport meta' });
+    }
+
+    // فحص الـ alt للصور
+    const imgWithoutAlt = html.match(/<img(?![^>]*alt)[^>]*>/gi);
+    if (imgWithoutAlt) {
+        issues.push({ type: 'accessibility', item: `${imgWithoutAlt.length} images without alt` });
+    }
+
+    return { issues, fixes };
+}
+
+function checkCSS(css) {
+    const issues = [];
+    const fixes = [];
+
+    if (!css) return { issues, fixes };
+
+    // فحص !important الزائدة
+    const importantCount = (css.match(/!important/g) || []).length;
+    if (importantCount > 10) {
+        issues.push({ type: 'warning', item: `Too many !important (${importantCount})` });
+    }
+
+    // فحص الألوان الصلبة (يفضل CSS variables)
+    const hardcodedColors = (css.match(/#[0-9a-f]{3,6}/gi) || []).length;
+    if (hardcodedColors > 20 && !css.includes('--')) {
+        issues.push({ type: 'suggestion', item: 'Consider using CSS variables for colors' });
+    }
+
+    return { issues, fixes };
+}
+
+function checkJavaScript(js) {
+    const issues = [];
+    const fixes = [];
+
+    if (!js) return { issues, fixes };
+
+    // فحص var (يفضل const/let)
+    if (/\bvar\s+/g.test(js)) {
+        issues.push({ type: 'modernize', item: 'Use const/let instead of var' });
+    }
+
+    // فحص console.log
+    const consoleCount = (js.match(/console\.log/g) || []).length;
+    if (consoleCount > 5) {
+        issues.push({ type: 'cleanup', item: `${consoleCount} console.log statements` });
+    }
+
+    // فحص try-catch
+    if (js.length > 500 && !js.includes('try') && !js.includes('catch')) {
+        issues.push({ type: 'error_handling', item: 'No error handling found' });
+    }
+
+    // فحص async/await بدون try-catch
+    if (/async\s+function|async\s*\(/.test(js) && !js.includes('try')) {
+        issues.push({ type: 'error_handling', item: 'Async functions without try-catch' });
+    }
+
+    return { issues, fixes };
+}
+
+function applyFixes(code, fixes) {
+    let fixed = code;
+
+    for (const fix of fixes) {
+        if (fix.type === 'prepend') {
+            fixed = fix.content + fixed;
+        } else if (fix.type === 'append') {
+            fixed = fixed + fix.content;
+        } else if (fix.type === 'replace') {
+            fixed = fixed.replace(fix.find, fix.replace);
+        }
+    }
+
+    return fixed;
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 🧠 THINKING ENGINE - محرك التفكير المركزي
+// ═══════════════════════════════════════════════════════════════════════════
+
+/**
+ * 🧠 التفكير العميق في مهمة
+ */
+export async function thinkDeeply(request, sessionId) {
+    log('[LegendaryThinking] 🧠 بدء التفكير العميق...');
+
+    const thinking = {
+        request,
+        sessionId,
+        startTime: Date.now(),
+        steps: [],
+        conclusions: []
+    };
+
+    // الخطوة 1: تحليل الطلب
+    thinking.steps.push({ step: 'analyzing', status: 'started' });
+    const analysis = analyzeRequest(request);
+    thinking.steps[0].status = 'completed';
+    thinking.steps[0].result = analysis;
+
+    // الخطوة 2: إنشاء الخطة
+    thinking.steps.push({ step: 'planning', status: 'started' });
+    const plan = createMultiStagePlan(analysis);
+    thinking.steps[1].status = 'completed';
+    thinking.steps[1].result = plan;
+
+    // الخطوة 3: الاستنتاجات
+    thinking.conclusions = [
+        `المشروع: ${analysis.projectType.name}`,
+        `التعقيد: ${analysis.complexity.level}`,
+        `عدد المراحل: ${plan.totalStages}`,
+        `الوقت المقدر: ${analysis.complexity.estimatedHours} ساعة`,
+        `الملفات المتوقعة: ${analysis.complexity.estimatedFiles}`
+    ];
+
+    thinking.endTime = Date.now();
+    thinking.duration = thinking.endTime - thinking.startTime;
+
+    log(`[LegendaryThinking] ✅ اكتمل التفكير في ${thinking.duration}ms`);
+
+    return {
+        analysis,
+        plan,
+        thinking
+    };
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// 📤 EXPORTS
+// ═══════════════════════════════════════════════════════════════════════════
+
+export default {
+    analyzeRequest,
+    createMultiStagePlan,
+    selfDebug,
+    thinkDeeply,
+    detectProjectType,
+    detectComplexity
+};

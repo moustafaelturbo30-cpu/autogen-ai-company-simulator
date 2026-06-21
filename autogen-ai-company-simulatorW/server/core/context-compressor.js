@@ -1,1 +1,420 @@
-(function(_0x4fd810,_0x284f84){const _0x5ebcb7=_0x239c,_0x246384=_0x4fd810();while(!![]){try{const _0x41bbbf=-parseInt(_0x5ebcb7(0x92))/0x1*(parseInt(_0x5ebcb7(0x132))/0x2)+-parseInt(_0x5ebcb7(0xbd))/0x3+parseInt(_0x5ebcb7(0xee))/0x4*(parseInt(_0x5ebcb7(0x131))/0x5)+-parseInt(_0x5ebcb7(0x105))/0x6*(parseInt(_0x5ebcb7(0x8a))/0x7)+parseInt(_0x5ebcb7(0x12c))/0x8+parseInt(_0x5ebcb7(0xd4))/0x9+parseInt(_0x5ebcb7(0x128))/0xa*(parseInt(_0x5ebcb7(0xc0))/0xb);if(_0x41bbbf===_0x284f84)break;else _0x246384['push'](_0x246384['shift']());}catch(_0x4d67db){_0x246384['push'](_0x246384['shift']());}}}(_0x78b2,0x3e8ea));const _0x40b158=_0x37ce;(function(_0x3b8d56,_0x597073){const _0x52411f=_0x239c,_0x263659=_0x37ce,_0x1f055c=_0x3b8d56();while(!![]){try{const _0x277a52=-parseInt(_0x263659(0x215))/0x1+-parseInt(_0x263659(0x219))/0x2*(-parseInt(_0x263659(0x223))/0x3)+parseInt(_0x263659(0x1bf))/0x4+-parseInt(_0x263659(0x1fe))/0x5+-parseInt(_0x263659(0x206))/0x6+-parseInt(_0x263659(0x201))/0x7*(-parseInt(_0x263659(0x203))/0x8)+parseInt(_0x263659(0x21a))/0x9*(-parseInt(_0x263659(0x21e))/0xa);if(_0x277a52===_0x597073)break;else _0x1f055c[_0x52411f(0xdb)](_0x1f055c[_0x52411f(0x101)]());}catch(_0x36affc){_0x1f055c['push'](_0x1f055c[_0x52411f(0x101)]());}}}(_0x5e75,0x9b9ae));import{log}from'../utils/logging.js';const CONFIG={'SLIDING_WINDOW_SIZE':0xa,'MIN_MESSAGES_TO_COMPRESS':0xf,'CODE_BLOCK_MAX_CHARS':0x258,'TOTAL_BUDGET_CHARS':0x1d4c0};function _0x37ce(_0x221232,_0xec8110){const _0x226412=_0x239c;_0x221232=_0x221232-0x1bb;const _0x58d9c4=_0x5e75();let _0x539e6e=_0x58d9c4[_0x221232];if(_0x37ce[_0x226412(0xb4)]===undefined){var _0x2e1606=function(_0x202f6a){const _0x5df570=_0x226412,_0x7f4d6b=_0x5df570(0xc7)+_0x5df570(0xe0)+_0x5df570(0x10b)+_0x5df570(0xe2)+_0x5df570(0xbc)+_0x5df570(0xc2)+'89+/=';let _0x476efa='',_0x35afd0='';for(let _0x99fb75=0x0,_0x275436,_0x35f0a4,_0x19feee=0x0;_0x35f0a4=_0x202f6a['charAt'](_0x19feee++);~_0x35f0a4&&(_0x275436=_0x99fb75%0x4?_0x275436*0x40+_0x35f0a4:_0x35f0a4,_0x99fb75++%0x4)?_0x476efa+=String['fromCharCo'+'de'](0xff&_0x275436>>(-0x2*_0x99fb75&0x6)):0x0){_0x35f0a4=_0x7f4d6b[_0x5df570(0x115)](_0x35f0a4);}for(let _0x514d58=0x0,_0x33f02d=_0x476efa[_0x5df570(0x103)];_0x514d58<_0x33f02d;_0x514d58++){_0x35afd0+='%'+('00'+_0x476efa[_0x5df570(0xd3)](_0x514d58)['toString'](0x10))[_0x5df570(0x12f)](-0x2);}return decodeURIComponent(_0x35afd0);};_0x37ce['EhwTrl']=_0x2e1606,_0x37ce['NhhYbN']={},_0x37ce[_0x226412(0xb4)]=!![];}const _0x19e3d2=_0x58d9c4[0x0],_0x356a31=_0x221232+_0x19e3d2,_0x1aa7f8=_0x37ce[_0x226412(0x113)][_0x356a31];return!_0x1aa7f8?(_0x539e6e=_0x37ce[_0x226412(0xa5)](_0x539e6e),_0x37ce[_0x226412(0x113)][_0x356a31]=_0x539e6e):_0x539e6e=_0x1aa7f8,_0x539e6e;}export function applySlidingWindow(_0x42c2ad){const _0x20722c=_0x239c,_0xf1e48b=_0x37ce;if(!_0x42c2ad||_0x42c2ad[_0xf1e48b(0x213)]<=CONFIG[_0xf1e48b(0x1dc)+_0xf1e48b(0x1e7)+_0xf1e48b(0x1e3)])return _0x42c2ad;const _0x31f846=_0x42c2ad[0x0]?.[_0x20722c(0x12a)]==='system'?_0x42c2ad[0x0]:null,_0x4fc3ee=_0x31f846?_0x42c2ad[_0xf1e48b(0x1d3)](0x1):[..._0x42c2ad];if(_0x4fc3ee[_0xf1e48b(0x213)]<=CONFIG[_0xf1e48b(0x1da)+_0xf1e48b(0x20b)])return _0x42c2ad;const _0x261b77=_0x4fc3ee[_0xf1e48b(0x1d3)](0x0,-CONFIG['SLIDING_WI'+_0x20722c(0x110)]),_0x270414=_0x4fc3ee[_0xf1e48b(0x1d3)](-CONFIG[_0x20722c(0x95)+_0xf1e48b(0x20b)]),_0x44b1bc=compressOldMessages(_0x261b77),_0x56f53b=[];if(_0x31f846)_0x56f53b['push'](_0x31f846);_0x44b1bc&&_0x56f53b[_0x20722c(0xdb)]({'role':_0xf1e48b(0x1f5),'content':_0xf1e48b(0x208)+_0xf1e48b(0x1d9)+_0x20722c(0x10f)+'\x0a'+_0x44b1bc+(_0x20722c(0x90)+_0xf1e48b(0x1ec)+_0xf1e48b(0x20c)+'y>')}),_0x56f53b[_0xf1e48b(0x209)](..._0x270414);const _0x3fa787=estimateTokens(_0x261b77[_0xf1e48b(0x1e5)](_0x171286=>_0x171286[_0xf1e48b(0x1c7)])[_0xf1e48b(0x21b)](''))-estimateTokens(_0x44b1bc);return log(_0xf1e48b(0x1e4)+_0xf1e48b(0x1c4)+_0xf1e48b(0x1c2)+'\x20'+_0x261b77[_0xf1e48b(0x213)]+(_0x20722c(0x9e)+_0xf1e48b(0x1e8)+_0xf1e48b(0x20a)+'\x20~')+_0x3fa787+_0xf1e48b(0x1d7)),_0x56f53b;}function compressOldMessages(_0x49591b){const _0x388e71=_0x239c,_0x34c28d=_0x37ce;if(_0x49591b[_0x34c28d(0x213)]===0x0)return'';const _0x255d57=[];let _0x18f619=new Set(),_0x3fd537=new Set(),_0x3987ea=[],_0x1c8fd8=[];for(const _0x3d1ff9 of _0x49591b){const _0x1a0462=_0x3d1ff9[_0x388e71(0xfe)]||'',_0x2c7a83=_0x3d1ff9[_0x34c28d(0x21d)];if(_0x2c7a83===_0x34c28d(0x207)){const _0x41403f=_0x1a0462[_0x388e71(0x89)]('\x0a')[0x0][_0x34c28d(0x1d1)](0x0,0x78);_0x255d57[_0x34c28d(0x209)](_0x388e71(0xff)+_0x41403f);}else{if(_0x2c7a83===_0x34c28d(0x1c9)){const _0x25ff86=_0x1a0462[_0x388e71(0x9c)](/<tool_call[^>]*name="([^"]+)"/g);_0x25ff86&&_0x25ff86[_0x388e71(0xc5)](_0x31b40=>{const _0x5298d3=_0x34c28d,_0x198d25=_0x31b40[_0x5298d3(0x1d8)](/name="([^"]+)"/)?.[0x1];if(_0x198d25)_0x18f619['add'](_0x198d25);});const _0x4676ac=_0x1a0462[_0x388e71(0x9c)](/<file path="([^"]+)">/g);_0x4676ac&&_0x4676ac[_0x388e71(0xc5)](_0x17f8b4=>{const _0x527a59=_0x34c28d,_0x4bc909=_0x17f8b4[_0x527a59(0x1d8)](/path="([^"]+)"/)?.[0x1];if(_0x4bc909)_0x3fd537[_0x527a59(0x205)](_0x4bc909[_0x527a59(0x214)]('/')[_0x527a59(0x1f1)]());});const _0x39b5cf=_0x1a0462[_0x34c28d(0x1d8)](/❌|error|خطأ|فشل|failed/gi);if(_0x39b5cf&&_0x39b5cf[_0x34c28d(0x213)]>0x0){const _0x4b4976=_0x1a0462[_0x34c28d(0x214)]('\x0a')[_0x34c28d(0x1be)](_0x4de782=>/❌|error|خطأ/i[_0x34c28d(0x1bb)](_0x4de782));if(_0x4b4976)_0x3987ea[_0x34c28d(0x209)](_0x4b4976[_0x34c28d(0x1d1)](0x0,0x50));}const _0x7b87d0=_0x1a0462['match'](/✅|تم |done|success|نجح/gi);if(_0x7b87d0){const _0x3d53a2=_0x1a0462[_0x34c28d(0x214)]('\x0a')[_0x34c28d(0x1be)](_0x44fab9=>/✅|تم |done/i[_0x34c28d(0x1bb)](_0x44fab9));if(_0x3d53a2)_0x1c8fd8[_0x34c28d(0x209)](_0x3d53a2[_0x34c28d(0x1d1)](0x0,0x50));}const _0x16e6df=_0x1a0462['split']('\x0a')[0x0][_0x34c28d(0x1d1)](0x0,0x64);_0x255d57[_0x34c28d(0x209)](_0x34c28d(0x1ce)+_0x16e6df);}else _0x2c7a83===_0x34c28d(0x216)&&_0x255d57[_0x34c28d(0x209)](_0x388e71(0x119)+_0x34c28d(0x1cb)+_0x34c28d(0x1cc)+')');}}const _0x1ccc66=[];_0x1ccc66[_0x34c28d(0x209)](_0x34c28d(0x1ee)+'on\x20summary'+'\x20('+_0x49591b['length']+(_0x34c28d(0x1f9)+':'));if(_0x255d57[_0x388e71(0x103)]>0x0){const _0x390bff=_0x255d57[_0x34c28d(0x1d3)](0x0,0xf);_0x1ccc66[_0x34c28d(0x209)](_0x34c28d(0x1d6)+':\x0a'+_0x390bff[_0x34c28d(0x1e5)](_0x3aa368=>_0x34c28d(0x1ff)+_0x3aa368)[_0x34c28d(0x21b)]('\x0a'));if(_0x255d57[_0x34c28d(0x213)]>0xf)_0x1ccc66[_0x34c28d(0x209)]('\x20\x20...\x20+'+(_0x255d57[_0x34c28d(0x213)]-0xf)+(_0x34c28d(0x20f)+_0x34c28d(0x1ea)));}return _0x18f619[_0x388e71(0xb5)]>0x0&&_0x1ccc66[_0x34c28d(0x209)](_0x34c28d(0x1fa)+':\x20'+[..._0x18f619][_0x34c28d(0x21b)](',\x20')),_0x3fd537[_0x34c28d(0x1f4)]>0x0&&_0x1ccc66[_0x34c28d(0x209)](_0x34c28d(0x1bd)+_0x388e71(0xf6)+[..._0x3fd537][_0x34c28d(0x21b)](',\x20')),_0x3987ea['length']>0x0&&_0x1ccc66[_0x34c28d(0x209)](_0x34c28d(0x1dd)+_0x34c28d(0x1c8)+_0x3987ea[_0x388e71(0x12f)](0x0,0x3)['join'](_0x34c28d(0x1ed))),_0x1ccc66[_0x388e71(0x108)]('\x0a');}export function applySemanticDedup(_0x2444be){const _0x426a45=_0x37ce;return _0x2444be[_0x426a45(0x1e5)]((_0x5a6116,_0x2d0500)=>{const _0x2f65be=_0x239c,_0x1d7c69=_0x426a45;if(!_0x5a6116[_0x1d7c69(0x1c7)]||_0x5a6116[_0x2f65be(0x12a)]===_0x1d7c69(0x1f5))return _0x5a6116;if(_0x2d0500>=_0x2444be[_0x1d7c69(0x213)]-0xa)return _0x5a6116;let _0x84d7a8=_0x5a6116[_0x1d7c69(0x1c7)];return _0x84d7a8=deduplicateToolOutputs(_0x84d7a8),_0x84d7a8=_0x84d7a8[_0x1d7c69(0x1ca)](/\n{4,}/g,'\x0a\x0a')[_0x2f65be(0xb8)](),{..._0x5a6116,'content':_0x84d7a8};});}function deduplicateToolOutputs(_0x48726b){const _0x258ac1=_0x239c,_0x9781d9=_0x37ce,_0x448fb4=_0x48726b[_0x9781d9(0x214)](/═══.*═══/);if(_0x448fb4[_0x258ac1(0x103)]<=0x2)return _0x48726b;const _0x22ea82=[],_0x2d051d=new Set();for(const _0x50e7ea of _0x448fb4){const _0x12e68a=_0x50e7ea[_0x9781d9(0x214)]('\x0a')[0x0]?.[_0x9781d9(0x1cd)]();if(_0x12e68a&&_0x2d051d[_0x258ac1(0x127)](_0x12e68a))continue;if(_0x12e68a)_0x2d051d[_0x258ac1(0x10c)](_0x12e68a);_0x22ea82[_0x9781d9(0x209)](_0x50e7ea);}return _0x22ea82[_0x9781d9(0x21b)]('\x0a');}function collapseCodeBlocks(_0x2aca10){return _0x2aca10['replace'](/```(\w*)\n([\s\S]*?)```/g,(_0x256e02,_0x21a089,_0x269db1)=>{const _0x564d9a=_0x239c,_0x24633a=_0x37ce;if(_0x269db1[_0x24633a(0x213)]<=CONFIG[_0x24633a(0x1e9)+_0x24633a(0x1f8)])return _0x256e02;const _0x4896bd=_0x269db1[_0x24633a(0x214)]('\x0a');if(_0x4896bd[_0x24633a(0x213)]<=0xa)return _0x256e02;const _0x3b8eb0=_0x4896bd[_0x564d9a(0x12f)](0x0,0x5)[_0x564d9a(0x108)]('\x0a'),_0x348ca1=_0x4896bd[_0x24633a(0x1d3)](-0x2)[_0x24633a(0x21b)]('\x0a');return _0x564d9a(0xdc)+_0x21a089+'\x0a'+_0x3b8eb0+(_0x564d9a(0xc8)+(_0x4896bd['length']-0x7)+('\x20lines\x20omi'+_0x24633a(0x221)))+_0x348ca1+_0x24633a(0x1de);});}export function encodeAmbientContextTOON(_0x4b0324){const _0x1ea00b=_0x239c,_0x1d9d53=_0x37ce;if(!_0x4b0324)return'';const _0x46d061=[];if(_0x4b0324[_0x1d9d53(0x1e0)+_0x1ea00b(0xba)])_0x46d061[_0x1ea00b(0xdb)]('C:'+_0x4b0324[_0x1d9d53(0x1e0)+'tion']);if(_0x4b0324[_0x1ea00b(0x9d)])_0x46d061['push']('L:'+_0x4b0324[_0x1d9d53(0x1db)]);if(_0x4b0324[_0x1d9d53(0x1d5)+'xt'])_0x46d061[_0x1ea00b(0xdb)](_0x1d9d53(0x20e)+_0x4b0324['selectedTe'+'xt']['substring'](0x0,0xc8)+'\x22');if(_0x4b0324[_0x1d9d53(0x1eb)])_0x46d061[_0x1d9d53(0x209)](_0x1d9d53(0x1fd)+_0x4b0324[_0x1d9d53(0x1eb)][_0x1ea00b(0xb8)]()[_0x1d9d53(0x1d1)](0x0,0x64)+'\x22');if(_0x46d061[_0x1d9d53(0x213)]===0x0)return'';return _0x1ea00b(0x133)+_0x1d9d53(0x200)+_0x46d061[_0x1d9d53(0x21b)]('\x20')+(_0x1d9d53(0x218)+_0x1d9d53(0x1c3));}export function encodeDiagnosticsTOON(_0x411824){const _0x182db5=_0x239c,_0x6894fc=_0x37ce;if(!_0x411824||_0x411824[_0x6894fc(0x213)]===0x0)return'';const _0x5ddee6=_0x411824[_0x6894fc(0x1d3)](0x0,0x5)[_0x6894fc(0x1e5)](_0x4b05e4=>_0x6894fc(0x1e6)+_0x4b05e4[_0x6894fc(0x1f2)]+'\x22\x20L:'+_0x4b05e4[_0x6894fc(0x1c0)]+_0x182db5(0xac)+_0x4b05e4[_0x182db5(0xe4)]+_0x6894fc(0x211)+_0x4b05e4[_0x6894fc(0x21c)]?.[_0x6894fc(0x1d1)](0x0,0x3c)+'\x22}')[_0x6894fc(0x21b)]('\x20');return _0x182db5(0x109)+_0x182db5(0xab)+_0x5ddee6+(_0x6894fc(0x1fc)+_0x6894fc(0x1f6));}export function enforceBudget(_0x273381,_0x122580=CONFIG[_0x40b158(0x1e1)+_0x40b158(0x220)]){const _0x2e37b4=_0x239c,_0xd9a211=_0x40b158;let _0x4f49cf=_0x273381['reduce']((_0x3f5ef5,_0x543223)=>_0x3f5ef5+(_0x543223[_0xd9a211(0x1c7)]?.[_0xd9a211(0x213)]||0x0),0x0);if(_0x4f49cf<=_0x122580)return _0x273381;log(_0xd9a211(0x1e4)+_0x2e37b4(0xae)+_0xd9a211(0x1e2)+_0x4f49cf+_0xd9a211(0x1c1)+_0x122580+(_0xd9a211(0x217)+_0x2e37b4(0xc1)));const _0x14edf8=[..._0x273381];for(let _0x48209e=0x0;_0x48209e<0x5&&_0x4f49cf>_0x122580;_0x48209e++){let _0x54a820=-0x1,_0x5663e9=0x0;for(let _0x1b54ad=0x1;_0x1b54ad<_0x14edf8[_0xd9a211(0x213)]-0x3;_0x1b54ad++){const _0x169be0=_0x14edf8[_0x1b54ad][_0xd9a211(0x1c7)]?.['length']||0x0;_0x169be0>_0x5663e9&&_0x14edf8[_0x1b54ad][_0xd9a211(0x21d)]!==_0xd9a211(0x1f5)&&(_0x5663e9=_0x169be0,_0x54a820=_0x1b54ad);}if(_0x54a820===-0x1)break;const _0x100b41=_0x14edf8[_0x54a820]['content'],_0x5f1041=_0x100b41[_0xd9a211(0x1d1)](0x0,Math[_0xd9a211(0x1c5)](_0x100b41[_0xd9a211(0x213)]*0.7))+(_0xd9a211(0x1bc)+_0x2e37b4(0xd9)+_0xd9a211(0x1f3)+')'),_0x4239c9=_0x100b41[_0x2e37b4(0x103)]-_0x5f1041[_0xd9a211(0x213)];_0x14edf8[_0x54a820]={..._0x14edf8[_0x54a820],'content':_0x5f1041},_0x4f49cf-=_0x4239c9,log(_0x2e37b4(0x10e)+'r]\x20🗜️\x20Trunc'+_0x2e37b4(0xd6)+_0xd9a211(0x1d4)+_0x54a820+_0xd9a211(0x222)+_0x4239c9+_0xd9a211(0x1f7));}return _0x14edf8;}export function compressForLLM(_0x4c884b,_0x229748={}){const _0x361c6b=_0x239c,_0x51d059=_0x40b158;if(!_0x4c884b||_0x4c884b[_0x361c6b(0x103)]===0x0)return _0x4c884b;_0x4c884b=_0x4c884b[_0x51d059(0x1df)](_0x4be4cf=>_0x4be4cf[_0x51d059(0x1c7)]&&_0x4be4cf[_0x51d059(0x1c7)][_0x361c6b(0xb8)]()!==''||_0x4be4cf[_0x51d059(0x1c6)]&&_0x4be4cf[_0x51d059(0x1c6)][_0x51d059(0x213)]>0x0||_0x4be4cf[_0x51d059(0x21d)]===_0x51d059(0x1f5));const _0x581132=_0x4c884b[_0x361c6b(0xc4)]((_0x3ad846,_0x1322a0)=>_0x3ad846+(_0x1322a0['content']?.[_0x51d059(0x213)]||0x0),0x0);let _0x23e758=applySlidingWindow(_0x4c884b);_0x23e758=applySemanticDedup(_0x23e758);if(_0x229748[_0x51d059(0x21f)+_0x51d059(0x210)]){const _0x50e769=encodeAmbientContextTOON(_0x229748[_0x51d059(0x21f)+_0x51d059(0x210)]);if(_0x50e769)for(let _0x3e1bf4=_0x23e758[_0x51d059(0x213)]-0x1;_0x3e1bf4>=0x0;_0x3e1bf4--){if(_0x23e758[_0x3e1bf4][_0x51d059(0x21d)]===_0x361c6b(0x116)){_0x23e758[_0x3e1bf4]={..._0x23e758[_0x3e1bf4],'content':_0x23e758[_0x3e1bf4][_0x51d059(0x1c7)]+'\x0a'+_0x50e769};break;}}}if(_0x229748[_0x361c6b(0x126)+'s']&&_0x229748[_0x361c6b(0x126)+'s']['length']>0x0){const _0x484e69=encodeDiagnosticsTOON(_0x229748[_0x51d059(0x1cf)+'s']);if(_0x484e69)for(let _0x365af6=_0x23e758[_0x51d059(0x213)]-0x1;_0x365af6>=0x0;_0x365af6--){if(_0x23e758[_0x365af6][_0x51d059(0x21d)]===_0x361c6b(0x116)){_0x23e758[_0x365af6]={..._0x23e758[_0x365af6],'content':_0x23e758[_0x365af6][_0x51d059(0x1c7)]+'\x0a'+_0x484e69};break;}}}_0x23e758=enforceBudget(_0x23e758,_0x229748[_0x51d059(0x1d2)+'s']||CONFIG[_0x361c6b(0x11a)+_0x51d059(0x220)]);const _0x2246b3=_0x23e758[_0x51d059(0x1ef)]((_0x4c573c,_0x191434)=>_0x4c573c+(_0x191434['content']?.[_0x51d059(0x213)]||0x0),0x0),_0x7bee7=_0x581132>0x0?(_0x581132/_0x2246b3)[_0x361c6b(0xc6)](0x1):_0x361c6b(0xe1);return log(_0x51d059(0x1e4)+_0x51d059(0x1f0)+_0x51d059(0x20d)+_0x51d059(0x202)+_0x581132+'\x20→\x20'+_0x2246b3+_0x51d059(0x204)+_0x7bee7+(_0x51d059(0x212)+_0x51d059(0x1d0))+_0x23e758[_0x51d059(0x213)]+_0x51d059(0x1f9)),_0x23e758;}function _0x239c(_0x5e5704,_0x156f91){_0x5e5704=_0x5e5704-0x88;const _0x78b258=_0x78b2();let _0x239c61=_0x78b258[_0x5e5704];if(_0x239c['cjOuoU']===undefined){var _0x28cce5=function(_0x4d4645){const _0x4434cf='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3b8d56='',_0x597073='';for(let _0x263659=0x0,_0x1f055c,_0x277a52,_0x36affc=0x0;_0x277a52=_0x4d4645['charAt'](_0x36affc++);~_0x277a52&&(_0x1f055c=_0x263659%0x4?_0x1f055c*0x40+_0x277a52:_0x277a52,_0x263659++%0x4)?_0x3b8d56+=String['fromCharCode'](0xff&_0x1f055c>>(-0x2*_0x263659&0x6)):0x0){_0x277a52=_0x4434cf['indexOf'](_0x277a52);}for(let _0x221232=0x0,_0xec8110=_0x3b8d56['length'];_0x221232<_0xec8110;_0x221232++){_0x597073+='%'+('00'+_0x3b8d56['charCodeAt'](_0x221232)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x597073);};_0x239c['FVSKnq']=_0x28cce5,_0x239c['PbPveU']={},_0x239c['cjOuoU']=!![];}const _0x3a5b55=_0x78b258[0x0],_0x26dd63=_0x5e5704+_0x3a5b55,_0x28efbe=_0x239c['PbPveU'][_0x26dd63];return!_0x28efbe?(_0x239c61=_0x239c['FVSKnq'](_0x239c61),_0x239c['PbPveU'][_0x26dd63]=_0x239c61):_0x239c61=_0x28efbe,_0x239c61;}function estimateTokens(_0x3c2935){const _0x155cb1=_0x40b158;if(!_0x3c2935)return 0x0;return Math[_0x155cb1(0x1fb)](_0x3c2935['length']/3.5);}export default{'compressForLLM':compressForLLM,'applySlidingWindow':applySlidingWindow,'applySemanticDedup':applySemanticDedup,'encodeAmbientContextTOON':encodeAmbientContextTOON,'encodeDiagnosticsTOON':encodeDiagnosticsTOON,'enforceBudget':enforceBudget,'CONFIG':CONFIG};function _0x78b2(){const _0x4a93d3=['CMvKDwnL','zM9YrwfJAa','Dg9gAxHLza','ywjJzgvMz2HPAG','cI4UlIaO','seHdrW','zJbbCq','CgDUvKjoEKXdtG','EdaXyNDMowrZzq','CLb5vW','AKX1mwi1','rgD2wKrH','qxC5vxGYsfbdmW','wfndvW','ouX6yq','y2HHCKnVzgvbDa','otC0mty5z2fTtvrw','Etj2uejH','yxrLzcbTzxnZyq','BNr6wujLrfvXma','rgC5vKjH','zwqGzM9YignVBG','rgC5vKjMouP5DW','ChvZAa','ygbG','DKTYAeXqCMe','qZjyuhKYDq','qxDUwNbh','A2XTBM9WCxjZDa','ms4W','ruzhseLks0XntG','DuT2Dhvx','C2v2zxjPDhK','BKX6yq','CNzUrNzLouzXma','qZjmnNPX','AwuWnMLh','q012s0r3BKW','BLP1mw5kCvPbsW','Dgu0nMLh','DvPpsq','Btn2AurOtgP2vW','nJy4nteYz2HoBeHi','owrZvW','ExDYsW','ExHUwKf4BJb5DW','ouTbCq','DZbUvKj4yLL6Ea','qJnPk0vx','qZn2sumZCLLbDW','zMLLzdOG','Eti5vurNDLveyq','DeTYChyXoxrZDG','q0WWrZHQk3HoBW','rwnIsKiYmvDdtq','BLPcvW','ExHQnwLJsfP5Ea','qND2wKmYzK56Cq','y29UDgvUDa','vvnfuJOG','rgD1nMLH','C2HPzNq','CxvezNrmCtzPyq','BgvUz3rO','ntf6DZLTEvC','mta5mJm2vu1jugD1','q2C5vW','rgHQuejX','AM9PBG','pgrPywDUB3n0Aq','otnVrW','Dxz3EhL6qujdra','ywrK','EMz1EeXA','w0nVBxbYzxnZBW','Ev9ZDw1Tyxj5pG','tKrpv19tsvPf','qMDMvxOZDKH6mG','tfv6vW','tMHOwwjo','BKPXm250AtnTzG','Aw5KzxHpzG','DxnLCG','zNn1vW','qNDMmhKYrW','ve9ptf9srvnvta','ve9uquXFqLverW','CNzYrNeWsgj1ta','Cgm5s0f3zK5ctq','CK1mu3P4BuDcDW','Etn2wumYovL1zW','yJfeyq','yLn6Cq','BLzcrW','rhHUtenh','qZj2u3P3BJb6DW','qxHYvKnkna','AwCXtemZBKH6mG','zgLHz25VC3rPyW','AgfZ','mZeZnZG3menduNDeEG','CZj2nwLNDJj6DW','CM9Szq','AwniwNL4EKX6yW','mJuWmtyWmgfYs0jQtG','mvbeyq','rgD2nerJyLnbDW','C2XPy2u','q01MsKrNtfzctG','mtbzsM9NCwq','nMvhufbgBq','pgXPDMvFzwrPDa','AwnHvgLH','C3bSAxq','ntzlzMndseu','EK1mvxPH','Cti5vurnDLLdmG','qMDmvxP2CKXfAa','DLv5vW','y01Ir3LH','cJWVy29UDMvYCW','DMu5Dxf1wezXta','mteZnJC0tMfrqLPZ','B3v6vNPOueT3rW','DMrpr2TNotfeAa','u0XjreLor19xsq','kZrkwwj0qMDmsW','EK1mu3PX','DLPdvW','CNv6Cq','rgHYthPJs2S','q005u3PX','Bwf0y2G','BgfUz3vHz2u','ig9SzcbTzxnZyq','CLzdrW','yLbdz3zt','uhf2DuGXD2e','muHdrW','ntb6Cq','AwCXvKnnDuDbDW','rwH3vhjS','qu05uejh','zMP5m3j1q1C','mu51mwOWCvC','EMDmshOYnvzdmW','AwHYwur3nuP5Ea','y3m+','ifm6','ExHYueiYnuzbzW','CL0G4PQG77Ipie92zxiG','Cta5zxj2own0zq','AwDUt3L4ALPPza','DMvYvW','oxHZCq','tfPeyq','D0XSBM1H','C2L6zq','BvPPnw1kEvPTta','rtb5nMLh','DhjPBq','qZnIu0f4Cq','DgLVBG','BKHeyq','t1bruLnuvvzxwa','otC4mJqWDgHtBg5T','qK1dr3yYtfv6zW','qJnQnxGZBJfcDW','mtfwzhvpA28','lI4U','wvOWmtiZndu2nW','AwDUt3L4ALPRCq'];_0x78b2=function(){return _0x4a93d3;};return _0x78b2();}function _0x5e75(){const _0x1a7fad=_0x239c,_0x5d9755=[_0x1a7fad(0x91)+_0x1a7fad(0xb1),'yNvKz2v0oI'+'a',_0x1a7fad(0xe3),_0x1a7fad(0xf3)+_0x1a7fad(0xfb),'BwfW',_0x1a7fad(0xb7),_0x1a7fad(0xe6)+'9nua','z2vZiokgKI'+'bZDw1T',_0x1a7fad(0xaf)+_0x1a7fad(0xef),_0x1a7fad(0x130)+'m',_0x1a7fad(0x8d)+'q',_0x1a7fad(0xad)+_0x1a7fad(0xb3),'ihWG',_0x1a7fad(0x8c)+_0x1a7fad(0xca),_0x1a7fad(0xe9),'CL0G4PYfif'+_0x1a7fad(0xa0),_0x1a7fad(0x106),_0x1a7fad(0x97),_0x1a7fad(0x12e)+_0x1a7fad(0x12d),_0x1a7fad(0xe7),'C3LZDgvT',_0x1a7fad(0xdf),_0x1a7fad(0xc3),_0x1a7fad(0xcc)+_0x1a7fad(0x117),_0x1a7fad(0x125)+'vZkq','vg9VBhmGDx'+_0x1a7fad(0xe5),_0x1a7fad(0xd5),_0x1a7fad(0x11c)+'9ZDa',_0x1a7fad(0xeb),'nda0otK5me'+_0x1a7fad(0x104),_0x1a7fad(0x88),_0x1a7fad(0xf4),_0x1a7fad(0xea)+_0x1a7fad(0x10d),_0x1a7fad(0x100),_0x1a7fad(0xd7)+'y','ignOyxjZic'+'G',_0x1a7fad(0xf0),_0x1a7fad(0xb6)+_0x1a7fad(0xa7),_0x1a7fad(0x122),_0x1a7fad(0xcb)+_0x1a7fad(0xbb),'ChvZAa',_0x1a7fad(0xfc)+'zLza',_0x1a7fad(0xf8)+'Pf',_0x1a7fad(0xbf)+_0x1a7fad(0xa2),'Aw5LignVBx'+_0x1a7fad(0x120),_0x1a7fad(0xec),_0x1a7fad(0xa4)+_0x1a7fad(0xa3),'Dgv4Da',_0x1a7fad(0xe8),_0x1a7fad(0xfa)+_0x1a7fad(0x98),'BgvUz3rO',_0x1a7fad(0xb9),'mJu3nduWwv'+_0x1a7fad(0xce),_0x1a7fad(0xd8),'lIbuCMLTBw'+_0x1a7fad(0x112),'FtWVBgL2zv'+_0x1a7fad(0xd2),'mJeZnJmZog'+_0x1a7fad(0xa1),_0x1a7fad(0x93),_0x1a7fad(0xa6),_0x1a7fad(0xfd),_0x1a7fad(0x9b),_0x1a7fad(0x114)+_0x1a7fad(0xdd),'yw1IAwvUDe'+_0x1a7fad(0x121),_0x1a7fad(0x11b)+'m',_0x1a7fad(0x9a),_0x1a7fad(0x12b)+'a',_0x1a7fad(0xed),_0x1a7fad(0xcf),'cI4UlIH0CM'+'LTBq',_0x1a7fad(0x11d)+_0x1a7fad(0xf2),_0x1a7fad(0x8b),'ndmWote3mM'+_0x1a7fad(0xa8),'BgLUzq',_0x1a7fad(0xb0)+'4G',_0x1a7fad(0xbe)+_0x1a7fad(0x10a),_0x1a7fad(0x124),_0x1a7fad(0xf9)+_0x1a7fad(0x96)+'Aq','zMXVB3i',_0x1a7fad(0xda)+_0x1a7fad(0xd1),_0x1a7fad(0xf7),'B3vUDgvYzw'+'q6ia',_0x1a7fad(0xf1)+'50','CMvWBgfJzq',_0x1a7fad(0x94)+_0x1a7fad(0x11f),_0x1a7fad(0xaa)+'rLza',_0x1a7fad(0x107),_0x1a7fad(0x102),_0x1a7fad(0xa9)+_0x1a7fad(0xcd),'Aw9Ulca',_0x1a7fad(0xf5)+'5N','yNvKz2v0q2'+_0x1a7fad(0xc9),_0x1a7fad(0xde),'z2uG',_0x1a7fad(0x123)+_0x1a7fad(0x99),_0x1a7fad(0x129)+'50CW','ihrVA2vUCY'+'K',_0x1a7fad(0x118),_0x1a7fad(0xd0)+_0x1a7fad(0x9f),'u0XjreLor1'+_0x1a7fad(0xb2),_0x1a7fad(0x111)+'u','tuLox01fu1'+'nbrW','rxjYB3jZig'+_0x1a7fad(0x8e),_0x1a7fad(0x8f),'zMLSDgvY',_0x1a7fad(0x11e)+'9ZAq'];return _0x5e75=function(){return _0x5d9755;},_0x5e75();}
+// core/context-compressor.js
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ CONTEXT COMPRESSOR — Layer 0 of Quantum Agent OS
+// Inspired by Google TurboQuant (2026)
+// Compresses conversation + context to fit limited model windows
+// Target: 6x compression with zero information loss
+// ═══════════════════════════════════════════════════════════════════
+
+import { log } from '../utils/logging.js';
+
+// ═══════════════════════════════════════════════════════════════════
+// 📊 Configuration
+// ═══════════════════════════════════════════════════════════════════
+const CONFIG = {
+    // How many recent messages to keep in FULL detail (NEVER compressed)
+    SLIDING_WINDOW_SIZE: 10,
+    // Don't even try to compress unless conversation is this long
+    MIN_MESSAGES_TO_COMPRESS: 15,
+    // Max characters for code blocks — ONLY in old summarized messages
+    CODE_BLOCK_MAX_CHARS: 600,
+    // Budget is HIGH — we only cut when truly out of space
+    TOTAL_BUDGET_CHARS: 120000, // ~30K tokens — generous
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ Level 1: Sliding Window Summarizer
+// Keeps recent N messages in full, compresses older ones into summary
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Split messages into [compressed_summary, ...recent_messages]
+ * @param {Array} messages - Full conversation messages [{role, content}]
+ * @returns {Array} Compressed messages array
+ */
+export function applySlidingWindow(messages) {
+    if (!messages || messages.length <= CONFIG.MIN_MESSAGES_TO_COMPRESS) {
+        // Don't compress short/medium conversations AT ALL — preserve full quality
+        return messages;
+    }
+
+    // Separate system prompt from conversation
+    const systemMsg = messages[0]?.role === 'system' ? messages[0] : null;
+    const conversation = systemMsg ? messages.slice(1) : [...messages];
+
+    if (conversation.length <= CONFIG.SLIDING_WINDOW_SIZE) {
+        return messages;
+    }
+
+    // Split: old messages to compress, recent to keep
+    const oldMessages = conversation.slice(0, -CONFIG.SLIDING_WINDOW_SIZE);
+    const recentMessages = conversation.slice(-CONFIG.SLIDING_WINDOW_SIZE);
+
+    // Build compressed summary of old messages
+    const summary = compressOldMessages(oldMessages);
+
+    // Reassemble
+    const result = [];
+    if (systemMsg) result.push(systemMsg);
+
+    // Insert summary as a system-level context message
+    if (summary) {
+        result.push({
+            role: 'system',
+            content: `<conversation_history_summary>
+${summary}
+</conversation_history_summary>`
+        });
+    }
+
+    result.push(...recentMessages);
+
+    const savedTokens = estimateTokens(oldMessages.map(m => m.content).join('')) - estimateTokens(summary);
+    log(`[Compressor] 🗜️ Sliding Window: ${oldMessages.length} old messages → summary (saved ~${savedTokens} tokens)`);
+
+    return result;
+}
+
+/**
+ * Compress old messages into a structured summary
+ */
+function compressOldMessages(messages) {
+    if (messages.length === 0) return '';
+
+    const events = [];
+    let toolsUsed = new Set();
+    let filesModified = new Set();
+    let errorsEncountered = [];
+    let decisionsMade = [];
+
+    for (const msg of messages) {
+        const content = msg.content || '';
+        const role = msg.role;
+
+        if (role === 'user') {
+            // Extract user intent (first line or first sentence)
+            const intent = content.split('\n')[0].substring(0, 120);
+            events.push(`USER: ${intent}`);
+        } else if (role === 'assistant') {
+            // Extract key actions from assistant responses
+            // Detect tool calls
+            const toolMatches = content.match(/<tool_call[^>]*name="([^"]+)"/g);
+            if (toolMatches) {
+                toolMatches.forEach(m => {
+                    const name = m.match(/name="([^"]+)"/)?.[1];
+                    if (name) toolsUsed.add(name);
+                });
+            }
+
+            // Detect file operations
+            const fileMatches = content.match(/<file path="([^"]+)">/g);
+            if (fileMatches) {
+                fileMatches.forEach(m => {
+                    const path = m.match(/path="([^"]+)"/)?.[1];
+                    if (path) filesModified.add(path.split('/').pop());
+                });
+            }
+
+            // Detect errors mentioned
+            const errorMatches = content.match(/❌|error|خطأ|فشل|failed/gi);
+            if (errorMatches && errorMatches.length > 0) {
+                const errorLine = content.split('\n').find(l => /❌|error|خطأ/i.test(l));
+                if (errorLine) errorsEncountered.push(errorLine.substring(0, 80));
+            }
+
+            // Detect decisions
+            const decisionMatches = content.match(/✅|تم |done|success|نجح/gi);
+            if (decisionMatches) {
+                const line = content.split('\n').find(l => /✅|تم |done/i.test(l));
+                if (line) decisionsMade.push(line.substring(0, 80));
+            }
+
+            // Short summary of response
+            const firstLine = content.split('\n')[0].substring(0, 100);
+            events.push(`AGENT: ${firstLine}`);
+        } else if (role === 'tool') {
+            // Just note the tool was called
+            events.push(`TOOL_RESULT: (output truncated)`);
+        }
+    }
+
+    // Build compressed summary
+    const parts = [];
+    parts.push(`Conversation summary (${messages.length} messages):`);
+
+    if (events.length > 0) {
+        // Keep only essential events, limit to 15
+        const keyEvents = events.slice(0, 15);
+        parts.push(`Key events:\n${keyEvents.map(e => `  - ${e}`).join('\n')}`);
+        if (events.length > 15) parts.push(`  ... +${events.length - 15} more interactions`);
+    }
+
+    if (toolsUsed.size > 0) {
+        parts.push(`Tools used: ${[...toolsUsed].join(', ')}`);
+    }
+
+    if (filesModified.size > 0) {
+        parts.push(`Files modified: ${[...filesModified].join(', ')}`);
+    }
+
+    if (errorsEncountered.length > 0) {
+        parts.push(`Errors encountered: ${errorsEncountered.slice(0, 3).join(' | ')}`);
+    }
+
+    return parts.join('\n');
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ Level 2: Semantic Deduplication
+// Removes redundant information from messages
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Remove duplicate/redundant content in messages
+ * @param {Array} messages - Messages array
+ * @returns {Array} Deduplicated messages
+ */
+export function applySemanticDedup(messages) {
+    return messages.map((msg, idx) => {
+        if (!msg.content || msg.role === 'system') return msg;
+
+        // ⚠️ NEVER touch the last 10 messages — preserve full quality
+        if (idx >= messages.length - 10) return msg;
+
+        let content = msg.content;
+
+        // 1. Only deduplicate repeated search result blocks (safe — truly redundant)
+        content = deduplicateToolOutputs(content);
+
+        // 2. Only remove excessive empty lines (safe — no content loss)
+        content = content.replace(/\n{4,}/g, '\n\n').trim();
+
+        // NOTE: We do NOT collapse code blocks — that would lose quality
+        return { ...msg, content };
+    });
+}
+
+/**
+ * If tool output appears multiple times, keep only the last one
+ */
+function deduplicateToolOutputs(content) {
+    // Find repeated search results blocks
+    const blocks = content.split(/═══.*═══/);
+    if (blocks.length <= 2) return content;
+
+    // Keep only the last result block
+    const uniqueBlocks = [];
+    const seenHeaders = new Set();
+
+    for (const block of blocks) {
+        const header = block.split('\n')[0]?.trim();
+        if (header && seenHeaders.has(header)) continue;
+        if (header) seenHeaders.add(header);
+        uniqueBlocks.push(block);
+    }
+
+    return uniqueBlocks.join('\n');
+}
+
+/**
+ * Collapse long code blocks to just signature + line count
+ */
+function collapseCodeBlocks(content) {
+    return content.replace(/```(\w*)\n([\s\S]*?)```/g, (match, lang, code) => {
+        if (code.length <= CONFIG.CODE_BLOCK_MAX_CHARS) return match;
+        
+        // Keep first 5 lines + last 2 lines
+        const lines = code.split('\n');
+        if (lines.length <= 10) return match;
+
+        const head = lines.slice(0, 5).join('\n');
+        const tail = lines.slice(-2).join('\n');
+        return '```' + lang + '\n' + head + `\n... (${lines.length - 7} lines omitted)\n` + tail + '\n```';
+    });
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ Level 3: TOON Encoding (Token-Oriented Object Notation)
+// Converts verbose context blocks into compact notation
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Convert ambient context to compact TOON format
+ * @param {Object} ambientContext - Raw context from VS Code extension
+ * @returns {string} Compact TOON string
+ */
+export function encodeAmbientContextTOON(ambientContext) {
+    if (!ambientContext) return '';
+
+    const parts = [];
+    if (ambientContext.cursorPosition) parts.push(`C:${ambientContext.cursorPosition}`);
+    if (ambientContext.language) parts.push(`L:${ambientContext.language}`);
+    if (ambientContext.selectedText) parts.push(`S:"${ambientContext.selectedText.substring(0, 200)}"`);
+    if (ambientContext.lineText) parts.push(`LN:"${ambientContext.lineText.trim().substring(0, 100)}"`);
+
+    if (parts.length === 0) return '';
+
+    return `<live_editor>{${parts.join(' ')}}</live_editor>`;
+}
+
+/**
+ * Convert diagnostics array to compact TOON
+ * @param {Array} diagnostics - [{file, line, message, severity}]
+ * @returns {string}
+ */
+export function encodeDiagnosticsTOON(diagnostics) {
+    if (!diagnostics || diagnostics.length === 0) return '';
+
+    const compact = diagnostics.slice(0, 5).map(d =>
+        `{F:"${d.file}" L:${d.line} S:${d.severity} M:"${d.message?.substring(0, 60)}"}`
+    ).join(' ');
+
+    return `<diagnostics>${compact}</diagnostics>`;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🗜️ Level 4: Budget Enforcer
+// Ensures total message size stays within budget
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Enforce total character budget on messages
+ * @param {Array} messages - Messages array
+ * @param {number} budget - Max characters (default from CONFIG)
+ * @returns {Array} Budget-enforced messages
+ */
+export function enforceBudget(messages, budget = CONFIG.TOTAL_BUDGET_CHARS) {
+    let totalChars = messages.reduce((sum, m) => sum + (m.content?.length || 0), 0);
+
+    if (totalChars <= budget) return messages;
+
+    log(`[Compressor] ⚠️ Over budget: ${totalChars} chars > ${budget}. Trimming...`);
+
+    // Strategy: truncate the longest non-system, non-recent messages first
+    const result = [...messages];
+
+    // Find the longest message that's not system and not the last 3
+    for (let pass = 0; pass < 5 && totalChars > budget; pass++) {
+        let maxIdx = -1;
+        let maxLen = 0;
+
+        for (let i = 1; i < result.length - 3; i++) {
+            const len = result[i].content?.length || 0;
+            if (len > maxLen && result[i].role !== 'system') {
+                maxLen = len;
+                maxIdx = i;
+            }
+        }
+
+        if (maxIdx === -1) break;
+
+        // Keep 70% of original (gentle trim, not aggressive)
+        const original = result[maxIdx].content;
+        const truncated = original.substring(0, Math.floor(original.length * 0.7)) + '\n...(trimmed for context limit)';
+        const saved = original.length - truncated.length;
+        result[maxIdx] = { ...result[maxIdx], content: truncated };
+        totalChars -= saved;
+
+        log(`[Compressor] 🗜️ Truncated message ${maxIdx} (saved ${saved} chars)`);
+    }
+
+    return result;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 🎯 MAIN: Full Compression Pipeline
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Apply full compression pipeline to messages before sending to LLM
+ * @param {Array} messages - Raw messages [{role, content}]
+ * @param {Object} opts - Options
+ * @param {Object} opts.ambientContext - Live IDE context
+ * @param {Array} opts.diagnostics - Current file diagnostics
+ * @param {number} opts.budgetChars - Override character budget
+ * @returns {Array} Compressed messages ready for LLM
+ */
+export function compressForLLM(messages, opts = {}) {
+    if (!messages || messages.length === 0) return messages;
+
+    // Filter out empty messages to prevent LLM validation/signature errors (especially in Gemini)
+    messages = messages.filter(m => 
+        (m.content && m.content.trim() !== '') || 
+        (m.tool_calls && m.tool_calls.length > 0) || 
+        m.role === 'system'
+    );
+
+    const startChars = messages.reduce((s, m) => s + (m.content?.length || 0), 0);
+
+    // Step 1: Sliding Window (biggest savings)
+    let compressed = applySlidingWindow(messages);
+
+    // Step 2: Semantic Dedup
+    compressed = applySemanticDedup(compressed);
+
+    // Step 3: Inject TOON-encoded ambient context into the last user message
+    if (opts.ambientContext) {
+        const toonContext = encodeAmbientContextTOON(opts.ambientContext);
+        if (toonContext) {
+            // Find last user message and append
+            for (let i = compressed.length - 1; i >= 0; i--) {
+                if (compressed[i].role === 'user') {
+                    compressed[i] = {
+                        ...compressed[i],
+                        content: compressed[i].content + '\n' + toonContext
+                    };
+                    break;
+                }
+            }
+        }
+    }
+
+    // Step 3b: Inject diagnostics if present
+    if (opts.diagnostics && opts.diagnostics.length > 0) {
+        const toonDiag = encodeDiagnosticsTOON(opts.diagnostics);
+        if (toonDiag) {
+            for (let i = compressed.length - 1; i >= 0; i--) {
+                if (compressed[i].role === 'user') {
+                    compressed[i] = {
+                        ...compressed[i],
+                        content: compressed[i].content + '\n' + toonDiag
+                    };
+                    break;
+                }
+            }
+        }
+    }
+
+    // Step 4: Budget enforcement
+    compressed = enforceBudget(compressed, opts.budgetChars || CONFIG.TOTAL_BUDGET_CHARS);
+
+    const endChars = compressed.reduce((s, m) => s + (m.content?.length || 0), 0);
+    const ratio = startChars > 0 ? (startChars / endChars).toFixed(1) : '1.0';
+
+    log(`[Compressor] ✅ Pipeline complete: ${startChars} → ${endChars} chars (${ratio}x compression, ${compressed.length} messages)`);
+
+    return compressed;
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 📏 Utilities
+// ═══════════════════════════════════════════════════════════════════
+
+/**
+ * Rough token estimation (1 token ≈ 4 chars for English, 2 chars for Arabic)
+ */
+function estimateTokens(text) {
+    if (!text) return 0;
+    // Rough: count chars / 3.5 (mix of EN and AR)
+    return Math.ceil(text.length / 3.5);
+}
+
+export default {
+    compressForLLM,
+    applySlidingWindow,
+    applySemanticDedup,
+    encodeAmbientContextTOON,
+    encodeDiagnosticsTOON,
+    enforceBudget,
+    CONFIG
+};

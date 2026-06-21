@@ -1,1 +1,362 @@
-const _0x33a121=_0x30ea;(function(_0x836a6c,_0x51475f){const _0x12f2cb=_0x30ea,_0x438c2a=_0x836a6c();while(!![]){try{const _0x3c12aa=parseInt(_0x12f2cb(0x235))/0x1+parseInt(_0x12f2cb(0x205))/0x2+parseInt(_0x12f2cb(0x217))/0x3+parseInt(_0x12f2cb(0x20b))/0x4+-parseInt(_0x12f2cb(0x1d8))/0x5*(-parseInt(_0x12f2cb(0x1fc))/0x6)+parseInt(_0x12f2cb(0x1df))/0x7+-parseInt(_0x12f2cb(0x213))/0x8;if(_0x3c12aa===_0x51475f)break;else _0x438c2a['push'](_0x438c2a['shift']());}catch(_0x392b03){_0x438c2a['push'](_0x438c2a['shift']());}}}(_0x1015,0x6f488));const _0x360a1f=_0x5ec0;function _0x30ea(_0xdbdc48,_0x17ca97){_0xdbdc48=_0xdbdc48-0x1cf;const _0x1015f4=_0x1015();let _0x30ea8f=_0x1015f4[_0xdbdc48];if(_0x30ea['Gixica']===undefined){var _0x363dbf=function(_0x1ecc33){const _0x4959b2='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x366e2a='',_0x3c1b89='';for(let _0xf233ed=0x0,_0x3749d0,_0x440890,_0x1608b6=0x0;_0x440890=_0x1ecc33['charAt'](_0x1608b6++);~_0x440890&&(_0x3749d0=_0xf233ed%0x4?_0x3749d0*0x40+_0x440890:_0x440890,_0xf233ed++%0x4)?_0x366e2a+=String['fromCharCode'](0xff&_0x3749d0>>(-0x2*_0xf233ed&0x6)):0x0){_0x440890=_0x4959b2['indexOf'](_0x440890);}for(let _0x48ac0d=0x0,_0x4a195a=_0x366e2a['length'];_0x48ac0d<_0x4a195a;_0x48ac0d++){_0x3c1b89+='%'+('00'+_0x366e2a['charCodeAt'](_0x48ac0d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3c1b89);};_0x30ea['bOuIga']=_0x363dbf,_0x30ea['ajOhgm']={},_0x30ea['Gixica']=!![];}const _0x6a8c75=_0x1015f4[0x0],_0x322e70=_0xdbdc48+_0x6a8c75,_0x54ab56=_0x30ea['ajOhgm'][_0x322e70];return!_0x54ab56?(_0x30ea8f=_0x30ea['bOuIga'](_0x30ea8f),_0x30ea['ajOhgm'][_0x322e70]=_0x30ea8f):_0x30ea8f=_0x54ab56,_0x30ea8f;}(function(_0x3c1b89,_0xf233ed){const _0x4e9228=_0x30ea,_0x3749d0=_0x5ec0,_0x440890=_0x3c1b89();while(!![]){try{const _0x1608b6=-parseInt(_0x3749d0(0x129))/0x1+-parseInt(_0x3749d0(0x116))/0x2+-parseInt(_0x3749d0(0x154))/0x3+parseInt(_0x3749d0(0x121))/0x4+parseInt(_0x3749d0(0x152))/0x5+parseInt(_0x3749d0(0x140))/0x6*(parseInt(_0x3749d0(0x14c))/0x7)+-parseInt(_0x3749d0(0x12b))/0x8;if(_0x1608b6===_0xf233ed)break;else _0x440890[_0x4e9228(0x1e4)](_0x440890['shift']());}catch(_0x48ac0d){_0x440890[_0x4e9228(0x1e4)](_0x440890[_0x4e9228(0x1db)]());}}}(_0x27d2,0xe4d96));import _0x366e2a from'crypto';function _0x1015(){const _0x390ccb=['nZm5nJG1D29LA1PW','ywDLBNrjza','q005u0jNAKH5mG','rfb2DuqXDeC','EJj2mhuZCKHeAa','Aw5PDezPBgu','BuPLm21kDtrTtq','AwDQnwLH','ENHQwKf3ovvZDW','w1zLCNnPB25dBW','q012veiZEKX6yq','v0Pksvj2','B3iG','ENHQwKf3ovvPyq','ovn6yq','qK5YwuiYwerPBW','DLveyq','q05UueiYna','zLPbyq','DZf6tenoBLbcmG','ueX6yq','AgfZ','qLLImNP4ALPbDW','BgvUz3rO','CKX2rW','qxrwzxjZAw9U','BNrYB2XDipcFK50Gsq','yNL0zuXLBMD0Aa','BxrLng9KDtnTza','zM9YrwfJAa','Bg9N','ywjJzgvMz2HPAG','wvOWmtiZndu2nW','BwfW','ndC1mfH4u3HstG','rgC5DerOALbctq','Eti5mujoCq','C2HPzNq','q01MvxPNovrXtG','Dg9tDhjPBMC','rgD2vurH','mZKYmZa2nKrNz25UqG','CxHYD3P4ALPbDW','odKRlZ0','BM93','A3brswjZ','ChvZAa','DMvYC2LVBG','seHdvW','BMrdwg5ADM95mW','BNrYB2XDiokDJcbw','CNbXDtf5ruXl','rhHYtwX0rW','ENDyterNDKTPzW','DMfSDwvZ','DgLTzxn0yw1W','DLv6yq','y2HHCKnVzgvbDa','DMnfAhK','DNHIs3L4CKXPzW','ENHQwKf3ovu','EJj2mheZDLLdtq','EMD2mhP3BJb6DW','q2H2wKfH','ovLfCq','t1bruLnuvvzxwa','y3vYCMvUDenVBG','qJnQnq','qZj2ma','AwH6tenoBLbcmG','mJm0nLjMDNbLBa','EMD2u3P4CKW','EMDmtNP4BJa','C2v0','nwL6s2PS','ENHiv0iZAJbZzW','qZn2sumZCLLbDW','ExH6thPJyq','uM9SBgjHy2SGDa','mtm2mti3nfDqq0v0sW','DgvUDa','sfbdvW','y0zmnwHwvwK4rW','qZjmnNPX','re12wumYtfzctG','nJa5mdy0AxLXA0rp','AwC1vKrJyK1cmW','BxrHwM90DtjcDq','BJb2rW','qNDMvW','igzVCIa','qK5YwuiYwerPCa','A2XTBM9WCxjZDa','mJi4mdu2mZjHBMnXEuG','C1vvq0T5','EMD2u3P4CKXZzW','BLzcrW','mJqWnJeZmMDYrLLfCq','Etn2wunnDLvezq','tdb6Cq','zKPbvW','DMvYC2LVBNm','ExDetejoCMP6yq','rfr3zNPU','ntb6Cq','qxHUDunnzKPbmG','y2HHCKf0','z2v0qMXHBwu','EK1mu3P2yKHezW','zMLUzeLUzgv4','x2DLBMvYyxrLvG','BvPPww5kAtfUta','ENHQwuiZAq','EJj2mheYovvezW','z2v0','sw5PDgLHBcb2zq','Dg9gAxHLza','EtnQthL4CKXZzW','EJj2mhrNzJb6Ea','ruzhseLks0XntG','A0niC2j0','qMD2vxOZCK8','BLbcvW','BNrYB2XDipcFL5hVUi8Gra','re12wumYtfzcrW','qZjMmNP2EKXdtG','BLPXwg9Kr1HbDq'];_0x1015=function(){return _0x390ccb;};return _0x1015();}function _0x27d2(){const _0x38a443=_0x30ea,_0x4a195a=[_0x38a443(0x1e0)+'9U',_0x38a443(0x22f),_0x38a443(0x1fb)+'4G','B2XSzwqGyM'+_0x38a443(0x21a),_0x38a443(0x232),_0x38a443(0x242),_0x38a443(0x1f9),_0x38a443(0x1e7)+_0x38a443(0x1f0),'y29UDgvUDe'+_0x38a443(0x1e6),_0x38a443(0x1d2)+_0x38a443(0x1e9),_0x38a443(0x1eb)+_0x38a443(0x207),_0x38a443(0x227)+_0x38a443(0x245),_0x38a443(0x233)+_0x38a443(0x230),_0x38a443(0x215)+'LZDa','x2DLBMvYyx'+_0x38a443(0x24d),_0x38a443(0x24b)+'9Uia',_0x38a443(0x20a)+'m',_0x38a443(0x203),_0x38a443(0x202)+'5N',_0x38a443(0x1dc)+_0x38a443(0x219),'Bg9N',_0x38a443(0x1fd),'BNrYB2XDio'+'kpRE+4JYbo','BYbJAgfUz2'+'vZia',_0x38a443(0x23d)+'q',_0x38a443(0x1da),_0x38a443(0x209),'x2HHC2HdB2'+_0x38a443(0x21e),_0x38a443(0x1fe),'BML0AwfSAx'+_0x38a443(0x249),'nZjruuz4t3'+'a',_0x38a443(0x20c)+_0x38a443(0x1ee),_0x38a443(0x21c),_0x38a443(0x218)+_0x38a443(0x216),_0x38a443(0x201)+'LZDa',_0x38a443(0x248)+'5dBW',_0x38a443(0x1f5),_0x38a443(0x246),_0x38a443(0x226),'C3LZDgvT',_0x38a443(0x237)+'S',_0x38a443(0x23f),_0x38a443(0x234)+_0x38a443(0x200),_0x38a443(0x1d9)+'C','C2HHmJu2',_0x38a443(0x1f4)+'qGzG','zNvSBenVBN'+'rLBG',_0x38a443(0x1f2),'ntG0mdmZmh'+'vMvwHOrG',_0x38a443(0x222)+'G',_0x38a443(0x23b)+_0x38a443(0x238),_0x38a443(0x20f),'BwvZC2fNzq','DgLTzxn0yw'+'1W','q29UDgvUDa','Agv4',_0x38a443(0x1f1)+'zPBa',_0x38a443(0x239)+'m',_0x38a443(0x22b)+_0x38a443(0x247),_0x38a443(0x1ea),_0x38a443(0x1de),_0x38a443(0x211)+_0x38a443(0x208)+'uG','Dg9YEsbMB3'+'iG','icH2','zw1VDMvKig'+_0x38a443(0x243),'zM9YrwfJAa',_0x38a443(0x244)+_0x38a443(0x22e),_0x38a443(0x20d)+_0x38a443(0x21d),'DxbKyxrL','z2v0',_0x38a443(0x244)+_0x38a443(0x1e3),_0x38a443(0x21f)+'vK',_0x38a443(0x1fa),'z2v0sgLZDg'+_0x38a443(0x1f6),'ywrKzwq',_0x38a443(0x1f3)+_0x38a443(0x245),_0x38a443(0x22c)+_0x38a443(0x20e),_0x38a443(0x23c),_0x38a443(0x225)+'DpEvDpAG'];return _0x27d2=function(){return _0x4a195a;},_0x27d2();}import{diffLines,applyPatch,createPatch}from'diff';const MAX_VERSIONS_PER_FILE=0x32;function _0x5ec0(_0x23da20,_0x2e3d02){const _0x3c3021=_0x30ea;_0x23da20=_0x23da20-0x10e;const _0x8b974=_0x27d2();let _0x26655c=_0x8b974[_0x23da20];if(_0x5ec0['sUUCKy']===undefined){var _0x312a10=function(_0x5e29a3){const _0x3bbc25=_0x30ea,_0x56f723=_0x3bbc25(0x1d5)+_0x3bbc25(0x212)+'uvwxyzABCD'+_0x3bbc25(0x22d)+_0x3bbc25(0x1f7)+_0x3bbc25(0x1d6)+_0x3bbc25(0x1e1);let _0x42b1fc='',_0x48203d='';for(let _0x5a1ba9=0x0,_0x589a01,_0x4034e8,_0x39f586=0x0;_0x4034e8=_0x5e29a3[_0x3bbc25(0x220)](_0x39f586++);~_0x4034e8&&(_0x589a01=_0x5a1ba9%0x4?_0x589a01*0x40+_0x4034e8:_0x4034e8,_0x5a1ba9++%0x4)?_0x42b1fc+=String['fromCharCo'+'de'](0xff&_0x589a01>>(-0x2*_0x5a1ba9&0x6)):0x0){_0x4034e8=_0x56f723['indexOf'](_0x4034e8);}for(let _0x478277=0x0,_0xf4a136=_0x42b1fc[_0x3bbc25(0x24c)];_0x478277<_0xf4a136;_0x478277++){_0x48203d+='%'+('00'+_0x42b1fc[_0x3bbc25(0x1ef)](_0x478277)[_0x3bbc25(0x1dd)](0x10))['slice'](-0x2);}return decodeURIComponent(_0x48203d);};_0x5ec0['AAmnXm']=_0x312a10,_0x5ec0[_0x3c3021(0x240)]={},_0x5ec0[_0x3c3021(0x214)]=!![];}const _0x2846ff=_0x8b974[0x0],_0x5336e5=_0x23da20+_0x2846ff,_0x5cd9b2=_0x5ec0[_0x3c3021(0x240)][_0x5336e5];return!_0x5cd9b2?(_0x26655c=_0x5ec0['AAmnXm'](_0x26655c),_0x5ec0[_0x3c3021(0x240)][_0x5336e5]=_0x26655c):_0x26655c=_0x5cd9b2,_0x26655c;}class FileVersion{constructor(_0x595e77,_0x17269c,_0x13ab11,_0x41b03f=''){const _0x303097=_0x30ea,_0xf3df39=_0x5ec0;this['id']=this[_0x303097(0x224)+_0xf3df39(0x13a)](),this[_0xf3df39(0x153)]=_0x595e77,this[_0x303097(0x236)]=_0x13ab11,this[_0xf3df39(0x156)]=_0x41b03f,this[_0xf3df39(0x157)]=Date[_0x303097(0x1e2)](),this[_0xf3df39(0x12a)+'h']=this[_0xf3df39(0x13d)+'nt'](_0x17269c),this[_0xf3df39(0x13c)]=Buffer[_0x303097(0x1d1)](_0x17269c,_0xf3df39(0x10e));}[_0x360a1f(0x130)+_0x360a1f(0x13a)](){const _0x35a043=_0x360a1f;return _0x366e2a[_0x35a043(0x135)+'s'](0x10)[_0x35a043(0x14d)](_0x35a043(0x159));}[_0x360a1f(0x13d)+'nt'](_0xa5a26d){const _0x36e3a0=_0x360a1f;return _0x366e2a[_0x36e3a0(0x15c)](_0x36e3a0(0x14e))[_0x36e3a0(0x117)](_0xa5a26d)[_0x36e3a0(0x13e)](_0x36e3a0(0x159));}}export class VersionControl{constructor(){const _0x38e0b5=_0x30ea,_0x2b37d7=_0x360a1f;this['versions']=new Map(),this[_0x38e0b5(0x1f8)+_0x2b37d7(0x10f)]=new Map();}[_0x33a121(0x23a)](_0x566ce0,_0x4c5ba9,_0x134df5=_0x360a1f(0x149)){const _0x4f8e36=_0x33a121,_0x529019=_0x360a1f,_0x33f6ef=new FileVersion(_0x566ce0,_0x4c5ba9,_0x134df5,_0x4f8e36(0x229)+_0x529019(0x147));return this[_0x529019(0x132)][_0x529019(0x11b)](_0x566ce0,[{'version':_0x33f6ef,'diff':null,'fullContent':_0x4c5ba9}]),this[_0x529019(0x143)+_0x529019(0x10f)][_0x4f8e36(0x1ff)](_0x566ce0,_0x4c5ba9),console[_0x529019(0x136)](_0x529019(0x145)+_0x4f8e36(0x1d0)+_0x529019(0x13f)+'\x20'+_0x566ce0+_0x529019(0x112)+_0x33f6ef['id'][_0x529019(0x134)](0x0,0x8)+')'),_0x33f6ef;}[_0x360a1f(0x12e)+'n'](_0x591a98,_0x449fe5,_0x445c4b,_0x773046=_0x360a1f(0x15a)+'e'){const _0x384775=_0x33a121,_0x2b8019=_0x360a1f,_0x291931=this[_0x2b8019(0x143)+'tent'][_0x2b8019(0x118)](_0x591a98);if(!_0x291931)return this['initFile'](_0x591a98,_0x449fe5,_0x445c4b);const _0x1174ef=_0x366e2a[_0x2b8019(0x15c)](_0x2b8019(0x14e))[_0x2b8019(0x117)](_0x449fe5)[_0x2b8019(0x13e)](_0x2b8019(0x159)),_0x599a75=this[_0x2b8019(0x132)][_0x2b8019(0x118)](_0x591a98),_0x572b3b=_0x599a75[_0x599a75[_0x2b8019(0x123)]-0x1];if(_0x572b3b[_0x2b8019(0x126)][_0x2b8019(0x12a)+'h']===_0x1174ef)return console[_0x2b8019(0x136)](_0x2b8019(0x145)+_0x2b8019(0x138)+_0x2b8019(0x139)+_0x2b8019(0x14f)+_0x384775(0x241)+_0x591a98),_0x572b3b[_0x2b8019(0x126)];const _0x571b41=new FileVersion(_0x591a98,_0x449fe5,_0x445c4b,_0x773046),_0x54a404=createPatch(_0x591a98,_0x291931,_0x449fe5,'','');_0x599a75[_0x2b8019(0x146)]({'version':_0x571b41,'diff':_0x54a404,'fullContent':null});if(_0x599a75[_0x2b8019(0x123)]>MAX_VERSIONS_PER_FILE){const _0x5ed679=_0x599a75[_0x384775(0x1db)]();console[_0x2b8019(0x136)](_0x2b8019(0x145)+_0x2b8019(0x110)+_0x2b8019(0x113)+_0x2b8019(0x124)+_0x5ed679[_0x2b8019(0x126)]['id'][_0x2b8019(0x134)](0x0,0x8));}return this[_0x2b8019(0x143)+_0x2b8019(0x10f)][_0x2b8019(0x11b)](_0x591a98,_0x449fe5),console[_0x384775(0x1d4)](_0x384775(0x23e)+_0x2b8019(0x115)+_0x2b8019(0x133)+_0x591a98+'\x20v'+_0x571b41['id'][_0x2b8019(0x134)](0x0,0x8)+_0x2b8019(0x120)+_0x445c4b),_0x571b41;}[_0x360a1f(0x11c)](_0xe96a55){const _0x23c276=_0x33a121,_0x2c001f=_0x360a1f,_0x1cf861=this[_0x2c001f(0x132)][_0x2c001f(0x118)](_0xe96a55);if(!_0x1cf861)return[];return _0x1cf861[_0x2c001f(0x155)](_0x479b6b=>_0x479b6b[_0x23c276(0x1e5)]);}[_0x360a1f(0x12d)+'AtVersion'](_0xf362d9,_0x25feff){const _0x403bf8=_0x33a121,_0x251583=_0x360a1f,_0x2f4854=this[_0x251583(0x132)][_0x251583(0x118)](_0xf362d9);if(!_0x2f4854)return null;const _0x53fde8=_0x2f4854[_0x403bf8(0x223)](_0x2150b1=>_0x2150b1[_0x251583(0x126)]['id']===_0x25feff);if(_0x53fde8===-0x1)return null;let _0x266c43=_0x2f4854[0x0][_0x251583(0x150)+'t'];for(let _0x5d5cb3=0x1;_0x5d5cb3<=_0x53fde8;_0x5d5cb3++){const {diff:_0xef4a8f}=_0x2f4854[_0x5d5cb3];_0xef4a8f&&(_0x266c43=applyPatch(_0x266c43,_0xef4a8f));}return _0x266c43;}[_0x360a1f(0x14a)](_0x3d36b7,_0x2b5690,_0x2d00e6){const _0x353893=_0x33a121,_0x796bdb=_0x360a1f,_0xa1262f=this['getContent'+_0x796bdb(0x122)](_0x3d36b7,_0x2b5690);if(!_0xa1262f)return console[_0x796bdb(0x148)](_0x796bdb(0x145)+_0x353893(0x1e8)+_0x796bdb(0x127)+_0x2b5690+(_0x796bdb(0x141)+_0x353893(0x210))+_0x3d36b7),null;const _0x48b45b=this[_0x796bdb(0x12e)+'n'](_0x3d36b7,_0xa1262f,_0x2d00e6,_0x353893(0x204)+_0x796bdb(0x131)+_0x2b5690[_0x796bdb(0x134)](0x0,0x8));return console[_0x796bdb(0x136)](_0x796bdb(0x145)+_0x796bdb(0x119)+_0x796bdb(0x125)+'\x20'+_0x3d36b7+'\x20to\x20'+_0x2b5690[_0x796bdb(0x134)](0x0,0x8)),_0x48b45b;}['diff'](_0x50e38f,_0x5f442c,_0x2263c0){const _0x24f9c9=_0x33a121,_0x56a64e=_0x360a1f,_0x56a0d9=this[_0x56a64e(0x12d)+_0x56a64e(0x122)](_0x50e38f,_0x5f442c),_0x2db4c7=this[_0x56a64e(0x12d)+_0x24f9c9(0x1cf)](_0x50e38f,_0x2263c0);if(!_0x56a0d9||!_0x2db4c7)return null;const _0x4b2187=diffLines(_0x56a0d9,_0x2db4c7);let _0x529463=0x0,_0x2fe9f8=0x0;return _0x4b2187[_0x24f9c9(0x1d3)](_0x3e4bc0=>{const _0x2003e2=_0x56a64e;if(_0x3e4bc0[_0x2003e2(0x11d)])_0x529463+=_0x3e4bc0[_0x2003e2(0x13b)]||0x0;if(_0x3e4bc0[_0x2003e2(0x14b)])_0x2fe9f8+=_0x3e4bc0[_0x2003e2(0x13b)]||0x0;}),{'versionA':_0x5f442c,'versionB':_0x2263c0,'diff':_0x4b2187,'additions':_0x529463,'deletions':_0x2fe9f8,'patch':createPatch(_0x50e38f,_0x56a0d9,_0x2db4c7,'','')};}[_0x360a1f(0x11e)+_0x360a1f(0x158)](_0x4617f5){const _0x312ca1=_0x33a121,_0x4b878a=_0x360a1f;return this[_0x312ca1(0x1f8)+_0x4b878a(0x10f)][_0x4b878a(0x118)](_0x4617f5)||null;}[_0x360a1f(0x11f)+_0x360a1f(0x151)](_0xc0a739){const _0x151fb4=_0x33a121,_0x85d21=_0x360a1f,_0x30c0bf=this[_0x151fb4(0x21b)][_0x151fb4(0x228)](_0xc0a739);if(!_0x30c0bf||_0x30c0bf[_0x85d21(0x123)]===0x0)return null;return _0x30c0bf[_0x30c0bf[_0x85d21(0x123)]-0x1][_0x151fb4(0x1e5)];}[_0x360a1f(0x11a)](_0x22c523){const _0x394140=_0x33a121,_0xa3dd63=_0x360a1f;return this[_0xa3dd63(0x132)][_0x394140(0x24a)](_0x22c523);}[_0x360a1f(0x12f)+_0x360a1f(0x128)](_0x27be78){const _0x1f5841=_0x33a121,_0x42b9fc=_0x360a1f,_0x2a36b4=this[_0x42b9fc(0x132)][_0x42b9fc(0x137)](_0x27be78)&&this[_0x42b9fc(0x143)+_0x42b9fc(0x10f)][_0x42b9fc(0x137)](_0x27be78);return _0x2a36b4&&console[_0x42b9fc(0x136)](_0x42b9fc(0x145)+_0x1f5841(0x231)+_0x42b9fc(0x12c)+_0x42b9fc(0x111)+_0x27be78),_0x2a36b4;}[_0x360a1f(0x15b)](){const _0x3fd48b=_0x33a121,_0x3f6a24=_0x360a1f;let _0x365d9a=0x0,_0x40427f=0x0;for(const _0x460517 of this[_0x3f6a24(0x132)][_0x3fd48b(0x1ec)]()){_0x365d9a+=_0x460517[_0x3f6a24(0x123)],_0x460517[_0x3f6a24(0x114)](_0x53cc80=>{const _0x5aab3c=_0x3f6a24;_0x40427f+=_0x53cc80[_0x5aab3c(0x126)][_0x5aab3c(0x13c)];});}return{'trackedFiles':this[_0x3f6a24(0x132)][_0x3f6a24(0x13c)],'totalVersions':_0x365d9a,'totalSize':_0x40427f,'averageVersionsPerFile':this[_0x3f6a24(0x132)][_0x3f6a24(0x13c)]>0x0?(_0x365d9a/this[_0x3f6a24(0x132)][_0x3f6a24(0x13c)])[_0x3fd48b(0x22a)](0x2):0x0};}async[_0x33a121(0x221)](_0x2696c2){const _0x444d08=_0x33a121,_0x3d3bdf=_0x360a1f,_0x314298=this[_0x3d3bdf(0x11e)+_0x3d3bdf(0x158)](_0x2696c2);if(!_0x314298)return[];const _0x545d5c=_0x314298['split']('\x0a'),_0x2a489d=this[_0x3d3bdf(0x132)][_0x3d3bdf(0x118)](_0x2696c2);if(!_0x2a489d)return[];const _0x1240d3=_0x545d5c[_0x444d08(0x1d7)]((_0x5b4aaf,_0x153e1a)=>({'lineNumber':_0x153e1a+0x1,'content':_0x5b4aaf,'agentId':_0x2a489d[_0x2a489d[_0x3d3bdf(0x123)]-0x1][_0x444d08(0x1e5)][_0x3d3bdf(0x142)],'timestamp':_0x2a489d[_0x2a489d[_0x444d08(0x24c)]-0x1][_0x3d3bdf(0x126)][_0x3d3bdf(0x157)]}));return _0x1240d3;}[_0x360a1f(0x144)+_0x360a1f(0x128)](_0x103654){const _0x3a8f32=_0x33a121,_0x4737b7=_0x360a1f,_0x1da7da=this[_0x4737b7(0x132)][_0x4737b7(0x118)](_0x103654);if(!_0x1da7da)return null;return{'filePath':_0x103654,'versions':_0x1da7da[_0x4737b7(0x155)](_0x1c17e9=>({'id':_0x1c17e9['version']['id'],'agentId':_0x1c17e9[_0x4737b7(0x126)][_0x3a8f32(0x236)],'message':_0x1c17e9['version'][_0x4737b7(0x156)],'timestamp':_0x1c17e9[_0x4737b7(0x126)][_0x3a8f32(0x1ed)],'contentHash':_0x1c17e9[_0x4737b7(0x126)][_0x4737b7(0x12a)+'h'],'size':_0x1c17e9[_0x4737b7(0x126)][_0x4737b7(0x13c)]})),'currentContent':this[_0x4737b7(0x143)+_0x3a8f32(0x206)][_0x4737b7(0x118)](_0x103654)};}}export default new VersionControl();
+// server/core/VersionControl.js
+// ═══════════════════════════════════════════════════════════════════
+// 📜 VERSION CONTROL - نظام التحكم في الإصدارات (Git-like)
+// ═══════════════════════════════════════════════════════════════════
+// يتتبع تاريخ التعديلات على الملفات
+// يستخدم diffs بدلاً من النسخ الكاملة (توفير المساحة)
+// يدعم rollback والمقارنة بين الإصدارات
+// ═══════════════════════════════════════════════════════════════════
+
+import crypto from 'crypto';
+import { diffLines, applyPatch, createPatch } from 'diff';
+
+const MAX_VERSIONS_PER_FILE = 50; // Keep last 50 versions
+
+/**
+ * File Version
+ */
+class FileVersion {
+    constructor(filePath, content, agentId, message = '') {
+        this.id = this._generateVersionId();
+        this.filePath = filePath;
+        this.agentId = agentId;
+        this.message = message;
+        this.timestamp = Date.now();
+        this.contentHash = this._hashContent(content);
+        this.size = Buffer.byteLength(content, 'utf-8');
+    }
+
+    _generateVersionId() {
+        return crypto.randomBytes(16).toString('hex');
+    }
+
+    _hashContent(content) {
+        return crypto.createHash('sha256').update(content).digest('hex');
+    }
+}
+
+/**
+ * Version Control System
+ * Tracks file changes using diffs (like Git)
+ */
+export class VersionControl {
+    constructor() {
+        // Map: filePath -> Array<{version: FileVersion, diff: string, fullContent?: string}>
+        this.versions = new Map();
+
+        // Map: filePath -> currentContent (for quick access)
+        this.currentContent = new Map();
+    }
+
+    /**
+     * Initialize version tracking for a file
+     * @param {string} filePath - Path to the file
+     * @param {string} content - Initial content
+     * @param {string} agentId - ID of the agent
+     * @returns {FileVersion} Initial version
+     */
+    initFile(filePath, content, agentId = 'system') {
+        const version = new FileVersion(filePath, content, agentId, 'Initial version');
+
+        this.versions.set(filePath, [{
+            version,
+            diff: null, // First version has no diff
+            fullContent: content // Store full content for first version
+        }]);
+
+        this.currentContent.set(filePath, content);
+
+        console.log(`[VersionControl] 📝 Initialized ${filePath} (v${version.id.substring(0, 8)})`);
+
+        return version;
+    }
+
+    /**
+     * Save a new version of a file
+     * @param {string} filePath - Path to the file
+     * @param {string} newContent - New content
+     * @param {string} agentId - ID of the agent making the change
+     * @param {string} message - Commit message
+     * @returns {FileVersion} New version
+     */
+    saveVersion(filePath, newContent, agentId, message = 'Update file') {
+        const oldContent = this.currentContent.get(filePath);
+
+        if (!oldContent) {
+            // File not tracked yet, initialize it
+            return this.initFile(filePath, newContent, agentId);
+        }
+
+        // Check if content actually changed
+        const newHash = crypto.createHash('sha256').update(newContent).digest('hex');
+        const versions = this.versions.get(filePath);
+        const lastVersion = versions[versions.length - 1];
+
+        if (lastVersion.version.contentHash === newHash) {
+            console.log(`[VersionControl] ⏭️ No changes detected for ${filePath}`);
+            return lastVersion.version;
+        }
+
+        // Create new version
+        const version = new FileVersion(filePath, newContent, agentId, message);
+
+        // Generate diff from old to new
+        const diff = createPatch(filePath, oldContent, newContent, '', '');
+
+        // Add to version history
+        versions.push({
+            version,
+            diff,
+            fullContent: null // Don't store full content, use diff
+        });
+
+        // Limit version history
+        if (versions.length > MAX_VERSIONS_PER_FILE) {
+            const removed = versions.shift();
+            console.log(`[VersionControl] 🗑️ Removed old version ${removed.version.id.substring(0, 8)}`);
+        }
+
+        // Update current content
+        this.currentContent.set(filePath, newContent);
+
+        console.log(`[VersionControl] ✅ Saved ${filePath} v${version.id.substring(0, 8)} by ${agentId}`);
+
+        return version;
+    }
+
+    /**
+     * Get version history for a file
+     * @param {string} filePath - Path to the file
+     * @returns {Array<FileVersion>} Version history
+     */
+    getHistory(filePath) {
+        const versions = this.versions.get(filePath);
+        if (!versions) {
+            return [];
+        }
+
+        return versions.map(v => v.version);
+    }
+
+    /**
+     * Get content at a specific version
+     * @param {string} filePath - Path to the file
+     * @param {string} versionId - Version ID
+     * @returns {string|null} Content at that version
+     */
+    getContentAtVersion(filePath, versionId) {
+        const versions = this.versions.get(filePath);
+        if (!versions) {
+            return null;
+        }
+
+        // Find the target version index
+        const targetIndex = versions.findIndex(v => v.version.id === versionId);
+        if (targetIndex === -1) {
+            return null;
+        }
+
+        // Start from the first version (which has full content)
+        let content = versions[0].fullContent;
+
+        // Apply diffs sequentially up to target version
+        for (let i = 1; i <= targetIndex; i++) {
+            const { diff } = versions[i];
+            if (diff) {
+                content = applyPatch(content, diff);
+            }
+        }
+
+        return content;
+    }
+
+    /**
+     * Rollback to a previous version
+     * @param {string} filePath - Path to the file
+     * @param {string} versionId - Version ID to rollback to
+     * @param {string} agentId - ID of the agent performing rollback
+     * @returns {FileVersion|null} New version after rollback
+     */
+    rollback(filePath, versionId, agentId) {
+        const content = this.getContentAtVersion(filePath, versionId);
+        if (!content) {
+            console.error(`[VersionControl] ❌ Version ${versionId} not found for ${filePath}`);
+            return null;
+        }
+
+        const version = this.saveVersion(
+            filePath,
+            content,
+            agentId,
+            `Rollback to version ${versionId.substring(0, 8)}`
+        );
+
+        console.log(`[VersionControl] ⏪ Rolled back ${filePath} to ${versionId.substring(0, 8)}`);
+
+        return version;
+    }
+
+    /**
+     * Compare two versions
+     * @param {string} filePath - Path to the file
+     * @param {string} versionIdA - First version ID
+     * @param {string} versionIdB - Second version ID
+     * @returns {Object|null} Diff information
+     */
+    diff(filePath, versionIdA, versionIdB) {
+        const contentA = this.getContentAtVersion(filePath, versionIdA);
+        const contentB = this.getContentAtVersion(filePath, versionIdB);
+
+        if (!contentA || !contentB) {
+            return null;
+        }
+
+        const diff = diffLines(contentA, contentB);
+
+        let additions = 0;
+        let deletions = 0;
+
+        diff.forEach(part => {
+            if (part.added) additions += part.count || 0;
+            if (part.removed) deletions += part.count || 0;
+        });
+
+        return {
+            versionA: versionIdA,
+            versionB: versionIdB,
+            diff,
+            additions,
+            deletions,
+            patch: createPatch(filePath, contentA, contentB, '', '')
+        };
+    }
+
+    /**
+     * Get current content of a file
+     * @param {string} filePath - Path to the file
+     * @returns {string|null} Current content
+     */
+    getCurrentContent(filePath) {
+        return this.currentContent.get(filePath) || null;
+    }
+
+    /**
+     * Get latest version info
+     * @param {string} filePath - Path to the file
+     * @returns {FileVersion|null} Latest version
+     */
+    getLatestVersion(filePath) {
+        const versions = this.versions.get(filePath);
+        if (!versions || versions.length === 0) {
+            return null;
+        }
+
+        return versions[versions.length - 1].version;
+    }
+
+    /**
+     * Check if a file is tracked
+     * @param {string} filePath - Path to the file
+     * @returns {boolean} True if file is tracked
+     */
+    isTracked(filePath) {
+        return this.versions.has(filePath);
+    }
+
+    /**
+     * Delete version history for a file
+     * @param {string} filePath - Path to the file
+     * @returns {boolean} True if deleted
+     */
+    deleteHistory(filePath) {
+        const deleted = this.versions.delete(filePath) && this.currentContent.delete(filePath);
+
+        if (deleted) {
+            console.log(`[VersionControl] 🗑️ Deleted history for ${filePath}`);
+        }
+
+        return deleted;
+    }
+
+    /**
+     * Get statistics about version control
+     * @returns {Object} Statistics
+     */
+    getStats() {
+        let totalVersions = 0;
+        let totalSize = 0;
+
+        for (const versions of this.versions.values()) {
+            totalVersions += versions.length;
+            versions.forEach(v => {
+                totalSize += v.version.size;
+            });
+        }
+
+        return {
+            trackedFiles: this.versions.size,
+            totalVersions,
+            totalSize,
+            averageVersionsPerFile: this.versions.size > 0
+                ? (totalVersions / this.versions.size).toFixed(2)
+                : 0
+        };
+    }
+
+    /**
+     * Get blame information (who changed what)
+     * @param {string} filePath - Path to the file
+     * @returns {Array<Object>} Blame information per line
+     */
+    async getBlame(filePath) {
+        const currentContent = this.getCurrentContent(filePath);
+        if (!currentContent) {
+            return [];
+        }
+
+        const lines = currentContent.split('\n');
+        const versions = this.versions.get(filePath);
+        if (!versions) {
+            return [];
+        }
+
+        // Simple blame: assign each line to the last agent who modified it
+        // (Full Git-like blame would require tracking line-by-line history)
+        const blame = lines.map((line, index) => ({
+            lineNumber: index + 1,
+            content: line,
+            agentId: versions[versions.length - 1].version.agentId,
+            timestamp: versions[versions.length - 1].version.timestamp
+        }));
+
+        return blame;
+    }
+
+    /**
+     * Export version history to JSON
+     * @param {string} filePath - Path to the file
+     * @returns {Object|null} Exported history
+     */
+    exportHistory(filePath) {
+        const versions = this.versions.get(filePath);
+        if (!versions) {
+            return null;
+        }
+
+        return {
+            filePath,
+            versions: versions.map(v => ({
+                id: v.version.id,
+                agentId: v.version.agentId,
+                message: v.version.message,
+                timestamp: v.version.timestamp,
+                contentHash: v.version.contentHash,
+                size: v.version.size
+            })),
+            currentContent: this.currentContent.get(filePath)
+        };
+    }
+}
+
+// Export singleton instance
+export default new VersionControl();
