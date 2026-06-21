@@ -212,18 +212,16 @@ const regex = /__(ACTIVITY|TERMINAL_REQUEST|TERMINAL_RUNNING|TERMINAL_RESULT|TER
                             }
 
                             const textParts = parts.filter(p => p.type === 'text' && p.content.trim().length > 0);
-                            const diagnosticParts = parts.filter(p => isDiagnostic(p));
-                            const mutationParts = parts.filter(p => p.type === 'activity' && !isDiagnostic(p));
-                            const terminalParts = parts.filter(p => p.type === 'terminal');
+                            const accordionParts = parts.filter(p => p.type !== 'text');
 
-                            if (parts.length === 0 && textParts.length === 0 && terminalParts.length === 0 && !(thinkingContent || msg.thinking)) return null;
+                            if (parts.length === 0 && textParts.length === 0 && !(thinkingContent || msg.thinking)) return null;
 
                             return (
                                 <>
-                                    {(diagnosticParts.length > 0 || thinkingContent || msg.thinking) && (
+                                    {(accordionParts.length > 0 || thinkingContent || msg.thinking) && (
                                         <AgentActivityAccordion 
                                             key={`accordion-main`}
-                                            parts={diagnosticParts} 
+                                            parts={accordionParts} 
                                             agentColor={avatarGradient} 
                                             onOpenFile={onOpenFile} 
                                             onApproveTerminal={onApproveTerminal}
@@ -234,31 +232,10 @@ const regex = /__(ACTIVITY|TERMINAL_REQUEST|TERMINAL_RUNNING|TERMINAL_RESULT|TER
                                             terminalStatuses={terminalStatuses}
                                         />
                                     )}
-                                    {mutationParts.map((part, idx) => {
-                                        return (
-                                            <div key={`mut-${part.data?.id || idx}`} style={{ marginBottom: '12px', marginTop: '12px' }}>
-                                                <AgentActivityCard activity={part.data} agentColor={avatarGradient} onOpenFile={onOpenFile} />
-                                            </div>
-                                        );
-                                    })}
-                                    {terminalParts.map((part, idx) => {
-                                        const cmdId = part.data?.cmdId || `term-${idx}`;
-                                        return (
-                                            <div key={`term-${cmdId}`} style={{ marginBottom: '12px', marginTop: '12px' }}>
-                                                <TerminalCard
-                                                    content={part.original?.trim() || ''}
-                                                    onApprove={onApproveTerminal || (() => {})}
-                                                    onReject={onRejectTerminal || (() => {})}
-                                                    isStreaming={msg.isStreaming}
-                                                    externalStatus={terminalStatuses?.get(cmdId)}
-                                                />
-                                            </div>
-                                        );
-                                    })}
                                     {textParts.map((block, idx) => {
                                         const isLastText = idx === textParts.length - 1;
                                         return (
-                                            <div key={`txt-${idx}`} style={{ marginTop: (idx > 0 || diagnosticParts.length > 0 || mutationParts.length > 0 || terminalParts.length > 0) ? '12px' : '0' }}>
+                                            <div key={`txt-${idx}`} style={{ marginTop: (idx > 0 || accordionParts.length > 0) ? '12px' : '0' }}>
                                                 <SafeMessage 
                                                     content={block.content} 
                                                     isStreaming={msg.isStreaming && isLastText && !isThinking} 

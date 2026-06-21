@@ -121,8 +121,8 @@ export async function runNativeToolLoop({
 
 		// No tool calls → task complete or chat-only
 		if (!toolCalls?.length || finishReason === 'stop') {
-			if (options.intent === 'chat' || (i === 0 && !toolCalls?.length)) {
-				log('[NativeToolLoop] 💬 Chat intent — returning immediately');
+			if (fileOpsEmitted === 0 || options.intent === 'chat' || (i === 0 && !toolCalls?.length)) {
+				log('[NativeToolLoop] 💬 No file mutations, chat intent, or no tools called — returning immediately');
 				sendSSE({ type: 'task_complete', agentId: agentId || agentKey, agentName: agentName || agentKey, status: 'success' });
 				return { text: fullText, fileOpsEmitted, iterations: i + 1 };
 			}

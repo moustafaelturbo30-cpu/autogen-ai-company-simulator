@@ -1835,9 +1835,15 @@ export function setupStreamRoutes(app, {
 					break;
 				}
 
-				// Chat-only intent → لا داعي للـ self-check أو verification
-				if (intentResult.intent === 'chat') {
-					log('[ReAct] 💬 Chat intent — skipping self-check/verify loop');
+				// Chat-only intent or no file operations → لا داعي للـ self-check أو verification
+				if (streamFileOps === 0 || intentResult.intent === 'chat') {
+					log('[ReAct] 💬 Chat intent or no file operations — skipping self-check/verify loop');
+					sse.send({
+						type: 'task_complete',
+						agentId: effectiveAgent,
+						agentName: AGENTS[effectiveAgent]?.name || effectiveAgent,
+						status: 'success'
+					});
 					break;
 				}
 
