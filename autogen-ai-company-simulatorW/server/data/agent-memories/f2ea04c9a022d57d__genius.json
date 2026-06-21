@@ -1,0 +1,18 @@
+[
+  {
+    "key": "Minecraft Clone Project",
+    "value": "مشروع بناء لعبة شبيهة بـ Minecraft من الصفر، يتضمن طور النجاة (Survival)، الأعداء والحيوانات (mobs)، الكهوف، التعدين، والموارد، ويتكون الهيكل الحالي للمشروع من 20 ملفاً.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1782036587473,
+    "accessCount": 0
+  },
+  {
+    "key": "Preferred Language",
+    "value": "يفضل المستخدم التواصل باللغة العربية للاستفسار وشرح طريقة تشغيل المشروع.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1782036587474,
+    "accessCount": 0
+  }
+]
