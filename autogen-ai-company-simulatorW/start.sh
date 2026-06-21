@@ -21,9 +21,12 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 PROJECT_DIR="$SCRIPT_DIR"
 VSCODE_DIR="$( cd "$SCRIPT_DIR/.." && pwd )"
 
-# Fallback: If VS Code isn't in parent dir, check the D: drive
+# Fallback: If VS Code isn't in parent dir, check custom paths
 if [ ! -f "$VSCODE_DIR/scripts/code.sh" ]; then
-    if [ -f "/mnt/d/autogen-ai-company-simulator-main/scripts/code.sh" ]; then
+    if [ -f "/home/moustafa/quantum-vscode/scripts/code.sh" ]; then
+        VSCODE_DIR="/home/moustafa/quantum-vscode"
+        echo -e "ℹ️  Using built VS Code at: $VSCODE_DIR"
+    elif [ -f "/mnt/d/autogen-ai-company-simulator-main/scripts/code.sh" ]; then
         VSCODE_DIR="/mnt/d/autogen-ai-company-simulator-main"
         echo -e "ℹ️  Using built VS Code at: $VSCODE_DIR"
     fi
