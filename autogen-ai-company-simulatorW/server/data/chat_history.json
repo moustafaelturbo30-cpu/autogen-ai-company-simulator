@@ -101,8 +101,22 @@
       ],
       "createdAt": 1781979522776,
       "updatedAt": 1781980367069
+    },
+    "session_1782024191209_p15i7p": {
+      "id": "session_1782024191209_p15i7p",
+      "title": "I want to create a Minecraft game from A to Z, wit",
+      "messages": [
+        {
+          "id": "msg_1782024191252_thn7",
+          "role": "user",
+          "content": "I want to create a Minecraft game from A to Z, with all its details, including survival mode, mobs, zombies, creepers, skeletons, cows, chickens, caves, mining, and resources. I want a Minecraft version that has day and night cycles like the game, and of course, crafting.",
+          "timestamp": 1782024191252
+        }
+      ],
+      "createdAt": 1782024191209,
+      "updatedAt": 1782024191252
     }
   },
   "created": 1766255177823,
-  "lastSaved": 1781980367069
+  "lastSaved": 1782024191252
 }
