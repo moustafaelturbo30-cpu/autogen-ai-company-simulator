@@ -15,6 +15,8 @@ import { smartSearch, isWebSearchConfigured, webFetch, webSearch } from './webSe
 import { buildModularSystemPrompt } from '../prompts/index.js';
 import { compressForLLM } from './context-compressor.js';
 import timeAwareness from '../systems/time_awareness.js';
+import fsPromises from 'fs/promises';
+import path from 'path';
 
 // ═══════════════════════════════════════════════════════════════════
 // 📌 Constants
@@ -84,10 +86,19 @@ class CircuitBreaker {
 			// هل انتهت فترة الانتظار؟
 			if (Date.now() - c.openedAt > CIRCUIT_BREAKER_RESET_MS) {
 				c.state = 'half-open';
+				c.halfOpenRequests = 0;
 				log(`[CircuitBreaker] 🟡 Half-open: ${key}`);
 				return false;
 			}
 			return true;
+		}
+		if (c.state === 'half-open') {
+			// In half-open state, only allow 1 test request through
+			if (c.halfOpenRequests >= 1) {
+				return true;
+			}
+			c.halfOpenRequests++;
+			return false;
 		}
 		return false;
 	}
@@ -96,12 +107,17 @@ class CircuitBreaker {
 		const c = this._getCircuit(key);
 		c.failures = 0;
 		c.state = 'closed';
+		c.halfOpenRequests = 0;
 	}
 
 	recordFailure(key) {
 		const c = this._getCircuit(key);
 		c.failures++;
-		if (c.failures >= CIRCUIT_BREAKER_THRESHOLD) {
+		if (c.state === 'half-open') {
+			c.state = 'open';
+			c.openedAt = Date.now();
+			log(`[CircuitBreaker] 🔴 Circuit OPEN again for: ${key} (failed in half-open state)`);
+		} else if (c.failures >= CIRCUIT_BREAKER_THRESHOLD) {
 			c.state = 'open';
 			c.openedAt = Date.now();
 			log(`[CircuitBreaker] 🔴 Circuit OPEN for: ${key} (${c.failures} failures)`);
@@ -695,6 +711,54 @@ async function _consumeOpenAIStream(response, onChunk, streamOpts = {}) {
 // ═══════════════════════════════════════════════════════════════════
 // 🧩 Agent Context Builder
 // ═══════════════════════════════════════════════════════════════════
+
+// === NEW: Plan-Aware Context Injection ===
+async function injectPlanContext(options) {
+  const sid = options?.sessionId || options?.sid || null;
+  const projectPath = options?.workspacePath || options?.resolvedWorkspacePath || null;
+  
+  let planContent = '';
+  let taskContent = '';
+
+  // 1. Try to read from virtual sessionPlans in agent-gates
+  try {
+    const { getPlan } = await import('../utils/agent-gates.js');
+    if (sid) {
+      const vPlan = getPlan(sid, 'implementation_plan');
+      if (vPlan) planContent = vPlan;
+      const vTask = getPlan(sid, 'task');
+      if (vTask) taskContent = vTask;
+    }
+  } catch (e) {
+    // Ignore import or retrieve error
+  }
+
+  // 2. Try to read from physical files if not already found in virtual memory
+  if (projectPath) {
+    if (!planContent) {
+      try {
+        const pPath = path.join(projectPath, 'plan.md');
+        planContent = await fsPromises.readFile(pPath, 'utf-8');
+      } catch (e) {}
+    }
+    if (!taskContent) {
+      try {
+        const tPath = path.join(projectPath, 'task.md');
+        taskContent = await fsPromises.readFile(tPath, 'utf-8');
+      } catch (e) {}
+    }
+  }
+
+  let prompt = '';
+  if (planContent && planContent.trim()) {
+    prompt += `\n\n## 📋 Active Plan (plan.md)\nFollow this plan step by step. Mark completed steps.\n\n${planContent}\n`;
+  }
+  if (taskContent && taskContent.trim()) {
+    prompt += `\n\n## 📋 Checklist Tasks (task.md)\nKeep track of your checklist and progress. Update it as you complete steps.\n\n${taskContent}\n`;
+  }
+  return prompt;
+}
+
 async function _prepareAgentContext(agentKey, messages, options) {
 	let agent = { ...AGENTS[agentKey] };
 	const custom = globalThis.agentCustomizations?.[agentKey];
@@ -846,6 +910,10 @@ async function _prepareAgentContext(agentKey, messages, options) {
 
 	// Inject dynamic real-time host system clock time context
 	systemContent += '\n' + timeAwareness.generateTimePromptInjection();
+
+	// Inject active plan context
+	const planContext = await injectPlanContext(options);
+	systemContent += planContext;
 
 	// ── Phase 41: Intelligent History Compaction
 	// Compress old messages into a summary if the history has grown too large.

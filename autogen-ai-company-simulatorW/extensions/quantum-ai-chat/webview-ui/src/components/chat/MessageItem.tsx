@@ -24,6 +24,23 @@ export const AGENT_COLORS: Record<string, string> = {
     'default': 'linear-gradient(135deg, #6b7280 0%, #4b5563 100%)',
 };
 
+
+const DIAGNOSTIC_TOOLS = [
+    'read_file', 'view_file', 'list_dir', 'grep_search', 
+    'find_by_name', 'codebase_search', 'view_file_outline',
+    'web_search', 'search_web', 'read_url', 'read_url_content'
+];
+
+const isDiagnostic = (part: any) => {
+    if (part.type === 'thinking') return true;
+    if (part.type === 'activity') {
+        const action = part.data?.action || part.data?.toolName || '';
+        if (DIAGNOSTIC_TOOLS.includes(action)) return true;
+        if (!action && (part.data?.label?.toLowerCase().includes('scan') || part.data?.label?.toLowerCase().includes('search'))) return true;
+    }
+    return false;
+};
+
 export const MessageItem = React.memo(({
     msg,
     isLast,
@@ -182,17 +199,18 @@ const regex = /__(ACTIVITY|TERMINAL_REQUEST|TERMINAL_RUNNING|TERMINAL_RESULT|TER
                             }
 
                             const textParts = parts.filter(p => p.type === 'text' && p.content.trim().length > 0);
-                            const nonTextParts = parts.filter(p => p.type !== 'text' && p.type !== 'terminal');
+                            const diagnosticParts = parts.filter(p => isDiagnostic(p));
+                            const mutationParts = parts.filter(p => p.type === 'activity' && !isDiagnostic(p));
                             const terminalParts = parts.filter(p => p.type === 'terminal');
 
                             if (parts.length === 0 && textParts.length === 0 && terminalParts.length === 0 && !(thinkingContent || msg.thinking)) return null;
 
                             return (
                                 <>
-                                    {(nonTextParts.length > 0 || thinkingContent || msg.thinking) && (
+                                    {(diagnosticParts.length > 0 || thinkingContent || msg.thinking) && (
                                         <AgentActivityAccordion 
                                             key={`accordion-main`}
-                                            parts={nonTextParts} 
+                                            parts={diagnosticParts} 
                                             agentColor={avatarGradient} 
                                             onOpenFile={onOpenFile} 
                                             onApproveTerminal={onApproveTerminal}
@@ -203,6 +221,13 @@ const regex = /__(ACTIVITY|TERMINAL_REQUEST|TERMINAL_RUNNING|TERMINAL_RESULT|TER
                                             terminalStatuses={terminalStatuses}
                                         />
                                     )}
+                                    {mutationParts.map((part, idx) => {
+                                        return (
+                                            <div key={`mut-${part.data?.id || idx}`} style={{ marginBottom: '12px', marginTop: '12px' }}>
+                                                <AgentActivityCard activity={part.data} agentColor={avatarGradient} onOpenFile={onOpenFile} />
+                                            </div>
+                                        );
+                                    })}
                                     {terminalParts.map((part, idx) => {
                                         const cmdId = part.data?.cmdId || `term-${idx}`;
                                         return (

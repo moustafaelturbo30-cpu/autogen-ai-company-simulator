@@ -34,14 +34,14 @@ const AGENTS = AGENT_DEFINITIONS;
 // ═══════════════════════════════════════════════════════════════════
 // 📌 Constants — Single Source of Truth
 // ═══════════════════════════════════════════════════════════════════
-const MAX_REACT_ITERATIONS = 5; // Restricted to 5 to prevent UI spam and infinite loops
+const MAX_REACT_ITERATIONS = 15; // Increased to 15 to allow agent self-healing
 const CMD_EXEC_TIMEOUT_MS = 0;
 const CMD_MAX_BUFFER_BYTES = 512 * 1024;
 const CMD_OUTPUT_MAX_CHARS = 8_000;
 const HISTORY_WINDOW = 20;
 // MAX 1 self-check per turn - يوقف الـ loop اللانهائي
 const MAX_SELF_CHECKS = 1;
-const MAX_VERIFY_ATTEMPTS = 2;
+const MAX_VERIFY_ATTEMPTS = 5;
 
 // ── Safe / Dangerous command sets ──────────────────────────────────
 const SAFE_PREFIXES = Object.freeze([

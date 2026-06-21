@@ -18,6 +18,55 @@ const SummaryStyle = {
     fontFamily: 'inherit'
 };
 
+
+const GroupedActivitiesBlock = ({ action, items, agentColor, onOpenFile }: any) => {
+    const [isOpen, setIsOpen] = useState(false);
+    return (
+        <details
+            open={isOpen}
+            onToggle={(e) => setIsOpen((e.currentTarget as HTMLDetailsElement).open)}
+            style={{
+                outline: 'none',
+                marginBottom: '4px',
+                marginLeft: '14px',
+                borderRadius: '4px',
+                background: 'rgba(255,255,255,0.01)',
+                border: '1px solid rgba(255,255,255,0.03)'
+            }}
+        >
+            <summary
+                style={{
+                    ...SummaryStyle,
+                    listStyle: 'none',
+                    padding: '3px 6px',
+                    borderRadius: '4px',
+                    fontSize: '11.5px',
+                    display: 'flex',
+                    alignItems: 'center'
+                }}
+                className="summary-no-marker"
+            >
+                <ChevronRight size={12} style={{
+                    marginRight: '4px',
+                    color: agentColor || '#8a8a8a',
+                    transform: isOpen ? 'rotate(90deg)' : 'rotate(0deg)',
+                    transition: 'transform 0.15s ease'
+                }} />
+                <span style={{ fontWeight: 500, color: 'var(--text-secondary, #94A3B8)' }}>
+                    {action} ({items.length} calls)
+                </span>
+            </summary>
+            <div style={{ padding: '4px 0 4px 10px', display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                {items.map((item: any, subIdx: number) => (
+                    <div key={`sub-act-${item.data?.id || subIdx}`} style={{ marginBottom: '2px' }}>
+                        <AgentActivityCard activity={item.data} agentColor={agentColor} onOpenFile={onOpenFile} />
+                    </div>
+                ))}
+            </div>
+        </details>
+    );
+};
+
 const ThinkingBlock = ({ part, idx, defaultOpen, totalThinkingCount, hasMultiple, agentColor }: any) => {
     const [isOpen, setIsOpen] = useState(defaultOpen);
     // 🔒 بمجرد ما ينتهي الـ streaming (defaultOpen → false)، لا نسمح بإعادة الفتح تلقائياً أبداً
@@ -233,6 +282,44 @@ export const AgentActivityAccordion = ({
         }
     }
 
+
+    // count to use in key or indexing
+    const activityCount = dedupedParts.filter(p => p.type === 'activity').length;
+
+    // Group consecutive activities of the same type together
+    const groupedParts = React.useMemo(() => {
+        const result: any[] = [];
+        let currentGroup: { type: 'grouped_activities'; action: string; items: any[] } | null = null;
+
+        for (const part of dedupedParts) {
+            if (part.type === 'activity') {
+                const action = part.data?.action || part.data?.toolName || 'unknown';
+                if (currentGroup && currentGroup.action === action) {
+                    currentGroup.items.push(part);
+                } else {
+                    if (currentGroup) {
+                        result.push(currentGroup);
+                    }
+                    currentGroup = {
+                        type: 'grouped_activities',
+                        action,
+                        items: [part]
+                    };
+                }
+            } else {
+                if (currentGroup) {
+                    result.push(currentGroup);
+                    currentGroup = null;
+                }
+                result.push(part);
+            }
+        }
+        if (currentGroup) {
+            result.push(currentGroup);
+        }
+        return result;
+    }, [dedupedParts]);
+
     // عدد كتل التفكير في الـ parts المُسلَّمة (من message.content المُحلَّل)
     const parsedThinkingCount = dedupedParts.filter(p => p.type === 'thinking').length;
 
@@ -273,11 +360,42 @@ export const AgentActivityAccordion = ({
                 <span style={{ fontWeight: 500, letterSpacing: '0.2px' }}>
                     worked for {displaySeconds > 0 ? `${displaySeconds}s` : 'a moment'}
                 </span>
+                {dedupedParts.filter(p => p.type === 'activity').length > 0 && (
+                    <span style={{
+                        marginLeft: '8px',
+                        padding: '1px 5px',
+                        borderRadius: '10px',
+                        fontSize: '10.5px',
+                        background: 'rgba(255,255,255,0.08)',
+                        color: 'var(--text-secondary, #94A3B8)'
+                    }}>
+                        {dedupedParts.filter(p => p.type === 'activity').length} operations
+                    </span>
+                )}
             </summary>
 
             <div style={{ marginLeft: isWorkingPhase ? '0px' : '12px', display: 'flex', flexDirection: 'column', gap: '2px', paddingBottom: '8px' }}>
                 {/* 📋 Chronological Action Stream — التفكير يظهر في موضعه الطبيعي ضمن الترتيب */}
-                {dedupedParts.map((part, idx) => {
+                {groupedParts.map((part, idx) => {
+                    if (part.type === 'grouped_activities') {
+                        const { action, items } = part;
+                        if (items.length === 1) {
+                            return (
+                                <div key={`act-${items[0].data?.id || idx}`} style={{ marginBottom: '4px' }}>
+                                    <AgentActivityCard activity={items[0].data} agentColor={agentColor} onOpenFile={onOpenFile} />
+                                </div>
+                            );
+                        }
+                        return (
+                            <GroupedActivitiesBlock
+                                key={`group-${action}-${idx}`}
+                                action={action}
+                                items={items}
+                                agentColor={agentColor}
+                                onOpenFile={onOpenFile}
+                            />
+                        );
+                    }
                     if (part.type === 'thinking') {
                         const thinkingIdx = dedupedParts
                             .slice(0, idx + 1)
@@ -301,13 +419,7 @@ export const AgentActivityAccordion = ({
                         );
                     }
 
-                    if (part.type === 'activity') {
-                        return (
-                            <div key={`act-${part.data?.id || idx}`} style={{ marginBottom: '4px' }}>
-                                <AgentActivityCard activity={part.data} agentColor={agentColor} onOpenFile={onOpenFile} />
-                            </div>
-                        );
-                    }
+
 
                     if (part.type === 'terminal') {
                         // 🔑 مفتاح ثابت بناءً على cmdId — لا يتغير عند إضافة عناصر جديدة

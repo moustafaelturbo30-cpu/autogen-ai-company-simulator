@@ -3,6 +3,7 @@ import { BaseTool } from '../BaseTool.js';
 import fs from 'fs';
 import path from 'path';
 import { recordPlan } from '../../utils/agent-gates.js';
+import { EventEmitter } from 'events';
 
 export class PlanDocumentTool extends BaseTool {
     constructor() {
@@ -39,6 +40,8 @@ export class PlanDocumentTool extends BaseTool {
             mutatesWorkspace: true,
             requiresApproval: false
         });
+        Object.assign(this, EventEmitter.prototype);
+        EventEmitter.call(this);
     }
 
     async execute(params, context) {
@@ -62,6 +65,9 @@ export class PlanDocumentTool extends BaseTool {
         // Plans are now strictly virtual UI Artifacts and will not pollute the user's workspace.
         const sid = context.sid || 'default';
         recordPlan(sid, docType, params.content);
+
+        // Emit plan-updated event
+        this.emit?.('plan-updated', { sid, docType, content: params.content });
 
         // 📋 Trigger the beautiful UI Plan viewer
         if (context.sendSSE) {

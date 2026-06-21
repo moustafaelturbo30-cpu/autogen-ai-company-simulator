@@ -15,7 +15,8 @@ const sessionLastSearchQuery = new Map();
 const sessionLastDiagnosticTimestamps = new Map();
 
 // Configurable threshold
-const DECISIVE_MUTATION_THRESHOLD = 10;
+const DECISIVE_MUTATION_THRESHOLD = 20;
+const DECISIVE_MUTATION_SOFT_LIMIT = 15;
 const DIAGNOSTIC_COUNTER_DECAY_MS = 60 * 1000; // 60s without diagnostics → reset
 
 const EDIT_TOOLS = new Set([
