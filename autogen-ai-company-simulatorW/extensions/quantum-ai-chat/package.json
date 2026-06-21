@@ -140,7 +140,8 @@
                     "type": "webview",
                     "id": "quantum-chat.chatView",
                     "name": "AI Chat",
-                    "visibility": "visible"
+                    "visibility": "visible",
+                    "when": "workspaceFolderCount > 0"
                 }
             ]
         },
