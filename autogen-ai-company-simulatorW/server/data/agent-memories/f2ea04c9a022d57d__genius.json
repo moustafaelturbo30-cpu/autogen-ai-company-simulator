@@ -14,5 +14,29 @@
     "category": "preference",
     "timestamp": 1782036587474,
     "accessCount": 0
+  },
+  {
+    "key": "project_context",
+    "value": "المشروع الحالي هو محرك فوكسل ثلاثي الأبعاد شبيه بلعبة ماينكرافت (minecraft-voxel-engine) يعتمد على React و Vite و Tailwind CSS.",
+    "importance": "high",
+    "category": "general",
+    "timestamp": 1782066025941,
+    "accessCount": 0
+  },
+  {
+    "key": "language_preference",
+    "value": "يفضل المستخدم التواصل وتقديم الإجابات النهائية باللغة العربية.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1782066025943,
+    "accessCount": 0
+  },
+  {
+    "key": "tool_usage_constraint",
+    "value": "طلب المستخدم التوقف عن استخدام الأدوات بمجرد اكتمال العمل وعدم استخدامها إلا إذا كان هناك خطأ يتطلب الإصلاح.",
+    "importance": "medium",
+    "category": "preference",
+    "timestamp": 1782066025944,
+    "accessCount": 0
   }
 ]
