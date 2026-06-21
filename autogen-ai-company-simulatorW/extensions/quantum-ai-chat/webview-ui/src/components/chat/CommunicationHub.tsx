@@ -1351,7 +1351,10 @@ Please analyze this error and propose a fix immediately. Use your tools to check
                 {messages.length === 0 && (
                     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', height: '100%', color: 'var(--color-text-muted)' }}>
                         <p style={{ margin: 0, fontSize: '14px', opacity: 0.8, maxWidth: '280px', textAlign: 'center', lineHeight: '1.5' }}>
-                            Your intelligent AI pair programmer. Type a prompt or drop files here to begin.
+                            {isFolderOpen ? 
+                                "Your intelligent AI pair programmer. Type a prompt or drop files here to begin." :
+                                "Please open a folder to start a new chat."
+                            }
                         </p>
                     </div>
                 )}

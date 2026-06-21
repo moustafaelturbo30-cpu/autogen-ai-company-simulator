@@ -147,6 +147,47 @@ export const InputArea: React.FC<InputAreaProps> = ({
                 }}
                 {...dragHandlers}
             >
+                {!isFolderOpen ? (
+                    <div style={{
+                        background: 'var(--bg-surface)',
+                        border: '1px solid var(--border-subtle)',
+                        borderRadius: '16px',
+                        padding: '16px',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '10px',
+                        boxShadow: '0 4px 20px rgba(0, 0, 0, 0.25)',
+                        textAlign: 'center'
+                    }}>
+                        <span style={{ fontSize: '14px', color: '#ffb700', fontWeight: 'bold' }}>
+                            ⚠️ Workspace Required
+                        </span>
+                        <span style={{ fontSize: '12px', color: 'var(--text-muted)' }}>
+                            Please open a workspace folder to start a new chat.
+                        </span>
+                        {onOpenFolder && (
+                            <button
+                                type="button"
+                                onClick={onOpenFolder}
+                                style={{
+                                    background: '#007aff',
+                                    color: '#fff',
+                                    border: 'none',
+                                    padding: '6px 16px',
+                                    borderRadius: '4px',
+                                    fontWeight: 600,
+                                    cursor: 'pointer',
+                                    fontSize: '11px',
+                                    marginTop: '4px'
+                                }}
+                            >
+                                Open Folder
+                            </button>
+                        )}
+                    </div>
+                ) : (
                 <form 
                     onSubmit={handleSendMessage} 
                     style={{ 
@@ -775,6 +816,7 @@ export const InputArea: React.FC<InputAreaProps> = ({
                         </div>
                     </div>
                 </form>
+                )}
             </div>
 
         </>
