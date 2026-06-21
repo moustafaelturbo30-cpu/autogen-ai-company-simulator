@@ -70,16 +70,16 @@
           "timestamp": 1782043406165
         },
         {
-          "id": "msg_1782043424136_crrf",
+          "id": "msg_1782043627641_0f72",
           "role": "user",
           "content": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)\ninject.js:1 pdfeditor is ready!\nmob_manager.js:1  Failed to load resource: the server responded with a status of 500 (Internal Server Error)\n:5173/favicon.ico:1  Failed to load resource: the server responded with a status of 404 (Not Found)",
-          "timestamp": 1782043424136
+          "timestamp": 1782043627641
         }
       ],
       "createdAt": 1782043011739,
-      "updatedAt": 1782043424136
+      "updatedAt": 1782043627641
     }
   },
   "created": 1766255177823,
-  "lastSaved": 1782043424136
+  "lastSaved": 1782043627641
 }
