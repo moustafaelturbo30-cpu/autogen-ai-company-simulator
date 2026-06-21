@@ -28,7 +28,8 @@ export const AGENT_COLORS: Record<string, string> = {
 const DIAGNOSTIC_TOOLS = [
     'read_file', 'view_file', 'list_dir', 'grep_search', 
     'find_by_name', 'codebase_search', 'view_file_outline',
-    'web_search', 'search_web', 'read_url', 'read_url_content'
+    'web_search', 'search_web', 'read_url', 'read_url_content',
+    'agent_analyzed', 'agent_searched', 'agent_web_search', 'agent_diagnostics'
 ];
 
 const isDiagnostic = (part: any) => {
@@ -36,6 +37,10 @@ const isDiagnostic = (part: any) => {
     if (part.type === 'activity') {
         const action = part.data?.action || part.data?.toolName || '';
         if (DIAGNOSTIC_TOOLS.includes(action)) return true;
+        
+        const activityType = part.data?.type || '';
+        if (['agent_analyzed', 'agent_searched', 'agent_web_search', 'agent_diagnostics'].includes(activityType)) return true;
+        
         if (!action && (part.data?.label?.toLowerCase().includes('scan') || part.data?.label?.toLowerCase().includes('search'))) return true;
     }
     return false;
@@ -245,7 +250,7 @@ const regex = /__(ACTIVITY|TERMINAL_REQUEST|TERMINAL_RUNNING|TERMINAL_RESULT|TER
                                     {textParts.map((block, idx) => {
                                         const isLastText = idx === textParts.length - 1;
                                         return (
-                                            <div key={`txt-${idx}`} style={{ marginTop: (idx > 0 || nonTextParts.length > 0 || terminalParts.length > 0) ? '12px' : '0' }}>
+                                            <div key={`txt-${idx}`} style={{ marginTop: (idx > 0 || diagnosticParts.length > 0 || mutationParts.length > 0 || terminalParts.length > 0) ? '12px' : '0' }}>
                                                 <SafeMessage 
                                                     content={block.content} 
                                                     isStreaming={msg.isStreaming && isLastText && !isThinking} 
