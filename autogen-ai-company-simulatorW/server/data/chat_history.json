@@ -52,8 +52,22 @@
       ],
       "createdAt": 1782035284212,
       "updatedAt": 1782038175346
+    },
+    "session_1782043011738_ca04bp": {
+      "id": "session_1782043011738_ca04bp",
+      "title": "عايز اشغل اللعبه دي كيف؟",
+      "messages": [
+        {
+          "id": "msg_1782043011786_woby",
+          "role": "user",
+          "content": "عايز اشغل اللعبه دي كيف؟",
+          "timestamp": 1782043011786
+        }
+      ],
+      "createdAt": 1782043011739,
+      "updatedAt": 1782043011786
     }
   },
   "created": 1766255177823,
-  "lastSaved": 1782038196132
+  "lastSaved": 1782043011786
 }
