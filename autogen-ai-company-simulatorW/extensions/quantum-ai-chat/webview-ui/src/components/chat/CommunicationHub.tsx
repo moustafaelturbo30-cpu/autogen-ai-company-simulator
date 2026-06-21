@@ -1203,68 +1203,7 @@ Please analyze this error and propose a fix immediately. Use your tools to check
 
 
 
-            {/* ⚠️ Workspace Warning - Shows if no folder selected AND user is trying to act */}
-            {!isFolderOpen && onOpenFolder && (
-                <div style={{
-                    padding: '12px',
-                    background: '#2d2006',
-                    borderBottom: '1px solid #5f450d',
-                    color: '#e2b340',
-                    fontSize: '12px',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: '8px'
-                }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        <span>⚠️ No Local Workspace Selected</span>
-                    </div>
-                    <div style={{ display: 'flex', gap: '8px' }}>
-                        <button
-                            onClick={onOpenFolder}
-                            style={{
-                                background: '#e2b340',
-                                color: '#000',
-                                border: 'none',
-                                padding: '6px 12px',
-                                borderRadius: '4px',
-                                fontWeight: 600,
-                                cursor: 'pointer',
-                                fontSize: '11px',
-                                display: 'flex',
-                                alignItems: 'center',
-                                gap: '6px'
-                            }}
-                        >
-                            <FolderOpen size={14} /> Open Folder
-                        </button>
-
-                        {/* 📥 Download Project */}
-                        <button
-                            onClick={handleDownloadProject}
-                            style={{
-                                background: '#3b82f6',
-                                color: '#fff',
-                                border: 'none',
-                                padding: '6px 12px',
-                                borderRadius: '4px',
-                                fontWeight: 600,
-                                cursor: 'pointer',
-                                fontSize: '11px',
-                                display: 'flex',
-                                alignItems: 'center',
-                                gap: '6px'
-                            }}
-                            title="Download Project ZIP"
-                        >
-                            <Download size={14} /> Download ZIP
-                        </button>
-                    </div>
-                    <div style={{ fontSize: '10px', opacity: 0.8 }}>
-                        Select a folder where I can read, write, and build your project files.
-                    </div>
-                </div>
-            )
-            }
+            
 
 
 
