@@ -19,14 +19,14 @@ if [ -f "$NVM_DIR/nvm.sh" ]; then
     nvm use 18.17.1 --silent || true
 fi
 
-echo -e "\n${YELLOW}[1/4]${NC} 📦 Building Webview UI..."
+echo -e "\n${YELLOW}[1/5]${NC} 📦 Building Webview UI..."
 cd /home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW/extensions/quantum-ai-chat/webview-ui
 if [ ! -d "node_modules" ]; then
     npm install --silent
 fi
 npm run build
 
-echo -e "\n${YELLOW}[2/4]${NC} 🔄 Syncing extension folders..."
+echo -e "\n${YELLOW}[2/5]${NC} 🔄 Syncing extension folders..."
 # Define source and destinations
 SIMULATOR_EXT_SRC="/home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW/extensions/quantum-ai-chat"
 STAGED_EXT_DEST="/home/moustafa/autogen-ai-company-simulator-main/extensions/quantum-ai-chat"
@@ -48,11 +48,15 @@ cp -r "$SIMULATOR_EXT_SRC/webview-ui/dist" "$VSCODE_EXT_DEST/webview-ui/dist"
 
 echo -e "  ${GREEN}✅ Extension synced successfully!${NC}"
 
-echo -e "\n${YELLOW}[3/4]${NC} ⚙️ Compiling VS Code Setup Installer..."
+echo -e "\n${YELLOW}[3/5]${NC} 🔧 Compiling VS Code TypeScript source..."
 cd /home/moustafa/quantum-vscode
+yarn compile
+echo -e "  ${GREEN}✅ TypeScript compilation complete!${NC}"
+
+echo -e "\n${YELLOW}[4/5]${NC} ⚙️ Compiling VS Code Setup Installer..."
 node build/win32/build-installer.js
 
-echo -e "\n${YELLOW}[4/4]${NC} 🚚 Copying installer to Windows Release directory..."
+echo -e "\n${YELLOW}[5/5]${NC} 🚚 Copying installer to Windows Release directory..."
 powershell.exe -Command "Copy-Item -Path '\\\\wsl.localhost\Ubuntu-24.04\home\moustafa\quantum-vscode\.build\win32-x64\user-setup\QuantumSetup.exe' -Destination 'C:\Users\moust\Quantum-Release\setup\QuantumSetup.exe' -Force"
 
 echo -e "\n${GREEN}═══════════════════════════════════════${NC}"
