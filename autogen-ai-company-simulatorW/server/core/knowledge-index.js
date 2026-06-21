@@ -410,7 +410,7 @@ class KnowledgeIndex {
      * 🧠 Phase F1: Auto-generate memories from conversation
      * Windsurf-style — automatically extracts key info and saves to agent memory
      */
-    async generateMemories(sessionId, messages, agentKey = 'genius') {
+    async generateMemories(sessionId, messages, agentKey = 'genius', projectId = null) {
         try {
             const { agentMemory } = await import('./agent-memory.js');
 
@@ -467,23 +467,23 @@ class KnowledgeIndex {
             let savedCount = 0;
 
             for (const decision of decisions.slice(0, 3)) {
-                agentMemory.remember(agentKey, `decision_${Date.now()}_${savedCount}`, decision, 'high', 'decisions');
+                agentMemory.remember(agentKey, `decision_${Date.now()}_${savedCount}`, decision, 'high', 'decisions', projectId);
                 savedCount++;
             }
 
             for (const bug of bugs.slice(0, 3)) {
-                agentMemory.remember(agentKey, `bug_${Date.now()}_${savedCount}`, bug, 'medium', 'bugs');
+                agentMemory.remember(agentKey, `bug_${Date.now()}_${savedCount}`, bug, 'medium', 'bugs', projectId);
                 savedCount++;
             }
 
             for (const pref of preferences.slice(0, 2)) {
-                agentMemory.remember(agentKey, `pref_${Date.now()}_${savedCount}`, pref, 'high', 'preferences');
+                agentMemory.remember(agentKey, `pref_${Date.now()}_${savedCount}`, pref, 'high', 'preferences', projectId);
                 savedCount++;
             }
 
             if (mentionedFiles.size > 0) {
                 agentMemory.remember(agentKey, `files_${sessionId}`,
-                    `Files discussed: ${[...mentionedFiles].slice(0, 10).join(', ')}`, 'low', 'context');
+                    `Files discussed: ${[...mentionedFiles].slice(0, 10).join(', ')}`, 'low', 'context', projectId);
                 savedCount++;
             }
 
@@ -491,13 +491,14 @@ class KnowledgeIndex {
             const title = this.extractTitle(messages);
             agentMemory.remember(agentKey, `conv_${sessionId}`,
                 `Conversation: ${title} (${messages.length} msgs)`,
-                messages.length > 10 ? 'high' : 'medium', 'context');
+                messages.length > 10 ? 'high' : 'medium', 'context', projectId);
             savedCount++;
 
             // Persist
-            await agentMemory.saveAgent(agentKey);
+            const memoryKey = agentMemory._makeKey(agentKey, projectId);
+            await agentMemory.saveAgent(memoryKey);
 
-            console.log(`[KnowledgeIndex] 🧠 Generated ${savedCount} memories for ${agentKey} from session ${sessionId}`);
+            console.log(`[KnowledgeIndex] 🧠 Generated ${savedCount} isolated memories for ${agentKey} under project ${projectId || 'global'}`);
             return savedCount;
         } catch (e) {
             console.warn(`[KnowledgeIndex] ⚠️ Memory generation failed: ${e.message}`);
