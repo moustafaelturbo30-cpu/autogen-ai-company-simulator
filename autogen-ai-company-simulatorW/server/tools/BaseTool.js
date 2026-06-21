@@ -61,6 +61,25 @@ export class BaseTool {
     }
 
     /**
+     * Uniform success response — use this in subclass execute() for consistency.
+     * @param {string} output Human-readable result text
+     * @param {Object} [extra] Additional fields to merge into the result
+     * @returns {{ success: true, output: string }}
+     */
+    _success(output, extra = {}) {
+        return { success: true, output, ...extra };
+    }
+
+    /**
+     * Uniform error response — always returns { success: false, output }.
+     * @param {string} message Error description
+     * @returns {{ success: false, output: string }}
+     */
+    _error(message) {
+        return { success: false, output: message };
+    }
+
+    /**
      * Generate rich prompt instruction for the system prompt
      * Used by ToolManager.getSystemPrompt() to auto-document all tools
      */

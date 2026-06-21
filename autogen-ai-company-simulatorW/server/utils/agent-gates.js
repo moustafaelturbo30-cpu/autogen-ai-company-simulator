@@ -15,8 +15,8 @@ const sessionLastSearchQuery = new Map();
 const sessionLastDiagnosticTimestamps = new Map();
 
 // Configurable threshold
-const DECISIVE_MUTATION_THRESHOLD = 20;
-const DECISIVE_MUTATION_SOFT_LIMIT = 15;
+const DECISIVE_MUTATION_THRESHOLD = 6;
+const DECISIVE_MUTATION_SOFT_LIMIT = 4;
 const DIAGNOSTIC_COUNTER_DECAY_MS = 60 * 1000; // 60s without diagnostics → reset
 
 const EDIT_TOOLS = new Set([
@@ -247,11 +247,64 @@ export async function verifyReasoningGate({ toolName, params, messages, context 
 
 // ─── Plan Adherence Check ───
 export async function checkPlanAdherence(toolName, params, messages, context) {
+    // Guard: block writing to a file when the last assistant action was also
+    // a file write on the SAME path without an intervening read or test.
+    // This prevents the agent from rewriting the same file twice in a row.
+    if (toolName === 'write_to_file' || toolName === 'replace_file_content') {
+        const targetPath = params.path || params.TargetFile || '';
+        if (targetPath) {
+            const recent = messages.slice(-6);
+            const alreadyWrote = recent.some(m =>
+                m.role === 'tool' &&
+                typeof m.content === 'string' &&
+                m.content.includes(`"${targetPath}"`) &&
+                (m.content.includes('written successfully') || m.content.includes('edited successfully'))
+            );
+            if (alreadyWrote) {
+                return {
+                    aligned: false,
+                    reason: (
+                        `PLAN DEVIATION: "${targetPath}" was already written in a recent step. ` +
+                        `Writing it again without reading or testing in between is a rewrite loop. ` +
+                        `Use run_command to verify the previous write worked, ` +
+                        `or use replace_file_content for a targeted surgical fix instead.`
+                    )
+                };
+            }
+        }
+    }
     return { aligned: true };
 }
 
 // ─── Output Verification Check ───
 export async function verifyStepOutput(toolName, params, output, context) {
+    if (typeof output !== 'string' || !output) return output;
+
+    // Detect known failure signals in tool output
+    const FAILURE_PATTERNS = [
+        { pattern: /ENOENT|no such file or directory/i,  tag: '❌ FILE_NOT_FOUND' },
+        { pattern: /Cannot find module/i,                tag: '❌ MODULE_NOT_FOUND' },
+        { pattern: /\bError:\s/,                        tag: '❌ RUNTIME_ERROR' },
+        { pattern: /npm ERR!/i,                          tag: '❌ NPM_ERROR' },
+        { pattern: /SyntaxError:/i,                      tag: '❌ SYNTAX_ERROR' },
+        { pattern: /TypeError:/i,                        tag: '❌ TYPE_ERROR' },
+        { pattern: /\bFAILED\b|\bfailed\b/,             tag: '❌ FAILURE_DETECTED' },
+        { pattern: /exit code [1-9]/i,                   tag: '❌ NON_ZERO_EXIT' },
+    ];
+
+    const detected = FAILURE_PATTERNS
+        .filter(({ pattern }) => pattern.test(output))
+        .map(({ tag }) => tag);
+
+    if (detected.length > 0) {
+        return (
+            `⚠️ TOOL OUTPUT CONTAINS FAILURE SIGNALS: ${detected.join(', ')}\n` +
+            `You MUST address these errors before marking the task complete.\n` +
+            `Do NOT assume this succeeded.\n\n` +
+            output
+        );
+    }
+
     return output;
 }
 
@@ -277,7 +330,10 @@ Respond in JSON format:
   "suggestedVerificationCommand": "e.g. 'npm run build' or 'npm test' or a grep command if needed to verify, or null if verified"
 }`
         },
-        ...messages.slice(-15),
+        // Always pin the first user message (original request) so the verifier
+        // can check against it even in long conversations (>15 turns).
+        ...(messages[0] ? [messages[0]] : []),
+        ...messages.slice(-12),
         {
             role: 'user',
             content: `Original Request: "${originalRequest}"

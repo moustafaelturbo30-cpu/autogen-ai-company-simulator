@@ -16,8 +16,12 @@ import {
 	verifyTaskCompletion
 } from '../utils/agent-gates.js';
 
-const MAX_ITERATIONS = 12;
-const OUTPUT_MAX_CHARS = 12_000;
+const MAX_ITERATIONS = 20;
+// Head+tail truncation: keeps first 6k (context) + last 4k (errors/final output).
+// Guarantees build failures at the END of output are always visible to the agent.
+const OUTPUT_HEAD_CHARS = 6_000;
+const OUTPUT_TAIL_CHARS = 4_000;
+const OUTPUT_MAX_CHARS  = OUTPUT_HEAD_CHARS + OUTPUT_TAIL_CHARS; // effective 10k cap
 
 // PHASE FIX — Stall Guard: حد زمني إجمالي على حلقة ReAct لمنع التجمد.
 // 4 دقائق كحد أقصى للمهمة الواحدة (يتجاوز الوقت → break بأمان ويرجع ما تم).
@@ -42,6 +46,20 @@ export { isGeminiModel };
  * @param {object} [params.options] - Passed to prepareAgentContext
  * @returns {Promise<{ text: string, fileOpsEmitted: number, iterations: number, maxedOut?: boolean }>}
  */
+
+/**
+ * Smart head+tail truncation so the agent always sees both the beginning
+ * (context / command echoed) AND the end (errors / final result) of long outputs.
+ * This prevents build failures at the tail from being silently discarded.
+ */
+function _truncateOutput(output) {
+	if (output.length <= OUTPUT_MAX_CHARS) return output;
+	const head = output.slice(0, OUTPUT_HEAD_CHARS);
+	const tail = output.slice(-OUTPUT_TAIL_CHARS);
+	const skipped = output.length - OUTPUT_HEAD_CHARS - OUTPUT_TAIL_CHARS;
+	return head + `\n\n... [${skipped} chars omitted — use grep_search or view_file to inspect specific sections] ...\n\n` + tail;
+}
+
 export async function runGeminiNativeToolLoop({
 	agentKey,
 	messages,
@@ -310,9 +328,7 @@ Answer these questions honestly and run any necessary tools to verify your assum
 			workingMessages.push({
 				role: 'tool',
 				tool_call_id: tc.id,
-				content: output.length > OUTPUT_MAX_CHARS
-					? output.slice(0, OUTPUT_MAX_CHARS) + '\n...(truncated)'
-					: output
+				content: _truncateOutput(output)
 			});
 
 			// ── Emit completion event only if tool didn't emit its own ──
@@ -340,6 +356,14 @@ Answer these questions honestly and run any necessary tools to verify your assum
 		}
 	}
 
-	log(`[GeminiNative] ⚠️ Max iterations (${MAX_ITERATIONS}) reached`);
+		log(`[GeminiNative] ⚠️ Max iterations (${MAX_ITERATIONS}) reached`);
+	// Surface a human-readable notice so the user knows the agent paused — not crashed.
+	sendSSE({
+		type: 'agent_message',
+		agentId: agentId || agentKey,
+		agentName: agentName || agentKey,
+		content: '⚠️ وصلت لحد التكرارات المسموح بيها. اللي اتعمل اتحفظ. قولي "كمِّل" عشان أكمل من حيث وقفت.',
+		recoverable: true
+	});
 	return { text: fullText, fileOpsEmitted, iterations: MAX_ITERATIONS, maxedOut: true };
 }
