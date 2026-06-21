@@ -774,7 +774,11 @@ async function _prepareAgentContext(agentKey, messages, options) {
 		// Import editorState from dedicated module (avoids circular dependency with server.js)
 		const { editorState } = await import('../state/editor-state.js');
 
-		memoryCtx = agentMemory.buildMemoryContext(agentKey, userMsg);
+		// 🔒 PHASE FIX — عزل الذاكرة لكل مشروع:
+		// نمرّر projectId (مسار الـ workspace) لـ buildMemoryContext عشان
+		// الوكيل يجيب ذاكرته من المشروع الحالي فقط، مش من مشاريع قديمة.
+		const projectId = options.workspacePath || options.sessionId || null;
+		memoryCtx = agentMemory.buildMemoryContext(agentKey, userMsg, projectId);
 		const sid = options.sessionId || options.sid || 'default-session';
 		flowCtx = flowAwareness.buildFlowContext(sid);
 

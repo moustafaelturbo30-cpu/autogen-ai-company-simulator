@@ -1969,14 +1969,16 @@ Answer these questions honestly and run any necessary tools to verify your assum
 			}
 
 
-			// ── 10. Background: knowledge indexing ───────────────
-			setTimeout(async () => {
-				try {
-					const { agentMemory } = await import('../core/agent-memory.js');
-					await agentMemory.autoSummarize(effectiveAgent, messagesContext);
-					// استخراج حقائق المشروع للذاكرة الدلالية
-					const projectId = resolvedWorkspacePath || sid;
-					semanticMemory.extractAndStore(projectId, [
+				// ── 10. Background: knowledge indexing ───────────────
+				setTimeout(async () => {
+					try {
+						const { agentMemory } = await import('../core/agent-memory.js');
+						// 🔒 PHASE FIX — عزل الذاكرة لكل مشروع: نمرّر projectId
+						// عشان الذاكرة الجديدة تتخزن لمشروع الوكيل الحالي فقط.
+						const projectId = resolvedWorkspacePath || sid;
+						await agentMemory.autoSummarize(effectiveAgent, messagesContext, projectId);
+						// استخراج حقائق المشروع للذاكرة الدلالية
+						semanticMemory.extractAndStore(projectId, [
 						{ role: 'user', content: message },
 						{ role: 'assistant', content: fullResponseAll }
 					]);

@@ -1,8 +1,0 @@
-⚠️  هذا المجلد محمّص (obfuscated) بكود مشفّر.
-التاريخ: 2026-06-20T16:48:32.132Z
-النسخة الأصلية: server.original-backup/ (في جذر المشروع)
-الوضع: BALANCED (متوازن — بدون تباطؤ)
-
-لا تُحرّر الملفات هنا يدوياً. لتعديل الكود:
-  1. عدّل في server.original-backup/
-  2. شغّل: node scripts/obfuscate-server.cjs
