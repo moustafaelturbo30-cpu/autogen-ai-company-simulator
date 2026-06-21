@@ -195,7 +195,11 @@ Answer these questions honestly and run any necessary tools to verify your assum
 			let args = {};
 
 			try {
-				args = JSON.parse(tc.function?.arguments || '{}');
+				let rawArgs = tc.function?.arguments || '{}';
+				if (rawArgs.trim().startsWith('```')) {
+					rawArgs = rawArgs.trim().replace(/^```(?:json)?\n?/, '').replace(/\n?```$/, '');
+				}
+				args = JSON.parse(rawArgs);
 			} catch (parseErr) {
 				log(`[GeminiNative] ❌ JSON parse failed for ${toolName}: ${parseErr.message}`);
 				workingMessages.push({

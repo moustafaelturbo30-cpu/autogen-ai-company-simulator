@@ -246,15 +246,22 @@ export class WriteFileTool extends BaseTool {
 
 		const similarity = _contentSimilarity(existingContent, newContent);
 		if (similarity > SIMILARITY_THRESHOLD) {
-			return this._error(
-				`🚫 HIGH SIMILARITY DETECTED (Phase 38):\n` +
-				`   File       : "${path}"\n` +
-				`   Similarity : ${(similarity * 100).toFixed(1)}% (threshold: ${(SIMILARITY_THRESHOLD * 100).toFixed(0)}%)\n\n` +
-				`This indicates you are trying to rewrite a file with nearly\n` +
-				`identical content, which is usually unintentional.\n\n` +
-				`✅ Use replace_file_content for surgical edits instead.\n` +
-				`✅ If you truly need a full rewrite, pass "force": true.`
-			);
+			const isDisguisedRewrite = (newContent.length / existingContent.length) > 0.80 && existingContent.length > 200;
+			if (isDisguisedRewrite) {
+				context.logger?.warn?.(
+					`[WriteFileTool] High similarity but size exceeds surgical edit threshold (${(newContent.length/existingContent.length*100).toFixed(0)}%). Bypassing similarity check.`
+				);
+			} else {
+				return this._error(
+					`🚫 HIGH SIMILARITY DETECTED (Phase 38):\n` +
+					`   File       : "${path}"\n` +
+					`   Similarity : ${(similarity * 100).toFixed(1)}% (threshold: ${(SIMILARITY_THRESHOLD * 100).toFixed(0)}%)\n\n` +
+					`This indicates you are trying to rewrite a file with nearly\n` +
+					`identical content, which is usually unintentional.\n\n` +
+					`✅ Use replace_file_content for surgical edits instead.\n` +
+					`✅ If you truly need a full rewrite, pass "force": true.`
+				);
+			}
 		}
 
 		// ── Guard 3: Overwrite confirmation (warning only) ──────────────────

@@ -107,23 +107,27 @@ export async function buildModularSystemPrompt(agent, agentKey, opts = {}) {
 			const IGNORE = new Set(['node_modules', '.git', 'dist', 'build', '.next', '__pycache__', '.cache', 'coverage', '.vscode', '.idea']);
 			const entries = await fs.promises.readdir(workspacePath, { withFileTypes: true });
 			const lines = [];
-			for (const entry of entries) {
-				if (IGNORE.has(entry.name)) continue;
-				if (entry.isDirectory()) {
-					lines.push(`📁 ${entry.name}/`);
-					try {
-						const sub = await fs.promises.readdir(path.join(workspacePath, entry.name), { withFileTypes: true });
-						for (const s of sub.slice(0, 15)) {
-							if (IGNORE.has(s.name)) continue;
-							lines.push(`   ${s.isDirectory() ? '📁' : '📄'} ${s.name}${s.isDirectory() ? '/' : ''}`);
-						}
-						if (sub.length > 15) lines.push(`   ... +${sub.length - 15} more`);
-					} catch {}
-				} else {
-					lines.push(`📄 ${entry.name}`);
+			const activeEntries = entries.filter(e => !IGNORE.has(e.name));
+			if (activeEntries.length === 0) {
+				fileTree = '(directory is empty)';
+			} else {
+				for (const entry of activeEntries) {
+					if (entry.isDirectory()) {
+						lines.push(`📁 ${entry.name}/`);
+						try {
+							const sub = await fs.promises.readdir(path.join(workspacePath, entry.name), { withFileTypes: true });
+							for (const s of sub.slice(0, 15)) {
+								if (IGNORE.has(s.name)) continue;
+								lines.push(`   ${s.isDirectory() ? '📁' : '📄'} ${s.name}${s.isDirectory() ? '/' : ''}`);
+							}
+							if (sub.length > 15) lines.push(`   ... +${sub.length - 15} more`);
+						} catch {}
+					} else {
+						lines.push(`📄 ${entry.name}`);
+					}
 				}
+				fileTree = lines.join('\n');
 			}
-			fileTree = lines.join('\n');
 		} catch {}
 
 		parts.push(`<environment>
