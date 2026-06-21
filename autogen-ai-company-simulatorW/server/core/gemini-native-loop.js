@@ -130,9 +130,9 @@ export async function runGeminiNativeToolLoop({
 		const finishReason = choice.finish_reason;
 
 		if (!toolCalls?.length || finishReason === 'stop') {
-			// Chat-only intent or no tools called -> return immediately without self-check/verify
-			if (options.intent === 'chat' || (i === 0 && !toolCalls?.length)) {
-				log('[GeminiNative] 💬 Chat intent or no tools called — returning immediately');
+			// Chat-only intent, no tools called, or no files modified -> return immediately without self-check/verify
+			if (fileOpsEmitted === 0 || options.intent === 'chat' || (i === 0 && !toolCalls?.length)) {
+				log('[GeminiNative] 💬 No file mutations, chat intent, or no tools called — returning immediately');
 				sendSSE({
 					type: 'task_complete',
 					agentId: agentId || agentKey,

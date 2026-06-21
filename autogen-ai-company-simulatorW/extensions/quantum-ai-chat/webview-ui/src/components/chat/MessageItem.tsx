@@ -41,7 +41,15 @@ const isDiagnostic = (part: any) => {
         const activityType = part.data?.type || '';
         if (['agent_analyzed', 'agent_searched', 'agent_web_search', 'agent_diagnostics'].includes(activityType)) return true;
         
-        if (!action && (part.data?.label?.toLowerCase().includes('scan') || part.data?.label?.toLowerCase().includes('search'))) return true;
+        const label = (part.data?.label || '').toLowerCase();
+        if (!action && (
+            label.includes('scan') || 
+            label.includes('search') || 
+            label.includes('listed') || 
+            label.includes('found') || 
+            label.includes('read') || 
+            label.includes('analyz')
+        )) return true;
     }
     return false;
 };

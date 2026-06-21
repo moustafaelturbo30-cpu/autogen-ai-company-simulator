@@ -257,7 +257,7 @@ export async function verifyStepOutput(toolName, params, output, context) {
 
 // ─── Task Completion Verification ───
 export async function verifyTaskCompletion(messages, context) {
-    const originalRequest = messages[0]?.content || '';
+    const originalRequest = messages.find(m => m.role === 'user')?.content || '';
 
     const prompt = [
         {
@@ -267,6 +267,8 @@ Evaluate the conversation history and the agent's work.
 Have all original requirements been fully met and verified?
 You must check if the agent has actually verified the solution (e.g., ran build, grep, tests, verified files exist, etc.).
 If the agent assumes it works without verifying, or if a build/test command failed, or if the requirements are not met, verification fails.
+
+CRITICAL: If the task is simple or non-code (e.g., writing documentation, markdown files, configuration changes, or simple comments), or if the project doesn't have an automated test suite or compiler, check if the file changes are correct and complete. Do not fail the verification just because test or build commands were not executed if they are not applicable.
 
 Respond in JSON format:
 {
