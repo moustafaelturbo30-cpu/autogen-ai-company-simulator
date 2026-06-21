@@ -1,4 +1,4 @@
-﻿// server/utils/error-recovery.js
+// server/utils/error-recovery.js
 // ____________________________________________________________________________
 // [ERROR RECOVERY] DIAGNOSE + CIRCUIT BREAKER + RECOVERY SUGGESTIONS
 // ____________________________________________________________________________
@@ -203,6 +203,33 @@ export async function withCircuitBreaker(name, fn) {
     }
 }
 
+// === NEW: Transient Error Classification ===
+const RETRIABLE_ERRORS = [
+  'ECONNRESET', 'ETIMEDOUT', 'ENOTFOUND', 'EADDRINUSE',
+  'rate_limit', '429', '503', '500', 'socket hang up', 'fetch failed'
+];
+
+export function isRetriableError(error) {
+  const errStr = String(error?.message || error?.code || error || '').toLowerCase();
+  return RETRIABLE_ERRORS.some(e => errStr.includes(e));
+}
+
+// === NEW: Exponential Backoff Retry ===
+export async function retryWithBackoff(fn, maxRetries = 4, baseDelay = 1000) {
+  for (let attempt = 0; attempt <= maxRetries; attempt++) {
+    try {
+      return await fn();
+    } catch (error) {
+      if (attempt === maxRetries || !isRetriableError(error)) {
+        throw error;
+      }
+      const delay = baseDelay * Math.pow(2, attempt) + Math.random() * 500;
+      console.warn(`[ErrorRecovery] Transient error: ${error.message || error}. Retrying in ${Math.round(delay)}ms (attempt ${attempt + 1}/${maxRetries})...`);
+      await new Promise(r => setTimeout(r, delay));
+    }
+  }
+}
+
 export { CircuitBreaker, ERROR_PATTERNS };
 
 export default {
@@ -212,4 +239,6 @@ export default {
     withCircuitBreaker,
     CircuitBreaker,
     ERROR_PATTERNS,
+    isRetriableError,
+    retryWithBackoff
 };

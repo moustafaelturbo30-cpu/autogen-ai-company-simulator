@@ -15,6 +15,7 @@ import { smartSearch, isWebSearchConfigured, webFetch, webSearch } from './webSe
 import { buildModularSystemPrompt } from '../prompts/index.js';
 import { compressForLLM } from './context-compressor.js';
 import timeAwareness from '../systems/time_awareness.js';
+import { isRetriableError } from '../utils/error-recovery.js';
 import fsPromises from 'fs/promises';
 import path from 'path';
 
@@ -319,6 +320,14 @@ async function withRetry(fn, maxAttempts = MAX_RETRY_ATTEMPTS, label = '') {
 			return await fn(attempt);
 		} catch (err) {
 			lastError = err;
+			// Use transient error classification
+			if (isRetriableError(err)) {
+				if (err instanceof LLMError) {
+					err.retryable = true;
+				} else {
+					err.retryable = true;
+				}
+			}
 			// لا نعيد المحاولة للأخطاء غير القابلة للإعادة
 			if (err instanceof LLMError && !err.retryable) throw err;
 

@@ -198,6 +198,12 @@ export async function verifyReasoningGate({ toolName, params, messages, context 
         }
         sessionConsecutiveDiagnosticCounts.set(context.sid, consecutiveCount + 1);
         sessionLastDiagnosticTimestamps.set(context.sid, Date.now());
+        if (consecutiveCount + 1 >= DECISIVE_MUTATION_SOFT_LIMIT) {
+            return {
+                allowed: true,
+                warning: `⚠️ Warning: Consecutive diagnostics count is high (${consecutiveCount + 1}/${DECISIVE_MUTATION_THRESHOLD}). Optimize your remaining steps and pivot to file edits.`
+            };
+        }
     } else if (EDIT_TOOLS.has(toolName)) {
         sessionConsecutiveDiagnosticCounts.set(context.sid, 0);
     }

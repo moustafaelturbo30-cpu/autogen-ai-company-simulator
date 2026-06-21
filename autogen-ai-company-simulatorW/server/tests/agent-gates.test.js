@@ -177,43 +177,56 @@ describe('verifyReasoningGate', () => {
         });
     });
 
-    test('blocks fourth consecutive diagnostic tool execution and resets count after edit tool', async () => {
+    test('blocks consecutive diagnostic tool execution exceeding threshold and resets count after edit tool', async () => {
         const sid = `diagnostic_consecutive_${Date.now()}`;
         const context = { sid, workspacePath: tmpDir };
 
-        const r1 = await verifyReasoningGate({
-            toolName: 'grep_search',
-            params: { query: 'foo', SearchPath: tmpDir },
-            messages: [],
-            context
-        });
-        expect(r1.allowed).toBe(true);
+        // Make 14 diagnostic calls (should be allowed with no warning)
+        for (let i = 0; i < 14; i++) {
+            const r = await verifyReasoningGate({
+                toolName: 'list_dir',
+                params: { DirectoryPath: tmpDir },
+                messages: [],
+                context
+            });
+            expect(r.allowed).toBe(true);
+            expect(r.warning).toBeUndefined();
+        }
 
-        const r2 = await verifyReasoningGate({
+        // The 15th call should be allowed but trigger a soft warning
+        const rSoft = await verifyReasoningGate({
             toolName: 'list_dir',
             params: { DirectoryPath: tmpDir },
             messages: [],
             context
         });
-        expect(r2.allowed).toBe(true);
+        expect(rSoft.allowed).toBe(true);
+        console.log('rSoft result:', rSoft);
+        expect(rSoft.warning).toBeDefined();
+        expect(rSoft.warning).toContain('Consecutive');
 
-        const r3 = await verifyReasoningGate({
-            toolName: 'read_file',
-            params: { path: 'some-file.txt' },
+        // Make 5 more calls to reach the DECISIVE_MUTATION_THRESHOLD (20)
+        for (let i = 0; i < 5; i++) {
+            const r = await verifyReasoningGate({
+                toolName: 'list_dir',
+                params: { DirectoryPath: tmpDir },
+                messages: [],
+                context
+            });
+            expect(r.allowed).toBe(true);
+        }
+
+        // The 21st call should be blocked by DECISIVE MUTATION LAW
+        const rBlocked = await verifyReasoningGate({
+            toolName: 'list_dir',
+            params: { DirectoryPath: tmpDir },
             messages: [],
             context
         });
-        expect(r3.allowed).toBe(true);
+        expect(rBlocked.allowed).toBe(false);
+        expect(rBlocked.reason).toContain('DECISIVE MUTATION LAW');
 
-        const r4 = await verifyReasoningGate({
-            toolName: 'grep_search',
-            params: { query: 'bar', SearchPath: tmpDir },
-            messages: [],
-            context
-        });
-        expect(r4.allowed).toBe(false);
-        expect(r4.reason).toContain('DECISIVE MUTATION LAW');
-
+        // Edit tool call should reset the diagnostic count
         const rEdit = await verifyReasoningGate({
             toolName: 'write_to_file',
             params: { path: 'some-file.txt', content: 'test' },
@@ -222,13 +235,15 @@ describe('verifyReasoningGate', () => {
         });
         expect(rEdit.allowed).toBe(true);
 
-        const r5 = await verifyReasoningGate({
-            toolName: 'grep_search',
-            params: { query: 'bar', SearchPath: tmpDir },
+        // A new diagnostic call should be allowed again
+        const rAllowedAgain = await verifyReasoningGate({
+            toolName: 'list_dir',
+            params: { DirectoryPath: tmpDir },
             messages: [],
             context
         });
-        expect(r5.allowed).toBe(true);
+        expect(rAllowedAgain.allowed).toBe(true);
+        expect(rAllowedAgain.warning).toBeUndefined();
     });
 
     test('blocks consecutive duplicate search queries and resets after non-search tool', async () => {
