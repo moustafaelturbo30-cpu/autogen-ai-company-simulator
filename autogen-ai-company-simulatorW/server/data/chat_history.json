@@ -91,12 +91,18 @@
           "role": "assistant",
           "content": "\n\n__ACTIVITY__:{\"id\":\"act_1782063800548_0e9ek1\",\"type\":\"agent_activity\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"action\":\"list_dir\",\"label\":\"Scanning directory\",\"text\":\"Scanning directory\",\"status\":\"pending\",\"file\":\".\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782063800548_0e9ek1\",\"type\":\"agent_activity\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"label\":\"Listed . (0 dirs, 7 files)\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782063800548_0e9ek1\",\"type\":\"agent_analyzed\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"label\":\"Scanned folder\",\"status\":\"done\",\"success\":true,\"file\":\".\",\"language\":\"FOLDER\",\"text\":\"📁 . (0 directories, 7 files):\\n📄 index.html (0.8 KB)\\n📄 package-lock.json (90.5 KB)\\n📄 package.json (0.6 KB)\\n📄 postcss.config.js (0.1 KB)\\n📄 tailwind.config.js (0.6 KB)\\n📄 tsconfig.json (0.5 KB)\\n📄 vite.config.ts (0.2 KB)\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782063898041_95keeh\",\"type\":\"agent_activity\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"action\":\"view_file\",\"label\":\"Reading file\",\"text\":\"Reading file\",\"status\":\"pending\",\"file\":\"package.json\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782063898041_95keeh\",\"type\":\"agent_analyzed\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"file\":\"package.json\",\"language\":\"JSON\",\"startLine\":1,\"endLine\":29,\"label\":\"Read package.json\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782063953074_3srq26\",\"type\":\"agent_activity\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"action\":\"find_by_name\",\"label\":\"Finding file\",\"text\":\"Finding file\",\"status\":\"pending\",\"file\":\".\",\"query\":\"*\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782063953074_3srq26\",\"type\":\"agent_searched\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"query\":\"*\",\"resultsCount\":7,\"label\":\"Found *\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782064013536_fuqcjp\",\"type\":\"agent_activity\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"action\":\"view_file\",\"label\":\"Reading file\",\"text\":\"Reading file\",\"status\":\"pending\",\"file\":\"index.html\"}\n\n\n\n__ACTIVITY__:{\"id\":\"act_1782064013536_fuqcjp\",\"type\":\"agent_analyzed\",\"agentId\":\"genius\",\"agentName\":\"العبقري\",\"file\":\"index.html\",\"language\":\"HTML\",\"startLine\":1,\"endLine\":27,\"label\":\"Read index.html\"}\n\n",
           "timestamp": 1782064013600
+        },
+        {
+          "id": "msg_1782065720994_can5",
+          "role": "user",
+          "content": "هل اكتملت اللعبه",
+          "timestamp": 1782065720994
         }
       ],
       "createdAt": 1782061770847,
-      "updatedAt": 1782064013600
+      "updatedAt": 1782065720994
     }
   },
   "created": 1766255177823,
-  "lastSaved": 1782064013600
+  "lastSaved": 1782065720994
 }
