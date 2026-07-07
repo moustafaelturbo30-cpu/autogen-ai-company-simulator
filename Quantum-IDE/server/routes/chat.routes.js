@@ -301,12 +301,12 @@ app.post('/api/terminal/approve', async (req, res) => {
 		const { sandboxExec } = await import('../core/sandbox-executor.js');
 		const execResult = await sandboxExec({
 			command: commandData.command,
-			cwd: commandData.cwd || commandData.workdir || process.cwd(),
-			timeout: 3 * 60 * 1000
+			workspacePath: commandData.cwd || commandData.workdir || commandData.workspacePath || process.cwd(),
+			timeoutMs: 3 * 60 * 1000
 		});
 		pendingTerminalCommands.delete(cmdId);
-		const output = execResult?.output || execResult?.stdout || '';
-		const ok = execResult?.success !== false && (execResult?.exitCode === undefined || execResult.exitCode === 0);
+		const output = [execResult?.stdout, execResult?.stderr].filter(Boolean).join('\n');
+		const ok = execResult?.success === true;
 		log(`[Terminal Approve] ⚙️ Executed legacy pending command directly (ok=${ok}): ${commandData.command}`);
 		return res.json({ success: ok, output, error: ok ? undefined : (output || 'Command failed') });
 	} catch (error) {
