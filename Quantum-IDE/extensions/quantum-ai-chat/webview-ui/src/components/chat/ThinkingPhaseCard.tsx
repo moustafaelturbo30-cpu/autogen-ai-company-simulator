@@ -3,7 +3,7 @@
 // 🧠 THINKING PHASE CARD - Antigravity-Style Multi-Phase Thinking Display
 // ═══════════════════════════════════════════════════════════════════════════════
 
-import React, { memo, memo } from 'react';
+import React, { memo } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, FolderSearch, FileText, Check, Loader } from 'lucide-react';
 

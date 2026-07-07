@@ -18,15 +18,15 @@ import {
 import { getToolsForIntent } from '../tools/tool-router.js';
 import { chatWithModel } from './llm.js';
 
-// PHASE 56: Raised from 12 → 50 to match the universal native loop, so the
-// agent doesn't stop at 12 tool calls on long-running tasks.
-const MAX_ITERATIONS = 50;
+// PHASE 57: match the universal native loop — no meaningful hard iteration cap.
+// The loop is bounded by progress and a generous wall-clock budget, so long
+// tasks run to completion instead of dying at an arbitrary count.
+const MAX_ITERATIONS = Number(process.env.QUANTUM_MAX_ITERATIONS || 10000);
 const OUTPUT_MAX_CHARS = 12_000;
 
-// PHASE FIX — Stall Guard: حد زمني إجمالي على حلقة ReAct لمنع التجمد.
-// PHASE 56: raised from 4 → 8 minutes to match the universal loop budget and
-// give complex tasks enough breathing room.
-const MAX_LOOP_DURATION_MS = 8 * 60 * 1000;
+// PHASE 57: wall-clock budget raised 8 min → 120 min to match the universal
+// loop. Override with QUANTUM_MAX_LOOP_MINUTES.
+const MAX_LOOP_DURATION_MS = Number(process.env.QUANTUM_MAX_LOOP_MINUTES || 120) * 60 * 1000;
 
 const FILE_TOOLS = new Set([
 	'write_to_file', 'write_file', 'replace_file_content', 'edit_file',

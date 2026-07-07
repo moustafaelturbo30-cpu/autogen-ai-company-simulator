@@ -260,4 +260,58 @@ const resumeStreamHandler = async (req, res) => {
 };
 
 app.post('/api/chat/resume-stream', resumeStreamHandler);
+
+// -----------------------------------------------------------------------------
+// ✅ PHASE 57: /api/terminal/approve — approval endpoint for TerminalCard
+// The webview's TerminalCard calls this when the user clicks Run/Reject.
+// Without it, cards stayed in 'running' forever (the old ChatService module
+// was missing from the repo entirely).
+// -----------------------------------------------------------------------------
+app.post('/api/terminal/approve', async (req, res) => {
+	try {
+		const { cmdId, approved } = req.body || {};
+		if (!cmdId) return res.status(400).json({ success: false, error: 'Missing cmdId' });
+
+		const commandData = pendingTerminalCommands.get(cmdId);
+		if (!commandData) {
+			return res.status(404).json({ success: false, error: 'Command request not found or expired' });
+		}
+
+		if (!approved) {
+			pendingTerminalCommands.delete(cmdId);
+			if (typeof commandData.reject === 'function') {
+				try { commandData.reject(new Error('Rejected by user')); } catch { /* already settled */ }
+			} else if (typeof commandData.resolve === 'function') {
+				try { commandData.resolve({ approved: false }); } catch { /* already settled */ }
+			}
+			log(`[Terminal Approve] ❌ User rejected command: ${commandData.command}`);
+			return res.json({ success: true, output: 'Command rejected by user.' });
+		}
+
+		// Approved — if the agent loop is awaiting a promise, resolve it; the
+		// command output flows back through the normal SSE stream (cmd_output).
+		if (typeof commandData.resolve === 'function') {
+			try { commandData.resolve({ approved: true }); } catch { /* already settled */ }
+			pendingTerminalCommands.delete(cmdId);
+			log(`[Terminal Approve] ✅ User approved command: ${commandData.command}`);
+			return res.json({ success: true, output: 'Command approved — execution continues in the agent stream.' });
+		}
+
+		// Legacy entries without a resolver: execute directly via the sandbox.
+		const { sandboxExec } = await import('../core/sandbox-executor.js');
+		const execResult = await sandboxExec({
+			command: commandData.command,
+			cwd: commandData.cwd || commandData.workdir || process.cwd(),
+			timeout: 3 * 60 * 1000
+		});
+		pendingTerminalCommands.delete(cmdId);
+		const output = execResult?.output || execResult?.stdout || '';
+		const ok = execResult?.success !== false && (execResult?.exitCode === undefined || execResult.exitCode === 0);
+		log(`[Terminal Approve] ⚙️ Executed legacy pending command directly (ok=${ok}): ${commandData.command}`);
+		return res.json({ success: ok, output, error: ok ? undefined : (output || 'Command failed') });
+	} catch (error) {
+		console.error('[Terminal Approve] ❌ Error:', error);
+		return res.status(500).json({ success: false, error: error.message });
+	}
+});
 }
