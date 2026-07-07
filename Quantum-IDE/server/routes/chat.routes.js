@@ -42,17 +42,17 @@ ${selection}
 		const model = process.env.CHAT_MODEL || 'mistral-large-latest';
 		const finalMessages = [{ role: 'system', content: systemPrompt }, { role: 'user', content: instruction }];
 
-		// We can use the standard chatWithModel stream or directly call ollama
-		const { chatWithModel } = await import('./core/llm.js');
+		// PHASE 57 FIX: `await import('./core/llm.js')` pointed to a non-existent
+		// path (server/routes/core/llm.js) and crashed every Ctrl+K inline edit.
+		// chatWithModel is already injected into setupChatRoutes — use it directly.
 		const response = await chatWithModel(model, finalMessages, { temperature: 0.1 }); // Low temp for precision
 
-		// Clean up markdown block if the model returned it despite instructions
+		// Clean up markdown fences if the model returned them despite instructions.
+		// PHASE 57 FIX: the old code split on the literal string "backslash n",
+		// not real newlines — fenced responses were wiped to EMPTY code.
 		let newCode = response;
-		if (newCode.startsWith('```') && newCode.endsWith('```')) {
-			const lines = newCode.split('\\n');
-			lines.shift(); // remove first ```lang
-			lines.pop(); // remove last ```
-			newCode = lines.join('\\n');
+		if (newCode.startsWith('```') && newCode.trimEnd().endsWith('```')) {
+			newCode = newCode.replace(/^```[a-zA-Z0-9]*\r?\n?/, '').replace(/\r?\n?```\s*$/, '');
 		}
 
 		res.json({ success: true, code: newCode });
