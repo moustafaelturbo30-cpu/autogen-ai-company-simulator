@@ -37,7 +37,15 @@ class BrowserAgent {
 				timestamp: Date.now()
 			});
 		}
-		const navResult = await this.engine.goto(url);
+		// PHASE 57 FIX: dev servers often need a few seconds to boot. A single
+		// failed navigation used to close the browser instantly ("opens then
+		// closes"). Retry navigation up to 3 times before giving up.
+		let navResult = await this.engine.goto(url);
+		for (let attempt = 2; !navResult.success && attempt <= 3; attempt++) {
+			console.warn(`[BrowserAgent] ⚠️ Navigation failed (${navResult.error}) — retry ${attempt}/3 in 3s...`);
+			await new Promise(r => setTimeout(r, 3000));
+			navResult = await this.engine.goto(url);
+		}
 		if (!navResult.success) {
 			await this.engine.close();
 			return {

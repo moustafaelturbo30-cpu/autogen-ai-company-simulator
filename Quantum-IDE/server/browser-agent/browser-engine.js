@@ -541,16 +541,38 @@ class BrowserEngine {
 			throw new Error('Playwright not installed. Run: npm install playwright && npx playwright install chromium');
 		}
 
-		console.log('[BrowserEngine] 🚀 Launching Chromium...');
+		console.log('[BrowserEngine] 🚀 Launching browser...');
 		const isHeadless = process.env.BROWSER_HEADLESS === 'false' ? false : (options.headless !== false);
-		this.browser = await playwright.chromium.launch({
+		const launchOpts = {
 			headless: isHeadless,
 			args: [
 				'--no-sandbox',
 				'--disable-setuid-sandbox',
 				...(isHeadless ? [] : ['--start-maximized'])
 			]
-		});
+		};
+		// PHASE 57 FIX: "browser fails to launch / opens and closes instantly".
+		// Playwright's bundled Chromium is NOT downloaded unless `npx playwright
+		// install chromium` was run — chromium.launch() then throws "Executable
+		// doesn't exist" immediately. Try the user's system Google Chrome first
+		// (channel: 'chrome' — no download needed, matches user expectation),
+		// then Edge, then the bundled Chromium, with an actionable error.
+		try {
+			this.browser = await playwright.chromium.launch({ ...launchOpts, channel: 'chrome' });
+			console.log('[BrowserEngine] ✅ Launched system Google Chrome (channel: chrome).');
+		} catch (chromeErr) {
+			try {
+				this.browser = await playwright.chromium.launch({ ...launchOpts, channel: 'msedge' });
+				console.log('[BrowserEngine] ✅ Launched system Microsoft Edge (channel: msedge).');
+			} catch (edgeErr) {
+				try {
+					this.browser = await playwright.chromium.launch(launchOpts);
+					console.log('[BrowserEngine] ✅ Launched bundled Chromium.');
+				} catch (chromiumErr) {
+					throw new Error(`Browser launch failed on all channels.\n- System Chrome: ${chromeErr.message}\n- System Edge: ${edgeErr.message}\n- Bundled Chromium: ${chromiumErr.message}\n\nFix: install Google Chrome, or run: npx playwright install chromium`);
+				}
+			}
+		}
 
 		const contextOptions = {
 			viewport: isHeadless ? { width: 1920, height: 1080 } : null,
