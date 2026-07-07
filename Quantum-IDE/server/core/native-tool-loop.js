@@ -171,6 +171,8 @@ export async function runNativeToolLoop({
 
 	// PHASE 56: Stall guard start time — same protection the Gemini path has.
 	const loopStartTime = Date.now();
+	// PHASE 57: No-progress guard state — "tool|args" key → consecutive failure count.
+	const _failureCounts = new Map();
 
 	for (let i = 0; i < MAX_ITERATIONS; i++) {
 		// ── Stall guard: لو الـ loop استغرق أكتر من الحد، نوقف بأمان ──
