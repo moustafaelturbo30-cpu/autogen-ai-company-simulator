@@ -161,6 +161,8 @@ export async function runNativeToolLoop({
 	let fullText = '';
 	let fileOpsEmitted = 0;
 	let hasRunSelfCheck = false;
+	// PHASE 57: has any verification step (run_command / bash / browser) succeeded?
+	let terminalVerified = false;
 
 	log(`[NativeToolLoop] 🔧 Starting | model=${model} | tools=${tools.length} | intent=${options.intent}`);
 
