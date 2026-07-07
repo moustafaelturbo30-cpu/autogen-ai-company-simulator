@@ -1,0 +1,14 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[user]
+	email = moustafa@quantum-ide.local
+	name = Moustafa
+[remote "origin"]
+	url = https://oauth2:glpat-SxvwSS7IfTlekLEA2S8EXWM6MQpvOjEKdTpudW82aQ8.01.170fxe3ib@gitlab.com/quantum-ide-group/quantum-ide-project.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
