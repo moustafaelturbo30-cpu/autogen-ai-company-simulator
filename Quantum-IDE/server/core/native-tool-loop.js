@@ -258,6 +258,17 @@ Please make the necessary fixes now.`
 				log('[NativeToolLoop] 🌟 Critic approved work!');
 			}
 
+			// PHASE 57: Mandatory verification — files changed but nothing was ever run.
+			if (fileOpsEmitted > 0 && !terminalVerified &&
+				!workingMessages.some(m => m.role === 'user' && typeof m.content === 'string' && m.content.includes('⚠️ Verification required:'))) {
+				log('[NativeToolLoop] 🧪 Files modified but no verification command was run — requesting verification');
+				workingMessages.push({
+					role: 'user',
+					content: '⚠️ Verification required: You modified files but never verified them. Run the appropriate command now (build/test/lint, e.g. `npm run build` or `npm test`) — or use the `browser` tool for web UIs — confirm the result, then finish.'
+				});
+				continue;
+			}
+
 			const verifyResult = await verifyTaskCompletion(workingMessages, { sid, workspacePath });
 			if (!verifyResult.verified) {
 				const failCount = workingMessages.filter(m =>
