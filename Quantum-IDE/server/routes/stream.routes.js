@@ -37,7 +37,11 @@ const AGENTS = AGENT_DEFINITIONS;
 // 📌 Constants — Single Source of Truth
 // ═══════════════════════════════════════════════════════════════════
 const MAX_REACT_ITERATIONS = 1000; // Increased to 1000 — was 5 (requested by user)
-const CMD_EXEC_TIMEOUT_MS = 0;
+// PHASE 57: A hung command must never freeze the server. execSafeCommand uses
+// spawnSync, which blocks the WHOLE Node event loop — with an infinite timeout (0)
+// one stuck command froze SSE, terminal cards and every other request forever.
+// Default 3 minutes; override with QUANTUM_CMD_TIMEOUT_MS.
+const CMD_EXEC_TIMEOUT_MS = Number(process.env.QUANTUM_CMD_TIMEOUT_MS || 180000);
 const CMD_MAX_BUFFER_BYTES = 512 * 1024;
 const CMD_OUTPUT_MAX_CHARS = 8_000;
 const HISTORY_WINDOW = 20;

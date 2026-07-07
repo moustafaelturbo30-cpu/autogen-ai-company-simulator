@@ -20,14 +20,19 @@ import { getToolsForIntent } from '../tools/tool-router.js';
 import { getTrace, endTrace } from './agent-tracer.js';
 import { emitCommitSuggestion } from './smart-diff-engine.js';
 
-// PHASE 56: Raised from 10 → 50 so the agent can chain more tool calls before giving up.
-// A 4-minute wall-clock stall guard (below) still kills runaway loops safely.
-const MAX_ITERATIONS = 50;
+// PHASE 57: No meaningful hard iteration cap anymore. The loop is bounded by
+// PROGRESS, not by count: a no-progress guard stops the loop only when the agent
+// keeps repeating the exact same failing tool call, and a generous wall-clock
+// budget catches true runaways. Long tasks are allowed to run to completion.
+const MAX_ITERATIONS = Number(process.env.QUANTUM_MAX_ITERATIONS || 10000);
 const OUTPUT_MAX_CHARS = 12_000;
-// PHASE 56: Stall Guard — total wall-clock budget for the whole ReAct loop.
-// Prevents infinite loops (the user reported the agent stopping at ~12 tool calls;
-// the old hard cap was exactly 10 in the OpenAI path and 12 in the Gemini path).
-const MAX_LOOP_DURATION_MS = 8 * 60 * 1000;
+// PHASE 57: Wall-clock budget raised 8 min → 120 min (the old 8-minute guard was
+// what killed long tasks halfway). Override with QUANTUM_MAX_LOOP_MINUTES.
+const MAX_LOOP_DURATION_MS = Number(process.env.QUANTUM_MAX_LOOP_MINUTES || 120) * 60 * 1000;
+// PHASE 57: No-progress guard thresholds — identical failing tool calls tolerated
+// before corrective feedback is injected / the loop stops with a clear report.
+const REPEAT_FAILURE_HINT_AT = 2;   // 2nd identical failure → inject corrective hint
+const REPEAT_FAILURE_STOP_AT = 4;   // 4th identical failure → stop gracefully
 
 const FILE_TOOLS = new Set([
 	'write_to_file', 'write_file', 'replace_file_content', 'edit_file',
