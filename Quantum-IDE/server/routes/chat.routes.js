@@ -42,17 +42,17 @@ ${selection}
 		const model = process.env.CHAT_MODEL || 'mistral-large-latest';
 		const finalMessages = [{ role: 'system', content: systemPrompt }, { role: 'user', content: instruction }];
 
-		// We can use the standard chatWithModel stream or directly call ollama
-		const { chatWithModel } = await import('./core/llm.js');
+		// PHASE 57 FIX: `await import('./core/llm.js')` pointed to a non-existent
+		// path (server/routes/core/llm.js) and crashed every Ctrl+K inline edit.
+		// chatWithModel is already injected into setupChatRoutes — use it directly.
 		const response = await chatWithModel(model, finalMessages, { temperature: 0.1 }); // Low temp for precision
 
-		// Clean up markdown block if the model returned it despite instructions
+		// Clean up markdown fences if the model returned them despite instructions.
+		// PHASE 57 FIX: the old code split on the literal string "backslash n",
+		// not real newlines — fenced responses were wiped to EMPTY code.
 		let newCode = response;
-		if (newCode.startsWith('```') && newCode.endsWith('```')) {
-			const lines = newCode.split('\\n');
-			lines.shift(); // remove first ```lang
-			lines.pop(); // remove last ```
-			newCode = lines.join('\\n');
+		if (newCode.startsWith('```') && newCode.trimEnd().endsWith('```')) {
+			newCode = newCode.replace(/^```[a-zA-Z0-9]*\r?\n?/, '').replace(/\r?\n?```\s*$/, '');
 		}
 
 		res.json({ success: true, code: newCode });
@@ -260,4 +260,58 @@ const resumeStreamHandler = async (req, res) => {
 };
 
 app.post('/api/chat/resume-stream', resumeStreamHandler);
+
+// -----------------------------------------------------------------------------
+// ✅ PHASE 57: /api/terminal/approve — approval endpoint for TerminalCard
+// The webview's TerminalCard calls this when the user clicks Run/Reject.
+// Without it, cards stayed in 'running' forever (the old ChatService module
+// was missing from the repo entirely).
+// -----------------------------------------------------------------------------
+app.post('/api/terminal/approve', async (req, res) => {
+	try {
+		const { cmdId, approved } = req.body || {};
+		if (!cmdId) return res.status(400).json({ success: false, error: 'Missing cmdId' });
+
+		const commandData = pendingTerminalCommands.get(cmdId);
+		if (!commandData) {
+			return res.status(404).json({ success: false, error: 'Command request not found or expired' });
+		}
+
+		if (!approved) {
+			pendingTerminalCommands.delete(cmdId);
+			if (typeof commandData.reject === 'function') {
+				try { commandData.reject(new Error('Rejected by user')); } catch { /* already settled */ }
+			} else if (typeof commandData.resolve === 'function') {
+				try { commandData.resolve({ approved: false }); } catch { /* already settled */ }
+			}
+			log(`[Terminal Approve] ❌ User rejected command: ${commandData.command}`);
+			return res.json({ success: true, output: 'Command rejected by user.' });
+		}
+
+		// Approved — if the agent loop is awaiting a promise, resolve it; the
+		// command output flows back through the normal SSE stream (cmd_output).
+		if (typeof commandData.resolve === 'function') {
+			try { commandData.resolve({ approved: true }); } catch { /* already settled */ }
+			pendingTerminalCommands.delete(cmdId);
+			log(`[Terminal Approve] ✅ User approved command: ${commandData.command}`);
+			return res.json({ success: true, output: 'Command approved — execution continues in the agent stream.' });
+		}
+
+		// Legacy entries without a resolver: execute directly via the sandbox.
+		const { sandboxExec } = await import('../core/sandbox-executor.js');
+		const execResult = await sandboxExec({
+			command: commandData.command,
+			workspacePath: commandData.cwd || commandData.workdir || commandData.workspacePath || process.cwd(),
+			timeoutMs: 3 * 60 * 1000
+		});
+		pendingTerminalCommands.delete(cmdId);
+		const output = [execResult?.stdout, execResult?.stderr].filter(Boolean).join('\n');
+		const ok = execResult?.success === true;
+		log(`[Terminal Approve] ⚙️ Executed legacy pending command directly (ok=${ok}): ${commandData.command}`);
+		return res.json({ success: ok, output, error: ok ? undefined : (output || 'Command failed') });
+	} catch (error) {
+		console.error('[Terminal Approve] ❌ Error:', error);
+		return res.status(500).json({ success: false, error: error.message });
+	}
+});
 }

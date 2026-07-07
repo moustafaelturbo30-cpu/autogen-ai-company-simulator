@@ -20,14 +20,19 @@ import { getToolsForIntent } from '../tools/tool-router.js';
 import { getTrace, endTrace } from './agent-tracer.js';
 import { emitCommitSuggestion } from './smart-diff-engine.js';
 
-// PHASE 56: Raised from 10 → 50 so the agent can chain more tool calls before giving up.
-// A 4-minute wall-clock stall guard (below) still kills runaway loops safely.
-const MAX_ITERATIONS = 50;
+// PHASE 57: No meaningful hard iteration cap anymore. The loop is bounded by
+// PROGRESS, not by count: a no-progress guard stops the loop only when the agent
+// keeps repeating the exact same failing tool call, and a generous wall-clock
+// budget catches true runaways. Long tasks are allowed to run to completion.
+const MAX_ITERATIONS = Number(process.env.QUANTUM_MAX_ITERATIONS || 10000);
 const OUTPUT_MAX_CHARS = 12_000;
-// PHASE 56: Stall Guard — total wall-clock budget for the whole ReAct loop.
-// Prevents infinite loops (the user reported the agent stopping at ~12 tool calls;
-// the old hard cap was exactly 10 in the OpenAI path and 12 in the Gemini path).
-const MAX_LOOP_DURATION_MS = 8 * 60 * 1000;
+// PHASE 57: Wall-clock budget raised 8 min → 120 min (the old 8-minute guard was
+// what killed long tasks halfway). Override with QUANTUM_MAX_LOOP_MINUTES.
+const MAX_LOOP_DURATION_MS = Number(process.env.QUANTUM_MAX_LOOP_MINUTES || 120) * 60 * 1000;
+// PHASE 57: No-progress guard thresholds — identical failing tool calls tolerated
+// before corrective feedback is injected / the loop stops with a clear report.
+const REPEAT_FAILURE_HINT_AT = 2;   // 2nd identical failure → inject corrective hint
+const REPEAT_FAILURE_STOP_AT = 4;   // 4th identical failure → stop gracefully
 
 const FILE_TOOLS = new Set([
 	'write_to_file', 'write_file', 'replace_file_content', 'edit_file',
@@ -156,6 +161,8 @@ export async function runNativeToolLoop({
 	let fullText = '';
 	let fileOpsEmitted = 0;
 	let hasRunSelfCheck = false;
+	// PHASE 57: has any verification step (run_command / bash / browser) succeeded?
+	let terminalVerified = false;
 
 	log(`[NativeToolLoop] 🔧 Starting | model=${model} | tools=${tools.length} | intent=${options.intent}`);
 
@@ -164,6 +171,8 @@ export async function runNativeToolLoop({
 
 	// PHASE 56: Stall guard start time — same protection the Gemini path has.
 	const loopStartTime = Date.now();
+	// PHASE 57: No-progress guard state — "tool|args" key → consecutive failure count.
+	const _failureCounts = new Map();
 
 	for (let i = 0; i < MAX_ITERATIONS; i++) {
 		// ── Stall guard: لو الـ loop استغرق أكتر من الحد، نوقف بأمان ──
@@ -247,6 +256,17 @@ Please make the necessary fixes now.`
 					continue;
 				}
 				log('[NativeToolLoop] 🌟 Critic approved work!');
+			}
+
+			// PHASE 57: Mandatory verification — files changed but nothing was ever run.
+			if (fileOpsEmitted > 0 && !terminalVerified &&
+				!workingMessages.some(m => m.role === 'user' && typeof m.content === 'string' && m.content.includes('⚠️ Verification required:'))) {
+				log('[NativeToolLoop] 🧪 Files modified but no verification command was run — requesting verification');
+				workingMessages.push({
+					role: 'user',
+					content: '⚠️ Verification required: You modified files but never verified them. Run the appropriate command now (build/test/lint, e.g. `npm run build` or `npm test`) — or use the `browser` tool for web UIs — confirm the result, then finish.'
+				});
+				continue;
 			}
 
 			const verifyResult = await verifyTaskCompletion(workingMessages, { sid, workspacePath });
@@ -366,9 +386,36 @@ Please make the necessary fixes now.`
 			}
 			_trace.toolEnd(_traceIdx, result);
 
+			// PHASE 57: No-progress guard — stop repeating the SAME failing call.
+			const _failKey = `${toolName}|${JSON.stringify(args)}`;
+			if (result?.success === false) {
+				const _fails = (_failureCounts.get(_failKey) || 0) + 1;
+				_failureCounts.set(_failKey, _fails);
+				if (_fails >= REPEAT_FAILURE_STOP_AT) {
+					log(`[NativeToolLoop] 🛑 No-progress guard: ${toolName} failed ${_fails}x with identical args — stopping gracefully`);
+					workingMessages.push({ role: 'tool', tool_call_id: tc.id, content: String(result?.output || 'failed').slice(0, OUTPUT_MAX_CHARS) });
+					sendSSE({ type: 'task_complete', agentId: agentId || agentKey, agentName: agentName || agentKey, status: 'no_progress', reason: `Repeated identical failure in ${toolName}` });
+					return {
+						text: fullText + `\n\n⚠️ توقفت المهمة: الأداة ${toolName} فشلت ${_fails} مرات متتالية بنفس المدخلات. آخر خطأ:\n${String(result?.output || '').slice(0, 500)}`,
+						fileOpsEmitted,
+						iterations: i + 1,
+						noProgress: true
+					};
+				}
+				if (_fails >= REPEAT_FAILURE_HINT_AT) {
+					result.output = `${result?.output || ''}\n\n🛑 SYSTEM HINT: You have now made this EXACT same failing call ${_fails} times. Do NOT retry it unchanged. First call view_file to re-read the current file state, then take a DIFFERENT approach (different TargetContent, a different tool, or write_to_file for a full rewrite).`;
+				}
+			} else {
+				_failureCounts.delete(_failKey);
+			}
+
 			if (result?.success !== false) {
 				if (FILE_TOOLS.has(toolName)) {
 					fileOpsEmitted++;
+				}
+				// PHASE 57: successful verification step → completion gate satisfied.
+				if (toolName === 'run_command' || toolName === 'bash' || toolName === 'browser') {
+					terminalVerified = true;
 				}
 				try {
 					const { saveCheckpoint, loadCheckpoint } = await import('./session-checkpoint.js');

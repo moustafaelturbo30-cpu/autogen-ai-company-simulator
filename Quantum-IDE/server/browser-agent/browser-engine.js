@@ -136,7 +136,8 @@ class BrowserEngine {
 						style.id = 'agent-border-style';
 						style.textContent = `
 							@keyframes agent-pulse-blue { 0% { border-color: rgba(0,120,255,0.6); box-shadow: inset 0 0 15px 2px rgba(0,120,255,0.15), 0 0 8px 1px rgba(0,120,255,0.2); } 50% { border-color: rgba(0,160,255,0.85); box-shadow: inset 0 0 20px 3px rgba(0,140,255,0.25), 0 0 12px 2px rgba(0,140,255,0.3); } 100% { border-color: rgba(0,120,255,0.6); box-shadow: inset 0 0 15px 2px rgba(0,120,255,0.15), 0 0 8px 1px rgba(0,120,255,0.2); } }
-							.agent-active-border { position: fixed !important; top: 0; left: 0; width: 100vw; height: 100vh; border: 3px solid rgba(0,120,255,0.6) !important; box-shadow: inset 0 0 15px 2px rgba(0,120,255,0.15), 0 0 8px 1px rgba(0,120,255,0.2) !important; z-index: 2147483647 !important; pointer-events: auto !important; cursor: not-allowed !important; animation: agent-pulse-blue 2.5s infinite ease-in-out !important; box-sizing: border-box !important; }
+							/* PHASE 57 FIX: pointer-events was 'auto' — the overlay sat at max z-index over the whole viewport and swallowed EVERY click, including the agent's own Playwright clicks. All browser actions failed with 'intercepts pointer events'. Must be 'none'. */
+							.agent-active-border { position: fixed !important; top: 0; left: 0; width: 100vw; height: 100vh; border: 3px solid rgba(0,120,255,0.6) !important; box-shadow: inset 0 0 15px 2px rgba(0,120,255,0.15), 0 0 8px 1px rgba(0,120,255,0.2) !important; z-index: 2147483647 !important; pointer-events: none !important; animation: agent-pulse-blue 2.5s infinite ease-in-out !important; box-sizing: border-box !important; }
 							.agent-stop-btn { position: fixed !important; bottom: 20px !important; left: 50% !important; transform: translateX(-50%) !important; padding: 10px 28px !important; background-color: #ff3b30 !important; color: #fff !important; border: none !important; border-radius: 6px !important; font-family: system-ui, -apple-system, sans-serif !important; font-size: 13px !important; font-weight: 600 !important; cursor: pointer !important; box-shadow: 0 4px 12px rgba(255,59,48,0.4) !important; z-index: 2147483647 !important; pointer-events: auto !important; }
 						`;
 						document.head.appendChild(style);
@@ -317,8 +318,8 @@ class BrowserEngine {
 								inset 0 0 15px 2px rgba(0, 120, 255, 0.15),
 								0 0 8px 1px rgba(0, 120, 255, 0.2) !important;
 							z-index: 2147483647 !important;
-							pointer-events: auto !important;
-							cursor: not-allowed !important;
+							/* PHASE 57 FIX: was 'auto' — blocked ALL clicks incl. the agent's own */
+							pointer-events: none !important;
 							animation: agent-pulse-blue 2.5s infinite ease-in-out !important;
 							box-sizing: border-box !important;
 						}
@@ -540,16 +541,38 @@ class BrowserEngine {
 			throw new Error('Playwright not installed. Run: npm install playwright && npx playwright install chromium');
 		}
 
-		console.log('[BrowserEngine] 🚀 Launching Chromium...');
+		console.log('[BrowserEngine] 🚀 Launching browser...');
 		const isHeadless = process.env.BROWSER_HEADLESS === 'false' ? false : (options.headless !== false);
-		this.browser = await playwright.chromium.launch({
+		const launchOpts = {
 			headless: isHeadless,
 			args: [
 				'--no-sandbox',
 				'--disable-setuid-sandbox',
 				...(isHeadless ? [] : ['--start-maximized'])
 			]
-		});
+		};
+		// PHASE 57 FIX: "browser fails to launch / opens and closes instantly".
+		// Playwright's bundled Chromium is NOT downloaded unless `npx playwright
+		// install chromium` was run — chromium.launch() then throws "Executable
+		// doesn't exist" immediately. Try the user's system Google Chrome first
+		// (channel: 'chrome' — no download needed, matches user expectation),
+		// then Edge, then the bundled Chromium, with an actionable error.
+		try {
+			this.browser = await playwright.chromium.launch({ ...launchOpts, channel: 'chrome' });
+			console.log('[BrowserEngine] ✅ Launched system Google Chrome (channel: chrome).');
+		} catch (chromeErr) {
+			try {
+				this.browser = await playwright.chromium.launch({ ...launchOpts, channel: 'msedge' });
+				console.log('[BrowserEngine] ✅ Launched system Microsoft Edge (channel: msedge).');
+			} catch (edgeErr) {
+				try {
+					this.browser = await playwright.chromium.launch(launchOpts);
+					console.log('[BrowserEngine] ✅ Launched bundled Chromium.');
+				} catch (chromiumErr) {
+					throw new Error(`Browser launch failed on all channels.\n- System Chrome: ${chromeErr.message}\n- System Edge: ${edgeErr.message}\n- Bundled Chromium: ${chromiumErr.message}\n\nFix: install Google Chrome, or run: npx playwright install chromium`);
+				}
+			}
+		}
 
 		const contextOptions = {
 			viewport: isHeadless ? { width: 1920, height: 1080 } : null,
@@ -618,8 +641,8 @@ class BrowserEngine {
 							inset 0 0 15px 2px rgba(0, 120, 255, 0.15),
 							0 0 8px 1px rgba(0, 120, 255, 0.2) !important;
 						z-index: 2147483647 !important;
-						pointer-events: auto !important;
-						cursor: not-allowed !important;
+						/* PHASE 57 FIX: was 'auto' — blocked ALL clicks incl. the agent's own */
+						pointer-events: none !important;
 						animation: agent-pulse-blue 2.5s infinite ease-in-out !important;
 						box-sizing: border-box !important;
 					}
