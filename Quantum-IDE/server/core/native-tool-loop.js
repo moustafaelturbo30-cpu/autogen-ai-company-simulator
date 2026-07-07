@@ -375,9 +375,36 @@ Please make the necessary fixes now.`
 			}
 			_trace.toolEnd(_traceIdx, result);
 
+			// PHASE 57: No-progress guard — stop repeating the SAME failing call.
+			const _failKey = `${toolName}|${JSON.stringify(args)}`;
+			if (result?.success === false) {
+				const _fails = (_failureCounts.get(_failKey) || 0) + 1;
+				_failureCounts.set(_failKey, _fails);
+				if (_fails >= REPEAT_FAILURE_STOP_AT) {
+					log(`[NativeToolLoop] 🛑 No-progress guard: ${toolName} failed ${_fails}x with identical args — stopping gracefully`);
+					workingMessages.push({ role: 'tool', tool_call_id: tc.id, content: String(result?.output || 'failed').slice(0, OUTPUT_MAX_CHARS) });
+					sendSSE({ type: 'task_complete', agentId: agentId || agentKey, agentName: agentName || agentKey, status: 'no_progress', reason: `Repeated identical failure in ${toolName}` });
+					return {
+						text: fullText + `\n\n⚠️ توقفت المهمة: الأداة ${toolName} فشلت ${_fails} مرات متتالية بنفس المدخلات. آخر خطأ:\n${String(result?.output || '').slice(0, 500)}`,
+						fileOpsEmitted,
+						iterations: i + 1,
+						noProgress: true
+					};
+				}
+				if (_fails >= REPEAT_FAILURE_HINT_AT) {
+					result.output = `${result?.output || ''}\n\n🛑 SYSTEM HINT: You have now made this EXACT same failing call ${_fails} times. Do NOT retry it unchanged. First call view_file to re-read the current file state, then take a DIFFERENT approach (different TargetContent, a different tool, or write_to_file for a full rewrite).`;
+				}
+			} else {
+				_failureCounts.delete(_failKey);
+			}
+
 			if (result?.success !== false) {
 				if (FILE_TOOLS.has(toolName)) {
 					fileOpsEmitted++;
+				}
+				// PHASE 57: successful verification step → completion gate satisfied.
+				if (toolName === 'run_command' || toolName === 'bash' || toolName === 'browser') {
+					terminalVerified = true;
 				}
 				try {
 					const { saveCheckpoint, loadCheckpoint } = await import('./session-checkpoint.js');
