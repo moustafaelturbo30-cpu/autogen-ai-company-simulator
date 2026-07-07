@@ -641,8 +641,8 @@ class BrowserEngine {
 							inset 0 0 15px 2px rgba(0, 120, 255, 0.15),
 							0 0 8px 1px rgba(0, 120, 255, 0.2) !important;
 						z-index: 2147483647 !important;
-						pointer-events: auto !important;
-						cursor: not-allowed !important;
+						/* PHASE 57 FIX: was 'auto' — blocked ALL clicks incl. the agent's own */
+						pointer-events: none !important;
 						animation: agent-pulse-blue 2.5s infinite ease-in-out !important;
 						box-sizing: border-box !important;
 					}
