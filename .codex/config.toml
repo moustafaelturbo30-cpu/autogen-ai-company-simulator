@@ -1,0 +1,8 @@
+[shell_environment_policy]
+inherit = "core"
+
+[shell_environment_policy.set]
+ANTHROPIC_BASE_URL = "https://openrouter.ai/api"
+ANTHROPIC_AUTH_TOKEN = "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"
+ANTHROPIC_API_KEY = ""
+ANTHROPIC_MODEL = "nex-agi/nex-n2-pro:free"

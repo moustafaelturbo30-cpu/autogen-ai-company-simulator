@@ -26,6 +26,7 @@
 	"win32TunnelMutex": "quantumide-tunnel",
 	"darwinBundleIdentifier": "com.quantum.ide",
 	"linuxIconName": "quantum-ide",
+	"win32Icon": "resources/win32/code.ico",
 	"licenseFileName": "LICENSE.txt",
 	"reportIssueUrl": "https://github.com/user/quantum-ide/issues/new",
 	"nodejsRepository": "https://nodejs.org",

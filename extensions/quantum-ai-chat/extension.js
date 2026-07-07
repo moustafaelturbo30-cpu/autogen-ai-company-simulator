@@ -41,7 +41,7 @@ async function startBackendServer() {
 	const fs = require('fs');
 
 	const port = 5000;
-	
+
 	// Check if already running
 	const isAlreadyRunning = await new Promise((resolve) => {
 		const req = http.get(`http://127.0.0.1:${port}/api/health`, (res) => {
@@ -57,13 +57,13 @@ async function startBackendServer() {
 	}
 
 	console.log('[Quantum AI Chat] Starting embedded Backend server...');
-	
+
 	// Resolve server directory
 	let serverDir = process.env.QUANTUM_SERVER_DIR;
 	if (!serverDir) {
-		serverDir = path.resolve(__dirname, '../../../autogen-ai-company-simulator-main/autogen-ai-company-simulatorW');
+		serverDir = path.resolve(__dirname, '../../..');
 	}
-	
+
 	let useWsl = false;
 	const wslServerDir = '/home/moustafa/autogen-ai-company-simulator-main/autogen-ai-company-simulatorW';
 
@@ -90,7 +90,7 @@ async function startBackendServer() {
 			const serverEntry = path.join(serverDir, 'server', 'server.js');
 			console.log(`[Quantum AI Chat] Server directory resolved to: ${serverDir}`);
 			console.log(`[Quantum AI Chat] Server entry point: ${serverEntry}`);
-			
+
 			serverProcess = cp.spawn('node', [serverEntry], {
 				cwd: serverDir,
 				env: {
@@ -385,18 +385,18 @@ function activate(context) {
 
 					// Phase 6: Split View Diff for Inline Edit
 					const oldContent = editor.document.getText();
-					const newContent = oldContent.substring(0, editor.document.offsetAt(editor.selection.start)) 
-									 + data.code 
+					const newContent = oldContent.substring(0, editor.document.offsetAt(editor.selection.start))
+									 + data.code
 									 + oldContent.substring(editor.document.offsetAt(editor.selection.end));
-					
+
 					// Store new content in our temp diff provider
 					const diffId = Date.now().toString();
 					diffProvider.setContent(diffId, newContent);
-					
+
 					const tempUri = vscode.Uri.parse(`quantum-diff:Quantum AI Edit - ${require('path').basename(filePath)}?id=${diffId}`);
-					
+
 					statusBarItem.text = '$(check) Reviewing Edit';
-					
+
 					await vscode.commands.executeCommand(
 						'vscode.diff',
 						editor.document.uri, // Left side
@@ -469,7 +469,7 @@ function activate(context) {
 			let startLine = Math.max(0, line - 5);
 			let endLine = Math.min(doc.lineCount - 1, line + 5);
 			const codeContext = doc.getText(new vscode.Range(startLine, 0, endLine, doc.lineAt(endLine).text.length));
-			
+
 			await vscode.commands.executeCommand('quantum-chat.chatView.focus');
 			provider.postMessage({
 				type: 'ask-about-code',
@@ -483,7 +483,7 @@ function activate(context) {
 			console.log(`[Quantum AI] 💡 Triggered Quick Fix for: ${diagnostic.message}`);
 		})
 	);
-	
+
 	// Phase 18 auto-forwarding
 	context.subscriptions.push(
 		vscode.languages.onDidChangeDiagnostics((e) => {
@@ -800,13 +800,13 @@ function activate(context) {
 				placeHolder: 'e.g. Refactor all API routes using async/await'
 			});
 			if (!instruction) return;
-			
+
 			const workspacePath = vscode.workspace.workspaceFolders?.[0]?.uri.fsPath;
 			if (!workspacePath) {
 				vscode.window.showWarningMessage('No workspace folder open.');
 				return;
 			}
-			
+
 			// Optional: check active open files
             const openFiles = vscode.workspace.textDocuments.map(d => d.uri.fsPath).filter(p => !p.includes('.git') && !p.includes('node_modules'));
             const targetFiles = openFiles.length > 0 ? openFiles : [];
@@ -823,28 +823,28 @@ function activate(context) {
 						headers: { 'Content-Type': 'application/json' },
 						body: JSON.stringify({ workspacePath, instruction, targetFiles })
 					});
-					
+
 					if (!response.ok) throw new Error(`HTTP ${response.status}`);
 					const data = await response.json();
-					
+
 					if (data.changes && data.changes.length > 0) {
 						for (const change of data.changes) {
 							// For each change, trigger Diff Preview
                             // The diffDecorator requires absolute path. The API returns relative or absolute.
                             const path = require('path');
                             const absolutePath = path.isAbsolute(change.path) ? change.path : path.join(workspacePath, change.path);
-							
+
 							let oldContent = '';
 							try {
 								oldContent = require('fs').readFileSync(absolutePath, 'utf8');
 							} catch (err) {
 								console.warn('Could not read old content', err);
 							}
-							
+
 							const uri = vscode.Uri.file(absolutePath);
 							const doc = await vscode.workspace.openTextDocument(uri);
 							const editor = await vscode.window.showTextDocument(doc, { preview: false, preserveFocus: true });
-							
+
 							await diffDecorator.showDiffPreview(editor, absolutePath, oldContent, change.content);
 						}
 						vscode.window.showInformationMessage(`Composer finished on ${data.changes.length} file(s). Use Ctrl+K/Quick Fix to accept/reject.`);
@@ -1327,7 +1327,7 @@ class ChatViewProvider {
 							}
 							this._agentTerminal.show();
 							this._agentTerminal.sendText(command);
-							
+
 							this.postMessage({ type: 'terminal-command-executed', command: command, success: true });
 						} else {
 							this.postMessage({ type: 'terminal-command-executed', command: command, success: false, reason: 'User rejected' });
@@ -1406,7 +1406,7 @@ class ChatViewProvider {
 										const oldContent = decoder.decode(existingBytes);
 										const doc = await vscode.workspace.openTextDocument(uri);
 										const editor = await vscode.window.showTextDocument(doc, { preview: false });
-										
+
 										// By-pass diffDecorator completely due to UI bugs, save directly
 										await vscode.workspace.fs.writeFile(uri, encoder.encode(message.content));
 									} else {
@@ -1441,7 +1441,7 @@ class ChatViewProvider {
 										if (message.path === 'task.md') docType = 'task';
 										else if (message.path === 'walkthrough.md') docType = 'walkthrough';
 										else if (message.path === 'report.md') docType = 'report';
-										
+
 										const cached = this._planDocs[docType];
 										if (cached && cached.uri) {
 											const cachedUri = vscode.Uri.file(cached.uri);
@@ -1473,7 +1473,7 @@ class ChatViewProvider {
 							// Ensure parent directories exist
 							const dirUri = vscode.Uri.file(require('path').dirname(resolvedPath));
 							try { await vscode.workspace.fs.createDirectory(dirUri); } catch(e) { /* exists */ }
-							
+
 							const fsNative = require('fs');
 							const bytes = encoder.encode(message.content);
 
@@ -1497,13 +1497,13 @@ class ChatViewProvider {
 									await vscode.workspace.fs.writeFile(uri, bytes);
 								}
 							}
-							
+
 							console.log(`[Quantum AI Chat] ✅ Wrote file via WorkspaceEdit: ${message.path} → ${resolvedPath}`);
-							
+
 							// Open file if it's the active one or newly built
 							const docAfter = await vscode.workspace.openTextDocument(uri);
 							await vscode.window.showTextDocument(docAfter, { preview: false, preserveFocus: true });
-							
+
 							// Notify webview that write succeeded
 							this.postMessage({ type: 'file-written', path: resolvedPath, success: true });
 						} catch (err) {
@@ -1522,11 +1522,11 @@ class ChatViewProvider {
 							const resolvedPath = this._resolveAgentPath(message.path, message.workspacePath);
 							const uri = vscode.Uri.file(resolvedPath);
 							const doc = await vscode.workspace.openTextDocument(uri);
-							
+
 							const startLine = Math.max(0, message.startLine - 1);
 							// End line is inclusive for the edit range
 							const endLine = Math.max(startLine, Math.min(doc.lineCount > 0 ? doc.lineCount - 1 : 0, message.endLine - 1));
-							
+
 							// If doc is completely empty, just insert at 0,0
 							let range;
 							if (doc.lineCount === 0) {
@@ -1540,11 +1540,11 @@ class ChatViewProvider {
 									range = new vscode.Range(startLine, 0, endLine, endChar);
 								}
 							}
-							
+
 							const edit = new vscode.WorkspaceEdit();
 							edit.replace(uri, range, message.content);
 							await vscode.workspace.applyEdit(edit);
-							
+
 							await vscode.window.showTextDocument(doc, { preview: false });
 							this.postMessage({ type: 'file-edit-applied', path: resolvedPath, success: true });
 						} catch (err) {
@@ -1759,12 +1759,12 @@ class ChatViewProvider {
 							// Write to a temp file so it has a proper name in the tab
 							const tmpDir = path.join(os.tmpdir(), 'quantum-ai-docs');
 							await vscode.workspace.fs.createDirectory(vscode.Uri.file(tmpDir));
-							
+
 							let fileName = `${title}.md`;
 							if (docType === 'plan') fileName = 'Implementation Plan.md';
 							else if (docType === 'task') fileName = 'Task List.md';
 							else if (docType === 'walkthrough') fileName = 'Walkthrough.md';
-							
+
 							const filePath = path.join(tmpDir, fileName);
 							const uri = vscode.Uri.file(filePath);
 							const encoder = new (require('util').TextEncoder)();
@@ -1797,7 +1797,7 @@ class ChatViewProvider {
 							language: d.languageId,
 							content: d.getText()
 						}));
-					
+
 					// Append open plan documents
 					if (this._planDocs && this._mdPanels) {
 						for (const [docType, docInfo] of Object.entries(this._planDocs)) {
@@ -2494,7 +2494,7 @@ class ChatViewProvider {
 	_resolveAgentPath(agentPath, workspaceHint) {
 		const path = require('path');
 		if (!agentPath) return agentPath;
-		
+
 		const wsPath = this._getWorkspaceRoot(workspaceHint);
 		if (!wsPath) return agentPath; // No workspace, can't validate
 
@@ -2503,7 +2503,7 @@ class ChatViewProvider {
 		let normalizedInput = agentPath.replace(/^[\/\\]+/, '');
 
 		const resolved = path.resolve(wsPath, normalizedInput);
-		
+
 		// 🛡️ SECURITY BUG FIX: Prevent directory traversal (e.g. ../../../etc/passwd)
 		if (!resolved.startsWith(path.resolve(wsPath))) {
 			console.error(`[Quantum AI] 🛑 SECURITY ALERT: Prevented path traversal attempt for: ${agentPath}`);
@@ -2671,7 +2671,7 @@ class ChatViewProvider {
 					const content = docInfo.content.substring(0, MAX_PER_FILE);
 					if (totalSize + content.length > MAX_TOTAL) continue;
 					totalSize += content.length;
-					
+
 					const totalLines = content.split('\n').length;
 					files.push({
 						file: docInfo.uri,
