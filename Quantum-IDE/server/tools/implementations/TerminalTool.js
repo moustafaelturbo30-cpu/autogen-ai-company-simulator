@@ -23,7 +23,7 @@ function shellTokens(command) {
 }
 
 function unquote(value) {
-  return value.replace(/^(['"])(.*)\1$/, '$2');
+  return value.replace(/^(['"])(.*)\\1$/, '$2');
 }
 
 function getExternalCommandDirectories(command, cwd) {
@@ -32,11 +32,8 @@ function getExternalCommandDirectories(command, cwd) {
   for (const token of tokens) {
     let value = unquote(token).replace(/[;,|&]+$/, '');
     if (!path.isAbsolute(value)) continue;
-    
     try {
       const resolved = path.resolve(value);
-      // If the resolved path doesn't start with the cwd, it is external
-      // (boundary-safe comparison: prevents /foo matching /foobar)
       const cwdPrefix = cwd.endsWith(path.sep) ? cwd : cwd + path.sep;
       if (resolved !== cwd && !resolved.startsWith(cwdPrefix)) {
         directories.add(path.dirname(resolved));
@@ -73,8 +70,8 @@ export class TerminalTool extends BaseTool {
         '  • Never run git reset --hard, git push --force, or destructive commands without explicit user request.',
         '  • Never skip hooks (--no-verify) unless explicitly asked.',
         '  • Prefer creating a new commit over amending an existing one.',
-        '  • Commit workflow: git status → git diff → git log → draft message → git add → git commit.',
-        '  • For multi-line commit messages use: git commit -m "$(cat <<\'EOF\'\n...\nEOF)"',
+        "  • Commit workflow: git status → git diff → git log → draft message → git add → git commit.",
+        "  • For multi-line commit messages use: git commit -m \"$(cat <<'EOF'\\n...\\nEOF)\"",
         '',
         'PATH DISCIPLINE: Use absolute paths. Avoid cd — it does not persist between tool calls.',
         'Always quote file paths containing spaces with double quotes.',
@@ -140,7 +137,7 @@ export class TerminalTool extends BaseTool {
 
     // Advisory scan for external directories
     const externalDirs = getExternalCommandDirectories(command, cwd);
-    const warnings = externalDirs.map(directory => 
+    const warnings = externalDirs.map(directory =>
       `Command argument references external directory ${path.join(directory, '*').replace(/\\/g, '/')}. Bash runs with host-user filesystem, process, and network authority; this scan is advisory only.`
     );
 
@@ -188,7 +185,42 @@ export class TerminalTool extends BaseTool {
 
   _resolveWorkdir(workdir, context) {
     const fallback = context?.workspacePath || process.cwd();
-    if (!workdir || typeof workdir !== 'string') return fallback;
-    return path.isAbsolute(workdir) ? path.resolve(workdir) : path.resolve(fallback, workdir);
+    const raw = (!workdir || typeof workdir !== 'string')
+      ? fallback
+      : path.isAbsolute(workdir)
+        ? path.resolve(workdir)
+        : path.resolve(fallback, workdir);
+    return TerminalTool._toLinuxPath(raw);
+  }
+
+  /**
+   * Convert a Windows UNC WSL path to a native Linux path.
+   *
+   * Examples:
+   *   \\wsl.localhost\Ubuntu-24.04\home\moustafa\project → /home/moustafa/project
+   *   \\wsl$\Ubuntu-24.04\home\moustafa\project         → /home/moustafa/project
+   *   /home/moustafa/project                             → /home/moustafa/project (unchanged)
+   *   /mnt/c/Users/...                                   → /mnt/c/Users/... (unchanged)
+   *
+   * Why this is needed:
+   *   When VS Code opens a WSL workspace, it passes the workspacePath as a
+   *   Windows UNC path (\\wsl.localhost\...). Node's child_process.spawn()
+   *   receives this as cwd and fails with "directory does not exist" because
+   *   bash running inside WSL cannot resolve Windows UNC paths.
+   *   This method normalizes the path before it reaches spawn().
+   */
+  static _toLinuxPath(p) {
+    if (!p || typeof p !== 'string') return p;
+
+    // Normalize: convert all backslashes to forward slashes first
+    const normalized = p.replace(/\\/g, '/');
+
+    // Match //wsl.localhost/<distro>/... or //wsl$/<distro>/...
+    const match = normalized.match(/^\/\/wsl(?:\.localhost|\$)\/[^/]+(\/.*)$/i);
+    if (match) {
+      return match[1]; // e.g. /home/moustafa/Quantum-IDE/...
+    }
+
+    return normalized;
   }
 }

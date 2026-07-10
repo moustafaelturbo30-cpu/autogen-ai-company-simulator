@@ -173,6 +173,27 @@ export async function runGeminiNativeToolLoop({
 		} catch (err) {
 			if (err instanceof LLMError && err.code === 'MALFORMED_FUNCTION_CALL') {
 				log('[GeminiNative] ⚠️ MALFORMED_FUNCTION_CALL — caller should fall back to XML path');
+				throw err;
+			}
+			// FIX (مسح المحادثة): ألتقط أخطاء rate-limit / quota وارجع partial
+			// result بدل ما أرمي وأضيّع الشغل.
+			const _isFatal = /rate.limit|429|quota|exhausted|overloaded|503/i.test(err.message);
+			if (_isFatal) {
+				log(`[GeminiNative] 🛑 Fatal API error — returning partial result to preserve conversation`);
+				sendSSE({
+					type: 'task_complete',
+					agentId: agentId || agentKey,
+					agentName: agentName || agentKey,
+					status: 'error',
+					reason: 'rate_limited'
+				});
+				return {
+					text: fullText + `\n\n⚠️ توقفت المهمة بسبب خطأ في الـ API: ${err.message}`,
+					fileOpsEmitted,
+					iterations: i + 1,
+					aborted: true,
+					error: err.message
+				};
 			}
 			throw err;
 		}
@@ -208,8 +229,9 @@ export async function runGeminiNativeToolLoop({
 				return { text: fullText, fileOpsEmitted, iterations: i + 1 };
 			}
 
-			// Independent Critic Phase (Objective review)
-			if (!hasRunSelfCheck) {
+			// FIX (التفلوب اللانهائي): الـ Critic بيفترض تعديلات ملفات. نتخطاه
+			// للمهام التحليلية (شرح/قراية) عشان ما نلفّش الوكيل لحد rate-limit.
+			if (!hasRunSelfCheck && fileOpsEmitted > 0) {
 				hasRunSelfCheck = true;
 				log('[GeminiNative] 🔍 Running Critic Phase evaluation...');
 				const criticResult = await runCriticPhase(model, workingMessages, { sid, workspacePath });

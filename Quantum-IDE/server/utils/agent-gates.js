@@ -339,6 +339,27 @@ export async function verifyTaskCompletion(messages, context) {
     });
 
     if (!hasEdit) {
+        // FIX (التفلوب اللانهائي): المهام التحليلية (شرح/قراية/بحث) مفيهاش
+        // تعديلات ملفات بالأصل. لو الأداة عملت قرايات/بحث، ده مهمة read-only
+        // مكتملة — نعتبرها verified بدل ما نرجّع false وندخل الوكيل في حلقة
+        // لا نهائية (re-read → re-explain) لحد ما الـ rate-limit يخلص.
+        const DISCOVERY_TOOLS = new Set([
+            'view_file', 'read_file', 'grep_search', 'list_dir', 'list_files',
+            'codebase_search', 'find_by_name', 'read_url_content', 'search',
+            'web_search', 'view_file_outline'
+        ]);
+        const hasDiscovery = (messages || []).some(m =>
+            m.role === 'assistant' && Array.isArray(m.tool_calls) &&
+            m.tool_calls.some(tc => DISCOVERY_TOOLS.has(tc.function?.name))
+        );
+        if (hasDiscovery) {
+            return {
+                verified: true,
+                reason: 'Read-only/analysis task completed — no file mutations were expected.',
+                suggestedVerificationCommand: null
+            };
+        }
+        // مفيش قراية ولا تعديل → فعلاً مفيش شغل يتعمل
         return {
             verified: false,
             reason: 'No file edits or mutations were detected in the task execution history. You cannot complete a task without implementing the required changes.',

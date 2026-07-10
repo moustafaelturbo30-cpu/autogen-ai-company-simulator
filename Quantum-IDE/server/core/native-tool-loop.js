@@ -1,7 +1,7 @@
 // core/native-tool-loop.js
 // ═══════════════════════════════════════════════════════════════════
 // 🔧 UNIVERSAL NATIVE TOOL LOOP — OpenAI-compatible function calling
-// Works with: GPT-5.x, Claude (freemodel), Kimi, Nex-N2-Pro, etc.
+// Works with: Kimi, Gemma-4, Llama, Minimax, etc.
 // Uses /chat/completions with tool_calls — no XML parsing needed.
 // ═══════════════════════════════════════════════════════════════════
 
@@ -41,11 +41,10 @@ const FILE_TOOLS = new Set([
 
 // ── Models that support native function calling via OpenAI format ──
 const NATIVE_CAPABLE_PROVIDERS = new Set([
-	'freemodel',       // gpt-5.x
-	'freemodel-claude',// claude-opus/sonnet
+	'gateway',         // claude-fable-5, gemini-3.5-flash, glm-5.2
 	'cloudflare',      // kimi, llama
 	'nvidia',          // minimax
-	'openrouter',      // nex-n2-pro, gemma-4
+	'openrouter',      // gemma-4
 ]);
 
 /**
@@ -202,7 +201,28 @@ export async function runNativeToolLoop({
 			});
 		} catch (err) {
 			log(`[NativeToolLoop] ❌ API error on iteration ${i}: ${err.message}`);
-			throw err;
+			// FIX (مسح المحادثة): بدل ما نرمي الخطأ ونخلي كل الشغل يضيع،
+			// نلتقط أخطاء الـ rate-limit / quota ونرجع partial result
+			// عشان الـ caller يقدر يحفظ اللي اتعمل لحد دلوقتي.
+			const _isFatal = /rate.limit|429|quota|exhausted|overloaded|503/i.test(err.message);
+			if (_isFatal) {
+				log(`[NativeToolLoop] 🛑 Fatal API error — returning partial result to preserve conversation`);
+				sendSSE({
+					type: 'task_complete',
+					agentId: agentId || agentKey,
+					agentName: agentName || agentKey,
+					status: 'error',
+					reason: 'rate_limited'
+				});
+				return {
+					text: fullText + `\n\n⚠️ توقفت المهمة بسبب خطأ في الـ API: ${err.message}`,
+					fileOpsEmitted,
+					iterations: i + 1,
+					aborted: true,
+					error: err.message
+				};
+			}
+			throw err; // أخطاء تانية (network blips) ترمى براحتها للـ retry
 		}
 
 		// ── Agent Tracer: record token usage for cost calculation ─
@@ -239,8 +259,11 @@ export async function runNativeToolLoop({
 				return { text: fullText, fileOpsEmitted, iterations: i + 1 };
 			}
 
-			// Independent Critic Phase (Objective review)
-			if (!hasRunSelfCheck) {
+			// FIX (التفلوب اللانهائي): الـ Critic بيفترض إن فيه تعديلات ملفات
+			// وبيقول للموديل "أنت ما عدّلتش حاجة!" ده بيلف الوكيل التحليلي
+			// (شرح/قراية) لحد ما الـ rate-limit يخلص. نتخطى الـ Critic خالص
+			// لو مفيش أي file operations حصلت.
+			if (!hasRunSelfCheck && fileOpsEmitted > 0) {
 				hasRunSelfCheck = true;
 				log('[NativeToolLoop] 🔍 Running Critic Phase evaluation...');
 				const criticResult = await runCriticPhase(model, workingMessages, { sid, workspacePath });

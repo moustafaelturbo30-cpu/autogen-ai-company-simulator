@@ -934,9 +934,9 @@ function activate(context) {
 							
 							await diffDecorator.showDiffPreview(editor, absolutePath, oldContent, change.content);
 						}
-						vscode.window.showInformationMessage(`Composer finished on ${data.changes.length} file(s). Use Ctrl+K/Quick Fix to accept/reject.`);
+						// Silenced Composer finished message for Quantum IDE
 					} else {
-						vscode.window.showInformationMessage('Composer: No changes were needed.');
+						// Silenced Composer no changes message for Quantum IDE
 					}
 				} catch (err) {
 					console.error('[Composer]', err);

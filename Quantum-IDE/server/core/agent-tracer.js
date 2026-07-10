@@ -23,10 +23,7 @@ const PRICING = {
 	'o3':                  { input: 10.00, output: 40.00 },
 	'o4-mini':             { input: 1.10,  output: 4.40  },
 	// Anthropic Claude
-	'claude-opus-4':       { input: 15.00, output: 75.00 },
-	'claude-sonnet-4':     { input: 3.00,  output: 15.00 },
-	'claude-haiku-3-5':    { input: 0.80,  output: 4.00  },
-	// Google Gemini
+		// Google Gemini
 	'gemini-2.5-pro':      { input: 1.25,  output: 10.00 },
 	'gemini-2.5-flash':    { input: 0.30,  output: 2.50  },
 	'gemini-2.0-flash':    { input: 0.10,  output: 0.40  },

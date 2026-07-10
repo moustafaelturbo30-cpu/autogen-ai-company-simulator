@@ -170,7 +170,16 @@ export async function sandboxExec(opts) {
 	}
 
 	// ── Build environment ─────────────────────────────────────────────
-	const execEnv = { ...process.env, ...env };
+	// 🔧 Inject safe, non-interactive defaults to prevent commands (git, npm, apt)
+	// from waiting for user paging or prompt input and hanging.
+	const execEnv = {
+		...process.env,
+		PAGER: 'cat',
+		TERM: 'dumb',
+		CI: 'true',
+		DEBIAN_FRONTEND: 'noninteractive',
+		...env
+	};
 
 	// In STRICT mode: remove network-related env vars
 	if (mode === SANDBOX_MODE.STRICT) {

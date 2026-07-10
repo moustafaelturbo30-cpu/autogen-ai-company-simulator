@@ -237,22 +237,46 @@ export const MessageItem = React.memo(({
                                 const grouped: any[] = [];
                                 let currentAccordionParts: any[] = [];
 
-                                for (const part of allParts) {
-                                    if (part.type === 'text') {
-                                        if (part.content.trim().length > 0) {
+                                // Find the index of the last non-text, non-thinking part.
+                                // Everything after this index that is 'text' is the final
+                                // user-facing response and should be rendered outside the accordion.
+                                let lastActivityIdx = -1;
+                                for (let i = allParts.length - 1; i >= 0; i--) {
+                                    const t = allParts[i].type;
+                                    if (t !== 'text' && t !== 'thinking') {
+                                        lastActivityIdx = i;
+                                        break;
+                                    }
+                                }
+
+                                for (let i = 0; i < allParts.length; i++) {
+                                    const part = allParts[i];
+
+                                    if (part.type === 'terminal_request') {
+                                        // Terminal approval cards always break the accordion
+                                        if (currentAccordionParts.length > 0) {
+                                            grouped.push({ type: 'accordion', parts: currentAccordionParts });
+                                            currentAccordionParts = [];
+                                        }
+                                        grouped.push(part);
+                                    } else if (part.type === 'text') {
+                                        if (part.content.trim().length === 0) continue; // skip empty
+
+                                        if (i <= lastActivityIdx) {
+                                            // Text that appears BEFORE or BETWEEN tool calls →
+                                            // self-narration / intermediate reasoning → stays inside accordion
+                                            currentAccordionParts.push(part);
+                                        } else {
+                                            // Text that appears AFTER all tool calls →
+                                            // final user-facing response → render outside accordion
                                             if (currentAccordionParts.length > 0) {
                                                 grouped.push({ type: 'accordion', parts: currentAccordionParts });
                                                 currentAccordionParts = [];
                                             }
                                             grouped.push(part);
                                         }
-                                    } else if (part.type === 'terminal_request') {
-                                        if (currentAccordionParts.length > 0) {
-                                            grouped.push({ type: 'accordion', parts: currentAccordionParts });
-                                            currentAccordionParts = [];
-                                        }
-                                        grouped.push(part);
                                     } else {
+                                        // thinking, activity, etc. → always inside accordion
                                         currentAccordionParts.push(part);
                                     }
                                 }
@@ -263,6 +287,7 @@ export const MessageItem = React.memo(({
 
                                 return grouped;
                             };
+
 
                             const grouped = groupParts(parts);
 

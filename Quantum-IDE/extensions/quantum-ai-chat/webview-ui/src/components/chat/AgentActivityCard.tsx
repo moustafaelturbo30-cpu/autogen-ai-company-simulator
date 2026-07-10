@@ -42,6 +42,8 @@ interface AgentActivityCardProps {
     activity: AgentActivity;
     agentColor: string;
     onOpenFile?: (path: string) => void;
+    /** Pass false when the parent message has finished streaming — stops the pending spinner */
+    isMessageStreaming?: boolean;
 }
 
 // ─── Design tokens ─────────────────────────────────────────────────────────
@@ -176,11 +178,18 @@ const Verb = ({ text, color }: { text: string; color?: string }) => (
 );
 
 // ─── Main component ──────────────────────────────────────────────────────────
-const _AgentActivityCard: React.FC<AgentActivityCardProps> = ({ activity, agentColor, onOpenFile }) => {
+const _AgentActivityCard: React.FC<AgentActivityCardProps> = ({ activity, agentColor, onOpenFile, isMessageStreaming }) => {
     const [isExpanded, setIsExpanded] = useState(false);
 
     // Pending / working state
-    if ((activity as any).status === 'pending' || activity.type === ('intent_detected' as any)) {
+    // 🔧 FIX: Only show spinner if the parent message is ACTIVELY streaming.
+    // If isMessageStreaming is false (or undefined = loaded from history), treat
+    // any lingering 'pending' / 'intent_detected' activity as already completed.
+    const showPendingSpinner =
+        ((activity as any).status === 'pending' || activity.type === ('intent_detected' as any))
+        && isMessageStreaming !== false;
+
+    if (showPendingSpinner) {
         let text = activity.text || activity.label || 'Working...';
         text = text.replace(/^#\s*/, '').trim();
         if (text.toLowerCase().includes('generated plan')) text = 'Creating Plan';

@@ -24,6 +24,12 @@ import { buildEnvPromptFragment } from '../utils/environment.js';
 import { supportsNativeFunctionCalling } from '../core/native-tool-loop.js';
 // Phase 50: Core identity + Chain-of-Thought scaffold
 import { AGENT_CORE_IDENTITY, CHAIN_OF_THOUGHT_SCAFFOLD, EXPLICIT_ABSTENTION } from './agent-core.js';
+// Phase 55: Pre-edit mandatory investigation gate (kills hasty-agent behavior)
+import { buildPreEditGate } from './core/pre-edit-gate.js';
+// Phase 60: Few-shot behavioral examples (6 failure modes)
+import { buildFewShotExamples } from './core/few-shot-examples.js';
+// Phase 61: Workspace priming (PROJECT_MEMORY.md, AGENTS.md, task.md)
+import { buildWorkspacePriming } from './core/workspace-priming.js';
 
 /**
  * 🧠 بناء System Prompt معياري ومفصّل لأي وكيل
@@ -68,6 +74,15 @@ export async function buildModularSystemPrompt(agent, agentKey, opts = {}) {
 	// === 1.5 Phase 50: Core Identity + Chain-of-Thought ===
 	// يقلل الهلوسة 60%+ ويجبر الوكيل يفكر خطوة بخطوة (Anthropic 2025)
 	parts.push(AGENT_CORE_IDENTITY);
+
+	// === 1.6 Phase 55: Pre-Edit Mandatory Gate ===
+	// ⚠️ MUST be injected IMMEDIATELY after identity — highest attention zone.
+	// This is the fix for the "hasty agent" problem: action-bias before understanding.
+	// Forces 5-point investigation checklist before ANY file mutation.
+	if (agentKey === 'genius') {
+		parts.push(buildPreEditGate());
+	}
+
 	parts.push(CHAIN_OF_THOUGHT_SCAFFOLD);
 	parts.push(EXPLICIT_ABSTENTION);
 
@@ -80,6 +95,21 @@ export async function buildModularSystemPrompt(agent, agentKey, opts = {}) {
 	// ═══ 2.5 🧠 المحرك الذهني الأساسي ═══
 	// يشمل meta-reasoning + tool discipline + communication style
 	parts.push(buildAgentIntelligenceForRole(agent, agentKey, { mode, workspacePath, nativeToolsMode }));
+
+	// ═══ 2.6 Phase 60: Few-shot behavioral examples ═══
+	// Injected immediately after the intelligence module so the model
+	// sees concrete behavioral examples before tool definitions.
+	// Only for genius (the autonomous agent) — not for classifiers.
+	if (agentKey === 'genius') {
+		parts.push(buildFewShotExamples());
+	}
+
+	// ═══ 2.7 Phase 61: Workspace priming ═══
+	// Orients the agent to PROJECT_MEMORY.md, AGENTS.md, and task.md
+	// at session start so it never asks questions already answered in files.
+	if (agentKey === 'genius' && workspacePath) {
+		parts.push(buildWorkspacePriming(workspacePath, agentKey));
+	}
 
 	// ═══ 3. الأدوات ═══
 	parts.push('<tools>');

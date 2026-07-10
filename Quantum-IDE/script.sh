@@ -1,0 +1,1 @@
+cd extensions/quantum-ai-chat/webview-ui && npm run build

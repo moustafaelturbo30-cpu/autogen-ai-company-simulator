@@ -353,6 +353,39 @@ app.post('/api/config/agents', (req, res) => {
 // ═══════════════════════════════════════════════════════════════════
 // 🆓 API: قائمة النماذج المجانية المتاحة
 // ═══════════════════════════════════════════════════════════════════
+// 📋 API: قائمة الموديلات (compact format للـ ChatService/frontend)
+// بتبعت { active, available[], modelNames{} } بالشكل اللي الـ frontend متوقعه.
+app.get('/api/models', (req, res) => {
+	const { OPENAI_MODELS_FALLBACK, OPENAI_MODEL_ID, CUSTOM_PROVIDERS } = modelsConfig;
+
+	const available = [];
+	const modelNames = {};
+
+	const addModel = (id, label) => {
+		if (!available.includes(id)) {
+			available.push(id);
+			modelNames[id] = label;
+		}
+	};
+
+	// Google Gemini
+	OPENAI_MODELS_FALLBACK.forEach(id => addModel(id, id));
+
+	// كل الـ custom providers
+	for (const [providerKey, provider] of Object.entries(CUSTOM_PROVIDERS || {})) {
+		const labelSuffix = providerKey === 'gateway' ? '' : ` (${providerKey})`;
+		(provider.models || []).forEach(m => addModel(m.id, m.name || m.id));
+	}
+
+	res.json({
+		active: OPENAI_MODEL_ID,
+		activeModel: OPENAI_MODEL_ID,
+		available,
+		modelNames
+	});
+});
+
+// ═══════════════════════════════════════════════════════════════════
 // 🆓 API: قائمة النماذج المتاحة
 app.get('/api/models/free', (req, res) => {
 	const { OPENAI_MODELS_FALLBACK, OPENAI_MODEL_ID, CUSTOM_PROVIDERS } = modelsConfig;
@@ -384,48 +417,37 @@ app.get('/api/models/free', (req, res) => {
 		active: m.id === OPENAI_MODEL_ID
 	}));
 
-	const cloudflareModels = (CUSTOM_PROVIDERS.cloudflare?.models || []).map(m => ({
-		id: m.id,
-		provider: 'cloudflare',
-		name: m.name,
-		context: m.context || 131_072,
-		tier: 'S',
-		active: m.id === OPENAI_MODEL_ID
-	}));
-
-	const freemodelModels = [
-		...(CUSTOM_PROVIDERS.freemodel?.models || []).map(m => ({
+		const cloudflareModels = (CUSTOM_PROVIDERS.cloudflare?.models || []).map(m => ({
 			id: m.id,
-			provider: 'freemodel',
+			provider: 'cloudflare',
 			name: m.name,
-			context: m.context || 400_000,
-			tier: m.id.includes('mini') ? 'A' : 'S',
+			context: m.context || 131_072,
+			tier: 'S',
 			active: m.id === OPENAI_MODEL_ID
-		})),
-		...(CUSTOM_PROVIDERS['freemodel-claude']?.models || []).map(m => ({
-			id: m.id,
-			provider: 'freemodel-claude',
-			name: m.name,
-			context: m.context || 1_000_000,
-			tier: m.id.includes('sonnet') ? 'A' : (m.id.includes('haiku') ? 'B' : 'S'),
-			active: m.id === OPENAI_MODEL_ID
-		}))
-	];
+		}));
 
-	res.json({
-		success: true,
-		activeModel: OPENAI_MODEL_ID,
-		providers: {
-			google: { name: 'Google AI Studio', status: 'active', models: googleModels },
-			nvidia: { name: 'Nvidia integrate', status: 'active', models: nvidiaModels },
-			openrouter: { name: 'OpenRouter', status: 'active', models: openrouterModels },
-			freemodel: { name: 'FreeModel.dev (OpenAI)', status: 'active', models: freemodelModels.filter(m => m.provider === 'freemodel') },
-			'freemodel-claude': { name: 'FreeModel.dev (Claude)', status: 'active', models: freemodelModels.filter(m => m.provider === 'freemodel-claude') },
-			cloudflare: { name: 'Cloudflare Workers AI', status: 'active', models: cloudflareModels },
-		},
-		allModels: [...googleModels, ...nvidiaModels, ...openrouterModels, ...freemodelModels, ...cloudflareModels]
+		const gatewayModels = (CUSTOM_PROVIDERS.gateway?.models || []).map(m => ({
+			id: m.id,
+			provider: 'gateway',
+			name: m.name,
+			context: m.context || 128_000,
+			tier: 'S',
+			active: m.id === OPENAI_MODEL_ID
+		}));
+
+		res.json({
+			success: true,
+			activeModel: OPENAI_MODEL_ID,
+			providers: {
+				google: { name: 'Google AI Studio', status: 'active', models: googleModels },
+				nvidia: { name: 'Nvidia integrate', status: 'active', models: nvidiaModels },
+				openrouter: { name: 'OpenRouter', status: 'active', models: openrouterModels },
+				gateway: { name: 'Gateway API', status: 'active', models: gatewayModels },
+				cloudflare: { name: 'Cloudflare Workers AI', status: 'active', models: cloudflareModels },
+			},
+			allModels: [...googleModels, ...nvidiaModels, ...openrouterModels, ...gatewayModels, ...cloudflareModels]
+		});
 	});
-});
 
 // 🔀 API: تبديل الموديل النشط
 app.post('/api/models/switch', (req, res) => {
@@ -466,31 +488,19 @@ app.post('/api/models/switch', (req, res) => {
 		});
 	}
 
-	// Check if it's in freemodel models
-	const isFreeModel = (CUSTOM_PROVIDERS.freemodel?.models || []).some(m => m.id === model);
-	if (isFreeModel) {
-		modelsConfig.setOpenAIModelID(model);
-		console.log(`[ModelSwitch] Switching to FreeModel: ${model}`);
-		return res.json({
-			ok: true, success: true,
-			message: `تم التبديل إلى ${model} عبر FreeModel.dev`,
-			activeModel: model, active: model, provider: 'freemodel'
-		});
-	}
+		// Check if it's in gateway models
+		const isGateway = (CUSTOM_PROVIDERS.gateway?.models || []).some(m => m.id === model);
+		if (isGateway) {
+			modelsConfig.setOpenAIModelID(model);
+			console.log(`[ModelSwitch] Switching to Gateway: ${model}`);
+			return res.json({
+				ok: true, success: true,
+				message: `تم التبديل إلى ${model} عبر Gateway API`,
+				activeModel: model, active: model, provider: 'gateway'
+			});
+		}
 
-	// Check if it's in freemodel-claude models
-	const isFreeModelClaude = (CUSTOM_PROVIDERS['freemodel-claude']?.models || []).some(m => m.id === model);
-	if (isFreeModelClaude) {
-		modelsConfig.setOpenAIModelID(model);
-		console.log(`[ModelSwitch] Switching to FreeModel Claude: ${model}`);
-		return res.json({
-			ok: true, success: true,
-			message: `تم التبديل إلى ${model} عبر FreeModel.dev (Claude)`,
-			activeModel: model, active: model, provider: 'freemodel-claude'
-		});
-	}
-
-	// Check if it's in cloudflare models
+		// Check if it's in cloudflare models
 	const isCloudflare = (CUSTOM_PROVIDERS.cloudflare?.models || []).some(m => m.id === model);
 	if (isCloudflare) {
 		modelsConfig.setOpenAIModelID(model);

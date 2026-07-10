@@ -200,9 +200,10 @@ export const CommunicationHub: React.FC<CommunicationHubProps> = ({ activeAgentI
         'gemini-3.1-pro-preview',
         'gemini-3-pro-preview',
         'minimaxai/minimax-m3',
-        'nex-agi/nex-n2-pro:free',
-        'gpt-5.5', 'gpt-5.4', 'gpt-5.4-mini', 'gpt-5.3-codex',
-        'claude-opus-4.8', 'claude-opus-4.7', 'claude-sonnet-4.6', 'claude-haiku-4.5', 'claude-fable-5',
+        'google/gemma-4-31b-it:free',
+        'claude-fable-5',
+        'gemini-3.5-flash',
+        'zai-org/glm-5.2',
         '@cf/moonshotai/kimi-k2.7-code', '@cf/moonshotai/kimi-k2.6', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'
     ]);
 
@@ -749,9 +750,12 @@ Please analyze this error and propose a fix immediately. Use your tools to check
             if (cached) {
                 const cachedMsgs = JSON.parse(cached);
                 if (Array.isArray(cachedMsgs) && cachedMsgs.length > 0) {
+                    // 🔧 FIX: Always strip isStreaming from cached messages — a previous session
+                    // may have saved a message mid-stream that never got isStreaming=false
+                    const sanitized = cachedMsgs.map((m: any) => m.isStreaming ? { ...m, isStreaming: false } : m);
                     setMessages(prev => {
                         // Only apply cache if state is currently empty (fresh open)
-                        if (prev.length === 0) return cachedMsgs;
+                        if (prev.length === 0) return sanitized;
                         return prev;
                     });
                 }
@@ -776,8 +780,10 @@ Please analyze this error and propose a fix immediately. Use your tools to check
             // نستخدم closure على channelId المُمرَّرة للدالة كمرجع
             if (!channelId) return prev;
 
-            // 🛡️ حماية#2: لا تقبل تحديثات السيرفر إذا كان هناك بث جاري محلياً
-            if (prev.some(m => m.isStreaming)) return prev;
+            // 🛡️ حماية#2: لا تقبل تحديثات السيرفر إذا كان هناك بث جاري فعلي الآن
+            // (فقط إذا كانت آخر رسالة لا تزال تبث — يعني البث لم ينته بعد)
+            const activeStreamMsg = prev.find(m => m.isStreaming);
+            if (activeStreamMsg && activeStreamMsg.id === prev[prev.length - 1]?.id) return prev;
 
             // 🛡️ حماية#3: إذا كانت آخر رسالة هي رسالة المستخدم التي أرسلناها للتو
             // والسيرفر لا يملكها بعد، لا تمسحها
@@ -785,16 +791,20 @@ Please analyze this error and propose a fix immediately. Use your tools to check
                 return prev;
             }
 
+            // 🔧 FIX: Strip isStreaming from ALL server-loaded messages — the server never sets
+            // isStreaming, so any persisted true value means a session that ended abnormally.
+            const sanitizedData = data.map((m: any) => m.isStreaming ? { ...m, isStreaming: false } : m);
+
             // تطبيق رسائل السيرفر
-            if (data.length !== prev.length) return data;
+            if (sanitizedData.length !== prev.length) return sanitizedData;
 
             // Deep compare content of last message to catch stream updates AND thinking updates
-            const lastData = data[data.length - 1];
+            const lastData = sanitizedData[sanitizedData.length - 1];
             const lastPrev = prev[prev.length - 1];
 
             if (lastData?.id === lastPrev?.id &&
                 (lastData?.content !== lastPrev?.content || lastData?.thinking !== lastPrev?.thinking)) {
-                return data;
+                return sanitizedData;
             }
 
             return prev;

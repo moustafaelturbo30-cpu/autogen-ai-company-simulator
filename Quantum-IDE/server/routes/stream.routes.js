@@ -708,10 +708,70 @@ export function setupStreamRoutes(app, {
 		}
 
 		// ── Track active stream ───────────────────────────────────
-		activeStreams.set(sid, res);
-		req.on('close', () => { if (activeStreams.get(sid) === res) activeStreams.delete(sid); });
+			activeStreams.set(sid, res);
+			req.on('close', () => { if (activeStreams.get(sid) === res) activeStreams.delete(sid); });
 
-		try {
+			// 🔒 FIX (مسح المحادثة): نرفع fullResponseAll/fullThinkingAll لـ scope
+			// الـ streamHandler عشان الـ catch يقدر يحفظ الرد الجزئي لو الـ agent loop
+			// رمى استثناء (rate-limit / 503) في نص الشغل.
+			let fullResponseAll = '';
+			let fullThinkingAll = '';
+
+			// ── 💾 Persist Turn Helper ───────────────────────────────
+			// بيحمي المحادثة من الضياع لو حصل خطأ في نص الشغل. آمنة للندب
+			// المتكرر (idempotent) عشان مفيش duplicate لو الـ success path
+			// والـ catch path اشتغلوا مع بعض.
+			const _persistTurn = (isPartial = false) => {
+				try {
+					const dbSave = loadDB();
+					const sess = dbSave.sessions[sid] ??= {
+						id: sid, title: (message || '').slice(0, 30) + '...',
+						chat: { messages: [] }, createdAt: Date.now(), updatedAt: Date.now()
+					};
+
+					let persistedContent = fullResponseAll || '';
+					if (_capturedActivityEvents.length > 0) {
+						const activityTags = _capturedActivityEvents
+							.map(ev => `\n\n__ACTIVITY__:${JSON.stringify(ev)}\n\n`)
+							.join('');
+						persistedContent = persistedContent + activityTags;
+					}
+					if (isPartial && !persistedContent.trim()) {
+						persistedContent = '⚠️ تمت مقاطعة المهمة قبل إنتاج رد كامل. قد تكون النتائج الجزئية (الأدوات بالأعلى) محفوظة.';
+					}
+
+					// Idempotent guard: لو نفس المحتوى موجود، مينفعش نضيفه تاني.
+					if (sess.chat.messages.some(m => m.role === 'assistant' && m.content && m.content === persistedContent)) {
+						log(`[Stream] 💾 Turn already persisted for ${sid} — skipping`);
+						return;
+					}
+
+					const uMsgId = `msg_${Date.now()}_u`;
+					const aMsgId = `msg_${Date.now() + 1}_a`;
+					const _existingIds = new Set(sess.chat.messages.map(m => m.id));
+					if (!_existingIds.has(uMsgId)) {
+						sess.chat.messages.push(
+							{ id: uMsgId, role: 'user', content: message || '', image: imageData || undefined, timestamp: Date.now() },
+							{ id: aMsgId, role: 'assistant', content: persistedContent, thinking: (fullThinkingAll || '').trim() || undefined, timestamp: Date.now() + 1 }
+						);
+					}
+					sess.updatedAt = Date.now();
+					saveDB(dbSave, { flush: true });
+					log(`[Stream] 💾 db.sessions saved: ${sid} (msgs=${sess.chat.messages.length}, partial=${isPartial})`);
+
+					try {
+						if (chatHistory?.createSessionWithId) {
+							chatHistory.createSessionWithId(sid, sess.title || (message || '').slice(0, 30));
+						}
+					} catch (hsErr) {
+						log(`[Stream] ⚠️ chatHistory sync failed (non-fatal): ${hsErr.message}`);
+					}
+				} catch (e) {
+					console.error('[Stream] ❌ DB save failed:', e);
+				}
+			};
+
+			try {
 			log(`[Stream] 🎙️ ${agentKey}: "${message.slice(0, 50)}…"`);
 
 			// ── 0. Intent detection ───────────────────────────────
@@ -837,8 +897,6 @@ export function setupStreamRoutes(app, {
 
 			// ── 8. Agent loop (native tool-calling primary; legacy passthrough for non-native models) ──
 			const messagesContext = [...history, currentUserMsg];
-			let fullResponseAll = '';
-			let fullThinkingAll = '';
 			let streamFileOps = 0;
 
 			const chatMode = mode || 'planning';
@@ -1146,61 +1204,8 @@ Answer these questions honestly and run any necessary tools to verify your assum
 			}
 
 			// ── 9. Persist to database ────────────────────────────
-			try {
-				const dbSave = loadDB();
-				const sess = dbSave.sessions[sid] ??= {
-					id: sid, title: message.slice(0, 30) + '...',
-					chat: { messages: [] }, createdAt: Date.now(), updatedAt: Date.now()
-				};
-
-				const uMsgId = `msg_${Date.now()}_u`;
-				const aMsgId = `msg_${Date.now() + 1}_a`;
-
-				// 🔒 Append captured activity events as __ACTIVITY__: tags so they
-				// survive a restart (the frontend adds them client-side during
-				// streaming, but we must also persist them server-side).
-				let persistedContent = fullResponseAll || '';
-				if (_capturedActivityEvents.length > 0) {
-					const activityTags = _capturedActivityEvents
-						.map(ev => `\n\n__ACTIVITY__:${JSON.stringify(ev)}\n\n`)
-						.join('');
-					persistedContent = persistedContent + activityTags;
-				}
-
-				// PHASE 56: dedup قبل الإضافة — لو الرسالة اللي بنفس الـ id
-				// موجودة بالفعل (مثلاً بسبب retry من الفرونت)، ما نضيفهاش تاني.
-				const _existingIds = new Set(sess.chat.messages.map(m => m.id));
-				if (!_existingIds.has(uMsgId)) {
-					sess.chat.messages.push(
-						{
-							id: uMsgId, role: 'user', content: message,
-							image: imageData || undefined, timestamp: Date.now()
-						},
-						{
-							id: aMsgId, role: 'assistant', content: persistedContent,
-							thinking: fullThinkingAll.trim() || undefined, timestamp: Date.now() + 1
-						}
-					);
-				}
-				sess.updatedAt = Date.now();
-				// PHASE 56: flush=true — يكتب على القرص فوراً بدل الـ debounce
-				// الـ 500ms. بيمنع اختفاء آخر رد لو الفرونت اتقفل قبل الـ timer.
-				saveDB(dbSave, { flush: true });
-				log(`[Stream] ✅ db.sessions saved: ${sid} (msgs=${sess.chat.messages.length}, activities=${_capturedActivityEvents.length})`);
-
-				// 🔄 Sync to chatHistory with the SAME session ID to avoid
-				// duplicate sessions in the sidebar (the frontend's async
-				// createSession() call was removed; sync happens here instead).
-				try {
-					if (chatHistory?.createSessionWithId) {
-						chatHistory.createSessionWithId(sid, sess.title || message.slice(0, 30));
-					}
-				} catch (hsErr) {
-					log(`[Stream] ⚠️ chatHistory sync failed (non-fatal): ${hsErr.message}`);
-				}
-			} catch (e) {
-				console.error('[Stream] ❌ DB save failed:', e);
-			}
+			// 🔒 FIX: استدعاء الـ helper اللي اتعرّف قبل الـ try — بيحمي المحادثة.
+			_persistTurn(false);
 
 
 				// ── 10. Background: knowledge indexing ───────────────
@@ -1261,6 +1266,17 @@ Answer these questions honestly and run any necessary tools to verify your assum
 
 		} catch (err) {
 			console.error('[Stream] ❌', err);
+			// 🔒 FIX (مسح المحادثة): احفظ الرد الجزئي اللي اتجمع لحد لحظة الخطأ
+			// قبل ما نبعت الـ error event. ده بيمنع ضياع ساعات الشغل لما
+			// الـ rate-limit / 503 يضرب في نص الـ agent loop.
+			if (fullResponseAll || _capturedActivityEvents.length > 0) {
+				log(`[Stream] 💾 Saving partial response before error event (len=${fullResponseAll.length}, activities=${_capturedActivityEvents.length})`);
+				_persistTurn(true);
+				// ابعت الرد الجزئي للفرونت قبل الـ error عشان يظهر في الشات.
+				if (fullResponseAll) {
+					try { sse.chunk('\n\n---\n\n⚠️ **(تمت مقاطعة المهمة — تم حفظ ما سبق)**'); } catch (_) {}
+				}
+			}
 			const isRateLimit = /rate.limit|429|quota/i.test(err.message);
 			const isTimeout = /timeout|ECONNRESET|ETIMEDOUT/i.test(err.message);
 			const isServerBusy = /overloaded|503|502/i.test(err.message);

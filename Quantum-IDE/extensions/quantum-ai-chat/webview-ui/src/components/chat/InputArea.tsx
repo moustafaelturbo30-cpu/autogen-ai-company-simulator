@@ -696,6 +696,8 @@ export const InputArea: React.FC<InputAreaProps> = ({
                                                     borderRadius: '12px',
                                                     padding: '6px',
                                                     minWidth: '220px',
+                                                    maxHeight: '320px',
+                                                    overflowY: 'auto',
                                                     boxShadow: '0 8px 32px rgba(0,0,0,0.6)',
                                                     zIndex: 100,
                                                     display: 'flex',

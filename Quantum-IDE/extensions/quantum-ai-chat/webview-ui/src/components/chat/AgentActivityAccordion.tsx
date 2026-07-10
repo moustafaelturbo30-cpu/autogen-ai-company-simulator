@@ -146,11 +146,12 @@ const ThinkingBlock = ({ part, agentColor, isAgentWorking }: any) => {
 };
 
 // ─── Group block ──────────────────────────────────────────────────────────────
-const GroupBlock = ({ cat, items, agentColor, onOpenFile }: {
+const GroupBlock = ({ cat, items, agentColor, onOpenFile, isMessageStreaming }: {
     cat: 'explore' | 'command';
     items: any[];
     agentColor: string;
     onOpenFile?: (path: string) => void;
+    isMessageStreaming?: boolean;
 }) => {
     const isSingle = items.length === 1;
     const [isOpen, setIsOpen] = useState(isSingle ? true : false);
@@ -234,6 +235,7 @@ const GroupBlock = ({ cat, items, agentColor, onOpenFile }: {
                             activity={it.data}
                             agentColor={agentColor}
                             onOpenFile={onOpenFile}
+                            isMessageStreaming={isMessageStreaming}
                         />
                     ))}
                 </div>
@@ -248,6 +250,7 @@ const GroupBlock = ({ cat, items, agentColor, onOpenFile }: {
                             activity={it.data}
                             agentColor={agentColor}
                             onOpenFile={onOpenFile}
+                            isMessageStreaming={isMessageStreaming}
                         />
                     ))}
                 </div>
@@ -426,6 +429,7 @@ export const AgentActivityAccordion = ({
                                 items={item.items}
                                 agentColor={agentColor}
                                 onOpenFile={onOpenFile}
+                                isMessageStreaming={isStreaming}
                             />
                         );
                     }
@@ -437,6 +441,7 @@ export const AgentActivityAccordion = ({
                                     activity={item.part.data}
                                     agentColor={agentColor}
                                     onOpenFile={onOpenFile}
+                                    isMessageStreaming={isStreaming}
                                 />
                             </div>
                         );
